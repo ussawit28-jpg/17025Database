@@ -243,6 +243,9 @@ def run(data_dir: Path, cache_dir: Path, workers: int, limit: int | None, delay:
     used_cache: set[str] = set()
 
     for i, item in enumerate(listing):
+        if i and i % 50 == 0:
+            print(f"[{i}/{len(listing)}] รออ่าน {len(jobs)} ใช้ผลเดิม {len(reused)} "
+                  f"ล้มเหลว {len(failures)} ({round(time.time() - t0)} วินาที)", flush=True)
         lab = {k: item[k] for k in ("id", "type", "name", "certificate_no", "accreditation_raw",
                                     "accreditation_no", "detail_url")}
         prev = prev_labs.get(lab["id"])
@@ -324,8 +327,6 @@ def run(data_dir: Path, cache_dir: Path, workers: int, limit: int | None, delay:
                   "bytes": len(data)}
         jobs.append((lab, str(cpath), source))
         labs.append(lab)
-        if (i + 1) % 50 == 0:
-            print(f"[{i + 1}/{len(listing)}] ดาวน์โหลดใหม่ {len(jobs)} ใช้ผลเดิม {len(reused)}", flush=True)
 
     if len(failures) > MAX_FAIL_RATIO * len(listing):
         raise Fatal(f"ล้มเหลว {len(failures)} จาก {len(listing)} ห้องปฏิบัติการ (เกินเกณฑ์)")
@@ -391,7 +392,8 @@ def run(data_dir: Path, cache_dir: Path, workers: int, limit: int | None, delay:
         "duration_s": round(time.time() - t0),
     }
     write_data(data_dir, labs, scopes, meta)
-    prune_cache(cache_dir, used_cache)
+    if not limit and not failures:   # ลบเฉพาะเมื่อรันครบและไม่มีรายการล้มเหลว
+        prune_cache(cache_dir, used_cache)
     summary(meta, prev_meta)
     return 2 if failures else 0
 
