@@ -4,8 +4,9 @@
 
 - URL ของ CSV ตั้งใน config.json ช่อง "mandatory_csv_url" (ว่าง = ยังไม่ได้ตั้งค่า ข้ามไป)
 - คอลัมน์ใน Sheet: เลข มอก. | ชื่อมาตรฐาน (ไม่บังคับ) | หมายเหตุ  (แถวแรกเป็นหัวตารางได้)
-- จับคู่ด้วยเลข มอก. อย่างเดียว ไม่สนปี/เล่ม เช่น "มอก. 11 เล่ม 1-2553" -> 11
-- แถวที่รูปแบบเลขไม่ถูกต้อง/ไม่มีเลข/เลขซ้ำ ถูกรายงานใน problems (หน้า "สถานะข้อมูล" แสดง)
+- จับคู่ด้วยเลข มอก. ไม่สนปี; ถ้าแถวระบุเล่ม จับคู่เฉพาะเล่มนั้น ถ้าไม่ระบุเล่ม นับทุกเล่ม
+  เช่น "มอก. 60335 เล่ม 2(13)-2564" -> 60335 เล่ม 2(13) เท่านั้น, "มอก. 17-2561" -> 17 ทุกเล่ม
+- แถวที่รูปแบบเลขไม่ถูกต้อง/ไม่มีเลข/ซ้ำ (เลขและเล่มเดียวกัน) ถูกรายงานใน problems (หน้า "สถานะข้อมูล" แสดง)
 - ดึงไม่ได้ -> คงสำเนาเดิมไว้ ไม่ทำให้การอัปเดตข้อมูลขอบข่ายล้มเหลว (ออกด้วยรหัส 0 พร้อมคำเตือน)
 หน้าเว็บใช้กติกาเดียวกันนี้ (assets/common.js) เมื่อดึง CSV สด
 """
@@ -31,11 +32,47 @@ TIS_RE = re.compile(
 )
 
 
+def _norm(raw: str) -> str:
+    return re.sub(r"\s+", " ", (raw or "").translate(THAI_DIGITS)).strip()
+
+
 def tis_number(raw: str) -> str | None:
     """เลข มอก. หลัก (ไม่มีปี/เล่ม) หรือ None ถ้ารูปแบบไม่ถูกต้อง"""
-    s = re.sub(r"\s+", " ", (raw or "").translate(THAI_DIGITS)).strip()
-    m = TIS_RE.fullmatch(s)
+    m = TIS_RE.fullmatch(_norm(raw))
     return str(int(m.group(1))) if m else None
+
+
+_YEAR_TAIL = re.compile(r"\s*[-–/]\s*(?:25\d\d|19\d\d|20\d\d)\s*(?:\(\s*\d{4}\s*\))?\s*$|\s*\(\s*\d{4}\s*\)\s*$")
+
+
+def tis_part(raw: str) -> str | None:
+    """เล่มที่ระบุ ในรูปเลขคั่นด้วยจุด เช่น "เล่ม 2(13)-2564" -> "2.13"; ไม่ระบุเล่ม -> None
+    (ปี พ.ศ./ค.ศ. ท้ายเลขไม่ถือเป็นเล่ม)"""
+    s = _norm(raw)
+    if not TIS_RE.fullmatch(s):
+        return None
+    rest = re.sub(r"^(?:มอก\.?|TIS)?\s*\d{1,5}", "", s, flags=re.I)
+    prev = None
+    while prev != rest:
+        prev, rest = rest, _YEAR_TAIL.sub("", rest)
+    groups = re.findall(r"\d+", rest)
+    return ".".join(str(int(g)) for g in groups) if groups else None
+
+
+def key_tis(key: str) -> tuple[str, str | None] | None:
+    """key มาตรฐาน "TIS 60335-2(13)" -> ("60335", "2.13"), "TIS 11" -> ("11", None)"""
+    m = re.match(r"TIS (\d+)(.*)$", key)
+    if not m:
+        return None
+    groups = re.findall(r"\d+", m.group(2))
+    return str(int(m.group(1))), (".".join(str(int(g)) for g in groups) if groups else None)
+
+
+def part_label(part: str | None) -> str:
+    if not part:
+        return "ทุกเล่ม"
+    g = part.split(".")
+    return "เล่ม " + g[0] + "".join(f"({x})" for x in g[1:])
 
 
 def parse_csv(text: str) -> dict:
@@ -55,11 +92,14 @@ def parse_csv(text: str) -> dict:
         if num is None:
             problems.append({"row": i, "value": raw, "problem": "รูปแบบเลข มอก. ไม่ถูกต้อง"})
             continue
-        if num in seen:
-            problems.append({"row": i, "value": raw, "problem": f"เลข มอก. {num} ซ้ำกับแถว {seen[num]}"})
+        part = tis_part(raw)
+        k = (num, part)
+        if k in seen:
+            problems.append({"row": i, "value": raw,
+                             "problem": f"มอก. {num} {part_label(part)} ซ้ำกับแถว {seen[k]}"})
         else:
-            seen[num] = i
-        items.append({"row": i, "raw": raw, "number": num, "name": name, "note": note})
+            seen[k] = i
+        items.append({"row": i, "raw": raw, "number": num, "part": part, "name": name, "note": note})
     return {"items": items, "problems": problems}
 
 

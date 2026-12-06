@@ -38,7 +38,7 @@
       return;
     }
     keyTok = D.keys.map(([k, , aliases]) => [stdTokens(k), ...aliases.map((a) => stdTokens(a))]);
-    keyMand = D.keys.map(([k]) => { const n = C.keyTisNumber(k); return !!(n && M.numbers.has(n)); });
+    keyMand = D.keys.map(([k]) => C.isMandatoryKey(M, k));
     blockText = D.blocks.map(([, field, product, rows]) =>
       lower([field, product, ...rows.map((r) => r[0] + "\n" + r[1] + "\n" + r[2])].join("\n")));
     labText = D.labs.map((l) => lower(l.name));

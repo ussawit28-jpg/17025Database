@@ -29,6 +29,25 @@ const C = (() => {
     const m = s.match(TIS_RE);
     return m ? String(parseInt(m[1], 10)) : null;
   }
+  // เล่มที่ระบุ เช่น "เล่ม 2(13)-2564" -> "2.13"; ไม่ระบุเล่ม -> null (ปีท้ายเลขไม่ถือเป็นเล่ม)
+  const YEAR_TAIL = /\s*[-–/]\s*(?:25\d\d|19\d\d|20\d\d)\s*(?:\(\s*\d{4}\s*\))?\s*$|\s*\(\s*\d{4}\s*\)\s*$/;
+  function tisPart(raw) {
+    const s = toArabic(raw).replace(/\s+/g, " ").trim();
+    if (!TIS_RE.test(s)) return null;
+    let rest = s.replace(/^(?:มอก\.?|TIS)?\s*\d{1,5}/i, ""), prev = null;
+    while (prev !== rest) { prev = rest; rest = rest.replace(YEAR_TAIL, ""); }
+    const g = rest.match(/\d+/g);
+    return g ? g.map((x) => String(parseInt(x, 10))).join(".") : null;
+  }
+  const partLabel = (part) => !part ? "ทุกเล่ม" : (([a, ...b]) => "เล่ม " + a + b.map((x) => `(${x})`).join(""))(part.split("."));
+  // key มาตรฐาน "TIS 60335-2(13)" -> {num: "60335", part: "2.13"}
+  function keyTis(key) {
+    const m = /^TIS (\d+)(.*)$/.exec(key);
+    if (!m) return null;
+    const g = m[2].match(/\d+/g);
+    return { num: String(parseInt(m[1], 10)), part: g ? g.map((x) => String(parseInt(x, 10))).join(".") : null };
+  }
+
   function parseCsvText(text) {
     // CSV ตาม RFC 4180 (รองรับเครื่องหมายคำพูดและขึ้นบรรทัดในเซลล์)
     const rows = []; let row = [], cell = "", q = false;
@@ -59,9 +78,10 @@ const C = (() => {
       if (!raw) { problems.push({ row: i, value: "", problem: "ไม่มีเลข มอก." }); return; }
       const num = tisNumber(raw);
       if (num === null) { problems.push({ row: i, value: raw, problem: "รูปแบบเลข มอก. ไม่ถูกต้อง" }); return; }
-      if (seen[num]) problems.push({ row: i, value: raw, problem: `เลข มอก. ${num} ซ้ำกับแถว ${seen[num]}` });
-      else seen[num] = i;
-      items.push({ row: i, raw, number: num, name, note });
+      const part = tisPart(raw), k = num + "|" + (part || "");
+      if (seen[k]) problems.push({ row: i, value: raw, problem: `มอก. ${num} ${partLabel(part)} ซ้ำกับแถว ${seen[k]}` });
+      else seen[k] = i;
+      items.push({ row: i, raw, number: num, part, name, note });
     });
     return { items, problems };
   }
@@ -92,10 +112,22 @@ const C = (() => {
     } catch (e) { /* ยังไม่มีสำเนา */ }
     return finish(out);
   }
-  function finish(m) { m.numbers = new Set(m.items.map((x) => x.number)); return m; }
+  // กติกาจับคู่: เลขเดียวกัน และ (แถวไม่ระบุเล่ม = ทุกเล่ม | เล่มตรงกันพอดี)
+  function finish(m) {
+    m.rules = new Map();
+    for (const x of m.items) {
+      if (!m.rules.has(x.number)) m.rules.set(x.number, { all: false, parts: new Set() });
+      const r = m.rules.get(x.number);
+      if (x.part === undefined || x.part === null) r.all = true; else r.parts.add(x.part);
+    }
+    return m;
+  }
+  function isMandatoryKey(m, key) {
+    const t = keyTis(key);
+    if (!t) return false;
+    const r = m.rules.get(t.num);
+    return !!r && (r.all || (t.part !== null && r.parts.has(t.part)));
+  }
 
-  // เลข มอก. ของ key มาตรฐาน เช่น "TIS 11-1" -> "11"
-  const keyTisNumber = (key) => { const m = /^TIS (\d+)/.exec(key); return m ? String(parseInt(m[1], 10)) : null; };
-
-  return { TYPE_TH, toArabic, esc, safeUrl, lower, hasRows, link, fmtDate, getJson, tisNumber, parseMandatory, loadMandatory, keyTisNumber };
+  return { TYPE_TH, toArabic, esc, safeUrl, lower, hasRows, link, fmtDate, getJson, tisNumber, tisPart, partLabel, keyTis, parseMandatory, loadMandatory, isMandatoryKey };
 })();

@@ -29,12 +29,13 @@
   main.innerHTML = `<section class="card">
     <p>${src} · ${M.items.length} รายการ${M.problems.length ? ` · <span class="badge warn">แถวที่มีปัญหา ${M.problems.length} แถว</span>` : ""}
     ${M.sheet_url ? ` · ${link(M.sheet_url, "เปิด Google Sheet (สำหรับผู้แก้ไข)")}` : ""}</p>
-    <p class="muted">จับคู่ด้วยเลข มอก. อย่างเดียว ไม่สนปีหรือเล่ม เช่น "มอก. 11 เล่ม 1-2553" ใช้เลข 11</p>
+    <p class="muted">จับคู่ด้วยเลข มอก. ไม่สนปี — แถวที่ระบุเล่มจับคู่เฉพาะเล่มนั้น (เช่น "มอก.60335 เล่ม 2(13)-2564" = เฉพาะเล่ม 2(13))
+      แถวที่ไม่ระบุเล่มนับทุกเล่ม (เช่น "มอก.17-2561" = มอก. 17 ทุกเล่ม)</p>
     ${M.problems.length ? `<h2>แถวที่มีปัญหา</h2><table><tr><th>แถวใน Sheet</th><th>ค่าที่กรอก</th><th>ปัญหา</th></tr>${M.problems.map((p) =>
       `<tr><td>${p.row}</td><td>${esc(p.value)}</td><td>${esc(p.problem)}</td></tr>`).join("")}</table>` : ""}
     <h2>รายการ</h2>
     <table><tr><th>แถว</th><th>เลข มอก. (ที่กรอก)</th><th>เลขที่ใช้จับคู่</th><th>ชื่อมาตรฐาน</th><th>หมายเหตุ</th></tr>
-    ${M.items.map((x) => `<tr><td>${x.row}</td><td>${esc(x.raw)}</td><td>${esc(x.number)}</td><td>${esc(x.name)}</td><td>${esc(x.note)}</td></tr>`).join("")}</table>
+    ${M.items.map((x) => `<tr><td>${x.row}</td><td>${esc(x.raw)}</td><td>${esc(x.number)} ${esc(C.partLabel(x.part))}</td><td>${esc(x.name)}</td><td>${esc(x.note)}</td></tr>`).join("")}</table>
   </section>`;
 })();
 </script>
