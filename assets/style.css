@@ -56,3 +56,19 @@ mark { background: #ffe27a; padding: 0 1px; }
   .row { flex-direction: column; }
   th, td { padding: 4px 5px; font-size: .88rem; }
 }
+.top nav { margin-top: 10px; display: flex; gap: 4px; flex-wrap: wrap; }
+.top nav a { color: #dbe6f7; text-decoration: none; padding: 4px 10px; border-radius: 6px; }
+.top nav a.on, .top nav a:hover { background: rgba(255,255,255,.15); color: #fff; }
+.lbl { display: block; font-weight: bold; margin: 6px 0 4px; }
+.muted { color: var(--muted); font-weight: normal; }
+button.ghost { background: #fff; color: var(--accent); border: 1px solid #b9c2d0; }
+.warnbar { margin: 12px 0 0; padding: 8px 12px; border-radius: 6px; background: var(--warn-bg); color: var(--warn); font-size: .92rem; }
+.resbar { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.resbar button { font: inherit; padding: 4px 12px; border-radius: 6px; cursor: pointer; }
+.chip.main { background: #e3edfb; color: #163e7a; }
+.chip.ref { background: #efe9fa; color: #4b2a85; }
+.chip.mand { background: #fde3e3; color: #8a1515; font-weight: bold; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; margin: 12px 0; }
+.card h2 { font-size: 1.1rem; margin: 4px 0 8px; }
+table.nums td, table.nums th { text-align: right; }
+table.nums th:first-child, table.nums td:first-child { text-align: left; }

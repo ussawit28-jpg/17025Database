@@ -45,6 +45,11 @@ jobs:
           python -m scraper.update --data data --pdf-cache .cache/pdfs
           echo "code=$?" >> "$GITHUB_OUTPUT"
 
+      # รายการ มอก.บังคับ: เก็บสำเนาจาก Google Sheet (ดึงไม่ได้ = ใช้สำเนาเดิม ไม่ทำให้ล้มเหลว)
+      - name: สำเนารายการ มอก.บังคับ
+        if: always()
+        run: python -m scraper.mandatory --config config.json --out data/mandatory.json
+
       - name: บันทึก cache PDF
         if: always()
         uses: actions/cache/save@v4
@@ -53,8 +58,9 @@ jobs:
           key: pdfs-${{ github.run_id }}
 
       # รหัส 0 = สำเร็จ, 2 = บางห้องล้มเหลว (เก็บข้อมูลดีล่าสุดของห้องนั้นไว้), 1 = หยุดโดยไม่เปลี่ยนข้อมูล
+      # (รหัส 1 ไม่เขียนอะไรใน data/ จึง commit ได้เฉพาะสำเนา มอก.บังคับ)
       - name: commit ข้อมูล
-        if: steps.update.outputs.code == '0' || steps.update.outputs.code == '2'
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

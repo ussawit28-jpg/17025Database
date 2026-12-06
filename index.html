@@ -3,51 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ค้นหาขอบข่ายห้องปฏิบัติการที่ได้รับการรับรอง ISO/IEC 17025 (สมอ.)</title>
-<meta name="description" content="ค้นหาห้องปฏิบัติการทดสอบและสอบเทียบที่ได้รับการรับรองจาก สมอ. ตามมาตรฐานวิธีทดสอบ ผลิตภัณฑ์ หรือชื่อห้องปฏิบัติการ">
+<meta name="robots" content="noindex, nofollow">
+<title>ค้นหาขอบข่ายห้องปฏิบัติการ ISO/IEC 17025 (สมอ.)</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <header class="top">
   <h1>ค้นหาขอบข่ายห้องปฏิบัติการ ISO/IEC 17025</h1>
   <p class="sub">ห้องปฏิบัติการทดสอบและสอบเทียบที่ได้รับการรับรองจากสำนักงานมาตรฐานผลิตภัณฑ์อุตสาหกรรม (สมอ.)</p>
+  <nav><a href="./" class="on">ค้นหา</a><a href="mandatory.html">รายการ มอก.บังคับ</a><a href="status.html">สถานะข้อมูล</a></nav>
 </header>
 
 <main>
   <form id="search" class="search" autocomplete="off">
-    <div class="modes" role="radiogroup" aria-label="ค้นจาก">
-      <label><input type="radio" name="mode" value="std" checked> มาตรฐาน / วิธีทดสอบ</label>
-      <label><input type="radio" name="mode" value="text"> ผลิตภัณฑ์ / รายการทดสอบ</label>
-      <label><input type="radio" name="mode" value="lab"> ชื่อ / หมายเลขการรับรอง</label>
-    </div>
+    <label class="lbl" for="qs">มาตรฐาน / วิธีทดสอบ</label>
     <div class="row">
-      <input id="q" type="search" placeholder="เช่น ISO 6892-1, มอก. 11, ASTM D638" aria-label="คำค้น">
+      <input id="qs" type="search" placeholder="เช่น IEC 60076, IEC60076-1, มอก.384, TIS 384, ISO 6892-1">
+    </div>
+    <label class="lbl" for="qt">ข้อความอิสระ <span class="muted">(ผลิตภัณฑ์ รายการทดสอบ/สอบเทียบ ชื่อห้องปฏิบัติการ หรือหมายเลขการรับรอง)</span></label>
+    <div class="row">
+      <input id="qt" type="search" placeholder="เช่น หม้อแปลง, tensile, เหล็กสยาม, 0063, ทดสอบ ๐๐๖๓">
       <button type="submit">ค้นหา</button>
+      <button type="button" id="clear" class="ghost">ล้าง</button>
     </div>
     <div class="filters">
       <label>ประเภท
-        <select id="type">
-          <option value="">ทั้งหมด</option>
-          <option value="testing">ทดสอบ</option>
-          <option value="calibration">สอบเทียบ</option>
+        <select id="type"><option value="">ทั้งหมด</option><option value="testing">ทดสอบ</option><option value="calibration">สอบเทียบ</option></select>
+      </label>
+      <label>สาขา <select id="field"><option value="">ทุกสาขา</option></select></label>
+      <label>จังหวัด <select id="province"><option value="">ทุกจังหวัด</option></select></label>
+      <label>บทบาทมาตรฐาน
+        <select id="role">
+          <option value="all">ทั้งหมด</option>
+          <option value="main">หลัก (วิธีที่ใช้ทดสอบ)</option>
+          <option value="ref">ถูกอ้างถึง (ในวิธีภายใน/อ้างอิง)</option>
         </select>
       </label>
-      <label>จังหวัด <select id="province"><option value="">ทุกจังหวัด</option></select></label>
-      <label class="chk" id="refwrap"><input type="checkbox" id="withref" checked> รวมรายการที่อ้างถึงมาตรฐานนี้ในวิธีภายในของห้องปฏิบัติการ</label>
     </div>
-    <p class="hint" id="hint"></p>
+    <div class="filters">
+      <label class="chk"><input type="checkbox" id="mand"> เฉพาะ มอก.บังคับ</label>
+      <label class="chk"><input type="checkbox" id="mandref"> รวม มอก.บังคับที่ถูกอ้างถึง</label>
+      <span id="mandinfo" class="muted"></span>
+    </div>
+    <p class="hint">ช่องมาตรฐานไม่ขึ้นกับการเว้นวรรค ขีด หรือปี และค้นทุกเล่ม/ทุกส่วนเมื่อใส่เฉพาะเลขหลัก (เช่น IEC 60335) ·
+      มอก. กับ TIS เลขเดียวกันคือมาตรฐานเดียวกัน · ค้นมาตรฐานสากลจะพบฉบับที่ประเทศอื่นนำไปใช้ด้วย (เช่น ISO 6892-1 พบ MS ISO 6892-1) ·
+      ใส่ทั้งสองช่องได้ (ต้องตรงทั้งคู่)</p>
   </form>
 
-  <div id="status" class="status">กำลังโหลดข้อมูล…</div>
+  <div class="warnbar">ข้อมูลอ่านอัตโนมัติจากไฟล์ขอบข่าย (PDF) บนเว็บไซต์ สมอ. อาจคลาดเคลื่อน — ควรตรวจกับไฟล์ต้นฉบับ (ลิงก์ในแต่ละผลลัพธ์) ก่อนใช้อ้างอิงทางราชการ</div>
+  <div class="resbar"><div id="status" class="status">กำลังโหลดข้อมูล…</div><button type="button" id="export" class="ghost" hidden>ส่งออก Excel (.xlsx)</button></div>
   <div id="results"></div>
   <div id="more"></div>
 </main>
 
-<footer class="foot">
-  <p><strong>ข้อควรทราบ:</strong> ข้อมูลอ่านอัตโนมัติจากไฟล์ขอบข่าย (PDF) บนเว็บไซต์ สมอ. รายการที่อ่านไม่แน่ใจจะติดป้ายเตือนไว้
-  ก่อนนำไปใช้อ้างอิง โปรดตรวจกับไฟล์ต้นฉบับทุกครั้ง (มีลิงก์ในแต่ละผลลัพธ์)</p>
-  <p id="meta"></p>
-</footer>
+<footer class="foot"><p id="meta"></p></footer>
+<script src="assets/common.js"></script>
+<script src="assets/xlsx.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>

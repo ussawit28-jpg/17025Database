@@ -1,33 +1,23 @@
 "use strict";
-// หน้าค้นหาขอบข่ายห้องปฏิบัติการ: โหลด data/search.json ครั้งเดียว แล้วค้นในเบราว์เซอร์ทั้งหมด
+// หน้าค้นหา: โหลด data/search.json ครั้งเดียว แล้วค้นในเบราว์เซอร์ทั้งหมด
 (() => {
   const $ = (s) => document.querySelector(s);
-  const TYPE_TH = { testing: "ทดสอบ", calibration: "สอบเทียบ" };
-  const OK = "อ่านสำเร็จ";
+  const { TYPE_TH, toArabic, esc, lower, hasRows, link, fmtDate } = C;
   const PAGE = 30;          // ห้องปฏิบัติการต่อหน้า
   const BLOCKS_SHOWN = 15;  // กลุ่มที่แสดงก่อนกด "แสดงเพิ่ม" ต่อห้อง
-  const HINTS = {
-    std: "พิมพ์รหัสมาตรฐานโดยไม่ต้องใส่ปี เช่น ISO 6892-1, มอก. 11 เล่ม 1, IEC 60335 (ค้นทุกเล่ม/ทุกส่วน) — มอก. กับ TIS เลขเดียวกันถือเป็นมาตรฐานเดียวกัน และค้นมาตรฐานสากลจะพบฉบับที่ประเทศต่าง ๆ นำไปใช้ด้วย เช่น ISO 6892-1 พบ MS ISO 6892-1",
-    text: "พิมพ์คำในชื่อผลิตภัณฑ์ รายการทดสอบ หรือวิธี เช่น หมวกนิรภัย, แรงดึง, tensile (หลายคำ = ต้องมีครบทุกคำในกลุ่มเดียวกัน)",
-    lab: "พิมพ์ชื่อห้องปฏิบัติการ หรือหมายเลขการรับรอง 4 หลัก (เลขไทยหรืออารบิกก็ได้) หรือเลขที่ใบรับรอง เช่น 0063, ๐๐๖๓, 21-LB0016",
-  };
 
-  let D = null;          // ข้อมูลทั้งหมด
-  let keyTok = [];       // keyTok[i] = [[tokens ของ key], [tokens ของ alias]...]
-  let blockText = [];    // ข้อความรวมของแต่ละกลุ่ม (ตัวพิมพ์เล็ก) สำหรับค้นข้อความ
-  let current = null;    // ผลค้นล่าสุด
-  let shown = 0;
+  let D = null;            // ข้อมูลทั้งหมด
+  let M = null;            // รายการ มอก.บังคับ
+  let keyTok = [];         // tokens ของ key และ alias
+  let keyMand = [];        // keyMand[i] = key นี้เป็น มอก.บังคับหรือไม่
+  let blockText = [];      // ข้อความรวมของกลุ่ม (ตัวพิมพ์เล็ก)
+  let labText = [];        // ชื่อห้องปฏิบัติการ (ตัวพิมพ์เล็ก)
+  let current = null, shown = 0;
 
-  // ---------------------------------------------------------------- ข้อความ
-  const THAI_DIGIT = /[๐-๙]/g;
-  const toArabic = (s) => s.replace(THAI_DIGIT, (d) => String(d.charCodeAt(0) - 0x0e50));
-  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const safeUrl = (u) => (typeof u === "string" && /^https:\/\//i.test(u) ? u : null);
-  const lower = (s) => toArabic(String(s || "")).toLowerCase();
-
-  // แยกรหัสมาตรฐานเป็นชิ้น: ตัวอักษร/ตัวเลขแยกกัน ไม่สนเครื่องหมายคั่น -> เทียบแบบไม่ขึ้นกับการเว้นวรรค
+  // ---------------------------------------------------------------- รหัสมาตรฐาน
+  // แยกเป็นชิ้นตัวอักษร/ตัวเลข ไม่สนเว้นวรรคและเครื่องหมายคั่น: "IEC60076-1" = "IEC 60076-1" = ["IEC","60076","1"]
   function stdTokens(s, isQuery) {
-    s = toArabic(String(s)).toUpperCase();
+    s = toArabic(s).toUpperCase();
     s = s.replace(/มอก\.?/g, " TIS ").replace(/เล่ม|PART/g, " ");
     if (isQuery) {
       s = s.replace(/\(\s*(19|20)\d\d\s*\)/g, " ")          // (2010)
@@ -36,122 +26,143 @@
     }
     return s.match(/[A-Z]+|\d+|[ก-ฮะ-์]+/g) || [];
   }
-  const hasRows = (lab) => !!(lab.counts && lab.counts.rows);
   const startsWith = (arr, pre) => pre.length <= arr.length && pre.every((t, i) => t === arr[i]);
 
-  // ---------------------------------------------------------------- โหลดข้อมูล
+  // ---------------------------------------------------------------- โหลด
   async function load() {
     try {
-      const r = await fetch("data/search.json", { cache: "no-cache" });
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      D = await r.json();
+      [D, M] = await Promise.all([C.getJson("data/search.json"), C.loadMandatory()]);
     } catch (e) {
       $("#status").className = "status err";
       $("#status").textContent = "โหลดข้อมูลไม่สำเร็จ (" + e.message + ") โปรดลองใหม่ภายหลัง";
       return;
     }
     keyTok = D.keys.map(([k, , aliases]) => [stdTokens(k), ...aliases.map((a) => stdTokens(a))]);
+    keyMand = D.keys.map(([k]) => { const n = C.keyTisNumber(k); return !!(n && M.numbers.has(n)); });
     blockText = D.blocks.map(([, field, product, rows]) =>
       lower([field, product, ...rows.map((r) => r[0] + "\n" + r[1] + "\n" + r[2])].join("\n")));
+    labText = D.labs.map((l) => lower(l.name));
     const provinces = [...new Set(D.labs.map((l) => l.province).filter(Boolean))].sort((a, b) => a.localeCompare(b, "th"));
     $("#province").insertAdjacentHTML("beforeend", provinces.map((p) => `<option>${esc(p)}</option>`).join(""));
-    const n = D.labs.length;
-    const nt = D.labs.filter((l) => l.type === "testing").length;
-    $("#meta").textContent = `ข้อมูล ณ ${fmtDate(D.checked_at)} — ห้องปฏิบัติการ ${n.toLocaleString("th")} รายการ (ทดสอบ ${nt}, สอบเทียบ ${n - nt}) ` +
-      `ที่มา: เว็บไซต์ สมอ. center.tisi.go.th (ปรับปรุงอัตโนมัติทุกคืน)`;
+    fillFields();
+    mandInfo();
+    const n = D.labs.length, nt = D.labs.filter((l) => l.type === "testing").length;
+    $("#meta").innerHTML = `ข้อมูลขอบข่าย ณ ${fmtDate(D.checked_at)} — ห้องปฏิบัติการ ${n.toLocaleString("th")} รายการ ` +
+      `(ทดสอบ ${nt}, สอบเทียบ ${n - nt}) · ที่มา: เว็บไซต์ สมอ. (ปรับปรุงอัตโนมัติทุกคืน) · <a href="status.html">สถานะข้อมูล</a>`;
     $("#status").textContent = "พร้อมค้นหา";
     readHash();
   }
-  function fmtDate(iso) {
-    if (!iso) return "-";
-    const d = new Date(iso);
-    return d.toLocaleString("th-TH", { dateStyle: "long", timeStyle: "short", timeZone: "Asia/Bangkok" }) + " น.";
+
+  function fillFields() {
+    const t = $("#type").value, keep = $("#field").value;
+    const groups = [...new Set(D.blocks.filter((b) => !t || D.labs[b[0]].type === t).map((b) => b[4]))]
+      .sort((a, b) => a.localeCompare(b, "th"));
+    $("#field").innerHTML = `<option value="">ทุกสาขา</option>` + groups.map((g) => `<option>${esc(g)}</option>`).join("");
+    if (groups.includes(keep)) $("#field").value = keep;
+  }
+
+  function mandInfo() {
+    let s;
+    if (!M.configured && !M.items.length) s = "(ยังไม่ได้ตั้งค่ารายการ มอก.บังคับ)";
+    else if (M.source === "live") s = `(รายการ มอก.บังคับ ${M.items.length} รายการ จาก Google Sheet)`;
+    else if (M.source === "snapshot") s = `(${M.error ? M.error + " — " : ""}ใช้สำเนาเมื่อ ${fmtDate(M.fetched_at)}: ${M.items.length} รายการ)`;
+    else s = `(${M.error || "ไม่มีรายการ มอก.บังคับ"})`;
+    $("#mandinfo").textContent = s;
+    $("#mand").disabled = !M.items.length;
+    $("#mandref").disabled = !M.items.length;
   }
 
   // ---------------------------------------------------------------- ค้นหา
-  function labPass(lab, f) {
-    return (!f.type || lab.type === f.type) && (!f.province || lab.province === f.province);
-  }
-
-  function searchStd(q, f) {
-    const qt = stdTokens(q, true);
-    if (!qt.length || !qt.some((t) => /\d/.test(t))) return { error: "โปรดใส่รหัสมาตรฐานที่มีตัวเลข เช่น ISO 6892-1" };
-    const keys = new Set();
-    keyTok.forEach((toks, i) => { if (toks.some((t) => startsWith(t, qt))) keys.add(i); });
-    const hits = new Map(); // block index -> Set(row index)
-    D.blocks.forEach(([li, , , rows], bi) => {
-      if (!labPass(D.labs[li], f)) return;
-      rows.forEach((r, ri) => {
-        if (r[3].some((x) => (x >= 0 ? keys.has(x) : f.withref && keys.has(~x)))) {
-          if (!hits.has(bi)) hits.set(bi, new Set());
-          hits.get(bi).add(ri);
-        }
-      });
-    });
-    return { hits, keys, words: [] };
-  }
-
-  function searchText(q, f) {
-    const words = lower(q).split(/\s+/).filter(Boolean);
-    if (!words.length) return { error: "โปรดพิมพ์คำค้น" };
-    const hits = new Map();
-    D.blocks.forEach(([li, , , rows], bi) => {
-      if (!labPass(D.labs[li], f)) return;
-      if (!words.every((w) => blockText[bi].includes(w))) return;
-      const set = new Set();
-      rows.forEach((r, ri) => { const t = lower(r[0] + "\n" + r[1] + "\n" + r[2]); if (words.some((w) => t.includes(w))) set.add(ri); });
-      hits.set(bi, set);
-    });
-    return { hits, keys: new Set(), words };
-  }
-
-  function searchLab(q, f) {
-    const s = toArabic(q).trim();
-    const num = s.replace(/^(ทดสอบ|สอบเทียบ)\s*/, "");
-    const labs = [];
-    D.labs.forEach((lab, li) => {
-      if (!labPass(lab, f)) return;
-      let ok = false;
-      if (/^\d{1,4}$/.test(num)) ok = lab.accreditation_no === num.padStart(4, "0");
-      else if (/LB/i.test(s)) ok = (lab.certificate_no || "").toUpperCase().replace(/\s/g, "") === s.toUpperCase().replace(/\s/g, "");
-      else ok = lower(lab.name).includes(lower(s));
-      if (ok) labs.push(li);
-    });
-    return { labs, words: [], keys: new Set() };
+  function parseText(q) {
+    q = toArabic(q).trim();
+    const out = { words: [], acc: null, accType: null, cert: null };
+    const m = q.match(/(ทดสอบ|สอบเทียบ)\s*(\d{1,4})(?!\d)/);
+    if (m) { out.acc = m[2].padStart(4, "0"); out.accType = m[1] === "ทดสอบ" ? "testing" : "calibration"; q = q.replace(m[0], " "); }
+    for (const w of q.split(/\s+/).filter(Boolean)) {
+      if (/^\d{1,4}$/.test(w) && !out.acc) out.acc = w.padStart(4, "0");
+      else if (/^\d{2}-?LB\d{4}$/i.test(w)) out.cert = w.toUpperCase().replace(/^(\d{2})-?/, "$1-");
+      else out.words.push(w.toLowerCase());
+    }
+    return out;
   }
 
   function run(e) {
     if (e) e.preventDefault();
     if (!D) return;
-    const mode = document.querySelector("input[name=mode]:checked").value;
-    const q = $("#q").value.trim();
-    const f = { type: $("#type").value, province: $("#province").value, withref: $("#withref").checked };
-    writeHash(mode, q, f);
-    if (!q) { $("#results").innerHTML = ""; $("#more").innerHTML = ""; $("#status").textContent = "พร้อมค้นหา"; return; }
-    const res = mode === "std" ? searchStd(q, f) : mode === "text" ? searchText(q, f) : searchLab(q, f);
-    if (res.error) { $("#status").textContent = res.error; $("#results").innerHTML = ""; $("#more").innerHTML = ""; return; }
-    res.mode = mode;
-    // จัดกลุ่มตามห้องปฏิบัติการ
-    if (mode !== "lab") {
-      const byLab = new Map();
-      for (const [bi, rows] of res.hits) {
-        const li = D.blocks[bi][0];
-        if (!byLab.has(li)) byLab.set(li, []);
-        byLab.get(li).push([bi, rows]);
-      }
-      res.labs = [...byLab.keys()];
-      res.byLab = byLab;
-      // ห้องที่อ่านขอบข่ายอัตโนมัติไม่ได้ อาจมีรายการที่ค้นหาอยู่ แต่ระบบไม่รู้
-      res.unread = D.labs.map((l, i) => i).filter((i) => !hasRows(D.labs[i]) && labPass(D.labs[i], f));
+    const qs = $("#qs").value.trim(), qt = $("#qt").value.trim();
+    const f = { type: $("#type").value, field: $("#field").value, province: $("#province").value,
+                role: $("#role").value, mand: $("#mand").checked && !$("#mand").disabled, mandref: $("#mandref").checked };
+    writeHash(qs, qt, f);
+    $("#export").hidden = true;
+    const empty = (msg) => { $("#results").innerHTML = ""; $("#more").innerHTML = ""; $("#status").textContent = msg; };
+    if (!qs && !qt && !f.mand) return empty("พิมพ์มาตรฐาน หรือข้อความ หรือเลือก \"เฉพาะ มอก.บังคับ\"");
+    // มาตรฐานที่ตรง
+    let keys = null;
+    if (qs) {
+      const qtok = stdTokens(qs, true);
+      if (!qtok.some((t) => /\d/.test(t))) return empty("โปรดใส่รหัสมาตรฐานที่มีตัวเลข เช่น ISO 6892-1");
+      keys = new Set();
+      keyTok.forEach((toks, i) => { if (toks.some((t) => startsWith(t, qtok))) keys.add(i); });
     }
-    current = res;
+    const T = qt ? parseText(qt) : null;
+    const roleOk = (x) => f.role === "all" || (f.role === "main" ? x >= 0 : x < 0);
+    const rowStd = (refs) => refs.some((x) => roleOk(x) && keys.has(x >= 0 ? x : ~x));
+    const rowMand = (refs) => refs.some((x) => (x >= 0 || f.mandref) && keyMand[x >= 0 ? x : ~x]);
+    const rowFilter = !!(keys || f.mand);
+
+    const labOk = D.labs.map((lab) => {
+      if (f.type && lab.type !== f.type) return false;
+      if (f.province && lab.province !== f.province) return false;
+      if (T) {
+        if (T.acc && (lab.accreditation_no !== T.acc || (T.accType && lab.type !== T.accType))) return false;
+        if (T.cert && (lab.certificate_no || "").toUpperCase() !== T.cert) return false;
+      }
+      return true;
+    });
+
+    const hits = new Map();   // block -> Set(row) ที่ตรง
+    D.blocks.forEach(([li, , , rows, fg], bi) => {
+      if (!labOk[li] || (f.field && fg !== f.field)) return;
+      if (T && T.words.length && !T.words.every((w) => blockText[bi].includes(w) || labText[li].includes(w))) return;
+      const set = new Set();
+      rows.forEach((r, ri) => {
+        if (rowFilter) { if ((!keys || rowStd(r[3])) && (!f.mand || rowMand(r[3]))) set.add(ri); }
+        else if (T && T.words.length) { const t = lower(r[0] + "\n" + r[1] + "\n" + r[2]); if (T.words.some((w) => t.includes(w))) set.add(ri); }
+      });
+      if (rowFilter && !set.size) return;
+      hits.set(bi, set);
+    });
+
+    const byLab = new Map();
+    for (const [bi, rows] of hits) {
+      const li = D.blocks[bi][0];
+      if (!byLab.has(li)) byLab.set(li, []);
+      byLab.get(li).push([bi, rows]);
+    }
+    // ห้องที่ไม่มีข้อมูลขอบข่าย (อ่านไม่ได้) แต่ตรงด้วยชื่อ/หมายเลข -> ยังต้องแสดง
+    if (T && !rowFilter && !f.field) {
+      D.labs.forEach((lab, li) => {
+        if (!labOk[li] || hasRows(lab) || byLab.has(li)) return;
+        if (T.words.every((w) => labText[li].includes(w))) byLab.set(li, []);
+      });
+    }
+    const labs = [...byLab.keys()].sort((a, b) => {
+      const A = D.labs[a], B = D.labs[b];
+      return (A.type + (A.accreditation_no || "")).localeCompare(B.type + (B.accreditation_no || ""));
+    });
+    let nrows = 0;
+    for (const [bi, rows] of hits) nrows += rows.size || D.blocks[bi][3].length;
+    const unread = (keys || f.mand || (T && T.words.length))
+      ? D.labs.map((l, i) => i).filter((i) => !hasRows(D.labs[i]) && labOk[i] && !byLab.has(i)) : [];
+
+    current = { labs, byLab, keys: keys || new Set(), words: T ? T.words : [], f, qs, qt, nrows, unread };
     shown = 0;
     $("#results").innerHTML = "";
-    const nb = mode === "lab" ? 0 : res.hits.size;
-    $("#status").textContent = res.labs.length
-      ? `พบ ${res.labs.length.toLocaleString("th")} ห้องปฏิบัติการ` + (nb ? ` (${nb.toLocaleString("th")} กลุ่มรายการ)` : "")
-      : "ไม่พบรายการที่ตรงกับคำค้น";
-    if (mode !== "lab" && res.unread.length) $("#results").insertAdjacentHTML("beforeend", unreadNote(res.unread));
+    $("#status").textContent = labs.length
+      ? `พบ ${labs.length.toLocaleString("th")} ห้องปฏิบัติการ · ${nrows.toLocaleString("th")} แถว`
+      : "ไม่พบรายการที่ตรงกับเงื่อนไข";
+    $("#export").hidden = !labs.length;
+    if (unread.length) $("#results").insertAdjacentHTML("beforeend", unreadNote(unread));
     more();
   }
 
@@ -163,7 +174,7 @@
     $("#results").insertAdjacentHTML("beforeend", html.join(""));
     shown = end;
     $("#more").innerHTML = shown < res.labs.length
-      ? `<button type="button" id="morebtn">แสดงเพิ่ม (เหลือ ${res.labs.length - shown} ห้อง)</button>` : "";
+      ? `<button type="button" id="morebtn" class="ghost">แสดงเพิ่ม (เหลือ ${res.labs.length - shown} ห้อง)</button>` : "";
     const b = $("#morebtn"); if (b) b.onclick = more;
   }
 
@@ -171,7 +182,6 @@
   function hl(text, words) {
     let s = esc(text);
     for (const w of words) {
-      if (!w) continue;
       const re = new RegExp(esc(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
       s = s.replace(re, (m) => `<mark>${m}</mark>`);
     }
@@ -181,21 +191,17 @@
   function labHead(lab) {
     const acc = lab.accreditation_no ? `${TYPE_TH[lab.type] || lab.type} ${esc(lab.accreditation_no)}` : "ไม่พบหมายเลขการรับรอง";
     const badges = [];
-    if (lab.read_status && lab.read_status !== OK) badges.push(`<span class="badge ${hasRows(lab) ? "warn" : "bad"}">${esc(lab.read_status)}</span>`);
+    if (lab.read_status && lab.read_status !== "อ่านสำเร็จ") badges.push(`<span class="badge ${hasRows(lab) ? "warn" : "bad"}">${esc(lab.read_status)}</span>`);
     for (const fl of lab.flags || []) {
-      if (!hasRows(lab) && fl.startsWith("ไฟล์ภาพ")) continue;   // ซ้ำกับสถานะการอ่าน
+      if (!hasRows(lab) && fl.startsWith("ไฟล์ภาพ")) continue; // ซ้ำกับสถานะการอ่าน
       badges.push(`<span class="badge warn">⚠ ${esc(fl)}</span>`);
     }
     if (lab.stale) badges.push(`<span class="badge warn">ใช้ข้อมูลครั้งก่อน: ${esc(lab.stale_reason || "")}</span>`);
-    if (lab.same_accreditation_no) {
-      const others = lab.same_accreditation_no.map((id) => D.labs.find((l) => l.id === id)).filter(Boolean);
-      badges.push(`<span class="badge note">หมายเลขการรับรองนี้มีบนเว็บ สมอ. ${others.length + 1} รายการ (แสดงทุกรายการ ไม่รวมกัน)</span>`);
-    }
-    const links = [];
-    const su = safeUrl(lab.scope_url); if (su) links.push(`<a href="${esc(su)}" target="_blank" rel="noopener">ไฟล์ขอบข่ายต้นฉบับ (PDF)</a>`);
-    (lab.extra_scope_urls || []).forEach((u, i) => { const x = safeUrl(u); if (x) links.push(`<a href="${esc(x)}" target="_blank" rel="noopener">ไฟล์ขอบข่ายเพิ่มเติม ${i + 1}</a>`); });
-    const du = safeUrl(lab.detail_url); if (du) links.push(`<a href="${esc(du)}" target="_blank" rel="noopener">หน้ารายละเอียดบนเว็บ สมอ.</a>`);
-    const period = lab.scope_from || lab.scope_to ? ` · ขอบข่ายมีผล ${esc(lab.scope_from || "-")} ถึง ${esc(lab.scope_to || "-")}` : "";
+    if (lab.same_accreditation_no) badges.push(`<span class="badge note">หมายเลขการรับรองนี้มีบนเว็บ สมอ. ${lab.same_accreditation_no.length + 1} รายการ (แสดงทุกรายการ ไม่รวมกัน)</span>`);
+    const links = [link(lab.scope_url, "ไฟล์ขอบข่ายต้นฉบับ (PDF)"),
+      ...(lab.extra_scope_urls || []).map((u, i) => link(u, `ไฟล์ขอบข่ายเพิ่มเติม ${i + 1}`)),
+      link(lab.detail_url, "หน้ารายละเอียดบนเว็บ สมอ.")].filter(Boolean);
+    const period = lab.scope_from || lab.scope_to ? ` · ขอบข่ายใช้งาน ${esc(lab.scope_from || "-")} ถึง ${esc(lab.scope_to || "-")}` : "";
     return `<div class="head">
       <div class="name">${esc(lab.name)}</div>
       <div class="ids">หมายเลขการรับรอง ${acc} · ใบรับรองเลขที่ ${esc(lab.certificate_no || "-")} · ${esc(lab.province || "-")}${period}</div>
@@ -204,102 +210,133 @@
     </div>`;
   }
 
+  function chip(x, res) {
+    const i = x >= 0 ? x : ~x;
+    const on = res.keys.has(i) ? " on" : "";
+    const k = esc(D.keys[i][0]);
+    const mand = keyMand[i] ? `<span class="chip mand" title="อยู่ในรายการ มอก.บังคับ">มอก.บังคับ</span>` : "";
+    return (x >= 0 ? `<span class="chip main${on}" title="มาตรฐานหลัก">${k}</span>`
+                   : `<span class="chip ref${on}" title="ถูกอ้างถึง (ในวิธีภายในหรือเป็นเอกสารอ้างอิง)">${k} · อ้างถึง</span>`) + mand;
+  }
+
   function blockHtml(bi, rowsHit, res) {
     const [li, field, product, rows] = D.blocks[bi];
     const cal = D.labs[li].type === "calibration";
-    const words = res.words;
-    const head = `<div class="bh">${hl(field, words)}</div>` + (product ? `<div class="prod">${hl(product, words)}</div>` : "");
+    const w = res.words;
+    const head = `<div class="bh">${hl(field || "(ไม่ระบุสาขา)", w)}</div>` + (product ? `<div class="prod">${hl(product, w)}</div>` : "");
     const th = cal ? "<tr><th>รายการสอบเทียบ / ช่วงการวัด</th><th>ขีดความสามารถ (CMC)</th><th>วิธีสอบเทียบ</th></tr>"
                    : "<tr><th>รายการทดสอบ</th><th>วิธีทดสอบ</th></tr>";
     const trs = rows.map((r, ri) => {
       const [param, cmc, method, refs, flags] = r;
-      const chips = refs.map((x) => {
-        const i = x >= 0 ? x : ~x;
-        const on = res.keys.has(i) ? " on" : "";
-        return x >= 0 ? `<span class="chip${on}">${esc(D.keys[i][0])}</span>`
-                      : `<span class="chip ref${on}" title="อ้างถึงในวิธีภายในของห้องปฏิบัติการ">${esc(D.keys[i][0])} (อ้างถึง)</span>`;
-      }).join("");
+      const chips = refs.map((x) => chip(x, res)).join("");
       const fl = (flags || []).map((x) => `<span class="badge warn">${esc(x)}</span>`).join("");
-      const mcell = `${hl(method, words)}${chips || fl ? `<div class="chips">${chips}${fl}</div>` : ""}`;
+      const mcell = `${hl(method, w)}${chips || fl ? `<div class="chips">${chips}${fl}</div>` : ""}`;
       const cls = rowsHit && rowsHit.has(ri) ? ' class="hit"' : "";
-      return cal ? `<tr${cls}><td>${hl(param, words)}</td><td>${hl(cmc, words)}</td><td>${mcell}</td></tr>`
-                 : `<tr${cls}><td>${hl(param, words)}</td><td>${mcell}</td></tr>`;
+      return cal ? `<tr${cls}><td>${hl(param, w)}</td><td>${hl(cmc, w)}</td><td>${mcell}</td></tr>`
+                 : `<tr${cls}><td>${hl(param, w)}</td><td>${mcell}</td></tr>`;
     }).join("");
     return `<div class="block">${head}<table>${th}${trs}</table></div>`;
   }
 
   function labCard(li, res) {
-    const lab = D.labs[li];
-    let body = "";
-    let list;
-    if (res.mode === "lab") {
-      list = D.blocks.map((b, bi) => [bi, null]).filter(([bi]) => D.blocks[bi][0] === li);
-    } else {
-      list = res.byLab.get(li);
-    }
+    const list = res.byLab.get(li);
     const first = list.slice(0, BLOCKS_SHOWN).map(([bi, rows]) => blockHtml(bi, rows, res)).join("");
     const rest = list.length - BLOCKS_SHOWN;
-    const id = "lab" + li;
-    if (res.mode === "lab") {
-      body = list.length
-        ? `<div class="toggle"><button type="button" data-open="${id}">แสดงขอบข่าย (${list.length} กลุ่ม)</button></div><div id="${id}" hidden>${first}${rest > 0 ? moreBtn(id, li, rest) : ""}</div>`
-        : "";
-    } else {
-      body = first + (rest > 0 ? moreBtn(id, li, rest) : "");
-    }
-    return `<section class="lab" data-li="${li}">${labHead(lab)}${body}</section>`;
+    const body = list.length ? first + (rest > 0 ? `<div class="toggle"><button type="button" class="ghost" data-rest="${li}">แสดงอีก ${rest} กลุ่ม</button></div>` : "")
+      : `<div class="block muted">ไม่มีข้อมูลขอบข่ายที่อ่านได้ โปรดดูไฟล์ต้นฉบับ</div>`;
+    return `<section class="lab">${labHead(D.labs[li])}${body}</section>`;
   }
-  const moreBtn = (id, li, rest) => `<div class="toggle"><button type="button" data-rest="${li}">แสดงอีก ${rest} กลุ่ม</button></div>`;
 
   function unreadNote(list) {
     const items = list.map((li) => {
       const l = D.labs[li];
-      const u = safeUrl(l.scope_url);
-      return `<li>${esc(l.name)} (${esc(TYPE_TH[l.type] || l.type)} ${esc(l.accreditation_no || "-")}) — ${esc(l.read_status || "")}` +
-        (u ? ` <a href="${esc(u)}" target="_blank" rel="noopener">ไฟล์ขอบข่าย</a>` : "") + "</li>";
+      return `<li>${esc(l.name)} (${esc(TYPE_TH[l.type] || l.type)} ${esc(l.accreditation_no || "-")}) — ${esc(l.read_status || "")} ${link(l.scope_url, "ไฟล์ขอบข่าย")}</li>`;
     }).join("");
-    return `<details class="unread"><summary>มีห้องปฏิบัติการ ${list.length} รายการที่ระบบอ่านขอบข่ายอัตโนมัติไม่ได้ จึงค้นไม่ได้ — อาจมีรายการที่ต้องการ โปรดตรวจจากไฟล์ต้นฉบับ</summary><ul>${items}</ul></details>`;
+    return `<details class="unread"><summary>ห้องปฏิบัติการ ${list.length} รายการที่ระบบอ่านขอบข่ายอัตโนมัติไม่ได้ จึงค้นไม่ได้ — อาจมีรายการที่ต้องการ โปรดตรวจจากไฟล์ต้นฉบับ</summary><ul>${items}</ul></details>`;
   }
 
   document.addEventListener("click", (e) => {
     const t = e.target;
-    if (t.dataset.open) { const el = document.getElementById(t.dataset.open); el.hidden = !el.hidden; t.textContent = el.hidden ? t.textContent.replace("ซ่อน", "แสดง") : t.textContent.replace("แสดง", "ซ่อน"); }
-    if (t.dataset.rest !== undefined) {
-      const li = +t.dataset.rest;
-      const res = current;
-      const list = res.mode === "lab" ? D.blocks.map((b, bi) => [bi, null]).filter(([bi]) => D.blocks[bi][0] === li) : res.byLab.get(li);
-      t.parentElement.outerHTML = list.slice(BLOCKS_SHOWN).map(([bi, rows]) => blockHtml(bi, rows, res)).join("");
+    if (t.dataset && t.dataset.rest !== undefined) {
+      const list = current.byLab.get(+t.dataset.rest);
+      t.parentElement.outerHTML = list.slice(BLOCKS_SHOWN).map(([bi, rows]) => blockHtml(bi, rows, current)).join("");
     }
   });
 
+  // ---------------------------------------------------------------- ส่งออก Excel
+  function exportXlsx() {
+    const res = current;
+    const head = ["ห้องปฏิบัติการ", "ประเภท", "หมายเลขการรับรอง", "เลขที่ใบรับรอง", "จังหวัด", "ขอบข่ายใช้งานตั้งแต่", "ถึง",
+      "สาขา", "ผลิตภัณฑ์", "รายการทดสอบ/สอบเทียบ", "CMC", "วิธี", "มาตรฐานหลัก", "มาตรฐานที่ถูกอ้างถึง", "มอก.บังคับ",
+      "ข้อสังเกต", "ไฟล์ขอบข่าย (PDF)", "หน้ารายละเอียด สมอ."];
+    const rows = [head];
+    for (const li of res.labs) {
+      const lab = D.labs[li];
+      const base = [lab.name, TYPE_TH[lab.type] || lab.type, lab.accreditation_no || "", lab.certificate_no || "", lab.province || "",
+        lab.scope_from || "", lab.scope_to || ""];
+      const labNotes = [lab.read_status !== "อ่านสำเร็จ" ? lab.read_status : "", ...(lab.flags || []),
+        lab.stale ? "ใช้ข้อมูลครั้งก่อน: " + (lab.stale_reason || "") : "",
+        lab.same_accreditation_no ? "หมายเลขการรับรองซ้ำบนเว็บ สมอ." : ""].filter(Boolean);
+      const list = res.byLab.get(li);
+      if (!list.length) rows.push([...base, "", "", "", "", "", "", "", "", labNotes.join("\n"), lab.scope_url || "", lab.detail_url || ""]);
+      for (const [bi, hit] of list) {
+        const [, field, product, brows] = D.blocks[bi];
+        brows.forEach((r, ri) => {
+          if (hit.size && !hit.has(ri)) return;
+          const [param, cmc, method, refs, flags] = r;
+          const main = refs.filter((x) => x >= 0).map((x) => D.keys[x][0]);
+          const ref = refs.filter((x) => x < 0).map((x) => D.keys[~x][0]);
+          const mand = refs.filter((x) => keyMand[x >= 0 ? x : ~x]).map((x) => D.keys[x >= 0 ? x : ~x][0]);
+          rows.push([...base, field, product, param, cmc, method, main.join("\n"), ref.join("\n"), [...new Set(mand)].join("\n"),
+            [...labNotes, ...(flags || [])].join("\n"), lab.scope_url || "", lab.detail_url || ""]);
+        });
+      }
+    }
+    const f = res.f;
+    const about = [["รายการ", "ค่า"],
+      ["มาตรฐานที่ค้น", res.qs || "-"], ["ข้อความที่ค้น", res.qt || "-"],
+      ["ประเภท", f.type ? TYPE_TH[f.type] : "ทั้งหมด"], ["สาขา", f.field || "ทุกสาขา"], ["จังหวัด", f.province || "ทุกจังหวัด"],
+      ["บทบาทมาตรฐาน", { all: "ทั้งหมด", main: "หลัก", ref: "ถูกอ้างถึง" }[f.role]],
+      ["เฉพาะ มอก.บังคับ", f.mand ? (f.mandref ? "ใช่ (รวมที่ถูกอ้างถึง)" : "ใช่ (เฉพาะมาตรฐานหลัก)") : "ไม่"],
+      ["ผลค้น", `${res.labs.length} ห้องปฏิบัติการ, ${res.nrows} แถว`],
+      ["ข้อมูลขอบข่าย ณ", fmtDate(D.checked_at)],
+      ["รายการ มอก.บังคับ", M.source === "live" ? "ดึงสดจาก Google Sheet" : M.source === "snapshot" ? "สำเนา ณ " + fmtDate(M.fetched_at) : "ไม่มี"],
+      ["ส่งออกเมื่อ", fmtDate(new Date().toISOString())],
+      ["ข้อควรทราบ", "ข้อมูลอ่านอัตโนมัติจากไฟล์ขอบข่าย (PDF) บนเว็บไซต์ สมอ. อาจคลาดเคลื่อน ควรตรวจกับไฟล์ต้นฉบับก่อนใช้อ้างอิงทางราชการ"]];
+    if (res.unread.length) about.push(["ห้องที่อ่านขอบข่ายไม่ได้ (ค้นไม่ได้)", res.unread.map((li) => `${D.labs[li].name} (${D.labs[li].accreditation_no || "-"})`).join("\n")]);
+    const d = new Date(), pad = (n) => String(n).padStart(2, "0");
+    XLSX.download([
+      { name: "ผลค้นหา", rows, widths: [36, 9, 10, 12, 14, 16, 16, 24, 30, 36, 20, 40, 24, 24, 14, 30, 40, 40] },
+      { name: "เกี่ยวกับข้อมูล", rows: about, widths: [30, 90] },
+    ], `scope-search-${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}.xlsx`);
+  }
+
   // ---------------------------------------------------------------- สถานะใน URL (แชร์ลิงก์ผลค้นได้)
-  function writeHash(mode, q, f) {
-    const p = new URLSearchParams({ m: mode, q });
-    if (f.type) p.set("t", f.type);
-    if (f.province) p.set("p", f.province);
-    if (!f.withref) p.set("r", "0");
-    history.replaceState(null, "", "#" + p.toString());
+  function writeHash(qs, qt, f) {
+    const p = new URLSearchParams();
+    if (qs) p.set("s", qs);
+    if (qt) p.set("q", qt);
+    for (const [k, v] of [["t", f.type], ["f", f.field], ["p", f.province]]) if (v) p.set(k, v);
+    if (f.role !== "all") p.set("r", f.role);
+    if (f.mand) p.set("m", f.mandref ? "2" : "1");
+    history.replaceState(null, "", p.toString() ? "#" + p.toString() : location.pathname);
   }
   function readHash() {
     const p = new URLSearchParams(location.hash.slice(1));
-    const m = p.get("m");
-    if (m && HINTS[m]) document.querySelector(`input[name=mode][value=${m}]`).checked = true;
-    if (p.get("t")) $("#type").value = p.get("t");
+    if (p.get("t")) { $("#type").value = p.get("t"); fillFields(); }
+    if (p.get("f")) $("#field").value = p.get("f");
     if (p.get("p")) $("#province").value = p.get("p");
-    if (p.get("r") === "0") $("#withref").checked = false;
-    modeChanged();
-    if (p.get("q")) { $("#q").value = p.get("q"); run(); }
-  }
-  function modeChanged() {
-    const m = document.querySelector("input[name=mode]:checked").value;
-    $("#hint").textContent = HINTS[m];
-    $("#refwrap").hidden = m !== "std";
-    $("#q").placeholder = { std: "เช่น ISO 6892-1, มอก. 11, ASTM D638", text: "เช่น หมวกนิรภัย, แรงดึง", lab: "เช่น 0063 หรือชื่อห้องปฏิบัติการ" }[m];
+    if (p.get("r")) $("#role").value = p.get("r");
+    if (p.get("m") && !$("#mand").disabled) { $("#mand").checked = true; $("#mandref").checked = p.get("m") === "2"; }
+    $("#qs").value = p.get("s") || "";
+    $("#qt").value = p.get("q") || "";
+    if ([...p.keys()].length) run();
   }
 
   $("#search").addEventListener("submit", run);
-  document.querySelectorAll("input[name=mode]").forEach((r) => r.addEventListener("change", () => { modeChanged(); run(); }));
-  ["#type", "#province", "#withref"].forEach((s) => $(s).addEventListener("change", () => run()));
-  modeChanged();
+  $("#clear").addEventListener("click", () => { $("#search").reset(); fillFields(); run(); });
+  $("#type").addEventListener("change", () => { fillFields(); run(); });
+  ["#field", "#province", "#role", "#mand", "#mandref"].forEach((s) => $(s).addEventListener("change", () => run()));
+  $("#export").addEventListener("click", exportXlsx);
   load();
 })();
