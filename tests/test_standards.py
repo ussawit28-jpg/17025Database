@@ -49,3 +49,8 @@ def test_thai_clean(raw, fixed):
 
 def test_search_form():
     assert search_form("IEC 60076-1") == search_form("iec60076 1") == "iec600761"
+
+
+def test_lab_code_before_reference_is_inhouse():
+    t = "- WI-EIE-WW-03 based on\nStandard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 5220B"
+    assert keys(t) == [("IN-HOUSE WI-EIE-WW-03", "หลัก"), ("APHA 5220B", "ถูกอ้างถึง")]

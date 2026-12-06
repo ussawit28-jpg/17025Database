@@ -27,6 +27,9 @@ STATUS_FLAG = "อ่านได้แต่มีข้อสังเกต"
 STATUS_IMAGE = "ไฟล์ภาพ อ่านอัตโนมัติไม่ได้"
 STATUS_FAIL = "อ่านไม่ได้"
 
+FLAG_UNKNOWN_CODE = "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"   # ควรตรวจ/เพิ่มรูปแบบ
+FLAG_DESCRIPTION = "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"              # ข้อมูลปกติ ค้นแบบข้อความได้
+
 # คำในหัวตาราง (ใช้ระบุคอลัมน์)
 HEAD_FIELD = re.compile(r"สาขาการ(?:ทดสอบ|สอบเทียบ)|Field\s+of\s+(?:Testing|Calibration)", re.I)
 HEAD_PARAM = re.compile(r"รายการ(?:ทดสอบ|สอบเทียบ)|^\(?Parameter", re.I)
@@ -53,6 +56,7 @@ class Row:
     top: float
     bottom: float
     cells: list  # list[str] ตามจำนวนคอลัมน์
+    merged: bool = False  # แถวที่ผสานเต็มความกว้าง
 
 
 @dataclass
@@ -74,6 +78,7 @@ class ScopeResult:
     flags: list = field(default_factory=list)
     pages: int = 0
     page_info: list = field(default_factory=list)
+    notes: list = field(default_factory=list)
 
 
 # ---------------------------------------------------------------- ประกอบข้อความ
@@ -82,7 +87,13 @@ def _line_text(chars: list[dict]) -> str:
     """ประกอบตัวอักษรในบรรทัดเดียว: ใช้ลำดับในไฟล์ถ้าเรียงซ้ายไปขวา มิฉะนั้นเรียงตาม x"""
     if not chars:
         return ""
-    base = [c for c in chars if c["text"] not in MARKS]
+    # ตัดอักขระเว้นวรรคที่ซ้อนทับตัวอักษรจริง (เว้นวรรคค้างจากการจัดหน้า/แท็บ)
+    glyphs = [c for c in chars if c["text"] != " " and c["text"] not in MARKS]
+    def _overlaps(sp):
+        w = max(sp["x1"] - sp["x0"], 0.1)
+        return any(min(sp["x1"], g["x1"]) - max(sp["x0"], g["x0"]) > 0.3 * w for g in glyphs)
+    chars = [c for c in chars if c["text"] != " " or not _overlaps(c)]
+    base = [c for c in chars if c["text"] not in MARKS and c["text"] != " "]
     xs = [c["x0"] for c in base]
     monotonic = all(b >= a - 1.0 for a, b in zip(xs, xs[1:]))
     if not monotonic:
@@ -97,12 +108,14 @@ def _line_text(chars: list[dict]) -> str:
         chars = [c for g in groups for c in g]
     out = []
     prev = None
+    # ถ้าไฟล์มีอักขระเว้นวรรคจริง ให้เชื่ออักขระนั้น และเติมเว้นวรรคเองเฉพาะช่องว่างกว้างมาก
+    factor = 0.5 if any(c["text"] == " " for c in chars) else 0.22
     for c in chars:
         t = c["text"]
         if prev is not None and t not in MARKS and t != " " and not out[-1].endswith(" "):
             gap = c["x0"] - prev["x1"]
             size = max(c.get("size", 10), 1)
-            if gap > 0.22 * size:
+            if gap > factor * size:
                 out.append(" ")
         out.append(t)
         if t not in MARKS:
@@ -111,16 +124,37 @@ def _line_text(chars: list[dict]) -> str:
 
 
 def _group_lines(chars: list[dict], tol: float = 2.5) -> list[list[dict]]:
-    """จัดกลุ่มตัวอักษรเป็นบรรทัดตามแนวตั้ง (ใช้ bottom ของตัวฐาน) คงลำดับในไฟล์"""
+    """จัดกลุ่มตัวอักษรเป็นบรรทัดตามแนวตั้ง คงลำดับในไฟล์
+    ตัวอักษรขนาดเล็ก (ตัวยก/ตัวห้อย เช่น 'th', '2') ผนวกเข้ากับบรรทัดที่ซ้อนทับ"""
+    if not chars:
+        return []
+    sizes = sorted(c.get("size", 10) for c in chars)
+    med = sizes[len(sizes) // 2]
+    normal = [c for c in chars if c.get("size", med) >= 0.75 * med]
+    small = [c for c in chars if c.get("size", med) < 0.75 * med]
     rows: list[dict] = []
-    for c in chars:
+    for c in normal:
         y = c["bottom"]
         for r in rows:
             if abs(r["y"] - y) <= tol:
                 r["chars"].append(c)
                 break
         else:
-            rows.append({"y": y, "chars": [c]})
+            rows.append({"y": y, "chars": [c], "top": c["top"]})
+    for c in small:
+        best = None
+        for r in rows:
+            top = min(x["top"] for x in r["chars"])
+            if top - 2 <= (c["top"] + c["bottom"]) / 2 <= r["y"] + 2:
+                best = r
+                break
+        if best is None:
+            rows.append({"y": c["bottom"], "chars": [c]})
+        else:
+            best["chars"].append(c)
+    order = {id(c): i for i, c in enumerate(chars)}
+    for r in rows:
+        r["chars"].sort(key=lambda c: order[id(c)])
     rows.sort(key=lambda r: r["y"])
     return [r["chars"] for r in rows]
 
@@ -171,20 +205,33 @@ def _cluster(values: list[float], tol: float) -> list[float]:
     return [sum(g) / len(g) for g in groups]
 
 
+HEAD_ANY = re.compile(
+    r"สาขาการ|^(?:ทดสอบ|สอบเทียบ)$|รายการ(?:ทดสอบ|สอบเทียบ)|วิธี(?:การ)?(?:ทดสอบ|สอบเทียบ)|ขีดความสามารถ"
+    r"|การสอบเทียบและการวัด|\(Field\s+of|\(?Parameter\)|Method\)|Measurement\s+Capability|^\(?(?:Testing|Calibration)\)?$"
+    r"|ช่วงการวัด|\(?Range\)?|ผลิตภัณฑ์\s*$|\(Product",
+    re.I,
+)
+
+
 def _find_header(lines: list[Line], kind_hint: str | None):
-    """หาบรรทัดหัวตาราง คืน (top, bottom, {ชื่อคอลัมน์: x กลาง}) หรือ None"""
+    """หาแถบหัวตาราง (ข้อความในหัวตารางอาจอยู่คนละระดับเพราะจัดกึ่งกลางแนวตั้ง)
+    คืน (top, bottom, ข้อความ) หรือ None"""
     for i, ln in enumerate(lines):
-        if HEAD_FIELD.search(ln.text) and (HEAD_METHOD.search(ln.text) or HEAD_PARAM.search(ln.text)):
-            # บรรทัดถัดไปมักเป็นภาษาอังกฤษ (Field of Testing) (Parameter) (Test Method)
-            bottom = ln.bottom
-            j = i + 1
-            while j < len(lines) and lines[j].top - bottom < 14 and (
-                re.search(r"\((?:Field|Parameter|Test|Calibration|CMC|Range)", lines[j].text, re.I)
-                or HEAD_CMC.search(lines[j].text) or re.search(r"Method\)|Capability", lines[j].text)
-            ):
-                bottom = lines[j].bottom
+        if not HEAD_ANY.search(ln.text) or "สถานภาพ" in ln.text:
+            continue
+        band = [ln]
+        j = i + 1
+        while j < len(lines) and lines[j].top - band[-1].bottom < 16:
+            if HEAD_ANY.search(lines[j].text) or (lines[j].bottom - band[0].top < 30):
+                band.append(lines[j])
                 j += 1
-            return ln.top, bottom, ln.text
+            else:
+                break
+        text = " ".join(b.text for b in band)
+        has_field = bool(HEAD_FIELD.search(text) or re.search(r"สาขาการ", text))
+        has_method = bool(HEAD_METHOD.search(text))
+        if has_field and has_method:
+            return band[0].top, max(b.bottom for b in band), text
     return None
 
 
@@ -230,6 +277,16 @@ def analyse_page(page, pno: int, kind_hint: str | None) -> tuple[PageInfo, list[
     info.body_bottom = min(foot) - 1 if foot else page.height - 30
 
     vrules = [v for v in _vertical_rules(page) if v["bottom"] > htop and v["top"] < info.body_bottom]
+    if vrules:
+        # ตารางจบที่ปลายเส้นตั้ง (ข้อความใต้ตาราง เช่น หมายเหตุ CMC ไม่ใช่ข้อมูลแถว)
+        rule_bottom = max(v["bottom"] for v in vrules)
+        if rule_bottom - info.body_top > 20:
+            info.body_bottom = min(info.body_bottom, rule_bottom)
+            info.below_table = [ln.text for ln in lines if rule_bottom < ln.top and not FOOTER_RE.search(ln.text)]  # type: ignore[attr-defined]
+        # หัวตารางจบที่จุดขาดแรกของเส้นตั้ง (ขอบล่างของแถวหัวตาราง)
+        cand = [y for v in vrules for y in (v["top"], v["bottom"]) if hbottom - 3 <= y <= hbottom + 25]
+        if cand:
+            info.body_top = max(info.body_top, min(cand) + 0.5)
     xs = _cluster([v["x"] for v in vrules], 3.0)
     # เก็บเฉพาะเส้นตั้งที่ยาวรวมกันพอสมควร (เส้นตาราง ไม่ใช่กล่องเครื่องหมาย)
     keep = []
@@ -296,6 +353,18 @@ def _col_of(x: float, columns: list[tuple[float, float]]) -> int:
     return len(columns) - 1
 
 
+def _align_grid(per_col: list[list[Line]], tol: float = 4.0) -> list[list[str]]:
+    """จัดบรรทัดของทุกคอลัมน์ในแถวให้ตรงกันตามตำแหน่งแนวตั้ง (เช่น ช่วงการวัด ↔ CMC)"""
+    ys = _cluster([(ln.top + ln.bottom) / 2 for col in per_col for ln in col], tol)
+    grid = [["" for _ in per_col] for _ in ys]
+    for k, col in enumerate(per_col):
+        for ln in col:
+            y = (ln.top + ln.bottom) / 2
+            i = min(range(len(ys)), key=lambda j: abs(ys[j] - y))
+            grid[i][k] = (grid[i][k] + " " + ln.text).strip()
+    return grid
+
+
 def page_rows(page, pno: int, kind_hint: str | None) -> tuple[PageInfo, list[Row], list[Line]]:
     info, lines, chars = analyse_page(page, pno, kind_hint)
     if not info.columns:
@@ -328,14 +397,30 @@ def page_rows(page, pno: int, kind_hint: str | None) -> tuple[PageInfo, list[Row
         bounds = sorted(set([info.body_top] + [s for s in starts if s > info.body_top + 2] + [info.body_bottom + 3]))
         if len(bounds) > 2:
             info.note = (info.note + "; " if info.note else "") + "แบ่งแถวด้วยลำดับข้อ"
+    interior = [b for _, b in info.columns[:-1]]
+    vr = getattr(info, "vrules", [])
     rows: list[Row] = []
     for top, bottom in zip(bounds[:-1], bounds[1:]):
+        mid = (top + bottom) / 2
+        if info.has_rules and interior and not any(
+            abs(v["x"] - xb) <= 3 and v["top"] <= mid <= v["bottom"] for v in vr for xb in interior
+        ):
+            # แถวที่ผสานเต็มความกว้าง (ไม่มีเส้นตั้งภายใน): แถวสาขา หรือ หมายเหตุใต้ตาราง
+            band = [c for c in body if top - 0.5 <= (c["top"] + c["bottom"]) / 2 < bottom]
+            txt = "\n".join(ln.text for ln in page_lines(band))
+            if txt.strip():
+                rows.append(Row(pno, top, bottom, [txt] + [""] * (ncol - 1), merged=True))
+            continue
         cells = []
+        per_col = []
         for k in range(ncol):
             lns = [ln for ln in col_lines[k] if top - 0.5 <= (ln.top + ln.bottom) / 2 < bottom]
+            per_col.append(lns)
             cells.append("\n".join(ln.text for ln in lns))
         if any(c.strip() for c in cells):
-            rows.append(Row(pno, top, bottom, cells))
+            row = Row(pno, top, bottom, cells)
+            row.grid = _align_grid(per_col)  # type: ignore[attr-defined]
+            rows.append(row)
     return info, rows, lines
 
 
@@ -378,6 +463,20 @@ def _is_field_row(cells: list[str]) -> bool:
     return bool(FIELD_ROW_RE.match(first)) and not others
 
 
+def _split_field_lines(text: str) -> tuple[str, str]:
+    """แยก 'สาขา… / (… field)' ที่อยู่ต้นเซลล์ออกจากข้อความที่เหลือ"""
+    lines = text.split("\n")
+    k = 0
+    if lines and FIELD_ROW_RE.match(lines[0]):
+        k = 1
+        while k < len(lines) and re.match(r"^\s*\(?[^()]*\bfield\)?\s*$", lines[k], re.I):
+            k += 1
+        # ชื่อสาขาภาษาไทยยาวจนขึ้นบรรทัดใหม่ เช่น "สาขาเกษตรและ / ผลิตภัณฑ์เกษตร / (agriculture field)"
+        if k == 1 and len(lines) > 2 and re.search(r"field\)?\s*$", lines[2], re.I):
+            k = 3
+    return " ".join(l.strip() for l in lines[:k]), "\n".join(lines[k:]).strip()
+
+
 def _strip_cont(s: str) -> str:
     return CONT_RE.sub(" ", s).strip()
 
@@ -415,7 +514,7 @@ def read_scope(path: str, kind_hint: str | None = None) -> ScopeResult:
     expected = 4 if kind == "calibration" else 3
     if ncols and ncols != {expected}:
         res.flags.append(f"จำนวนคอลัมน์ไม่ตรงที่คาด: พบ {sorted(ncols)} คาด {expected}")
-    res.rows = assemble(raw_rows, kind)
+    res.rows = assemble(raw_rows, kind, res.notes)
     if not res.rows:
         res.status = STATUS_FAIL
         res.flags.append("ไม่พบแถวข้อมูล")
@@ -424,8 +523,11 @@ def read_scope(path: str, kind_hint: str | None = None) -> ScopeResult:
     return res
 
 
-def assemble(raw_rows: list[Row], kind: str) -> list[dict]:
-    """แปลงแถวดิบเป็นรายการขอบข่าย: เก็บสาขาจากแถวสาขา, ผลิตภัณฑ์ว่างใช้ค่าก่อนหน้า"""
+def assemble(raw_rows: list[Row], kind: str, notes: list | None = None) -> list[dict]:
+    """แปลงแถวดิบเป็นรายการขอบข่าย: เก็บสาขาจากแถวสาขา, ผลิตภัณฑ์ว่างใช้ค่าก่อนหน้า
+    แถวผสานเต็มความกว้างที่ไม่ใช่สาขา เก็บเป็นหมายเหตุใน notes"""
+    if notes is None:
+        notes = []
     out = []
     field_name = ""
     product = ""
@@ -435,25 +537,33 @@ def assemble(raw_rows: list[Row], kind: str) -> list[dict]:
             field_name = clean(cells[0]).replace("\n", " ")
             product = ""
             continue
+        if r.merged:
+            notes.append({"page": r.page, "text": cells[0]})
+            continue
+        # แถวที่ขึ้นต้นคอลัมน์แรกด้วยชื่อสาขา ตามด้วยผลิตภัณฑ์ในแถวเดียวกัน
+        if kind != "calibration" and FIELD_ROW_RE.match(cells[0]):
+            fl, rest = _split_field_lines(cells[0])
+            if fl:
+                field_name = fl
+                product = ""
+                cells[0] = rest
+                if not "".join(cells).strip():
+                    continue
         if kind == "calibration":
             ncol = len(cells)
-            # สาขา | รายการ(ช่วง) | CMC | วิธี
-            first = cells[0]
-            if FIELD_ROW_RE.match(first) and ncol >= 4:
-                field_name = first.replace("\n", " ")
-                first = ""
+            # สาขาการสอบเทียบ | รายการสอบเทียบ (ช่วงการวัด) | CMC | วิธีการสอบเทียบ
+            first = _strip_cont(cells[0]).replace("\n", " ")
+            if first:
+                field_name = first
             item = {
                 "page": r.page,
                 "field": field_name,
-                "field_cell": _strip_cont(first),
                 "parameter": cells[1] if ncol > 1 else "",
                 "cmc": cells[2] if ncol > 3 else "",
                 "method": cells[-1] if ncol > 2 else "",
+                # บรรทัดที่จัดตรงกัน [รายการ/ช่วงการวัด, CMC, วิธี] สำหรับแสดงผล
+                "lines": [g[1:] for g in getattr(r, "grid", []) if any(x for x in g[1:])],
             }
-            if not item["field_cell"]:
-                item["field_cell"] = product
-            else:
-                product = item["field_cell"]
         else:
             first = _strip_cont(cells[0])
             if first:
@@ -470,10 +580,10 @@ def assemble(raw_rows: list[Row], kind: str) -> list[dict]:
         un = standards.unparsed_segments(item["method"]) if item["method"] else []
         if un:
             item["unparsed"] = un
-        if item["method"] and not item["standards"]:
-            flags.append("แยกมาตรฐานไม่ได้")
-        elif any(u["kind"] == "unknown_code" for u in un):
-            flags.append("มีข้อความวิธีที่อาจเป็นมาตรฐานแต่แยกไม่ได้")
+        if any(u["kind"] == "unknown_code" for u in un):
+            flags.append(FLAG_UNKNOWN_CODE)
+        elif item["method"] and not item["standards"]:
+            flags.append(FLAG_DESCRIPTION)
         if not item["method"].strip():
             flags.append("ไม่มีข้อความวิธี")
         item["flags"] = flags

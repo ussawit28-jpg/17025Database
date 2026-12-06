@@ -78,20 +78,49 @@ ORGS: list[Org] = [
     Org("NIST", r"NIST\s*(?:SP|Special\s+Publication|Technical\s+Note|TN|Handbook|HB|IR)", "simple",
         number=r"\d+(?:-\d+)?"),
     Org("ILAC", r"ILAC\s*-?", "simple", number=r"[GP]\s?\d+"),
-    Org("AOAC", r"AOAC(?:\s+Official\s+Method(?:\s+of\s+Analysis)?)?(?:\s*\(\d{4}\))?(?:\s*,?\s*(?:\d+(?:st|nd|rd|th)\s+ed\.?(?:ition)?))?,?\s*(?:Method|Chapter|Ch\.)?",
-        "simple", number=r"\d{3,4}\.\d{2}"),
+    Org("AOAC", r"AOAC[\s\S]{0,80}?", "simple", number=r"\d{3,4}\.\d{2}(?![\d])"),
     Org("US EPA", r"(?:US\s*)?EPA\s*(?:Method)?", "simple", number=r"\d+(?:\.\d+)?[A-Z]?"),
-    Org("APHA", r"(?:(?:APHA|AWWA|Standard\s+Methods\s+for\s+the\s+Examination)[^\n]{0,160}?(?:Part|Section|Method)|SM)",
-        "simple", number=r"\d{4}(?:\s?-\s?[A-Z][A-Za-z0-9+]*)?(?:\s[A-H](?:\.\d+)?)?(?![\d])"),
+    Org("APHA", r"(?:(?:APHA|AWWA|Standard\s+Methods\s+for\s+the\s+Examination)[\s\S]{0,200}?(?:Part|Section|Method)|SM)",
+        "simple", number=r"\d{4}(?:\s?-?\s?[A-Z][A-Za-z0-9+\-]*)?(?:\s?[A-H](?:\.\d+)?)?(?![\d])"),
     Org("SASO", r"SASO", "dash_year", number=r"\d+"),
     Org("INMETRO", r"INMETRO(?:\s+REGULATION|\s+Portaria|\s+Ordinance)?\s*(?:No\.?)?\s*#?", "simple", number=r"\d+"),
     Org("CFR", r"(?:\d+\s*)?CFR\s*(?:Part)?", "simple", number=r"\d+(?:\.\d+)?"),
+    Org("GIT", r"(?:สวอ\.?|GIT)", "dash_year", number=r"\d+"),
+    Org("PEA", r"(?:PEA|Provincial\s+Electricity\s+Authority)\s*(?:Specification|Spec\.?)?\s*(?:No\.?\s*:?)?", "simple",
+        number=r"[A-Z]{2,6}\s?-\s?\d+"),
+    Org("MEA", r"(?:MEA|Metropolitan\s+Electricity\s+Authority)\s*(?:Specification|Spec\.?)?\s*(?:No\.?\s*:?)?", "simple",
+        number=r"(?:[A-Z]{1,6}\s?-\s?)?\d+(?:-\d+)?"),
+    Org("ANSI/NEMA", r"ANSI\s*/\s*NEMA", "dash_year", number=r"[A-Z]{0,2}\s?\d+(?:\.\d+)*[A-Z]?",
+        aliases_from=("NEMA",)),
+    Org("NEMA", r"NEMA", "dash_year", number=r"[A-Z]{0,2}\s?\d+(?:\.\d+)*[A-Z]?"),
+    Org("SANS", r"SANS", "colon"),
+    Org("SPAN TS", r"SPAN\s*TS", "colon", number=r"\d+"),
+    Org("SS", r"SS", "colon", number=r"\d+(?=\s*:\s*(?:19|20)\d{2})"),
+    Org("MIL-STD", r"MIL\s*-?\s*STD\s*-?", "simple", number=r"\d+[A-Z]?(?:-\d+)?"),
+    Org("Telcordia GR", r"(?:Telcordia\s*)?GR\s*-", "simple", number=r"\d+\s*-\s*CORE"),
+    Org("USP", r"(?:USP|United\s+States\s+Pharmacopeia)[^<(\n]{0,25}?", "simple", number=r"[<(]\s*\d+\s*[>)]"),
+    Org("ASME", r"ASME", "simple", number=r"(?:[A-Z]{1,2}\s?-?\s?)?\d+(?:\.\d+)*"),
+    Org("DNV", r"DNV\s*(?:GL)?\s*-?", "simple", number=r"(?:OS|ST|RP|CG|RU)\s?-\s?[A-Z]\d+"),
+    Org("API", r"API\s*(?:SPECIFICATION|SPEC\.?|STANDARD|STD\.?|RP|Recommended\s+Practice|MPMS)?", "simple",
+        number=r"\d+[A-Z]{0,2}(?:\.\d+)*"),
+    Org("AASHTO/AWS", r"AASHTO\s*/\s*AWS", "colon", number=r"[A-Z]\d+(?:\.\d+)*(?:/[A-Z]\d+(?:\.\d+)*M)?",
+        aliases_from=("AWS",)),
+    Org("AASHTO", r"AASHTO", "colon", number=r"[A-Z]\s?\d+(?:-\d+)?"),
+    Org("AWS", r"AWS", "colon", number=r"[A-Z]\d+(?:\.\d+)*(?:/[A-Z]\d+(?:\.\d+)*M)?"),
+    Org("CSA", r"(?:CAN\s*/\s*)?CSA\s*-?", "colon", number=r"[A-Z]\d+(?:\.\d+)*(?:\s*No\.?\s*\d+(?:[.\-]\d+)*)?"),
+    Org("AS", r"AS", "colon", number=r"\d+(?:\.\d+)*"),
+    Org("UKAS LAB", r"UKAS\s*LAB", "colon", number=r"\d+"),
+    Org("SMM", r"SMM\s*-?", "simple", number=r"\d{2}-\d+"),
+    Org("ICUMSA", r"ICUMSA\.?\s*(?:Method)?", "simple", number=r"(?:SPS|GS)\s?-?\s?\d+(?:/\d+)*(?:-\d+)?"),
+    Org("ASME BPVC", r"ASME\s*BPVC[^\n]{0,80}?Method", "simple", number=r"S[AE]-\d+"),
+    Org("EGAT", r"EGAT", "simple", number=r"[A-Z]{2,4}(?=\s*ed\.?\s*\d)"),
+    Org("CEC", r"CEC", "simple", number=r"[A-Z]-\d+(?=-\d{2}\b)"),
     Org("SAE", r"SAE", "simple", number=r"[JA]\s?\d+"),
     Org("AATCC", r"AATCC(?:\s*TM)?", "dash_year", number=r"\d+"),
     Org("IS", r"IS", "colon", number=r"\d+(?:\s*\(Part\s*\d+\))?"),
     Org("MS", r"MS", "colon", number=r"\d+(?:-\d+)*"),
     Org("SNI", r"SNI", "colon", number=r"\d+(?:-\d+)*"),
-    Org("KS", r"KS", "colon", number=r"[A-Z]\s?\d+"),
+    Org("KS", r"KS", "colon", number=r"(?:[A-Z]\s?)?\d+(?:-\d+)*"),
     Org("CNS", r"CNS", "colon", number=r"\d+"),
     Org("JASO", r"JASO", "colon", number=r"[A-Z]\s?\d+"),
     Org("FDA BAM", r"(?:US\s*)?FDA\s*(?:BAM|Bacteriological\s+Analytical\s+Manual)[^0-9]{0,40}?(?:Chapter|Ch\.)?", "simple", number=r"\d+"),
@@ -126,7 +155,7 @@ class Std:
 
 
 # องค์กรที่คำนำหน้าเป็นคำภาษาอังกฤษทั่วไป ให้จับแบบไม่สนตัวพิมพ์เล็ก/ใหญ่
-_CASE_INSENSITIVE = {"EURAMET cg-", "INMETRO", "NIST", "AOAC", "APHA", "FDA BAM", "US EPA", "UN R"}
+_CASE_INSENSITIVE = {"EURAMET cg-", "INMETRO", "USP", "Telcordia GR", "PEA", "MEA", "ICUMSA", "NIST", "AOAC", "APHA", "FDA BAM", "US EPA", "UN R"}
 
 
 def _compile():
@@ -185,6 +214,16 @@ def _family(org: Org, num: str) -> str:
     if org.canonical in ("ASTM", "FMVSS", "ILAC", "AOAC", "US EPA", "SAE", "KS", "JASO", "CNS",
                          "FDA BAM", "AATCC", "GSO", "GSO ECE", "SASO", "INMETRO"):
         return f"{org.canonical} {num}"
+    if org.canonical in ("UKAS LAB", "SMM", "ICUMSA", "ASME BPVC", "EGAT", "CEC"):
+        return f"{org.canonical} {num}"
+    if org.canonical in ("PEA", "MEA", "DNV", "SPAN TS", "SS", "SANS", "USP", "API", "GIT"):
+        return f"{org.canonical} {num}" if org.canonical not in ("SANS",) else f"SANS {num.split('-')[0]}"
+    if org.canonical == "MIL-STD":
+        return f"MIL-STD-{num.split('-')[0]}"
+    if org.canonical == "Telcordia GR":
+        return f"Telcordia GR-{num}-CORE"
+    if org.canonical in ("ANSI/NEMA", "NEMA", "AWS", "AASHTO/AWS", "AS", "CSA", "ASME"):
+        return f"{org.canonical} {num}"
     if org.canonical == "EURAMET cg-":
         return f"EURAMET cg-{num}"
     if org.canonical == "CFR":
@@ -217,6 +256,8 @@ def _consume_tail(text: str, pos: int) -> int:
         r"|\s*(?:\+|/)\s*(?:A|AMD|Amd|AC|COR|Cor)\s*\d+(?:\s*:\s*(?:" + _YEAR + r"))?"
         r"|\s+(?:" + _YEAR + r")(?:-\d{2})?(?![\d.])"
         r"|-\d{2}[a-z]?(?:ε\d)?(?![\d.])"
+        r"|\s*:\s*\d{2}(?![\d.])"
+        r"|\s*\((?:R|Reconfirmed|reaffirmed|Amended)\s*\d{4}\)"
         r"|\s*\(\s*Reapproved\s*\d{4}\s*\)"
         r"|[a-z](?=\W|$)"
         r")",
@@ -248,15 +289,29 @@ def find_standards(text: str) -> list[Std]:
                 aliases = []
             else:
                 num = _norm_num(m.group("num"))
-                if org.style == "un":
-                    pass
+                if org.canonical == "APHA":
+                    num = num.replace("-", "")
+                if org.canonical in ("ASTM", "AWS", "AASHTO/AWS"):
+                    num = re.sub(r"/[A-Z]\d+(?:\.\d+)*M?$", "", num)  # E8/E8M -> E8
+                if org.canonical == "USP":
+                    num = "<" + re.sub(r"\D", "", num) + ">"
+                if org.canonical in ("SMM", "ICUMSA"):
+                    num = re.sub(r"[\s]", "", num)
+                    num = re.sub(r"^(SPS|GS)-?", r"\1-", num) if org.canonical == "ICUMSA" else num
+                if org.canonical == "CSA":
+                    num = re.sub(r"NO\.?", " NO. ", num).replace("  ", " ").strip()
                 num = _split_year(num, org.style)
                 num = num.rstrip(".-")
-                if not re.search(r"\d", num):
+                if not re.search(r"\d", num) and org.canonical != "EGAT":
                     continue
                 key = f"{org.canonical} {num}"
                 if org.canonical in ("UN R", "EURAMET cg-"):
                     key = f"{org.canonical}{num}"
+                elif org.canonical == "MIL-STD":
+                    key = f"MIL-STD-{num}"
+                elif org.canonical == "Telcordia GR":
+                    num = re.sub(r"-?CORE", "", num)
+                    key = f"Telcordia GR-{num}-CORE"
                 if org.canonical == "DKD-R":
                     key = f"DKD-R {num}"
                 family = _family(org, num)
@@ -301,6 +356,7 @@ def split_segments(text: str) -> list[str]:
     return segs
 
 
+_LAB_CODE = re.compile(r"(?<![A-Za-z0-9ก-๙])[A-Zก-ฮ]{1,6}\.?(?:[-/][A-Z0-9ก-ฮ]{1,8}\.?){1,6}(?![A-Za-z0-9])")
 _CODE_LIKE = re.compile(r"(?<![A-Za-z])[A-Z]{2,}[\s.\-/#]*(?:No\.?\s*)?[A-Z]?\s?\d")
 
 
@@ -326,6 +382,15 @@ def extract(text: str) -> list[dict]:
         stds = find_standards(seg)
         refm = REF_RE.search(clean(seg))
         cut = refm.start() if refm else None
+        if cut is not None and not any(s.start < cut for s in stds):
+            # ส่วนก่อนคำอ้างถึงไม่มีมาตรฐานที่รู้จัก แต่มีรหัสวิธี เช่น "WI-EIE-WW-03 based on ..."
+            # ถือเป็นวิธีภายในของห้องปฏิบัติการ (หลัก)
+            head = clean(seg)[:cut]
+            cm = _LAB_CODE.search(head)
+            if cm:
+                code = cm.group(0).upper()
+                stds.insert(0, Std(raw=cm.group(0), key=f"IN-HOUSE {code}", family="IN-HOUSE",
+                                   role=ROLE_MAIN, org="IN-HOUSE", start=cm.start(), end=cm.end()))
         for s in stds:
             role = ROLE_REF if (cut is not None and s.start >= cut) else ROLE_MAIN
             s.role = role

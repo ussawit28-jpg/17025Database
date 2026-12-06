@@ -28,8 +28,12 @@ _ws = re.compile(r"[ \t  -  　]+")
 _zw = re.compile(r"[​-‍﻿­]")
 
 
+_SYMBOL_PUA = re.compile("[\uF000-\uF0FF]")
+
+
 def map_pua(s: str) -> str:
-    return s.translate(_PUA_TABLE)
+    # อักษร PUA จากฟอนต์ Symbol/Wingdings (หัวข้อย่อย ช่องติ๊ก) -> "•"
+    return _SYMBOL_PUA.sub("•", s.translate(_PUA_TABLE))
 
 
 def fix_sara_am(s: str) -> str:
