@@ -1,5 +1,6 @@
 "use strict";
 // สถิติ มอก.บังคับ: แต่ละรายการใน Sheet มีห้องปฏิบัติการที่ได้รับการรับรองกี่แห่ง และแห่งใดบ้าง
+// + ตัวเลขสรุป กราฟการกระจาย และกราฟแยกตามหมวด (คอลัมน์ "หมวด" ใน Sheet)
 (async () => {
   const $ = (s) => document.querySelector(s);
   const { TYPE_TH, esc, lower, link, fmtDate } = C;
@@ -7,12 +8,11 @@
   try {
     [D, M] = await Promise.all([C.getJson("data/search.json"), C.loadMandatory()]);
   } catch (e) {
-    $("#summary").className = "status err";
-    $("#summary").textContent = "โหลดข้อมูลไม่สำเร็จ (" + e.message + ")";
+    $("#tiles").innerHTML = `<p class="status err">โหลดข้อมูลไม่สำเร็จ (${esc(e.message)})</p>`;
     return;
   }
   if (!M.items.length) {
-    $("#summary").textContent = M.error || "ยังไม่ได้ตั้งค่ารายการ มอก.บังคับ";
+    $("#tiles").innerHTML = `<p class="status">${esc(M.error || "ยังไม่ได้ตั้งค่ารายการ มอก.บังคับ")}</p>`;
     return;
   }
 
@@ -28,6 +28,19 @@
   // มาตรฐานที่ตรงกับแต่ละรายการใน Sheet (กติกาเดียวกับหน้าค้นหา)
   const itemKeys = M.items.map((it) => keyTis.map((t, i) => (t && t.num === it.number && (it.part === null || it.part === undefined || t.part === it.part) ? i : -1)).filter((i) => i >= 0));
   const label = (it) => `มอก. ${it.number}${it.part ? " " + C.partLabel(it.part) : ""}`;
+  const NO_CAT = "ไม่ระบุหมวด";
+  const catOf = (it) => (it.category || "").trim() || NO_CAT;
+
+  // ช่วงจำนวนห้อง (ใช้สีเดียวกันทั้งสองกราฟ)
+  const BINS = [
+    { id: "0", name: "0 ห้อง (ไม่พบ)", short: "0", has: (n) => n === 0 },
+    { id: "1", name: "1 ห้อง", short: "1", has: (n) => n === 1 },
+    { id: "2-4", name: "2–4 ห้อง", short: "2–4", has: (n) => n >= 2 && n <= 4 },
+    { id: "5+", name: "5 ห้องขึ้นไป", short: "5+", has: (n) => n >= 5 },
+  ];
+  const binIdx = (n) => BINS.findIndex((b) => b.has(n));
+  const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0) + "%";
+  const num = (n) => n.toLocaleString("th-TH");
 
   function compute() {
     const type = $("#type").value, withref = $("#withref").checked;
@@ -46,7 +59,7 @@
         const A = D.labs[a], B = D.labs[b];
         return (A.type + (A.accreditation_no || "")).localeCompare(B.type + (B.accreditation_no || ""));
       });
-      return { it, list, found: labs };
+      return { it, cat: catOf(it), list, found: labs };
     });
   }
 
@@ -55,26 +68,118 @@
       l.same_accreditation_no ? "หมายเลขการรับรองซ้ำบนเว็บ สมอ." : ""].filter(Boolean);
   }
 
+  // ------------------------------------------------------------------ สรุปตัวเลข
+  function histogram(results) {
+    const max = Math.max(1, ...results.map((r) => r.list.length));
+    const freq = Array(max + 1).fill(0);
+    for (const r of results) freq[r.list.length]++;
+    return freq;
+  }
+  function byCategory(results) {
+    const m = new Map();
+    for (const r of results) {
+      if (!m.has(r.cat)) m.set(r.cat, { name: r.cat, total: 0, bins: [0, 0, 0, 0] });
+      const c = m.get(r.cat);
+      c.total++; c.bins[binIdx(r.list.length)]++;
+    }
+    return [...m.values()].sort((a, b) => (a.name === NO_CAT) - (b.name === NO_CAT) || b.total - a.total || a.name.localeCompare(b.name, "th"));
+  }
+
+  function renderTiles(results) {
+    const total = results.length, zero = results.filter((r) => !r.list.length).length;
+    const labs = new Set(results.flatMap((r) => r.list)).size;
+    const tile = (label, value, sub, cls = "") => `<div class="tile ${cls}"><div class="tlabel">${label}</div><div class="tvalue">${value}</div><div class="tsub">${sub}</div></div>`;
+    $("#tiles").innerHTML =
+      tile("มอก.บังคับทั้งหมด", num(total), "รายการใน Google Sheet") +
+      tile("มีห้องปฏิบัติการได้รับการรับรอง", num(total - zero), `อย่างน้อย 1 แห่ง · ${pct(total - zero, total)} ของทั้งหมด`) +
+      tile("⚠ ไม่พบห้องปฏิบัติการ", num(zero), `${pct(zero, total)} ของทั้งหมด`, zero ? "alert" : "") +
+      tile("ห้องปฏิบัติการที่เกี่ยวข้องรวม", num(labs), "แห่ง (ไม่นับซ้ำข้าม มอก.)");
+  }
+
+  // ------------------------------------------------------------------ กราฟการกระจาย
+  function niceTop(v) {
+    const raw = Math.max(1, v) / 4, p = 10 ** Math.floor(Math.log10(raw));
+    const step = [1, 2, 5, 10].map((k) => k * p).find((s) => s >= raw);
+    return { top: Math.ceil(v / step) * step || step, step };
+  }
+  function renderHist(results) {
+    const freq = histogram(results), total = results.length;
+    const { top, step } = niceTop(Math.max(...freq));
+    const ticks = []; for (let t = 0; t <= top; t += step) ticks.push(t);
+    const sel = $("#bin").value.startsWith("=") ? Number($("#bin").value.slice(1)) : null;
+    const grid = ticks.map((t) => `<div class="gl" style="bottom:${(t / top) * 100}%"><span>${t}</span></div>`).join("");
+    const cols = freq.map((f, n) => {
+      const tip = `มีห้องปฏิบัติการ ${n} แห่ง: ${num(f)} รายการ (${pct(f, total)})`;
+      return `<button type="button" class="hcol${sel === n ? " sel" : ""}" data-n="${n}" data-tip="${esc(tip)}" aria-label="${esc(tip)}">` +
+        `${f ? `<span class="hval">${f}</span>` : ""}<span class="hfill b${binIdx(n)}" style="height:${(f / top) * 100}%"></span></button>`;
+    }).join("");
+    const xl = freq.map((_, n) => `<span>${n}</span>`).join("");
+    $("#hist").innerHTML = `<div class="hplot">${grid}<div class="hcols">${cols}</div></div><div class="hx">${xl}</div>
+      <div class="haxis muted small">จำนวนห้องปฏิบัติการที่ได้รับการรับรอง (แห่ง)</div>`;
+
+    // สรุปเป็นประโยค (คำนวณจากข้อมูลจริงทั้งหมด)
+    const counts = results.map((r) => r.list.length).sort((a, b) => a - b);
+    const mid = counts.length % 2 ? counts[(counts.length - 1) / 2] : (counts[counts.length / 2 - 1] + counts[counts.length / 2]) / 2;
+    const low = counts.filter((n) => n <= 2).length, max = counts[counts.length - 1];
+    const tops = results.filter((r) => r.list.length === max && max > 0).map((r) => label(r.it));
+    $("#histNote").innerHTML = `<strong>${num(low)} จาก ${num(total)} รายการ (${pct(low, total)})</strong> มีห้องปฏิบัติการ 0–2 แห่ง · ` +
+      `ค่ามัธยฐาน ${mid} แห่งต่อ มอก. (ครึ่งหนึ่งของรายการมีไม่เกินนี้)` +
+      (tops.length ? ` · มากที่สุด ${max} แห่ง (${esc(tops.slice(0, 3).join(", "))}${tops.length > 3 ? " ฯลฯ" : ""})` : "");
+    $("#histTable").innerHTML = `<table class="nums"><tr><th>จำนวนห้องปฏิบัติการ (แห่ง)</th><th>จำนวน มอก.บังคับ</th><th>ร้อยละ</th></tr>` +
+      freq.map((f, n) => `<tr><td>${n}</td><td>${f}</td><td>${pct(f, total)}</td></tr>`).join("") +
+      `<tr><th>รวม</th><th>${total}</th><th>100%</th></tr></table>`;
+  }
+
+  // ------------------------------------------------------------------ กราฟแยกหมวด
+  let cats = [];
+  function renderCats(results) {
+    cats = byCategory(results);
+    const maxT = Math.max(1, ...cats.map((c) => c.total));
+    const selCat = $("#cat").value, selBin = $("#bin").value;
+    $("#legend").innerHTML = BINS.map((b, i) => `<span class="lg"><i class="sw b${i}"></i>${b.name}</span>`).join("");
+    $("#cats").innerHTML = cats.map((c, ci) => {
+      const segs = c.bins.map((v, bi) => {
+        if (!v) return "";
+        const tip = `${c.name} · ${BINS[bi].name}: ${v} จาก ${c.total} รายการ (${pct(v, c.total)})`;
+        const on = selCat === c.name && selBin === BINS[bi].id;
+        return `<button type="button" class="seg b${bi}${on ? " sel" : ""}" style="flex-grow:${v}" data-ci="${ci}" data-bin="${BINS[bi].id}" data-tip="${esc(tip)}" aria-label="${esc(tip)}">` +
+          `${v}</button>`;
+      }).join("");
+      const tip = `${c.name}: ${c.total} รายการ · ` + c.bins.map((v, bi) => `${BINS[bi].short} ห้อง ${v}`).join(" · ");
+      return `<div class="crow${selCat === c.name ? " sel" : ""}"><button type="button" class="cname" data-ci="${ci}" data-tip="${esc(tip)}">${esc(c.name)}</button>` +
+        `<div class="ctrack"><div class="cbar" style="width:${(c.total / maxT) * 100}%">${segs}</div><span class="ctot">${c.total}</span></div></div>`;
+    }).join("");
+    $("#catTable").innerHTML = `<table class="nums"><tr><th>หมวด</th><th>รวม</th>${BINS.map((b) => `<th>${b.name}</th>`).join("")}</tr>` +
+      cats.map((c) => `<tr><td>${esc(c.name)}</td><td>${c.total}</td>${c.bins.map((v) => `<td>${v}</td>`).join("")}</tr>`).join("") + `</table>`;
+    // ตัวเลขในแท่งที่แคบเกินไม่แสดง (ดูได้จากคำอธิบายเมื่อชี้และตาราง)
+    for (const s of document.querySelectorAll("#cats .seg")) if (s.scrollWidth > s.clientWidth) s.classList.add("nolbl");
+  }
+
+  // ------------------------------------------------------------------ รายการ
   let results = [];
-  function render() {
-    results = compute();
-    const f = lower($("#filter").value.trim());
-    let view = results.filter((r) => !f || lower(`${r.it.raw} ${label(r.it)} ${r.it.name} ${r.it.note}`).includes(f));
+  function inBin(n, v) {
+    if (!v) return true;
+    if (v.startsWith("=")) return n === Number(v.slice(1));
+    return BINS.find((b) => b.id === v).has(n);
+  }
+  function renderList() {
+    const f = lower($("#filter").value.trim()), cat = $("#cat").value, bin = $("#bin").value;
+    let view = results.filter((r) => (!cat || r.cat === cat) && inBin(r.list.length, bin) &&
+      (!f || lower(`${r.it.raw} ${label(r.it)} ${r.it.name} ${r.it.note} ${r.cat}`).includes(f)));
     const sort = $("#sort").value;
     if (sort !== "sheet") view = [...view].sort((a, b) => (sort === "desc" ? b.list.length - a.list.length : a.list.length - b.list.length) || a.it.row - b.it.row);
-    const zero = results.filter((r) => !r.list.length).length;
-    const all = new Set(results.flatMap((r) => r.list));
-    $("#summary").textContent = `มอก.บังคับ ${results.length} รายการ · มีห้องปฏิบัติการได้รับการรับรองอย่างน้อย 1 แห่ง ${results.length - zero} รายการ · ` +
-      `ไม่พบห้องปฏิบัติการ ${zero} รายการ · ห้องปฏิบัติการที่เกี่ยวข้องรวม ${all.size} แห่ง`;
+    const filtered = f || cat || bin;
+    $("#listInfo").innerHTML = `แสดง ${view.length} จาก ${results.length} รายการ` +
+      (filtered ? ` <button type="button" id="clearf" class="ghost small">ล้างตัวกรองรายการ</button>` : "");
     const search = (it) => {
       const p = new URLSearchParams({ s: label(it) });
       if ($("#type").value) p.set("t", $("#type").value);
       if (!$("#withref").checked) p.set("r", "main");
       return "./#" + p.toString();
     };
-    $("#list").innerHTML = view.map(({ it, list, found }) => {
+    $("#list").innerHTML = view.map(({ it, cat: c, list, found }) => {
       const head = `<span class="count${list.length ? "" : " zero"}">${list.length}</span> <strong>${esc(label(it))}</strong>` +
-        `${it.name ? " — " + esc(it.name) : ""} <span class="muted">(แถว ${it.row} ใน Sheet: ${esc(it.raw)})</span>`;
+        `${it.name ? " — " + esc(it.name) : ""} <span class="chip">${esc(c)}</span> <span class="muted">(แถว ${it.row} ใน Sheet: ${esc(it.raw)})</span>`;
       if (!list.length) return `<div class="stat-item">${head} <span class="muted">— ไม่พบห้องปฏิบัติการในข้อมูลที่อ่านได้</span></div>`;
       const rows = list.map((li) => {
         const l = D.labs[li];
@@ -90,11 +195,47 @@
     }).join("") || `<p class="muted">ไม่มีรายการที่ตรงกับตัวกรอง</p>`;
   }
 
+  function setBinOptions() {
+    const v = $("#bin").value;
+    const freq = histogram(results);
+    $("#bin").innerHTML = `<option value="">ทั้งหมด</option>` +
+      BINS.map((b) => `<option value="${b.id}">${b.name}</option>`).join("") +
+      `<optgroup label="จำนวนห้องพอดี">${freq.map((f, n) => (f ? `<option value="=${n}">${n} ห้องพอดี</option>` : "")).join("")}</optgroup>`;
+    $("#bin").value = [...$("#bin").options].some((o) => o.value === v) ? v : "";
+  }
+
+  function renderAll() {
+    results = compute();
+    setBinOptions();
+    renderTiles(results);
+    renderCharts();
+    renderList();
+  }
+  function renderCharts() { renderHist(results); renderCats(results); }
+  function applyFilter(cat, bin) {
+    $("#cat").value = cat; $("#bin").value = bin; $("#filter").value = "";
+    renderCharts(); renderList();
+    $("#listCard").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  // ------------------------------------------------------------------ คำอธิบายเมื่อชี้ (tooltip)
+  const tip = $("#tip");
+  function showTip(el) {
+    tip.textContent = el.dataset.tip; tip.hidden = false;
+    const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(6, Math.min(window.innerWidth - w - 6, r.left + r.width / 2 - w / 2)) + "px";
+    tip.style.top = (r.top - h - 8 < 4 ? r.bottom + 8 : r.top - h - 8) + "px";
+  }
+  for (const ev of ["mouseover", "focusin"]) document.addEventListener(ev, (e) => { const el = e.target.closest("[data-tip]"); if (el) showTip(el); });
+  for (const ev of ["mouseout", "focusout"]) document.addEventListener(ev, (e) => { if (e.target.closest("[data-tip]")) tip.hidden = true; });
+  window.addEventListener("scroll", () => { tip.hidden = true; }, { passive: true });
+
+  // ------------------------------------------------------------------ Excel
   function exportXlsx() {
-    const rows = [["มอก.บังคับ", "ชื่อมาตรฐาน", "แถวใน Sheet", "จำนวนห้องปฏิบัติการ", "ห้องปฏิบัติการ", "ประเภท", "หมายเลขการรับรอง",
+    const rows = [["มอก.บังคับ", "ชื่อมาตรฐาน", "หมวด", "แถวใน Sheet", "จำนวนห้องปฏิบัติการ", "ห้องปฏิบัติการ", "ประเภท", "หมายเลขการรับรอง",
       "เลขที่ใบรับรอง", "จังหวัด", "มาตรฐานที่พบในขอบข่าย", "ข้อสังเกต", "ไฟล์ขอบข่าย (PDF)", "หน้ารายละเอียด สมอ."]];
-    for (const { it, list, found } of results) {
-      const base = [label(it), it.name || "", String(it.row), String(list.length)];
+    for (const { it, cat, list, found } of results) {
+      const base = [label(it), it.name || "", cat, String(it.row), String(list.length)];
       if (!list.length) rows.push([...base, "", "", "", "", "", "", "", "", ""]);
       for (const li of list) {
         const l = D.labs[li];
@@ -102,26 +243,42 @@
           [...found.get(li)].join("\n"), labFlags(l).join("\n"), l.scope_url || "", l.detail_url || ""]);
       }
     }
+    const catRows = [["หมวด", "จำนวน มอก.บังคับ", ...BINS.map((b) => b.name)], ...byCategory(results).map((c) => [c.name, String(c.total), ...c.bins.map(String)])];
+    const histRows = [["จำนวนห้องปฏิบัติการ (แห่ง)", "จำนวน มอก.บังคับ"], ...histogram(results).map((f, n) => [String(n), String(f)])];
     const about = [["รายการ", "ค่า"],
       ["ประเภท", $("#type").value ? TYPE_TH[$("#type").value] : "ทั้งหมด"],
       ["นับห้องที่อ้างถึงในวิธีภายใน", $("#withref").checked ? "ใช่" : "ไม่ (เฉพาะมาตรฐานหลัก)"],
       ["หน่วยนับ", "ห้องปฏิบัติการตามหมายเลขการรับรอง (บริษัทเดียวกันหลายห้อง/หลายสาขานับแยก)"],
       ["การจับคู่", "แถวที่ระบุเล่มนับเฉพาะเล่มนั้น แถวที่ไม่ระบุเล่มนับทุกเล่ม ไม่สนปี"],
+      ["หมวด", "จากคอลัมน์ \"หมวด\" ใน Google Sheet (ว่าง = " + NO_CAT + ")"],
       ["ข้อมูลขอบข่าย ณ", fmtDate(D.checked_at)],
       ["รายการ มอก.บังคับ", M.source === "live" ? "ดึงสดจาก Google Sheet" : "สำเนา ณ " + fmtDate(M.fetched_at)],
       ["ส่งออกเมื่อ", fmtDate(new Date().toISOString())],
       ["ข้อควรทราบ", "ข้อมูลอ่านอัตโนมัติจากไฟล์ขอบข่าย (PDF) บนเว็บไซต์ สมอ. อาจคลาดเคลื่อน ห้องที่อ่านขอบข่ายไม่ได้ไม่ถูกนับ ควรตรวจกับไฟล์ต้นฉบับก่อนใช้อ้างอิงทางราชการ"]];
     const d = new Date(), pad = (n) => String(n).padStart(2, "0");
     XLSX.download([
-      { name: "สถิติ มอก.บังคับ", rows, widths: [24, 40, 8, 10, 40, 9, 10, 12, 14, 26, 30, 40, 40] },
+      { name: "สถิติ มอก.บังคับ", rows, widths: [24, 40, 18, 8, 10, 40, 9, 10, 12, 14, 26, 30, 40, 40] },
+      { name: "สรุปตามหมวด", rows: catRows, widths: [26, 16, 16, 12, 12, 16] },
+      { name: "การกระจาย", rows: histRows, widths: [26, 18] },
       { name: "เกี่ยวกับข้อมูล", rows: about, widths: [30, 90] },
     ], `mandatory-tis-stats-${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}.xlsx`);
   }
 
+  // ------------------------------------------------------------------ เริ่ม
   $("#meta").textContent = `ข้อมูลขอบข่าย ณ ${fmtDate(D.checked_at)} · รายการ มอก.บังคับ: ` +
     (M.source === "live" ? "ดึงสดจาก Google Sheet" : `สำเนา ณ ${fmtDate(M.fetched_at)}${M.error ? " (" + M.error + ")" : ""}`);
-  ["#type", "#withref", "#sort"].forEach((s) => $(s).addEventListener("change", render));
-  $("#filter").addEventListener("input", render);
+  results = compute();
+  $("#cat").insertAdjacentHTML("beforeend", byCategory(results).map((c) => `<option value="${esc(c.name)}">${esc(c.name)} (${c.total})</option>`).join(""));
+  ["#type", "#withref"].forEach((s) => $(s).addEventListener("change", renderAll));
+  ["#cat", "#bin"].forEach((s) => $(s).addEventListener("change", () => { renderCharts(); renderList(); }));
+  $("#sort").addEventListener("change", renderList);
+  $("#filter").addEventListener("input", renderList);
   $("#export").addEventListener("click", exportXlsx);
-  render();
+  $("#hist").addEventListener("click", (e) => { const b = e.target.closest(".hcol"); if (b) applyFilter("", "=" + b.dataset.n); });
+  $("#cats").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-ci]"); if (!b) return;
+    applyFilter(cats[b.dataset.ci].name, b.dataset.bin || "");
+  });
+  $("#listInfo").addEventListener("click", (e) => { if (e.target.id === "clearf") applyFilter("", ""); });
+  renderAll();
 })();

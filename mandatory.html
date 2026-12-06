@@ -34,8 +34,8 @@
     ${M.problems.length ? `<h2>แถวที่มีปัญหา</h2><table><tr><th>แถวใน Sheet</th><th>ค่าที่กรอก</th><th>ปัญหา</th></tr>${M.problems.map((p) =>
       `<tr><td>${p.row}</td><td>${esc(p.value)}</td><td>${esc(p.problem)}</td></tr>`).join("")}</table>` : ""}
     <h2>รายการ</h2>
-    <table><tr><th>แถว</th><th>เลข มอก. (ที่กรอก)</th><th>เลขที่ใช้จับคู่</th><th>ชื่อมาตรฐาน</th><th>หมายเหตุ</th></tr>
-    ${M.items.map((x) => `<tr><td>${x.row}</td><td>${esc(x.raw)}</td><td>${esc(x.number)} ${esc(C.partLabel(x.part))}</td><td>${esc(x.name)}</td><td>${esc(x.note)}</td></tr>`).join("")}</table>
+    <table><tr><th>แถว</th><th>เลข มอก. (ที่กรอก)</th><th>เลขที่ใช้จับคู่</th><th>ชื่อมาตรฐาน</th><th>หมวด</th><th>หมายเหตุ</th></tr>
+    ${M.items.map((x) => `<tr><td>${x.row}</td><td>${esc(x.raw)}</td><td>${esc(x.number)} ${esc(C.partLabel(x.part))}</td><td>${esc(x.name)}</td><td>${esc(x.category || "")}</td><td>${esc(x.note)}</td></tr>`).join("")}</table>
   </section>`;
 })();
 </script>

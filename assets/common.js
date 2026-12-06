@@ -67,21 +67,34 @@ const C = (() => {
     if (cell !== "" || row.length) { row.push(cell); rows.push(row); }
     return rows;
   }
+  // หัวตาราง -> ช่องข้อมูล (ตรวจตามลำดับนี้ ช่องแรกที่ตรงชนะ) — ตรงกับ scraper/mandatory.py
+  const HEADER_ROLES = [["category", /หมวด|category/i], ["note", /หมายเหตุ|note/i], ["name", /ชื่อ|name|title/i], ["raw", /มอก|เลข|tis|no\.?$|number/i]];
+  function columns(header) {
+    const cols = {};
+    header.forEach((h, j) => {
+      const hit = HEADER_ROLES.find(([, rx]) => rx.test(h));
+      if (hit && !(hit[0] in cols)) cols[hit[0]] = j;
+    });
+    if (!("raw" in cols)) cols.raw = 0;
+    return cols;
+  }
   function parseMandatory(text) {
     const items = [], problems = [], seen = {};
+    let cols = { raw: 0, name: 1, note: 2 }; // ไม่มีหัวตาราง: อ่านตามตำแหน่ง
     parseCsvText(text).forEach((row, idx) => {
       const i = idx + 1;
-      const cells = row.map((c) => (c || "").trim()).concat(["", "", ""]);
-      const [raw, name, note] = cells;
+      const cells = row.map((c) => (c || "").trim());
+      const get = (role) => (role in cols ? cells[cols[role]] || "" : "");
       if (!cells.some(Boolean)) return;
-      if (i === 1 && !/[0-9๐-๙]/.test(raw)) return; // หัวตาราง
+      if (i === 1 && !/[0-9๐-๙]/.test(cells[0] || "")) { cols = columns(cells); return; } // หัวตาราง
+      const raw = get("raw");
       if (!raw) { problems.push({ row: i, value: "", problem: "ไม่มีเลข มอก." }); return; }
       const num = tisNumber(raw);
       if (num === null) { problems.push({ row: i, value: raw, problem: "รูปแบบเลข มอก. ไม่ถูกต้อง" }); return; }
       const part = tisPart(raw), k = num + "|" + (part || "");
       if (seen[k]) problems.push({ row: i, value: raw, problem: `มอก. ${num} ${partLabel(part)} ซ้ำกับแถว ${seen[k]}` });
       else seen[k] = i;
-      items.push({ row: i, raw, number: num, part, name, note });
+      items.push({ row: i, raw, number: num, part, name: get("name"), category: get("category"), note: get("note") });
     });
     return { items, problems };
   }

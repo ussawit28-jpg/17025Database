@@ -20,20 +20,49 @@
         <select id="type"><option value="">ทั้งหมด</option><option value="testing">ทดสอบ</option><option value="calibration">สอบเทียบ</option></select>
       </label>
       <label class="chk"><input type="checkbox" id="withref"> นับห้องที่อ้างถึง มอก. นั้นในวิธีภายในด้วย</label>
+      <span class="muted">(ใช้กับตัวเลข กราฟ และรายการทั้งหน้า)</span>
+    </div>
+    <div id="tiles" class="tiles" aria-live="polite"><p class="status">กำลังโหลด…</p></div>
+    <p class="muted">นับเป็น "ห้องปฏิบัติการ" ตามหมายเลขการรับรอง (บริษัทเดียวกันที่มีหลายห้อง/หลายสาขานับแยกกัน) ·
+      จับคู่ตามรายการใน Sheet: แถวที่ระบุเล่มนับเฉพาะเล่มนั้น แถวที่ไม่ระบุเล่มนับทุกเล่ม ไม่สนปี ·
+      ห้องที่อ่านขอบข่ายอัตโนมัติไม่ได้ไม่ถูกนับ (ดู <a href="status.html">สถานะข้อมูล</a>)</p>
+  </section>
+
+  <section class="card viz" id="histCard">
+    <h2>การกระจาย: มอก.บังคับแต่ละรายการมีห้องปฏิบัติการกี่แห่ง</h2>
+    <p id="histNote" class="lead"></p>
+    <div id="hist" class="hist"></div>
+    <p class="muted small">แกนนอน = จำนวนห้องปฏิบัติการที่ได้รับการรับรองต่อ มอก. 1 รายการ · แกนตั้ง = จำนวน มอก.บังคับ · คลิกแท่งเพื่อดูรายการ มอก. นั้นด้านล่าง</p>
+    <details class="tableview"><summary>ดูเป็นตาราง</summary><div id="histTable"></div></details>
+  </section>
+
+  <section class="card viz" id="catCard">
+    <h2>แยกตามหมวดผลิตภัณฑ์</h2>
+    <div id="legend" class="legend"></div>
+    <div id="cats" class="cats"></div>
+    <p class="muted small">ความยาวแท่ง = จำนวน มอก.บังคับในหมวด แต่ละสีคือช่วงจำนวนห้องปฏิบัติการ · หมวดอ่านจากคอลัมน์ "หมวด" ใน Google Sheet ·
+      คลิกแท่งเพื่อดูรายการ มอก. ในหมวด/ช่วงนั้นด้านล่าง</p>
+    <details class="tableview"><summary>ดูเป็นตาราง</summary><div id="catTable"></div></details>
+  </section>
+
+  <div class="warnbar">ข้อมูลอ่านอัตโนมัติจากไฟล์ขอบข่าย (PDF) บนเว็บไซต์ สมอ. อาจคลาดเคลื่อน — ควรตรวจกับไฟล์ต้นฉบับก่อนใช้อ้างอิงทางราชการ</div>
+
+  <section class="card" id="listCard">
+    <h2>รายการ มอก.บังคับ และห้องปฏิบัติการ</h2>
+    <div class="toolbar">
+      <label>หมวด <select id="cat"><option value="">ทุกหมวด</option></select></label>
+      <label>จำนวนห้อง <select id="bin"><option value="">ทั้งหมด</option></select></label>
       <label>เรียง
         <select id="sort"><option value="sheet">ตามลำดับใน Sheet</option><option value="desc">ห้องมาก → น้อย</option><option value="asc">ห้องน้อย → มาก</option></select>
       </label>
       <input id="filter" type="search" placeholder="กรองรายการ เช่น 60335, หมวก">
       <button type="button" id="export" class="ghost small">ส่งออก Excel (.xlsx)</button>
     </div>
-    <p id="summary" class="status">กำลังโหลด…</p>
-    <p class="muted">นับเป็น "ห้องปฏิบัติการ" ตามหมายเลขการรับรอง (บริษัทเดียวกันที่มีหลายห้อง/หลายสาขานับแยกกัน) ·
-      จับคู่ตามรายการใน Sheet: แถวที่ระบุเล่มนับเฉพาะเล่มนั้น แถวที่ไม่ระบุเล่มนับทุกเล่ม ไม่สนปี ·
-      ห้องที่อ่านขอบข่ายอัตโนมัติไม่ได้ไม่ถูกนับ (ดู <a href="status.html">สถานะข้อมูล</a>)</p>
+    <p id="listInfo" class="status"></p>
+    <div id="list"></div>
   </section>
-  <div class="warnbar">ข้อมูลอ่านอัตโนมัติจากไฟล์ขอบข่าย (PDF) บนเว็บไซต์ สมอ. อาจคลาดเคลื่อน — ควรตรวจกับไฟล์ต้นฉบับก่อนใช้อ้างอิงทางราชการ</div>
-  <section class="card" id="list"></section>
 </main>
+<div id="tip" class="tip" role="tooltip" hidden></div>
 <footer class="foot"><p id="meta"></p></footer>
 <script src="assets/common.js"></script>
 <script src="assets/xlsx.js"></script>

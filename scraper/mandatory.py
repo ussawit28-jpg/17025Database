@@ -3,7 +3,8 @@
 ใช้:  python -m scraper.mandatory [--config config.json] [--out data/mandatory.json]
 
 - URL ของ CSV ตั้งใน config.json ช่อง "mandatory_csv_url" (ว่าง = ยังไม่ได้ตั้งค่า ข้ามไป)
-- คอลัมน์ใน Sheet: เลข มอก. | ชื่อมาตรฐาน (ไม่บังคับ) | หมายเหตุ  (แถวแรกเป็นหัวตารางได้)
+- คอลัมน์ใน Sheet: เลข มอก. | ชื่อมาตรฐาน | หมวด | หมายเหตุ  (อ่านตามชื่อหัวตารางในแถวแรก สลับลำดับได้;
+  ถ้าไม่มีหัวตาราง อ่านตามตำแหน่ง: เลข มอก. | ชื่อมาตรฐาน | หมายเหตุ)
 - จับคู่ด้วยเลข มอก. ไม่สนปี; ถ้าแถวระบุเล่ม จับคู่เฉพาะเล่มนั้น ถ้าไม่ระบุเล่ม นับทุกเล่ม
   เช่น "มอก. 60335 เล่ม 2(13)-2564" -> 60335 เล่ม 2(13) เท่านั้น, "มอก. 17-2561" -> 17 ทุกเล่ม
 - แถวที่รูปแบบเลขไม่ถูกต้อง/ไม่มีเลข/ซ้ำ (เลขและเล่มเดียวกัน) ถูกรายงานใน problems (หน้า "สถานะข้อมูล" แสดง)
@@ -75,16 +76,37 @@ def part_label(part: str | None) -> str:
     return "เล่ม " + g[0] + "".join(f"({x})" for x in g[1:])
 
 
+# หัวตาราง -> ช่องข้อมูล (ตรวจตามลำดับนี้ ช่องแรกที่ตรงชนะ)
+_HEADER_ROLES = [("category", re.compile(r"หมวด|category", re.I)),
+                 ("note", re.compile(r"หมายเหตุ|note", re.I)),
+                 ("name", re.compile(r"ชื่อ|name|title", re.I)),
+                 ("raw", re.compile(r"มอก|เลข|tis|no\.?$|number", re.I))]
+
+
+def _columns(header: list[str]) -> dict:
+    cols: dict = {}
+    for j, h in enumerate(header):
+        for role, rx in _HEADER_ROLES:
+            if rx.search(h):
+                cols.setdefault(role, j)
+                break
+    cols.setdefault("raw", 0)
+    return cols
+
+
 def parse_csv(text: str) -> dict:
-    rows = list(csv.reader(io.StringIO(text.lstrip("﻿"))))
+    rows = list(csv.reader(io.StringIO(text.lstrip("\ufeff"))))
     items, problems, seen = [], [], {}
+    cols = {"raw": 0, "name": 1, "note": 2}  # ไม่มีหัวตาราง: อ่านตามตำแหน่ง
     for i, row in enumerate(rows, start=1):
-        cells = [(c or "").strip() for c in row] + ["", "", ""]
-        raw, name, note = cells[0], cells[1], cells[2]
+        cells = [(c or "").strip() for c in row]
+        get = lambda role: cells[cols[role]] if role in cols and cols[role] < len(cells) else ""  # noqa: E731
         if not any(cells):
             continue
-        if i == 1 and not re.search(r"[0-9๐-๙]", raw):
-            continue  # หัวตาราง
+        if i == 1 and not re.search(r"[0-9๐-๙]", cells[0] if cells else ""):
+            cols = _columns(cells)  # หัวตาราง
+            continue
+        raw = get("raw")
         if not raw:
             problems.append({"row": i, "value": "", "problem": "ไม่มีเลข มอก."})
             continue
@@ -99,7 +121,8 @@ def parse_csv(text: str) -> dict:
                              "problem": f"มอก. {num} {part_label(part)} ซ้ำกับแถว {seen[k]}"})
         else:
             seen[k] = i
-        items.append({"row": i, "raw": raw, "number": num, "part": part, "name": name, "note": note})
+        items.append({"row": i, "raw": raw, "number": num, "part": part, "name": get("name"),
+                      "category": get("category"), "note": get("note")})
     return {"items": items, "problems": problems}
 
 
