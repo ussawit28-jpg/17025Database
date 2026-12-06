@@ -111,7 +111,7 @@
     const cols = freq.map((f, n) => {
       const tip = `มีห้องปฏิบัติการ ${n} แห่ง: ${num(f)} รายการ (${pct(f, total)})`;
       return `<button type="button" class="hcol${sel === n ? " sel" : ""}" data-n="${n}" data-tip="${esc(tip)}" aria-label="${esc(tip)}">` +
-        `${f ? `<span class="hval">${f}</span>` : ""}<span class="hfill b${binIdx(n)}" style="height:${(f / top) * 100}%"></span></button>`;
+        `${f ? `<span class="hval">${f}</span>` : ""}<span class="hfill${n ? "" : " b0"}" style="height:${(f / top) * 100}%"></span></button>`;
     }).join("");
     const xl = freq.map((_, n) => `<span>${n}</span>`).join("");
     $("#hist").innerHTML = `<div class="hplot">${grid}<div class="hcols">${cols}</div></div><div class="hx">${xl}</div>
@@ -130,37 +130,51 @@
       `<tr><th>รวม</th><th>${total}</th><th>100%</th></tr></table>`;
   }
 
-  // ------------------------------------------------------------------ กราฟแยกหมวด
+  // ------------------------------------------------------------------ ตารางระบายสี หมวด × ช่วงจำนวนห้อง
+  // ตัวเลขในช่อง = จำนวน มอก.บังคับ · สีเข้ม = จำนวน มอก. มาก (ไล่สีเดียว)
+  const RAMP = ["#cce3fd", "#9dc8f7", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#0e3d7e"];
+  const COLS = ["ไม่พบห้องปฏิบัติการ", "มี 1 ห้อง", "มี 2–4 ห้อง", "มี 5 ห้องขึ้นไป"];
   let cats = [];
   function renderCats(results) {
     cats = byCategory(results);
-    const maxT = Math.max(1, ...cats.map((c) => c.total));
+    const maxV = Math.max(1, ...cats.flatMap((c) => c.bins));
+    const step = (v) => Math.min(RAMP.length - 1, Math.ceil((v / maxV) * RAMP.length) - 1);
     const selCat = $("#cat").value, selBin = $("#bin").value;
-    const LG = ["ไม่พบห้องปฏิบัติการ", "มี 1 ห้อง", "มี 2–4 ห้อง", "มี 5 ห้องขึ้นไป"];
-    $("#legend").innerHTML = `<span class="lgtitle">สีบอกว่า มอก. นั้นมีห้องปฏิบัติการที่ได้รับการรับรองกี่แห่ง:</span>` +
-      BINS.map((b, i) => `<span class="lg"><i class="sw b${i}"></i>${LG[i]}</span>`).join("");
-    // วิธีอ่าน: ยกตัวอย่างจากหมวดแรก (ตัวเลขจริง)
+    const unit = `<span class="u">มอก.</span>`;
+    const cell = (v, ci, bi, tip, extra = "") => {
+      const on = selBin === (bi < 0 ? "" : BINS[bi].id) && selCat === (ci < 0 ? "" : cats[ci].name);
+      const attrs = `data-ci="${ci}" data-bin="${bi < 0 ? "" : BINS[bi].id}" data-tip="${esc(tip)}" aria-label="${esc(tip)}"`;
+      if (!v) return `<td class="hm zero${extra}"><button type="button" ${attrs}>–</button></td>`;
+      const k = step(v);
+      return `<td class="hm${extra}${on ? " sel" : ""}" style="background:${RAMP[k]};color:${k >= 4 ? "#fff" : "var(--ink)"}"><button type="button" ${attrs}>${v} ${unit}</button></td>`;
+    };
+    const head = `<tr><th rowspan="2" class="hcat">หมวด</th><th colspan="4" class="hgrp">จำนวน มอก.บังคับ แยกตามจำนวนห้องปฏิบัติการที่ได้รับการรับรองต่อ มอก. 1 รายการ</th>` +
+      `<th rowspan="2" class="htot">รวม มอก.บังคับ<br>ในหมวด</th></tr><tr>${COLS.map((x) => `<th>${x}</th>`).join("")}</tr>`;
+    const body = cats.map((c, ci) => `<tr class="${selCat === c.name && !selBin ? "selrow" : ""}"><th class="rcat"><button type="button" data-ci="${ci}" data-bin="" ` +
+      `data-tip="${esc(`หมวด${c.name}: มอก.บังคับรวม ${c.total} รายการ`)}">${esc(c.name)}</button></th>` +
+      c.bins.map((v, bi) => cell(v, ci, bi, `หมวด${c.name} · ${COLS[bi]}: มอก.บังคับ ${v} รายการ (${pct(v, c.total)} ของหมวด)`)).join("") +
+      `<td class="tot"><button type="button" data-ci="${ci}" data-bin="">${c.total} ${unit}</button></td></tr>`).join("");
+    const colTot = BINS.map((_, bi) => cats.reduce((a, c) => a + c.bins[bi], 0)), all = results.length;
+    const foot = `<tr class="sum"><th class="rcat">รวมทุกหมวด</th>` +
+      colTot.map((v, bi) => `<td class="tot"><button type="button" data-ci="-1" data-bin="${BINS[bi].id}" data-tip="${esc(`ทุกหมวด · ${COLS[bi]}: มอก.บังคับ ${v} รายการ (${pct(v, all)})`)}">${v} ${unit}</button></td>`).join("") +
+      `<td class="tot"><button type="button" data-ci="-1" data-bin="">${all} ${unit}</button></td></tr>`;
+    $("#cats").innerHTML = `<table class="heat">${head}${body}${foot}</table>`;
+
+    // คำอธิบายสี: ช่วงค่าจริงของแต่ละระดับ
+    const ranges = RAMP.map(() => []);
+    for (let v = 1; v <= maxV; v++) ranges[step(v)].push(v);
+    $("#legend").innerHTML = `<span class="lgtitle">สีของช่อง = จำนวน มอก. (ยิ่งเข้มยิ่งมาก):</span>` +
+      `<span class="lg"><i class="sw zero"></i>0</span>` +
+      ranges.map((r, k) => (r.length ? `<span class="lg"><i class="sw" style="background:${RAMP[k]}"></i>${r[0]}${r.length > 1 ? "–" + r[r.length - 1] : ""}</span>` : "")).join("");
+
+    // วิธีอ่าน: ยกตัวอย่างจากช่องที่มากที่สุดของหมวดแรก (ตัวเลขจริง)
     const ex = cats[0];
-    $("#howto").innerHTML = ex ? `<strong>วิธีอ่าน</strong> — ตัวเลข<u>ในแท่ง</u>และ<u>ท้ายแท่ง</u>เป็น<strong>จำนวน มอก.บังคับ</strong> (ไม่ใช่จำนวนห้อง) ` +
-      `เช่น หมวด${esc(ex.name)} มี มอก.บังคับรวม <strong>${ex.total} รายการ</strong> แบ่งเป็น ` +
-      ex.bins.map((v, i) => (v ? `${LG[i]} <strong>${v}</strong> รายการ` : "")).filter(Boolean).join(" · ") : "";
-    $("#cats").innerHTML = cats.map((c, ci) => {
-      const segs = c.bins.map((v, bi) => {
-        if (!v) return "";
-        const tip = `หมวด${c.name}: มอก.บังคับ ${v} จาก ${c.total} รายการ (${pct(v, c.total)}) ${LG[bi]}`;
-        const on = selCat === c.name && selBin === BINS[bi].id;
-        return `<button type="button" class="seg b${bi}${on ? " sel" : ""}" style="flex-grow:${v}" data-ci="${ci}" data-bin="${BINS[bi].id}" data-tip="${esc(tip)}" aria-label="${esc(tip)}">` +
-          `${v}</button>`;
-      }).join("");
-      const tip = `หมวด${c.name}: มอก.บังคับรวม ${c.total} รายการ — ` + c.bins.map((v, bi) => `${LG[bi]} ${v}`).join(" · ");
-      return `<div class="crow${selCat === c.name ? " sel" : ""}"><button type="button" class="cname" data-ci="${ci}" data-tip="${esc(tip)}">${esc(c.name)}</button>` +
-        `<div class="ctrack"><div class="cbar" style="width:calc((100% - 90px) * ${(c.total / maxT).toFixed(4)})">${segs}</div><span class="ctot">${c.total} <span class="muted">มอก.</span></span></div></div>`;
-    }).join("");
-    $("#cats").insertAdjacentHTML("afterbegin", `<div class="crow chead"><span>หมวด</span><span>จำนวน มอก.บังคับ (แบ่งสีตามจำนวนห้องปฏิบัติการ) → รวมท้ายแท่ง</span></div>`);
-    $("#catTable").innerHTML = `<table class="nums"><tr><th>หมวด</th><th>มอก.บังคับรวม</th>${LG.map((x) => `<th>${x}</th>`).join("")}</tr>` +
-      cats.map((c) => `<tr><td>${esc(c.name)}</td><td>${c.total}</td>${c.bins.map((v) => `<td>${v}</td>`).join("")}</tr>`).join("") + `</table>`;
-    // ตัวเลขในแท่งที่แคบเกินไม่แสดง (ดูได้จากคำอธิบายเมื่อชี้และตาราง)
-    for (const s of document.querySelectorAll("#cats .seg")) if (s.scrollWidth > s.clientWidth) s.classList.add("nolbl");
+    if (ex) {
+      const bi = ex.bins.indexOf(Math.max(...ex.bins));
+      $("#howto").innerHTML = `<strong>วิธีอ่าน</strong> — ตัวเลขทุกช่องคือ<strong>จำนวน มอก.บังคับ</strong> (ไม่ใช่จำนวนห้องปฏิบัติการ) · ` +
+        `หัวคอลัมน์บอกว่า มอก. เหล่านั้นมีห้องปฏิบัติการได้รับการรับรองกี่แห่ง · ` +
+        `เช่น ช่อง "${esc(ex.name)}" × "${COLS[bi]}" = <strong>${ex.bins[bi]}</strong> หมายถึง หมวด${esc(ex.name)}มี มอก.บังคับ <strong>${ex.bins[bi]} รายการ</strong>ที่${COLS[bi]}`;
+    }
   }
 
   // ------------------------------------------------------------------ รายการ
@@ -285,7 +299,8 @@
   $("#hist").addEventListener("click", (e) => { const b = e.target.closest(".hcol"); if (b) applyFilter("", "=" + b.dataset.n); });
   $("#cats").addEventListener("click", (e) => {
     const b = e.target.closest("[data-ci]"); if (!b) return;
-    applyFilter(cats[b.dataset.ci].name, b.dataset.bin || "");
+    const ci = Number(b.dataset.ci);
+    applyFilter(ci < 0 ? "" : cats[ci].name, b.dataset.bin || "");
   });
   $("#listInfo").addEventListener("click", (e) => { if (e.target.id === "clearf") applyFilter("", ""); });
   renderAll();
