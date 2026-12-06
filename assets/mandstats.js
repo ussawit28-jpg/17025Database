@@ -131,25 +131,21 @@
   }
 
   // ------------------------------------------------------------------ ตารางระบายสี หมวด × ช่วงจำนวนห้อง
-  // ตัวเลขในช่อง = จำนวน มอก.บังคับ · สีเข้ม = จำนวน มอก. มาก (ไล่สีเดียว)
-  const RAMP = ["#cce3fd", "#9dc8f7", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#0e3d7e"];
+  // ตัวเลขในช่อง = จำนวน มอก.บังคับ · สีอ่อนประจำคอลัมน์: แดง = ไม่พบห้อง, ส้ม = 1 ห้อง, เขียว = 2–4 ห้อง, ฟ้า = 5 ห้องขึ้นไป
   const COLS = ["ไม่พบห้องปฏิบัติการ", "มี 1 ห้อง", "มี 2–4 ห้อง", "มี 5 ห้องขึ้นไป"];
   let cats = [];
   function renderCats(results) {
     cats = byCategory(results);
-    const maxV = Math.max(1, ...cats.flatMap((c) => c.bins));
-    const step = (v) => Math.min(RAMP.length - 1, Math.ceil((v / maxV) * RAMP.length) - 1);
     const selCat = $("#cat").value, selBin = $("#bin").value;
     const unit = `<span class="u">มอก.</span>`;
     const cell = (v, ci, bi, tip, extra = "") => {
       const on = selBin === (bi < 0 ? "" : BINS[bi].id) && selCat === (ci < 0 ? "" : cats[ci].name);
       const attrs = `data-ci="${ci}" data-bin="${bi < 0 ? "" : BINS[bi].id}" data-tip="${esc(tip)}" aria-label="${esc(tip)}"`;
       if (!v) return `<td class="hm zero${extra}"><button type="button" ${attrs}>–</button></td>`;
-      const k = step(v);
-      return `<td class="hm${extra}${on ? " sel" : ""}" style="background:${RAMP[k]};color:${k >= 4 ? "#fff" : "var(--ink)"}"><button type="button" ${attrs}>${v} ${unit}</button></td>`;
+      return `<td class="hm c${bi}${extra}${on ? " sel" : ""}"><button type="button" ${attrs}>${v} ${unit}</button></td>`;
     };
     const head = `<tr><th rowspan="2" class="hcat">หมวด</th><th colspan="4" class="hgrp">จำนวน มอก.บังคับ แยกตามจำนวนห้องปฏิบัติการที่ได้รับการรับรองต่อ มอก. 1 รายการ</th>` +
-      `<th rowspan="2" class="htot">รวม มอก.บังคับ<br>ในหมวด</th></tr><tr>${COLS.map((x) => `<th>${x}</th>`).join("")}</tr>`;
+      `<th rowspan="2" class="htot">รวม มอก.บังคับ<br>ในหมวด</th></tr><tr>${COLS.map((x, bi) => `<th class="c${bi}">${x}</th>`).join("")}</tr>`;
     const body = cats.map((c, ci) => `<tr class="${selCat === c.name && !selBin ? "selrow" : ""}"><th class="rcat"><button type="button" data-ci="${ci}" data-bin="" ` +
       `data-tip="${esc(`หมวด${c.name}: มอก.บังคับรวม ${c.total} รายการ`)}">${esc(c.name)}</button></th>` +
       c.bins.map((v, bi) => cell(v, ci, bi, `หมวด${c.name} · ${COLS[bi]}: มอก.บังคับ ${v} รายการ (${pct(v, c.total)} ของหมวด)`)).join("") +
@@ -160,12 +156,8 @@
       `<td class="tot"><button type="button" data-ci="-1" data-bin="">${all} ${unit}</button></td></tr>`;
     $("#cats").innerHTML = `<table class="heat">${head}${body}${foot}</table>`;
 
-    // คำอธิบายสี: ช่วงค่าจริงของแต่ละระดับ
-    const ranges = RAMP.map(() => []);
-    for (let v = 1; v <= maxV; v++) ranges[step(v)].push(v);
-    $("#legend").innerHTML = `<span class="lgtitle">สีของช่อง = จำนวน มอก. (ยิ่งเข้มยิ่งมาก):</span>` +
-      `<span class="lg"><i class="sw zero"></i>0</span>` +
-      ranges.map((r, k) => (r.length ? `<span class="lg"><i class="sw" style="background:${RAMP[k]}"></i>${r[0]}${r.length > 1 ? "–" + r[r.length - 1] : ""}</span>` : "")).join("");
+    $("#legend").innerHTML = `<span class="lgtitle">สีของช่องบอกช่วงจำนวนห้องปฏิบัติการ (ตัวเลขยังคงเป็นจำนวน มอก.):</span>` +
+      COLS.map((x, bi) => `<span class="lg"><i class="sw c${bi}"></i>${x}</span>`).join("");
 
     // วิธีอ่าน: ยกตัวอย่างจากช่องที่มากที่สุดของหมวดแรก (ตัวเลขจริง)
     const ex = cats[0];

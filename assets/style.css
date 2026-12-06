@@ -146,3 +146,11 @@ table.heat th.rcat { background: var(--card); }
   table.heat td.hm, table.heat td.tot { min-width: 72px; }
   table.heat th.rcat { max-width: 96px; font-size: .86rem; }
 }
+/* สีอ่อนประจำคอลัมน์ของตาราง หมวด × จำนวนห้อง (ตัวหนังสือสีเข้มอ่านง่าย) */
+.c0 { background: #fde2e2 !important; }
+.c1 { background: #ffe8cc !important; }
+.c2 { background: #daf2de !important; }
+.c3 { background: #dceafc !important; }
+table.heat tr:nth-child(2) th.c0, table.heat tr:nth-child(2) th.c1, table.heat tr:nth-child(2) th.c2, table.heat tr:nth-child(2) th.c3 { color: var(--ink); font-weight: 600; }
+table.heat td.hm { color: var(--ink); }
+.legend .sw.c0, .legend .sw.c1, .legend .sw.c2, .legend .sw.c3 { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15); }
