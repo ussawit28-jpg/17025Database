@@ -136,20 +136,28 @@
     cats = byCategory(results);
     const maxT = Math.max(1, ...cats.map((c) => c.total));
     const selCat = $("#cat").value, selBin = $("#bin").value;
-    $("#legend").innerHTML = BINS.map((b, i) => `<span class="lg"><i class="sw b${i}"></i>${b.name}</span>`).join("");
+    const LG = ["ไม่พบห้องปฏิบัติการ", "มี 1 ห้อง", "มี 2–4 ห้อง", "มี 5 ห้องขึ้นไป"];
+    $("#legend").innerHTML = `<span class="lgtitle">สีบอกว่า มอก. นั้นมีห้องปฏิบัติการที่ได้รับการรับรองกี่แห่ง:</span>` +
+      BINS.map((b, i) => `<span class="lg"><i class="sw b${i}"></i>${LG[i]}</span>`).join("");
+    // วิธีอ่าน: ยกตัวอย่างจากหมวดแรก (ตัวเลขจริง)
+    const ex = cats[0];
+    $("#howto").innerHTML = ex ? `<strong>วิธีอ่าน</strong> — ตัวเลข<u>ในแท่ง</u>และ<u>ท้ายแท่ง</u>เป็น<strong>จำนวน มอก.บังคับ</strong> (ไม่ใช่จำนวนห้อง) ` +
+      `เช่น หมวด${esc(ex.name)} มี มอก.บังคับรวม <strong>${ex.total} รายการ</strong> แบ่งเป็น ` +
+      ex.bins.map((v, i) => (v ? `${LG[i]} <strong>${v}</strong> รายการ` : "")).filter(Boolean).join(" · ") : "";
     $("#cats").innerHTML = cats.map((c, ci) => {
       const segs = c.bins.map((v, bi) => {
         if (!v) return "";
-        const tip = `${c.name} · ${BINS[bi].name}: ${v} จาก ${c.total} รายการ (${pct(v, c.total)})`;
+        const tip = `หมวด${c.name}: มอก.บังคับ ${v} จาก ${c.total} รายการ (${pct(v, c.total)}) ${LG[bi]}`;
         const on = selCat === c.name && selBin === BINS[bi].id;
         return `<button type="button" class="seg b${bi}${on ? " sel" : ""}" style="flex-grow:${v}" data-ci="${ci}" data-bin="${BINS[bi].id}" data-tip="${esc(tip)}" aria-label="${esc(tip)}">` +
           `${v}</button>`;
       }).join("");
-      const tip = `${c.name}: ${c.total} รายการ · ` + c.bins.map((v, bi) => `${BINS[bi].short} ห้อง ${v}`).join(" · ");
+      const tip = `หมวด${c.name}: มอก.บังคับรวม ${c.total} รายการ — ` + c.bins.map((v, bi) => `${LG[bi]} ${v}`).join(" · ");
       return `<div class="crow${selCat === c.name ? " sel" : ""}"><button type="button" class="cname" data-ci="${ci}" data-tip="${esc(tip)}">${esc(c.name)}</button>` +
-        `<div class="ctrack"><div class="cbar" style="width:${(c.total / maxT) * 100}%">${segs}</div><span class="ctot">${c.total}</span></div></div>`;
+        `<div class="ctrack"><div class="cbar" style="width:calc((100% - 90px) * ${(c.total / maxT).toFixed(4)})">${segs}</div><span class="ctot">${c.total} <span class="muted">มอก.</span></span></div></div>`;
     }).join("");
-    $("#catTable").innerHTML = `<table class="nums"><tr><th>หมวด</th><th>รวม</th>${BINS.map((b) => `<th>${b.name}</th>`).join("")}</tr>` +
+    $("#cats").insertAdjacentHTML("afterbegin", `<div class="crow chead"><span>หมวด</span><span>จำนวน มอก.บังคับ (แบ่งสีตามจำนวนห้องปฏิบัติการ) → รวมท้ายแท่ง</span></div>`);
+    $("#catTable").innerHTML = `<table class="nums"><tr><th>หมวด</th><th>มอก.บังคับรวม</th>${LG.map((x) => `<th>${x}</th>`).join("")}</tr>` +
       cats.map((c) => `<tr><td>${esc(c.name)}</td><td>${c.total}</td>${c.bins.map((v) => `<td>${v}</td>`).join("")}</tr>`).join("") + `</table>`;
     // ตัวเลขในแท่งที่แคบเกินไม่แสดง (ดูได้จากคำอธิบายเมื่อชี้และตาราง)
     for (const s of document.querySelectorAll("#cats .seg")) if (s.scrollWidth > s.clientWidth) s.classList.add("nolbl");
