@@ -54,3 +54,8 @@ def test_search_form():
 def test_lab_code_before_reference_is_inhouse():
     t = "- WI-EIE-WW-03 based on\nStandard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 5220B"
     assert keys(t) == [("IN-HOUSE WI-EIE-WW-03", "หลัก"), ("APHA 5220B", "ถูกอ้างถึง")]
+
+
+def test_old_iec_number_alias():
+    d = extract("IEC 227-2:1979/AMD2:1995")[0]
+    assert d["key"] == "IEC 227-2" and "IEC 60227-2" in d["aliases"]

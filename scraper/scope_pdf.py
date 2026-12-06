@@ -228,9 +228,12 @@ def _find_header(lines: list[Line], kind_hint: str | None):
             else:
                 break
         text = " ".join(b.text for b in band)
-        has_field = bool(HEAD_FIELD.search(text) or re.search(r"สาขาการ", text))
+        has_field = bool(HEAD_FIELD.search(text) or re.search(r"สาขาการ|\(\S.*field\)", text, re.I))
+        has_param = bool(HEAD_PARAM.search(text) or re.search(r"\(Parameter\)", text, re.I))
         has_method = bool(HEAD_METHOD.search(text))
-        if has_field and has_method:
+        has_cmc = bool(HEAD_CMC.search(text))
+        # ต้องพบหัวคอลัมน์อย่างน้อย 2 ใน 4 ชนิด (บางหน้าพิมพ์หัวตารางไม่ครบหรือพิมพ์ผิด)
+        if sum([has_field, has_param, has_method, has_cmc]) >= 2 and (has_param or has_method):
             return band[0].top, max(b.bottom for b in band), text
     return None
 
@@ -298,8 +301,9 @@ def analyse_page(page, pno: int, kind_hint: str | None) -> tuple[PageInfo, list[
     if len(keep) >= 3:
         info.has_rules = True
         info.columns = list(zip(keep[:-1], keep[1:]))
-        # ตัดคอลัมน์ที่ไม่มีหัวตาราง (เช่น ขอบแคบ ๆ) ออก
-        if hcols:
+        expected = {"calibration": 4, "testing": 3}.get(kind_hint or "")
+        # ตัดคอลัมน์ที่ไม่มีหัวตาราง (เช่น ขอบแคบ ๆ) ออก — ยกเว้นจำนวนคอลัมน์ตรงกับที่คาดอยู่แล้ว
+        if hcols and len(info.columns) != expected:
             named = []
             for x0, x1 in info.columns:
                 if any(x0 - 2 <= (h[1] + h[2]) / 2 <= x1 + 2 for h in hcols):
@@ -427,8 +431,8 @@ def page_rows(page, pno: int, kind_hint: str | None) -> tuple[PageInfo, list[Row
 # ---------------------------------------------------------------- หัวกระดาษ
 
 HEADER_PATTERNS = {
-    "certificate_no": r"(?:ใบรับรองเลขที่|Certification\s+No\.?)\s*[:：]?\s*([0-9๐-๙]{2}\s*-\s*[A-Z]{2}\s*[0-9๐-๙]{3,5})",
-    "accreditation_no": r"หมายเลขการรับรองที่\s*[:：]?\s*(?:ทดสอบ|สอบเทียบ)\s*([0-9๐-๙]{1,4})",
+    "certificate_no": r"(?:ใบรับรองเลขที่|Certification\s+No\.?)\s*[:：]?\s*([0-9๐-๙]{2}\s*-\s*[A-Z]{2}\s*[0-9๐-๙Xx]{3,5}|[0-9๐-๙]{2}[A-Z]\d{3}/\d{3,5})",
+    "accreditation_no": r"หมายเลขการรับรองที่\s*[:：]?\s*(?:ทดสอบ|สอบเทียบ)\s*([0-9๐-๙]{1,4}|[Xx]{3,4})",
     "issue_no": r"ฉบับที่\s*[:：]?\s*([0-9๐-๙]{1,3})",
     "valid_from": r"ออกให้ตั้งแต่วันที่\s*(.+?)\s*ถึงวันที่",
     "valid_to": r"ถึงวันที่\s*(\d{1,2}\s+\S+\s+(?:พ\.ศ\.\s*)?\d{4})",
@@ -444,6 +448,9 @@ def parse_header(lines: list[Line], body_top: float | None) -> dict:
             v = re.sub(r"\s+", " ", m.group(1)).strip().translate(THAI_DIGITS)
             if k == "certificate_no":
                 v = v.replace(" ", "")
+            if "x" in v.lower():
+                out.setdefault("template_values", []).append(k)  # ค่าแม่แบบค้าง เช่น 26-LB00XX
+                continue
             if k in ("accreditation_no",):
                 v = v.zfill(4)
             if k == "issue_no":
@@ -497,6 +504,7 @@ def read_scope(path: str, kind_hint: str | None = None) -> ScopeResult:
         raw_rows: list[Row] = []
         ncols = set()
         for i, page in enumerate(pdf.pages):
+            page = page.dedupe_chars(tolerance=1)  # ตัวอักษรซ้ำจากตัวหนาจำลอง
             info, rows, lines = page_rows(page, i + 1, kind_hint)
             if i == 0:
                 res.header = parse_header(lines, info.body_top or None)

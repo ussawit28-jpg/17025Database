@@ -70,7 +70,7 @@ ORGS: list[Org] = [
     Org("GSO", r"GSO", "dash_year", number=r"\d+"),
     Org("UN R", r"(?:UN\s*/?\s*ECE|UNECE|UN|ECE)\s*(?:Regulation|Reg\.)?\s*(?:No\.?)?\s*R?", "un",
         number=r"\d+(?:-[A-Z])?"),
-    Org("FMVSS", r"FMVSS\s*(?:No\.?)?", "simple", number=r"\d+[a-z]?"),
+    Org("FMVSS", r"(?:FMVSS|Federal\s+Motor\s+Vehicle\s+Safety\s+Standard)\s*(?:No\.?)?", "simple", number=r"\d+[a-z]?"),
     Org("OIML", r"OIML", "colon", number=r"[RDG]\s?\d+(?:-\d+)*"),
     Org("EURAMET cg-", r"EURAMET\s*(?:/\s*)?(?:Calibration\s+Guide\s*(?:No\.?)?|cg\s*-?)", "simple",
         number=r"\d+"),
@@ -79,7 +79,7 @@ ORGS: list[Org] = [
         number=r"\d+(?:-\d+)?"),
     Org("ILAC", r"ILAC\s*-?", "simple", number=r"[GP]\s?\d+"),
     Org("AOAC", r"AOAC[\s\S]{0,80}?", "simple", number=r"\d{3,4}\.\d{2}(?![\d])"),
-    Org("US EPA", r"(?:US\s*)?EPA\s*(?:Method)?", "simple", number=r"\d+(?:\.\d+)?[A-Z]?"),
+    Org("US EPA", r"(?:U\.?S\.?\s*)?EPA\s*,?\s*(?:Compendium\s+)?(?:Method)?", "simple", number=r"(?:TO-)?\d+(?:\.\d+)?[A-Z]?"),
     Org("APHA", r"(?:(?:APHA|AWWA|Standard\s+Methods\s+for\s+the\s+Examination)[\s\S]{0,200}?(?:Part|Section|Method)|SM)",
         "simple", number=r"\d{4}(?:\s?-?\s?[A-Z][A-Za-z0-9+\-]*)?(?:\s?[A-H](?:\.\d+)?)?(?![\d])"),
     Org("SASO", r"SASO", "dash_year", number=r"\d+"),
@@ -115,8 +115,14 @@ ORGS: list[Org] = [
     Org("ASME BPVC", r"ASME\s*BPVC[^\n]{0,80}?Method", "simple", number=r"S[AE]-\d+"),
     Org("EGAT", r"EGAT", "simple", number=r"[A-Z]{2,4}(?=\s*ed\.?\s*\d)"),
     Org("CEC", r"CEC", "simple", number=r"[A-Z]-\d+(?=-\d{2}\b)"),
+    Org("NBTC TS", r"(?:NBTC\s*TS|กสทช\.?\s*มท\.?)", "dash_year", number=r"\d{4}"),
+    Org("CPSC", r"(?:US\s*)?CPSC\s*-?\s*", "simple", number=r"CH-[A-Z]\d{4}-\d+(?:\.\d+)?"),
+    Org("ETSI", r"ETSI\s*(?:TS|EN|TR|ES)?", "simple", number=r"\d{3}\s?\d{3}(?:-\d+)*"),
+    Org("3GPP TS", r"3GPP\s*TS", "simple", number=r"\d{2}\.\d{3}(?:-\d+)?"),
+    Org("Ph. Eur.", r"(?:European\s+Pharmacopoeia|Ph\.?\s*Eur\.?)", "simple", number=r"\d{1,2}\.\d"),
+    Org("ANSI/AAMI", r"ANSI\s*/\s*AAMI", "colon", number=r"[A-Z]{1,3}\s?\d+(?:-\d+)?"),
     Org("SAE", r"SAE", "simple", number=r"[JA]\s?\d+"),
-    Org("AATCC", r"AATCC(?:\s*TM)?", "dash_year", number=r"\d+"),
+    Org("AATCC", r"AATCC(?:\s*(?:TM|test\s+method|Test\s+Method))?", "dash_year", number=r"\d+"),
     Org("IS", r"IS", "colon", number=r"\d+(?:\s*\(Part\s*\d+\))?"),
     Org("MS", r"MS", "colon", number=r"\d+(?:-\d+)*"),
     Org("SNI", r"SNI", "colon", number=r"\d+(?:-\d+)*"),
@@ -155,7 +161,7 @@ class Std:
 
 
 # องค์กรที่คำนำหน้าเป็นคำภาษาอังกฤษทั่วไป ให้จับแบบไม่สนตัวพิมพ์เล็ก/ใหญ่
-_CASE_INSENSITIVE = {"EURAMET cg-", "INMETRO", "USP", "Telcordia GR", "PEA", "MEA", "ICUMSA", "NIST", "AOAC", "APHA", "FDA BAM", "US EPA", "UN R"}
+_CASE_INSENSITIVE = {"EURAMET cg-", "INMETRO", "USP", "Telcordia GR", "PEA", "MEA", "ICUMSA", "FMVSS", "Ph. Eur.", "AATCC", "NIST", "AOAC", "APHA", "FDA BAM", "US EPA", "UN R"}
 
 
 def _compile():
@@ -213,6 +219,8 @@ def _split_year(num: str, style: str) -> str:
 def _family(org: Org, num: str) -> str:
     if org.canonical in ("ASTM", "FMVSS", "ILAC", "AOAC", "US EPA", "SAE", "KS", "JASO", "CNS",
                          "FDA BAM", "AATCC", "GSO", "GSO ECE", "SASO", "INMETRO"):
+        return f"{org.canonical} {num}"
+    if org.canonical in ("NBTC TS", "CPSC", "ETSI", "3GPP TS", "Ph. Eur.", "ANSI/AAMI"):
         return f"{org.canonical} {num}"
     if org.canonical in ("UKAS LAB", "SMM", "ICUMSA", "ASME BPVC", "EGAT", "CEC"):
         return f"{org.canonical} {num}"
@@ -295,6 +303,8 @@ def find_standards(text: str) -> list[Std]:
                     num = re.sub(r"/[A-Z]\d+(?:\.\d+)*M?$", "", num)  # E8/E8M -> E8
                 if org.canonical == "USP":
                     num = "<" + re.sub(r"\D", "", num) + ">"
+                if org.canonical == "ETSI":
+                    num = re.sub(r"^(\d{3})(\d{3})", r"\1 \2", num.replace(" ", ""))
                 if org.canonical in ("SMM", "ICUMSA"):
                     num = re.sub(r"[\s]", "", num)
                     num = re.sub(r"^(SPS|GS)-?", r"\1-", num) if org.canonical == "ICUMSA" else num
@@ -317,6 +327,11 @@ def find_standards(text: str) -> list[Std]:
                 family = _family(org, num)
                 end = _consume_tail(text, m.end())
                 aliases = [f"{a} {num}" for a in org.aliases_from]
+                # เลข IEC แบบเก่าก่อนปี 2540 (1997) ไม่มี 60000 นำหน้า เช่น IEC 227-2 = IEC 60227-2
+                if org.canonical in ("IEC", "BS EN IEC", "EN IEC", "IEC/EN") or "IEC" in org.aliases_from:
+                    mm = re.match(r"(\d{1,4})((?:-.*)?)$", num)
+                    if mm and int(mm.group(1)) < 1000:
+                        aliases.append(f"IEC {60000 + int(mm.group(1))}{mm.group(2)}")
             raw = text[m.start():end].strip()
             found.append(Std(raw=raw, key=key, family=family, role=ROLE_MAIN, org=org.canonical,
                              aliases=aliases, start=m.start(), end=end))
