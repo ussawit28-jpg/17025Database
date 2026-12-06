@@ -191,3 +191,29 @@ td.num { text-align: right; font-variant-numeric: tabular-nums; }
   .tis-item > summary { grid-template-columns: 2em minmax(0, 1fr) 7.5em; }
   .tis-item .tbar { display: none; }
 }
+/* แลปมาตรา 5: มอก.บังคับ */
+details.nomand { margin: 6px 0; }
+details.nomand ul { columns: 2 20em; margin: 6px 0; padding-left: 1.2em; font-size: .9rem; }
+/* หน้าค้นหา: ภาพรวมตามกลุ่มรับรอง */
+details#fieldViz > summary { cursor: pointer; list-style: revert; }
+details#fieldViz > summary h2 { display: inline; }
+.fgrid { display: grid; grid-template-columns: 1fr 1fr minmax(200px, .6fr); gap: 18px; margin-top: 8px; }
+@media (max-width: 900px) { .fgrid { grid-template-columns: 1fr; } }
+.fgroup h3 { font-size: 1rem; margin: 2px 0 2px; }
+.ftotal { margin: 0 0 6px; }
+.ftotal strong { font-size: 1.5rem; }
+.flist { display: flex; flex-direction: column; gap: 2px; }
+.frow { display: grid; grid-template-columns: minmax(9em, 13em) 1fr 3em; align-items: center; gap: 8px; width: 100%;
+  background: none; border: 0; padding: 2px 4px; border-radius: 4px; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.frow:hover:not(:disabled), .frow:focus-visible { background: #f2f5f9; }
+.frow:disabled { cursor: default; color: var(--muted); }
+.frow .fname { font-size: .92rem; line-height: 1.25; }
+.frow .fbar { height: 14px; background: #f3f5f8; border-radius: 3px; overflow: hidden; }
+.frow .fbar i { display: block; height: 100%; border-radius: 3px; }
+.frow .fbar i.g1 { background: #9cc2ef; }
+.frow .fbar i.g2 { background: #8fd19e; }
+.frow .fn { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.tile.fcal { width: 100%; text-align: left; font: inherit; color: inherit; cursor: pointer; background: #fff4e5; border-color: #f5d3a6; }
+.tile.fcal .tvalue { color: #8a4b00; }
+.tile.fcal:hover { box-shadow: 0 0 0 2px #f5d3a6; }
+.fother { margin: 12px 0 4px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }

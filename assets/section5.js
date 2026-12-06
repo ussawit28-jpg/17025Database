@@ -14,6 +14,7 @@
 
   // ------------------------------------------------------------------ ข้อมูล
   const rows = S.rows.map((r) => Object.fromEntries(S.row_fields.map((k, i) => [k, r[i]])));
+  // (r.mand เติมหลังโหลดรายการ มอก.บังคับ ด้านล่าง)
   const labById = new Map(D.labs.map((l, i) => [l.id, i]));
   const L17 = (id) => D.labs[labById.get(id)];
   const testingTotal = D.labs.filter((l) => l.type === "testing").length;
@@ -86,7 +87,12 @@
     });
     return { map, problems };
   }
-  const MP = await loadMapping();
+  // มอก.บังคับ (Google Sheet เดียวกับหน้า รายการ มอก.บังคับ) — เลขตรงกัน และ (แถวใน Sheet ไม่ระบุเล่ม = ทุกเล่ม | เล่มตรงกันพอดี)
+  const [MP, M] = await Promise.all([loadMapping(), C.loadMandatory().catch((e) => ({ items: [], rules: new Map(), error: e.message }))]);
+  const mandOk = M.items.length > 0;
+  const isMand = (num, part) => { const r = mandOk && M.rules.get(String(num)); return !!r && (r.all || (!!part && r.parts.has(part))); };
+  for (const r of rows) r.mand = isMand(r.num, r.part);
+  const MAND_CHIP = `<span class="chip mand" title="อยู่ในรายการ มอก.บังคับ (Google Sheet)">มอก.บังคับ</span>`;
   const MAP = MP.csv ? parseMapping(MP.csv) : { map: new Map(), problems: [] };
 
   // ผลการจับคู่สุดท้ายของแต่ละแลป (ตารางจับคู่ชนะการจับคู่อัตโนมัติ)
@@ -121,8 +127,8 @@
   let V; // มุมมองปัจจุบัน
   function compute() {
     const on = new Set([...document.querySelectorAll("#stfilter input:checked")].map((x) => x.dataset.st));
-    const noExp = $("#noexpired").checked;
-    const sel = rows.filter((r) => on.has(stOf(r)) && !(noExp && expired(r)));
+    const noExp = $("#noexpired").checked, mOnly = $("#mandonly").checked && mandOk;
+    const sel = rows.filter((r) => on.has(stOf(r)) && !(noExp && expired(r)) && (!mOnly || r.mand));
     const byLab = new Map(), byTis = new Map();
     for (const r of sel) {
       if (!byLab.has(r.lab)) byLab.set(r.lab, []);
@@ -133,9 +139,9 @@
       if (!t.name && r.tis_name) t.name = r.tis_name;
       t.rows.push(r); t.labs.add(r.lab);
     }
-    const tis = [...byTis.values()].map((t) => ({ ...t, n: t.labs.size, n17: [...t.labs].filter((li) => KINDS[labs[li].kind].counted).length }))
+    const tis = [...byTis.values()].map((t) => ({ ...t, mand: isMand(t.num, t.part), n: t.labs.size, n17: [...t.labs].filter((li) => KINDS[labs[li].kind].counted).length }))
       .sort((a, b) => b.n - a.n || Number(a.num) - Number(b.num) || (a.part || "").localeCompare(b.part || ""));
-    return { sel, byLab, tis, on };
+    return { sel, byLab, tis, on, mOnly };
   }
 
   // ------------------------------------------------------------------ ตัวเลขสรุป
@@ -150,7 +156,12 @@
       tile("ห้องปฏิบัติการทดสอบ 17025 ทั้งหมด", num(testingTotal), "ห้อง (ตามหมายเลขการรับรอง)") +
       tile("ในจำนวนนี้ขึ้นทะเบียนมาตรา 5", num(t17), `ห้อง · ${pct(t17, testingTotal)} ของห้องทดสอบ 17025 (นับเฉพาะที่จับคู่ได้)`, "good") +
       tile("แลปมาตรา 5 ในไฟล์", num(labIdx.length), "แลป (ตามสถานะที่เลือก) — ดูผลจับคู่ด้านล่าง") +
-      tile("มาตรฐานที่มีแลปมาตรา 5", num(V.tis.length), `มอก. (นับตามเลขและเล่ม) จาก ${num(V.sel.length)} แถว`);
+      tile(V.mOnly ? "มอก.บังคับที่มีแลปมาตรา 5" : "มาตรฐานที่มีแลปมาตรา 5", num(V.tis.length),
+        `มอก. (นับตามเลขและเล่ม) จาก ${num(V.sel.length)} แถว` + (mandOk && !V.mOnly ? ` · เป็น มอก.บังคับ ${num(V.tis.filter((t) => t.mand).length)}` : ""));
+    $("#mandsrc").innerHTML = !mandOk ? `<span class="badge warn">โหลดรายการ มอก.บังคับ ไม่ได้${M.error ? " (" + esc(M.error) + ")" : ""} — ใช้ตัวกรองนี้ไม่ได้</span>` :
+      `มอก.บังคับ จากรายการใน Google Sheet (${M.source === "live" ? "ดึงสด" : "สำเนาเมื่อ " + fmtDate(M.fetched_at)}${M.error ? ` <span class="badge warn">${esc(M.error)}</span>` : ""}) ` +
+      `${num(M.items.length)} รายการ · จับคู่ตามเลข มอก.: แถวใน Sheet ที่ไม่ระบุเล่มนับทุกเล่ม แถวที่ระบุเล่มนับเฉพาะเล่มนั้น ไม่สนปี` +
+      (V.mOnly ? ` · <strong>กำลังแสดงเฉพาะ มอก.บังคับ</strong>` : "");
   }
 
   // แถบแบ่งส่วน: แลปมาตรา 5 แยกตามผลการจับคู่
@@ -163,7 +174,7 @@
       return `<button type="button" class="mseg ${KINDS[k].cls}" style="flex-grow:${cnt[k]}" data-k="${k}" data-tip="${esc(tip)}" aria-label="${esc(tip)}">${cnt[k]}</button>`;
     }).join("");
     $("#matchbar").innerHTML = `<p class="lead"><strong>${num(cnt.exact + cnt.mapped)} จาก ${num(total)} แลปมาตรา 5 (${pct(cnt.exact + cnt.mapped, total)})</strong> จับคู่กับห้องปฏิบัติการ 17025 ได้ ·
-      ตัวเลขในแถบ = จำนวนแลปมาตรา 5</p><div class="mbar">${segs}</div>
+      ตัวเลขในแถบ = จำนวนแลปมาตรา 5${V.mOnly ? " ที่ขึ้นทะเบียน มอก.บังคับ อย่างน้อย 1 รายการ" : ""}</p><div class="mbar">${segs}</div>
       <div class="legend">${KORDER.filter((k) => cnt[k]).map((k) => `<span class="lg"><i class="sw ${KINDS[k].cls}"></i>${KINDS[k].name} <strong>${cnt[k]}</strong> แลป</span>`).join("")}</div>
       <p class="muted small">แลปที่ "ไม่พบ" ส่วนหนึ่งเป็นหน่วยงานที่แต่งตั้งตามหลักเกณฑ์เก่า (ไม่ต้องมี 17025) หรือชื่อในสองฐานข้อมูลเขียนต่างกัน · คลิกแถบเพื่อดูรายชื่อ</p>`;
     for (const s of document.querySelectorAll("#matchbar .mseg")) if (s.scrollWidth > s.clientWidth) s.classList.add("nolbl");
@@ -188,17 +199,27 @@
     $("#tisInfo").innerHTML = q && q.bad ? `<span class="badge warn">อ่านเลข มอก. ในช่องค้นหาไม่ได้</span>` :
       `แสดง ${num(Math.min(view.length, tisShown))} จาก ${num(view.length)} มาตรฐาน${view.length < V.tis.length ? ` (ทั้งหมด ${num(V.tis.length)})` : ""} · ` +
       `ตัวเลข = จำนวนแลปมาตรา 5 ที่ขึ้นทะเบียนมาตรฐานนั้น (นับแลปไม่ซ้ำ) · คลิกเพื่อดูรายชื่อ` +
+      (V.mOnly ? mandCoverage() : "") +
       `<span class="legend inline"><span class="lg"><i class="sw tall"></i>แลปมาตรา 5 ทั้งหมด</span><span class="lg"><i class="sw t17"></i>ในจำนวนนี้จับคู่กับ 17025 ได้</span></span>`;
     const one = view.length === 1;
     $("#tisList").innerHTML = `<div class="trank">` + view.slice(0, tisShown).map((x, i) => {
       const w = (x.n / maxN) * 100, w17 = (x.n17 / maxN) * 100;
       return `<details class="tis-item"${one ? " open" : ""} data-k="${esc(x.num + "|" + (x.part || ""))}"><summary>
-        <span class="rk">${i + 1}</span><span class="tl"><strong>${esc(tisLabel(x.num, x.part))}</strong> <span class="muted">${esc(x.name)}</span></span>
+        <span class="rk">${i + 1}</span><span class="tl"><strong>${esc(tisLabel(x.num, x.part))}</strong>${x.mand ? " " + MAND_CHIP : ""} <span class="muted">${esc(x.name)}</span></span>
         <span class="tbar" title="แลปมาตรา 5 ${x.n} แลป · จับคู่กับ 17025 ได้ ${x.n17} แลป"><i class="all" style="width:${w}%"></i><i class="m17" style="width:${w17}%"></i></span>
         <span class="tn"><strong>${x.n}</strong> แลป <span class="muted">(17025 ${x.n17})</span></span></summary>
         <div class="tis-body"></div></details>`;
     }).join("") + `</div>` + (view.length > tisShown ? `<p><button type="button" id="tisMore" class="ghost small">แสดงเพิ่ม (${num(view.length - tisShown)} มาตรฐาน)</button></p>` : "");
     if (one) fillTis(document.querySelector("#tisList details"));
+  }
+  // มอก.บังคับ แต่ละรายการใน Sheet มีแลปมาตรา 5 (ตามตัวกรองปัจจุบัน) หรือไม่
+  function mandCoverage() {
+    const have = (x) => V.tis.some((t) => t.num === x.number && (x.part == null || t.part === x.part));
+    const none = M.items.filter((x) => !have(x));
+    return ` · มอก.บังคับใน Sheet ${num(M.items.length)} รายการ: มีแลปมาตรา 5 ${num(M.items.length - none.length)} รายการ, ` +
+      `<strong>ไม่มีแลปมาตรา 5 ${num(none.length)} รายการ</strong>` +
+      (none.length ? `<details class="nomand"><summary>ดูรายการ มอก.บังคับ ที่ไม่มีแลปมาตรา 5 (ตามตัวกรอง)</summary><ul>${none.map((x) =>
+        `<li>${esc(x.raw)} ${esc(x.name || "")}${x.category ? ` <span class="muted">(${esc(x.category)})</span>` : ""}</li>`).join("")}</ul></details>` : "");
   }
   function kindChip(l) { return `<span class="kchip ${KINDS[l.kind].cls}">${esc(KINDS[l.kind].name)}</span>`; }
   function lab17Html(l) {
@@ -256,14 +277,14 @@
   function renderLabs() {
     const view = labView();
     $("#labInfo").textContent = `แสดง ${num(Math.min(view.length, labShown))} จาก ${num(view.length)} แลป · เรียงตามจำนวนมาตรฐานที่ขึ้นทะเบียน`;
-    $("#labList").innerHTML = `<table><tr><th>แลป (ชื่อในไฟล์มาตรา 5)</th><th>ผลการจับคู่</th><th>ห้องปฏิบัติการ 17025 / ข้อเสนอ</th><th>จำนวน มอก.</th><th>สถานะในไฟล์ (แถว)</th></tr>` +
+    $("#labList").innerHTML = `<table><tr><th>แลป (ชื่อในไฟล์มาตรา 5)</th><th>ผลการจับคู่</th><th>ห้องปฏิบัติการ 17025 / ข้อเสนอ</th><th>จำนวน มอก.</th>${mandOk && !V.mOnly ? "<th>เป็น มอก.บังคับ</th>" : ""}<th>สถานะในไฟล์ (แถว)</th></tr>` +
       view.slice(0, labShown).map((li) => {
         const l = labs[li], rs = V.byLab.get(li);
-        const nT = new Set(rs.map(tisKey)).size, sc = {};
+        const nT = new Set(rs.map(tisKey)).size, nM = new Set(rs.filter((r) => r.mand).map(tisKey)).size, sc = {};
         for (const r of rs) sc[stOf(r)] = (sc[stOf(r)] || 0) + 1;
         return `<tr><td>${esc(s5name(l))}</td><td>${kindChip(l)}${l.calibOnly ? `<div class="muted small">ชื่อตรงกับห้องสอบเทียบเท่านั้น</div>` : ""}` +
           `${l.mapNote ? `<div class="muted small">${esc(l.mapNote)}</div>` : ""}</td>` +
-          `<td>${lab17Html(l) || nearHtml(l) || '<span class="muted">-</span>'}</td><td class="num">${nT}</td>` +
+          `<td>${lab17Html(l) || nearHtml(l) || '<span class="muted">-</span>'}</td><td class="num">${nT}</td>${mandOk && !V.mOnly ? `<td class="num">${nM || '<span class="muted">0</span>'}</td>` : ""}` +
           `<td>${Object.entries(sc).map(([s, n]) => `${esc(s)} ${n}`).join("<br>")}</td></tr>`;
       }).join("") + `</table>` + (view.length > labShown ? `<p><button type="button" id="labMore" class="ghost small">แสดงเพิ่ม (${num(view.length - labShown)} แลป)</button></p>` : "");
   }
@@ -291,23 +312,25 @@
   const ymd = () => { const d = new Date(), p = (n) => String(n).padStart(2, "0"); return `${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}`; };
   const aboutSheet = () => ({ name: "เกี่ยวกับข้อมูล", widths: [30, 90], rows: [["รายการ", "ค่า"],
     ["สถานะที่นับ", [...V.on].join(", ")],
+    ["เฉพาะ มอก.บังคับ", V.mOnly ? "ใช่" : "ไม่ (ทุกมาตรฐาน; คอลัมน์ มอก.บังคับ บอกว่ารายการใดเป็น มอก.บังคับ)"],
+    ["รายการ มอก.บังคับ", mandOk ? `Google Sheet (${M.source === "live" ? "ดึงสด" : "สำเนา"} ${fmtDate(M.fetched_at)}) ${M.items.length} รายการ; แถวที่ไม่ระบุเล่มนับทุกเล่ม ไม่สนปี` : "โหลดไม่ได้"],
     ["ไม่นับแถวที่เลยวันหมดอายุ", $("#noexpired").checked ? "ใช่" : "ไม่ (นับ แต่ติดป้าย)"],
     ["การจับคู่", "ชื่อตรงกันพอดีหลังตัดเว้นวรรค/บริษัท/จำกัด/มหาชน/โดย/เครื่องหมายวรรคตอน เฉพาะห้องทดสอบ + ตารางจับคู่ที่ผู้ดูแลระบุ; ชื่อใกล้เคียงไม่นับ"],
     ["ข้อมูลมาตรา 5 (วางไฟล์ล่าสุด)", fmtDate(S.files.map((f) => f.first_seen).sort().pop())],
     ["ข้อมูล 17025 ณ", fmtDate(D.checked_at)], ["ส่งออกเมื่อ", fmtDate(new Date().toISOString())],
     ["ข้อควรทราบ", "ข้อมูลมาตรา 5 จากไฟล์ Excel ของ สมอ. ข้อมูล 17025 อ่านอัตโนมัติ การจับคู่ใช้ชื่อเท่านั้น ควรตรวจกับต้นฉบับก่อนใช้อ้างอิงทางราชการ"]] });
   function exportTis() {
-    const out = [["มอก.", "ชื่อ มอก.", "จำนวนแลปมาตรา 5", "จับคู่กับ 17025 ได้", "แลป (ชื่อในไฟล์มาตรา 5)", "ผลการจับคู่", "ห้องปฏิบัติการ 17025",
+    const out = [["มอก.", "มอก.บังคับ", "ชื่อ มอก.", "จำนวนแลปมาตรา 5", "จับคู่กับ 17025 ได้", "แลป (ชื่อในไฟล์มาตรา 5)", "ผลการจับคู่", "ห้องปฏิบัติการ 17025",
       "หมายเลขการรับรอง", "สถานะการแต่งตั้ง", "วันที่หมดอายุ (ภาคผนวก ก.)", "เลยวันหมดอายุ", "รายการที่ทดสอบได้", "ประกาศราชกิจจาฯ", "วันที่ประกาศ", "จังหวัด", "ไฟล์/แถว"]];
     for (const t of tisView()) {
       for (const r of t.rows) {
         const l = labs[r.lab], xs = l.ids.map(L17).filter(Boolean);
-        out.push([tisLabel(t.num, t.part), t.name, String(t.n), String(t.n17), s5name(l), KINDS[l.kind].name, xs.map((x) => x.name).join("\n"),
+        out.push([tisLabel(t.num, t.part), t.mand ? "ใช่" : "", t.name, String(t.n), String(t.n17), s5name(l), KINDS[l.kind].name, xs.map((x) => x.name).join("\n"),
           xs.map((x) => `${TYPE_TH[x.type]} ${x.accreditation_no}`).join("\n"), stOf(r), r.expiry_raw, expired(r) ? "ใช่" : "", r.items, r.gazette,
           r.gazette_date, r.province, `${(S.files[r.file] || {}).sheet || ""} แถว ${r.file_row}`]);
       }
     }
-    XLSX.download([{ name: "แลปมาตรา 5 ตาม มอก.", rows: out, widths: [18, 36, 10, 10, 40, 24, 40, 14, 14, 22, 8, 40, 18, 14, 14, 18] }, aboutSheet()],
+    XLSX.download([{ name: "แลปมาตรา 5 ตาม มอก.", rows: out, widths: [18, 10, 36, 10, 10, 40, 24, 40, 14, 14, 22, 8, 40, 18, 14, 14, 18] }, aboutSheet()],
       `section5-labs-${ymd()}.xlsx`);
   }
   function exportMap() {
@@ -340,9 +363,13 @@
 
   // ------------------------------------------------------------------ เริ่ม
   $("#mk").insertAdjacentHTML("beforeend", KORDER.map((k) => `<option value="${k}">${esc(KINDS[k].name)}</option>`).join(""));
+  const hp = new URLSearchParams(location.hash.slice(1));
   function renderAll() { V = compute(); renderTiles(); renderMatchBar(); tisShown = 30; renderTis(); labShown = 50; renderLabs(); }
   $("#stfilter").addEventListener("change", renderAll);
   $("#noexpired").addEventListener("change", renderAll);
+  $("#mandonly").addEventListener("change", renderAll);
+  if (!mandOk) $("#mandonly").disabled = true;
+  if (hp.get("m") === "1" && mandOk) $("#mandonly").checked = true;
   $("#tisSearch").addEventListener("submit", (e) => { e.preventDefault(); tisShown = 30; renderTis(); });
   $("#qt").addEventListener("input", () => { tisShown = 30; renderTis(); });
   $("#clearq").addEventListener("click", () => { $("#qs").value = ""; $("#qt").value = ""; tisShown = 30; renderTis(); });
@@ -358,8 +385,7 @@
   $("#exportTis").addEventListener("click", exportTis);
   $("#exportMap").addEventListener("click", exportMap);
   $("#meta").textContent = `ข้อมูล 17025 ณ ${fmtDate(D.checked_at)} · ข้อมูลมาตรา 5 อ่านเมื่อ ${fmtDate(S.generated_at)}`;
-  // ลิงก์จากหน้าอื่น: section5.html#s=มอก. 24
-  const hp = new URLSearchParams(location.hash.slice(1));
+  // ลิงก์จากหน้าอื่น: section5.html#s=มอก. 24 (เพิ่ม &m=1 = เฉพาะ มอก.บังคับ)
   if (hp.get("s")) $("#qs").value = hp.get("s");
   renderSource();
   renderAll();

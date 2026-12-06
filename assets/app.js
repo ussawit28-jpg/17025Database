@@ -26,6 +26,13 @@
     }
     return s.match(/[A-Z]+|\d+|[ก-ฮะ-์]+/g) || [];
   }
+  // ---------------------------------------------------------------- กลุ่มรับรองห้องปฏิบัติการ (ชื่อสาขาตามที่ปรากฏในข้อมูล)
+  const FIELD_GROUPS = [
+    { name: "กลุ่มรับรองห้องปฏิบัติการ 1", cls: "g1", fields: ["โยธา", "ไฟฟ้า", "โทรคมนาคม", "เทคโนโลยีสารสนเทศ", "วัสดุและอุปกรณ์ทางการแพทย์",
+      "อุตสาหกรรมป้องกันประเทศ", "เครื่องกล", "ยานยนต์", "ชิ้นส่วนยานยนต์", "ยานยนต์ไฟฟ้า", "ระบบและชิ้นส่วนยานยนต์ไฟฟ้า"] },
+    { name: "กลุ่มรับรองห้องปฏิบัติการ 2", cls: "g2", fields: ["เคมี", "ปิโตรเลียม", "ปิโตรเคมี", "พอลิเมอร์", "โภคภัณฑ์", "ยางและผลิตภัณฑ์ยาง",
+      "อัญมณีและเครื่องประดับ", "สิ่งทอ", "อาหารและผลิตภัณฑ์อาหาร", "เกษตรและผลิตภัณฑ์เกษตร", "สิ่งแวดล้อม"] },
+  ];
   const startsWith = (arr, pre) => pre.length <= arr.length && pre.every((t, i) => t === arr[i]);
 
   // ---------------------------------------------------------------- โหลด
@@ -50,6 +57,7 @@
     $("#meta").innerHTML = `ข้อมูลขอบข่าย ณ ${fmtDate(D.checked_at)} — ห้องปฏิบัติการ ${n.toLocaleString("th")} รายการ ` +
       `(ทดสอบ ${nt}, สอบเทียบ ${n - nt}) · ที่มา: เว็บไซต์ สมอ. (ปรับปรุงอัตโนมัติทุกคืน) · <a href="status.html">สถานะข้อมูล</a>`;
     $("#status").textContent = "พร้อมค้นหา";
+    renderFieldViz();
     readHash();
   }
 
@@ -70,6 +78,54 @@
     $("#mandinfo").textContent = s;
     $("#mand").disabled = !M.items.length;
     $("#mandref").disabled = !M.items.length;
+  }
+
+  // ---------------------------------------------------------------- ภาพรวมตามกลุ่มรับรอง
+  // นับ "ห้องปฏิบัติการ" ตามหมายเลขการรับรอง: ห้องที่มีขอบข่ายในสาขานั้นอย่างน้อย 1 กลุ่ม (ห้องเดียวมีได้หลายสาขา)
+  function renderFieldViz() {
+    const num = (n) => n.toLocaleString("th-TH");
+    const labsOf = new Map();   // สาขา (ทดสอบ) -> Set(ห้อง)
+    D.blocks.forEach(([li, , , , fg]) => {
+      if (D.labs[li].type !== "testing") return;
+      if (!labsOf.has(fg)) labsOf.set(fg, new Set());
+      labsOf.get(fg).add(li);
+    });
+    const nTest = D.labs.filter((l) => l.type === "testing").length;
+    const cal = D.labs.map((l, i) => i).filter((i) => D.labs[i].type === "calibration");
+    const calRead = cal.filter((i) => hasRows(D.labs[i])).length;
+    const testRead = new Set([...labsOf.values()].flatMap((s) => [...s])).size;
+    const grouped = new Set(FIELD_GROUPS.flatMap((g) => g.fields));
+    const max = Math.max(1, ...[...labsOf.values()].map((s) => s.size));
+    const row = (f, n, cls) => {
+      const tip = `สาขา${f}: ห้องปฏิบัติการทดสอบ ${n} แห่ง — คลิกเพื่อดูรายชื่อ`;
+      return `<button type="button" class="frow" data-field="${esc(f)}" data-tip="${esc(tip)}" aria-label="${esc(tip)}"${n ? "" : " disabled"}>
+        <span class="fname">${esc(f)}</span><span class="fbar"><i class="${cls}" style="width:${(n / max) * 100}%"></i></span><span class="fn">${n ? num(n) : "–"}</span></button>`;
+    };
+    const groups = FIELD_GROUPS.map((g) => {
+      const list = g.fields.map((f) => [f, labsOf.has(f) ? labsOf.get(f).size : 0]).sort((a, b) => b[1] - a[1]);
+      const uniq = new Set(g.fields.flatMap((f) => [...(labsOf.get(f) || [])])).size;
+      return `<div class="fgroup"><h3>${esc(g.name)}</h3>
+        <p class="ftotal"><strong>${num(uniq)}</strong> ห้องปฏิบัติการทดสอบ <span class="muted">(นับห้องไม่ซ้ำ)</span></p>
+        <div class="flist">${list.map(([f, n]) => row(f, n, g.cls)).join("")}</div></div>`;
+    }).join("");
+    const calHtml = `<div class="fgroup"><h3>กลุ่มรับรองห้องปฏิบัติการ 3</h3>
+      <button type="button" class="tile fcal" data-type="calibration" data-tip="คลิกเพื่อดูรายชื่อห้องปฏิบัติการสอบเทียบทั้งหมด">
+        <div class="tlabel">ห้องปฏิบัติการสอบเทียบ</div><div class="tvalue">${num(cal.length)}</div><div class="tsub">แห่ง (ตามหมายเลขการรับรอง)${calRead < cal.length ? ` · อ่านขอบข่ายได้ ${num(calRead)} แห่ง` : ""}</div></button></div>`;
+    const other = [...labsOf.keys()].filter((f) => !grouped.has(f)).sort((a, b) => labsOf.get(b).size - labsOf.get(a).size);
+    const otherHtml = other.length ? `<div class="fother"><span class="badge warn">⚠ ไม่ได้จัดเข้ากลุ่ม (ชื่อสาขาในไฟล์ขอบข่ายไม่ตรงรายการ หรือไม่ระบุสาขา) — ระบบไม่รวมให้เอง โปรดตรวจจากไฟล์ต้นฉบับ</span>
+      ${other.map((f) => `<button type="button" class="ghost small" data-field="${esc(f)}">${esc(f)} <strong>${num(labsOf.get(f).size)}</strong> ห้อง</button>`).join("")}</div>` : "";
+    $("#fv").innerHTML = `<div class="fgrid">${groups}${calHtml}</div>${otherHtml}
+      <p class="muted small">นับเป็นห้องปฏิบัติการตามหมายเลขการรับรอง จากสาขาที่ระบุในไฟล์ขอบข่าย · ห้องเดียวมีได้หลายสาขา จึงนับซ้ำข้ามสาขา/กลุ่มได้ (ยอดรวมกลุ่มนับห้องไม่ซ้ำ) ·
+        ห้องทดสอบทั้งหมด ${num(nTest)} แห่ง อ่านขอบข่ายได้ ${num(testRead)} แห่ง (ห้องที่อ่านไม่ได้ไม่ถูกนับ ดู <a href="status.html">สถานะข้อมูล</a>) ·
+        ตัวเลขเป็นภาพรวมทั้งหมด ไม่ขึ้นกับการค้นหา · คลิกสาขาเพื่อดูรายชื่อห้องด้านล่าง</p>`;
+  }
+  function showField(field, type) {
+    $("#search").reset();
+    $("#type").value = type; fillFields();
+    $("#field").value = field || "";
+    run();
+    $("#fieldViz").open = false;
+    $(".resbar").scrollIntoView({ behavior: "smooth" });
   }
 
   // ---------------------------------------------------------------- ค้นหา
@@ -95,7 +151,8 @@
     writeHash(qs, qt, f);
     $("#export").hidden = true;
     const empty = (msg) => { $("#results").innerHTML = ""; $("#more").innerHTML = ""; $("#status").textContent = msg; };
-    if (!qs && !qt && !f.mand) return empty("พิมพ์มาตรฐาน หรือข้อความ หรือเลือก \"เฉพาะ มอก.บังคับ\"");
+    const listOnly = !qs && !qt && !f.mand;   // เลือกแค่ประเภท/สาขา/จังหวัด = แสดงรายชื่อห้องทั้งหมดตามตัวกรอง
+    if (listOnly && !f.type && !f.field && !f.province) return empty("พิมพ์มาตรฐาน หรือข้อความ หรือเลือก \"เฉพาะ มอก.บังคับ\" ประเภท สาขา หรือจังหวัด");
     // มาตรฐานที่ตรง
     let keys = null;
     if (qs) {
@@ -140,10 +197,10 @@
       byLab.get(li).push([bi, rows]);
     }
     // ห้องที่ไม่มีข้อมูลขอบข่าย (อ่านไม่ได้) แต่ตรงด้วยชื่อ/หมายเลข -> ยังต้องแสดง
-    if (T && !rowFilter && !f.field) {
+    if ((T || listOnly) && !rowFilter && !f.field) {
       D.labs.forEach((lab, li) => {
         if (!labOk[li] || hasRows(lab) || byLab.has(li)) return;
-        if (T.words.every((w) => labText[li].includes(w))) byLab.set(li, []);
+        if (!T || T.words.every((w) => labText[li].includes(w))) byLab.set(li, []);
       });
     }
     const labs = [...byLab.keys()].sort((a, b) => {
@@ -152,7 +209,7 @@
     });
     let nrows = 0;
     for (const [bi, rows] of hits) nrows += rows.size || D.blocks[bi][3].length;
-    const unread = (keys || f.mand || (T && T.words.length))
+    const unread = (keys || f.mand || (T && T.words.length) || f.field)
       ? D.labs.map((l, i) => i).filter((i) => !hasRows(D.labs[i]) && labOk[i] && !byLab.has(i)) : [];
 
     current = { labs, byLab, keys: keys || new Set(), words: T ? T.words : [], f, qs, qt, nrows, unread };
@@ -349,5 +406,21 @@
   $("#type").addEventListener("change", () => { fillFields(); run(); });
   ["#field", "#province", "#role", "#mand", "#mandref"].forEach((s) => $(s).addEventListener("change", () => run()));
   $("#export").addEventListener("click", exportXlsx);
+  $("#fv").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-field],[data-type]"); if (!b || b.disabled) return;
+    if (b.dataset.type) showField("", b.dataset.type);
+    else showField(b.dataset.field, "testing");
+  });
+  // tooltip
+  const tip = document.createElement("div"); tip.className = "tip"; tip.hidden = true; tip.setAttribute("role", "tooltip"); document.body.appendChild(tip);
+  for (const ev of ["mouseover", "focusin"]) $("#fv").addEventListener(ev, (e) => {
+    const el = e.target.closest("[data-tip]"); if (!el) return;
+    tip.textContent = el.dataset.tip; tip.hidden = false;
+    const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(6, Math.min(window.innerWidth - w - 6, r.left + r.width / 2 - w / 2)) + "px";
+    tip.style.top = (r.top - h - 8 < 4 ? r.bottom + 8 : r.top - h - 8) + "px";
+  });
+  for (const ev of ["mouseout", "focusout"]) $("#fv").addEventListener(ev, () => { tip.hidden = true; });
+  window.addEventListener("scroll", () => { tip.hidden = true; }, { passive: true });
   load();
 })();

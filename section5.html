@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>แลปมาตรา 5 — ค้นหาขอบข่ายห้องปฏิบัติการ ISO/IEC 17025</title>
-<link rel="stylesheet" href="assets/style.css?v=1aa87c429b">
+<link rel="stylesheet" href="assets/style.css?v=226f7e3cf3">
 </head>
 <body>
 <header class="top">
@@ -22,8 +22,10 @@
     </div>
     <div class="toolbar">
       <label class="chk"><input type="checkbox" id="noexpired"> ไม่นับแถวที่เลยวันหมดอายุ (ภาคผนวก ก.) ตามที่ระบุในไฟล์</label>
+      <label class="chk"><input type="checkbox" id="mandonly"> เฉพาะ <span class="chip mand">มอก.บังคับ</span></label>
       <span class="muted">(ใช้กับตัวเลข กราฟ และรายการทั้งหน้า)</span>
     </div>
+    <p id="mandsrc" class="muted small"></p>
     <div id="tiles" class="tiles" aria-live="polite"><p class="status">กำลังโหลด…</p></div>
     <p class="muted small">ไฟล์มาตรา 5 ไม่มีหมายเลขการรับรอง 17025 จึงจับคู่ด้วยชื่อ (หน่วยงาน + ศูนย์/ห้องปฏิบัติการ) ที่ตรงกันพอดี
       หลังตัดเว้นวรรค คำว่า บริษัท / จำกัด / มหาชน / โดย และเครื่องหมายวรรคตอน — นับเฉพาะห้องปฏิบัติการประเภททดสอบ ·
@@ -44,7 +46,7 @@
       <button type="button" id="clearq" class="ghost small">ล้าง</button>
       <button type="button" id="exportTis" class="ghost small">ส่งออก Excel (.xlsx)</button>
     </form>
-    <p id="tisInfo" class="status"></p>
+    <div id="tisInfo" class="status"></div>
     <div id="tisList"></div>
   </section>
 
@@ -71,6 +73,6 @@
 <footer class="foot"><p id="meta"></p></footer>
 <script src="assets/common.js?v=221b85d658"></script>
 <script src="assets/xlsx.js?v=203dbccbeb"></script>
-<script src="assets/section5.js?v=99c4d60861"></script>
+<script src="assets/section5.js?v=eb237c812e"></script>
 </body>
 </html>
