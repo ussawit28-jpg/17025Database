@@ -37,7 +37,49 @@ HEAD_CMC = re.compile(r"ขีดความสามารถ|CMC|Calibration\
 HEAD_METHOD = re.compile(r"วิธี(?:ทดสอบ|การทดสอบ|การสอบเทียบ|สอบเทียบ)|(?:Test|Calibration)\s+Method", re.I)
 
 FOOTER_RE = re.compile(r"กระทรวงอุตสาหกรรม|Ministry\s+of\s+Industry|หน้าที่\s*\d|Page\s*\d+\s*(?:/|of)", re.I)
-CONT_RE = re.compile(r"\s*\((?:ต่อ|cont(?:inued|\.)?)\)\s*|\s+(?:ต่อ|\(?Cont\.?\)?)\s*$", re.I)
+CONT_RE = re.compile(r"\s*(?:\(\(\s*(?:ต่อ|cont(?:inued|\.)?)\s*\)\)|\(\s*(?:ต่อ|cont(?:inued|\.)?)\s*\))\s*|\s+(?:ต่อ|\(?Cont\.?\)?)\s*$", re.I)
+CONT_END_RE = re.compile(r"(?:\(\s*(?:ต่อ|cont(?:inued|\.)?)\s*\)|\bต่อ|\bCont\.?)\s*$", re.I)
+# ขึ้นต้นด้วยลำดับข้อ เช่น "1." "12)" "(3)" "๑." "1.2" = รายการใหม่เสมอ
+ITEM_NO_RE = re.compile(r"^\s*(?:\(?\d{1,3}(?:\.\d{1,3})*[.)]|\(?[๐-๙]{1,3}[.)])")
+BULLET_RE = re.compile(r"^\s*[-−–•▪●◦]")
+CONNECT_END_RE = re.compile(
+    r"(?:\b(?:and|or|of|for|with|to|the|in|on|by|from|including|up)|และ|หรือ|[,/\-–])\s*$", re.I)
+FIELD_EN_LINE_RE = re.compile(r"^\s*\([^()]*\bfield\s*\)\s*$", re.I)
+
+
+def continues_previous(prev: str, new_raw: str, consecutive: bool, numbered_doc: bool = False) -> bool:
+    """ข้อความใหม่ในคอลัมน์ผลิตภัณฑ์/สาขา เป็นส่วนต่อของชื่อก่อนหน้า (ข้อความยาวจนตกไปแถวย่อยถัดไป) หรือไม่
+
+    ใช้เฉพาะสัญญาณที่มั่นใจสูง; ขึ้นต้นด้วยลำดับข้อ = รายการใหม่เสมอ
+    prev = ชื่อก่อนหน้า (ตัดคำว่า ต่อ แล้ว), new_raw = ข้อความใหม่ (ยังไม่ตัด)
+    consecutive = แถวก่อนหน้าติดกันมีข้อความในคอลัมน์นี้ (ชื่อยังพิมพ์ต่อเนื่องอยู่)"""
+    n = new_raw.strip()
+    if not prev or not n or ITEM_NO_RE.match(n):
+        return False
+    if prev.count("(") > prev.count(")"):
+        return True  # วงเล็บของชื่อยังไม่ปิด
+    if re.match(r"^[a-z]{2,}\b", n):
+        return True  # ประโยคภาษาอังกฤษต่อจากบรรทัดก่อน (ตัวพิมพ์เล็ก)
+    if re.match(r"^[:;,)\]]", n):
+        return True  # ขึ้นต้นด้วยเครื่องหมายที่ต่อจากข้อความก่อน
+    if BULLET_RE.match(n):
+        return False
+    if CONNECT_END_RE.search(prev.split("\n")[-1]):
+        return True  # บรรทัดก่อนจบด้วยคำเชื่อม
+    if consecutive and CONT_END_RE.search(n):
+        return True  # ส่วนท้ายของชื่อที่พิมพ์ซ้ำต้นหน้าพร้อมคำว่า (ต่อ)
+    if consecutive and numbered_doc:
+        return True  # ไฟล์ที่ผลิตภัณฑ์ทุกรายการมีลำดับข้อ และพิมพ์ชื่อบรรทัดละแถว
+    return False
+
+
+def is_numbered_doc(first_cells: list[tuple[str, bool]]) -> bool:
+    """ผลิตภัณฑ์ในไฟล์นี้ขึ้นต้นด้วยลำดับข้อเกือบทั้งหมดหรือไม่
+    first_cells = [(ข้อความคอลัมน์แรก, แถวก่อนหน้าติดกันมีข้อความในคอลัมน์แรกหรือไม่)]
+    นับเฉพาะจุดเริ่มกลุ่ม (แถวก่อนหน้าว่าง หรือขึ้นหน้า/สาขาใหม่)"""
+    starts = [t for t, consecutive in first_cells if t.strip() and not consecutive]
+    numbered = sum(1 for t in starts if ITEM_NO_RE.match(t))
+    return numbered >= 3 and numbered >= 0.9 * len(starts)
 FIELD_ROW_RE = re.compile(r"^\s*สาขา\S*")
 
 
@@ -57,6 +99,8 @@ class Row:
     bottom: float
     cells: list  # list[str] ตามจำนวนคอลัมน์
     merged: bool = False  # แถวที่ผสานเต็มความกว้าง
+    # ข้อความคอลัมน์แรกเป็นส่วนต่อของเซลล์ผสานแนวตั้งจากแถวก่อน (ล้นลงมา) ไม่ใช่รายการใหม่
+    first_cont: bool = False
 
 
 @dataclass
@@ -404,6 +448,7 @@ def page_rows(page, pno: int, kind_hint: str | None) -> tuple[PageInfo, list[Row
     interior = [b for _, b in info.columns[:-1]]
     vr = getattr(info, "vrules", [])
     rows: list[Row] = []
+    prev_first_bottom = None  # ขอบล่างบรรทัดสุดท้ายของคอลัมน์แรกในแถวก่อนหน้า (หน้าเดียวกัน)
     for top, bottom in zip(bounds[:-1], bounds[1:]):
         mid = (top + bottom) / 2
         if info.has_rules and interior and not any(
@@ -414,6 +459,7 @@ def page_rows(page, pno: int, kind_hint: str | None) -> tuple[PageInfo, list[Row
             txt = "\n".join(ln.text for ln in page_lines(band))
             if txt.strip():
                 rows.append(Row(pno, top, bottom, [txt] + [""] * (ncol - 1), merged=True))
+            prev_first_bottom = None
             continue
         cells = []
         per_col = []
@@ -424,8 +470,30 @@ def page_rows(page, pno: int, kind_hint: str | None) -> tuple[PageInfo, list[Row
         if any(c.strip() for c in cells):
             row = Row(pno, top, bottom, cells)
             row.grid = _align_grid(per_col)  # type: ignore[attr-defined]
+            row.first_cont = _is_overflow(per_col, top, prev_first_bottom)
             rows.append(row)
+            if per_col[0]:
+                prev_first_bottom = per_col[0][-1].bottom
     return info, rows, lines
+
+
+def _is_overflow(per_col: list[list[Line]], top: float, prev_bottom: float | None) -> bool:
+    """ข้อความคอลัมน์แรกของแถวนี้ล้นมาจากเซลล์ผสานแนวตั้งของแถวก่อนหรือไม่
+
+    ใน Word เซลล์ผสานแนวตั้งพิมพ์ข้อความต่อเนื่องข้ามขอบแถวย่อย (เส้นนอนซ่อน) ดังนั้นบรรทัดที่ล้นมา
+    (1) ชิดบรรทัดสุดท้ายของแถวก่อน (ระยะห่างไม่เกินระยะบรรทัดปกติ) และ
+    (2) ไม่ได้เริ่มที่ระยะขอบบนปกติของแถว ซึ่งคอลัมน์อื่นในแถวเดียวกันเริ่ม
+    รายการใหม่จะเริ่มที่ระยะขอบบนเท่ากับคอลัมน์อื่นเสมอ"""
+    if prev_bottom is None or not per_col[0]:
+        return False
+    first = per_col[0][0]
+    others = [c[0].top - top for c in per_col[1:] if c]
+    if not others:
+        return False
+    gap = first.top - prev_bottom
+    deviation = abs((first.top - top) - min(others))
+    return gap < 4.0 and deviation > 1.5
+
 
 
 # ---------------------------------------------------------------- หัวกระดาษ
@@ -476,16 +544,22 @@ def _split_field_lines(text: str) -> tuple[str, str]:
     k = 0
     if lines and FIELD_ROW_RE.match(lines[0]):
         k = 1
-        while k < len(lines) and re.match(r"^\s*\(?[^()]*\bfield\)?\s*$", lines[k], re.I):
+        while k < len(lines) and re.match(r"^\s*\(?[^()]*\bfield\s*\)?\s*$", lines[k], re.I):
             k += 1
         # ชื่อสาขาภาษาไทยยาวจนขึ้นบรรทัดใหม่ เช่น "สาขาเกษตรและ / ผลิตภัณฑ์เกษตร / (agriculture field)"
-        if k == 1 and len(lines) > 2 and re.search(r"field\)?\s*$", lines[2], re.I):
+        if k == 1 and len(lines) > 2 and re.search(r"field\s*\)?\s*$", lines[2], re.I):
             k = 3
     return " ".join(l.strip() for l in lines[:k]), "\n".join(lines[k:]).strip()
 
 
 def _strip_cont(s: str) -> str:
-    return CONT_RE.sub(" ", s).strip()
+    """ตัดคำว่า (ต่อ)/(cont.) ที่พิมพ์ซ้ำต้นหน้า"""
+    s = CONT_RE.sub(" ", s)
+    s = re.sub(r"[ \t]+\)", ")", s)
+    return re.sub(r"[ \t]+\n|[ \t]{2,}", lambda m: "\n" if "\n" in m.group() else " ", s).strip()
+
+
+strip_cont = _strip_cont
 
 
 def read_scope(path: str, kind_hint: str | None = None) -> ScopeResult:
@@ -531,6 +605,24 @@ def read_scope(path: str, kind_hint: str | None = None) -> ScopeResult:
     return res
 
 
+def _first_cells(raw_rows: list[Row]) -> list[tuple[str, bool]]:
+    out = []
+    prev_had = False
+    prev_page = None
+    for r in raw_rows:
+        if r.page != prev_page:
+            prev_had, prev_page = False, r.page
+        first = r.cells[0].strip() if r.cells else ""
+        if r.merged or _is_field_row([c.strip() for c in r.cells]) or FIELD_ROW_RE.match(first):
+            prev_had = False
+            continue
+        lines = [ln for ln in first.split("\n") if not FIELD_EN_LINE_RE.match(ln)]
+        first = "\n".join(lines).strip()
+        out.append((first, prev_had))
+        prev_had = bool(first)
+    return out
+
+
 def assemble(raw_rows: list[Row], kind: str, notes: list | None = None) -> list[dict]:
     """แปลงแถวดิบเป็นรายการขอบข่าย: เก็บสาขาจากแถวสาขา, ผลิตภัณฑ์ว่างใช้ค่าก่อนหน้า
     แถวผสานเต็มความกว้างที่ไม่ใช่สาขา เก็บเป็นหมายเหตุใน notes"""
@@ -539,14 +631,23 @@ def assemble(raw_rows: list[Row], kind: str, notes: list | None = None) -> list[
     out = []
     field_name = ""
     product = ""
+    block: list[dict] = []  # รายการในกลุ่มผลิตภัณฑ์ (หรือสาขาสอบเทียบ) ปัจจุบัน
+    numbered_doc = kind != "calibration" and is_numbered_doc(_first_cells(raw_rows))
+    prev_had_first = False
+    prev_page = None
     for r in raw_rows:
+        if r.page != prev_page:
+            prev_had_first = False
+            prev_page = r.page
         cells = [c.strip() for c in r.cells]
         if _is_field_row(cells):
             field_name = clean(cells[0]).replace("\n", " ")
             product = ""
+            prev_had_first = False
             continue
         if r.merged:
             notes.append({"page": r.page, "text": cells[0]})
+            prev_had_first = False
             continue
         # แถวที่ขึ้นต้นคอลัมน์แรกด้วยชื่อสาขา ตามด้วยผลิตภัณฑ์ในแถวเดียวกัน
         if kind != "calibration" and FIELD_ROW_RE.match(cells[0]):
@@ -561,8 +662,13 @@ def assemble(raw_rows: list[Row], kind: str, notes: list | None = None) -> list[
             ncol = len(cells)
             # สาขาการสอบเทียบ | รายการสอบเทียบ (ช่วงการวัด) | CMC | วิธีการสอบเทียบ
             first = _strip_cont(cells[0]).replace("\n", " ")
-            if first:
+            if first and getattr(r, "first_cont", False) and field_name and not ITEM_NO_RE.match(first):
+                field_name = f"{field_name} {first}"
+                for it in block:
+                    it["field"] = field_name
+            elif first:
                 field_name = first
+                block = []
             item = {
                 "page": r.page,
                 "field": field_name,
@@ -573,9 +679,25 @@ def assemble(raw_rows: list[Row], kind: str, notes: list | None = None) -> list[
                 "lines": [g[1:] for g in getattr(r, "grid", []) if any(x for x in g[1:])],
             }
         else:
-            first = _strip_cont(cells[0])
-            if first:
+            raw_first = cells[0]
+            # บรรทัดภาษาอังกฤษของชื่อสาขาที่ตกมาอยู่ต้นเซลล์ผลิตภัณฑ์ เช่น "(food and food products field)"
+            lead = raw_first.split("\n")
+            while lead and FIELD_EN_LINE_RE.match(lead[0]):
+                if "field" not in field_name.lower():
+                    field_name = f"{field_name} {lead[0].strip()}".strip()
+                lead = lead[1:]
+            raw_first = "\n".join(lead)
+            first = _strip_cont(raw_first)
+            cont = bool(first) and bool(product) and not ITEM_NO_RE.match(first) and (
+                getattr(r, "first_cont", False) or continues_previous(product, raw_first, prev_had_first, numbered_doc))
+            if cont:
+                product = f"{product}\n{first}"
+                for it in block:
+                    it["product"] = product
+            elif first:
                 product = first
+                block = []
+            prev_had_first = bool(first)
             item = {
                 "page": r.page,
                 "field": field_name,
@@ -596,4 +718,5 @@ def assemble(raw_rows: list[Row], kind: str, notes: list | None = None) -> list[
             flags.append("ไม่มีข้อความวิธี")
         item["flags"] = flags
         out.append(item)
+        block.append(item)
     return out

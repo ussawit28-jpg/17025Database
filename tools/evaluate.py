@@ -43,7 +43,8 @@ def bindings(rows):
 
 def align_rows(gt_rows, pdf_rows):
     """จับคู่แถวเฉลยกับแถว PDF ตามลำดับ (ความคล้ายของผลิตภัณฑ์+รายการทดสอบ+วิธี)"""
-    sig = lambda r: search_form(r["product"] + r["parameter"] + r["method"])  # noqa: E731
+    # ไม่ใช้ชื่อผลิตภัณฑ์ในการจับคู่ (วัดแยกในข้อ ง) เพื่อไม่ให้ความต่างของชื่อทำให้จับคู่หลุดทั้งชุด
+    sig = lambda r: search_form(r["parameter"] + r["method"])  # noqa: E731
     a = [sig(r) for r in gt_rows]
     b = [sig(r) for r in pdf_rows]
     pairs = []
@@ -54,6 +55,8 @@ def align_rows(gt_rows, pdf_rows):
             s = difflib.SequenceMatcher(None, sa, b[j], autojunk=False).ratio()
             if s > best:
                 best, bj = s, j
+        if not sa and j0 < len(b) and not b[j0]:
+            bj, best = j0, 1.0  # แถวว่างทั้งคู่
         if bj is not None and best >= 0.5:
             pairs.append((i, bj, best))
             j0 = bj + 1

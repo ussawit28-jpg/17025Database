@@ -39,6 +39,7 @@ class Org:
 # ลำดับสำคัญ: คำนำหน้าที่ยาวกว่า/เฉพาะกว่าต้องมาก่อน
 ORGS: list[Org] = [
     Org("TIS", r"(?:มอก\.?|ม\.อ\.ก\.|TIS\.?)", "dash_year", number=r"\d+"),
+    Org("ETSI", r"ETSI\s*(?:TS|EN|TR|ES)?", "simple", number=r"\d{3}\s?\d{3}(?:-\d+)*"),
     Org("BS EN ISO", r"BS\s*EN\s*ISO", "colon", aliases_from=("EN ISO", "ISO")),
     Org("BS EN IEC", r"BS\s*EN\s*IEC", "colon", aliases_from=("EN IEC", "IEC")),
     Org("BS EN", r"BS\s*EN", "colon", aliases_from=("EN",)),
@@ -46,10 +47,20 @@ ORGS: list[Org] = [
     Org("DIN EN", r"DIN\s*EN", "colon", aliases_from=("EN",)),
     Org("EN ISO", r"EN\s*ISO", "colon", aliases_from=("ISO",)),
     Org("EN IEC", r"EN\s*IEC", "colon", aliases_from=("IEC",)),
+    # มาตรฐานระดับประเทศที่รับมาตรฐานสากลมาใช้ เช่น MS IEC 60335-1, PNS ISO 5151, AS/NZS IEC 62552.1
+    # key เก็บตามที่เขียน (ไม่ตัดคำนำหน้าประเทศ) และมี alias เป็นเลขสากล เพื่อค้นด้วยเลขสากลแล้วพบ
+    Org("ADOPT", r"(?:AS\s*/\s*NZS|QS\s*SASO|UAE\.?\s?S|MS|PNS|SASO|GSO|TCVN|SNI|KS\s?C|KS|UNE|NF|SS|SLS|IS|CNS|BS|DIN|AS|NM|NBR|PS)"
+        r"(?:\s*/?\s*(?:GSO|SASO|EN))?"
+        r"\s*/?\s*(?P<intl>ISO\s*/\s*IEC|EN\s*ISO|EN\s*IEC|IEC\s*CISPR|ISO|IEC|CISPR|EN)", "colon",
+        number=r"\d+(?:[.\-]\d+)*"),
     Org("ISO/IEC", r"ISO\s*/\s*IEC", "colon"),
     Org("IEC/IEEE", r"IEC\s*/\s*IEEE", "colon", aliases_from=("IEC",)),
     Org("IEC/EN", r"IEC\s*/\s*EN", "colon", aliases_from=("IEC",)),
     Org("AS/NZS", r"AS\s*/\s*NZS", "colon", number=r"(?:CISPR\s?)?\d+(?:[.\-]\d+)*"),
+    Org("ANSI/AHRI", r"ANSI\s*/\s*AHRI", "dash_year", number=r"\d+(?:/\d+)?", aliases_from=("AHRI",)),
+    Org("ANSI/ASHRAE", r"ANSI\s*/\s*ASHRAE(?:\s*Standard)?", "colon", number=r"\d+(?:\.\d+)?", aliases_from=("ASHRAE",)),
+    Org("IES", r"(?:ANSI\s*/\s*)?IES(?:NA)?", "dash_year", number=r"(?:LM|TM|RP)\s?-\s?\d+(?:\.\d+)?"),
+    Org("ICEA", r"(?:ANSI\s*/\s*)?ICEA", "dash_year", number=r"[STP]\s?-\s?\d+\s?-\s?\d+"),
     Org("ANSI/UL", r"ANSI\s*/\s*UL", "colon", aliases_from=("UL",)),
     Org("ANSI/IEEE", r"ANSI\s*/\s*IEEE(?:\s*Std\.?)?", "dash_year", number=r"[A-Z]?\d+(?:\.\d+)*",
         aliases_from=("IEEE",)),
@@ -63,7 +74,7 @@ ORGS: list[Org] = [
     Org("ASTM", r"ASTM", "astm", number=r"[A-Z]\s?\d+(?:\.\d+)?(?:/[A-Z]\s?\d+M?)?M?"),
     Org("UL", r"UL", "colon", number=r"\d+[A-Z]?(?:-\d+)*"),
     Org("IEEE", r"IEEE(?:\s*Std\.?)?", "dash_year", number=r"[A-Z]?\d+(?:\.\d+)*"),
-    Org("ANSI", r"ANSI", "dash_year", number=r"[A-Z]?\d+(?:\.\d+)*"),
+    Org("ANSI", r"ANSI", "dash_year", number=r"[A-Z]?\s?\d+(?:\.\d+)*"),
     Org("GB/T", r"GB\s*/\s*T", "dash_year", number=r"\d+(?:\.\d+)*"),
     Org("GB", r"GB", "dash_year", number=r"\d+(?:\.\d+)*"),
     Org("GSO ECE", r"GSO\s*(?:UN\s*)?ECE\s*R?", "simple", number=r"\d+"),
@@ -74,12 +85,13 @@ ORGS: list[Org] = [
     Org("OIML", r"OIML", "colon", number=r"[RDG]\s?\d+(?:-\d+)*"),
     Org("EURAMET cg-", r"EURAMET\s*(?:/\s*)?(?:Calibration\s+Guide\s*(?:No\.?)?|cg\s*-?)", "simple",
         number=r"\d+"),
-    Org("DKD-R", r"DKD\s*-?\s*R", "colon", number=r"\d+(?:-\d+)*"),
+    Org("DKD-R", r"DKD\s*[-–]?\s*R", "colon", number=r"\d+(?:-\d+)*"),
     Org("NIST", r"NIST\s*(?:SP|Special\s+Publication|Technical\s+Note|TN|Handbook|HB|IR)", "simple",
         number=r"\d+(?:-\d+)?"),
     Org("ILAC", r"ILAC\s*-?", "simple", number=r"[GP]\s?\d+"),
     Org("AOAC", r"AOAC[\s\S]{0,80}?", "simple", number=r"\d{3,4}\.\d{2}(?![\d])"),
     Org("US EPA", r"(?:U\.?S\.?\s*)?EPA\s*,?\s*(?:Compendium\s+)?(?:Method)?", "simple", number=r"(?:TO-)?\d+(?:\.\d+)?[A-Z]?"),
+    Org("AWWA", r"(?:ANSI\s*/\s*)?AWWA", "dash_year", number=r"[A-Z]\d{3}"),
     Org("APHA", r"(?:(?:APHA|AWWA|Standard\s+Methods\s+for\s+the\s+Examination)[\s\S]{0,200}?(?:Part|Section|Method)|SM)",
         "simple", number=r"\d{4}(?:\s?-?\s?[A-Z][A-Za-z0-9+\-]*)?(?:\s?[A-H](?:\.\d+)?)?(?![\d])"),
     Org("SASO", r"SASO", "dash_year", number=r"\d+"),
@@ -87,7 +99,7 @@ ORGS: list[Org] = [
     Org("CFR", r"(?:\d+\s*)?CFR\s*(?:Part)?", "simple", number=r"\d+(?:\.\d+)?"),
     Org("GIT", r"(?:สวอ\.?|GIT)", "dash_year", number=r"\d+"),
     Org("PEA", r"(?:PEA|Provincial\s+Electricity\s+Authority)\s*(?:Specification|Spec\.?)?\s*(?:No\.?\s*:?)?", "simple",
-        number=r"[A-Z]{2,6}\s?-\s?\d+"),
+        number=r"[A-Z]{1,6}\s?-\s?\d+"),
     Org("MEA", r"(?:MEA|Metropolitan\s+Electricity\s+Authority)\s*(?:Specification|Spec\.?)?\s*(?:No\.?\s*:?)?", "simple",
         number=r"(?:[A-Z]{1,6}\s?-\s?)?\d+(?:-\d+)?"),
     Org("ANSI/NEMA", r"ANSI\s*/\s*NEMA", "dash_year", number=r"[A-Z]{0,2}\s?\d+(?:\.\d+)*[A-Z]?",
@@ -99,8 +111,16 @@ ORGS: list[Org] = [
     Org("MIL-STD", r"MIL\s*-?\s*STD\s*-?", "simple", number=r"\d+[A-Z]?(?:-\d+)?"),
     Org("Telcordia GR", r"(?:Telcordia\s*)?GR\s*-", "simple", number=r"\d+\s*-\s*CORE"),
     Org("USP", r"(?:USP|United\s+States\s+Pharmacopeia)[^<(\n]{0,25}?", "simple", number=r"[<(]\s*\d+\s*[>)]"),
+    # ASME BPVC: Section II Part A SA-370 (วัสดุ) และเลขหมวดโรมัน เช่น ASME IX, ASME Section V, ASME VIII Division 1
+    Org("ASME SA", r"ASME\s*(?:BPVC\s*)?(?:Sec(?:tion|\.)?\s*)?II\s*,?\s*(?:Part\s*)?[A-D]\s*[-–:,]?", "simple",
+        number=r"S[AFB]\s?-?\s?\d+[A-Z]?"),
+    Org("ASME BPVC", r"ASME\s*BPVC[^\n]{0,80}?Method", "simple", number=r"S[AE]-\d+"),
+    Org("ASME BPVC Sec", r"ASME\s*(?:BPVC\s*|B&PV\s*Code\s*)?(?:Sec(?:tion|\.)?\s*)?", "simple",
+        number=r"(?:XIII|XII|XI|IX|VIII|VII|VI|IV|V|III|II|I)(?![A-Za-z0-9])(?:\s*,?\s*Div(?:ision|\.)?\s*\d)?"),
     Org("ASME", r"ASME", "simple", number=r"(?:[A-Z]{1,2}\s?-?\s?)?\d+(?:\.\d+)*"),
     Org("DNV", r"DNV\s*(?:GL)?\s*-?", "simple", number=r"(?:OS|ST|RP|CG|RU)\s?-\s?[A-Z]\d+"),
+    Org("API MPMS", r"(?:API\s*MPMS|Manual\s+of\s+Petroleum\s+Measurement\s+Standards?)\s*,?\s*(?:Chapter|Ch\.?)?",
+        "simple", number=r"\d+(?:\.\d+)*"),
     Org("API", r"API\s*(?:SPECIFICATION|SPEC\.?|STANDARD|STD\.?|RP|Recommended\s+Practice|MPMS)?", "simple",
         number=r"\d+[A-Z]{0,2}(?:\.\d+)*"),
     Org("AASHTO/AWS", r"AASHTO\s*/\s*AWS", "colon", number=r"[A-Z]\d+(?:\.\d+)*(?:/[A-Z]\d+(?:\.\d+)*M)?",
@@ -108,21 +128,54 @@ ORGS: list[Org] = [
     Org("AASHTO", r"AASHTO", "colon", number=r"[A-Z]\s?\d+(?:-\d+)?"),
     Org("AWS", r"AWS", "colon", number=r"[A-Z]\d+(?:\.\d+)*(?:/[A-Z]\d+(?:\.\d+)*M)?"),
     Org("CSA", r"(?:CAN\s*/\s*)?CSA\s*-?", "colon", number=r"[A-Z]\d+(?:\.\d+)*(?:\s*No\.?\s*\d+(?:[.\-]\d+)*)?"),
-    Org("AS", r"AS", "colon", number=r"\d+(?:\.\d+)*"),
+    Org("AS", r"AS", "colon", number=r"\d+(?:[.\-]\d+)*"),
     Org("UKAS LAB", r"UKAS\s*LAB", "colon", number=r"\d+"),
     Org("SMM", r"SMM\s*-?", "simple", number=r"\d{2}-\d+"),
     Org("ICUMSA", r"ICUMSA\.?\s*(?:Method)?", "simple", number=r"(?:SPS|GS)\s?-?\s?\d+(?:/\d+)*(?:-\d+)?"),
-    Org("ASME BPVC", r"ASME\s*BPVC[^\n]{0,80}?Method", "simple", number=r"S[AE]-\d+"),
     Org("EGAT", r"EGAT", "simple", number=r"[A-Z]{2,4}(?=\s*ed\.?\s*\d)"),
     Org("CEC", r"CEC", "simple", number=r"[A-Z]-\d+(?=-\d{2}\b)"),
-    Org("NBTC TS", r"(?:NBTC\s*TS|กสทช\.?\s*มท\.?)", "dash_year", number=r"\d{4}"),
-    Org("CPSC", r"(?:US\s*)?CPSC\s*-?\s*", "simple", number=r"CH-[A-Z]\d{4}-\d+(?:\.\d+)?"),
-    Org("ETSI", r"ETSI\s*(?:TS|EN|TR|ES)?", "simple", number=r"\d{3}\s?\d{3}(?:-\d+)*"),
+    Org("NBTC TS", r"(?:NBTC\s*TS|NTC\s*TS|ก(?:ส)?ทช\.?\s*มท\.?)", "dash_year", number=r"\d{4}"),
+    Org("CPSC", r"(?:US\s*)?CPSC\s*-?\s*", "simple", number=r"CH-[A-Z]\s?\d{4}-\d+(?:\.\d+)?"),
     Org("3GPP TS", r"3GPP\s*TS", "simple", number=r"\d{2}\.\d{3}(?:-\d+)?"),
     Org("Ph. Eur.", r"(?:European\s+Pharmacopoeia|Ph\.?\s*Eur\.?)", "simple", number=r"\d{1,2}\.\d"),
     Org("ANSI/AAMI", r"ANSI\s*/\s*AAMI", "colon", number=r"[A-Z]{1,3}\s?\d+(?:-\d+)?"),
     Org("SAE", r"SAE", "simple", number=r"[JA]\s?\d+"),
     Org("AATCC", r"AATCC(?:\s*(?:TM|test\s+method|Test\s+Method))?", "dash_year", number=r"\d+"),
+    Org("UAE.S", r"UAE\.?\s?S", "colon", number=r"\d+(?:-\d+)*"),
+    Org("PNS", r"PNS", "colon", number=r"\d+(?:-\d+)*"),
+    Org("TCVN", r"TCVN", "colon", number=r"\d+(?:-\d+)*"),
+    Org("QC/T", r"QC\s*/\s*T", "dash_year", number=r"\d+"),
+    Org("AHRI", r"AHRI(?:\s*Standard)?", "dash_year", number=r"\d+(?:/\d+)?"),
+    Org("ASHRAE", r"ASHRAE(?:\s*Standard)?", "colon", number=r"\d+(?:\.\d+)?"),
+    Org("NACE", r"NACE\s*(?:Standard)?", "dash_year", number=r"(?:TM|MR|SP|RP)\s?\d{4}"),
+    Org("IPC", r"IPC\s*-?", "simple",
+        number=r"TM\s?-\s?650(?:[\s,]*(?:method(?:\s+number)?|No\.?)?\s*\d+(?:\.\d+)+[A-Z]?)?"),
+    Org("CIE", r"CIE", "colon", number=r"(?:S\s?)?\d+(?:-\d+)?"),
+    Org("UOP", r"UOP", "dash_year", number=r"\d{3,4}"),
+    Org("EU Directive", r"(?:EU\s*)?(?:Council\s+)?Directive\s*(?:\(E[CU]\)|E[CU])?", "simple",
+        number=r"\d{2,4}/\d{1,4}/(?:EEC|EC|EU)"),
+    Org("EU Regulation", r"(?:Commission\s+)?Regulation\s*(?:\(E[CU]\)|E[CU])", "simple", number=r"\d{1,4}/\d{2,4}"),
+    Org("CEN/TS", r"CEN\s*/\s*TS", "colon"),
+    Org("ABS", r"ABS(?:\s+Rules[^\n]{0,60}?)?", "simple", number=r"Part\s*\d+"),
+    Org("BV", r"(?:BUREAU\s+VERITAS|BV)", "simple", number=r"NR\s?\d+"),
+    Org("KR", r"KR", "simple", number=r"Part\s*\d+"),
+    Org("ClassNK", r"(?:Class\s*)?NK", "simple", number=r"Part\s*[A-Z]{1,2}(?![A-Za-z])"),
+    Org("Lloyd's Register", r"Lloyd[’']?s\s+Register(?:\s+Rulefinder)?", "simple",
+        number=r"(?=\s*:?\s*(?:19|20)\d{2})"),
+    Org("NORSOK", r"NORSOK(?:\s*Standard)?\s*:?", "colon", number=r"[A-Z]\s?-\s?\d+"),
+    Org("TLAS", r"TLAS", "simple", number=r"G\s?-?\s?\d+"),
+    Org("EA", r"EA\s*-", "simple", number=r"\d+/\d+"),
+    Org("ASM Handbook", r"ASM\s+Handbook\s*,?\s*(?:Vol(?:ume|\.)?)?", "simple", number=r"\d+[A-Z]?"),
+    Org("OPK", r"OPK", "simple", number=r"\d{6}"),
+    Org("GAFTA", r"GAFTA", "simple", number=r"\d+"),
+    Org("EFC", r"EFC", "simple", number=r"\d+"),
+    Org("AAMA", r"AAMA", "dash_year", number=r"\d+(?:\.\d+)?"),
+    Org("KWS", r"KWS", "colon", number=r"\d+(?:-\d+)*"),
+    Org("AHAM", r"(?:ANSI\s*/\s*)?AHAM", "dash_year", number=r"[A-Z]{2,4}\s?-\s?\d+"),
+    Org("GMW", r"GMW", "colon", number=r"\d+"),
+    Org("NOM", r"NOM\s*-", "simple", number=r"\d{3}\s?-\s?[A-Z]{3,5}(?:/\d+)?"),
+    Org("NF", r"NF", "colon", number=r"[A-Z]\s?\d{2}-\d{3}(?:-\d+)*"),
+    Org("IP", r"IP", "simple", number=r"\d{2,3}(?=\s*[-/]\s*\d{2}\b)"),
     Org("IS", r"IS", "colon", number=r"\d+(?:\s*\(Part\s*\d+\))?"),
     Org("MS", r"MS", "colon", number=r"\d+(?:-\d+)*"),
     Org("SNI", r"SNI", "colon", number=r"\d+(?:-\d+)*"),
@@ -135,7 +188,7 @@ ORGS: list[Org] = [
 # วิธีภายในของห้องปฏิบัติการ
 INHOUSE_RE = re.compile(
     r"(?:in[\s\-]?house\s*(?:method)?|วิธีภายใน(?:ของห้องปฏิบัติการ)?|laboratory\s+(?:developed\s+)?method)"
-    r"(?:\s*[:\-]?\s*(?P<code>[A-Z][A-Z0-9]*(?:[\-/.][A-Z0-9]+)+))?",
+    r"(?:\s*[:\-]?\s*(?P<code>[A-Z][A-Z0-9]*(?:[\-/.][A-Z0-9]+)+|[A-Z]{1,6}\d{2,}[A-Z0-9]*))?",
     re.I,
 )
 
@@ -161,7 +214,11 @@ class Std:
 
 
 # องค์กรที่คำนำหน้าเป็นคำภาษาอังกฤษทั่วไป ให้จับแบบไม่สนตัวพิมพ์เล็ก/ใหญ่
-_CASE_INSENSITIVE = {"EURAMET cg-", "INMETRO", "USP", "Telcordia GR", "PEA", "MEA", "ICUMSA", "FMVSS", "Ph. Eur.", "AATCC", "NIST", "AOAC", "APHA", "FDA BAM", "US EPA", "UN R"}
+_CASE_INSENSITIVE = {"EURAMET cg-", "INMETRO", "USP", "Telcordia GR", "PEA", "MEA", "ICUMSA", "FMVSS", "Ph. Eur.", "AATCC", "NIST", "AOAC", "APHA", "FDA BAM", "US EPA", "UN R",
+                     "UKAS LAB", "API", "ASME SA", "ASME BPVC Sec", "EU Directive", "EU Regulation", "BV",
+                     "Lloyd's Register", "NORSOK", "ASM Handbook", "IPC", "CFR", "API MPMS"}
+# องค์กรที่ key ไม่มีเลข (ชื่อเอกสารเป็นชื่อเฉพาะ)
+_NO_NUMBER = {"EGAT", "Lloyd's Register", "ClassNK"}
 
 
 def _compile():
@@ -230,7 +287,10 @@ def _family(org: Org, num: str) -> str:
         return f"MIL-STD-{num.split('-')[0]}"
     if org.canonical == "Telcordia GR":
         return f"Telcordia GR-{num}-CORE"
-    if org.canonical in ("ANSI/NEMA", "NEMA", "AWS", "AASHTO/AWS", "AS", "CSA", "ASME"):
+    if org.canonical in ("ANSI/NEMA", "NEMA", "AWS", "AASHTO/AWS", "AS", "CSA", "ASME", "ICEA", "NOM", "NACE",
+                         "QC/T", "AHRI", "ANSI/AHRI", "ASHRAE", "ANSI/ASHRAE", "OPK", "GAFTA", "EFC", "AAMA",
+                         "EU Directive", "EU Regulation", "ASM Handbook", "PEA", "CIE", "IP", "KWS", "TCVN", "PNS",
+                         "AHAM", "GMW", "AWWA", "UOP", "API MPMS"):
         return f"{org.canonical} {num}"
     if org.canonical == "EURAMET cg-":
         return f"EURAMET cg-{num}"
@@ -278,6 +338,58 @@ def _consume_tail(text: str, pos: int) -> int:
         pos = m.end()
 
 
+def _intl(m: re.Match) -> str:
+    """ชื่อมาตรฐานสากลที่ถูกรับมาใช้ (ใช้ทำ alias/family) เช่น IEC CISPR -> CISPR"""
+    v = re.sub(r"\s*/\s*", "/", re.sub(r"\s+", " ", m.group("intl").upper()))
+    return "CISPR" if v == "IEC CISPR" else v
+
+
+def _special_key(org: Org, m: re.Match, num: str) -> tuple[str, str] | None:
+    """key ของรูปแบบที่ไม่ใช่ '<องค์กร> <เลข>' คืน (key, เลขที่ใช้ทำ alias)"""
+    c = org.canonical
+    if c == "ADOPT":
+        nat = re.sub(r"\s*/\s*", "/", re.sub(r"\s+", " ", m.group("prefix")[: m.start("intl") - m.start()].strip().upper()))
+        nat = nat.rstrip("/ ")
+        nat = {"UAE.S": "UAE.S", "UAES": "UAE.S", "UAE. S": "UAE.S", "KSC": "KS C"}.get(nat.replace(" ", "") if nat.startswith("UAE") else nat, nat)
+        return f"{nat} {_intl(m)} {num}", num
+    if c == "ASME SA":
+        mm = re.match(r"(S[AFB])-?(\d+[A-Z]?)", num)
+        return (f"ASME {mm.group(1)}-{mm.group(2)}", num) if mm else None
+    if c == "ASME BPVC Sec":
+        mm = re.match(r"([IVX]+)(?:,?DIV(?:ISION|\.)?(\d))?", num)
+        if not mm:
+            return None
+        return f"ASME BPVC {mm.group(1)}" + (f" Div {mm.group(2)}" if mm.group(2) else ""), num
+    if c in ("ABS", "KR"):
+        return f"{c} Part {re.sub(r'\D', '', num)}", num
+    if c == "ClassNK":
+        return f"ClassNK Part {num.replace('PART', '')}", num
+    if c == "BV":
+        return f"BV NR{re.sub(r'\D', '', num)}", num
+    if c == "Lloyd's Register":
+        return "Lloyd's Register", ""
+    if c == "IPC":
+        mm = re.search(r"(\d+(?:\.\d+)+[A-Z]?)$", num)
+        return ("IPC-TM-650" + (f" {mm.group(1)}" if mm else ""), num)
+    if c in ("TLAS", "NORSOK"):
+        return f"{c} {re.sub(r'^([A-Z])-?', r'\1-', num)}", num
+    if c == "EA":
+        return f"EA-{num}", num
+    if c == "IES":
+        return f"IES {num}", num
+    return None
+
+
+def _special_family(org: Org, key: str, num: str, m: re.Match) -> str:
+    if org.canonical == "ADOPT":
+        return f"{_intl(m)} {num.split('-')[0].split('.')[0]}"
+    if org.canonical == "ASME BPVC Sec":
+        return key.split(" Div")[0]
+    if org.canonical == "IPC":
+        return "IPC-TM-650"
+    return key
+
+
 def find_standards(text: str) -> list[Std]:
     """หามาตรฐานทั้งหมดในข้อความ (ยังไม่กำหนดบทบาท)"""
     text = clean(text)
@@ -312,9 +424,14 @@ def find_standards(text: str) -> list[Std]:
                     num = re.sub(r"NO\.?", " NO. ", num).replace("  ", " ").strip()
                 num = _split_year(num, org.style)
                 num = num.rstrip(".-")
-                if not re.search(r"\d", num) and org.canonical != "EGAT":
+                if org.canonical == "AS":
+                    num = num.replace("-", ".")  # AS 1544-2 = AS 1544.2
+                if not re.search(r"\d", num) and org.canonical not in _NO_NUMBER and org.canonical != "ASME BPVC Sec":
                     continue
                 key = f"{org.canonical} {num}"
+                special = _special_key(org, m, num)
+                if special:
+                    key, num = special
                 if org.canonical in ("UN R", "EURAMET cg-"):
                     key = f"{org.canonical}{num}"
                 elif org.canonical == "MIL-STD":
@@ -324,13 +441,16 @@ def find_standards(text: str) -> list[Std]:
                     key = f"Telcordia GR-{num}-CORE"
                 if org.canonical == "DKD-R":
                     key = f"DKD-R {num}"
-                family = _family(org, num)
+                family = _family(org, num) if not special else _special_family(org, key, num, m)
                 end = _consume_tail(text, m.end())
                 aliases = [f"{a} {num}" for a in org.aliases_from]
+                if org.canonical == "ADOPT":
+                    aliases = [f"{_intl(m)} {num}"]
                 # เลข IEC แบบเก่าก่อนปี 2540 (1997) ไม่มี 60000 นำหน้า เช่น IEC 227-2 = IEC 60227-2
-                if org.canonical in ("IEC", "BS EN IEC", "EN IEC", "IEC/EN") or "IEC" in org.aliases_from:
+                if org.canonical in ("IEC", "BS EN IEC", "EN IEC", "IEC/EN") or "IEC" in org.aliases_from or (
+                        org.canonical == "ADOPT" and _intl(m) == "IEC"):
                     mm = re.match(r"(\d{1,4})((?:-.*)?)$", num)
-                    if mm and int(mm.group(1)) < 1000:
+                    if mm and int(mm.group(1)) < 1000 and (org.canonical != "ADOPT" or _intl(m) == "IEC"):
                         aliases.append(f"IEC {60000 + int(mm.group(1))}{mm.group(2)}")
             raw = text[m.start():end].strip()
             found.append(Std(raw=raw, key=key, family=family, role=ROLE_MAIN, org=org.canonical,
@@ -351,6 +471,11 @@ def find_standards(text: str) -> list[Std]:
 _BULLET = re.compile(r"^\s*(?:[-–•▪●*]|\d{1,2}[.)]\s|\(\d{1,2}\)|[a-z]\))\s*")
 
 
+# บรรทัดที่จบด้วยคำนำหน้าองค์กรที่ยังไม่มีเลข เช่น "... based on BS" + บรรทัดถัดไป "EN 14582" = มาตรฐานเดียวกันที่ขึ้นบรรทัด
+_DANGLING_PREFIX = re.compile(
+    r"(?<![A-Za-z])(?:BS|DIN|EN|ANSI|ASTM|ISO|IEC|JIS|US|U\.S\.|NF|UNE|AS\s*/\s*NZS|AS|MS|GSO|SASO|PNS|UL|IEEE|มอก\.?)\s*$")
+
+
 def split_segments(text: str) -> list[str]:
     """แบ่งข้อความในเซลล์เป็นหัวข้อย่อย: ขึ้นหัวข้อใหม่เมื่อบรรทัดเริ่มด้วยขีด/ลำดับ
     หรือบรรทัดเริ่มด้วยเลขมาตรฐานใหม่ (ยกเว้นบรรทัดก่อนหน้าลงท้ายด้วยคำอ้างถึง)"""
@@ -361,7 +486,7 @@ def split_segments(text: str) -> list[str]:
         if not starts_new and segs:
             prev = segs[-1].rstrip()
             ends_with_ref = bool(re.search(f"(?:{REF_RE.pattern})\\s*[:\\-]?$", prev, re.I)) or \
-                prev.endswith((",", "/", "and", "และ", "&"))
+                prev.endswith((",", "/", "and", "และ", "&")) or bool(_DANGLING_PREFIX.search(prev))
             begins_std = bool(find_standards(line)) and find_standards(line)[0].start <= 2
             starts_new = begins_std and not ends_with_ref
         if starts_new or not segs:
@@ -371,7 +496,7 @@ def split_segments(text: str) -> list[str]:
     return segs
 
 
-_LAB_CODE = re.compile(r"(?<![A-Za-z0-9ก-๙])[A-Zก-ฮ]{1,6}\.?(?:[-/][A-Z0-9ก-ฮ]{1,8}\.?){1,6}(?![A-Za-z0-9])")
+_LAB_CODE = re.compile(r"(?<![A-Za-z0-9ก-๙])[A-Zก-ฮ]{1,6}\.?(?:\d+(?:\.\d+)*)?(?:[-/][A-Z0-9ก-ฮ]{1,8}\.?){1,6}(?![A-Za-z0-9])")
 _CODE_LIKE = re.compile(r"(?<![A-Za-z])[A-Z]{2,}[\s.\-/#]*(?:No\.?\s*)?[A-Z]?\s?\d")
 
 
@@ -379,7 +504,7 @@ def unparsed_segments(text: str) -> list[dict]:
     """หัวข้อย่อยที่ไม่พบมาตรฐานเลย แยกเป็น 'อาจเป็นมาตรฐานที่ยังไม่รู้จัก' กับ 'คำบรรยาย'"""
     out = []
     for seg in split_segments(text):
-        if find_standards(seg):
+        if find_standards(seg) or extract(seg):
             continue
         body = _BULLET.sub("", seg).strip()
         if not body or re.fullmatch(r"[-–\s.]*", body):

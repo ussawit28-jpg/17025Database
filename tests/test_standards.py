@@ -59,3 +59,37 @@ def test_lab_code_before_reference_is_inhouse():
 def test_old_iec_number_alias():
     d = extract("IEC 227-2:1979/AMD2:1995")[0]
     assert d["key"] == "IEC 227-2" and "IEC 60227-2" in d["aliases"]
+
+
+# รูปแบบที่พบจากการตรวจทานแบบอิสระ (ระยะ 1.5)
+@pytest.mark.parametrize("text,expected", [
+    ("- MS ISO 6892-1:2017", [("MS ISO 6892-1", "หลัก")]),
+    ("- AS/NZS IEC 62552.1 : 2018", [("AS/NZS IEC 62552.1", "หลัก")]),
+    ("- UNE EN 14511-1 : 2019", [("UNE EN 14511-1", "หลัก")]),
+    ("- ETSI EN 300 328 V1.8.1", [("ETSI 300 328", "หลัก")]),
+    ("- ASME IX : 2010 Edition", [("ASME BPVC IX", "หลัก")]),
+    ("ASME BPVC Section IX : 2021", [("ASME BPVC IX", "หลัก")]),
+    ("- ASME VIII Division 1 : 2007", [("ASME BPVC VIII Div 1", "หลัก")]),
+    ("- ASME section II Part A - SA370", [("ASME SA-370", "หลัก")]),
+    ("ABS Part 2 : 2016", [("ABS Part 2", "หลัก")]),
+    ("- BUREAU VERITAS NR 216 DT", [("BV NR216", "หลัก")]),
+    ("- Lloyd’s Register : 2013", [("Lloyd's Register", "หลัก")]),
+    ("- Class NK Part K Chapter 2", [("ClassNK Part K", "หลัก")]),
+    ("- Norsok Standard M-601 : 2016", [("NORSOK M-601", "หลัก")]),
+    ("PEA spec no. R-167/2542", [("PEA R-167", "หลัก")]),
+    ("ANSI C 37.32 (2002)", [("ANSI C37.32", "หลัก")]),
+    ("- ANSI/IES LM-79-19", [("IES LM-79", "หลัก")]),
+    ("- IPC-TM-650 method number 2.6.8 Rev. E", [("IPC-TM-650 2.6.8", "หลัก")]),
+    ("- Directive 84/500/EEC", [("EU Directive 84/500/EEC", "หลัก")]),
+    ("- Regulation (EU) No 10/2011", [("EU Regulation 10/2011", "หลัก")]),
+    ("WI7.2-02 based on\nIEC 61284-1997", [("IN-HOUSE WI7.2-02", "หลัก"), ("IEC 61284", "ถูกอ้างถึง")]),
+    ("IP 68 rating", []),
+    ("ABS plastic", []),
+])
+def test_extract_more(text, expected):
+    assert keys(text) == expected
+
+
+def test_national_adoption_alias():
+    d = extract("- MS IEC 60335-1 : 2015")[0]
+    assert d["family"] == "IEC 60335" and d["aliases"] == ["IEC 60335-1"]
