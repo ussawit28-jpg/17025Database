@@ -50,6 +50,11 @@ jobs:
         if: always()
         run: python -m scraper.mandatory --config config.json --out data/mandatory.json
 
+      # แลปมาตรา 5: ไฟล์ Excel ในโฟลเดอร์ Google Drive (อ่านไม่ได้ = ใช้ข้อมูลเดิม ไม่ทำให้ล้มเหลว)
+      - name: อ่านไฟล์แลปมาตรา 5
+        if: always()
+        run: python -m scraper.section5 --config config.json --data data
+
       - name: บันทึก cache PDF
         if: always()
         uses: actions/cache/save@v4

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>แลปมาตรา 5 — ค้นหาขอบข่ายห้องปฏิบัติการ ISO/IEC 17025</title>
+<link rel="stylesheet" href="assets/style.css?v=1aa87c429b">
+</head>
+<body>
+<header class="top">
+  <h1>แลปมาตรา 5</h1>
+  <p class="sub">ห้องปฏิบัติการที่ขึ้นบัญชีตามมาตรา 5 (ไฟล์ Excel ของ สมอ.) เทียบกับห้องปฏิบัติการที่ได้รับการรับรอง ISO/IEC 17025</p>
+  <nav><a href="./">ค้นหา</a><a href="mandatory.html">รายการ มอก.บังคับ</a><a href="mandatory-stats.html">สถิติ มอก.บังคับ</a><a href="section5.html" class="on">แลปมาตรา 5</a><a href="status.html">สถานะข้อมูล</a></nav>
+</header>
+<main>
+  <div id="srcerr"></div>
+  <section class="card">
+    <div class="toolbar">
+      <span class="muted">นับแถวที่สถานะการแต่งตั้ง (ตามที่กรอกในไฟล์):</span>
+      <span id="stfilter" class="chkgroup"></span>
+    </div>
+    <div class="toolbar">
+      <label class="chk"><input type="checkbox" id="noexpired"> ไม่นับแถวที่เลยวันหมดอายุ (ภาคผนวก ก.) ตามที่ระบุในไฟล์</label>
+      <span class="muted">(ใช้กับตัวเลข กราฟ และรายการทั้งหน้า)</span>
+    </div>
+    <div id="tiles" class="tiles" aria-live="polite"><p class="status">กำลังโหลด…</p></div>
+    <p class="muted small">ไฟล์มาตรา 5 ไม่มีหมายเลขการรับรอง 17025 จึงจับคู่ด้วยชื่อ (หน่วยงาน + ศูนย์/ห้องปฏิบัติการ) ที่ตรงกันพอดี
+      หลังตัดเว้นวรรค คำว่า บริษัท / จำกัด / มหาชน / โดย และเครื่องหมายวรรคตอน — นับเฉพาะห้องปฏิบัติการประเภททดสอบ ·
+      ชื่อที่ตรงหลายห้องหรือเป็นหน่วยงานใหญ่ไม่นับ จนกว่าจะระบุในตารางจับคู่ · ชื่อใกล้เคียงเป็นเพียงข้อเสนอ ไม่นับ</p>
+  </section>
+
+  <section class="card viz">
+    <h2>แลปมาตรา 5 จับคู่กับห้องปฏิบัติการ 17025 ได้กี่แลป</h2>
+    <div id="matchbar"></div>
+  </section>
+
+  <section class="card viz" id="tisCard">
+    <h2>มาตรฐาน (มอก.) ที่แลปมาตรา 5 ขึ้นทะเบียน เรียงจากจำนวนแลปมากไปน้อย</h2>
+    <form id="tisSearch" class="toolbar" autocomplete="off">
+      <input id="qs" type="search" placeholder="ค้นจากมาตรฐาน เช่น มอก. 24, มอก.2623 เล่ม 2(1), 1001">
+      <input id="qt" type="search" placeholder="ข้อความ: ชื่อ มอก. หรือชื่อแลป">
+      <button type="submit" class="small">ค้นหา</button>
+      <button type="button" id="clearq" class="ghost small">ล้าง</button>
+      <button type="button" id="exportTis" class="ghost small">ส่งออก Excel (.xlsx)</button>
+    </form>
+    <p id="tisInfo" class="status"></p>
+    <div id="tisList"></div>
+  </section>
+
+  <section class="card" id="labCard">
+    <h2>รายชื่อแลปมาตรา 5 และผลการจับคู่</h2>
+    <div class="toolbar">
+      <label>ผลการจับคู่ <select id="mk"><option value="">ทั้งหมด</option></select></label>
+      <input id="lq" type="search" placeholder="กรองชื่อแลป">
+      <button type="button" id="exportMap" class="ghost small">ส่งออกรายชื่อที่ยังจับคู่ไม่ได้ (สำหรับตารางจับคู่)</button>
+    </div>
+    <p id="labInfo" class="status"></p>
+    <div id="labList"></div>
+  </section>
+
+  <section class="card" id="srcCard">
+    <h2>ที่มาของข้อมูลมาตรา 5</h2>
+    <div id="src"></div>
+  </section>
+
+  <div class="warnbar">ข้อมูลมาตรา 5 มาจากไฟล์ Excel ของ สมอ. ที่ผู้ดูแลวางไว้ใน Google Drive และข้อมูล 17025 อ่านอัตโนมัติจากเว็บ สมอ. อาจคลาดเคลื่อน —
+    การจับคู่ใช้ชื่อเท่านั้น ควรตรวจกับต้นฉบับก่อนใช้อ้างอิงทางราชการ</div>
+</main>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<footer class="foot"><p id="meta"></p></footer>
+<script src="assets/common.js?v=221b85d658"></script>
+<script src="assets/xlsx.js?v=203dbccbeb"></script>
+<script src="assets/section5.js?v=99c4d60861"></script>
+</body>
+</html>

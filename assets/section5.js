@@ -1,0 +1,366 @@
+"use strict";
+// แลปมาตรา 5: ไฟล์ Excel ของ สมอ. (data/section5.json สร้างโดย scraper/section5.py) เทียบกับห้องปฏิบัติการ 17025 (data/search.json)
+(async () => {
+  const $ = (s) => document.querySelector(s);
+  const { TYPE_TH, esc, lower, link, fmtDate, toArabic } = C;
+  let D, S, cfg = {};
+  try {
+    [D, S] = await Promise.all([C.getJson("data/search.json"), C.getJson("data/section5.json")]);
+    try { cfg = await C.getJson("config.json"); } catch (e) { /* ไม่มีไฟล์ตั้งค่า */ }
+  } catch (e) {
+    $("#tiles").innerHTML = `<p class="status err">โหลดข้อมูลไม่สำเร็จ (${esc(e.message)}) — ผู้ดูแลอาจยังไม่ได้ตั้งค่าโฟลเดอร์ Google Drive (ดู README)</p>`;
+    return;
+  }
+
+  // ------------------------------------------------------------------ ข้อมูล
+  const rows = S.rows.map((r) => Object.fromEntries(S.row_fields.map((k, i) => [k, r[i]])));
+  const labById = new Map(D.labs.map((l, i) => [l.id, i]));
+  const L17 = (id) => D.labs[labById.get(id)];
+  const testingTotal = D.labs.filter((l) => l.type === "testing").length;
+  const s5name = (l) => (l.org + (l.ctr ? " " + l.ctr : "")).trim();
+  const tisKey = (r) => r.num + "|" + (r.part || "");
+  const tisLabel = (num, part) => `มอก. ${num}${part ? " " + C.partLabel(part) : ""}`;
+  const todayIso = new Date().toISOString().slice(0, 10);
+  const expired = (r) => r.expiry_kind === "date" && r.expiry_date && r.expiry_date < todayIso;
+  const BLANK = "ถูกเว้นว่างไว้";
+  const stOf = (r) => r.status || BLANK;
+
+  // ชื่อสำหรับเทียบ (ต้องตรงกับ scraper/section5.py: norm_name)
+  const normName = (s) => toArabic(s || "").toLowerCase().replace(/ํา/g, "ำ").replace(/\s+/g, "")
+    .replace(/^(?:บจก\.|บ\.)/, "").replace(/บริษัท|จำกัด|\(มหาชน\)|มหาชน|โดย|[.,()"'“”‘’\-–]/g, "");
+
+  // ------------------------------------------------------------------ ตารางจับคู่ (Google Sheet, ไม่บังคับ)
+  async function loadMapping() {
+    const out = { source: null, at: null, error: null, csv: null };
+    if (cfg.section5_mapping_csv_url) {
+      try {
+        const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 10000);
+        const r = await fetch(cfg.section5_mapping_csv_url, { signal: ctl.signal, cache: "no-cache" });
+        clearTimeout(t);
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        if (/html/i.test(r.headers.get("content-type") || "")) throw new Error("ได้หน้าเว็บแทน CSV");
+        return Object.assign(out, { source: "live", at: new Date().toISOString(), csv: await r.text() });
+      } catch (e) { out.error = "ดึงตารางจับคู่จาก Google Sheet ไม่ได้ (" + (e.name === "AbortError" ? "หมดเวลา" : e.message) + ")"; }
+    }
+    if (S.mapping && S.mapping.csv) Object.assign(out, { source: "snapshot", at: S.mapping.fetched_at, csv: S.mapping.csv });
+    return out;
+  }
+  function parseCsv(text) {
+    const rows = []; let row = [], cell = "", q = false;
+    text = (text || "").replace(/^﻿/, "");
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      if (q) { if (ch === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === ",") { row.push(cell); cell = ""; }
+      else if (ch === "\n" || ch === "\r") { if (ch === "\r" && text[i + 1] === "\n") i++; row.push(cell); rows.push(row); row = []; cell = ""; }
+      else cell += ch;
+    }
+    if (cell !== "" || row.length) { row.push(cell); rows.push(row); }
+    return rows;
+  }
+  // คอลัมน์: หน่วยงาน | ศูนย์/ห้องปฏิบัติการ | หมายเลขการรับรอง 17025 | หมายเหตุ  (อ่านตามชื่อหัวตาราง)
+  function parseMapping(csv) {
+    const map = new Map(), problems = [];
+    const rs = parseCsv(csv);
+    if (!rs.length) return { map, problems };
+    const h = rs[0].map((x) => x.trim());
+    const col = (rx, d) => { const j = h.findIndex((x) => rx.test(x)); return j >= 0 ? j : d; };
+    const cOrg = col(/หน่วยงาน/, 0), cCtr = col(/ศูนย์|ห้องปฏิบัติการ/, 1), cNo = col(/หมายเลข|17025/, 2), cNote = col(/หมายเหตุ/, 3);
+    rs.slice(1).forEach((r, k) => {
+      const row = k + 2, g = (j) => (r[j] || "").trim();
+      const org = g(cOrg), ctr = g(cCtr), no = g(cNo);
+      if (!org && !no) return;
+      if (!org) { problems.push({ row, problem: "ไม่มีชื่อหน่วยงาน" }); return; }
+      const key = normName(org) + "|" + normName(ctr);
+      if (!no) { problems.push({ row, problem: "ยังไม่ได้กรอกหมายเลขการรับรอง" }); return; }
+      if (/ไม่มี/.test(no)) { map.set(key, { ids: [], none: true, note: g(cNote), row }); return; }
+      const ids = [], bad = [];
+      for (const m of toArabic(no).matchAll(/(สอบเทียบ|ทดสอบ)?\s*(\d{1,4})/g)) {
+        const type = m[1] === "สอบเทียบ" ? "calibration" : "testing", acc = m[2].padStart(4, "0");
+        const hit = D.labs.filter((l) => l.type === type && l.accreditation_no === acc);
+        if (hit.length) hit.forEach((l) => ids.push(l.id)); else bad.push(`${TYPE_TH[type]} ${acc}`);
+      }
+      if (bad.length) problems.push({ row, problem: "ไม่พบหมายเลขการรับรองในข้อมูล 17025: " + bad.join(", ") });
+      if (ids.length) map.set(key, { ids, none: false, note: g(cNote), row });
+    });
+    return { map, problems };
+  }
+  const MP = await loadMapping();
+  const MAP = MP.csv ? parseMapping(MP.csv) : { map: new Map(), problems: [] };
+
+  // ผลการจับคู่สุดท้ายของแต่ละแลป (ตารางจับคู่ชนะการจับคู่อัตโนมัติ)
+  const KINDS = {
+    exact: { name: "จับคู่ได้ (ชื่อตรงกัน)", cls: "k-ok", counted: true },
+    mapped: { name: "จับคู่ได้ (ตารางจับคู่)", cls: "k-map", counted: true },
+    ambiguous: { name: "ระบุห้องไม่ได้ (ชื่อตรงหลายห้อง/หน่วยงานใหญ่)", cls: "k-amb", counted: false },
+    near: { name: "ชื่อใกล้เคียง — ตรวจสอบเอง", cls: "k-near", counted: false },
+    none: { name: "ไม่พบในห้องปฏิบัติการทดสอบ 17025", cls: "k-none", counted: false },
+    mapped_none: { name: "ยืนยันว่าไม่มี 17025 (ตารางจับคู่)", cls: "k-conf", counted: false },
+  };
+  const KORDER = ["exact", "mapped", "ambiguous", "near", "none", "mapped_none"];
+  const labs = S.labs.map((l) => {
+    const m = MAP.map.get(l.key);
+    let kind, ids = [], near = l.match.near || [];
+    if (m) { kind = m.none ? "mapped_none" : "mapped"; ids = m.ids; }
+    else if (l.match.kind === "exact") { kind = "exact"; ids = l.match.ids; }
+    else if (l.match.kind === "ambiguous") { kind = "ambiguous"; ids = l.match.ids; }
+    else kind = near.length ? "near" : "none";
+    return { ...l, kind, ids: [...new Set(ids)], near, calibOnly: l.match.kind === "calib_only", mapNote: m ? m.note : "" };
+  });
+
+  // ------------------------------------------------------------------ ตัวกรองสถานะ
+  const stCounts = {};
+  for (const r of rows) stCounts[stOf(r)] = (stCounts[stOf(r)] || 0) + 1;
+  const ST_ORDER = ["ปกติ", BLANK, "ยังไม่รู้", "ลดขอบข่าย", "พักใช้", "ยกเลิก"];
+  const stList = [...ST_ORDER.filter((s) => stCounts[s]), ...Object.keys(stCounts).filter((s) => !ST_ORDER.includes(s))];
+  const ST_DEFAULT = new Set(["ปกติ", BLANK, "ยังไม่รู้", "ลดขอบข่าย"]);
+  $("#stfilter").innerHTML = stList.map((s) => `<label class="chk"><input type="checkbox" data-st="${esc(s)}"${ST_DEFAULT.has(s) ? " checked" : ""}> ` +
+    `${esc(s)}${s === BLANK ? " ⚠" : ""} <span class="muted">(${stCounts[s].toLocaleString("th-TH")} แถว)</span></label>`).join("");
+
+  let V; // มุมมองปัจจุบัน
+  function compute() {
+    const on = new Set([...document.querySelectorAll("#stfilter input:checked")].map((x) => x.dataset.st));
+    const noExp = $("#noexpired").checked;
+    const sel = rows.filter((r) => on.has(stOf(r)) && !(noExp && expired(r)));
+    const byLab = new Map(), byTis = new Map();
+    for (const r of sel) {
+      if (!byLab.has(r.lab)) byLab.set(r.lab, []);
+      byLab.get(r.lab).push(r);
+      const k = tisKey(r);
+      if (!byTis.has(k)) byTis.set(k, { num: r.num, part: r.part, name: "", rows: [], labs: new Set() });
+      const t = byTis.get(k);
+      if (!t.name && r.tis_name) t.name = r.tis_name;
+      t.rows.push(r); t.labs.add(r.lab);
+    }
+    const tis = [...byTis.values()].map((t) => ({ ...t, n: t.labs.size, n17: [...t.labs].filter((li) => KINDS[labs[li].kind].counted).length }))
+      .sort((a, b) => b.n - a.n || Number(a.num) - Number(b.num) || (a.part || "").localeCompare(b.part || ""));
+    return { sel, byLab, tis, on };
+  }
+
+  // ------------------------------------------------------------------ ตัวเลขสรุป
+  const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0) + "%";
+  const num = (n) => n.toLocaleString("th-TH");
+  function renderTiles() {
+    const labIdx = [...V.byLab.keys()];
+    const ids17 = new Set(labIdx.filter((li) => KINDS[labs[li].kind].counted).flatMap((li) => labs[li].ids));
+    const t17 = [...ids17].filter((id) => L17(id) && L17(id).type === "testing").length;
+    const tile = (label, value, sub, cls = "") => `<div class="tile ${cls}"><div class="tlabel">${label}</div><div class="tvalue">${value}</div><div class="tsub">${sub}</div></div>`;
+    $("#tiles").innerHTML =
+      tile("ห้องปฏิบัติการทดสอบ 17025 ทั้งหมด", num(testingTotal), "ห้อง (ตามหมายเลขการรับรอง)") +
+      tile("ในจำนวนนี้ขึ้นทะเบียนมาตรา 5", num(t17), `ห้อง · ${pct(t17, testingTotal)} ของห้องทดสอบ 17025 (นับเฉพาะที่จับคู่ได้)`, "good") +
+      tile("แลปมาตรา 5 ในไฟล์", num(labIdx.length), "แลป (ตามสถานะที่เลือก) — ดูผลจับคู่ด้านล่าง") +
+      tile("มาตรฐานที่มีแลปมาตรา 5", num(V.tis.length), `มอก. (นับตามเลขและเล่ม) จาก ${num(V.sel.length)} แถว`);
+  }
+
+  // แถบแบ่งส่วน: แลปมาตรา 5 แยกตามผลการจับคู่
+  function renderMatchBar() {
+    const labIdx = [...V.byLab.keys()], total = labIdx.length;
+    const cnt = Object.fromEntries(KORDER.map((k) => [k, 0]));
+    for (const li of labIdx) cnt[labs[li].kind]++;
+    const segs = KORDER.filter((k) => cnt[k]).map((k) => {
+      const tip = `${KINDS[k].name}: ${cnt[k]} แลป (${pct(cnt[k], total)})`;
+      return `<button type="button" class="mseg ${KINDS[k].cls}" style="flex-grow:${cnt[k]}" data-k="${k}" data-tip="${esc(tip)}" aria-label="${esc(tip)}">${cnt[k]}</button>`;
+    }).join("");
+    $("#matchbar").innerHTML = `<p class="lead"><strong>${num(cnt.exact + cnt.mapped)} จาก ${num(total)} แลปมาตรา 5 (${pct(cnt.exact + cnt.mapped, total)})</strong> จับคู่กับห้องปฏิบัติการ 17025 ได้ ·
+      ตัวเลขในแถบ = จำนวนแลปมาตรา 5</p><div class="mbar">${segs}</div>
+      <div class="legend">${KORDER.filter((k) => cnt[k]).map((k) => `<span class="lg"><i class="sw ${KINDS[k].cls}"></i>${KINDS[k].name} <strong>${cnt[k]}</strong> แลป</span>`).join("")}</div>
+      <p class="muted small">แลปที่ "ไม่พบ" ส่วนหนึ่งเป็นหน่วยงานที่แต่งตั้งตามหลักเกณฑ์เก่า (ไม่ต้องมี 17025) หรือชื่อในสองฐานข้อมูลเขียนต่างกัน · คลิกแถบเพื่อดูรายชื่อ</p>`;
+    for (const s of document.querySelectorAll("#matchbar .mseg")) if (s.scrollWidth > s.clientWidth) s.classList.add("nolbl");
+  }
+
+  // ------------------------------------------------------------------ ค้นจากมาตรฐาน + อันดับ มอก.
+  function parseTisQuery(q) {
+    const s = toArabic(q).trim().replace(/ล\.\s*/g, "เล่ม ").replace(/^tis\s*/i, "มอก. ");
+    if (!s) return null;
+    const n = C.tisNumber(s);
+    return n === null ? { bad: true } : { num: n, part: C.tisPart(s) };
+  }
+  let tisShown = 30;
+  function tisView() {
+    const q = parseTisQuery($("#qs").value), t = lower($("#qt").value.trim());
+    return V.tis.filter((x) => (!q || q.bad || (x.num === q.num && (!q.part || x.part === q.part || (x.part || "").startsWith(q.part + "."))))
+      && (!t || lower(`${tisLabel(x.num, x.part)} ${x.name} ${[...x.labs].map((li) => s5name(labs[li])).join(" ")}`).includes(t)));
+  }
+  function renderTis() {
+    const q = parseTisQuery($("#qs").value);
+    const view = tisView(), maxN = Math.max(1, ...V.tis.map((x) => x.n));
+    $("#tisInfo").innerHTML = q && q.bad ? `<span class="badge warn">อ่านเลข มอก. ในช่องค้นหาไม่ได้</span>` :
+      `แสดง ${num(Math.min(view.length, tisShown))} จาก ${num(view.length)} มาตรฐาน${view.length < V.tis.length ? ` (ทั้งหมด ${num(V.tis.length)})` : ""} · ` +
+      `ตัวเลข = จำนวนแลปมาตรา 5 ที่ขึ้นทะเบียนมาตรฐานนั้น (นับแลปไม่ซ้ำ) · คลิกเพื่อดูรายชื่อ` +
+      `<span class="legend inline"><span class="lg"><i class="sw tall"></i>แลปมาตรา 5 ทั้งหมด</span><span class="lg"><i class="sw t17"></i>ในจำนวนนี้จับคู่กับ 17025 ได้</span></span>`;
+    const one = view.length === 1;
+    $("#tisList").innerHTML = `<div class="trank">` + view.slice(0, tisShown).map((x, i) => {
+      const w = (x.n / maxN) * 100, w17 = (x.n17 / maxN) * 100;
+      return `<details class="tis-item"${one ? " open" : ""} data-k="${esc(x.num + "|" + (x.part || ""))}"><summary>
+        <span class="rk">${i + 1}</span><span class="tl"><strong>${esc(tisLabel(x.num, x.part))}</strong> <span class="muted">${esc(x.name)}</span></span>
+        <span class="tbar" title="แลปมาตรา 5 ${x.n} แลป · จับคู่กับ 17025 ได้ ${x.n17} แลป"><i class="all" style="width:${w}%"></i><i class="m17" style="width:${w17}%"></i></span>
+        <span class="tn"><strong>${x.n}</strong> แลป <span class="muted">(17025 ${x.n17})</span></span></summary>
+        <div class="tis-body"></div></details>`;
+    }).join("") + `</div>` + (view.length > tisShown ? `<p><button type="button" id="tisMore" class="ghost small">แสดงเพิ่ม (${num(view.length - tisShown)} มาตรฐาน)</button></p>` : "");
+    if (one) fillTis(document.querySelector("#tisList details"));
+  }
+  function kindChip(l) { return `<span class="kchip ${KINDS[l.kind].cls}">${esc(KINDS[l.kind].name)}</span>`; }
+  function lab17Html(l) {
+    if (!l.ids.length) return "";
+    return l.ids.map((id) => {
+      const x = L17(id);
+      if (!x) return "";
+      return `<div>${esc(x.name)} · ${esc(TYPE_TH[x.type] || x.type)} ${esc(x.accreditation_no || "-")} · ${esc(x.certificate_no || "-")} ${link(x.detail_url, "หน้า สมอ.")}</div>`;
+    }).join("");
+  }
+  function nearHtml(l) {
+    if (l.kind !== "near" || !l.near.length) return "";
+    return `<div class="near"><span class="badge warn">⚠ ชื่อใกล้เคียง — อาจเป็นห้องเดียวกันที่พิมพ์ต่างกัน หรือคนละห้อง โปรดใช้วิจารณญาณ</span>` +
+      l.near.map((c) => { const x = L17(c.id); return x ? `<div>${esc(x.name)} · ${esc(TYPE_TH[x.type])} ${esc(x.accreditation_no || "-")} · ${esc(x.certificate_no || "-")} ${link(x.detail_url, "หน้า สมอ.")} <span class="muted">(${c.score >= 0.85 ? "ชื่อคล้าย " + Math.round(c.score * 100) + "%" : "ชื่อหนึ่งอยู่ในอีกชื่อ"})</span></div>` : ""; }).join("") + `</div>`;
+  }
+  function statusBadge(r) {
+    const st = stOf(r);
+    const cls = st === "ปกติ" ? "good" : st === BLANK ? "warn" : st === "ยกเลิก" || st === "พักใช้" ? "bad" : "note";
+    return `<span class="badge ${cls}">${esc(st)}${st === BLANK ? " — ให้ตรวจสอบเอง" : ""}</span>`;
+  }
+  function expiryHtml(r) {
+    if (r.expiry_kind === "nocol") return `<span class="muted">ไฟล์ไม่มีคอลัมน์นี้</span>`;
+    if (!r.expiry_raw) return "-";
+    return esc(r.expiry_raw) + (expired(r) ? ` <span class="badge bad">⚠ เลยวันหมดอายุตามไฟล์</span>` : "");
+  }
+  function fillTis(det) {
+    const body = det.querySelector(".tis-body");
+    if (body.dataset.done) return;
+    const t = V.tis.find((x) => x.num + "|" + (x.part || "") === det.dataset.k);
+    if (!t) return;
+    body.dataset.done = "1";
+    const byLab = new Map();
+    for (const r of t.rows) { if (!byLab.has(r.lab)) byLab.set(r.lab, []); byLab.get(r.lab).push(r); }
+    const order = [...byLab.keys()].sort((a, b) => KORDER.indexOf(labs[a].kind) - KORDER.indexOf(labs[b].kind) || s5name(labs[a]).localeCompare(s5name(labs[b]), "th"));
+    body.innerHTML = `<table><tr><th>แลป (ชื่อในไฟล์มาตรา 5)</th><th>ห้องปฏิบัติการ 17025</th><th>สถานะการแต่งตั้ง</th><th>วันที่หมดอายุ (ภาคผนวก ก.)</th>` +
+      `<th>รายการที่ทดสอบได้</th><th>ประกาศราชกิจจาฯ</th><th>จังหวัด</th><th>ที่มา</th></tr>` +
+      order.map((li) => {
+        const l = labs[li];
+        return byLab.get(li).map((r, j) => `<tr>${j === 0 ? `<td rowspan="${byLab.get(li).length}">${esc(s5name(l))}<div>${kindChip(l)}</div></td>` +
+          `<td rowspan="${byLab.get(li).length}">${lab17Html(l) || nearHtml(l) || '<span class="muted">-</span>'}</td>` : ""}` +
+          `<td>${statusBadge(r)}</td><td>${expiryHtml(r)}</td><td class="items">${esc(r.items)}</td>` +
+          `<td>${esc(r.gazette)}${r.gazette_date ? "<br>" + esc(r.gazette_date) : ""}</td><td>${esc(r.province || "-")}</td>` +
+          `<td class="muted small">${esc(r.tis_raw)}<br>${esc((S.files[r.file] || {}).sheet || "")} แถว ${r.file_row}` +
+          `${r.flags.length ? `<div>${r.flags.map((f) => `<span class="badge warn">⚠ ${esc(f)}</span>`).join("")}</div>` : ""}</td></tr>`).join("");
+      }).join("") + `</table>`;
+  }
+
+  // ------------------------------------------------------------------ รายชื่อแลป
+  let labShown = 50;
+  function labView() {
+    const k = $("#mk").value, q = lower($("#lq").value.trim());
+    return [...V.byLab.keys()].filter((li) => (!k || labs[li].kind === k) && (!q || lower(s5name(labs[li])).includes(q)))
+      .sort((a, b) => V.byLab.get(b).length - V.byLab.get(a).length || s5name(labs[a]).localeCompare(s5name(labs[b]), "th"));
+  }
+  function renderLabs() {
+    const view = labView();
+    $("#labInfo").textContent = `แสดง ${num(Math.min(view.length, labShown))} จาก ${num(view.length)} แลป · เรียงตามจำนวนมาตรฐานที่ขึ้นทะเบียน`;
+    $("#labList").innerHTML = `<table><tr><th>แลป (ชื่อในไฟล์มาตรา 5)</th><th>ผลการจับคู่</th><th>ห้องปฏิบัติการ 17025 / ข้อเสนอ</th><th>จำนวน มอก.</th><th>สถานะในไฟล์ (แถว)</th></tr>` +
+      view.slice(0, labShown).map((li) => {
+        const l = labs[li], rs = V.byLab.get(li);
+        const nT = new Set(rs.map(tisKey)).size, sc = {};
+        for (const r of rs) sc[stOf(r)] = (sc[stOf(r)] || 0) + 1;
+        return `<tr><td>${esc(s5name(l))}</td><td>${kindChip(l)}${l.calibOnly ? `<div class="muted small">ชื่อตรงกับห้องสอบเทียบเท่านั้น</div>` : ""}` +
+          `${l.mapNote ? `<div class="muted small">${esc(l.mapNote)}</div>` : ""}</td>` +
+          `<td>${lab17Html(l) || nearHtml(l) || '<span class="muted">-</span>'}</td><td class="num">${nT}</td>` +
+          `<td>${Object.entries(sc).map(([s, n]) => `${esc(s)} ${n}`).join("<br>")}</td></tr>`;
+      }).join("") + `</table>` + (view.length > labShown ? `<p><button type="button" id="labMore" class="ghost small">แสดงเพิ่ม (${num(view.length - labShown)} แลป)</button></p>` : "");
+  }
+
+  // ------------------------------------------------------------------ ที่มาของข้อมูล
+  function renderSource() {
+    if (S.error) $("#srcerr").innerHTML = `<div class="unread"><strong>⚠ อัปเดตข้อมูลมาตรา 5 ครั้งล่าสุดไม่สำเร็จ</strong> (${fmtDate(S.error.at)}): ${esc(S.error.message)} — หน้านี้ใช้ข้อมูลชุดก่อนหน้า</div>`;
+    const latest = S.files.map((f) => f.first_seen).sort().pop();
+    $("#src").innerHTML = `<p><strong>ข้อมูลมาตรา 5 อัปเดต (วางไฟล์ล่าสุด): ${fmtDate(latest)}</strong> · ระบบอ่านไฟล์ล่าสุดเมื่อ ${fmtDate(S.generated_at)}</p>
+      <p class="muted small">"วันที่วางไฟล์" คือวันที่ระบบพบไฟล์นั้นในโฟลเดอร์ครั้งแรก (ระบบตรวจทุกคืนตี 2 หรือเมื่อผู้ดูแลกดอัปเดต) ช้ากว่าเวลาวางจริงได้ไม่เกิน 1 วัน
+        · ไฟล์ที่ถูกแทนที่ด้วยเนื้อหาใหม่นับเป็นการวางใหม่</p>
+      <table><tr><th>ไฟล์ใน Google Drive</th><th>ชีต</th><th>แถวข้อมูล</th><th>วันที่วางไฟล์</th><th>หมายเหตุ</th></tr>${S.files.map((f) =>
+        `<tr><td>${esc(f.name)}</td><td>${esc(f.sheet)}</td><td class="num">${num(f.rows)}</td><td>${fmtDate(f.first_seen)}</td><td>${f.notes.map(esc).join("<br>")}</td></tr>`).join("")}</table>
+      ${(S.skipped_files || []).length ? `<p class="muted">ไฟล์ที่ไม่ได้อ่าน (ไม่ใช่ .xlsx): ${S.skipped_files.map(esc).join(", ")}</p>` : ""}
+      ${S.problems.length ? `<details><summary>แถวในไฟล์ที่อ่านไม่ได้ (${S.problems.length} แถว ไม่ถูกนับ)</summary><table><tr><th>ไฟล์</th><th>แถว</th><th>ค่าในคอลัมน์ มอก.</th><th>ปัญหา</th></tr>${S.problems.map((p) =>
+        `<tr><td>${esc(p.file)}</td><td>${p.row}</td><td>${esc(p.value)}</td><td>${esc(p.problem)}</td></tr>`).join("")}</table></details>` : ""}
+      <h2>ตารางจับคู่ชื่อ (ผู้ดูแลระบุเอง)</h2>
+      ${cfg.section5_mapping_csv_url || MP.csv ? `<p>${MP.source === "live" ? "ดึงสดจาก Google Sheet" : MP.source === "snapshot" ? "ใช้สำเนาเมื่อ " + fmtDate(MP.at) : ""}${MP.error ? ` <span class="badge warn">${esc(MP.error)}</span>` : ""}
+        · ระบุคู่แล้ว ${num(MAP.map.size)} แลป${cfg.section5_mapping_sheet_url ? ` · ${link(cfg.section5_mapping_sheet_url, "เปิด Google Sheet (สำหรับผู้แก้ไข)")}` : ""}</p>
+        ${MAP.problems.length ? `<table><tr><th>แถวใน Sheet</th><th>ปัญหา</th></tr>${MAP.problems.map((p) => `<tr><td>${p.row}</td><td>${esc(p.problem)}</td></tr>`).join("")}</table>` : ""}`
+      : `<p class="muted">ยังไม่ได้ตั้งค่า — ใช้ปุ่ม "ส่งออกรายชื่อที่ยังจับคู่ไม่ได้" แล้วนำไปวางใน Google Sheet และกรอกหมายเลขการรับรอง 17025 (ดู README ข้อ 4.3)</p>`}`;
+  }
+
+  // ------------------------------------------------------------------ Excel
+  const ymd = () => { const d = new Date(), p = (n) => String(n).padStart(2, "0"); return `${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}`; };
+  const aboutSheet = () => ({ name: "เกี่ยวกับข้อมูล", widths: [30, 90], rows: [["รายการ", "ค่า"],
+    ["สถานะที่นับ", [...V.on].join(", ")],
+    ["ไม่นับแถวที่เลยวันหมดอายุ", $("#noexpired").checked ? "ใช่" : "ไม่ (นับ แต่ติดป้าย)"],
+    ["การจับคู่", "ชื่อตรงกันพอดีหลังตัดเว้นวรรค/บริษัท/จำกัด/มหาชน/โดย/เครื่องหมายวรรคตอน เฉพาะห้องทดสอบ + ตารางจับคู่ที่ผู้ดูแลระบุ; ชื่อใกล้เคียงไม่นับ"],
+    ["ข้อมูลมาตรา 5 (วางไฟล์ล่าสุด)", fmtDate(S.files.map((f) => f.first_seen).sort().pop())],
+    ["ข้อมูล 17025 ณ", fmtDate(D.checked_at)], ["ส่งออกเมื่อ", fmtDate(new Date().toISOString())],
+    ["ข้อควรทราบ", "ข้อมูลมาตรา 5 จากไฟล์ Excel ของ สมอ. ข้อมูล 17025 อ่านอัตโนมัติ การจับคู่ใช้ชื่อเท่านั้น ควรตรวจกับต้นฉบับก่อนใช้อ้างอิงทางราชการ"]] });
+  function exportTis() {
+    const out = [["มอก.", "ชื่อ มอก.", "จำนวนแลปมาตรา 5", "จับคู่กับ 17025 ได้", "แลป (ชื่อในไฟล์มาตรา 5)", "ผลการจับคู่", "ห้องปฏิบัติการ 17025",
+      "หมายเลขการรับรอง", "สถานะการแต่งตั้ง", "วันที่หมดอายุ (ภาคผนวก ก.)", "เลยวันหมดอายุ", "รายการที่ทดสอบได้", "ประกาศราชกิจจาฯ", "วันที่ประกาศ", "จังหวัด", "ไฟล์/แถว"]];
+    for (const t of tisView()) {
+      for (const r of t.rows) {
+        const l = labs[r.lab], xs = l.ids.map(L17).filter(Boolean);
+        out.push([tisLabel(t.num, t.part), t.name, String(t.n), String(t.n17), s5name(l), KINDS[l.kind].name, xs.map((x) => x.name).join("\n"),
+          xs.map((x) => `${TYPE_TH[x.type]} ${x.accreditation_no}`).join("\n"), stOf(r), r.expiry_raw, expired(r) ? "ใช่" : "", r.items, r.gazette,
+          r.gazette_date, r.province, `${(S.files[r.file] || {}).sheet || ""} แถว ${r.file_row}`]);
+      }
+    }
+    XLSX.download([{ name: "แลปมาตรา 5 ตาม มอก.", rows: out, widths: [18, 36, 10, 10, 40, 24, 40, 14, 14, 22, 8, 40, 18, 14, 14, 18] }, aboutSheet()],
+      `section5-labs-${ymd()}.xlsx`);
+  }
+  function exportMap() {
+    const out = [["หน่วยงาน", "ศูนย์/ห้องปฏิบัติการ", "หมายเลขการรับรอง 17025", "หมายเหตุ", "ผลการจับคู่อัตโนมัติ", "ข้อเสนอ (ใช้วิจารณญาณ)", "จำนวนแถวในไฟล์มาตรา 5"]];
+    for (const li of V.byLab.keys()) {
+      const l = labs[li];
+      if (KINDS[l.kind].counted || l.kind === "mapped_none") continue;
+      const sug = (l.kind === "ambiguous" ? l.ids.map((id) => ({ id })) : l.near).map((c) => L17(c.id)).filter(Boolean)
+        .map((x) => `${x.name} (${TYPE_TH[x.type]} ${x.accreditation_no})`).join("\n");
+      out.push([l.org, l.ctr, "", "", KINDS[l.kind].name, sug, String(V.byLab.get(li).length)]);
+    }
+    XLSX.download([{ name: "ตารางจับคู่", rows: out, widths: [40, 36, 22, 24, 30, 60, 12] },
+      { name: "วิธีกรอก", widths: [100], rows: [["วิธีกรอก"], ["คัดลอก 4 คอลัมน์แรกไปวางใน Google Sheet ตารางจับคู่ (หัวตาราง: หน่วยงาน | ศูนย์/ห้องปฏิบัติการ | หมายเลขการรับรอง 17025 | หมายเหตุ)"],
+        ["กรอกหมายเลขการรับรอง เช่น ทดสอบ 0063 (หลายหมายเลขคั่นด้วยจุลภาค) หรือพิมพ์ ไม่มี ถ้าตรวจแล้วว่าไม่มี 17025"],
+        ["ห้ามแก้ชื่อในคอลัมน์หน่วยงาน/ศูนย์ ระบบใช้ชื่อนี้หาแลปในไฟล์มาตรา 5"], ["แถวที่ยังไม่กรอกหมายเลข ลบทิ้งได้"]] }],
+      `section5-mapping-todo-${ymd()}.xlsx`);
+  }
+
+  // ------------------------------------------------------------------ คำอธิบายเมื่อชี้
+  const tip = $("#tip");
+  for (const ev of ["mouseover", "focusin"]) document.addEventListener(ev, (e) => {
+    const el = e.target.closest("[data-tip]"); if (!el) return;
+    tip.textContent = el.dataset.tip; tip.hidden = false;
+    const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(6, Math.min(window.innerWidth - w - 6, r.left + r.width / 2 - w / 2)) + "px";
+    tip.style.top = (r.top - h - 8 < 4 ? r.bottom + 8 : r.top - h - 8) + "px";
+  });
+  for (const ev of ["mouseout", "focusout"]) document.addEventListener(ev, (e) => { if (e.target.closest("[data-tip]")) tip.hidden = true; });
+  window.addEventListener("scroll", () => { tip.hidden = true; }, { passive: true });
+
+  // ------------------------------------------------------------------ เริ่ม
+  $("#mk").insertAdjacentHTML("beforeend", KORDER.map((k) => `<option value="${k}">${esc(KINDS[k].name)}</option>`).join(""));
+  function renderAll() { V = compute(); renderTiles(); renderMatchBar(); tisShown = 30; renderTis(); labShown = 50; renderLabs(); }
+  $("#stfilter").addEventListener("change", renderAll);
+  $("#noexpired").addEventListener("change", renderAll);
+  $("#tisSearch").addEventListener("submit", (e) => { e.preventDefault(); tisShown = 30; renderTis(); });
+  $("#qt").addEventListener("input", () => { tisShown = 30; renderTis(); });
+  $("#clearq").addEventListener("click", () => { $("#qs").value = ""; $("#qt").value = ""; tisShown = 30; renderTis(); });
+  $("#tisList").addEventListener("toggle", (e) => { if (e.target.open) fillTis(e.target); }, true);
+  $("#tisList").addEventListener("click", (e) => { if (e.target.id === "tisMore") { tisShown += 50; renderTis(); } });
+  $("#labList").addEventListener("click", (e) => { if (e.target.id === "labMore") { labShown += 100; renderLabs(); } });
+  $("#mk").addEventListener("change", () => { labShown = 50; renderLabs(); });
+  $("#lq").addEventListener("input", () => { labShown = 50; renderLabs(); });
+  $("#matchbar").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-k]"); if (!b) return;
+    $("#mk").value = b.dataset.k; labShown = 50; renderLabs(); $("#labCard").scrollIntoView({ behavior: "smooth" });
+  });
+  $("#exportTis").addEventListener("click", exportTis);
+  $("#exportMap").addEventListener("click", exportMap);
+  $("#meta").textContent = `ข้อมูล 17025 ณ ${fmtDate(D.checked_at)} · ข้อมูลมาตรา 5 อ่านเมื่อ ${fmtDate(S.generated_at)}`;
+  // ลิงก์จากหน้าอื่น: section5.html#s=มอก. 24
+  const hp = new URLSearchParams(location.hash.slice(1));
+  if (hp.get("s")) $("#qs").value = hp.get("s");
+  renderSource();
+  renderAll();
+})();
