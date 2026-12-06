@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>สถิติ มอก.บังคับ — ค้นหาขอบข่ายห้องปฏิบัติการ ISO/IEC 17025</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <h1>สถิติ มอก.บังคับ</h1>
+  <p class="sub">มอก.บังคับแต่ละรายการ มีห้องปฏิบัติการที่ได้รับการรับรองกี่แห่ง และแห่งใดบ้าง</p>
+  <nav><a href="./">ค้นหา</a><a href="mandatory.html">รายการ มอก.บังคับ</a><a href="mandatory-stats.html" class="on">สถิติ มอก.บังคับ</a><a href="status.html">สถานะข้อมูล</a></nav>
+</header>
+<main>
+  <section class="card">
+    <div class="toolbar">
+      <label>ประเภท
+        <select id="type"><option value="">ทั้งหมด</option><option value="testing">ทดสอบ</option><option value="calibration">สอบเทียบ</option></select>
+      </label>
+      <label class="chk"><input type="checkbox" id="withref"> นับห้องที่อ้างถึง มอก. นั้นในวิธีภายในด้วย</label>
+      <label>เรียง
+        <select id="sort"><option value="sheet">ตามลำดับใน Sheet</option><option value="desc">ห้องมาก → น้อย</option><option value="asc">ห้องน้อย → มาก</option></select>
+      </label>
+      <input id="filter" type="search" placeholder="กรองรายการ เช่น 60335, หมวก">
+      <button type="button" id="export" class="ghost small">ส่งออก Excel (.xlsx)</button>
+    </div>
+    <p id="summary" class="status">กำลังโหลด…</p>
+    <p class="muted">นับเป็น "ห้องปฏิบัติการ" ตามหมายเลขการรับรอง (บริษัทเดียวกันที่มีหลายห้อง/หลายสาขานับแยกกัน) ·
+      จับคู่ตามรายการใน Sheet: แถวที่ระบุเล่มนับเฉพาะเล่มนั้น แถวที่ไม่ระบุเล่มนับทุกเล่ม ไม่สนปี ·
+      ห้องที่อ่านขอบข่ายอัตโนมัติไม่ได้ไม่ถูกนับ (ดู <a href="status.html">สถานะข้อมูล</a>)</p>
+  </section>
+  <div class="warnbar">ข้อมูลอ่านอัตโนมัติจากไฟล์ขอบข่าย (PDF) บนเว็บไซต์ สมอ. อาจคลาดเคลื่อน — ควรตรวจกับไฟล์ต้นฉบับก่อนใช้อ้างอิงทางราชการ</div>
+  <section class="card" id="list"></section>
+</main>
+<footer class="foot"><p id="meta"></p></footer>
+<script src="assets/common.js"></script>
+<script src="assets/xlsx.js"></script>
+<script src="assets/mandstats.js"></script>
+</body>
+</html>

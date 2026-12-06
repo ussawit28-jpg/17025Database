@@ -226,16 +226,21 @@
     const head = `<div class="bh">${hl(field || "(ไม่ระบุสาขา)", w)}</div>` + (product ? `<div class="prod">${hl(product, w)}</div>` : "");
     const th = cal ? "<tr><th>รายการสอบเทียบ / ช่วงการวัด</th><th>ขีดความสามารถ (CMC)</th><th>วิธีสอบเทียบ</th></tr>"
                    : "<tr><th>รายการทดสอบ</th><th>วิธีทดสอบ</th></tr>";
+    const partial = !!(rowsHit && rowsHit.size && rowsHit.size < rows.length);
     const trs = rows.map((r, ri) => {
       const [param, cmc, method, refs, flags] = r;
       const chips = refs.map((x) => chip(x, res)).join("");
       const fl = (flags || []).map((x) => `<span class="badge warn">${esc(x)}</span>`).join("");
       const mcell = `${hl(method, w)}${chips || fl ? `<div class="chips">${chips}${fl}</div>` : ""}`;
-      const cls = rowsHit && rowsHit.has(ri) ? ' class="hit"' : "";
+      // แสดงเฉพาะแถวที่ตรง แถวอื่นในกลุ่มซ่อนไว้ (กดดูได้)
+      const hit = rowsHit && rowsHit.has(ri);
+      const cls = hit ? ' class="hit"' : partial ? ' class="extra" hidden' : "";
       return cal ? `<tr${cls}><td>${hl(param, w)}</td><td>${hl(cmc, w)}</td><td>${mcell}</td></tr>`
                  : `<tr${cls}><td>${hl(param, w)}</td><td>${mcell}</td></tr>`;
     }).join("");
-    return `<div class="block">${head}<table>${th}${trs}</table></div>`;
+    const nHidden = partial ? rows.length - rowsHit.size : 0;
+    const more = nHidden ? `<button type="button" class="ghost small" data-extra="1">แสดงรายการอื่นในกลุ่มนี้ (${nHidden} แถว)</button>` : "";
+    return `<div class="block">${head}<table>${th}${trs}</table>${more}</div>`;
   }
 
   function labCard(li, res) {
@@ -257,6 +262,12 @@
 
   document.addEventListener("click", (e) => {
     const t = e.target;
+    if (t.dataset && t.dataset.extra) {
+      const rows = t.closest(".block").querySelectorAll("tr.extra");
+      const show = rows[0] && rows[0].hidden;
+      rows.forEach((r) => { r.hidden = !show; });
+      t.textContent = show ? "ซ่อนรายการอื่นในกลุ่มนี้" : `แสดงรายการอื่นในกลุ่มนี้ (${rows.length} แถว)`;
+    }
     if (t.dataset && t.dataset.rest !== undefined) {
       const list = current.byLab.get(+t.dataset.rest);
       t.parentElement.outerHTML = list.slice(BLOCKS_SHOWN).map(([bi, rows]) => blockHtml(bi, rows, current)).join("");

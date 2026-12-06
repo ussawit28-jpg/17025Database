@@ -72,3 +72,11 @@ button.ghost { background: #fff; color: var(--accent); border: 1px solid #b9c2d0
 .card h2 { font-size: 1.1rem; margin: 4px 0 8px; }
 table.nums td, table.nums th { text-align: right; }
 table.nums th:first-child, table.nums td:first-child { text-align: left; }
+button.small { font: inherit; font-size: .88rem; padding: 2px 10px; margin-top: 6px; border-radius: 6px; cursor: pointer; }
+.stat-item { border-top: 1px solid var(--line); padding: 8px 0; }
+.stat-item:first-of-type { border-top: 0; }
+.stat-item summary { cursor: pointer; }
+.count { display: inline-block; min-width: 2.5em; text-align: right; font-weight: bold; margin-right: 8px; }
+.count.zero { color: var(--bad); }
+.toolbar { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; margin-bottom: 8px; }
+.toolbar input[type=search] { font: inherit; padding: 6px 10px; border: 1px solid #b9c2d0; border-radius: 6px; min-width: 240px; }
