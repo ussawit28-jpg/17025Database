@@ -1,0 +1,341 @@
+"""แยกเลขมาตรฐานออกจากข้อความคอลัมน์ "วิธีทดสอบ/วิธีการสอบเทียบ"
+
+แต่ละมาตรฐานที่พบให้ค่า:
+    raw    ข้อความต้นฉบับของมาตรฐานนั้น
+    key    องค์กร + เลข + เล่ม/part (ตัดปี/edition ออก) เช่น "IEC 60076-1", "TIS 384-1"
+    family องค์กร + เลขหลัก เช่น "IEC 60076", "TIS 384"
+    role   "หลัก" หรือ "ถูกอ้างถึง"
+    aliases key อื่นที่ควรค้นเจอ เช่น "BS EN ISO 6892-1" -> ["EN ISO 6892-1", "ISO 6892-1"]
+
+วิธีเพิ่มองค์กร/รูปแบบมาตรฐาน: เพิ่มรายการใน ORGS ด้านล่าง (ดู README หัวข้อ "แก้รูปแบบมาตรฐาน")
+"""
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass, field
+
+from .thai_text import THAI_DIGITS, clean
+
+ROLE_MAIN = "หลัก"
+ROLE_REF = "ถูกอ้างถึง"
+
+# คำที่ใช้แบ่ง: ข้อความหลังคำเหล่านี้ (ภายในหัวข้อย่อยเดียวกัน) เป็นมาตรฐานที่ "ถูกอ้างถึง"
+REFERENCE_WORDS = [
+    r"อ้างถึง", r"อ้างอิง(?:จาก|ตาม)?", r"refer(?:s|red)?\s+to", r"referenced?\s+(?:to|from)",
+    r"according\s+to", r"based\s+on",
+]
+REF_RE = re.compile("|".join(f"(?:{w})" for w in REFERENCE_WORDS), re.I)
+
+
+@dataclass
+class Org:
+    canonical: str            # ชื่อองค์กรรูปมาตรฐานใน key
+    prefix: str               # regex ของคำนำหน้า (ไม่รวมเลข)
+    style: str                # วิธีแยกปี: "colon" | "dash_year" | "astm" | "simple"
+    number: str = r"[A-Z]{0,3}\s?\d+(?:[.\-]\d+[A-Z]?)*"   # รูปแบบเลขมาตรฐาน
+    aliases_from: tuple = ()  # คำนำหน้าย่อยที่ให้สร้าง alias เช่น BS EN ISO -> EN ISO, ISO
+
+
+# ลำดับสำคัญ: คำนำหน้าที่ยาวกว่า/เฉพาะกว่าต้องมาก่อน
+ORGS: list[Org] = [
+    Org("TIS", r"(?:มอก\.?|ม\.อ\.ก\.|TIS\.?)", "dash_year", number=r"\d+"),
+    Org("BS EN ISO", r"BS\s*EN\s*ISO", "colon", aliases_from=("EN ISO", "ISO")),
+    Org("BS EN IEC", r"BS\s*EN\s*IEC", "colon", aliases_from=("EN IEC", "IEC")),
+    Org("BS EN", r"BS\s*EN", "colon", aliases_from=("EN",)),
+    Org("DIN EN ISO", r"DIN\s*EN\s*ISO", "colon", aliases_from=("EN ISO", "ISO")),
+    Org("DIN EN", r"DIN\s*EN", "colon", aliases_from=("EN",)),
+    Org("EN ISO", r"EN\s*ISO", "colon", aliases_from=("ISO",)),
+    Org("EN IEC", r"EN\s*IEC", "colon", aliases_from=("IEC",)),
+    Org("ISO/IEC", r"ISO\s*/\s*IEC", "colon"),
+    Org("IEC/IEEE", r"IEC\s*/\s*IEEE", "colon", aliases_from=("IEC",)),
+    Org("IEC/EN", r"IEC\s*/\s*EN", "colon", aliases_from=("IEC",)),
+    Org("AS/NZS", r"AS\s*/\s*NZS", "colon", number=r"(?:CISPR\s?)?\d+(?:[.\-]\d+)*"),
+    Org("ANSI/UL", r"ANSI\s*/\s*UL", "colon", aliases_from=("UL",)),
+    Org("ANSI/IEEE", r"ANSI\s*/\s*IEEE(?:\s*Std\.?)?", "dash_year", number=r"[A-Z]?\d+(?:\.\d+)*",
+        aliases_from=("IEEE",)),
+    Org("ISO", r"ISO(?:\s*/\s*(?:TS|TR|PAS))?", "colon"),
+    Org("IEC", r"IEC(?:\s*/\s*(?:TS|TR|PAS))?", "colon"),
+    Org("CISPR", r"CISPR", "colon"),
+    Org("EN", r"EN", "colon"),
+    Org("BS", r"BS", "colon"),
+    Org("DIN", r"DIN", "colon"),
+    Org("JIS", r"JIS", "colon", number=r"[A-Z]\s?\d+(?:-\d+)*"),
+    Org("ASTM", r"ASTM", "astm", number=r"[A-Z]\s?\d+(?:\.\d+)?(?:/[A-Z]\s?\d+M?)?M?"),
+    Org("UL", r"UL", "colon", number=r"\d+[A-Z]?(?:-\d+)*"),
+    Org("IEEE", r"IEEE(?:\s*Std\.?)?", "dash_year", number=r"[A-Z]?\d+(?:\.\d+)*"),
+    Org("ANSI", r"ANSI", "dash_year", number=r"[A-Z]?\d+(?:\.\d+)*"),
+    Org("GB/T", r"GB\s*/\s*T", "dash_year", number=r"\d+(?:\.\d+)*"),
+    Org("GB", r"GB", "dash_year", number=r"\d+(?:\.\d+)*"),
+    Org("GSO ECE", r"GSO\s*(?:UN\s*)?ECE\s*R?", "simple", number=r"\d+"),
+    Org("GSO", r"GSO", "dash_year", number=r"\d+"),
+    Org("UN R", r"(?:UN\s*/?\s*ECE|UNECE|UN|ECE)\s*(?:Regulation|Reg\.)?\s*(?:No\.?)?\s*R?", "un",
+        number=r"\d+(?:-[A-Z])?"),
+    Org("FMVSS", r"FMVSS\s*(?:No\.?)?", "simple", number=r"\d+[a-z]?"),
+    Org("OIML", r"OIML", "colon", number=r"[RDG]\s?\d+(?:-\d+)*"),
+    Org("EURAMET cg-", r"EURAMET\s*(?:/\s*)?(?:Calibration\s+Guide\s*(?:No\.?)?|cg\s*-?)", "simple",
+        number=r"\d+"),
+    Org("DKD-R", r"DKD\s*-?\s*R", "colon", number=r"\d+(?:-\d+)*"),
+    Org("NIST", r"NIST\s*(?:SP|Special\s+Publication|Technical\s+Note|TN|Handbook|HB|IR)", "simple",
+        number=r"\d+(?:-\d+)?"),
+    Org("ILAC", r"ILAC\s*-?", "simple", number=r"[GP]\s?\d+"),
+    Org("AOAC", r"AOAC(?:\s+Official\s+Method(?:\s+of\s+Analysis)?)?(?:\s*\(\d{4}\))?(?:\s*,?\s*(?:\d+(?:st|nd|rd|th)\s+ed\.?(?:ition)?))?,?\s*(?:Method|Chapter|Ch\.)?",
+        "simple", number=r"\d{3,4}\.\d{2}"),
+    Org("US EPA", r"(?:US\s*)?EPA\s*(?:Method)?", "simple", number=r"\d+(?:\.\d+)?[A-Z]?"),
+    Org("APHA", r"(?:(?:APHA|AWWA|Standard\s+Methods\s+for\s+the\s+Examination)[^\n]{0,160}?(?:Part|Section|Method)|SM)",
+        "simple", number=r"\d{4}(?:\s?-\s?[A-Z][A-Za-z0-9+]*)?(?:\s[A-H](?:\.\d+)?)?(?![\d])"),
+    Org("SASO", r"SASO", "dash_year", number=r"\d+"),
+    Org("INMETRO", r"INMETRO(?:\s+REGULATION|\s+Portaria|\s+Ordinance)?\s*(?:No\.?)?\s*#?", "simple", number=r"\d+"),
+    Org("CFR", r"(?:\d+\s*)?CFR\s*(?:Part)?", "simple", number=r"\d+(?:\.\d+)?"),
+    Org("SAE", r"SAE", "simple", number=r"[JA]\s?\d+"),
+    Org("AATCC", r"AATCC(?:\s*TM)?", "dash_year", number=r"\d+"),
+    Org("IS", r"IS", "colon", number=r"\d+(?:\s*\(Part\s*\d+\))?"),
+    Org("MS", r"MS", "colon", number=r"\d+(?:-\d+)*"),
+    Org("SNI", r"SNI", "colon", number=r"\d+(?:-\d+)*"),
+    Org("KS", r"KS", "colon", number=r"[A-Z]\s?\d+"),
+    Org("CNS", r"CNS", "colon", number=r"\d+"),
+    Org("JASO", r"JASO", "colon", number=r"[A-Z]\s?\d+"),
+    Org("FDA BAM", r"(?:US\s*)?FDA\s*(?:BAM|Bacteriological\s+Analytical\s+Manual)[^0-9]{0,40}?(?:Chapter|Ch\.)?", "simple", number=r"\d+"),
+]
+
+# วิธีภายในของห้องปฏิบัติการ
+INHOUSE_RE = re.compile(
+    r"(?:in[\s\-]?house\s*(?:method)?|วิธีภายใน(?:ของห้องปฏิบัติการ)?|laboratory\s+(?:developed\s+)?method)"
+    r"(?:\s*[:\-]?\s*(?P<code>[A-Z][A-Z0-9]*(?:[\-/.][A-Z0-9]+)+))?",
+    re.I,
+)
+
+_YEAR = r"(?:19|20)\d{2}|25\d{2}|24\d{2}"
+
+
+@dataclass
+class Std:
+    raw: str
+    key: str
+    family: str
+    role: str
+    org: str
+    aliases: list = field(default_factory=list)
+    start: int = 0
+    end: int = 0
+
+    def as_dict(self) -> dict:
+        d = {"raw": self.raw, "key": self.key, "family": self.family, "role": self.role}
+        if self.aliases:
+            d["aliases"] = self.aliases
+        return d
+
+
+# องค์กรที่คำนำหน้าเป็นคำภาษาอังกฤษทั่วไป ให้จับแบบไม่สนตัวพิมพ์เล็ก/ใหญ่
+_CASE_INSENSITIVE = {"EURAMET cg-", "INMETRO", "NIST", "AOAC", "APHA", "FDA BAM", "US EPA", "UN R"}
+
+
+def _compile():
+    pats = []
+    for o in ORGS:
+        # ขอบซ้าย: ต้องไม่ติดตัวอักษร/ตัวเลขอังกฤษ (ไม่ให้ "UL" จับใน "MODULE")
+        rx = re.compile(
+            r"(?<![A-Za-z0-9])" + f"(?P<prefix>{o.prefix})"
+            + r"[\s.:#\-]*(?:No\.?\s*|Std\.?\s*)?" + f"(?P<num>{o.number})",
+            re.I if o.canonical in _CASE_INSENSITIVE else 0,
+        )
+        pats.append((o, rx))
+    return pats
+
+
+_PATTERNS = _compile()
+
+
+def _norm_num(num: str) -> str:
+    num = num.translate(THAI_DIGITS)
+    num = re.sub(r"\s+", "", num)
+    return num.upper()
+
+
+def _tis_key(text: str, m: re.Match) -> tuple[str, str, int]:
+    """มอก. <เลข> [เล่ม|Part <n>[(m)]] [-ปี]  คืน (key, family, end)"""
+    num = _norm_num(m.group("num"))
+    end = m.end()
+    rest = text[end:end + 40]
+    part = None
+    pm = re.match(r"\s*(?:เล่ม|Part|ส่วนที่|ภาค)\s*(\d+(?:\s*\(\s*\d+\s*\))?)", rest, re.I)
+    if pm:
+        part = re.sub(r"\s+", "", pm.group(1))
+        end += pm.end()
+        rest = text[end:end + 30]
+    ym = re.match(r"\s*[-–]\s*(?:" + _YEAR + r")(?:\s*\(\s*\d{4}\s*\))?", rest)
+    if ym:
+        end += ym.end()
+    family = f"TIS {num}"
+    key = family + (f"-{part}" if part else "")
+    return key, family, end
+
+
+def _split_year(num: str, style: str) -> str:
+    """ตัดปีที่ติดมากับเลข (เช่น 'E415-17', '2978-2008')"""
+    if style == "astm":
+        num = re.sub(r"-\d{2}(?:\d{2})?[A-Za-zε]?\d?$", "", num)
+    elif style in ("dash_year", "colon"):
+        parts = num.split("-")
+        if len(parts) >= 2 and re.fullmatch(_YEAR, parts[-1]):
+            num = "-".join(parts[:-1])
+    return num
+
+
+def _family(org: Org, num: str) -> str:
+    if org.canonical in ("ASTM", "FMVSS", "ILAC", "AOAC", "US EPA", "SAE", "KS", "JASO", "CNS",
+                         "FDA BAM", "AATCC", "GSO", "GSO ECE", "SASO", "INMETRO"):
+        return f"{org.canonical} {num}"
+    if org.canonical == "EURAMET cg-":
+        return f"EURAMET cg-{num}"
+    if org.canonical == "CFR":
+        return f"CFR {num.split('.')[0]}"
+    if org.canonical == "APHA":
+        return f"APHA {num[:4]}"
+    if org.canonical == "UN R":
+        return f"UN R{num.split('-')[0]}"
+    if org.canonical == "DKD-R":
+        return f"DKD-R {num.split('-')[0]}"
+    if org.canonical == "JIS":
+        return f"JIS {num.split('-')[0]}"
+    if org.canonical in ("GB", "GB/T", "IEEE", "ANSI", "ANSI/IEEE", "AS/NZS"):
+        head = re.split(r"[.\-]", num)[0]
+        return f"{org.canonical} {head}"
+    if org.canonical == "OIML":
+        return f"OIML {num.split('-')[0]}"
+    head = num.split("-")[0]
+    return f"{org.canonical} {head}"
+
+
+def _consume_tail(text: str, pos: int) -> int:
+    """ขยายช่วง raw ให้รวมปี/ฉบับ/แก้ไขที่ตามมา เช่น ':2004', ' Edition 3.0 2011-04', '+A1:2012'"""
+    tail = re.compile(
+        r"(?:\s*[:\-–]\s*(?:" + _YEAR + r")(?:[-/]\d{2})?[a-z]?"
+        r"|\s*\(\s*(?:" + _YEAR + r")\s*\)"
+        r"|\s*(?:Edition|Ed\.|Ed)\s*\d+(?:\.\d+)?"
+        r"|\s*(?:Rev(?:ision)?\.?)\s*\d+(?:\.\d+)?(?:\s*-\s*\d+\s*series)?"
+        r"|\s*\d{2}\s*series(?:\s+of\s+amendments)?"
+        r"|\s*(?:\+|/)\s*(?:A|AMD|Amd|AC|COR|Cor)\s*\d+(?:\s*:\s*(?:" + _YEAR + r"))?"
+        r"|\s+(?:" + _YEAR + r")(?:-\d{2})?(?![\d.])"
+        r"|-\d{2}[a-z]?(?:ε\d)?(?![\d.])"
+        r"|\s*\(\s*Reapproved\s*\d{4}\s*\)"
+        r"|[a-z](?=\W|$)"
+        r")",
+        re.I,
+    )
+    while True:
+        m = tail.match(text, pos)
+        if not m or m.end() == pos:
+            return pos
+        pos = m.end()
+
+
+def find_standards(text: str) -> list[Std]:
+    """หามาตรฐานทั้งหมดในข้อความ (ยังไม่กำหนดบทบาท)"""
+    text = clean(text)
+    found: list[Std] = []
+    taken: list[tuple[int, int]] = []
+
+    def overlaps(a, b):
+        return any(not (b <= s or a >= e) for s, e in taken)
+
+    for org, rx in _PATTERNS:
+        for m in rx.finditer(text):
+            if overlaps(m.start(), m.end()):
+                continue
+            if org.canonical == "TIS":
+                key, family, end = _tis_key(text, m)
+                end = _consume_tail(text, end)
+                aliases = []
+            else:
+                num = _norm_num(m.group("num"))
+                if org.style == "un":
+                    pass
+                num = _split_year(num, org.style)
+                num = num.rstrip(".-")
+                if not re.search(r"\d", num):
+                    continue
+                key = f"{org.canonical} {num}"
+                if org.canonical in ("UN R", "EURAMET cg-"):
+                    key = f"{org.canonical}{num}"
+                if org.canonical == "DKD-R":
+                    key = f"DKD-R {num}"
+                family = _family(org, num)
+                end = _consume_tail(text, m.end())
+                aliases = [f"{a} {num}" for a in org.aliases_from]
+            raw = text[m.start():end].strip()
+            found.append(Std(raw=raw, key=key, family=family, role=ROLE_MAIN, org=org.canonical,
+                             aliases=aliases, start=m.start(), end=end))
+            taken.append((m.start(), end))
+    for m in INHOUSE_RE.finditer(text):
+        if overlaps(m.start(), m.end()):
+            continue
+        code = (m.group("code") or "").upper()
+        key = f"IN-HOUSE {code}".strip()
+        found.append(Std(raw=m.group(0).strip(), key=key, family="IN-HOUSE", role=ROLE_MAIN,
+                         org="IN-HOUSE", start=m.start(), end=m.end()))
+        taken.append((m.start(), m.end()))
+    found.sort(key=lambda s: s.start)
+    return found
+
+
+_BULLET = re.compile(r"^\s*(?:[-–•▪●*]|\d{1,2}[.)]\s|\(\d{1,2}\)|[a-z]\))\s*")
+
+
+def split_segments(text: str) -> list[str]:
+    """แบ่งข้อความในเซลล์เป็นหัวข้อย่อย: ขึ้นหัวข้อใหม่เมื่อบรรทัดเริ่มด้วยขีด/ลำดับ
+    หรือบรรทัดเริ่มด้วยเลขมาตรฐานใหม่ (ยกเว้นบรรทัดก่อนหน้าลงท้ายด้วยคำอ้างถึง)"""
+    lines = [l for l in clean(text).split("\n") if l.strip()]
+    segs: list[str] = []
+    for line in lines:
+        starts_new = bool(_BULLET.match(line))
+        if not starts_new and segs:
+            prev = segs[-1].rstrip()
+            ends_with_ref = bool(re.search(f"(?:{REF_RE.pattern})\\s*[:\\-]?$", prev, re.I)) or \
+                prev.endswith((",", "/", "and", "และ", "&"))
+            begins_std = bool(find_standards(line)) and find_standards(line)[0].start <= 2
+            starts_new = begins_std and not ends_with_ref
+        if starts_new or not segs:
+            segs.append(line)
+        else:
+            segs[-1] += "\n" + line
+    return segs
+
+
+_CODE_LIKE = re.compile(r"(?<![A-Za-z])[A-Z]{2,}[\s.\-/#]*(?:No\.?\s*)?[A-Z]?\s?\d")
+
+
+def unparsed_segments(text: str) -> list[dict]:
+    """หัวข้อย่อยที่ไม่พบมาตรฐานเลย แยกเป็น 'อาจเป็นมาตรฐานที่ยังไม่รู้จัก' กับ 'คำบรรยาย'"""
+    out = []
+    for seg in split_segments(text):
+        if find_standards(seg):
+            continue
+        body = _BULLET.sub("", seg).strip()
+        if not body or re.fullmatch(r"[-–\s.]*", body):
+            continue
+        kind = "unknown_code" if _CODE_LIKE.search(body) else "description"
+        out.append({"text": body, "kind": kind})
+    return out
+
+
+def extract(text: str) -> list[dict]:
+    """แยกมาตรฐานพร้อมบทบาทจากข้อความวิธี คืนรายการ dict (รวมรายการ key ซ้ำในแถวเดียวกัน
+    โดยบทบาท "หลัก" มีลำดับเหนือกว่า "ถูกอ้างถึง")"""
+    out: dict[str, Std] = {}
+    for seg in split_segments(text):
+        stds = find_standards(seg)
+        refm = REF_RE.search(clean(seg))
+        cut = refm.start() if refm else None
+        for s in stds:
+            role = ROLE_REF if (cut is not None and s.start >= cut) else ROLE_MAIN
+            s.role = role
+            prev = out.get(s.key)
+            if prev is None:
+                out[s.key] = s
+            elif prev.role == ROLE_REF and role == ROLE_MAIN:
+                s.raw = prev.raw if len(prev.raw) > len(s.raw) else s.raw
+                out[s.key] = s
+            elif s.raw not in prev.raw and len(prev.raw) < 200:
+                # มอก. กับ TIS ซ้ำกัน: เก็บข้อความ raw ทั้งสองแบบ
+                prev.raw = f"{prev.raw} | {s.raw}"
+    return [s.as_dict() for s in out.values()]
