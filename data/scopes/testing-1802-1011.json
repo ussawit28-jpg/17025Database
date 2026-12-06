@@ -1,0 +1,80 @@
+{
+ "id": 1011,
+ "type": "testing",
+ "accreditation_no": "1802",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-186/52MQLeefra-date_time20250116_010141..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-186/52MQLeefra-date_time20250116_010141..pdf",
+  "sha256": "0049139d0b67a95bd71a6df850d369eb92fd4a3039668852c125eb923116ae5f",
+  "bytes": 104950
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0032",
+  "accreditation_no": "1802",
+  "issue_no": "1",
+  "valid_from": "27 ธันวาคม พ.ศ. 2567",
+  "valid_to": "26 ธันวาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ลวดเหล็กกล้าสำหรับคอนกรีต\nอัดแรง\n(Steel wires for prestressed\nconcrete)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- แรงดึงสูงสุด\n(Maximum force)\n- ความทนแรงดึง\n(Tensile Strength)\n- แรงดึงพิสูจน์\n(Proof force)\n- มวลต่อเมตร\n(Mass per unit length)\n- ความยืด\n(Elongation)\n- ดัดโค้งแบบดัดกลับ\n(Reverse bend)",
+     "method": "- มอก. 95-2540\n(TIS 95-2540 (1997))",
+     "standards": [
+      {
+       "raw": "มอก. 95-2540 | TIS 95-2540 (1997)",
+       "key": "TIS 95",
+       "family": "TIS 95",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 95",
+     "family": "TIS 95",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. ลวดเหล็กกล้าตีเกลียวสำหรับ\nคอนกรีตอัดแรง\n(Steel wire strands for prestressed\nconcrete)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- แรงดึงสูงสุด\n(Maximum force)\n- ความทนแรงดึง\n(Tensile Strength)\n- แรงดึงพิสูจน์\n(Proof force)\n- มวลต่อเมตร\n(Mass per unit length)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 420-2540\n(TIS 420-2540 (1997))",
+     "standards": [
+      {
+       "raw": "มอก. 420-2540 | TIS 420-2540 (1997)",
+       "key": "TIS 420",
+       "family": "TIS 420",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 420",
+     "family": "TIS 420",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

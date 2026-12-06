@@ -1,0 +1,409 @@
+{
+ "id": 546,
+ "type": "calibration",
+ "accreditation_no": "0297",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_230/1wRAwe46UX-date_time20260817_030805.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_230/1wRAwe46UX-date_time20260817_030805.pdf",
+  "sha256": "2e08b4157c5c3d40cedfd7bae4d7d766629deeff27958e4f9b27990b16ac263f",
+  "bytes": 163060
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0117",
+  "accreditation_no": "0297",
+  "issue_no": "3",
+  "valid_from": "2 กรกฎาคม พ.ศ. 2569",
+  "valid_to": "12 สิงหาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.ไฟฟ้า (1.Electrical) 2.เครื่องมือแพทย์ (2.Medical device)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Centrifuge\n100 r/min to 500 r/min\n> 500 r/min to 14 000 r/min\n> 14 000 r/min to 15 000 r/min\nRotator\n100 r/min to 240 r/min\nNon Invasive\nsphygmomanometer\nStatic Gauge Pressure\n0 kPa to 40 kPa\nPulse rate\n30 BPM to 180 BPM\nInfusion Pump\nVolume liquid flow rate\n10 ml/h to 200 ml/h",
+     "cmc": "3.0 r/min\n2.4 r/min\n2.7 r/min\n3.0 r/min\n0.32 kPa\n1.6 BPM\n2.8 %",
+     "method": "Direct measurement with\ndigital tachometer\nSMM 02-01\nclause 7.3.2 and 7.3.3\nDirect measurement\nwith Infusion pump\nanalyzer",
+     "lines": [
+      [
+       "Centrifuge",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "100 r/min to 500 r/min",
+       "3.0 r/min",
+       "digital tachometer"
+      ],
+      [
+       "> 500 r/min to 14 000 r/min",
+       "2.4 r/min",
+       ""
+      ],
+      [
+       "> 14 000 r/min to 15 000 r/min",
+       "2.7 r/min",
+       ""
+      ],
+      [
+       "Rotator",
+       "",
+       ""
+      ],
+      [
+       "100 r/min to 240 r/min",
+       "3.0 r/min",
+       ""
+      ],
+      [
+       "Non Invasive",
+       "",
+       "SMM 02-01"
+      ],
+      [
+       "sphygmomanometer",
+       "",
+       "clause 7.3.2 and 7.3.3"
+      ],
+      [
+       "Static Gauge Pressure",
+       "",
+       ""
+      ],
+      [
+       "0 kPa to 40 kPa",
+       "0.32 kPa",
+       ""
+      ],
+      [
+       "Pulse rate",
+       "",
+       ""
+      ],
+      [
+       "30 BPM to 180 BPM",
+       "1.6 BPM",
+       ""
+      ],
+      [
+       "Infusion Pump",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "Volume liquid flow rate",
+       "",
+       "with Infusion pump"
+      ],
+      [
+       "10 ml/h to 200 ml/h",
+       "2.8 %",
+       "analyzer"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "SMM 02-01",
+       "key": "SMM 02-01",
+       "family": "SMM 02-01",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\ndigital tachometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "SMM 02-01",
+     "family": "SMM 02-01",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.อุณหภูมิ (1.Tempertaure) 2.ไฟฟ้า (2.Electrical)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Temperature controlled\nenclosure\n- 80 ๐C to -40 ๐C\n> -40 ๐C to 4 ๐C\n> 4 ๐C to 10 ๐C\n> 10 ๐C to 20 ๐C\n> 20 ๐C to 50 ๐C\n> 50 ๐C to 100 ๐C\n> 100 ๐C to 150 ๐C\n> 150 ๐C to 180 ๐C\nWater bath\n30 ๐C to 50 ๐C\n> 50 ๐C to 95 ๐C\nCentrifuge\n100 r/min to 500 r/min\n> 500 r/min to 14 000 r/min\n> 14 000 r/min to 15 000 r/min\nRotator\n100 r/min to 240 r/min",
+     "cmc": "3.5 ๐C\n0.90 ๐C\n0.85 ๐C\n1.2 ๐C\n0.73 ๐C\n0.93 ๐C\n1.7 ๐C\n1.4 ๐C\n0.22 ๐C\n0.25 ๐C\n3.0 r/min\n2.4 r/min\n2.7 r/min\n3.0 r/min",
+     "method": "G-20\nASTM E 715-80\nDirect measurement with\ndigital tachometer",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "G-20"
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "- 80 ๐C to -40 ๐C",
+       "3.5 ๐C",
+       ""
+      ],
+      [
+       "> -40 ๐C to 4 ๐C",
+       "0.90 ๐C",
+       ""
+      ],
+      [
+       "> 4 ๐C to 10 ๐C",
+       "0.85 ๐C",
+       ""
+      ],
+      [
+       "> 10 ๐C to 20 ๐C",
+       "1.2 ๐C",
+       ""
+      ],
+      [
+       "> 20 ๐C to 50 ๐C",
+       "0.73 ๐C",
+       ""
+      ],
+      [
+       "> 50 ๐C to 100 ๐C",
+       "0.93 ๐C",
+       ""
+      ],
+      [
+       "> 100 ๐C to 150 ๐C",
+       "1.7 ๐C",
+       ""
+      ],
+      [
+       "> 150 ๐C to 180 ๐C",
+       "1.4 ๐C",
+       ""
+      ],
+      [
+       "Water bath",
+       "",
+       "ASTM E 715-80"
+      ],
+      [
+       "30 ๐C to 50 ๐C",
+       "0.22 ๐C",
+       ""
+      ],
+      [
+       "> 50 ๐C to 95 ๐C",
+       "0.25 ๐C",
+       ""
+      ],
+      [
+       "Centrifuge",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "100 r/min to 500 r/min",
+       "3.0 r/min",
+       "digital tachometer"
+      ],
+      [
+       "> 500 r/min to 14 000 r/min",
+       "2.4 r/min",
+       ""
+      ],
+      [
+       "> 14 000 r/min to 15 000 r/min",
+       "2.7 r/min",
+       ""
+      ],
+      [
+       "Rotator",
+       "",
+       ""
+      ],
+      [
+       "100 r/min to 240 r/min",
+       "3.0 r/min",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 715-80",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "G-20",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "3.เครื่องมือแพทย์ (3.Medical device)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Non Invasive\nsphygmomanometer\nStatic Gauge Pressure\n0 kPa to 40 kPa\nPulse rate\n30 BPM to 180 BPM\nInfusion Pump\nVolume liquid flow rate\n10 ml/h to 200 ml/h\nCritical care ventilator\nInspiratory pressure\n1 kPa to 2.5 kPa\nInspiratory tidal volume\n0 ml to 500 ml\nExpiratory tidal volume\n0 ml to 500 ml\nOxygen concentration\n21 % to 100 %",
+     "cmc": "0.32 kPa\n1.6 BPM\n2.8 %\n5.3 %\n4.0 %\n4.0 %\n3.7 %",
+     "method": "SMM 02-01\nclause 7.3.2 and 7.3.3\nDirect measurement\nwith Infusion pump\nanalyzer\nSMM 04-01",
+     "lines": [
+      [
+       "Non Invasive",
+       "",
+       "SMM 02-01"
+      ],
+      [
+       "sphygmomanometer",
+       "",
+       "clause 7.3.2 and 7.3.3"
+      ],
+      [
+       "Static Gauge Pressure",
+       "",
+       ""
+      ],
+      [
+       "0 kPa to 40 kPa",
+       "0.32 kPa",
+       ""
+      ],
+      [
+       "Pulse rate",
+       "",
+       ""
+      ],
+      [
+       "30 BPM to 180 BPM",
+       "1.6 BPM",
+       ""
+      ],
+      [
+       "Infusion Pump",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "Volume liquid flow rate",
+       "",
+       "with Infusion pump"
+      ],
+      [
+       "10 ml/h to 200 ml/h",
+       "2.8 %",
+       "analyzer"
+      ],
+      [
+       "Critical care ventilator",
+       "",
+       "SMM 04-01"
+      ],
+      [
+       "Inspiratory pressure",
+       "",
+       ""
+      ],
+      [
+       "1 kPa to 2.5 kPa",
+       "5.3 %",
+       ""
+      ],
+      [
+       "Inspiratory tidal volume",
+       "",
+       ""
+      ],
+      [
+       "0 ml to 500 ml",
+       "4.0 %",
+       ""
+      ],
+      [
+       "Expiratory tidal volume",
+       "",
+       ""
+      ],
+      [
+       "0 ml to 500 ml",
+       "4.0 %",
+       ""
+      ],
+      [
+       "Oxygen concentration",
+       "",
+       ""
+      ],
+      [
+       "21 % to 100 %",
+       "3.7 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "SMM 02-01",
+       "key": "SMM 02-01",
+       "family": "SMM 02-01",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SMM 04-01",
+       "key": "SMM 04-01",
+       "family": "SMM 04-01",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "SMM 02-01",
+     "family": "SMM 02-01",
+     "role": "หลัก"
+    },
+    {
+     "key": "SMM 04-01",
+     "family": "SMM 04-01",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

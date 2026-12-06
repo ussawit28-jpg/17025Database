@@ -1,0 +1,67 @@
+{
+ "id": 365,
+ "type": "testing",
+ "accreditation_no": "0449",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-910/6BcOHQYp4f-date_time20260811_040826.pdf/0449.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-910/6BcOHQYp4f-date_time20260811_040826.pdf/0449.pdf",
+  "sha256": "24585cea5dbcebc451f5ab23bc0e4dc007338ef311bd585e7f9afcc84f14af12",
+  "bytes": 73827
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0251",
+  "accreditation_no": "0449",
+  "issue_no": "2",
+  "valid_from": "19 สิงหาคม 2565",
+  "valid_to": "18 สิงหาคม 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "",
+   "product": "1. สาขาโภคภัณฑ์\n(Consumer products field)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "",
+   "product": "น้ำประปา\n(Tap water)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ของแข็งละลายได้ทั้งหมด\n25 mg/L ถึง 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF\n23rd edition, 2017, part 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF\n23rd edition, 2017, part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

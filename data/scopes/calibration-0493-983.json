@@ -1,0 +1,158 @@
+{
+ "id": 983,
+ "type": "calibration",
+ "accreditation_no": "0493",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-926/e7zQUUlOnZ-date_time20261126_041143.pdf/Calibration 0493 Issued No.1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-926/e7zQUUlOnZ-date_time20261126_041143.pdf/Calibration 0493 Issued No.1.pdf",
+  "sha256": "5670dcb046cf6440a52713c71868f91d74b0ea785276608c03bd1bbfaf3438c1",
+  "bytes": 152553
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0003",
+  "accreditation_no": "0493",
+  "issue_no": "1",
+  "valid_from": "17 กันยายน พ.ศ. 2567",
+  "valid_to": "16 กันยายน พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, dial and digital caliper\n0 mm to 150 mm\n> 150 mm to 200 mm\n> 200 mm to 300 mm",
+     "cmc": "14 µm\n15 µm\n16 µm",
+     "method": "JIS B 7507 : 2016",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "JIS B 7507 : 2016"
+      ],
+      [
+       "0 mm to 150 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "> 150 mm to 200 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 300 mm",
+       "16 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1. มวล (Mass)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Electronic balance\n50 mg to 30 g\n> 30 g to 600 g\n> 600 g to 3 kg\n> 3 kg to 6 kg\n> 6 kg to 30 kg\n> 30 kg to 60 kg\n> 60 kg to 150 kg\n> 150 kg to 300 kg",
+     "cmc": "0.85 mg\n8.4 mg\n83 mg\n84 mg\n8.3 g\n8.5 g\n82 g\n83 g",
+     "method": "UKAS LAB 14 : 2022",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "UKAS LAB 14 : 2022"
+      ],
+      [
+       "50 mg to 30 g",
+       "0.85 mg",
+       ""
+      ],
+      [
+       "> 30 g to 600 g",
+       "8.4 mg",
+       ""
+      ],
+      [
+       "> 600 g to 3 kg",
+       "83 mg",
+       ""
+      ],
+      [
+       "> 3 kg to 6 kg",
+       "84 mg",
+       ""
+      ],
+      [
+       "> 6 kg to 30 kg",
+       "8.3 g",
+       ""
+      ],
+      [
+       "> 30 kg to 60 kg",
+       "8.5 g",
+       ""
+      ],
+      [
+       "> 60 kg to 150 kg",
+       "82 g",
+       ""
+      ],
+      [
+       "> 150 kg to 300 kg",
+       "83 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 : 2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,479 @@
+{
+ "id": 730,
+ "type": "calibration",
+ "accreditation_no": "0462",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_045/h89XBLAJ7R-date_time20250731_080734.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_045/h89XBLAJ7R-date_time20250731_080734.pdf",
+  "sha256": "7cf88a52254cdd39fbce9bcc5627870f1ef9bf77d277c3dda4a4e9824b00a2c9",
+  "bytes": 202613
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0270",
+  "accreditation_no": "0462",
+  "issue_no": "2",
+  "valid_from": "19 มิถุนายน พ.ศ. 2568",
+  "valid_to": "29 สิงหาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. อุณหภูมิ (1. Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature indicator with\nsensor\nResistance Thermometer\n-20 °C to 150 °C\nThermocouple\ntype k\n-20 °C to 0 °C\n> 0 °C to 50 °C\n> 50 °C to 100 °C\n> 100°C to 125 °C\n> 125 °C to 150 °C\nDial thermometer\n0 °C to 125 °C",
+     "cmc": "0.16 °C\n0.14 °C\n0.22 °C\n0.37 °C\n0.45 °C\n0.55 °C\n0.59 °C",
+     "method": "Comparison with\nstandard thermometer\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance Thermometer",
+       "",
+       ""
+      ],
+      [
+       "-20 °C to 150 °C",
+       "0.16 °C",
+       ""
+      ],
+      [
+       "Thermocouple",
+       "",
+       ""
+      ],
+      [
+       "type k",
+       "",
+       ""
+      ],
+      [
+       "-20 °C to 0 °C",
+       "0.14 °C",
+       ""
+      ],
+      [
+       "> 0 °C to 50 °C",
+       "0.22 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "0.37 °C",
+       ""
+      ],
+      [
+       "> 100°C to 125 °C",
+       "0.45 °C",
+       ""
+      ],
+      [
+       "> 125 °C to 150 °C",
+       "0.55 °C",
+       ""
+      ],
+      [
+       "Dial thermometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "0 °C to 125 °C",
+       "0.59 °C",
+       "standard thermometer"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nstandard thermometer\nComparison with\nstandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "2. ความดัน (2. Pressure)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Pressure measuring instrument\nPressure Gauge\ne\nGauge Pressure, P\n0 kPa to 1 000 kPa",
+     "cmc": "3.0 kPa",
+     "method": "Based on DKD-R6-1 : 2014\nsequence : C\npressure medium : air",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "Based on DKD-R6-1 : 2014"
+      ],
+      [
+       "Pressure Gauge",
+       "",
+       "sequence : C"
+      ],
+      [
+       "e Gauge Pressure, P",
+       "",
+       "pressure medium : air"
+      ],
+      [
+       "0 kPa to 1 000 kPa",
+       "3.0 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R6-1 : 2014",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1. อุณหภูมิ (1. Temperature)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Temperature indicator\nwith sensor\nResistance Thermometer\n-20 °C to 150 °C\nThermocouple type k\n-20 °C to 0 °C\n> 0 °C to 50 °C\n> 50 °C to 100 °C\n> 100 °C to 125 °C\n> 125 °C to 150 °C\nDial thermometer\n0 °C to 125 °C",
+     "cmc": "0.16 °C\n0.14 °C\n0.22 °C\n0.37 °C\n0.45 °C\n0.55 °C\n0.59 °C",
+     "method": "Comparison with\nstandard thermometer\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Temperature indicator",
+       "",
+       "Comparison with"
+      ],
+      [
+       "with sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance Thermometer",
+       "",
+       ""
+      ],
+      [
+       "-20 °C to 150 °C",
+       "0.16 °C",
+       ""
+      ],
+      [
+       "Thermocouple type k",
+       "",
+       ""
+      ],
+      [
+       "-20 °C to 0 °C",
+       "0.14 °C",
+       ""
+      ],
+      [
+       "> 0 °C to 50 °C",
+       "0.22 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "0.37 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 125 °C",
+       "0.45 °C",
+       ""
+      ],
+      [
+       "> 125 °C to 150 °C",
+       "0.55 °C",
+       ""
+      ],
+      [
+       "Dial thermometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "0 °C to 125 °C",
+       "0.59 °C",
+       "standard thermometer"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nstandard thermometer\nComparison with\nstandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1.อุณหภูมิ (1. Temperature)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Temperature controlled\nenclosure\n-20 °C to 0 °C\n2 °C to 8 °C\n10 °C to 30 °C\n> 30 °C to 60 °C\n> 60 °C to 100 °C\n> 100 °C to 150 °C\n> 150 °C to 200 °C\nLiquid bath\n-15 °C to 50 °C\n> 50 °C to 95 °C\nAutoclave\n105 °C to 125 °C",
+     "cmc": "4.2 °C\n2.0 °C\n0.21 °C\n0.15 °C\n0.30 °C\n0.50 °C\n0.80 °C\n0.12 °C\n0.15 °C\n1.1 °C",
+     "method": "Based on G-20-1/02-08 (E)\nBased on ASTM E 715-8\n(2022)\nBased on BS 2646-1 : 2021",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "Based on G-20-1/02-08 (E)"
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "-20 °C to 0 °C",
+       "4.2 °C",
+       ""
+      ],
+      [
+       "2 °C to 8 °C",
+       "2.0 °C",
+       ""
+      ],
+      [
+       "10 °C to 30 °C",
+       "0.21 °C",
+       ""
+      ],
+      [
+       "> 30 °C to 60 °C",
+       "0.15 °C",
+       ""
+      ],
+      [
+       "> 60 °C to 100 °C",
+       "0.30 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 150 °C",
+       "0.50 °C",
+       ""
+      ],
+      [
+       "> 150 °C to 200 °C",
+       "0.80 °C",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "Based on ASTM E 715-8"
+      ],
+      [
+       "-15 °C to 50 °C",
+       "0.12 °C",
+       "(2022)"
+      ],
+      [
+       "> 50 °C to 95 °C",
+       "0.15 °C",
+       ""
+      ],
+      [
+       "Autoclave",
+       "",
+       "Based on BS 2646-1 : 2021"
+      ],
+      [
+       "105 °C to 125 °C",
+       "1.1 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 715",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "BS 2646-1 : 2021",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2.มวล (2. Mass) 3. ความดัน (3. Pressure)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Electronic Balance\n50 mg to 10 g\n> 10 g to 100 g\n> 100 g to 700 g\n> 700 g to 1 kg\n> 1 kg to 6 kg\n> 6 kg to 30 kg\n> 30 kg to 100 kg\nPressure measuring instrument\nPressure Gauge\nGauge Pressure, Pe\n0 kPa to 1 000 kPa",
+     "cmc": "0.83 mg\n0.87 mg\n8.4 mg\n8.7 mg\n84 mg\n0.83 g\n8.2 g\n3.0 kPa",
+     "method": "Based on\nUKAS LAB 14 : 2019\nBased on DKD-R6-1 :2014\nsequence : C\npressure medium : air",
+     "lines": [
+      [
+       "Electronic Balance",
+       "",
+       "Based on"
+      ],
+      [
+       "50 mg to 10 g",
+       "0.83 mg",
+       "UKAS LAB 14 : 2019"
+      ],
+      [
+       "> 10 g to 100 g",
+       "0.87 mg",
+       ""
+      ],
+      [
+       "> 100 g to 700 g",
+       "8.4 mg",
+       ""
+      ],
+      [
+       "> 700 g to 1 kg",
+       "8.7 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 6 kg",
+       "84 mg",
+       ""
+      ],
+      [
+       "> 6 kg to 30 kg",
+       "0.83 g",
+       ""
+      ],
+      [
+       "> 30 kg to 100 kg",
+       "8.2 g",
+       ""
+      ],
+      [
+       "Pressure measuring instrument",
+       "",
+       "Based on DKD-R6-1 :2014"
+      ],
+      [
+       "Pressure Gauge",
+       "",
+       "sequence : C"
+      ],
+      [
+       "Gauge Pressure, Pe",
+       "",
+       "pressure medium : air"
+      ],
+      [
+       "0 kPa to 1 000 kPa",
+       "3.0 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 : 2019",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "DKD-R6-1 :2014",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

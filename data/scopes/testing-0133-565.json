@@ -1,0 +1,239 @@
+{
+ "id": 565,
+ "type": "testing",
+ "accreditation_no": "0133",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_283/IEtFbZBwBS-date_time20250127_010117.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_283/IEtFbZBwBS-date_time20250127_010117.pdf",
+  "sha256": "d84ca1a57543e7fa338bd5195a9abafcbd45f2a12c7e73499afb2e47373e6b37",
+  "bytes": 117983
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0134",
+  "accreditation_no": "0133",
+  "issue_no": "4",
+  "valid_from": "27 พฤศจิกายน พ.ศ. 2567",
+  "valid_to": "23 กุมภาพันธ์ พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "1. รถยนต์ขนาดเล็กที่ใช้\nเครื่องยนต์แบบจุดระเบิดด้วย\nการอัด\n(Light duty compress ignition\nengined vehicles)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบลักษณะที่ 1\nปริมาณสารมลพิษไอเสียเฉลี่ยภายหลัง\nติดเครื่องขณะเย็น\n(Type I test\nVerifying the average emission of tailpipe\nemissions after a cold start)\n- การทดสอบระบบวินิจฉัยอุปกรณ์\nควบคุมสารมลพิษ (OBD)\n(On-Board Diagnostic system for emission\ncontrol (OBD))",
+     "method": "- มอก. 2550-2554 (ระดับที่ 7)\nอ้างอิง มอก. 2560-2554\n(TIS 2550-2554 (2011) (level 7) Refer\nto TIS 2560-2554 (2011))\n- มอก. 3018-2563 (ระดับที่ 8)\n(TIS 3018-2563 (2020) (level 8))\n- มอก. 3019-2563 (ระดับที่ 9)\n(TIS 3019-2563 (2020) (level 9))\n- Directive 70/220/EEC\namended by 96/69/EC (Euro\n2)\n- Directive 70/220/EEC\namended by 98/69/EC (Euro\n3 and Euro 4)\n- European Union Regulation\n(EC) No.715/2007/EC (EURO 5)\n- UN Regulation No.83 Rev.4\n- UN Regulation No.83 Rev.5",
+     "standards": [
+      {
+       "raw": "มอก. 2550-2554 | TIS 2550-2554 (2011)",
+       "key": "TIS 2550",
+       "family": "TIS 2550",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2560-2554 | TIS 2560-2554 (2011)",
+       "key": "TIS 2560",
+       "family": "TIS 2560",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 3018-2563 | TIS 3018-2563 (2020)",
+       "key": "TIS 3018",
+       "family": "TIS 3018",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3019-2563 | TIS 3019-2563 (2020)",
+       "key": "TIS 3019",
+       "family": "TIS 3019",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Directive 70/220/EEC",
+       "key": "EU Directive 70/220/EEC",
+       "family": "EU Directive 70/220/EEC",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation\n(EC) No.715/2007",
+       "key": "EU Regulation 715/2007",
+       "family": "EU Regulation 715/2007",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.83 Rev.4 | UN Regulation No.83 Rev.5",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2550",
+     "family": "TIS 2550",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2560",
+     "family": "TIS 2560",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 3018",
+     "family": "TIS 3018",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3019",
+     "family": "TIS 3019",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Directive 70/220/EEC",
+     "family": "EU Directive 70/220/EEC",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 715/2007",
+     "family": "EU Regulation 715/2007",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "2. รถยนต์ที่ใช้เครื่องยนต์แบบจุด\nระเบิดด้วยประกายไฟ\n(Positive ignition engined vehicles)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบลักษณะที่ 1\nปริมาณสารมลพิษไอเสียเฉลี่ยภายหลัง\nติดเครื่องขณะเย็น\n(Type I test\nVerifying the average emission of tailpipe\nemissions after a cold start)\n- การทดสอบลักษณะที่ 2\nปริมาณ คาร์บอนมอนอกไซด์ในขณะ\nเครื่องยนต์เดินเบา\n(Type II Test\nCarbon monoxide emission test at idling\nspeed)\n- การทดสอบลักษณะที่ 3\nปริมาณ สารมลพิษจากห้องข้อเหวี่ยง\n(Type III Test\nVerifying emission of crankcase gases)\n- การทดสอบระบบวินิจฉัยอุปกรณ์\nควบคุมสารมลพิษ (OBD)\n(On-Board Diagnostic system for emission\ncontrol (OBD))",
+     "method": "- มอก. 2540-2554 (ระดับที่ 8)\nอ้างอิง มอก. 2560-2554\n(TIS 2540-2554 (2011) (level 8) Refer\nto TIS 2560-2554 (2011))\n- มอก. 3016-2563 (ระดับที่ 9)\n(TIS 3016-2563 (2020) (level 9))\n- มอก. 3017-2563 (ระดับที่ 10)\n(TIS 3017-2563 (2020) (level 10))\n- Directive 70/220/EEC\namended by 96/69/EC (Euro\n2)\n- Directive 70/220/EEC\namended by 98/69/EC (Euro\n3 and Euro 4)\n- European Union Regulation\n(EC) No.715/2007/EC (EURO 5)\n- UN Regulation No.83 Rev.4\n- UN Regulation No.83 Rev.5",
+     "standards": [
+      {
+       "raw": "มอก. 2540-2554 | TIS 2540-2554 (2011)",
+       "key": "TIS 2540",
+       "family": "TIS 2540",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2560-2554 | TIS 2560-2554 (2011)",
+       "key": "TIS 2560",
+       "family": "TIS 2560",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 3016-2563 | TIS 3016-2563 (2020)",
+       "key": "TIS 3016",
+       "family": "TIS 3016",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3017-2563 | TIS 3017-2563 (2020)",
+       "key": "TIS 3017",
+       "family": "TIS 3017",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Directive 70/220/EEC",
+       "key": "EU Directive 70/220/EEC",
+       "family": "EU Directive 70/220/EEC",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation\n(EC) No.715/2007",
+       "key": "EU Regulation 715/2007",
+       "family": "EU Regulation 715/2007",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.83 Rev.4 | UN Regulation No.83 Rev.5",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2540",
+     "family": "TIS 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2560",
+     "family": "TIS 2560",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 3016",
+     "family": "TIS 3016",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3017",
+     "family": "TIS 3017",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Directive 70/220/EEC",
+     "family": "EU Directive 70/220/EEC",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 715/2007",
+     "family": "EU Regulation 715/2007",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "3. รถยนต์ขนาดเล็กที่ใช้\nเครื่องยนต์ดีเซลและเบนซิน\n(Light motor vehicle fuelled with\ndiesel or gasoline)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- สารมลพิษคาร์บอนไดออกไซด์ และ\nความสิ้นเปลืองเชื้อเพลิง\n(Emission of carbon dioxide and fuel\nconsumption)",
+     "method": "- ECE Regulation No.101\nRev.03",
+     "standards": [
+      {
+       "raw": "ECE Regulation No.101\nRev.03",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

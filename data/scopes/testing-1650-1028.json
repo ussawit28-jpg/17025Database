@@ -1,0 +1,129 @@
+{
+ "id": 1028,
+ "type": "testing",
+ "accreditation_no": "1650",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_070/ZFotc6A3lX-date_time20260909_100913.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_070/ZFotc6A3lX-date_time20260909_100913.pdf",
+  "sha256": "20ebd7b3e53807487177e9b03c6ed2572bcbe0779e0cb97881168dba928a4801",
+  "bytes": 131148
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0047",
+  "accreditation_no": "1650",
+  "issue_no": "3",
+  "valid_from": "26 สิงหาคม พ.ศ. 2569",
+  "valid_to": "19 กรกฎาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "1. ยางล้อแบบสูบลม\nสำหรับรถยนต์และส่วนพ่วง\n(Pneumatic tyres for motor vehicles\nand their trailers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Marking\n- Dimensions of tyres\n- Load/speed performance test\n- Tread pattern of a tyre",
+     "method": "- มอก. 2718-2560\n(TIS 2718-2560 (2017))\n- UN Regulation No.30\nRevision 3",
+     "standards": [
+      {
+       "raw": "มอก. 2718-2560 | TIS 2718-2560 (2017)",
+       "key": "TIS 2718",
+       "family": "TIS 2718",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.30\nRevision 3",
+       "key": "UN R30",
+       "family": "UN R30",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2718",
+     "family": "TIS 2718",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R30",
+     "family": "UN R30",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "2. ยางล้อแบบสูบลม สำหรับรถยนต์\nเชิงพาณิชย์ และส่วนพ่วง\n(Pneumatic tyres for commercial\nvehicles and their trailers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Marking\n- Dimensions of tyres\n- Load/speed performance test\n- Tread pattern of a tyre",
+     "method": "- มอก. 2719-2560\n(TIS 2719-2560 (2017))\n- UN Regulation No.54\nRevision 3",
+     "standards": [
+      {
+       "raw": "มอก. 2719-2560 | TIS 2719-2560 (2017)",
+       "key": "TIS 2719",
+       "family": "TIS 2719",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.54\nRevision 3",
+       "key": "UN R54",
+       "family": "UN R54",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2719",
+     "family": "TIS 2719",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R54",
+     "family": "UN R54",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "3. New pneu-matic radial tires\nfor light vehicles",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Treadwear indicator\n- Tubeless tire bead unseating\nresistance\n- Tire strength\n- Tire endurance\n- Low inflation pressure\nperformance\n- High speed performance\n- Tire dimensions test\n- Marking",
+     "method": "- FMVSS No. 139-03, 2007",
+     "standards": [
+      {
+       "raw": "FMVSS No. 139-03",
+       "key": "FMVSS 139",
+       "family": "FMVSS 139",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FMVSS 139",
+     "family": "FMVSS 139",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

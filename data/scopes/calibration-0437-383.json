@@ -1,0 +1,248 @@
+{
+ "id": 383,
+ "type": "calibration",
+ "accreditation_no": "0437",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-367/WLMyZbvRAM-date_time20261111_111144.pdf/Scope_E-Acc_Biocal_Issue1_CAL-64-324.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-367/WLMyZbvRAM-date_time20261111_111144.pdf/Scope_E-Acc_Biocal_Issue1_CAL-64-324.pdf",
+  "sha256": "035e8bd88aa1ace802c9fa8cdca13a22dd06911ae4961f92c551650b34a25c65",
+  "bytes": 138051
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0270",
+  "accreditation_no": "0437",
+  "issue_no": "1",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. อุณหภูมิ (1. Temperature) 2. ปริมาตร (2. Volume)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature indicator with\nsensor\nResistance thermometer\n0 oC to 50 oC\n> 50 oC to 100 oC\nThermocouple type T, E,J, K\nand N\n0 oC to 50 oC\n> 50 oC to 100 oC\nPiston pipette\n10 µl to 50 µl\n> 50 µl to 100 µl\n> 100 µl to 200 µl\n> 200 µl to 500 µl\n> 500 µl to 1 000 µl\n> 1 000 µl to 2 500 µl\n> 2 500 µl to 5 000 µl",
+     "cmc": "0.56 oC\n0.73 oC\n0.82 oC\n0.94 oC\n0.14 µl\n0.16 µl\n0.17 µl\n0.19 µl\n0.21 µl\n0.64 µl\n0.93 µl",
+     "method": "Comparison with standard\nthermometer in\ntemperature source\nBased on ISO 8655-6 : 2002",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "sensor",
+       "",
+       "thermometer in"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "temperature source"
+      ],
+      [
+       "0 oC to 50 oC",
+       "0.56 oC",
+       ""
+      ],
+      [
+       "> 50 oC to 100 oC",
+       "0.73 oC",
+       ""
+      ],
+      [
+       "Thermocouple type T, E,J, K",
+       "",
+       ""
+      ],
+      [
+       "and N",
+       "",
+       ""
+      ],
+      [
+       "0 oC to 50 oC",
+       "0.82 oC",
+       ""
+      ],
+      [
+       "> 50 oC to 100 oC",
+       "0.94 oC",
+       ""
+      ],
+      [
+       "Piston pipette",
+       "",
+       "Based on ISO 8655-6 : 2002"
+      ],
+      [
+       "10 µl to 50 µl",
+       "0.14 µl",
+       ""
+      ],
+      [
+       "> 50 µl to 100 µl",
+       "0.16 µl",
+       ""
+      ],
+      [
+       "> 100 µl to 200 µl",
+       "0.17 µl",
+       ""
+      ],
+      [
+       "> 200 µl to 500 µl",
+       "0.19 µl",
+       ""
+      ],
+      [
+       "> 500 µl to 1 000 µl",
+       "0.21 µl",
+       ""
+      ],
+      [
+       "> 1 000 µl to 2 500 µl",
+       "0.64 µl",
+       ""
+      ],
+      [
+       "> 2 500 µl to 5 000 µl",
+       "0.93 µl",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 8655-6 : 2002",
+       "key": "ISO 8655-6",
+       "family": "ISO 8655",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8655-6",
+     "family": "ISO 8655",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1. อุณหภูมิ (1. Temperature)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Temperature controlled\nenclosure\n0 oC to 50 oC\n> 50 oC to 100 oC\n> 100 oC to 150 oC\n> 150 oC to 200 oC\nWater bath\n5 oC to 100 oC\nAutoclave\n110 oC to 135 oC",
+     "cmc": "0.37 oC\n0.38 oC\n0.44 oC\n0.58 oC\n0.27 oC\n1.2 oC",
+     "method": "TLAS G-20\nBased on ASTM E 715-80\nreapproved 2020\nBased on BS 2646-5 :1993",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20"
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "0 oC to 50 oC",
+       "0.37 oC",
+       ""
+      ],
+      [
+       "> 50 oC to 100 oC",
+       "0.38 oC",
+       ""
+      ],
+      [
+       "> 100 oC to 150 oC",
+       "0.44 oC",
+       ""
+      ],
+      [
+       "> 150 oC to 200 oC",
+       "0.58 oC",
+       ""
+      ],
+      [
+       "Water bath",
+       "",
+       "Based on ASTM E 715-80"
+      ],
+      [
+       "5 oC to 100 oC",
+       "0.27 oC",
+       "reapproved 2020"
+      ],
+      [
+       "Autoclave",
+       "",
+       ""
+      ],
+      [
+       "110 oC to 135 oC",
+       "1.2 oC",
+       "Based on BS 2646-5 :1993"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 715-80",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "BS 2646-5 :1993",
+       "key": "BS 2646-5",
+       "family": "BS 2646",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "BS 2646-5",
+     "family": "BS 2646",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

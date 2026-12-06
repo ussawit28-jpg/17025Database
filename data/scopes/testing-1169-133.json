@@ -1,0 +1,184 @@
+{
+ "id": 133,
+ "type": "testing",
+ "accreditation_no": "1169",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_438/sBv3Gzxj4p-date_time20240123_120113.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_438/sBv3Gzxj4p-date_time20240123_120113.pdf",
+  "sha256": "f816dba848a44e10634a81fa1cc66e04925dfd72cf6dbec63462219c673eb411",
+  "bytes": 106451
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0081",
+  "accreditation_no": "1169",
+  "issue_no": "2",
+  "valid_from": "25 ธันวาคม พ.ศ. 2566",
+  "valid_to": "19 ธันวาคม พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "1. กรดซัลฟิวริก\n(sulfuric acid)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเข้มข้นของกรดซัลฟิวริก\n(sulfuric acid concentration)\nไม่น้อยกว่าร้อยละ 98.00 สัดส่วนโดยมวล\n(minimum 98.00% (m/m))\nไม่น้อยกว่าร้อยละ 98.00 โดยน้ำหนัก\n(minimum 98.00% (w/w))",
+     "method": "- WL-CPP-QC-001 based on\nมอก. 41-2554 ข้อ 8.2\n(TIS 41-2554 (2011) clause 8.2)",
+     "standards": [
+      {
+       "raw": "WL-CPP-QC-001",
+       "key": "IN-HOUSE WL-CPP-QC-001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TIS 41-2554 (2011)",
+       "key": "TIS 41",
+       "family": "TIS 41",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WL-CPP-QC-001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 41",
+     "family": "TIS 41",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "2. โซเดียมไฮดรอกไซด์\n(sodium hydroxide)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเข้มข้นของโซเดียมไฮดรอกไซด์\n(sodium hydroxide concentration)\nร้อยละ 31.50 ถึง 32.50 เศษส่วนโดยมวล\n(31.50% to 32.50% fraction by mass)\nร้อยละ 31.50 ถึง 32.50 โดยน้ำหนัก\n(31.50% to 32.50% (w/w))\nร้อยละ 49.50 ถึง 50.50 เศษส่วนโดยมวล\n(49.50% to 50.50% fraction by mass)\nร้อยละ 49.50 ถึง 50.50 โดยน้ำหนัก\n(49.50% to 50.50% (w/w))",
+     "method": "- WL-CPP-QC-002 based on\nมอก. 150-2562 ข้อ 7.3\n(TIS 150-2562 (2019) clause 7.3)",
+     "standards": [
+      {
+       "raw": "WL-CPP-QC-002",
+       "key": "IN-HOUSE WL-CPP-QC-002",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TIS 150-2562 (2019)",
+       "key": "TIS 150",
+       "family": "TIS 150",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WL-CPP-QC-002",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 150",
+     "family": "TIS 150",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "3. กรดไนทริก\n(nitric acid)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเข้มข้นของกรดไนทริก\n(nitric acid concentration)\nไม่น้อยกว่าร้อยละ 68.00 โดยน้ำหนัก\n(minimum 68.00% (w/w))",
+     "method": "- WL-CPP-QC-007 based on\nมอก. 2369-2551 ข้อ 2.2\n(TIS 2369-2551 (2008) clause 2.2)",
+     "standards": [
+      {
+       "raw": "WL-CPP-QC-007",
+       "key": "IN-HOUSE WL-CPP-QC-007",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TIS 2369-2551 (2008)",
+       "key": "TIS 2369",
+       "family": "TIS 2369",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WL-CPP-QC-007",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2369",
+     "family": "TIS 2369",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "4. กรดเกลเชียลแอซีติก\n(glacial acetic acid)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความเข้มข้นของกรดเกลเชียลแอซีติก\n(glacial acetic acid concentration)\nไม่น้อยกว่าร้อยละ 99.85 โดยน้ำหนัก\n(minimum 99.85% (w/w))",
+     "method": "- WL-CPP-QC-008 based on\nJoint FAO/WHO Expert\nCommittee on Food Additives\n(JECFA), Monograph 1, 2006",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WL-CPP-QC-008 based on\nJoint FAO/WHO Expert\nCommittee on Food Additives\n(JECFA), Monograph 1, 2006",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "5. กรดฟอสฟอริก\n(phosphoric acid)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความเข้มข้นของกรดฟอสฟอริก\n(phosphoric acid concentration)\nไม่น้อยกว่าร้อยละ 85.00 โดยน้ำหนัก\n(minimum 85.00% (w/w))",
+     "method": "- WL-CPP-QC-009 based on\nJoint FAO/WHO Expert\nCommittee on Food Additives\n(JECFA), Monograph 1, 2006",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WL-CPP-QC-009 based on\nJoint FAO/WHO Expert\nCommittee on Food Additives\n(JECFA), Monograph 1, 2006",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

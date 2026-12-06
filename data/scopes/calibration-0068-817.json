@@ -1,0 +1,711 @@
+{
+ "id": 817,
+ "type": "calibration",
+ "accreditation_no": "0068",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-761/FVsMzWAlKx-date_time20260707_070733.pdf/Calibration 0068 Issue no 3.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-761/FVsMzWAlKx-date_time20260707_070733.pdf/Calibration 0068 Issue no 3.pdf",
+  "sha256": "20ae9729035606c94522bca14ff37dbe1d34b2994cf9ffabc74d77483374eb69",
+  "bytes": 197637
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 7,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0028",
+  "accreditation_no": "0068",
+  "issue_no": "3",
+  "valid_from": "29 พฤษภาคม พ.ศ. 2569",
+  "valid_to": "12 สิงหาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 7,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ไฟฟ้า (Electrical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Measuring Instrument\nDC Resistance\n100 µΩ\n1 mΩ\n10 mΩ\n100 mΩ\n1 Ω\n10 Ω\n100 Ω\n1 kΩ\n10 kΩ",
+     "cmc": "0.12 µΩ\n0.47 µΩ\n2.4 µΩ\n8.3 µΩ\n89 µΩ\n0.61 mΩ\n6.0 mΩ\n0.12 Ω\n0.59 Ω",
+     "method": "Direct measurement\nwith resistance standard",
+     "lines": [
+      [
+       "Measuring Instrument",
+       "",
+       ""
+      ],
+      [
+       "DC Resistance",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "100 µΩ",
+       "0.12 µΩ",
+       "with resistance standard"
+      ],
+      [
+       "1 mΩ",
+       "0.47 µΩ",
+       ""
+      ],
+      [
+       "10 mΩ",
+       "2.4 µΩ",
+       ""
+      ],
+      [
+       "100 mΩ",
+       "8.3 µΩ",
+       ""
+      ],
+      [
+       "1 Ω",
+       "89 µΩ",
+       ""
+      ],
+      [
+       "10 Ω",
+       "0.61 mΩ",
+       ""
+      ],
+      [
+       "100 Ω",
+       "6.0 mΩ",
+       ""
+      ],
+      [
+       "1 kΩ",
+       "0.12 Ω",
+       ""
+      ],
+      [
+       "10 kΩ",
+       "0.59 Ω",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement\nwith resistance standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Measuring Instrument\nHigh Resistance\n@ 250 V, 500 V\n10 MΩ to 100 MΩ\n@ 250 V, 500 V, 1 000 V\n> 100 MΩ to 1 000 MΩ\n@ 250 V, 500 V, 1 000 V,\n2 500 V, 5 000 V\n> 1 000 MΩ to 10 GΩ\n> 10 GΩ to 100 GΩ\n> 100 GΩ to 500 GΩ\nAC Voltage Ratio\n@ 50 Hz, 40 V to 120 V\n0.8 to 2 000",
+     "cmc": "1.9 mΩ/Ω\n12 mΩ/Ω\n12 mΩ/Ω\n24 mΩ/Ω\n47 mΩ/Ω\n0.059 %",
+     "method": "Direct measurement with\nstandard resistor decade\nboxes\nComparison with\ntransformer turn ratio\nstandard calibrator",
+     "lines": [
+      [
+       "Measuring Instrument",
+       "",
+       ""
+      ],
+      [
+       "High Resistance",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "@ 250 V, 500 V",
+       "",
+       "standard resistor decade"
+      ],
+      [
+       "10 MΩ to 100 MΩ",
+       "1.9 mΩ/Ω",
+       "boxes"
+      ],
+      [
+       "@ 250 V, 500 V, 1 000 V",
+       "",
+       ""
+      ],
+      [
+       "> 100 MΩ to 1 000 MΩ",
+       "12 mΩ/Ω",
+       ""
+      ],
+      [
+       "@ 250 V, 500 V, 1 000 V,",
+       "",
+       ""
+      ],
+      [
+       "2 500 V, 5 000 V",
+       "",
+       ""
+      ],
+      [
+       "> 1 000 MΩ to 10 GΩ",
+       "12 mΩ/Ω",
+       ""
+      ],
+      [
+       "> 10 GΩ to 100 GΩ",
+       "24 mΩ/Ω",
+       ""
+      ],
+      [
+       "> 100 GΩ to 500 GΩ",
+       "47 mΩ/Ω",
+       ""
+      ],
+      [
+       "AC Voltage Ratio",
+       "",
+       "Comparison with"
+      ],
+      [
+       "@ 50 Hz, 40 V to 120 V",
+       "",
+       "transformer turn ratio"
+      ],
+      [
+       "0.8 to 2 000",
+       "0.059 %",
+       "standard calibrator"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nstandard resistor decade\nboxes\nComparison with\ntransformer turn ratio\nstandard calibrator",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Generating Instrument\nDC Voltage\n100 V to < 1 000 V\n1 000 V to 5 000 V\nDC Voltage\n0 mV to 200 mV\n> 200 mV to 2 V\n> 2 V to 20 V\n> 20 V to 200 V\n> 200 V to 1 000 V",
+     "cmc": "0.18 mV/V\n24 mV/V\n5.0 µV/V + 1.7 µV\n3.5 µV/V + 1.7 µV\n3.5 µV/V + 4.5 µV\n5.5 µV/V + 41 µV\n5.5 µV/V + 0.51 mV",
+     "method": "Direct measurement with\nDC voltage using\ndigital multimeter\nDirect measurement with\nDC voltage using\ndigital multimeter with\nhigh voltage probe\nDirect measurement with\nDC Voltage standard",
+     "lines": [
+      [
+       "Generating Instrument",
+       "",
+       ""
+      ],
+      [
+       "DC Voltage",
+       "",
+       ""
+      ],
+      [
+       "100 V to < 1 000 V",
+       "0.18 mV/V",
+       "Direct measurement with"
+      ],
+      [
+       "",
+       "",
+       "DC voltage using"
+      ],
+      [
+       "",
+       "",
+       "digital multimeter"
+      ],
+      [
+       "1 000 V to 5 000 V",
+       "24 mV/V",
+       "Direct measurement with"
+      ],
+      [
+       "",
+       "",
+       "DC voltage using"
+      ],
+      [
+       "",
+       "",
+       "digital multimeter with"
+      ],
+      [
+       "",
+       "",
+       "high voltage probe"
+      ],
+      [
+       "DC Voltage",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "0 mV to 200 mV",
+       "5.0 µV/V + 1.7 µV",
+       "DC Voltage standard"
+      ],
+      [
+       "> 200 mV to 2 V",
+       "3.5 µV/V + 1.7 µV",
+       ""
+      ],
+      [
+       "> 2 V to 20 V",
+       "3.5 µV/V + 4.5 µV",
+       ""
+      ],
+      [
+       "> 20 V to 200 V",
+       "5.5 µV/V + 41 µV",
+       ""
+      ],
+      [
+       "> 200 V to 1 000 V",
+       "5.5 µV/V + 0.51 mV",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nDC voltage using\ndigital multimeter\nDirect measurement with\nDC voltage using\ndigital multimeter with\nhigh voltage probe\nDirect measurement with\nDC Voltage standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Generating Instrument\nAC Voltage\n@ 20 Hz to 40 Hz\n1 mV to 200 mV\n> 200 mV to 2 V\n> 2 V to 20 V\n@ > 40 Hz to 100 Hz\n1 mV to 200 mV\n> 200 mV to 2 V\n> 2 V to 20 V\n@ 45 Hz to 100 Hz\n> 20 V to 200 V\n> 200 V to 300 V\n@ > 100 Hz to 2 kHz\n1 mV to 200 mV\n> 200 mV to 2 V\n> 2 V to 20 V\n> 20 V to 200 V\n> 200 V to 300 V",
+     "cmc": "0.14 mV/V + 12 µV\n0.12 mV/V + 21 µV\n0.12 mV/V + 0.21 mV\n0.12 mV/V + 12 µV\n90 µV/V + 21 µV\n90 µV/V + 0.21 mV\n90 µV/V + 2.1 mV\n0.12 mV/V + 21 mV\n0.11 mV/V + 12 µV\n75 µV/V + 21 µV\n75 µV/V + 0.21 mV\n75 µV/V + 2.1 mV\n0.12 mV/V + 21 mV",
+     "method": "Direct measurement with\nAC Voltage standard",
+     "lines": [
+      [
+       "Generating Instrument",
+       "",
+       ""
+      ],
+      [
+       "AC Voltage",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "@ 20 Hz to 40 Hz",
+       "",
+       "AC Voltage standard"
+      ],
+      [
+       "1 mV to 200 mV",
+       "0.14 mV/V + 12 µV",
+       ""
+      ],
+      [
+       "> 200 mV to 2 V",
+       "0.12 mV/V + 21 µV",
+       ""
+      ],
+      [
+       "> 2 V to 20 V",
+       "0.12 mV/V + 0.21 mV",
+       ""
+      ],
+      [
+       "@ > 40 Hz to 100 Hz",
+       "",
+       ""
+      ],
+      [
+       "1 mV to 200 mV",
+       "0.12 mV/V + 12 µV",
+       ""
+      ],
+      [
+       "> 200 mV to 2 V",
+       "90 µV/V + 21 µV",
+       ""
+      ],
+      [
+       "> 2 V to 20 V",
+       "90 µV/V + 0.21 mV",
+       ""
+      ],
+      [
+       "@ 45 Hz to 100 Hz",
+       "",
+       ""
+      ],
+      [
+       "> 20 V to 200 V",
+       "90 µV/V + 2.1 mV",
+       ""
+      ],
+      [
+       "> 200 V to 300 V",
+       "0.12 mV/V + 21 mV",
+       ""
+      ],
+      [
+       "@ > 100 Hz to 2 kHz",
+       "",
+       ""
+      ],
+      [
+       "1 mV to 200 mV",
+       "0.11 mV/V + 12 µV",
+       ""
+      ],
+      [
+       "> 200 mV to 2 V",
+       "75 µV/V + 21 µV",
+       ""
+      ],
+      [
+       "> 2 V to 20 V",
+       "75 µV/V + 0.21 mV",
+       ""
+      ],
+      [
+       "> 20 V to 200 V",
+       "75 µV/V + 2.1 mV",
+       ""
+      ],
+      [
+       "> 200 V to 300 V",
+       "0.12 mV/V + 21 mV",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nAC Voltage standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Generating Instrument\nAC Voltage (cont.)\n@ > 2 kHz to 10 kHz\n1 mV to 200 mV\n> 200 mV to 2 V\n> 2 V to 20 V\n> 20 V to 200 V\n> 200 V to 300 V\n@ > 10 kHz to 30 kHz\n1 mV to 200 mV\n> 200 mV to 2 V\n> 2 V to 20 V\n@ > 30 kHz to 100 kHz\n1 mV to 200 mV\n> 200 mV to 2 V\n> 2 V to 20 V\n@ 45 Hz to 10 kHz\n> 300 V to 1 000 V",
+     "cmc": "0.14 mV/V + 12 µV\n0.11 mV/V + 21 µV\n0.11 mV/V + 0.21 mV\n0.11 mV/V + 2.1 mV\n0.11 mV/V + 21 mV\n0.34 mV/V + 8.1 µV\n0.22 mV/V + 41 µV\n0.22 mV/V + 0.41 mV\n0.77 mV/V + 21 µV\n0.57 mV/V + 0.21 mV\n0.57 mV/V + 2.1 mV\n0.12 mV/V + 21 mV",
+     "method": "Direct measurement with\nAC Voltage standard",
+     "lines": [
+      [
+       "Generating Instrument",
+       "",
+       ""
+      ],
+      [
+       "AC Voltage (cont.)",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "@ > 2 kHz to 10 kHz",
+       "",
+       "AC Voltage standard"
+      ],
+      [
+       "1 mV to 200 mV",
+       "0.14 mV/V + 12 µV",
+       ""
+      ],
+      [
+       "> 200 mV to 2 V",
+       "0.11 mV/V + 21 µV",
+       ""
+      ],
+      [
+       "> 2 V to 20 V",
+       "0.11 mV/V + 0.21 mV",
+       ""
+      ],
+      [
+       "> 20 V to 200 V",
+       "0.11 mV/V + 2.1 mV",
+       ""
+      ],
+      [
+       "> 200 V to 300 V",
+       "0.11 mV/V + 21 mV",
+       ""
+      ],
+      [
+       "@ > 10 kHz to 30 kHz",
+       "",
+       ""
+      ],
+      [
+       "1 mV to 200 mV",
+       "0.34 mV/V + 8.1 µV",
+       ""
+      ],
+      [
+       "> 200 mV to 2 V",
+       "0.22 mV/V + 41 µV",
+       ""
+      ],
+      [
+       "> 2 V to 20 V",
+       "0.22 mV/V + 0.41 mV",
+       ""
+      ],
+      [
+       "@ > 30 kHz to 100 kHz",
+       "",
+       ""
+      ],
+      [
+       "1 mV to 200 mV",
+       "0.77 mV/V + 21 µV",
+       ""
+      ],
+      [
+       "> 200 mV to 2 V",
+       "0.57 mV/V + 0.21 mV",
+       ""
+      ],
+      [
+       "> 2 V to 20 V",
+       "0.57 mV/V + 2.1 mV",
+       ""
+      ],
+      [
+       "@ 45 Hz to 10 kHz",
+       "",
+       ""
+      ],
+      [
+       "> 300 V to 1 000 V",
+       "0.12 mV/V + 21 mV",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nAC Voltage standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "Generating Instrument\nDC Current\n> 200 µA to 2 mA\n> 2 mA to 20 mA\n> 20 mA to 200 mA\n> 200 mA to 2 A\n> 2 A to 10 A\nAC Current\n@ 45 Hz to 3 kHz\n29 µA to 200 µA\n> 200 µA to 2 mA\n> 2 mA to 20 mA\n> 20 mA to 200 mA\n@ 45 Hz to 2 kHz\n> 200 mA to 2 A\n> 2 A to 10 A\n@ > 2 kHz to 3 kHz\n> 200 mA to 2 A",
+     "cmc": "12 µA/A + 4.1 nA\n14 µA/A + 41 nA\n48 µA/A + 0.81 µA\n0.19 mA/A + 17 µA\n0.40 mA/A + 0.41 mA\n0.30 mA/A + 21 nA\n0.30 mA/A + 0.21 µA\n0.30 mA/A + 2.1 µA\n0.29 mA/A + 21 µA\n0.62 mA/A + 0.21 mA\n0.82 mA/A + 2.1 mA\n0.73 mA/A + 0.21 mA",
+     "method": "Direct measurement with\nDC current standard\nDirect Measurement with\nAC current standard",
+     "lines": [
+      [
+       "Generating Instrument",
+       "",
+       ""
+      ],
+      [
+       "DC Current",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "> 200 µA to 2 mA",
+       "12 µA/A + 4.1 nA",
+       "DC current standard"
+      ],
+      [
+       "> 2 mA to 20 mA",
+       "14 µA/A + 41 nA",
+       ""
+      ],
+      [
+       "> 20 mA to 200 mA",
+       "48 µA/A + 0.81 µA",
+       ""
+      ],
+      [
+       "> 200 mA to 2 A",
+       "0.19 mA/A + 17 µA",
+       ""
+      ],
+      [
+       "> 2 A to 10 A",
+       "0.40 mA/A + 0.41 mA",
+       ""
+      ],
+      [
+       "AC Current",
+       "",
+       "Direct Measurement with"
+      ],
+      [
+       "@ 45 Hz to 3 kHz",
+       "",
+       "AC current standard"
+      ],
+      [
+       "29 µA to 200 µA",
+       "0.30 mA/A + 21 nA",
+       ""
+      ],
+      [
+       "> 200 µA to 2 mA",
+       "0.30 mA/A + 0.21 µA",
+       ""
+      ],
+      [
+       "> 2 mA to 20 mA",
+       "0.30 mA/A + 2.1 µA",
+       ""
+      ],
+      [
+       "> 20 mA to 200 mA",
+       "0.29 mA/A + 21 µA",
+       ""
+      ],
+      [
+       "@ 45 Hz to 2 kHz",
+       "",
+       ""
+      ],
+      [
+       "> 200 mA to 2 A",
+       "0.62 mA/A + 0.21 mA",
+       ""
+      ],
+      [
+       "> 2 A to 10 A",
+       "0.82 mA/A + 2.1 mA",
+       ""
+      ],
+      [
+       "@ > 2 kHz to 3 kHz",
+       "",
+       ""
+      ],
+      [
+       "> 200 mA to 2 A",
+       "0.73 mA/A + 0.21 mA",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nDC current standard\nDirect Measurement with\nAC current standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "Generating Instrument\nDC Resistance\n0 Ω to 2 Ω\n> 2 Ω to 20 Ω\n> 20 Ω to 200 Ω\n> 200 Ω to 2 kΩ\n> 2 kΩ to 20 kΩ\n> 20 kΩ to 200 kΩ\n> 200 kΩ to 2 MΩ\n> 2 MΩ to 20 MΩ\n> 20 MΩ to 100 MΩ",
+     "cmc": "17 µΩ/Ω + 4.1 µΩ\n10 µΩ/Ω + 15 µΩ\n8.0 µΩ/Ω + 51 µΩ\n8.0 µΩ/Ω + 0.51 mΩ\n8.0 µΩ/Ω + 15 mΩ\n8.0 µΩ/Ω + 0.11 Ω\n15 µΩ/Ω + 1.1 Ω\n90 µΩ/Ω + 0.11 kΩ\n1.5 mΩ/Ω + 0.11 MΩ",
+     "method": "Direct measurement with\nDC Resistance standard",
+     "lines": [
+      [
+       "Generating Instrument",
+       "",
+       ""
+      ],
+      [
+       "DC Resistance",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "0 Ω to 2 Ω",
+       "17 µΩ/Ω + 4.1 µΩ",
+       "DC Resistance standard"
+      ],
+      [
+       "> 2 Ω to 20 Ω",
+       "10 µΩ/Ω + 15 µΩ",
+       ""
+      ],
+      [
+       "> 20 Ω to 200 Ω",
+       "8.0 µΩ/Ω + 51 µΩ",
+       ""
+      ],
+      [
+       "> 200 Ω to 2 kΩ",
+       "8.0 µΩ/Ω + 0.51 mΩ",
+       ""
+      ],
+      [
+       "> 2 kΩ to 20 kΩ",
+       "8.0 µΩ/Ω + 15 mΩ",
+       ""
+      ],
+      [
+       "> 20 kΩ to 200 kΩ",
+       "8.0 µΩ/Ω + 0.11 Ω",
+       ""
+      ],
+      [
+       "> 200 kΩ to 2 MΩ",
+       "15 µΩ/Ω + 1.1 Ω",
+       ""
+      ],
+      [
+       "> 2 MΩ to 20 MΩ",
+       "90 µΩ/Ω + 0.11 kΩ",
+       ""
+      ],
+      [
+       "> 20 MΩ to 100 MΩ",
+       "1.5 mΩ/Ω + 0.11 MΩ",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nDC Resistance standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

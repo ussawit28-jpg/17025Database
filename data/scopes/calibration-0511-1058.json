@@ -1,0 +1,115 @@
+{
+ "id": 1058,
+ "type": "calibration",
+ "accreditation_no": "0511",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-280/7IXQoUvlj7-date_time20250616_010601..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-280/7IXQoUvlj7-date_time20250616_010601..pdf",
+  "sha256": "fa7f9bcb3c9b566a8ff26fdb93beb51bb795f7550dbc57ba83e16dda81149b26",
+  "bytes": 145711
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0070",
+  "accreditation_no": "0511",
+  "issue_no": "1",
+  "valid_from": "16thพฤษภาคม พ.ศ 2568",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Theodolite, Total Station\nAngle\nHorizontal angle (Dual axis)\n0° to 360°\nVertical angle (Dual axis)\n0° to 360°\nTotal Station\nDistance\nup to 178 m",
+     "cmc": "8.2 arc second\n8.1 arc second\n4.9 mm",
+     "method": "ISO 17123-3 : 2001\nISO 17123-4 : 2014",
+     "lines": [
+      [
+       "Theodolite, Total Station",
+       "",
+       "ISO 17123-3 : 2001"
+      ],
+      [
+       "Angle",
+       "",
+       ""
+      ],
+      [
+       "Horizontal angle (Dual axis)",
+       "",
+       ""
+      ],
+      [
+       "0° to 360°",
+       "8.2 arc second",
+       ""
+      ],
+      [
+       "Vertical angle (Dual axis)",
+       "",
+       ""
+      ],
+      [
+       "0° to 360°",
+       "8.1 arc second",
+       ""
+      ],
+      [
+       "Total Station",
+       "",
+       "ISO 17123-4 : 2014"
+      ],
+      [
+       "Distance",
+       "",
+       ""
+      ],
+      [
+       "up to 178 m",
+       "4.9 mm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 17123-3 : 2001",
+       "key": "ISO 17123-3",
+       "family": "ISO 17123",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 17123-4 : 2014",
+       "key": "ISO 17123-4",
+       "family": "ISO 17123",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 17123-3",
+     "family": "ISO 17123",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 17123-4",
+     "family": "ISO 17123",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

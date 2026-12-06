@@ -1,0 +1,840 @@
+{
+ "id": 839,
+ "type": "calibration",
+ "accreditation_no": "0112",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_307/tGoQwdiLSu-date_time20250616_020659.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_307/tGoQwdiLSu-date_time20250616_020659.pdf",
+  "sha256": "84e784eca315ed669ea3c430199aa593fbbb38be4aa91081cb73bd18004af259",
+  "bytes": 193954
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0066",
+  "accreditation_no": "0112",
+  "issue_no": "3",
+  "valid_from": "16 พฤษภาคม พ.ศ. 2568",
+  "valid_to": "12 สิงหาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.ความชื้น (1. Humidity)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Thermo-hygrometer\nTemperature\n15 ºC to 40 ºC\nRelative humidity\n@25 ºC\n30 % to 80 %",
+     "cmc": "0.45 ºC\n2.2 %",
+     "method": "Comparison with chilled\nmirror sensor",
+     "lines": [
+      [
+       "Thermo-hygrometer",
+       "",
+       "Comparison with chilled"
+      ],
+      [
+       "Temperature",
+       "",
+       "mirror sensor"
+      ],
+      [
+       "15 ºC to 40 ºC",
+       "0.45 ºC",
+       ""
+      ],
+      [
+       "Relative humidity",
+       "",
+       ""
+      ],
+      [
+       "@25 ºC",
+       "",
+       ""
+      ],
+      [
+       "30 % to 80 %",
+       "2.2 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with chilled\nmirror sensor",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1. มวล (1. Mass)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Electronic balance\n1 mg to 5 mg\n> 5 mg to 50 mg\n> 50 mg to 100 mg\n> 100 mg to 200 mg\n> 200 mg to 500 mg\n> 500 mg to 1 g\n> 1 g to 5 g\n> 5 g to 10 g\n> 10 g to 20 g\n> 20 g to 50 g\n> 50 g to 100 g\n> 100 g to 200 g\n> 200 g to 500 g\n> 500 g to 1 000 g\n> 1 000 g to 2 000 g\n> 2 000 g to 3 000 g\n> 3 000 g to 5 000 g",
+     "cmc": "0.003 4 mg\n0.004 9 mg\n0.006 0 mg\n0.008 9 mg\n0.015 mg\n0.016 mg\n0.018 mg\n0.028 mg\n0.040 mg\n0.080 mg\n0.15 mg\n0.30 mg\n1.5 mg\n2.4 mg\n5.7 mg\n7.4 mg\n11 mg",
+     "method": "Based on UKAS LAB 14 :\n2022",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "Based on UKAS LAB 14 :"
+      ],
+      [
+       "1 mg to 5 mg",
+       "0.003 4 mg",
+       "2022"
+      ],
+      [
+       "> 5 mg to 50 mg",
+       "0.004 9 mg",
+       ""
+      ],
+      [
+       "> 50 mg to 100 mg",
+       "0.006 0 mg",
+       ""
+      ],
+      [
+       "> 100 mg to 200 mg",
+       "0.008 9 mg",
+       ""
+      ],
+      [
+       "> 200 mg to 500 mg",
+       "0.015 mg",
+       ""
+      ],
+      [
+       "> 500 mg to 1 g",
+       "0.016 mg",
+       ""
+      ],
+      [
+       "> 1 g to 5 g",
+       "0.018 mg",
+       ""
+      ],
+      [
+       "> 5 g to 10 g",
+       "0.028 mg",
+       ""
+      ],
+      [
+       "> 10 g to 20 g",
+       "0.040 mg",
+       ""
+      ],
+      [
+       "> 20 g to 50 g",
+       "0.080 mg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.15 mg",
+       ""
+      ],
+      [
+       "> 100 g to 200 g",
+       "0.30 mg",
+       ""
+      ],
+      [
+       "> 200 g to 500 g",
+       "1.5 mg",
+       ""
+      ],
+      [
+       "> 500 g to 1 000 g",
+       "2.4 mg",
+       ""
+      ],
+      [
+       "> 1 000 g to 2 000 g",
+       "5.7 mg",
+       ""
+      ],
+      [
+       "> 2 000 g to 3 000 g",
+       "7.4 mg",
+       ""
+      ],
+      [
+       "> 3 000 g to 5 000 g",
+       "11 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 :\n2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. เคมี (2. Chemical)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Spectrophotometer\nWavelength accuracy\nHolmium glass filter\nNominal 242 nm\nNominal 279 nm\nNominal 287 nm\nNominal 334 nm\nNominal 361 nm\nNominal 419 nm\nNominal 446 nm\nNominal 454 nm\nNominal 460 nm\nNominal 536 nm\nNominal 638 nm\nDidymium glass filter\nNominal 431 nm\nNominal 473 nm\nNominal 513 nm\nNominal 529 nm\nNominal 573 nm\nNominal 585 nm\nNominal 685 nm\nNominal 741 nm\nNominal 749 nm\nNominal 807 nm\nNominal 879 nm",
+     "cmc": "0.12 nm\n0.12 nm\n0.12 nm\n0.12 nm\n0.12 nm\n0.12 nm\n0.12 nm\n0.12 nm\n0.12 nm\n0.12 nm\n0.12 nm\n0.12 nm\n0.12 nm\n0.12 nm\n0.12 nm\n0.12 nm\n0.13 nm\n0.12 nm\n0.12 nm\n0.12 nm\n0.12 nm\n0.12 nm",
+     "method": "ASTM E 275-08\n(Reapproved 2022)",
+     "lines": [
+      [
+       "Spectrophotometer",
+       "",
+       "ASTM E 275-08"
+      ],
+      [
+       "Wavelength accuracy",
+       "",
+       "(Reapproved 2022)"
+      ],
+      [
+       "Holmium glass filter",
+       "",
+       ""
+      ],
+      [
+       "Nominal 242 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 279 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 287 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 334 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 361 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 419 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 446 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 454 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 460 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 536 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 638 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Didymium glass filter",
+       "",
+       ""
+      ],
+      [
+       "Nominal 431 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 473 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 513 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 529 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 573 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 585 nm",
+       "0.13 nm",
+       ""
+      ],
+      [
+       "Nominal 685 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 741 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 749 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 807 nm",
+       "0.12 nm",
+       ""
+      ],
+      [
+       "Nominal 879 nm",
+       "0.12 nm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 275-08\n(Reapproved 2022)",
+       "key": "ASTM E275",
+       "family": "ASTM E275",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E275",
+     "family": "ASTM E275",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2.เคมี (2. Chemical)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Spectrophotometer\nPhotometric Accuracy\nAt 235 nm\n0.0 A\n0.73 A\nAt 257 nm\n0.0 A\n0.85 A\nAt 313 nm\n0.0 A\n0.28 A\nAt 350 nm\n0.0 A\n0.63 A\nAt 440 nm\n0.0 A\n0.55 A\n0.72 A\n1.01 A\nAt 465 nm\n0.0 A\n0.51 A\n0.66 A\n0.95 A",
+     "cmc": "0.013 A\n0.013 A\n0.013 A\n0.013 A\n0.013 A\n0.013 A\n0.013 A\n0.013 A\n0.006 4 A\n0.006 4 A\n0.006 4 A\n0.006 4 A\n0.006 4 A\n0.006 4 A\n0.006 4 A\n0.006 4 A",
+     "method": "ASTM E 275-08\n(Reapproved 2022)",
+     "lines": [
+      [
+       "Spectrophotometer",
+       "",
+       "ASTM E 275-08"
+      ],
+      [
+       "Photometric Accuracy",
+       "",
+       "(Reapproved 2022)"
+      ],
+      [
+       "At 235 nm",
+       "",
+       ""
+      ],
+      [
+       "0.0 A",
+       "0.013 A",
+       ""
+      ],
+      [
+       "0.73 A",
+       "0.013 A",
+       ""
+      ],
+      [
+       "At 257 nm",
+       "",
+       ""
+      ],
+      [
+       "0.0 A",
+       "0.013 A",
+       ""
+      ],
+      [
+       "0.85 A",
+       "0.013 A",
+       ""
+      ],
+      [
+       "At 313 nm",
+       "",
+       ""
+      ],
+      [
+       "0.0 A",
+       "0.013 A",
+       ""
+      ],
+      [
+       "0.28 A",
+       "0.013 A",
+       ""
+      ],
+      [
+       "At 350 nm",
+       "",
+       ""
+      ],
+      [
+       "0.0 A",
+       "0.013 A",
+       ""
+      ],
+      [
+       "0.63 A",
+       "0.013 A",
+       ""
+      ],
+      [
+       "At 440 nm",
+       "",
+       ""
+      ],
+      [
+       "0.0 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "0.55 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "0.72 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "1.01 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "At 465 nm",
+       "",
+       ""
+      ],
+      [
+       "0.0 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "0.51 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "0.66 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "0.95 A",
+       "0.006 4 A",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 275-08\n(Reapproved 2022)",
+       "key": "ASTM E275",
+       "family": "ASTM E275",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Spectrophotometer\nPhotometric Accuracy (cont.)\nAt 546 nm\n0.0 A\n0.51 A\n0.67 A\n1.0 A\nAt 590 nm\n0.0 A\n0.54 A\n0.70 A\n1.09 A\nAt 635 nm\n0.0 A\n0.55 A\n0.67 A\n1.09 A\npH meter\nDC Voltage\n-414.12 mV to 414.12 mV\nNominal pH\n4.0\n7.0\n10.0",
+     "cmc": "0.006 4 A\n0.006 4 A\n0.006 4 A\n0.006 4 A\n0.006 4 A\n0.006 4 A\n0.006 4 A\n0.006 4 A\n0.006 4 A\n0.006 4 A\n0.006 4 A\n0.006 4 A\n0.082 mV\n0.011\n0.020\n0.052",
+     "method": "ASTM E 275-08\n(Reapproved 2022)\nBy direct measurement\nwith standard voltage\ncalibrator\nBy direct measurement\nwith certified reference\nmaterial (CRM)",
+     "lines": [
+      [
+       "Spectrophotometer",
+       "",
+       "ASTM E 275-08"
+      ],
+      [
+       "Photometric Accuracy (cont.)",
+       "",
+       "(Reapproved 2022)"
+      ],
+      [
+       "At 546 nm",
+       "",
+       ""
+      ],
+      [
+       "0.0 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "0.51 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "0.67 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "1.0 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "At 590 nm",
+       "",
+       ""
+      ],
+      [
+       "0.0 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "0.54 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "0.70 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "1.09 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "At 635 nm",
+       "",
+       ""
+      ],
+      [
+       "0.0 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "0.55 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "0.67 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "1.09 A",
+       "0.006 4 A",
+       ""
+      ],
+      [
+       "pH meter",
+       "",
+       ""
+      ],
+      [
+       "DC Voltage",
+       "",
+       "By direct measurement"
+      ],
+      [
+       "-414.12 mV to 414.12 mV",
+       "0.082 mV",
+       "with standard voltage"
+      ],
+      [
+       "",
+       "",
+       "calibrator"
+      ],
+      [
+       "Nominal pH",
+       "",
+       "By direct measurement"
+      ],
+      [
+       "4.0",
+       "0.011",
+       "with certified reference"
+      ],
+      [
+       "7.0",
+       "0.020",
+       "material (CRM)"
+      ],
+      [
+       "10.0",
+       "0.052",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 275-08\n(Reapproved 2022)",
+       "key": "ASTM E275",
+       "family": "ASTM E275",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E275",
+     "family": "ASTM E275",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "3. ความดัน (3. Pressure) 4.อุณหภูมิ (4. Temperature)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Pressure Measuring Instrument\nPressure Gauge\nGauge Pressure (Pe)\n0 MPa to 1.6 MPa\nTemperature controlled\nenclosure\n-80 ºC to 5 ºC\n> 5 ºC to 100 ºC\n> 100 ºC to 200 ºC\n> 200 ºC to 260 ºC\nAutoclave\n110 ºC to 134 ºC\nLiquid bath\n0 ºC to 100 ºC\nTemperature indicator\nwith sensor\nResistance thermometer\n2 ºC to 125 ºC\nThermocouple sensor\nType K, J, N, T, E\n2 ºC to 250 ºC",
+     "cmc": "0.014 MPa\n4.0 ºC\n1.2 ºC\n2.0 ºC\n2.9 ºC\n0.90 ºC\n0.36 ºC\n1.3 ºC\n1.4 ºC",
+     "method": "DKD-R 6-1 : 2014\nPressure media: Air\nTLAS G-20-1/02-08 (E)\nBS 2646-1 : 2021\nBased on\nASTM E 715-80 : 2022\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Pressure Measuring Instrument",
+       "",
+       "DKD-R 6-1 : 2014"
+      ],
+      [
+       "Pressure Gauge",
+       "",
+       "Pressure media: Air"
+      ],
+      [
+       "Gauge Pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "0 MPa to 1.6 MPa",
+       "0.014 MPa",
+       ""
+      ],
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20-1/02-08 (E)"
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "-80 ºC to 5 ºC",
+       "4.0 ºC",
+       ""
+      ],
+      [
+       "> 5 ºC to 100 ºC",
+       "1.2 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 200 ºC",
+       "2.0 ºC",
+       ""
+      ],
+      [
+       "> 200 ºC to 260 ºC",
+       "2.9 ºC",
+       ""
+      ],
+      [
+       "Autoclave",
+       "",
+       ""
+      ],
+      [
+       "110 ºC to 134 ºC",
+       "0.90 ºC",
+       "BS 2646-1 : 2021"
+      ],
+      [
+       "Liquid bath",
+       "",
+       "Based on"
+      ],
+      [
+       "0 ºC to 100 ºC",
+       "0.36 ºC",
+       "ASTM E 715-80 : 2022"
+      ],
+      [
+       "Temperature indicator",
+       "",
+       "Comparison with"
+      ],
+      [
+       "with sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "2 ºC to 125 ºC",
+       "1.3 ºC",
+       ""
+      ],
+      [
+       "Thermocouple sensor",
+       "",
+       ""
+      ],
+      [
+       "Type K, J, N, T, E",
+       "",
+       ""
+      ],
+      [
+       "2 ºC to 250 ºC",
+       "1.4 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1 : 2014",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS 2646-1 : 2021",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 715-80 : 2022",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    },
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

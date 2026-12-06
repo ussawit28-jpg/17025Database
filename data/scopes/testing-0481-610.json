@@ -1,0 +1,254 @@
+{
+ "id": 610,
+ "type": "testing",
+ "accreditation_no": "0481",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_65_395/JCTVPMZ1ol-date_time20241220_091229.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_65_395/JCTVPMZ1ol-date_time20241220_091229.pdf",
+  "sha256": "0caf6f07ba7e84083df237cbef76970c3882d4239008d5d0844daa1eeac3112e",
+  "bytes": 107392
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0188",
+  "accreditation_no": "0481",
+  "issue_no": "2",
+  "valid_from": "20 มีนาคม พ.ศ. 2566",
+  "valid_to": "19 มีนาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum filed)",
+   "product": "1. น้ำมันหล่อลื่นพื้นฐาน\n(Lube base oil)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Kinematic viscosity",
+     "method": "− ASTM D445-21ε1",
+     "standards": [
+      {
+       "raw": "ASTM D445-21ε1",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• at 40 °C\n8.50 mm2/s (cSt) to 509 mm2/s (cSt)\n• at 100 °C\n4.50 mm2/s (cSt) to 33.0 mm2/s (cSt)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Density",
+     "method": "− ASTM D4052-18a",
+     "standards": [
+      {
+       "raw": "ASTM D4052-18a",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Density at 15 C\n0.7600 g/mL to 1.1 000 g/mL\n760.0 kg/m3 to 1 100 kg/m3",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Density at 30 C\n0.7500 g/mL ( to 1.0000 g/mL\n750.0 kg/m3 to 1 000 kg/m3",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Flash point\n• 170 to 350 C",
+     "method": "− ASTM D 92-18",
+     "standards": [
+      {
+       "raw": "ASTM D 92-18",
+       "key": "ASTM D92",
+       "family": "ASTM D92",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Pour point\n- 51 to 18 C",
+     "method": "− ASTM D6749-02\n(Reapproved 2018)",
+     "standards": [
+      {
+       "raw": "ASTM D6749-02\n(Reapproved 2018)",
+       "key": "ASTM D6749",
+       "family": "ASTM D6749",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D92",
+     "family": "ASTM D92",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6749",
+     "family": "ASTM D6749",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum filed)",
+   "product": "2. น้ำมันหล่อลื่นยานยนต์ และ\nน้ำมันหล่อลื่นอุตสาหกรรม\n(Engine lube oil and automotive\ngear oil and Industrial lube oil",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Total base number\n1.8 mg KOH/g to 12 mg KOH/g",
+     "method": "− ASTM D 2896-21\n(procedure B)",
+     "standards": [
+      {
+       "raw": "ASTM D 2896-21",
+       "key": "ASTM D2896",
+       "family": "ASTM D2896",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D2896",
+     "family": "ASTM D2896",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum filed)",
+   "product": "2. น้ำมันหล่อลื่นยานยนต์ และ\nน้ำมันหล่อลื่นอุตสาหกรรม (Engine lube oil and\nautomotive gear oil and\nIndustrial lube oil)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− Kinematic viscosity\n• at 40°C\n8.50 mm2/s (cSt) to 509 mm2/s (cSt)\n• at 100°C\n4.50 mm2/s (cSt) to 33.0 mm2/s (cSt)",
+     "method": "− ASTM D445-21ε1",
+     "standards": [
+      {
+       "raw": "ASTM D445-21ε1",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Density\n• Density at 15°C\n0.7600 g/mL to 1.1000 g/mL\n760.0 kg/m3 to 1 100 kg/m3\n• Density at 30°C\n0.7500 g/mL to 1.0000 g/mL\n750.0 kg/m3 to 1 000 kg/m3",
+     "method": "− ASTM D4052-18a",
+     "standards": [
+      {
+       "raw": "ASTM D4052-18a",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Apparent viscosity\n• at -15°C\n3 000 mPa.s to 9 500 mPa.s\n• at -20°C\n3 000 mPa.s to 9 500 mPa.s\n• at -25°C\n3 000 mPa.s to 9 500 mPa.s",
+     "method": "− ASTM D5293-20",
+     "standards": [
+      {
+       "raw": "ASTM D5293-20",
+       "key": "ASTM D5293",
+       "family": "ASTM D5293",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Flash point\n170 C to 350 C",
+     "method": "− ASTM D92-18",
+     "standards": [
+      {
+       "raw": "ASTM D92-18",
+       "key": "ASTM D92",
+       "family": "ASTM D92",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Pour point\n- 51 C to 18 C",
+     "method": "− ASTM D6749-02\n(Reapproved 2018)",
+     "standards": [
+      {
+       "raw": "ASTM D6749-02\n(Reapproved 2018)",
+       "key": "ASTM D6749",
+       "family": "ASTM D6749",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5293",
+     "family": "ASTM D5293",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D92",
+     "family": "ASTM D92",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6749",
+     "family": "ASTM D6749",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

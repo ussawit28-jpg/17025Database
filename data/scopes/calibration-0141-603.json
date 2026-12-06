@@ -1,0 +1,236 @@
+{
+ "id": 603,
+ "type": "calibration",
+ "accreditation_no": "0141",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-380/gftpgNInAu-date_time20261111_111140.pdf/Calibraion 0141 Issue No.2_2 (1).pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-380/gftpgNInAu-date_time20261111_111140.pdf/Calibraion 0141 Issue No.2_2 (1).pdf",
+  "sha256": "354f3f690aacfbc0aeac2dfabaeb9b4a2a5e6edb22f77594f333b7464d44e0c6",
+  "bytes": 175631
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0174",
+  "accreditation_no": "0141",
+  "issue_no": "2",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "รังสีก่อไอออน (Ionizing Radiation)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Radiotherapy dosimetry\nIonization with electrometer\nin radiotherapy\nAbsorbed dose to water (60Co)\n> 0.1 Gy/min",
+     "cmc": "1.7 %",
+     "method": "IAEA-TRS no.398\n(Substitution method)",
+     "lines": [
+      [
+       "Radiotherapy dosimetry",
+       "",
+       "IAEA-TRS no.398"
+      ],
+      [
+       "Ionization with electrometer",
+       "",
+       "(Substitution method)"
+      ],
+      [
+       "in radiotherapy",
+       "",
+       ""
+      ],
+      [
+       "Absorbed dose to water (60Co)",
+       "",
+       ""
+      ],
+      [
+       "> 0.1 Gy/min",
+       "1.7 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "IAEA-TRS no.398\n(Substitution method)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Radiation Protection dosimetry\n•-ray 137Cs\nExposure rate\n0.5 x 10-3 R/h to 0.13 R/h\nAmbient dose equivalent rate,\nH*(10)\n5.9 x 10-6 Sv/h to 1.4 x 10-3\nSv/h\nPersonal dose equivalent rate,\nHp(10)\n5.9 x 10-6 Sv/h to 1.4 x 10-3\nSv/h\nAir kerma rate\n4.9 x 10-6 Gy/h to 1.2 x 10-3\nGy/h",
+     "cmc": "5.6 %\n5.6 %\n8.9 %\n4.0 %",
+     "method": "IAEA safety report No.16\n(Calibration in a known\nradiation field)\nISO 4037 (Calibration in\nknown radiation field)",
+     "lines": [
+      [
+       "Radiation Protection dosimetry",
+       "",
+       ""
+      ],
+      [
+       "•-ray 137Cs",
+       "",
+       ""
+      ],
+      [
+       "Exposure rate",
+       "",
+       "IAEA safety report No.16"
+      ],
+      [
+       "0.5 x 10-3 R/h to 0.13 R/h",
+       "5.6 %",
+       "(Calibration in a known"
+      ],
+      [
+       "",
+       "",
+       "radiation field)"
+      ],
+      [
+       "Ambient dose equivalent rate,",
+       "",
+       "ISO 4037 (Calibration in"
+      ],
+      [
+       "H*(10)",
+       "",
+       "known radiation field)"
+      ],
+      [
+       "5.9 x 10-6 Sv/h to 1.4 x 10-3",
+       "5.6 %",
+       ""
+      ],
+      [
+       "Sv/h",
+       "",
+       ""
+      ],
+      [
+       "Personal dose equivalent rate,",
+       "",
+       ""
+      ],
+      [
+       "Hp(10)",
+       "",
+       ""
+      ],
+      [
+       "5.9 x 10-6 Sv/h to 1.4 x 10-3",
+       "8.9 %",
+       ""
+      ],
+      [
+       "Sv/h",
+       "",
+       ""
+      ],
+      [
+       "Air kerma rate",
+       "",
+       ""
+      ],
+      [
+       "4.9 x 10-6 Gy/h to 1.2 x 10-3",
+       "4.0 %",
+       ""
+      ],
+      [
+       "Gy/h",
+       "",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 4037",
+       "key": "ISO 4037",
+       "family": "ISO 4037",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "IAEA safety report No.16\n(Calibration in a known\nradiation field)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Diagnostic radiology instrument\nRadiation quality from\nRQR2 to RQR10 in term of\nair kerma calibration factor\n(Gy/C)",
+     "cmc": "3.8 %",
+     "method": "IAEA technical report\nSeries no.457\n(Substitution method)",
+     "lines": [
+      [
+       "Diagnostic radiology instrument",
+       "",
+       "IAEA technical report"
+      ],
+      [
+       "Radiation quality from",
+       "",
+       "Series no.457"
+      ],
+      [
+       "RQR2 to RQR10 in term of",
+       "3.8 %",
+       "(Substitution method)"
+      ],
+      [
+       "air kerma calibration factor",
+       "",
+       ""
+      ],
+      [
+       "(Gy/C)",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "IAEA technical report\nSeries no.457\n(Substitution method)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 4037",
+     "family": "ISO 4037",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

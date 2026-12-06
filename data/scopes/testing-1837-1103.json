@@ -1,0 +1,124 @@
+{
+ "id": 1103,
+ "type": "testing",
+ "accreditation_no": "1837",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-178/bF2j5bdwxe-date_time20260216_040254..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-178/bF2j5bdwxe-date_time20260216_040254..pdf",
+  "sha256": "7a89237e33c7c59dde65d695e9e9b5d8d5644adfc3ab850c4bfee9b6931a4c9a",
+  "bytes": 167245
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0019",
+  "accreditation_no": "1837",
+  "issue_no": "1",
+  "valid_from": "26 มกราคม พ.ศ. 2569",
+  "valid_to": "25 มกราคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (chemical field)",
+   "product": "Nitrogen gas, argon gas,\nhelium gas and hydrogen gas",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Carbon dioxide\n0.3 ppm mole to 20 ppm mole\n- Carbon monoxide\n0.3 ppm mole to 20 ppm mole",
+     "method": "- RY-WI-7.2-01 based on\nASTM D2505-88\n(Reapproved 2015)\n- RY-WI-7.2-01 based on\nASTM D2504-88\n(Reapproved 2015)",
+     "standards": [
+      {
+       "raw": "RY-WI-7",
+       "key": "IN-HOUSE RY-WI-7",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2505-88\n(Reapproved 2015)",
+       "key": "ASTM D2505",
+       "family": "ASTM D2505",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM D2504-88\n(Reapproved 2015)",
+       "key": "ASTM D2504",
+       "family": "ASTM D2504",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE RY-WI-7",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2505",
+     "family": "ASTM D2505",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM D2504",
+     "family": "ASTM D2504",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (medical materials and medical devices field)",
+   "product": "Nitrous oxide gas",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Carbon dioxide\n0.3 ppm mole to 20 ppm mole\n- Carbon monoxide\n0.3 ppm mole to 20 ppm mole",
+     "method": "- RY-WI-7.2-01 based on\nASTM D2505-88\n(Reapproved 2015)\n- RY-WI-7.2-01 based on\nASTM D2504-88\n(Reapproved 2015)",
+     "standards": [
+      {
+       "raw": "RY-WI-7",
+       "key": "IN-HOUSE RY-WI-7",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2505-88\n(Reapproved 2015)",
+       "key": "ASTM D2505",
+       "family": "ASTM D2505",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM D2504-88\n(Reapproved 2015)",
+       "key": "ASTM D2504",
+       "family": "ASTM D2504",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE RY-WI-7",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2505",
+     "family": "ASTM D2505",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM D2504",
+     "family": "ASTM D2504",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

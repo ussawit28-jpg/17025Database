@@ -1,0 +1,207 @@
+{
+ "id": 1080,
+ "type": "calibration",
+ "accreditation_no": "0517",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-093/b06L9TlG25-date_time20250923_100935..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-093/b06L9TlG25-date_time20250923_100935..pdf",
+  "sha256": "9000b282db7e03913b5de0ca6099ccd80db44207ae0c823b696771f33ae1a18d",
+  "bytes": 153623
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0095",
+  "accreditation_no": "0517",
+  "issue_no": "1",
+  "valid_from": "11 กันยายน พ.ศ. 2568",
+  "valid_to": "10 กันยายน พ.ศ. 2573",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.เครื่องมือแพทย์ (1. Medical devices)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Non-invasive Sphygmomanometer\nStatic pressure\n0 kPa to 33.33 kPa\nPulse rate\n30 BPM to 200 BPM\nVolumetric infusion pump\nFlow rate\n10 ml/h to 300 ml/h\nClinical thermometer\nDigital thermometer\n33 °C to 40 °C",
+     "cmc": "0.29 kPa\n2.5 BPM\n2.8 %\n0.25 °C",
+     "method": "SMM 02-1\nSMM 03-1\nComparison with\nStandard thermometer",
+     "lines": [
+      [
+       "Non-invasive Sphygmomanometer",
+       "",
+       "SMM 02-1"
+      ],
+      [
+       "Static pressure",
+       "",
+       ""
+      ],
+      [
+       "0 kPa to 33.33 kPa",
+       "0.29 kPa",
+       ""
+      ],
+      [
+       "Pulse rate",
+       "",
+       ""
+      ],
+      [
+       "30 BPM to 200 BPM",
+       "2.5 BPM",
+       ""
+      ],
+      [
+       "Volumetric infusion pump",
+       "",
+       "SMM 03-1"
+      ],
+      [
+       "Flow rate",
+       "",
+       ""
+      ],
+      [
+       "10 ml/h to 300 ml/h",
+       "2.8 %",
+       ""
+      ],
+      [
+       "Clinical thermometer",
+       "",
+       ""
+      ],
+      [
+       "Digital thermometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "33 °C to 40 °C",
+       "0.25 °C",
+       "Standard thermometer"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "SMM 02-1",
+       "key": "SMM 02-1",
+       "family": "SMM 02-1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SMM 03-1",
+       "key": "SMM 03-1",
+       "family": "SMM 03-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Non-invasive Sphygmomanometer\nStatic pressure\n0 kPa to 33.33 kPa\nPulse rate\n30 BPM to 200 BPM\nVolumetric infusion pump\nFlow rate\n10 ml/h to 300 ml/h\nClinical thermometer\nDigital thermometer\n33 °C to 40 °C",
+     "cmc": "0.29 kPa\n2.5 BPM\n2.8 %\n0.25 °C",
+     "method": "SMM 02-1\nSMM 03-1\nComparison with\nStandard thermometer",
+     "lines": [
+      [
+       "Non-invasive Sphygmomanometer",
+       "",
+       "SMM 02-1"
+      ],
+      [
+       "Static pressure",
+       "",
+       ""
+      ],
+      [
+       "0 kPa to 33.33 kPa",
+       "0.29 kPa",
+       ""
+      ],
+      [
+       "Pulse rate",
+       "",
+       ""
+      ],
+      [
+       "30 BPM to 200 BPM",
+       "2.5 BPM",
+       ""
+      ],
+      [
+       "Volumetric infusion pump",
+       "",
+       "SMM 03-1"
+      ],
+      [
+       "Flow rate",
+       "",
+       ""
+      ],
+      [
+       "10 ml/h to 300 ml/h",
+       "2.8 %",
+       ""
+      ],
+      [
+       "Clinical thermometer",
+       "",
+       ""
+      ],
+      [
+       "Digital thermometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "33 °C to 40 °C",
+       "0.25 °C",
+       "Standard thermometer"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "SMM 02-1",
+       "key": "SMM 02-1",
+       "family": "SMM 02-1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SMM 03-1",
+       "key": "SMM 03-1",
+       "family": "SMM 03-1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "SMM 02-1",
+     "family": "SMM 02-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "SMM 03-1",
+     "family": "SMM 03-1",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

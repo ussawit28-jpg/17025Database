@@ -1,0 +1,247 @@
+{
+ "id": 30,
+ "type": "testing",
+ "accreditation_no": "1653",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_032/V1MEs5noSO-date_time20260914_090914.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_032/V1MEs5noSO-date_time20260914_090914.pdf",
+  "sha256": "442ee802f18bdb6fdaac04b2262de125185f6769e43b2c4e33add21c339c7b19",
+  "bytes": 252370
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0028",
+  "accreditation_no": "1653",
+  "issue_no": "3",
+  "valid_from": "31 สิงหาคม พ.ศ. 2569",
+  "valid_to": "30 สิงหาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "1. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยการอัด\n(Light duty Vehicles for compression-\nignition engines)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบลักษณะที่ 1\nปริมาณสารมลพิษไอเสียเฉลี่ย\nภายหลังติดเครื่องขณะเย็น\n(Type I test\nVerifying the average emission of\ntailpipe emissions after a cold start)\n- การทดสอบระบบวินิจฉัยอุปกรณ์\nควบคุมสารมลพิษ (OBD)\n(ON-BOARD DIAGNOSTICS (OBD) for\nmotor vehicles)",
+     "method": "- มอก. 3018-2563 (ระดับที่ 8)\n(TIS 3018-2563 (2020) (Level 8))\n- มอก. 3019-2563 (ระดับที่ 9)\n(TIS 3019-2563 (2020) (Level 9))\n- Directive 70/220/EEC (Euro\n3 and Euro 4)\n- Regulation (EC) No.\n715/2007 (Euro 5, Euro 6b,\nEuro 6d (COP), Euro 6e-bis\n(COP))\n- UN Regulation No.83, the\n05 series of amendments\n(Euro 3 and Euro 4)\n- UN Regulation No.83, the\n06 series of amendments\n(Euro 5)",
+     "standards": [
+      {
+       "raw": "มอก. 3018-2563 | TIS 3018-2563 (2020)",
+       "key": "TIS 3018",
+       "family": "TIS 3018",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3019-2563 | TIS 3019-2563 (2020)",
+       "key": "TIS 3019",
+       "family": "TIS 3019",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Directive 70/220/EEC",
+       "key": "EU Directive 70/220/EEC",
+       "family": "EU Directive 70/220/EEC",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation (EC) No.\n715/2007",
+       "key": "EU Regulation 715/2007",
+       "family": "EU Regulation 715/2007",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.83",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3018",
+     "family": "TIS 3018",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3019",
+     "family": "TIS 3019",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Directive 70/220/EEC",
+     "family": "EU Directive 70/220/EEC",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 715/2007",
+     "family": "EU Regulation 715/2007",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "1. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยการอัด (Light duty Vehicles for compression-\nignition engines)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบลักษณะที่ 1\nปริมาณสารมลพิษไอเสียเฉลี่ย\nภายหลังติดเครื่องขณะเย็น\n(Type I test\nVerifying the average emission of\ntailpipe emissions after a cold start)\n- การทดสอบระบบวินิจฉัยอุปกรณ์\nควบคุมสารมลพิษ (OBD)\n(ON-BOARD DIAGNOSTICS (OBD) for\nmotor vehicles)",
+     "method": "- UN Regulation No.83, the\n07 series of amendments\n(Euro 6b)\n- ADR 79/04 (Euro 5)",
+     "standards": [
+      {
+       "raw": "UN Regulation No.83",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ADR 79/04 (Euro 5)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "2. รถยนต์ที่ใช้เครื่องยนต์แบบจุด\nระเบิดด้วยประกายไฟ\n(Positive-ignition engines vehicles)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบลักษณะที่ 1\nปริมาณสารมลพิษไอเสียเฉลี่ย\nภายหลังติดเครื่องขณะเย็น\n(Type I test\nVerifying the average emission of\ntailpipe emissions after a cold start)\n- การทดสอบระบบวินิจฉัยอุปกรณ์\nควบคุมสารมลพิษ (OBD)\n(On-Board Diagnostics (OBD) for motor\nvehicles)",
+     "method": "- Directive 70/220/EEC\namended by Directive\n2003/76/EC (Euro 4)",
+     "standards": [
+      {
+       "raw": "Directive 70/220/EEC",
+       "key": "EU Directive 70/220/EEC",
+       "family": "EU Directive 70/220/EEC",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Directive\n2003/76/EC",
+       "key": "EU Directive 2003/76/EC",
+       "family": "EU Directive 2003/76/EC",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EU Directive 70/220/EEC",
+     "family": "EU Directive 70/220/EEC",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Directive 2003/76/EC",
+     "family": "EU Directive 2003/76/EC",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "3. รถยนต์นั่งที่ใช้เครื่องยนต์สันดาป\nภายในและยานยนต์ประเภท M1N1\n(Passenger cars powered by an internal\ncombustion engine M1 and N1 vehicles)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- สารมลพิษคาร์บอนไดออกไซด์\nและความสิ้นเปลืองเชื้อเพลิง\n(Emission of Carbon Dioxide and Fuel\nConsumption)",
+     "method": "- มอก. 2335 – 2568\n(TIS 2335 – 2568 (2025))\n- UN Regulation no.101,\nthe 01 series of\namendments",
+     "standards": [
+      {
+       "raw": "มอก. 2335 – 2568 | TIS 2335 – 2568 (2025)",
+       "key": "TIS 2335",
+       "family": "TIS 2335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation no.101",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2335",
+     "family": "TIS 2335",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "4. มาตรความเร็วสำหรับยานยนต์และ\nการติดตั้ง\n(Speedometer equipment including its\ninstallation of vehicles)\n- รถยนต์นั่ง\n(Passenger cars)\n- รถบรรทุก\n(Pickup car)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Test of speedometer\naccuracy for conformity of\nproduction\n• 40 km/h\n• 80 km/h\n• 120 km/h",
+     "method": "- มอก. 2308 – 2549\n(TIS 2308 – 2549 (2006))\n- UN Regulation No. 39, the\n01 series of amendments",
+     "standards": [
+      {
+       "raw": "มอก. 2308 – 2549 | TIS 2308 – 2549 (2006)",
+       "key": "TIS 2308",
+       "family": "TIS 2308",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 39",
+       "key": "UN R39",
+       "family": "UN R39",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2308",
+     "family": "TIS 2308",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R39",
+     "family": "UN R39",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

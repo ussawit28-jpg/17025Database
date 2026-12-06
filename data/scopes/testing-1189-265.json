@@ -1,0 +1,540 @@
+{
+ "id": 265,
+ "type": "testing",
+ "accreditation_no": "1189",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-64-264/clkmKei8Mn-date_time20260608_030658..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-64-264/clkmKei8Mn-date_time20260608_030658..pdf",
+  "sha256": "2b7c1de5ca78fa8acdfb6aadbaddfdc3e84b60d6a1852ee670169d1e620c3199",
+  "bytes": 322738
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0168",
+  "accreditation_no": "1189",
+  "issue_no": "3",
+  "valid_from": "30 เมษายน พ.ศ. 2569",
+  "valid_to": "16 พฤษภาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "1. Inner cable",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tensile test\n• Breaking load test\nLoad 0.4 kN to 47 kN",
+     "method": "- JASO F903 – 75\n- JASO T001 – 97",
+     "standards": [
+      {
+       "raw": "JASO F903",
+       "key": "JASO F903",
+       "family": "JASO F903",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JASO T001",
+       "key": "JASO T001",
+       "family": "JASO T001",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JASO F903",
+     "family": "JASO F903",
+     "role": "หลัก"
+    },
+    {
+     "key": "JASO T001",
+     "family": "JASO T001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "2. Cable end",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tensile test\n• Pull-off load test\nLoad 0.4 kN to 47 kN",
+     "method": "- JASO F903 – 75\n- JASO T001 – 97",
+     "standards": [
+      {
+       "raw": "JASO F903",
+       "key": "JASO F903",
+       "family": "JASO F903",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JASO T001",
+       "key": "JASO T001",
+       "family": "JASO T001",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JASO F903",
+     "family": "JASO F903",
+     "role": "หลัก"
+    },
+    {
+     "key": "JASO T001",
+     "family": "JASO T001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "3. Casing cap",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tensile test\n• Pull-off load test\nLoad 0.4 kN to 47 kN",
+     "method": "- JASO F903 – 75\n- JASO T001 – 97",
+     "standards": [
+      {
+       "raw": "JASO F903",
+       "key": "JASO F903",
+       "family": "JASO F903",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JASO T001",
+       "key": "JASO T001",
+       "family": "JASO T001",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JASO F903",
+     "family": "JASO F903",
+     "role": "หลัก"
+    },
+    {
+     "key": "JASO T001",
+     "family": "JASO T001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "4. Round joint",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tensile test\n• Pull-off load test\nLoad 0.4 kN to 47 kN",
+     "method": "- JASO T001 – 97",
+     "standards": [
+      {
+       "raw": "JASO T001",
+       "key": "JASO T001",
+       "family": "JASO T001",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JASO T001",
+     "family": "JASO T001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "5. Automotive parts,\nelectrical and electronics\ncomponents",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Temperature step test\n(-50๐C to 150๐C)",
+     "method": "- ISO 16750-4 Third edition:\n2010-04-15",
+     "standards": [
+      {
+       "raw": "ISO 16750-4",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Temperature cycling tests\n(-50๐C to 150๐C)",
+     "method": "- ISO 16750-4 Third edition:\n2010-04-15",
+     "standards": [
+      {
+       "raw": "ISO 16750-4",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Test Na: Rapid change of\ntemperature with prescribed\ntime of transfer\n(-50๐C to 150๐C)",
+     "method": "- IEC 60068-2-14 Edition 6.0:\n2009-01",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-14 Edition 6.0:\n2009-01",
+       "key": "IEC 60068-2-14",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Vibration (Sinusoidal)",
+     "method": "- ISO 16750-3 Third edition:\n2012-12-15",
+     "standards": [
+      {
+       "raw": "ISO 16750-3",
+       "key": "ISO 16750-3",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Vibration (Random)",
+     "method": "- ISO 16750-3 Third edition:\n2012-12-15\n- IEC 60068-2-64 Edition 2.0:\n2008-04",
+     "standards": [
+      {
+       "raw": "ISO 16750-3",
+       "key": "ISO 16750-3",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60068-2-64 Edition 2.0:\n2008-04",
+       "key": "IEC 60068-2-64",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 16750-4",
+     "family": "ISO 16750",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-14",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16750-3",
+     "family": "ISO 16750",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-64",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "5. Automotive parts, electrical\nand electronics components",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Test A: Cold\n(Low-temperature test:\n-50°C to 5°C)",
+     "method": "- IEC 60068-2-1 Sixth edition:\n2007-03\n- ISO 16750-4: 2010",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-1",
+       "key": "IEC 60068-2-1",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16750-4: 2010",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Test B: Dry heat\n(High-temperature test:\n30°C to 200°C)",
+     "method": "- IEC 60068-2-2 Fifth edition:\n2007-07\n- ISO 16750-4: 2010",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-2",
+       "key": "IEC 60068-2-2",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16750-4: 2010",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Temperature and humidity: Cycle\nTemperature (-50°C to 150°C)\nHumidity (40%RH to 95%RH)",
+     "method": "- IEC 60068-2-30 Third edition:\n2008-05\n- ISO 16750-4: 2010",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-30",
+       "key": "IEC 60068-2-30",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16750-4: 2010",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Temperature and humidity: Static\nTemperature (-50°C to 150°C)\nHumidity (40%RH to 95%RH)",
+     "method": "- IEC 60068-2-78 Second edition:\n2012-10\n- ISO 16750-4: 2010",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-78",
+       "key": "IEC 60068-2-78",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16750-4: 2010",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Temperature cycle test\nTemperature (-50°C to 150°C)",
+     "method": "- ISO 16750-4: 2010",
+     "standards": [
+      {
+       "raw": "ISO 16750-4: 2010",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60068-2-1",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16750-4",
+     "family": "ISO 16750",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-2",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-30",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-78",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "6. Automotive exterior\nmaterials and automotive\ninterior trim components",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Test A: Cold\n(Low-temperature test:\n-50°C to 5°C)",
+     "method": "- IEC 60068-2-1 Sixth edition:\n2007-03\n- ISO 16750-4: 2010",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-1",
+       "key": "IEC 60068-2-1",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16750-4: 2010",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Test B: Dry heat\n(High-temperature test:\n30°C to 200°C)",
+     "method": "- IEC 60068-2-2 Fifth edition:\n2007-07\n- ISO 16750-4 : 2010",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-2",
+       "key": "IEC 60068-2-2",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16750-4 : 2010",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Temperature and humidity: Cycle\nTemperature (-50°C to 150°C)\nHumidity (40%RH to 95%RH)",
+     "method": "- IEC 60068-2-30 Third edition:\n2008-05\n- ISO 16750-4: 2010",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-30",
+       "key": "IEC 60068-2-30",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16750-4: 2010",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Temperature and humidity: Static\nTemperature (-50°C to 150°C)\nHumidity (40%RH to 95%RH)",
+     "method": "- IEC 60068-2-78 Second edition:\n2012-10\n- ISO 16750-4: 2010",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-78",
+       "key": "IEC 60068-2-78",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16750-4: 2010",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Temperature cycle test\nTemperature (-50°C to 150°C)",
+     "method": "- ISO 16750-4: 2010",
+     "standards": [
+      {
+       "raw": "ISO 16750-4: 2010",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60068-2-1",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16750-4",
+     "family": "ISO 16750",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-2",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-30",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-78",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Metallic materials",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Tensile strength\nLoad 0.4 kN to 47 kN",
+     "method": "- JIS Z 2241 - 2011",
+     "standards": [
+      {
+       "raw": "JIS Z 2241 - 2011",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

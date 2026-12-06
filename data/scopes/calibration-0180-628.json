@@ -1,0 +1,134 @@
+{
+ "id": 628,
+ "type": "calibration",
+ "accreditation_no": "0180",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-461/XyJtKDTW0p-date_time20250314_020312.pdf/Calibration 0180 Issued 3.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-461/XyJtKDTW0p-date_time20250314_020312.pdf/Calibration 0180 Issued 3.pdf",
+  "sha256": "4ff219a150e0cb700fbb29b4878abbc5b9906bcf0f883cfb279ccdd34afbbe5d",
+  "bytes": 157008
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0194",
+  "accreditation_no": "0180",
+  "issue_no": "3",
+  "valid_to": "12 มีนาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มวล (Mass)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Non-automatic weighing\ninstruments\n1 mg to 30 g\n> 30 g to 60 g\n> 60 g to 120 g\n> 120 g to 180 g\n> 180 g to 240 g\n> 240 g to 300 g\n> 300 g to 600 g\n> 600 g to 1 200 g\n> 1 200 g to 1 800 g\n> 1 800 g to 2 400 g\n> 2 400 g to 3 000 g\n> 3 000 g to 3 600 g\n> 3 600 g to 4 500 g",
+     "cmc": "0.17 mg\n0.18 mg\n0.23 mg\n0.32 mg\n0.37 mg\n0.39 mg\n2.7 mg\n4.8 mg\n6.9 mg\n9.1 mg\n12 mg\n56 mg\n69 mg",
+     "method": "EURAMET cg-18\nVersion 4.0 (11/2015)",
+     "lines": [
+      [
+       "Non-automatic weighing",
+       "",
+       "EURAMET cg-18"
+      ],
+      [
+       "instruments",
+       "",
+       "Version 4.0 (11/2015)"
+      ],
+      [
+       "1 mg to 30 g",
+       "0.17 mg",
+       ""
+      ],
+      [
+       "> 30 g to 60 g",
+       "0.18 mg",
+       ""
+      ],
+      [
+       "> 60 g to 120 g",
+       "0.23 mg",
+       ""
+      ],
+      [
+       "> 120 g to 180 g",
+       "0.32 mg",
+       ""
+      ],
+      [
+       "> 180 g to 240 g",
+       "0.37 mg",
+       ""
+      ],
+      [
+       "> 240 g to 300 g",
+       "0.39 mg",
+       ""
+      ],
+      [
+       "> 300 g to 600 g",
+       "2.7 mg",
+       ""
+      ],
+      [
+       "> 600 g to 1 200 g",
+       "4.8 mg",
+       ""
+      ],
+      [
+       "> 1 200 g to 1 800 g",
+       "6.9 mg",
+       ""
+      ],
+      [
+       "> 1 800 g to 2 400 g",
+       "9.1 mg",
+       ""
+      ],
+      [
+       "> 2 400 g to 3 000 g",
+       "12 mg",
+       ""
+      ],
+      [
+       "> 3 000 g to 3 600 g",
+       "56 mg",
+       ""
+      ],
+      [
+       "> 3 600 g to 4 500 g",
+       "69 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-18",
+       "key": "EURAMET cg-18",
+       "family": "EURAMET cg-18",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-18",
+     "family": "EURAMET cg-18",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

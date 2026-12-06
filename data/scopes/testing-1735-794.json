@@ -1,0 +1,294 @@
+{
+ "id": 794,
+ "type": "testing",
+ "accreditation_no": "1735",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_114/jrZbGyRhCd-date_time20250724_070743.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_114/jrZbGyRhCd-date_time20250724_070743.pdf",
+  "sha256": "06f7de4df9499bd3533e1b7f751bad97c595d5155437c6842a2ff72088dac625",
+  "bytes": 143866
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0047",
+  "accreditation_no": "1735",
+  "issue_no": "2",
+  "valid_from": "21 กรกฎาคม พ.ศ. 2568",
+  "valid_to": "19 พฤศจิกายน 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. ถ่านหิน\n(Coal)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Sulfur\n0.23% to 4.96% by weight",
+     "method": "- ASTM D4239-18 •1\n(method A)",
+     "standards": [
+      {
+       "raw": "ASTM D4239-18",
+       "key": "ASTM D4239",
+       "family": "ASTM D4239",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Gross calorific value\n19.48 MJ/Kg to 30.65 MJ/Kg\n(4 654 cal/g to 7 321 cal/g)",
+     "method": "- ASTM D5865/D5865M-19",
+     "standards": [
+      {
+       "raw": "ASTM D5865/D5865M-19",
+       "key": "ASTM D5865",
+       "family": "ASTM D5865",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Moisture\n% by weight",
+     "method": "- ASTM D7582-15",
+     "standards": [
+      {
+       "raw": "ASTM D7582-15",
+       "key": "ASTM D7582",
+       "family": "ASTM D7582",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4239",
+     "family": "ASTM D4239",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5865",
+     "family": "ASTM D5865",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D7582",
+     "family": "ASTM D7582",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "Ash เป็น auto เลยต้องมี CRM ต่ำ กลาง สูง",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Ash\n4.89% to 9.17% by weight",
+     "method": "- ASTM D7582-15",
+     "standards": [
+      {
+       "raw": "ASTM D7582-15",
+       "key": "ASTM D7582",
+       "family": "ASTM D7582",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Volatile matter\n18.90% to 39.20 % by weight",
+     "method": "- ASTM D7582-15",
+     "standards": [
+      {
+       "raw": "ASTM D7582-15",
+       "key": "ASTM D7582",
+       "family": "ASTM D7582",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Fixed carbon\n% by weight",
+     "method": "- ASTM D7582-15",
+     "standards": [
+      {
+       "raw": "ASTM D7582-15",
+       "key": "ASTM D7582",
+       "family": "ASTM D7582",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D7582",
+     "family": "ASTM D7582",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. ถ่านหิน (Coal)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Carbon\n54.90% to 69.69% by weight",
+     "method": "- ASTM D5373-16\n(method A)",
+     "standards": [
+      {
+       "raw": "ASTM D5373-16",
+       "key": "ASTM D5373",
+       "family": "ASTM D5373",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Hydrogen\n3.25% to 5.09% by weight",
+     "method": "- ASTM D5373-16\n(method A)",
+     "standards": [
+      {
+       "raw": "ASTM D5373-16",
+       "key": "ASTM D5373",
+       "family": "ASTM D5373",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Nitrogen\n0.96% to 1.13% by weight",
+     "method": "- ASTM D5373-16\n(method A)",
+     "standards": [
+      {
+       "raw": "ASTM D5373-16",
+       "key": "ASTM D5373",
+       "family": "ASTM D5373",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D5373",
+     "family": "ASTM D5373",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. เชื้อเพลิงชีวมวล\n(solid biofuels)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Gross calorific value\n3 750 kcal/kg to 5 720 kcal/kg\n(15.69 kJ/g to 23.93 kJ/g)",
+     "method": "- ISO 18125 : 2017\n- มอก. 3661-2566",
+     "standards": [
+      {
+       "raw": "ISO 18125 : 2017",
+       "key": "ISO 18125",
+       "family": "ISO 18125",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3661-2566",
+       "key": "TIS 3661",
+       "family": "TIS 3661",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Moisture content\n% by weight",
+     "method": "- ISO 18134-3 : 2023",
+     "standards": [
+      {
+       "raw": "ISO 18134-3 : 2023",
+       "key": "ISO 18134-3",
+       "family": "ISO 18134",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Ash content\n% by weight",
+     "method": "- ISO 18122: 2022\n- มอก. 3665-2566",
+     "standards": [
+      {
+       "raw": "ISO 18122: 2022",
+       "key": "ISO 18122",
+       "family": "ISO 18122",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3665-2566",
+       "key": "TIS 3665",
+       "family": "TIS 3665",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 18125",
+     "family": "ISO 18125",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3661",
+     "family": "TIS 3661",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 18134-3",
+     "family": "ISO 18134",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 18122",
+     "family": "ISO 18122",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3665",
+     "family": "TIS 3665",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "- Ash ใน ISO 18134-3 : 2015\nเป็นการเผาแล้วชั่งเลยไม่ต้องมีช่วง ไม่ต้องใช้\nCRM ต่ำกลาง สูง แต่ ต้องใช้ CRM ในการ verify\nการทดสอบด้วย แต่มีแค่ตัวเดียวก็ได้\nให้เป็น solid biofuels ตาม iso18125 และ\nภาษาไทยตาม มอก. + ฉีกปก",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

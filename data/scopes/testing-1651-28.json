@@ -1,0 +1,316 @@
+{
+ "id": 28,
+ "type": "testing",
+ "accreditation_no": "1651",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-445/os1cZNJY8I-date_time20231113_031142..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-445/os1cZNJY8I-date_time20231113_031142..pdf",
+  "sha256": "89258e2ed37677b6a1d53f92287bd5f8039125081359638626b0c3c93c5daadb",
+  "bytes": 145279
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0025",
+  "accreditation_no": "1651",
+  "issue_no": "2",
+  "valid_from": "24 ตุลาคม พ.ศ. 2566",
+  "valid_to": "30 สิงหาคม พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "1. รถยนต์ที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยประกายไฟ\n(Positive ignition engine vehicles :\nemission from engine)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบลักษณะที่ 1\nปริมาณสารมลพิษไอเสียเฉลี่ยภายหลังติด\nเครื่องขณะเย็น\n(Type I test : verifying the average exhaust\nemissions after a cold start)\n- การทดสอบลักษณะที่ 2\nปริมาณคาร์บอนมอนอกไซด์ในขณะ\nเครื่องยนต์เดินเบา\n(Type II test : carbon monoxide emission at\nidling speed)\n- การทดสอบลักษณะที่ 3\nปริมาณสารมลพิษจากห้องข้อเหวี่ยง\n(Type III test : verifying emission of crankcase gases)\n- การทดสอบลักษณะที่ 4\nปริมาณสารมลพิษไอระเหย\n(Type IV test : determination of evaporative\nemissions)\n- การทดสอบลักษณะที่ 6\nปริมาณสารมลพิษจากรถยนต์ที่อุณหภูมิต่ำ\n(Type VI test : verifying the average exhaust\nemission of carbon monoxide and\nhydrocarbons after a cold start at low ambient\ntemperature)\n- ระบบวินิจฉัยอุปกรณ์ควบคุมสารมลพิษ\n(On-board diagnostics (OBD))",
+     "method": "- มอก. 2160-2546\n(TIS 2160-2546 (2003))\n- มอก. 2540-2554 อ้างอิง\nมอก. 2560-2554\n(TIS 2540-2554 (2011) refer to\nTIS 2560-2554 (2011))\n- มอก. 3016-2563\n(TIS 3016-2563 (2020))\n- มอก. 3017-2563\n(TIS 3017-2563 (2020))\n- Directive 70/220/EEC\namendment 2003/76/EC\n- UN Regulation No.83 the 05\nseries of amendments\n(EURO IV)\n- UN Regulation No.83 the 06\nseries of amendments\n(EURO V)\n- UN Regulation No.83 the 07\nseries of amendments\n(EURO VI)\n- Commission Regulation (EC)\nNo. 692/2008",
+     "standards": [
+      {
+       "raw": "มอก. 2160-2546 | TIS 2160-2546 (2003)",
+       "key": "TIS 2160",
+       "family": "TIS 2160",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2540-2554 | TIS 2540-2554 (2011)",
+       "key": "TIS 2540",
+       "family": "TIS 2540",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2560-2554 | TIS 2560-2554 (2011)",
+       "key": "TIS 2560",
+       "family": "TIS 2560",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 3016-2563 | TIS 3016-2563 (2020)",
+       "key": "TIS 3016",
+       "family": "TIS 3016",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3017-2563 | TIS 3017-2563 (2020)",
+       "key": "TIS 3017",
+       "family": "TIS 3017",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Directive 70/220/EEC",
+       "key": "EU Directive 70/220/EEC",
+       "family": "EU Directive 70/220/EEC",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.83",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Commission Regulation (EC)\nNo. 692/2008",
+       "key": "EU Regulation 692/2008",
+       "family": "EU Regulation 692/2008",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2160",
+     "family": "TIS 2160",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2540",
+     "family": "TIS 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2560",
+     "family": "TIS 2560",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 3016",
+     "family": "TIS 3016",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3017",
+     "family": "TIS 3017",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Directive 70/220/EEC",
+     "family": "EU Directive 70/220/EEC",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 692/2008",
+     "family": "EU Regulation 692/2008",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "2. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยการอัด\n(Compression-ignition engine-\npowered vehicles : emission from\nengine)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบลักษณะที่ 1\nปริมาณสารมลพิษไอเสียเฉลี่ยภายหลังติด\nเครื่องขณะเย็น\n(Type I test : verifying the average exhaust\nemissions after a cold start)\n- ระบบวินิจฉัยอุปกรณ์ควบคุมสารมลพิษ\n(On-board diagnostics (OBD))",
+     "method": "- มอก. 2550-2554 อ้างอิง\nมอก. 2560-2554\n(TIS 2550-2554 (2011) refer to TIS\n2560-2554 (2011))\n- มอก. 3018-2563\n(TIS 3018-2563 (2020))\n- มอก. 3019-2563\n(TIS 3019-2563 (2020))\n- UN Regulation No.83 the 05\nseries of amendments\n(EURO IV)\n- UN Regulation No.83 the 06\nseries of amendments\n(EURO V)\n- UN Regulation No.83 the 07\nseries of amendments\n(EURO VI)\n- Commission Regulation (EC)\nNo. 692/2008",
+     "standards": [
+      {
+       "raw": "มอก. 2550-2554 | TIS 2550-2554 (2011)",
+       "key": "TIS 2550",
+       "family": "TIS 2550",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2560-2554 | TIS\n2560-2554 (2011)",
+       "key": "TIS 2560",
+       "family": "TIS 2560",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 3018-2563 | TIS 3018-2563 (2020)",
+       "key": "TIS 3018",
+       "family": "TIS 3018",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3019-2563 | TIS 3019-2563 (2020)",
+       "key": "TIS 3019",
+       "family": "TIS 3019",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.83",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Commission Regulation (EC)\nNo. 692/2008",
+       "key": "EU Regulation 692/2008",
+       "family": "EU Regulation 692/2008",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2550",
+     "family": "TIS 2550",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2560",
+     "family": "TIS 2560",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 3018",
+     "family": "TIS 3018",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3019",
+     "family": "TIS 3019",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 692/2008",
+     "family": "EU Regulation 692/2008",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "3. มาตรความเร็วสำหรับรถยนต์\n(ประเภทรถยนต์นั่ง (M1) และ\nรถบรรทุก (N1))\n(Speedometer for vehicle\n(Category M1 and N1))",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- การทดสอบความเที่ยง\n(Accuracy of speedometer)",
+     "method": "- มอก. 2308-2549\n(TIS 2308-2549 (2006))\n- UN Regulation No.39 the 00\nseries of amendments\n- UN Regulation No.39 the 01\nseries of amendments\n- ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะและการติดตั้ง\nมาตรวัดความเร็วและกำหนด\nหลักเกณฑ์ วิธีการและเงื่อนไข\nการรับรองแบบมาตรวัด\nความเร็วสำหรับรถยนต์ และ\nรถจักรยานยนต์ พ.ศ. 2557\n(Notification of department of land\ntransport on specification,\ncharacteristics and installation of\nspeedometer for motor vehicle and\nmotorcycle B.E. 2557 (2014))",
+     "standards": [
+      {
+       "raw": "มอก. 2308-2549 | TIS 2308-2549 (2006)",
+       "key": "TIS 2308",
+       "family": "TIS 2308",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.39",
+       "key": "UN R39",
+       "family": "UN R39",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะและการติดตั้ง\nมาตรวัดความเร็วและกำหนด\nหลักเกณฑ์ วิธีการและเงื่อนไข\nการรับรองแบบมาตรวัด\nความเร็วสำหรับรถยนต์ และ\nรถจักรยานยนต์ พ.ศ. 2557\n(Notification of department of land\ntransport on specification,\ncharacteristics and installation of\nspeedometer for motor vehicle and\nmotorcycle B.E. 2557 (2014))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2308",
+     "family": "TIS 2308",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R39",
+     "family": "UN R39",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "4. ยานยนต์ประเภท M1 N1\nที่ใช้เครื่องยนต์สันดาปภายใน\nหรือที่ขับเคลื่อนด้วยไฟฟ้า หรือ\nไฮบริดไฟฟ้า : สารมลพิษ\nคาร์บอนไดออกไซด์ ความ\nสิ้นเปลืองพลังงานเชื้อเพลิง –\nพลังงานไฟฟ้า และระยะ\nขับเคลื่อนด้วยไฟฟ้า\n(Categories M1 and N1 vehicles\npowered by an internal combustion\nengine or hybrid electric power train\nor electric power train only :\nemission of carbon dioxide and fuel\nconsumption, electric energy\nconsumption and electric range)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- สารมลพิษคาร์บอนไดออกไซด์\n(Emission of carbon dioxide)\n- ความสิ้นเปลืองเชื้อเพลิง\n(Fuel consumption)\n- ความสิ้นเปลืองพลังงานไฟฟ้าและระยะ\nขับเคลื่อนโดยไฟฟ้า\n(Electric energy consumption and electric range)",
+     "method": "- มอก. 2335-2558\n(TIS 2335-2558 (2015))\n- UN Regulation No.101 the\n01 series of amendments",
+     "standards": [
+      {
+       "raw": "มอก. 2335-2558 | TIS 2335-2558 (2015)",
+       "key": "TIS 2335",
+       "family": "TIS 2335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.101",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2335",
+     "family": "TIS 2335",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "5. กำลังของมอเตอร์ไฟฟ้าที่ใช้\nขับเคลื่อนรถ\n(Power of electric motors used for\npropelling vehicles)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- กำลังของมอเตอร์ไฟฟ้าที่ใช้ขับเคลื่อนรถ\nความเร็วสูงสุดต่อเนื่อง เป็นเวลาไม่น้อย\nกว่า 30 นาที\n(Power of electric motors used for propelling\nvehicle by driven with maximum speed\ncontinuously for not less than 30 minutes)\n- กำลังพิกัดของมอเตอร์ไฟฟ้าไม่น้อยกว่า\n15 กิโลวัตต์ และสามารถขับเคลื่อนรถให้มี\nความเร็วสูงสุดได้ไม่น้อยกว่า 90 กิโลเมตร\nต่อชั่วโมง\n(Rated power of electric motors not less than\n15 kW and can be driven with maximum speed\nnot less than 90km/h.)",
+     "method": "- ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดกำลังมอเตอร์ไฟฟ้า\nที่ใช้ขับเคลื่อนรถตามกฎหมายว่า\nด้วยรถยนต์ พ.ศ. 2563\n(Notification of Department of Land\ntransport on Power of electric\nmotors used for propelling vehicles\nunder motor vehicle laws B.E. 2563\n(2020))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดกำลังมอเตอร์ไฟฟ้า\nที่ใช้ขับเคลื่อนรถตามกฎหมายว่า\nด้วยรถยนต์ พ.ศ. 2563\n(Notification of Department of Land\ntransport on Power of electric\nmotors used for propelling vehicles\nunder motor vehicle laws B.E. 2563\n(2020))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "id": 289,
+ "type": "calibration",
+ "accreditation_no": "0426",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_123/YhAbE9ghuc-date_time20250122_090149.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_123/YhAbE9ghuc-date_time20250122_090149.pdf",
+  "sha256": "00b5bbb140e2cd8e8b2d02da3383594b854e63d3ed9d3ff10ff0662ecfcd0fef",
+  "bytes": 189665
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0188",
+  "accreditation_no": "0426",
+  "issue_no": "2",
+  "valid_from": "24 ตุลาคม พ.ศ. 2567",
+  "valid_to": "20 มิถุนายน พ.ศ. 2570",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มวล (Mass)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Non-automatic Weighing\nInstrument\n1 mg to 2 mg\n> 2 mg to 5 mg\n> 5 mg to 10 mg\n> 10 mg to 50 mg\n> 50 mg to 100 mg\n> 100 mg to 200 mg\n> 200 mg to 500 mg\n> 500 mg to 1 g\n> 1 g to 2 g\n> 2 g to 5 g\n> 5 g to 10 g\n> 10 g to 20 g\n> 20 g to 50 g\n> 50 g to 100 g",
+     "cmc": "1.0 µg\n1.9 µg\n2.8 µg\n4.0 µg\n4.9 µg\n7.2 µg\n8.0 µg\n10 µg\n12 µg\n14 µg\n29 µg\n47 µg\n89 µg\n0.15 mg",
+     "method": "Based on UKAS LAB 14 :\n2022",
+     "lines": [
+      [
+       "Non-automatic Weighing",
+       "",
+       "Based on UKAS LAB 14 :"
+      ],
+      [
+       "Instrument",
+       "",
+       "2022"
+      ],
+      [
+       "1 mg to 2 mg",
+       "1.0 µg",
+       ""
+      ],
+      [
+       "> 2 mg to 5 mg",
+       "1.9 µg",
+       ""
+      ],
+      [
+       "> 5 mg to 10 mg",
+       "2.8 µg",
+       ""
+      ],
+      [
+       "> 10 mg to 50 mg",
+       "4.0 µg",
+       ""
+      ],
+      [
+       "> 50 mg to 100 mg",
+       "4.9 µg",
+       ""
+      ],
+      [
+       "> 100 mg to 200 mg",
+       "7.2 µg",
+       ""
+      ],
+      [
+       "> 200 mg to 500 mg",
+       "8.0 µg",
+       ""
+      ],
+      [
+       "> 500 mg to 1 g",
+       "10 µg",
+       ""
+      ],
+      [
+       "> 1 g to 2 g",
+       "12 µg",
+       ""
+      ],
+      [
+       "> 2 g to 5 g",
+       "14 µg",
+       ""
+      ],
+      [
+       "> 5 g to 10 g",
+       "29 µg",
+       ""
+      ],
+      [
+       "> 10 g to 20 g",
+       "47 µg",
+       ""
+      ],
+      [
+       "> 20 g to 50 g",
+       "89 µg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.15 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 :\n2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Non-automatic Weighing\nInstrument\n> 100 g to 200 g\n> 200 g to 500 g\n> 500 g to 1 kg\n> 1 kg to 2 kg\n> 2 kg to 5 kg\n> 5 kg to 10 kg\n> 10 kg to 30 kg\n> 30 kg to 60 kg\n> 60 kg to 300 kg",
+     "cmc": "0.26 mg\n0.68 mg\n1.4 mg\n2.5 mg\n12 mg\n28 mg\n82 mg\n0.46 g\n16 g",
+     "method": "Based on UKAS LAB 14 :\n2022",
+     "lines": [
+      [
+       "Non-automatic Weighing",
+       "",
+       "Based on UKAS LAB 14 :"
+      ],
+      [
+       "Instrument",
+       "",
+       "2022"
+      ],
+      [
+       "> 100 g to 200 g",
+       "0.26 mg",
+       ""
+      ],
+      [
+       "> 200 g to 500 g",
+       "0.68 mg",
+       ""
+      ],
+      [
+       "> 500 g to 1 kg",
+       "1.4 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "2.5 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 5 kg",
+       "12 mg",
+       ""
+      ],
+      [
+       "> 5 kg to 10 kg",
+       "28 mg",
+       ""
+      ],
+      [
+       "> 10 kg to 30 kg",
+       "82 mg",
+       ""
+      ],
+      [
+       "> 30 kg to 60 kg",
+       "0.46 g",
+       ""
+      ],
+      [
+       "> 60 kg to 300 kg",
+       "16 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 :\n2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Non-automatic Weighing\nInstrument\n1 mg to 2 mg\n> 2 mg to 5 mg\n> 5 mg to 10 mg\n> 10 mg to 50 mg\n> 50 mg to 100 mg\n> 100 mg to 200 mg\n> 200 mg to 500 mg\n> 500 mg to 1 g\n> 1 g to 2 g\n> 2 g to 5 g\n> 5 g to 10 g\n> 10 g to 20 g\n> 20 g to 50 g\n> 50 g to 100 g",
+     "cmc": "1.0 µg\n1.9 µg\n2.8 µg\n4.0 µg\n4.9 µg\n7.2 µg\n8.0 µg\n10 µg\n12 µg\n14 µg\n29 µg\n47 µg\n89 µg\n0.15 mg",
+     "method": "Based on UKAS LAB 14 :\n2022",
+     "lines": [
+      [
+       "Non-automatic Weighing",
+       "",
+       "Based on UKAS LAB 14 :"
+      ],
+      [
+       "Instrument",
+       "",
+       "2022"
+      ],
+      [
+       "1 mg to 2 mg",
+       "1.0 µg",
+       ""
+      ],
+      [
+       "> 2 mg to 5 mg",
+       "1.9 µg",
+       ""
+      ],
+      [
+       "> 5 mg to 10 mg",
+       "2.8 µg",
+       ""
+      ],
+      [
+       "> 10 mg to 50 mg",
+       "4.0 µg",
+       ""
+      ],
+      [
+       "> 50 mg to 100 mg",
+       "4.9 µg",
+       ""
+      ],
+      [
+       "> 100 mg to 200 mg",
+       "7.2 µg",
+       ""
+      ],
+      [
+       "> 200 mg to 500 mg",
+       "8.0 µg",
+       ""
+      ],
+      [
+       "> 500 mg to 1 g",
+       "10 µg",
+       ""
+      ],
+      [
+       "> 1 g to 2 g",
+       "12 µg",
+       ""
+      ],
+      [
+       "> 2 g to 5 g",
+       "14 µg",
+       ""
+      ],
+      [
+       "> 5 g to 10 g",
+       "29 µg",
+       ""
+      ],
+      [
+       "> 10 g to 20 g",
+       "47 µg",
+       ""
+      ],
+      [
+       "> 20 g to 50 g",
+       "89 µg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.15 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 :\n2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "มวล Mass",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Non-automatic Weighing\nInstrument\n> 100 g to 200 g\n> 200 g to 500 g\n> 500 g to 1 kg\n> 1 kg to 2 kg\n> 2 kg to 5 kg\n> 5 kg to 10 kg\n> 10 kg to 30 kg\n> 30 kg to 60 kg\n> 60 kg to 300 kg\n> 300 kg to 400 kg\n> 400 kg to 500 kg\n> 500 kg to 600 kg",
+     "cmc": "0.26 mg\n0.68 mg\n1.4 mg\n2.5 mg\n12 mg\n28 mg\n82 mg\n0.46 g\n16 g\n17 g\n19 g\n20 g",
+     "method": "Based on UKAS LAB 14 :\n2022",
+     "lines": [
+      [
+       "Non-automatic Weighing",
+       "",
+       "Based on UKAS LAB 14 :"
+      ],
+      [
+       "Instrument",
+       "",
+       "2022"
+      ],
+      [
+       "> 100 g to 200 g",
+       "0.26 mg",
+       ""
+      ],
+      [
+       "> 200 g to 500 g",
+       "0.68 mg",
+       ""
+      ],
+      [
+       "> 500 g to 1 kg",
+       "1.4 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "2.5 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 5 kg",
+       "12 mg",
+       ""
+      ],
+      [
+       "> 5 kg to 10 kg",
+       "28 mg",
+       ""
+      ],
+      [
+       "> 10 kg to 30 kg",
+       "82 mg",
+       ""
+      ],
+      [
+       "> 30 kg to 60 kg",
+       "0.46 g",
+       ""
+      ],
+      [
+       "> 60 kg to 300 kg",
+       "16 g",
+       ""
+      ],
+      [
+       "> 300 kg to 400 kg",
+       "17 g",
+       ""
+      ],
+      [
+       "> 400 kg to 500 kg",
+       "19 g",
+       ""
+      ],
+      [
+       "> 500 kg to 600 kg",
+       "20 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 :\n2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "มวล (Mass)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Non-automatic Weighing\nInstrument\n1 mg to 2 mg\n> 2 mg to 50 mg\n> 50 mg to 1 g\n> 1 g to 5 g\n> 5 g to 20 g\n> 20 g to 50 g\n> 50 g to 100 g\n> 100 g to 220 g\n> 220 g to 500 g\n> 500 g to 1 kg\n> 1 kg to 2 kg\n> 2 kg to 5 kg\n> 5 kg to 8 kg\n> 8 kg to 10 kg\n> 10 kg to 20 kg\n> 20 kg to 30 kg\n> 30 kg to 40 kg",
+     "cmc": "0.012 mg\n0.024 mg\n0.037 mg\n0.050 mg\n0.069 mg\n0.091 mg\n0.17 mg\n0.28 mg\n0.56 mg\n1.2 mg\n2.1 mg\n5.2 mg\n17 mg\n19 mg\n0.62 g\n0.94 g\n1.2 g",
+     "method": "EURAMET Calibration\nGuide no. 18\nVersion 4.0 (11/2015)",
+     "lines": [
+      [
+       "Non-automatic Weighing",
+       "",
+       "EURAMET Calibration"
+      ],
+      [
+       "Instrument",
+       "",
+       "Guide no. 18"
+      ],
+      [
+       "1 mg to 2 mg",
+       "0.012 mg",
+       "Version 4.0 (11/2015)"
+      ],
+      [
+       "> 2 mg to 50 mg",
+       "0.024 mg",
+       ""
+      ],
+      [
+       "> 50 mg to 1 g",
+       "0.037 mg",
+       ""
+      ],
+      [
+       "> 1 g to 5 g",
+       "0.050 mg",
+       ""
+      ],
+      [
+       "> 5 g to 20 g",
+       "0.069 mg",
+       ""
+      ],
+      [
+       "> 20 g to 50 g",
+       "0.091 mg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.17 mg",
+       ""
+      ],
+      [
+       "> 100 g to 220 g",
+       "0.28 mg",
+       ""
+      ],
+      [
+       "> 220 g to 500 g",
+       "0.56 mg",
+       ""
+      ],
+      [
+       "> 500 g to 1 kg",
+       "1.2 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "2.1 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 5 kg",
+       "5.2 mg",
+       ""
+      ],
+      [
+       "> 5 kg to 8 kg",
+       "17 mg",
+       ""
+      ],
+      [
+       "> 8 kg to 10 kg",
+       "19 mg",
+       ""
+      ],
+      [
+       "> 10 kg to 20 kg",
+       "0.62 g",
+       ""
+      ],
+      [
+       "> 20 kg to 30 kg",
+       "0.94 g",
+       ""
+      ],
+      [
+       "> 30 kg to 40 kg",
+       "1.2 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET Calibration\nGuide no. 18",
+       "key": "EURAMET cg-18",
+       "family": "EURAMET cg-18",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "Non-automatic Weighing\nInstrument\n> 40 kg to 100 kg\n> 100 kg to 200 kg\n> 200 kg to 300 kg\n> 300 kg to 600 kg",
+     "cmc": "16 g\n26 g\n37 g\n72 g",
+     "method": "EURAMET Calibration\nGuide no. 18\nVersion 4.0 (11/2015)",
+     "lines": [
+      [
+       "Non-automatic Weighing",
+       "",
+       "EURAMET Calibration"
+      ],
+      [
+       "Instrument",
+       "",
+       "Guide no. 18"
+      ],
+      [
+       "> 40 kg to 100 kg",
+       "16 g",
+       "Version 4.0 (11/2015)"
+      ],
+      [
+       "> 100 kg to 200 kg",
+       "26 g",
+       ""
+      ],
+      [
+       "> 200 kg to 300 kg",
+       "37 g",
+       ""
+      ],
+      [
+       "> 300 kg to 600 kg",
+       "72 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET Calibration\nGuide no. 18",
+       "key": "EURAMET cg-18",
+       "family": "EURAMET cg-18",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-18",
+     "family": "EURAMET cg-18",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

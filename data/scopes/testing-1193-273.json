@@ -1,0 +1,69 @@
+{
+ "id": 273,
+ "type": "testing",
+ "accreditation_no": "1193",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-129/rCyr2XErPe-date_time20240711_100756.pdf/ขอบข่าย-บริษัท โมเดอร์นฟอร์มกรุ๊ป จำกัด (มหาชน).pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-129/rCyr2XErPe-date_time20240711_100756.pdf/ขอบข่าย-บริษัท โมเดอร์นฟอร์มกรุ๊ป จำกัด (มหาชน).pdf",
+  "sha256": "913f37cee50acb223932af18b05319293e7f68f5addb08e418ef2653907efe28",
+  "bytes": 98532
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0185",
+  "accreditation_no": "1193",
+  "issue_no": "1",
+  "valid_from": "23 พฤษภาคม พ.ศ. 2565",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "1. โต๊ะ\n(Desk/Table)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Load Test\n• Stability Under Vertical Load Test\n• Concentrate Functional Load Test\n• Distribute Functional Load Test\n• Concentrate Proof Load Test\n• Distribute Proof Load Test",
+     "method": "- ANSI/BIFMA X5.5 – 2008\nclause 4.3, clause 5.2,\nclause5.3, clause 5.4,\nclause 5.5",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ANSI/BIFMA X5.5 – 2008\nclause 4.3, clause 5.2,\nclause5.3, clause 5.4,\nclause 5.5",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "1. เก้าอี้สำนักงาน\n(chair)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Arm Durability Test - Cyclic",
+     "method": "- ANSI/BIFMA X5.1 – 2017",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ANSI/BIFMA X5.1 – 2017",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

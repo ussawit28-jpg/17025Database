@@ -1,0 +1,2645 @@
+{
+ "id": 51,
+ "type": "testing",
+ "accreditation_no": "0110",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_092/jmTVQblXZt-date_time20260507_110554.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_092/jmTVQblXZt-date_time20260507_110554.pdf",
+  "sha256": "363b6a63fbab98684304e375447f26f7d2f0ad4a64de7548d321a0b3fbb43e5a",
+  "bytes": 424165
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 27,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0032",
+  "accreditation_no": "0110",
+  "issue_no": "4",
+  "valid_from": "30 เมษายน พ.ศ. 2569",
+  "valid_to": "8 กันยายน พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งทอ (Textile field)",
+   "product": "1. สิ่งทอ: ผ้าและเสื้อผ้า\n(Textiles: Fabrics and cloths)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การวิเคราะห์ชนิดเส้นใย\n(Fiber Analysis)",
+     "method": "- มอก. 121 เล่ม 15-2554\n(TIS 121 part 15-2554 (2011))\n- AATCC test method 20:\n2021",
+     "standards": [
+      {
+       "raw": "มอก. 121 เล่ม 15-2554 | TIS 121 part 15-2554 (2011)",
+       "key": "TIS 121-15",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AATCC test method 20:\n2021",
+       "key": "AATCC 20",
+       "family": "AATCC 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "การทดสอบอัตราส่วนผสม\n-\n(Binary fiber mixtures-quantitative\nanalysis)",
+     "method": "AATCC test method 20A:\n-\n2021\nISO 1833-1: 2020\n-\nISO 1833-3: 2006\n-\nISO 1833-4: 2017\n-\nISO 1833-7: 2017\n-\nISO 1833-8: 2006\n-\nISO 1833-11: 2017\n-\nISO 1833-12: 2019\n-\nISO 1833-14: 2019\n-\nISO 1833-16: 2019\n-\nISO 1833-17: 2019\n-\nISO 1833-18: 2019\n-\nISO 1833-20: 2018\n-",
+     "standards": [
+      {
+       "raw": "AATCC test method 20A",
+       "key": "AATCC 20",
+       "family": "AATCC 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-1: 2020",
+       "key": "ISO 1833-1",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-3: 2006",
+       "key": "ISO 1833-3",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-4: 2017",
+       "key": "ISO 1833-4",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-7: 2017",
+       "key": "ISO 1833-7",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-8: 2006",
+       "key": "ISO 1833-8",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-11: 2017",
+       "key": "ISO 1833-11",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-12: 2019",
+       "key": "ISO 1833-12",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-14: 2019",
+       "key": "ISO 1833-14",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-16: 2019",
+       "key": "ISO 1833-16",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-17: 2019",
+       "key": "ISO 1833-17",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-18: 2019",
+       "key": "ISO 1833-18",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-20: 2018",
+       "key": "ISO 1833-20",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "2021",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 121-15",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 20",
+     "family": "AATCC 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-1",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-3",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-4",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-7",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-8",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-11",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-12",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-14",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-16",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-17",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-18",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-20",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (Textile field)",
+   "product": "1. สิ่งทอ: ผ้าและเสื้อผ้า (Textiles: Fabrics and cloths)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "การทดสอบอัตราส่วนผสม (ต่อ)\n-\n(Binary fiber mixtures-quantitative\nanalysis) (cont.)",
+     "method": "มอก. 121 เล่ม 26-2552\n-\n(TIS 121 part 26-2552 (2009))\n- มอก. 2137-2559 ข้อ 3.2\n(TIS 2137-2559 (2016) clause 3.2)\n- มอก. 2138-2559 ข้อ 3.1\n(TIS 2138-2559 (2016) clause 3.1)\n- มอก. 2231-2550 ข้อ 4.2\n(TIS 2231-2550 (2007) clause 4.2)\n- มอก. 2261-2549 ข้อ 6.3\n(TIS 2261-2549 (2006) clause 6.3)\n- มอก. 2346-2550 ข้อ 4.2\n(TIS 2346-2550 (2007) clause 4.2)\n- มอก. 2435-2552 ข้อ 3.1.1.1\n(TIS 2435-2552 (2009) clause 3.1.1.1)\n- มอก. 2436-2552 ข้อ 4.2\n(TIS 2436-2552 (2009) clause 4.2)\n- มอก. 2437-2552 ข้อ 5.2\n(TIS 2437-2552 (2009) clause 5.2)\n- มอก. 2549-2557 ข้อ 4.2\n(TIS 2549-2557 (2014) clause 4.2)",
+     "standards": [
+      {
+       "raw": "มอก. 121 เล่ม 26-2552 | TIS 121 part 26-2552 (2009)",
+       "key": "TIS 121-26",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2137-2559 | TIS 2137-2559 (2016)",
+       "key": "TIS 2137",
+       "family": "TIS 2137",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2138-2559 | TIS 2138-2559 (2016)",
+       "key": "TIS 2138",
+       "family": "TIS 2138",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2231-2550 | TIS 2231-2550 (2007)",
+       "key": "TIS 2231",
+       "family": "TIS 2231",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2261-2549 | TIS 2261-2549 (2006)",
+       "key": "TIS 2261",
+       "family": "TIS 2261",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2346-2550 | TIS 2346-2550 (2007)",
+       "key": "TIS 2346",
+       "family": "TIS 2346",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2435-2552 | TIS 2435-2552 (2009)",
+       "key": "TIS 2435",
+       "family": "TIS 2435",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2436-2552 | TIS 2436-2552 (2009)",
+       "key": "TIS 2436",
+       "family": "TIS 2436",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2437-2552 | TIS 2437-2552 (2009)",
+       "key": "TIS 2437",
+       "family": "TIS 2437",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2549-2557 | TIS 2549-2557 (2014)",
+       "key": "TIS 2549",
+       "family": "TIS 2549",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "การทดสอบอัตราส่วนผสม (ต่อ)\n-\n(Binary fiber mixtures-quantitative\nanalysis) (cont.)",
+     "method": "- มอก. 2686-2558 ข้อ 4.4\n(TIS 2686-2558 (2015) clause 4.4)\n- มอก. 2501-2553 ข้อ 5.1.1\n(TIS 2501-2553 (2010) clause 5.1.1)",
+     "standards": [
+      {
+       "raw": "มอก. 2686-2558 | TIS 2686-2558 (2015)",
+       "key": "TIS 2686",
+       "family": "TIS 2686",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2501-2553 | TIS 2501-2553 (2010)",
+       "key": "TIS 2501",
+       "family": "TIS 2501",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ความคงทนของสีต่อแสง\n(Color fastness to artificial light xenon arc\nfading lamp test)",
+     "method": "- ISO 105-B02: 2014\n- AATCC test method 16.3:\n2020 option 3\n- มอก. 121 เล่ม 2-2552\n(TIS 121 part 2-2552 (2009))\n- มอก. 2137-2559 ข้อ 3.2.5\n(TIS 2137-2559 (2016) clause 3.2.5)\n- มอก. 2138-2559 ข้อ 5.2\n(TIS 2138-2559 (2016) clause 5.2)\n- มอก. 2261-2549 ข้อ 6.4\n(TIS 2261-2549 (2006) clause 6.4)\n- มอก. 2436-2552 ข้อ 4.5\n(TIS 2436-2552 (2009) clause 4.5)\n- มอก. 2437-2552 ข้อ 5.5\n(TIS 2437-2552 (2009) clause 5.5)",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AATCC test method 16",
+       "key": "AATCC 16",
+       "family": "AATCC 16",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 2-2552 | TIS 121 part 2-2552 (2009)",
+       "key": "TIS 121-2",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2137-2559 | TIS 2137-2559 (2016)",
+       "key": "TIS 2137",
+       "family": "TIS 2137",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2138-2559 | TIS 2138-2559 (2016)",
+       "key": "TIS 2138",
+       "family": "TIS 2138",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2261-2549 | TIS 2261-2549 (2006)",
+       "key": "TIS 2261",
+       "family": "TIS 2261",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2436-2552 | TIS 2436-2552 (2009)",
+       "key": "TIS 2436",
+       "family": "TIS 2436",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2437-2552 | TIS 2437-2552 (2009)",
+       "key": "TIS 2437",
+       "family": "TIS 2437",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความคงทนของสีต่อแสง (ต่อ)\n(Color fastness to artificial light xenon arc\nfading lamp test) (cont.)\n- ความคงทนของสี\n(Color fastness tests)\n• ต่อการซัก\n(Washing)",
+     "method": "- มอก. 2549-2557 ข้อ 5.4\n(TIS 2549-2557 (2014) clause 5.4)\n- มอก. 2501-2553 ข้อ 6.2\n(TIS 2501-2553 (2010) clause 6.2)\nISO 105-C10: 2006\n-\nAATCC test method 61:\n-\n2013 (Exclude method 1B)\nมอก. 121 เล่ม 3-2552\n-\n(TIS 121 part 3-2552 (2009))\nมอก. 2137-2559 ข้อ 3.2.5\n-\n(TIS 2137-2559 (2016) clause 3.2.5)\n- มอก. 2138-2559 ข้อ 5.2\n(TIS 2138-2559 (2016) clause 5.2)\n- มอก. 2231-2550 ข้อ 6.4\n(TIS 2231-2550 (2007) clause 6.4)\n- มอก. 2261-2549 ข้อ 6.4\n(TIS 2261-2549 (2006) clause 6.4)",
+     "standards": [
+      {
+       "raw": "มอก. 2549-2557 | TIS 2549-2557 (2014)",
+       "key": "TIS 2549",
+       "family": "TIS 2549",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2501-2553 | TIS 2501-2553 (2010)",
+       "key": "TIS 2501",
+       "family": "TIS 2501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AATCC test method 61",
+       "key": "AATCC 61",
+       "family": "AATCC 61",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 3-2552 | TIS 121 part 3-2552 (2009)",
+       "key": "TIS 121-3",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2137-2559 | TIS 2137-2559 (2016)",
+       "key": "TIS 2137",
+       "family": "TIS 2137",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2138-2559 | TIS 2138-2559 (2016)",
+       "key": "TIS 2138",
+       "family": "TIS 2138",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2231-2550 | TIS 2231-2550 (2007)",
+       "key": "TIS 2231",
+       "family": "TIS 2231",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2261-2549 | TIS 2261-2549 (2006)",
+       "key": "TIS 2261",
+       "family": "TIS 2261",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "2013 (Exclude method 1B)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- ความคงทนของสี (ต่อ)\n(Color fastness tests) (cont.)\n• ต่อการซัก\n(Washing)",
+     "method": "- มอก. 2346-2550 ข้อ 4.3\n(TIS 2346-2550 (2007) clause 4.3)\n- มอก. 2549-2557 ข้อ 5.4\n(TIS 2549-2557 (2014) clause 5.4)\n- มอก. 2501-2553 ข้อ 6.2\n(TIS 2501-2553 (2010) clause 6.2)",
+     "standards": [
+      {
+       "raw": "มอก. 2346-2550 | TIS 2346-2550 (2007)",
+       "key": "TIS 2346",
+       "family": "TIS 2346",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2549-2557 | TIS 2549-2557 (2014)",
+       "key": "TIS 2549",
+       "family": "TIS 2549",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2501-2553 | TIS 2501-2553 (2010)",
+       "key": "TIS 2501",
+       "family": "TIS 2501",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• ต่อการขัดถู\n(Rubbing/crocking)",
+     "method": "มอก. 121 เล่ม 5-2552\n-\n(TIS 121 part 5-2552 (2009))\nISO 105-X12: 2016\n-\nAATCC test method 8: 2016\n-\n- มอก. 2137-2559 ข้อ 3.2.5\n(TIS 2137-2559 (2016) clause 3.2.5)\n- มอก. 2138-2559 ข้อ 5.2\n(TIS 2138-2559 (2016) clause 5.2)\n- มอก. 2231-2550 ข้อ 6.4\n(TIS 2231-2550 (2007) clause 6.4)\n- มอก. 2346-2550 ข้อ 4.3\n(TIS 2346-2550 (2007) clause 4.3)",
+     "standards": [
+      {
+       "raw": "มอก. 121 เล่ม 5-2552 | TIS 121 part 5-2552 (2009)",
+       "key": "TIS 121-5",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AATCC test method 8: 2016",
+       "key": "AATCC 8",
+       "family": "AATCC 8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2137-2559 | TIS 2137-2559 (2016)",
+       "key": "TIS 2137",
+       "family": "TIS 2137",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2138-2559 | TIS 2138-2559 (2016)",
+       "key": "TIS 2138",
+       "family": "TIS 2138",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2231-2550 | TIS 2231-2550 (2007)",
+       "key": "TIS 2231",
+       "family": "TIS 2231",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2346-2550 | TIS 2346-2550 (2007)",
+       "key": "TIS 2346",
+       "family": "TIS 2346",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- ความคงทนของสี (ต่อ)\n(Color fastness tests) (cont.)\n• ต่อการขัดถู\n(Rubbing/crocking)\n• ต่อเหงื่อ\n(Perspiration)",
+     "method": "- มอก. 2435-2552 ข้อ 3.1.1.3\n(TIS 2435-2552 (2009) clause 3.1.1.3)\n- มอก. 2436-2552 ข้อ 4.5\n(TIS 2436-2552 (2009) clause 4.5)\n- มอก. 2437-2552 ข้อ 5.5\n(TIS 2437-2552 (2009) clause 5.5)\n- มอก. 2549-2557 ข้อ 5.4\n(TIS 2549-2557 (2014) clause 5.4)\n- มอก. 2501-2553 ข้อ 6.2\n(TIS 2501-2553 (2010) clause 6.2)\nมอก. 121 เล่ม 4-2552\n-\n(TIS 121 part 4-2552 (2009))\nISO 105-E04: 2013\n-\n- มอก. 2137-2559 ข้อ 3.2.5\n(TIS 2137-2559 (2016) clause 3.2.5)\n- มอก. 2138-2559 ข้อ 5.2\n(TIS 2138-2559 (2016) clause 5.2)",
+     "standards": [
+      {
+       "raw": "มอก. 2435-2552 | TIS 2435-2552 (2009)",
+       "key": "TIS 2435",
+       "family": "TIS 2435",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2436-2552 | TIS 2436-2552 (2009)",
+       "key": "TIS 2436",
+       "family": "TIS 2436",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2437-2552 | TIS 2437-2552 (2009)",
+       "key": "TIS 2437",
+       "family": "TIS 2437",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2549-2557 | TIS 2549-2557 (2014)",
+       "key": "TIS 2549",
+       "family": "TIS 2549",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2501-2553 | TIS 2501-2553 (2010)",
+       "key": "TIS 2501",
+       "family": "TIS 2501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 4-2552 | TIS 121 part 4-2552 (2009)",
+       "key": "TIS 121-4",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2137-2559 | TIS 2137-2559 (2016)",
+       "key": "TIS 2137",
+       "family": "TIS 2137",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2138-2559 | TIS 2138-2559 (2016)",
+       "key": "TIS 2138",
+       "family": "TIS 2138",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "ความคงทนของสี (ต่อ)\n-\n(Color fastness (cont.))\n• ต่อเหงื่อ\n(Perspiration)",
+     "method": "- มอก. 2231-2550 ข้อ 6.4\n(TIS 2231-2550 (2007) clause 6.4)\n- มอก. 2261-2549 ข้อ 6.4\n(TIS 2261-2549 (2006) clause 6.4)\n- มอก. 2346-2550 ข้อ 4.3\n(TIS 2346-2550 (2007) clause 4.3)\n- มอก. 2435-2552 ข้อ 3.1.1.3\n(TIS 2435-2552 (2009) clause 3.1.1.3)\n- มอก. 2436-2552 ข้อ 4.5\n(TIS 2436-2552 (2009) clause 4.5)\n- มอก. 2437-2552 ข้อ 5.5\n(TIS 2437-2552 (2009) clause 5.5)\n- มอก. 2549-2557 ข้อ 5.4\n(TIS 2549-2557 (2014) clause 5.4)\n- มอก. 2501-2553 ข้อ 6.2\n(TIS 2501-2553 (2010) clause 6.2)",
+     "standards": [
+      {
+       "raw": "มอก. 2231-2550 | TIS 2231-2550 (2007)",
+       "key": "TIS 2231",
+       "family": "TIS 2231",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2261-2549 | TIS 2261-2549 (2006)",
+       "key": "TIS 2261",
+       "family": "TIS 2261",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2346-2550 | TIS 2346-2550 (2007)",
+       "key": "TIS 2346",
+       "family": "TIS 2346",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2435-2552 | TIS 2435-2552 (2009)",
+       "key": "TIS 2435",
+       "family": "TIS 2435",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2436-2552 | TIS 2436-2552 (2009)",
+       "key": "TIS 2436",
+       "family": "TIS 2436",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2437-2552 | TIS 2437-2552 (2009)",
+       "key": "TIS 2437",
+       "family": "TIS 2437",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2549-2557 | TIS 2549-2557 (2014)",
+       "key": "TIS 2549",
+       "family": "TIS 2549",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2501-2553 | TIS 2501-2553 (2010)",
+       "key": "TIS 2501",
+       "family": "TIS 2501",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "ความคงทนของสี (ต่อ)\n-\n(Color fastness tests (cont.))\n• ต่อน้ำ\n(Water)",
+     "method": "มอก. 121 เล่ม 25-2552\n-\n(TIS 121 part 25-2552 (2009))\nISO 105-E01: 2013\n-",
+     "standards": [
+      {
+       "raw": "มอก. 121 เล่ม 25-2552 | TIS 121 part 25-2552 (2009)",
+       "key": "TIS 121-25",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- ความสามารถในการติดไฟ\n(Flammability of interior materials)",
+     "method": "- Federal Motor Vehicle\nSafety Standard 302: 2012",
+     "standards": [
+      {
+       "raw": "Federal Motor Vehicle\nSafety Standard 302: 2012",
+       "key": "FMVSS 302",
+       "family": "FMVSS 302",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- การลามไฟของวัสดุในแนวราบ\n(Horizontal burning rate of materials)",
+     "method": "- UNR 118, ANNEX 6",
+     "standards": [
+      {
+       "raw": "UNR 118",
+       "key": "UN R118",
+       "family": "UN R118",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- การลามไฟของวัสดุในแนวดิ่ง\n(Vertical burning rate of materials)",
+     "method": "- UNR 118, ANNEX 8",
+     "standards": [
+      {
+       "raw": "UNR 118",
+       "key": "UN R118",
+       "family": "UN R118",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "น้ำหนักผ้า\n-\n(Mass per unit area)",
+     "method": "ISO 3801: 1977 method 5\n-\n- มอก. 121 เล่ม 12-2553\n(TIS 121 part 12-2553 (2010))\n- มอก. 2137-2559 ข้อ 3.2.4\n(TIS 2137-2559 (2016) clause 3.2.4)\n- มอก. 2138-2559 ข้อ 4.4\n(TIS 2138-2559 (2016) clause 4.4)\n- มอก. 2261-2549 ข้อ 6.4\n(TIS 2261-2549 (2006) clause 6.4)",
+     "standards": [
+      {
+       "raw": "ISO 3801: 1977",
+       "key": "ISO 3801",
+       "family": "ISO 3801",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 12-2553 | TIS 121 part 12-2553 (2010)",
+       "key": "TIS 121-12",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2137-2559 | TIS 2137-2559 (2016)",
+       "key": "TIS 2137",
+       "family": "TIS 2137",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2138-2559 | TIS 2138-2559 (2016)",
+       "key": "TIS 2138",
+       "family": "TIS 2138",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2261-2549 | TIS 2261-2549 (2006)",
+       "key": "TIS 2261",
+       "family": "TIS 2261",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "น้ำหนักผ้า (ต่อ)\n-\n(Mass per unit area) (cont)",
+     "method": "- มอก. 2437-2552 ข้อ 4.1.3\nและ 4.2.3\n(TIS 2437-2552 (2009) clause 4.1.3\nand 4.2.3)\n- มอก. 2549-2557 ข้อ 3.2\n(TIS 2549-2557 (2014) clause 3.2)",
+     "standards": [
+      {
+       "raw": "มอก. 2437-2552 | TIS 2437-2552 (2009)",
+       "key": "TIS 2437",
+       "family": "TIS 2437",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2549-2557 | TIS 2549-2557 (2014)",
+       "key": "TIS 2549",
+       "family": "TIS 2549",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- แรงดึงสูงสุดและการยืดตัวของผ้าที่\nแรงดึงสูงสุดโดยวิธีดึงเต็มหน้ากว้าง\nของชิ้นทดสอบ\n(Maximum force and elongation at\nmaximum force using the strip method)",
+     "method": "ISO 13934-1: 2013\n-\n- มอก. 121 เล่ม 9-2552\n(TIS 121 part 9-2552 (2009))\n- มอก. 2549-2557 ข้อ 5.4\n(TIS 2549-2557 (2014) clause 5.4)\n- มอก. 2501-2553 ข้อ 6.2\n(TIS 2501-2553 (2010) clause 6.2)",
+     "standards": [
+      {
+       "raw": "ISO 13934-1: 2013",
+       "key": "ISO 13934-1",
+       "family": "ISO 13934",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 9-2552 | TIS 121 part 9-2552 (2009)",
+       "key": "TIS 121-9",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2549-2557 | TIS 2549-2557 (2014)",
+       "key": "TIS 2549",
+       "family": "TIS 2549",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2501-2553 | TIS 2501-2553 (2010)",
+       "key": "TIS 2501",
+       "family": "TIS 2501",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "แรงดึงสูงสุดของผ้าโดยวิธีแกรบ\n-\n(Maximum force using the grab method)",
+     "method": "ISO 13934-2: 2014\n-\n- มอก. 121 เล่ม 16-2553\n(TIS 121 part 16-2553 (2010))\n- มอก. 2137-2559 ข้อ 3.2.5\n(TIS 2137-2559 (2016) clause 3.2.5)\n- มอก. 2138-2559 ข้อ 5.2\n(TIS 2138-2559 (2016) clause 5.2)",
+     "standards": [
+      {
+       "raw": "ISO 13934-2: 2014",
+       "key": "ISO 13934-2",
+       "family": "ISO 13934",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 16-2553 | TIS 121 part 16-2553 (2010)",
+       "key": "TIS 121-16",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2137-2559 | TIS 2137-2559 (2016)",
+       "key": "TIS 2137",
+       "family": "TIS 2137",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2138-2559 | TIS 2138-2559 (2016)",
+       "key": "TIS 2138",
+       "family": "TIS 2138",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "แรงดึงสูงสุดของผ้าโดยวิธีแกรบ (ต่อ)\n-\n(Maximum force using the grab method)\n(cont.)\n- ความต้านแรงฉีกขาด\n(Tear force of trouser - shaped test\nspecimens (single tear method))",
+     "method": "- มอก. 2436-2552 ข้อ 4.4\n(TIS 2436-2552 (2009),clause 4.4)\n- มอก. 2437-2552 ข้อ 5.4\n(TIS 2437-2552 (2009) clause 5.4)\nISO 13937-2: 2000\n-\nBS EN ISO 13937-2: 2000\n-\n- มอก. 121 เล่ม 17-2553\n(TIS 121 part 17-2553 (2010))\n- มอก. 2137-2559 ข้อ 3.2.5\n(TIS 2137-2559 (2016) clause 3.2.5)\n- มอก. 2138-2559 ข้อ 5.2\n(TIS 2138-2559 (2016) clause 5.2)",
+     "standards": [
+      {
+       "raw": "มอก. 2436-2552 | TIS 2436-2552 (2009)",
+       "key": "TIS 2436",
+       "family": "TIS 2436",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2437-2552 | TIS 2437-2552 (2009)",
+       "key": "TIS 2437",
+       "family": "TIS 2437",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 13937-2: 2000",
+       "key": "ISO 13937-2",
+       "family": "ISO 13937",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 13937-2: 2000",
+       "key": "BS EN ISO 13937-2",
+       "family": "BS EN ISO 13937",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13937-2",
+        "ISO 13937-2"
+       ]
+      },
+      {
+       "raw": "มอก. 121 เล่ม 17-2553 | TIS 121 part 17-2553 (2010)",
+       "key": "TIS 121-17",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2137-2559 | TIS 2137-2559 (2016)",
+       "key": "TIS 2137",
+       "family": "TIS 2137",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2138-2559 | TIS 2138-2559 (2016)",
+       "key": "TIS 2138",
+       "family": "TIS 2138",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- จำนวนเส้นด้ายต่อความยาว\n(Number of threads per unit length\n(woven fabric))",
+     "method": "ISO 7211/2: 1984\n-\nmethod A, method C\n- มอก. 121 เล่ม 13-2553\n(TIS 121 part 13-2553 (2010))\n- มอก. 2137-2559 ข้อ 3.2.3\n(TIS 2137-2559 (2016) clause 3.2.3)",
+     "standards": [
+      {
+       "raw": "ISO 7211",
+       "key": "ISO 7211",
+       "family": "ISO 7211",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 13-2553 | TIS 121 part 13-2553 (2010)",
+       "key": "TIS 121-13",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2137-2559 | TIS 2137-2559 (2016)",
+       "key": "TIS 2137",
+       "family": "TIS 2137",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "method A, method C",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- จำนวนเส้นด้ายต่อความยาว (ต่อ)\n(Number of threads per unit length\n(woven fabric)) (cont.)",
+     "method": "- มอก. 2138-2559 ข้อ 4.3\n(TIS 2138-2559 (2016) clause 4.3)\n- มอก. 2549-2557 ข้อ 4.1\n(TIS 2549-2557 (2014) clause 4.1)",
+     "standards": [
+      {
+       "raw": "มอก. 2138-2559 | TIS 2138-2559 (2016)",
+       "key": "TIS 2138",
+       "family": "TIS 2138",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2549-2557 | TIS 2549-2557 (2014)",
+       "key": "TIS 2549",
+       "family": "TIS 2549",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- การเปลี่ยนแปลงขนาดหลังการซัก\n(Dimensional change after laundering)",
+     "method": "ISO 5077: 2007 refer to\n-\n• ISO 3759: 2011\n• ISO 6330: 2012\n- มอก. 121 เล่ม 21-2552\n(TIS 121 part 21-2552 (2009))\n- มอก. 2261-2549 ข้อ 6.4\n(TIS 2261-2549 (2006) clause 6.4)\n- มอก. 2436-2552 ข้อ 4.4\n(TIS 2436-2552 (2009) clause 4.4)\n- มอก. 2437-2552 ข้อ 5.4\n(TIS 2437-2552 (2009) clause 5.4)\n- มอก. 2549-2557 ข้อ 5.4\n(TIS 2549-2557 (2014) clause 5.4)\n- มอก. 2501-2553 ข้อ 6.2\n(TIS 2501-2553 (2010) clause 6.2)",
+     "standards": [
+      {
+       "raw": "ISO 5077: 2007",
+       "key": "ISO 5077",
+       "family": "ISO 5077",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 3759: 2011",
+       "key": "ISO 3759",
+       "family": "ISO 3759",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6330: 2012",
+       "key": "ISO 6330",
+       "family": "ISO 6330",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 21-2552 | TIS 121 part 21-2552 (2009)",
+       "key": "TIS 121-21",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2261-2549 | TIS 2261-2549 (2006)",
+       "key": "TIS 2261",
+       "family": "TIS 2261",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2436-2552 | TIS 2436-2552 (2009)",
+       "key": "TIS 2436",
+       "family": "TIS 2436",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2437-2552 | TIS 2437-2552 (2009)",
+       "key": "TIS 2437",
+       "family": "TIS 2437",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2549-2557 | TIS 2549-2557 (2014)",
+       "key": "TIS 2549",
+       "family": "TIS 2549",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2501-2553 | TIS 2501-2553 (2010)",
+       "key": "TIS 2501",
+       "family": "TIS 2501",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- ความสามารถในการทะลุผ่านของน้ำ\n(Water Resistance: Impact Penetration\nTest)",
+     "method": "- AATCC test method 42:\n2017e/ ANSI / AAMI PB70:\n2012",
+     "standards": [
+      {
+       "raw": "AATCC test method 42:\n2017e",
+       "key": "AATCC 42",
+       "family": "AATCC 42",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ANSI / AAMI PB70:\n2012",
+       "key": "ANSI/AAMI PB70",
+       "family": "ANSI/AAMI PB70",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- ความสามารถต้านแรงดันน้ำทะลุผ่าน\n(Water Resistance: Hydrostatic Pressure\nTest)",
+     "method": "- AATCC test method 127:\n2017 (2018)e option 2/\nANSI /AAMI PB70: 2012",
+     "standards": [
+      {
+       "raw": "AATCC test method 127:\n2017 (2018)e",
+       "key": "AATCC 127",
+       "family": "AATCC 127",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ANSI /AAMI PB70: 2012",
+       "key": "ANSI/AAMI PB70",
+       "family": "ANSI/AAMI PB70",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "การวิเคราะห์ปริมาณฟอร์มาลดีไฮด์\n-\n(Free formaldehyde)\nLimit of Quantitation 10.00 mg/kg",
+     "method": "- JIS L-1041: 2011\nAcetylacetone method\n(method B)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "JIS L-1041: 2011\nAcetylacetone method\n(method B)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "การวิเคราะห์ปริมาณฟอร์มาลดีไฮด์\n-\n(Formaldehyde content)\nLimit of Quantitation 15.00 mg/kg",
+     "method": "- ISO 14184-1: 2011\n- มอก. 121 เล่ม 33-2556\n(TIS 121 part 33-2556 (2013))\n- มอก. 2137-2559 ข้อ 3.2.5\n(TIS 2137-2559 (2016) clause 3.2.5)\n- มอก. 2138-2559 ข้อ 5.2\n(TIS 2138-2559 (2016) clause 5.2)\n- มอก. 2231-2550 ข้อ 6.4\n(TIS 2231-2550 (2007) clause 6.4)",
+     "standards": [
+      {
+       "raw": "ISO 14184-1: 2011",
+       "key": "ISO 14184-1",
+       "family": "ISO 14184",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 33-2556 | TIS 121 part 33-2556 (2013)",
+       "key": "TIS 121-33",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2137-2559 | TIS 2137-2559 (2016)",
+       "key": "TIS 2137",
+       "family": "TIS 2137",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2138-2559 | TIS 2138-2559 (2016)",
+       "key": "TIS 2138",
+       "family": "TIS 2138",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2231-2550 | TIS 2231-2550 (2007)",
+       "key": "TIS 2231",
+       "family": "TIS 2231",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "การวิเคราะห์ปริมาณฟอร์มาลดีไฮด์\n-\n(ต่อ)\n(Formaldehyde content) (cont.)\nLimit of Quantitation 15.00 mg/kg",
+     "method": "- มอก. 2261-2549 ข้อ 6.4\n(TIS 2261-2549 (2006) clause 6.4)\n- มอก. 2346-2550 ข้อ 4.3\n(TIS 2346-2550 (2007) clause 4.3)\n- มอก. 2435-2552 ข้อ 3.1.1.2\n(TIS 2435-2552 (2009) clause 3.1.1.2)\n- มอก. 2436-2552 ข้อ 4.3\n(TIS 2436-2552 (2009) clause 4.3)\n- มอก. 2437-2552 ข้อ 5.3\n(TIS 2437-2552 (2009) clause 5.3)\n- มอก. 2549-2557 ข้อ 5.5\n(TIS 2549-2557 (2014) clause 5.5)\n- มอก. 2686-2558 ข้อ 5.5\n(TIS 2686-2558 (2015) clause 5.5)\nมอก. 2501-2553 ข้อ 5.1.2\n-\n(TIS 2501-2553 (2010) clause 5.1.2)",
+     "standards": [
+      {
+       "raw": "มอก. 2261-2549 | TIS 2261-2549 (2006)",
+       "key": "TIS 2261",
+       "family": "TIS 2261",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2346-2550 | TIS 2346-2550 (2007)",
+       "key": "TIS 2346",
+       "family": "TIS 2346",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2435-2552 | TIS 2435-2552 (2009)",
+       "key": "TIS 2435",
+       "family": "TIS 2435",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2436-2552 | TIS 2436-2552 (2009)",
+       "key": "TIS 2436",
+       "family": "TIS 2436",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2437-2552 | TIS 2437-2552 (2009)",
+       "key": "TIS 2437",
+       "family": "TIS 2437",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2549-2557 | TIS 2549-2557 (2014)",
+       "key": "TIS 2549",
+       "family": "TIS 2549",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2686-2558 | TIS 2686-2558 (2015)",
+       "key": "TIS 2686",
+       "family": "TIS 2686",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2501-2553 | TIS 2501-2553 (2010)",
+       "key": "TIS 2501",
+       "family": "TIS 2501",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- ค่าความเป็นกรด-ด่าง\n(pH)\n4.0 - 9.2",
+     "method": "ISO 3071: 2020\n-\nมอก. 121 เล่ม 32-2556\n-\n(TIS 121 part 32-2556 (2013))\n- มอก. 2231-2550 ข้อ 6.4\n(TIS 2231-2550 (2007) clause 6.4)\n- มอก. 2261-2549 ข้อ 6.4\n(TIS 2261-2549 (2006) clause 6.4)\n- มอก. 2346-2550 ข้อ 4.3\n(TIS 2346-2550 (2007) clause 4.3)\n- มอก. 2435-2552 ข้อ 3.1.1.2\n(TIS 2435-2552 (2009) clause 3.1.1.2)\n- มอก. 2436-2552 ข้อ 4.3\n(TIS 2436-2552 (2009) clause 4.3)\n- มอก. 2437-2552 ข้อ 5.3\n(TIS 2437-2552 (2009) clause 5.3)\nมอก. 2549-2557 ข้อ 5.5\n-\n(TIS 2549-2557 (2014) clause 5.5)\nมอก. 2686-2558 ข้อ 5.5\n-\n(TIS 2686-2558 (2015) clause 5.5)\nมอก. 2501-2553 ข้อ 5.1.2\n-\n(TIS 2501-2553 (2010) clause 5.1.2)",
+     "standards": [
+      {
+       "raw": "ISO 3071: 2020",
+       "key": "ISO 3071",
+       "family": "ISO 3071",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 32-2556 | TIS 121 part 32-2556 (2013)",
+       "key": "TIS 121-32",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2231-2550 | TIS 2231-2550 (2007)",
+       "key": "TIS 2231",
+       "family": "TIS 2231",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2261-2549 | TIS 2261-2549 (2006)",
+       "key": "TIS 2261",
+       "family": "TIS 2261",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2346-2550 | TIS 2346-2550 (2007)",
+       "key": "TIS 2346",
+       "family": "TIS 2346",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2435-2552 | TIS 2435-2552 (2009)",
+       "key": "TIS 2435",
+       "family": "TIS 2435",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2436-2552 | TIS 2436-2552 (2009)",
+       "key": "TIS 2436",
+       "family": "TIS 2436",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2437-2552 | TIS 2437-2552 (2009)",
+       "key": "TIS 2437",
+       "family": "TIS 2437",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2549-2557 | TIS 2549-2557 (2014)",
+       "key": "TIS 2549",
+       "family": "TIS 2549",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2686-2558 | TIS 2686-2558 (2015)",
+       "key": "TIS 2686",
+       "family": "TIS 2686",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2501-2553 | TIS 2501-2553 (2010)",
+       "key": "TIS 2501",
+       "family": "TIS 2501",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- โครเมี่ยม (VI)\n(Chromium (VI))\nLimit of Quantitation 0.50 mg/kg",
+     "method": "- THTI-E04 based on ISO 105-\nE04: 1994/EPA 7196A: 1992\n- มอก. 2231-2550 ข้อ 6.4\n(TIS 2231-2550 (2007) clause 6.4)\n- มอก. 2346-2550 ข้อ 4.3\n(TIS 2346-2550 (2007) clause 4.3)\nมอก. 2435-2552 ข้อ3.1.1.2\n-\n(TIS 2435-2552 (2009) clause 3.1.1.2)\n- มอก. 2436-2552 ข้อ 4.3\n(TIS 2436-2552 (2009) clause 4.3)\n- มอก. 2437-2552 ข้อ 5.3\n(TIS 2437-2552 (2009) clause 5.3)\n- มอก. 2549-2557 ข้อ 5.5\n(TIS 2549-2557 (2014) clause 5.5)\nมอก. 2686-2558 ข้อ 5.5\n-\n(TIS 2686-2558 (2015) clause 5.5)\n- มอก. 2501-2553 ข้อ 5.1.2\n(TIS 2501-2553 (2010) clause 5.1.2)",
+     "standards": [
+      {
+       "raw": "THTI-E04",
+       "key": "IN-HOUSE THTI-E04",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "EPA 7196A: 1992",
+       "key": "US EPA 7196A",
+       "family": "US EPA 7196A",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 2231-2550 | TIS 2231-2550 (2007)",
+       "key": "TIS 2231",
+       "family": "TIS 2231",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2346-2550 | TIS 2346-2550 (2007)",
+       "key": "TIS 2346",
+       "family": "TIS 2346",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2435-2552 | TIS 2435-2552 (2009)",
+       "key": "TIS 2435",
+       "family": "TIS 2435",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2436-2552 | TIS 2436-2552 (2009)",
+       "key": "TIS 2436",
+       "family": "TIS 2436",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2437-2552 | TIS 2437-2552 (2009)",
+       "key": "TIS 2437",
+       "family": "TIS 2437",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2549-2557 | TIS 2549-2557 (2014)",
+       "key": "TIS 2549",
+       "family": "TIS 2549",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2686-2558 | TIS 2686-2558 (2015)",
+       "key": "TIS 2686",
+       "family": "TIS 2686",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2501-2553 | TIS 2501-2553 (2010)",
+       "key": "TIS 2501",
+       "family": "TIS 2501",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- สีเอโซ\n(Azo dye)\nLimit of Quantitation 10.00 mg/kg",
+     "method": "BS EN ISO 14362-1:2017\n-\n- ISO 14362-1:2017\n- มอก. 2137-2559 ข้อ 3.2.5\n(TIS 2137-2559 (2016) clause 3.2.5)\n- มอก. 2138-2559 ข้อ 5.2\n(TIS 2138-2559 (2016) clause 5.2)\n- มอก. 2231-2550 ข้อ 6.4\n(TIS 2231-2550 (2007) clause 6.4)\n- มอก. 2261-2549 ข้อ 6.4\n(TIS 2261-2549 (2006) clause 6.4)\n- มอก. 2346-2550 ข้อ 4.3\n(TIS 2346-2550 (2007) clause 4.3)\n- มอก. 2435-2552 ข้อ 3.1.1.2\n(TIS 2435-2552 (2009) clause 3.1.1.2)\n- มอก. 2436-2552 ข้อ 4.3\n(TIS 2436-2552 (2009) clause 4.3)\n- มอก. 2437-2552 ข้อ 5.3\n(TIS 2437-2552 (2009) clause 5.3)\n- มอก. 2549-2557 ข้อ 5.5\n(TIS 2549-2557 (2014) clause 5.5)",
+     "standards": [
+      {
+       "raw": "BS EN ISO 14362-1:2017",
+       "key": "BS EN ISO 14362-1",
+       "family": "BS EN ISO 14362",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 14362-1",
+        "ISO 14362-1"
+       ]
+      },
+      {
+       "raw": "ISO 14362-1:2017",
+       "key": "ISO 14362-1",
+       "family": "ISO 14362",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2137-2559 | TIS 2137-2559 (2016)",
+       "key": "TIS 2137",
+       "family": "TIS 2137",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2138-2559 | TIS 2138-2559 (2016)",
+       "key": "TIS 2138",
+       "family": "TIS 2138",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2231-2550 | TIS 2231-2550 (2007)",
+       "key": "TIS 2231",
+       "family": "TIS 2231",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2261-2549 | TIS 2261-2549 (2006)",
+       "key": "TIS 2261",
+       "family": "TIS 2261",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2346-2550 | TIS 2346-2550 (2007)",
+       "key": "TIS 2346",
+       "family": "TIS 2346",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2435-2552 | TIS 2435-2552 (2009)",
+       "key": "TIS 2435",
+       "family": "TIS 2435",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2436-2552 | TIS 2436-2552 (2009)",
+       "key": "TIS 2436",
+       "family": "TIS 2436",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2437-2552 | TIS 2437-2552 (2009)",
+       "key": "TIS 2437",
+       "family": "TIS 2437",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2549-2557 | TIS 2549-2557 (2014)",
+       "key": "TIS 2549",
+       "family": "TIS 2549",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- สีเอโซ (ต่อ)\n(Azo dye) (cont.)\nLimit of Quantitation 10.00 mg/kg",
+     "method": "มอก. 2686-2558 ข้อ 5.5\n-\n(TIS 2686-2558 (2015) clause 5.5)\n- มอก. 2501-2553 ข้อ 5.1.2\n(TIS 2501-2553 (2010) clause 5.1.2)",
+     "standards": [
+      {
+       "raw": "มอก. 2686-2558 | TIS 2686-2558 (2015)",
+       "key": "TIS 2686",
+       "family": "TIS 2686",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2501-2553 | TIS 2501-2553 (2010)",
+       "key": "TIS 2501",
+       "family": "TIS 2501",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- การประเมินการต้านแบคทีเรียของ\nสิ่งทอ\n(Antibacterial activity of textile materials:\nparallel streak)",
+     "method": "AATCC test method 147:\n-\n2011 (2016)e",
+     "standards": [
+      {
+       "raw": "AATCC test method 147",
+       "key": "AATCC 147",
+       "family": "AATCC 147",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "2011 (2016)e",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- การประเมินการต้านแบคทีเรียของ\nสิ่งทอ\n(Antibacterial finishes on textile Materials:\nassessment of)",
+     "method": "- AATCC test method 100: 2019\n- มอก. 121 เล่ม 30 -2554\n(TIS 121 part 30-2554 (2011))",
+     "standards": [
+      {
+       "raw": "AATCC test method 100: 2019",
+       "key": "AATCC 100",
+       "family": "AATCC 100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 30 -2554 | TIS 121 part 30-2554 (2011)",
+       "key": "TIS 121-30",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 121-26",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2137",
+     "family": "TIS 2137",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2138",
+     "family": "TIS 2138",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2231",
+     "family": "TIS 2231",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2261",
+     "family": "TIS 2261",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2346",
+     "family": "TIS 2346",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2435",
+     "family": "TIS 2435",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2436",
+     "family": "TIS 2436",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2437",
+     "family": "TIS 2437",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2549",
+     "family": "TIS 2549",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2686",
+     "family": "TIS 2686",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2501",
+     "family": "TIS 2501",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 105",
+     "family": "ISO 105",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 16",
+     "family": "AATCC 16",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-2",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 61",
+     "family": "AATCC 61",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-3",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-5",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 8",
+     "family": "AATCC 8",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-4",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-25",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "FMVSS 302",
+     "family": "FMVSS 302",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R118",
+     "family": "UN R118",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3801",
+     "family": "ISO 3801",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-12",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13934-1",
+     "family": "ISO 13934",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-9",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13934-2",
+     "family": "ISO 13934",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-16",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13937-2",
+     "family": "ISO 13937",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13937-2",
+     "family": "BS EN ISO 13937",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13937-2",
+      "ISO 13937-2"
+     ]
+    },
+    {
+     "key": "TIS 121-17",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7211",
+     "family": "ISO 7211",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-13",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 5077",
+     "family": "ISO 5077",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3759",
+     "family": "ISO 3759",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6330",
+     "family": "ISO 6330",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-21",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 42",
+     "family": "AATCC 42",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI/AAMI PB70",
+     "family": "ANSI/AAMI PB70",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 127",
+     "family": "AATCC 127",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 14184-1",
+     "family": "ISO 14184",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-33",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3071",
+     "family": "ISO 3071",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-32",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE THTI-E04",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "US EPA 7196A",
+     "family": "US EPA 7196A",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "BS EN ISO 14362-1",
+     "family": "BS EN ISO 14362",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 14362-1",
+      "ISO 14362-1"
+     ]
+    },
+    {
+     "key": "ISO 14362-1",
+     "family": "ISO 14362",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 147",
+     "family": "AATCC 147",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 100",
+     "family": "AATCC 100",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-30",
+     "family": "TIS 121",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (Textile field)",
+   "product": "2. สีย้อมสังเคราะห์\n(Synthetic dyestuff)",
+   "page": 18,
+   "rows": [
+    {
+     "page": 18,
+     "parameter": "ความคงทนของสี\n-\n(Color fastness tests)\n• ต่อการซัก\n(Washing)\n-",
+     "method": "- มอก. 739-2555 ข้อ 4.6\n(TIS 739-2555 (2012) clause 4.6)\n- มอก. 740-2555 ข้อ 3.5\n(TIS 740-2555 (2012) clause 3.5)\n- มอก. 760-2555 ข้อ 3.4\n(TIS 760-2555 (2012) clause 3.4)\n- มอก. 2344-2555 ข้อ 3.4\n(TIS 2344-2555 (2012) clause 3.4)\n- มอก. 2532-2554 ข้อ 3.5\n(TIS 2532-2554 (2011) clause 3.5)",
+     "standards": [
+      {
+       "raw": "มอก. 739-2555 | TIS 739-2555 (2012)",
+       "key": "TIS 739",
+       "family": "TIS 739",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 740-2555 | TIS 740-2555 (2012)",
+       "key": "TIS 740",
+       "family": "TIS 740",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 760-2555 | TIS 760-2555 (2012)",
+       "key": "TIS 760",
+       "family": "TIS 760",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2344-2555 | TIS 2344-2555 (2012)",
+       "key": "TIS 2344",
+       "family": "TIS 2344",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2532-2554 | TIS 2532-2554 (2011)",
+       "key": "TIS 2532",
+       "family": "TIS 2532",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "• ต่อการขัดถู\n(Rubbing/crocking)",
+     "method": "- มอก. 760-2555 ข้อ 3.6\n(TIS 760-2555 (2012) clause 3.6)",
+     "standards": [
+      {
+       "raw": "มอก. 760-2555 | TIS 760-2555 (2012)",
+       "key": "TIS 760",
+       "family": "TIS 760",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- ความคงทนของสีต่อแสง\n(Color fastness to artificial light xenon arc\nfading lamp test)",
+     "method": "- มอก. 739-2555 ข้อ 4.5\n(TIS 739-2555 (2012) clause 4.5)\n- มอก. 740-2555 ข้อ 3.4\n(TIS 740-2555 (2012) clause 3.4)\n- มอก. 760-2555 ข้อ 3.3\n(TIS 760-2555 (2012) clause 3.3)\n- มอก. 2344-2555 ข้อ 3.3\n(TIS 2344-2555 (2012) clause 3.3)\n- มอก. 2532-2554 ข้อ 3.4\n(TIS 2532-2554 (2011) clause 3.4)",
+     "standards": [
+      {
+       "raw": "มอก. 739-2555 | TIS 739-2555 (2012)",
+       "key": "TIS 739",
+       "family": "TIS 739",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 740-2555 | TIS 740-2555 (2012)",
+       "key": "TIS 740",
+       "family": "TIS 740",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 760-2555 | TIS 760-2555 (2012)",
+       "key": "TIS 760",
+       "family": "TIS 760",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2344-2555 | TIS 2344-2555 (2012)",
+       "key": "TIS 2344",
+       "family": "TIS 2344",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2532-2554 | TIS 2532-2554 (2011)",
+       "key": "TIS 2532",
+       "family": "TIS 2532",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 739",
+     "family": "TIS 739",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 740",
+     "family": "TIS 740",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 760",
+     "family": "TIS 760",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2344",
+     "family": "TIS 2344",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2532",
+     "family": "TIS 2532",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (Textile field)",
+   "product": "2. สีย้อมสังเคราะห์ (Synthetic dyestuff)",
+   "page": 19,
+   "rows": [
+    {
+     "page": 19,
+     "parameter": "โลหะหนัก\n-\n(Heavy metal)\n• Cadmium\nLimit of Quantitation 10.00 mg/kg\n• Chromium\nLimit of Quantitation 10.00 mg/kg\n• Cobalt\nLimit of Quantitation 10.00 mg/kg\n• Copper\nLimit of Quantitation 10.00 mg/kg\n• Lead\nLimit of Quantitation 10.00 mg/kg\n• Mercury\nLimit of Quantitation 4.00 mg/kg\n• Nickel\nLimit of Quantitation 10.00 mg/kg",
+     "method": "- มอก. 739-2555 ข้อ 8.5\n(TIS 739-2555 (2012) clause 8.5)\n- มอก. 740-2555 ข้อ 7.4\n(TIS 740-2555 (2012) clause 7.4)\n- มอก. 760-2555 ข้อ 7.4\n(TIS 760-2555 (2012) clause 7.4)\n- มอก. 2344-2555 ข้อ 7.4\n(TIS 2344-2555 (2012) clause 7.4)\n- มอก. 2532-2554 ข้อ 7.4\n(TIS 2532-2554 (2011) clause 7.4)",
+     "standards": [
+      {
+       "raw": "มอก. 739-2555 | TIS 739-2555 (2012)",
+       "key": "TIS 739",
+       "family": "TIS 739",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 740-2555 | TIS 740-2555 (2012)",
+       "key": "TIS 740",
+       "family": "TIS 740",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 760-2555 | TIS 760-2555 (2012)",
+       "key": "TIS 760",
+       "family": "TIS 760",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2344-2555 | TIS 2344-2555 (2012)",
+       "key": "TIS 2344",
+       "family": "TIS 2344",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2532-2554 | TIS 2532-2554 (2011)",
+       "key": "TIS 2532",
+       "family": "TIS 2532",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- สีเอโซ\n(Azo dye)\nLimit of Quantitation 100.00 mg/kg",
+     "method": "- มอก. 739-2555 ข้อ 8.4\n(TIS 739-2555 (2012) clause 8.4)\n- มอก. 740-2555 ข้อ 7.3\n(TIS 740-2555 (2012) clause 7.3)\n- มอก. 760-2555 ข้อ 7.3\n(TIS 740-2555 (2012) clause 7.3)\n- มอก. 2344-2555 ข้อ 7.3\n(TIS 2344-2555 (2012) clause 7.3)\n- มอก. 2532-2554 ข้อ 7.3\n(TIS 2532-2554 (2011) clause 7.3)\n- BS EN ISO 14362-1: 2017\n- ISO 14362-1: 2017",
+     "standards": [
+      {
+       "raw": "มอก. 739-2555 | TIS 739-2555 (2012)",
+       "key": "TIS 739",
+       "family": "TIS 739",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 740-2555 | TIS 740-2555 (2012)",
+       "key": "TIS 740",
+       "family": "TIS 740",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 760-2555",
+       "key": "TIS 760",
+       "family": "TIS 760",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2344-2555 | TIS 2344-2555 (2012)",
+       "key": "TIS 2344",
+       "family": "TIS 2344",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2532-2554 | TIS 2532-2554 (2011)",
+       "key": "TIS 2532",
+       "family": "TIS 2532",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 14362-1: 2017",
+       "key": "BS EN ISO 14362-1",
+       "family": "BS EN ISO 14362",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 14362-1",
+        "ISO 14362-1"
+       ]
+      },
+      {
+       "raw": "ISO 14362-1: 2017",
+       "key": "ISO 14362-1",
+       "family": "ISO 14362",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 739",
+     "family": "TIS 739",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 740",
+     "family": "TIS 740",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 760",
+     "family": "TIS 760",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2344",
+     "family": "TIS 2344",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2532",
+     "family": "TIS 2532",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 14362-1",
+     "family": "BS EN ISO 14362",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 14362-1",
+      "ISO 14362-1"
+     ]
+    },
+    {
+     "key": "ISO 14362-1",
+     "family": "ISO 14362",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (Textile field)",
+   "product": "3. ของเล่น\n(Toy)",
+   "page": 21,
+   "rows": [
+    {
+     "page": 21,
+     "parameter": "- สารประกอบพทาเลท\n(Phthalate compounds)\n• Dibutyl phthalate (DBP)\nLimit of Quantitation 0.02%\n• Benzyl butyl phthalate (BBP)\nLimit of Quantitation 0.02%\n• BIS-(2-ethylhexyl) phthalate\n(DEHP)\nLimit of Quantitation 0.02%\n• Di-n- octyl phthalate (DNOP)\nLimit of Quantitation 0.02%\n• Diisononyl phthalate (DINP)\nLimit of Quantitation 0.02%\n• Diisodecyl phthalate (DIDP)\nLimit of Quantitation 0.02%\n• Diisobutylphthalate (DIBP)\nLimit of Quantitation 0.02%\n• Di-n-hexyl phthalate (DnHP)\nLimit of Quantitation 0.02%",
+     "method": "- ISO 8124-6: 2018\nISO",
+     "standards": [
+      {
+       "raw": "ISO 8124-6: 2018",
+       "key": "ISO 8124-6",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8124-6",
+     "family": "ISO 8124",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (Textile field)",
+   "product": "3. ของเล่น (Toy)",
+   "page": 22,
+   "rows": [
+    {
+     "page": 22,
+     "parameter": "โลหะหนัก\n-\n(Heavy metal)\n• Antimony (Sb)\nLimit of Quantitation 10.00 mg/kg\n• Arsenic (As)\nLimitof Quantitation10.00 mg/kg\n• Barium (Ba)\nLimit of Quantitation 10.00 mg/kg\n• Cadmium (Cd)\nLimit of Quantitation 10.00 mg/kg\n• Chromium (Cr)\nLimit of Quantitation 10.00 mg/kg\n• Lead (Pb)\nLimit of Quantitation 10.00 mg/kg\n• Mercury (Hg)\nLimit of Quantitation 10.00 mg/kg\n• Selenium (Se)\nLimit of Quantitation 10.00 mg/kg",
+     "method": "- ISO 8124-3: 2020\n- มอก. 685 เล่ม 2-2562 ข้อ 3.39\n(TIS 685 part 2-2562 (2019) clause\n3.39)\n- มอก. 685 เล่ม 1-2540 ข้อ 4.4\n(TIS 685 part 1-2540 (1997) clause\n4.4)",
+     "standards": [
+      {
+       "raw": "ISO 8124-3: 2020",
+       "key": "ISO 8124-3",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 685 เล่ม 2-2562 | TIS 685 part 2-2562 (2019)",
+       "key": "TIS 685-2",
+       "family": "TIS 685",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 685 เล่ม 1-2540 | TIS 685 part 1-2540 (1997)",
+       "key": "TIS 685-1",
+       "family": "TIS 685",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8124-3",
+     "family": "ISO 8124",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 685-2",
+     "family": "TIS 685",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 685-1",
+     "family": "TIS 685",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (Textile field)",
+   "product": "4. เสื้อกาวน์\n(Surgical gowns)",
+   "page": 23,
+   "rows": [
+    {
+     "page": 23,
+     "parameter": "การทดสอบการลามไฟ\n-\n(Flammability)",
+     "method": "- มอก. 3071-2563 ข้อ 5.1\n(TIS 3071-2563 (2020) clause 5.1)",
+     "standards": [
+      {
+       "raw": "มอก. 3071-2563 | TIS 3071-2563 (2020)",
+       "key": "TIS 3071",
+       "family": "TIS 3071",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3071",
+     "family": "TIS 3071",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (Textile field)",
+   "product": "5. ชุดคลุมปฏิบัติการ\n(Coveralls)",
+   "page": 23,
+   "rows": [
+    {
+     "page": 23,
+     "parameter": "การทดสอบการลามไฟ\n-\n(Flammability)",
+     "method": "- มอก. 3098-2563 ข้อ 5.1\n(TIS 3098-2563 (2020) clause 5.1)",
+     "standards": [
+      {
+       "raw": "มอก. 3098-2563 | TIS 3098-2563 (2020)",
+       "key": "TIS 3098",
+       "family": "TIS 3098",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3098",
+     "family": "TIS 3098",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "1. วัสดุที่ใช้ตกแต่งภายในรถโดยสาร\n(Material Used in the Construction of\nCertain Categories of Motor Vehicles)",
+   "page": 23,
+   "rows": [
+    {
+     "page": 23,
+     "parameter": "- ความสามารถในการติดไฟ\n(Flammability of interior materials)",
+     "method": "- Federal Motor Vehicle\nSafety Standard 302: 2012",
+     "standards": [
+      {
+       "raw": "Federal Motor Vehicle\nSafety Standard 302: 2012",
+       "key": "FMVSS 302",
+       "family": "FMVSS 302",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "การลามไฟของวัสดุในแนวราบ\n-\n(Horizontal burning rate of materials)",
+     "method": "- UNR 118, ANNEX 6",
+     "standards": [
+      {
+       "raw": "UNR 118",
+       "key": "UN R118",
+       "family": "UN R118",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "การลามไฟของวัสดุในแนวดิ่ง\n-\n(Vertical burning rate of materials)",
+     "method": "- UNR 118, ANNEX 8",
+     "standards": [
+      {
+       "raw": "UNR 118",
+       "key": "UN R118",
+       "family": "UN R118",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FMVSS 302",
+     "family": "FMVSS 302",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R118",
+     "family": "UN R118",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Material and medical device field)",
+   "product": "1. หน้ากากอนามัยใช้ครั้งเดียว\n(Single-Use Hygienic Face Mask)",
+   "page": 24,
+   "rows": [
+    {
+     "page": 24,
+     "parameter": "การทดสอบประสิทธิภาพ\n-\nการกรองแบคทีเรีย\n(Bacterial Filtration Efficiency)",
+     "method": "มอก. 2424-2565 ข้อ 4.6\n-\nรายการที่ 1\n(TIS 2424-2565 (2022) clause 4.6\nItem 1)\nASTM F2100-23 clause 9.1\n-\nASTM F2101-23\n-\nEN 14683: 2019 Annex B\n-\nBS EN 14683: 2019 Annex B\n-",
+     "standards": [
+      {
+       "raw": "มอก. 2424-2565 | TIS 2424-2565 (2022)",
+       "key": "TIS 2424",
+       "family": "TIS 2424",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-23",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2101-23",
+       "key": "ASTM F2101",
+       "family": "ASTM F2101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 14683: 2019",
+       "key": "EN 14683",
+       "family": "EN 14683",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 14683: 2019",
+       "key": "BS EN 14683",
+       "family": "BS EN 14683",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14683"
+       ]
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "รายการที่ 1",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "การทดสอบความแตกต่างของ\n-\nความดัน\n(Differential pressure)",
+     "method": "มอก. 2424-2565 ข้อ 4.6\n-\nรายการที่ 2\n(TIS 2424-2565 (2022) clause 4.6\nItem 2)\n- ASTM F2100-23 clause 9.2\n- EN 14683: 2019 Annex C\nBS EN 14683: 2019 Annex C\n-",
+     "standards": [
+      {
+       "raw": "มอก. 2424-2565 | TIS 2424-2565 (2022)",
+       "key": "TIS 2424",
+       "family": "TIS 2424",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-23",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 14683: 2019",
+       "key": "EN 14683",
+       "family": "EN 14683",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 14683: 2019",
+       "key": "BS EN 14683",
+       "family": "BS EN 14683",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14683"
+       ]
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "รายการที่ 2",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "การทดสอบประสิทธิภาพ\n-\nการกรองอนุภาค\n(Sub-micron particulate filtration)",
+     "method": "มอก. 2424-2565 ข้อ 4.6\n-\nรายการที่ 3\n(TIS 2424-2565 (2022) clause 4.6\nItem 3)\nASTM F2100-21 clause 9.3\n-\nASTM F2299/F2299M: 2003\n-\n(2017)",
+     "standards": [
+      {
+       "raw": "มอก. 2424-2565 | TIS 2424-2565 (2022)",
+       "key": "TIS 2424",
+       "family": "TIS 2424",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-21",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2299/F2299M: 2003",
+       "key": "ASTM F2299",
+       "family": "ASTM F2299",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "รายการที่ 3",
+       "kind": "description"
+      },
+      {
+       "text": "(2017)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2424",
+     "family": "TIS 2424",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F2100",
+     "family": "ASTM F2100",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F2101",
+     "family": "ASTM F2101",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 14683",
+     "family": "EN 14683",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 14683",
+     "family": "BS EN 14683",
+     "role": "หลัก",
+     "aliases": [
+      "EN 14683"
+     ]
+    },
+    {
+     "key": "ASTM F2299",
+     "family": "ASTM F2299",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Material and medical device field)",
+   "product": "1.หน้ากากอนามัยใช้ครั้งเดียว (Single-Use Hygienic Face Mask)",
+   "page": 25,
+   "rows": [
+    {
+     "page": 25,
+     "parameter": "การทดสอบการต้านของเหลว\n-\nซึมผ่านความดันต่ำสุด\n(Resistance to penetration by\nsynthetic blood)",
+     "method": "มอก. 2424-2565 ข้อ 4.6\n-\nรายการที่ 4\n(TIS 2424-2565 (2022) clause 4.6\nItem 4)\n- ASTM F2100-23 clause 9.4\n- ASTM F1862/F1862M: 2017",
+     "standards": [
+      {
+       "raw": "มอก. 2424-2565 | TIS 2424-2565 (2022)",
+       "key": "TIS 2424",
+       "family": "TIS 2424",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-23",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F1862/F1862M: 2017",
+       "key": "ASTM F1862",
+       "family": "ASTM F1862",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "รายการที่ 4",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "- การทดสอบการลามไฟ\n(Flammability)",
+     "method": "- มอก. 2424-2565 ข้อ 4.6\nรายการที่ 5\n(TIS 2424-2565 (2022) clause 4.6\nItem 5)\n- ASTM F2100-23 clause 9.5\n- US CPSC 16 CFR PART 1610",
+     "standards": [
+      {
+       "raw": "มอก. 2424-2565 | TIS 2424-2565 (2022)",
+       "key": "TIS 2424",
+       "family": "TIS 2424",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-23",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "16 CFR PART 1610",
+       "key": "CFR 1610",
+       "family": "CFR 1610",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2424",
+     "family": "TIS 2424",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F2100",
+     "family": "ASTM F2100",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F1862",
+     "family": "ASTM F1862",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1610",
+     "family": "CFR 1610",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Material and medical device field)",
+   "product": "2. หน้ากากใช้ครั้งเดียวชนิด N95\nลดความเสี่ยงการติดเชื้อ\nทางการแพทย์\n(Single-Use N95 Mask for Decreasing The\nRisk of Air-Borne Transmitted Infection)",
+   "page": 25,
+   "rows": [
+    {
+     "page": 25,
+     "parameter": "การทดสอบการต้านของเหลว\n-\nซึมผ่านความดันต่ำที่สุด\n(Resistance to penetration by\nsynthetic blood)",
+     "method": "มอก. 2480-2562 ข้อ 4.3\n-\nรายการที่ 3\n(TIS 2480-2562 (2019) clause 4.3\nItem 3)\nASTM F2100-23 clause 9.4\n-\nASTM F1862/F1862M: 2017\n-",
+     "standards": [
+      {
+       "raw": "มอก. 2480-2562 | TIS 2480-2562 (2019)",
+       "key": "TIS 2480",
+       "family": "TIS 2480",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-23",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F1862/F1862M: 2017",
+       "key": "ASTM F1862",
+       "family": "ASTM F1862",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "รายการที่ 3",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2480",
+     "family": "TIS 2480",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F2100",
+     "family": "ASTM F2100",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F1862",
+     "family": "ASTM F1862",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Material and medical device field)",
+   "product": "2. หน้ากากใช้ครั้งเดียวชนิด N95\nลดความเสี่ยงการติดเชื้อทาง\nการแพทย์ (Single-Use N95 Mask for Decreasing The\nRisk of Air-Borne Transmitted Infection)",
+   "page": 26,
+   "rows": [
+    {
+     "page": 26,
+     "parameter": "- การทดสอบการลามไฟ\n(Flammability)",
+     "method": "มอก. 2480-2562 ข้อ 4.3\n-\nรายการที่ 4\n(TIS 2480-2562 (2019) clause 4.3\nItem 4)\n- ASTM F2100-23 clause 9.5\n- US CPSC 16 CFR PART 1610",
+     "standards": [
+      {
+       "raw": "มอก. 2480-2562 | TIS 2480-2562 (2019)",
+       "key": "TIS 2480",
+       "family": "TIS 2480",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-23",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "16 CFR PART 1610",
+       "key": "CFR 1610",
+       "family": "CFR 1610",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "รายการที่ 4",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2480",
+     "family": "TIS 2480",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F2100",
+     "family": "ASTM F2100",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1610",
+     "family": "CFR 1610",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Material and medical device field)",
+   "product": "3. วัสดุทำหน้ากาก\n(Materials Used in Medical Face)",
+   "page": 26,
+   "rows": [
+    {
+     "page": 26,
+     "parameter": "การทดสอบประสิทธิภาพ\n-\nการกรองแบคทีเรีย\n(Bacterial Filtration Efficiency)",
+     "method": "ASTM F2100-23 clause 9.1\n-\nASTM F2101-23\n-\nEN 14683: 2019 Annex B\n-\nBS EN 14683: 2019 Annex B\n-",
+     "standards": [
+      {
+       "raw": "ASTM F2100-23",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2101-23",
+       "key": "ASTM F2101",
+       "family": "ASTM F2101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 14683: 2019",
+       "key": "EN 14683",
+       "family": "EN 14683",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 14683: 2019",
+       "key": "BS EN 14683",
+       "family": "BS EN 14683",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14683"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "การทดสอบความแตกต่างของ\n-\nความดัน\n(Differential pressure)",
+     "method": "- ASTM F2100-23 clause 9.2\n- EN 14683: 2019 Annex C\nBS EN 14683: 2019 Annex C\n-",
+     "standards": [
+      {
+       "raw": "ASTM F2100-23",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 14683: 2019",
+       "key": "EN 14683",
+       "family": "EN 14683",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 14683: 2019",
+       "key": "BS EN 14683",
+       "family": "BS EN 14683",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14683"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "การทดสอบประสิทธิภาพ\n-\nการกรองอนุภาค\n(Sub-micron particulate filtration)",
+     "method": "ASTM F2100-21 clause 9.3\n-\nASTM F2299/F2299M: 2003\n-\n(2017)",
+     "standards": [
+      {
+       "raw": "ASTM F2100-21",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2299/F2299M: 2003",
+       "key": "ASTM F2299",
+       "family": "ASTM F2299",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "(2017)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM F2100",
+     "family": "ASTM F2100",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F2101",
+     "family": "ASTM F2101",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 14683",
+     "family": "EN 14683",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 14683",
+     "family": "BS EN 14683",
+     "role": "หลัก",
+     "aliases": [
+      "EN 14683"
+     ]
+    },
+    {
+     "key": "ASTM F2299",
+     "family": "ASTM F2299",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Material and medical device field)",
+   "product": "3. วัสดุทำหน้ากาก (Materials Used in Medical Face)",
+   "page": 27,
+   "rows": [
+    {
+     "page": 27,
+     "parameter": "การทดสอบการต้านของเหลว\n-\nซึมผ่านความดันต่ำที่สุด\n(Resistance to penetration by\nsynthetic blood)",
+     "method": "ASTM F2100-23 clause 9.4\n-\nASTM F1862/F1862M: 2017\n-",
+     "standards": [
+      {
+       "raw": "ASTM F2100-23",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F1862/F1862M: 2017",
+       "key": "ASTM F1862",
+       "family": "ASTM F1862",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "- การทดสอบการลามไฟ\n(Flammability)",
+     "method": "- ASTM F2100-23 clause 9.5\n- US CPSC 16 CFR PART 1610",
+     "standards": [
+      {
+       "raw": "ASTM F2100-23",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "16 CFR PART 1610",
+       "key": "CFR 1610",
+       "family": "CFR 1610",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM F2100",
+     "family": "ASTM F2100",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F1862",
+     "family": "ASTM F1862",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1610",
+     "family": "CFR 1610",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

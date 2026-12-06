@@ -1,0 +1,75 @@
+{
+ "id": 53,
+ "type": "testing",
+ "accreditation_no": "0539",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-233/PVGpnIqJZL-date_time20240927_090903.pdf/SurLab-67-233 ขอบข่าย_บริษัท วูฟแกงค์ พล์าท (ประเทศไทย) จำกัด.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-233/PVGpnIqJZL-date_time20240927_090903.pdf/SurLab-67-233 ขอบข่าย_บริษัท วูฟแกงค์ พล์าท (ประเทศไทย) จำกัด.pdf",
+  "sha256": "1237ef9ee08d2cf4fab480359ad10cc66e4c38b9a0620f3efd10dad84eeb4945",
+  "bytes": 101668
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0007",
+  "accreditation_no": "0539",
+  "issue_no": "1",
+  "valid_from": "9 กันยายน พ.ศ. 2564",
+  "valid_to": "8 กันยายน พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "1. อาหารทะเลและผลิตภัณฑ์\nอาหารทะเล\n(Seafood and seafood products)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Histamine\n2 µg/g to 150 µg/g\n(2 ppm to 150 ppm)\n- Salt (as NaCl)\n0.20 % - 5.00 %",
+     "method": "- AOAC Official method 977.13\n(2016)\n- TM-LB-002 based on AOAC\nOfficial method 937.09 (2017)",
+     "standards": [
+      {
+       "raw": "AOAC Official method 977.13\n(2016)",
+       "key": "AOAC 977.13",
+       "family": "AOAC 977.13",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TM-LB-002",
+       "key": "IN-HOUSE TM-LB-002",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC\nOfficial method 937.09 (2017)",
+       "key": "AOAC 937.09",
+       "family": "AOAC 937.09",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AOAC 977.13",
+     "family": "AOAC 977.13",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE TM-LB-002",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 937.09",
+     "family": "AOAC 937.09",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

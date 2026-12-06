@@ -1,0 +1,64 @@
+{
+ "id": 1049,
+ "type": "testing",
+ "accreditation_no": "0151",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-803/3MMzZpw2Gm-date_time20260604_100644.pdf/ขอบข่าย ยาสูบ.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-803/3MMzZpw2Gm-date_time20260604_100644.pdf/ขอบข่าย ยาสูบ.pdf",
+  "sha256": "a71c162de495c102aad38ef7a6628b29ddf167d99bd923ccc2bb1238748979ee",
+  "bytes": 90890
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0067",
+  "accreditation_no": "0151",
+  "issue_no": "4",
+  "valid_from": "21 เมษายน พ.ศ. 2568",
+  "valid_to": "16 พฤษภาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer Products field)",
+   "product": "บุหรี่ซิกาแรต\n(Cigarette)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ปริมาณทาร์ นิโคติน\nและคาร์บอนมอนอกไซด์ในควัน\nบุหรี่ซิกาแรต\n(Tar nicotine and carbon monoxide\nin cigarette smoke)\n• ทาร์\n(Tar)\n1.0 มิลลิกรัมต่อมวน ถึง\n14.29 มิลลิกรัมต่อมวน\n(1.0 mg/cigarette to 14.29 mg/cigarette)\n• นิโคติน\n0.1 มิลลิกรัมต่อมวน\nถึง 2.1 มิลลิกรัมต่อมวน\n(0.1 mg/cigarette to 2.1 mg/cigarette\n• คาร์บอนมอนอกไซด์\n(carbonmonoxide)\n4.0 มิลลิกรัมต่อมวน ถึง\n20.0 มิลลิกรัมต่อมวน\n(4.0 mg/cigarette to 20.0 mg/cigarette)",
+     "method": "- ISO 4387: 2019\n- ISO 8454: 2007/AMD 2: 2019",
+     "standards": [
+      {
+       "raw": "ISO 4387: 2019",
+       "key": "ISO 4387",
+       "family": "ISO 4387",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8454: 2007/AMD 2: 2019",
+       "key": "ISO 8454",
+       "family": "ISO 8454",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 4387",
+     "family": "ISO 4387",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 8454",
+     "family": "ISO 8454",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

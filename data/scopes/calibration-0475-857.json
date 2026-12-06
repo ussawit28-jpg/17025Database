@@ -1,0 +1,261 @@
+{
+ "id": 857,
+ "type": "calibration",
+ "accreditation_no": "0475",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_229/kpstMJyC8d-date_time20260521_020508.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_229/kpstMJyC8d-date_time20260521_020508.pdf",
+  "sha256": "98ee4fd2ae273829ef56d5a8f0d599307dd75c1522ce5bf2cb41bffc44e3ceed",
+  "bytes": 150761
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0093",
+  "accreditation_no": "0475",
+  "issue_no": "2",
+  "valid_from": "30 เมษายน พ.ศ. 2569",
+  "valid_to": "14 กุมภาพันธ์ พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มิติ (1. Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, dial and digital caliper\nExternal measurement\n0 mm to 200 mm\n> 200 mm to 300 mm\n> 300 mm to 450 mm\n> 450 mm to 600 mm\n> 600 mm to 1 000 mm\nMicrometer for external\nmeasurement\n0 mm to 25 mm\n> 25 mm to 50 mm\n> 50 mm to 75 mm\n> 75 mm to 100 mm",
+     "cmc": "14 µm\n16 µm\n18 µm\n21 µm\n29 µm\n0.87 µm\n1.5 µm\n2.1 µm\n2.7 µm",
+     "method": "JIS B 7507 : 2016\nJIS B 7502 : 2016",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "JIS B 7507 : 2016"
+      ],
+      [
+       "External measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 200 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "> 300 mm to 450 mm",
+       "18 µm",
+       ""
+      ],
+      [
+       "> 450 mm to 600 mm",
+       "21 µm",
+       ""
+      ],
+      [
+       "> 600 mm to 1 000 mm",
+       "29 µm",
+       ""
+      ],
+      [
+       "Micrometer for external",
+       "",
+       "JIS B 7502 : 2016"
+      ],
+      [
+       "measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "0.87 µm",
+       ""
+      ],
+      [
+       "> 25 mm to 50 mm",
+       "1.5 µm",
+       ""
+      ],
+      [
+       "> 50 mm to 75 mm",
+       "2.1 µm",
+       ""
+      ],
+      [
+       "> 75 mm to 100 mm",
+       "2.7 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7502 : 2016",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.มิติ (1. Dimension)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Vernier, dial and digital height\ngauge\n0 mm to 300 mm\n> 300 mm to 450 mm\n> 450 mm to 600 mm\nDial gauge\n0 mm to 50 mm\nDial Test Indicator\n0 mm to 0.14 mm\n> 0.14 mm to 0.6 mm\n> 0.6 mm to 1.6 mm\nThickness gauge\n0 mm to 12 mm\n> 12 mm to 20 mm",
+     "cmc": "16 µm\n18 µm\n21 µm\n1.1 µm\n0.80 µm\n1.4 µm\n2.5 µm\n0.80 µm\n1.4 µm",
+     "method": "JIS B 7517 : 2018\nJIS B 7503 : 2017\nJIS B 7533 : 2015\nDirect measurement with\ngauge block",
+     "lines": [
+      [
+       "Vernier, dial and digital height",
+       "",
+       "JIS B 7517 : 2018"
+      ],
+      [
+       "gauge",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "> 300 mm to 450 mm",
+       "18 µm",
+       ""
+      ],
+      [
+       "> 450 mm to 600 mm",
+       "21 µm",
+       ""
+      ],
+      [
+       "Dial gauge",
+       "",
+       "JIS B 7503 : 2017"
+      ],
+      [
+       "0 mm to 50 mm",
+       "1.1 µm",
+       ""
+      ],
+      [
+       "Dial Test Indicator",
+       "",
+       "JIS B 7533 : 2015"
+      ],
+      [
+       "0 mm to 0.14 mm",
+       "0.80 µm",
+       ""
+      ],
+      [
+       "> 0.14 mm to 0.6 mm",
+       "1.4 µm",
+       ""
+      ],
+      [
+       "> 0.6 mm to 1.6 mm",
+       "2.5 µm",
+       ""
+      ],
+      [
+       "Thickness gauge",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "0 mm to 12 mm",
+       "0.80 µm",
+       "gauge block"
+      ],
+      [
+       "> 12 mm to 20 mm",
+       "1.4 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7517 : 2018",
+       "key": "JIS B7517",
+       "family": "JIS B7517",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7503 : 2017",
+       "key": "JIS B7503",
+       "family": "JIS B7503",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7533 : 2015",
+       "key": "JIS B7533",
+       "family": "JIS B7533",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7517",
+     "family": "JIS B7517",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7503",
+     "family": "JIS B7503",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7533",
+     "family": "JIS B7533",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,748 @@
+{
+ "id": 625,
+ "type": "calibration",
+ "accreditation_no": "0209",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_306/GcngO3Ehqf-date_time20240216_100259.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_306/GcngO3Ehqf-date_time20240216_100259.pdf",
+  "sha256": "214809c5489670873ae9ee946c8cf8a0d7d5e0145a3bddb6f177a80ea5da2e56",
+  "bytes": 213446
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 7,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0195",
+  "accreditation_no": "0209",
+  "issue_no": "2",
+  "valid_from": "19 มกราคม พ.ศ. 2567",
+  "valid_to": "20 พฤษภาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 7,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.แรง (Force)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Universal testing machine\n(Increasing only)\nCompression\n0.1 kN to 1 kN\n> 1 kN to 5 kN\n> 5 kN to 10 kN\n> 10 kN to 20 kN\n> 20 kN to 500 kN\nTension\n0.1 kN to 5 kN\n> 5 kN to 10 kN\n> 10 kN to 20 kN\n> 20 kN to 100 kN\n> 100 kN to 300 kN",
+     "cmc": "0.11 %\n0.090 %\n0.11 %\n0.34 %\n0.10 %\n0.12 %\n0.090 %\n0.14 %\n0.070 %\n0.21 %",
+     "method": "ISO 7500-1 : 2018",
+     "lines": [
+      [
+       "Universal testing machine",
+       "",
+       "ISO 7500-1 : 2018"
+      ],
+      [
+       "(Increasing only)",
+       "",
+       ""
+      ],
+      [
+       "Compression",
+       "",
+       ""
+      ],
+      [
+       "0.1 kN to 1 kN",
+       "0.11 %",
+       ""
+      ],
+      [
+       "> 1 kN to 5 kN",
+       "0.090 %",
+       ""
+      ],
+      [
+       "> 5 kN to 10 kN",
+       "0.11 %",
+       ""
+      ],
+      [
+       "> 10 kN to 20 kN",
+       "0.34 %",
+       ""
+      ],
+      [
+       "> 20 kN to 500 kN",
+       "0.10 %",
+       ""
+      ],
+      [
+       "Tension",
+       "",
+       ""
+      ],
+      [
+       "0.1 kN to 5 kN",
+       "0.12 %",
+       ""
+      ],
+      [
+       "> 5 kN to 10 kN",
+       "0.090 %",
+       ""
+      ],
+      [
+       "> 10 kN to 20 kN",
+       "0.14 %",
+       ""
+      ],
+      [
+       "> 20 kN to 100 kN",
+       "0.070 %",
+       ""
+      ],
+      [
+       "> 100 kN to 300 kN",
+       "0.21 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 7500-1 : 2018",
+       "key": "ISO 7500-1",
+       "family": "ISO 7500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Universal testing machine\nVerification of speed\n0.1 mm/min to 1 mm/min\n> 1 mm/min to 500 mm/min\nVerification of Displacement\n0.1 mm to 1 mm\n> 1 mm to 1 200 mm\nExtensometer system\nTravel length\n0.005 mm to 1 000 mm\nGauge length\n25 mm to 254 mm",
+     "cmc": "0.35 %\n0.10 %\n1.3 %\n0.21 %\n((0.035/l) + 0.18) %\n0.15 %",
+     "method": "ASTM E2658-15\nASTM E2309/E2309M-20\nISO 9513 : 2012\nWhen l = travel length\nin mm",
+     "lines": [
+      [
+       "Universal testing machine",
+       "",
+       ""
+      ],
+      [
+       "Verification of speed",
+       "",
+       "ASTM E2658-15"
+      ],
+      [
+       "0.1 mm/min to 1 mm/min",
+       "0.35 %",
+       ""
+      ],
+      [
+       "> 1 mm/min to 500 mm/min",
+       "0.10 %",
+       ""
+      ],
+      [
+       "Verification of Displacement",
+       "",
+       "ASTM E2309/E2309M-20"
+      ],
+      [
+       "0.1 mm to 1 mm",
+       "1.3 %",
+       ""
+      ],
+      [
+       "> 1 mm to 1 200 mm",
+       "0.21 %",
+       ""
+      ],
+      [
+       "Extensometer system",
+       "",
+       "ISO 9513 : 2012"
+      ],
+      [
+       "Travel length",
+       "",
+       "When l = travel length"
+      ],
+      [
+       "0.005 mm to 1 000 mm",
+       "((0.035/l) + 0.18) %",
+       "in mm"
+      ],
+      [
+       "Gauge length",
+       "",
+       ""
+      ],
+      [
+       "25 mm to 254 mm",
+       "0.15 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E2658-15",
+       "key": "ASTM E2658",
+       "family": "ASTM E2658",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E2309/E2309M-20",
+       "key": "ASTM E2309",
+       "family": "ASTM E2309",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 9513 : 2012",
+       "key": "ISO 9513",
+       "family": "ISO 9513",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 7500-1",
+     "family": "ISO 7500",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E2658",
+     "family": "ASTM E2658",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E2309",
+     "family": "ASTM E2309",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 9513",
+     "family": "ISO 9513",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "(Chemical)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Wavelength\nHolmium filter\nNominal 242 nm\nNominal 279 nm\nNominal 288 nm\nNominal 334 nm\nNominal 361 nm\nNominal 419 nm\nNominal 446 nm\nNominal 454 nm\nNominal 460 nm\nNominal 536 nm\nNominal 638 nm\nDidymium filter\nNominal 431 nm\nNominal 473 nm\nNominal 513 nm\nNominal 529 nm",
+     "cmc": "0.17 nm\n0.17 nm\n0.17 nm\n0.18 nm\n0.18 nm\n0.17 nm\n0.18 nm\n0.17 nm\n0.17 nm\n0.18 nm\n0.18 nm\n0.18 nm\n0.17 nm\n0.18 nm\n0.17 nm",
+     "method": "ASTM E 275-01",
+     "lines": [
+      [
+       "Wavelength",
+       "",
+       "ASTM E 275-01"
+      ],
+      [
+       "Holmium filter",
+       "",
+       ""
+      ],
+      [
+       "Nominal 242 nm",
+       "0.17 nm",
+       ""
+      ],
+      [
+       "Nominal 279 nm",
+       "0.17 nm",
+       ""
+      ],
+      [
+       "Nominal 288 nm",
+       "0.17 nm",
+       ""
+      ],
+      [
+       "Nominal 334 nm",
+       "0.18 nm",
+       ""
+      ],
+      [
+       "Nominal 361 nm",
+       "0.18 nm",
+       ""
+      ],
+      [
+       "Nominal 419 nm",
+       "0.17 nm",
+       ""
+      ],
+      [
+       "Nominal 446 nm",
+       "0.18 nm",
+       ""
+      ],
+      [
+       "Nominal 454 nm",
+       "0.17 nm",
+       ""
+      ],
+      [
+       "Nominal 460 nm",
+       "0.17 nm",
+       ""
+      ],
+      [
+       "Nominal 536 nm",
+       "0.18 nm",
+       ""
+      ],
+      [
+       "Nominal 638 nm",
+       "0.18 nm",
+       ""
+      ],
+      [
+       "Didymium filter",
+       "",
+       ""
+      ],
+      [
+       "Nominal 431 nm",
+       "0.18 nm",
+       ""
+      ],
+      [
+       "Nominal 473 nm",
+       "0.17 nm",
+       ""
+      ],
+      [
+       "Nominal 513 nm",
+       "0.18 nm",
+       ""
+      ],
+      [
+       "Nominal 529 nm",
+       "0.17 nm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 275-01",
+       "key": "ASTM E275",
+       "family": "ASTM E275",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E275",
+     "family": "ASTM E275",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. เคมี (Chemical)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Spectrophotometer\nWavelength\nDidymium filter\nNominal 573 nm\nNominal 585 nm\nNominal 685 nm\nNominal 741 nm\nNominal 749 nm\nNominal 807 nm\nNominal 879 nm\nPhotometric\nat 235 nm\nNominal 0.0 A\nNominal 0.70 A\nat 257 nm\nNominal 0.0 A\nNominal 0.80 A",
+     "cmc": "0.18 nm\n0.18 nm\n0.17 nm\n0.18 nm\n0.17 nm\n0.18 nm\n0.18 nm\n0.007 5 A\n0.007 5 A\n0.007 5 A\n0.007 5 A",
+     "method": "based on\nASTM E 275-01",
+     "lines": [
+      [
+       "Spectrophotometer",
+       "",
+       "based on"
+      ],
+      [
+       "Wavelength",
+       "",
+       "ASTM E 275-01"
+      ],
+      [
+       "Didymium filter",
+       "",
+       ""
+      ],
+      [
+       "Nominal 573 nm",
+       "0.18 nm",
+       ""
+      ],
+      [
+       "Nominal 585 nm",
+       "0.18 nm",
+       ""
+      ],
+      [
+       "Nominal 685 nm",
+       "0.17 nm",
+       ""
+      ],
+      [
+       "Nominal 741 nm",
+       "0.18 nm",
+       ""
+      ],
+      [
+       "Nominal 749 nm",
+       "0.17 nm",
+       ""
+      ],
+      [
+       "Nominal 807 nm",
+       "0.18 nm",
+       ""
+      ],
+      [
+       "Nominal 879 nm",
+       "0.18 nm",
+       ""
+      ],
+      [
+       "Photometric",
+       "",
+       ""
+      ],
+      [
+       "at 235 nm",
+       "",
+       ""
+      ],
+      [
+       "Nominal 0.0 A",
+       "0.007 5 A",
+       ""
+      ],
+      [
+       "Nominal 0.70 A",
+       "0.007 5 A",
+       ""
+      ],
+      [
+       "at 257 nm",
+       "",
+       ""
+      ],
+      [
+       "Nominal 0.0 A",
+       "0.007 5 A",
+       ""
+      ],
+      [
+       "Nominal 0.80 A",
+       "0.007 5 A",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 275-01",
+       "key": "ASTM E275",
+       "family": "ASTM E275",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Spectrophotometer\nPhotometric (cont.)\nat 313 nm\nNominal 0.0 A\nNominal 0.30 A\nat 350 nm\nNominal 0.0 A\nNominal 0.60 A\nat 420 nm\nNominal 0.0 A\nNominal 0.50 A\nNominal 0.70 A\nNominal 1.0 A\nat 440 nm\nNominal 0.0 A\nNominal 0.50 A\nNominal 0.70 A\nNominal 1.0 A",
+     "cmc": "0.007 5 A\n0.007 5 A\n0.007 5 A\n0.007 5 A\n0.004 2 A\n0.004 2 A\n0.004 2 A\n0.004 2 A\n0.004 2 A\n0.004 2 A\n0.004 2 A\n0.004 2 A",
+     "method": "based on\nASTM E 275-01",
+     "lines": [
+      [
+       "Spectrophotometer",
+       "",
+       "based on"
+      ],
+      [
+       "Photometric (cont.)",
+       "",
+       "ASTM E 275-01"
+      ],
+      [
+       "at 313 nm",
+       "",
+       ""
+      ],
+      [
+       "Nominal 0.0 A",
+       "0.007 5 A",
+       ""
+      ],
+      [
+       "Nominal 0.30 A",
+       "0.007 5 A",
+       ""
+      ],
+      [
+       "at 350 nm",
+       "",
+       ""
+      ],
+      [
+       "Nominal 0.0 A",
+       "0.007 5 A",
+       ""
+      ],
+      [
+       "Nominal 0.60 A",
+       "0.007 5 A",
+       ""
+      ],
+      [
+       "at 420 nm",
+       "",
+       ""
+      ],
+      [
+       "Nominal 0.0 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 0.50 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 0.70 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 1.0 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "at 440 nm",
+       "",
+       ""
+      ],
+      [
+       "Nominal 0.0 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 0.50 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 0.70 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 1.0 A",
+       "0.004 2 A",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 275-01",
+       "key": "ASTM E275",
+       "family": "ASTM E275",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "Spectrophotometer\nPhotometric (cont.)\nat 465 nm\nNominal 0.0 A\nNominal 0.50 A\nNominal 0.70 A\nNominal 1.0 A\nat 546.1 nm\nNominal 0.0 A\nNominal 0.50 A\nNominal 0.70 A\nNominal 1.0 A\nat 590 nm\nNominal 0.0 A\nNominal 0.50 A\nNominal 0.70 A\nNominal 1.0 A",
+     "cmc": "0.004 2 A\n0.004 2 A\n0.004 2 A\n0.004 2 A\n0.004 2 A\n0.004 2 A\n0.004 2 A\n0.004 2 A\n0.004 2 A\n0.004 2 A\n0.004 2 A\n0.004 2 A",
+     "method": "based on\nASTM E 275-01",
+     "lines": [
+      [
+       "Spectrophotometer",
+       "",
+       "based on"
+      ],
+      [
+       "Photometric (cont.)",
+       "",
+       "ASTM E 275-01"
+      ],
+      [
+       "at 465 nm",
+       "",
+       ""
+      ],
+      [
+       "Nominal 0.0 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 0.50 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 0.70 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 1.0 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "at 546.1 nm",
+       "",
+       ""
+      ],
+      [
+       "Nominal 0.0 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 0.50 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 0.70 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 1.0 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "at 590 nm",
+       "",
+       ""
+      ],
+      [
+       "Nominal 0.0 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 0.50 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 0.70 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 1.0 A",
+       "0.004 2 A",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 275-01",
+       "key": "ASTM E275",
+       "family": "ASTM E275",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "Spectrophotometer\nPhotometric (cont.)\nat 635 nm\nNominal 0.0 A\nNominal 0.50 A\nNominal 0.70 A\nNominal 1.0 A",
+     "cmc": "0.004 2 A\n0.004 2 A\n0.004 2 A\n0.004 2 A",
+     "method": "based on\nASTM E 275-01",
+     "lines": [
+      [
+       "Spectrophotometer",
+       "",
+       "based on"
+      ],
+      [
+       "Photometric (cont.)",
+       "",
+       "ASTM E 275-01"
+      ],
+      [
+       "at 635 nm",
+       "",
+       ""
+      ],
+      [
+       "Nominal 0.0 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 0.50 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 0.70 A",
+       "0.004 2 A",
+       ""
+      ],
+      [
+       "Nominal 1.0 A",
+       "0.004 2 A",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 275-01",
+       "key": "ASTM E275",
+       "family": "ASTM E275",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E275",
+     "family": "ASTM E275",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

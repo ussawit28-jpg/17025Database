@@ -1,0 +1,260 @@
+{
+ "id": 1047,
+ "type": "testing",
+ "accreditation_no": "0673",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-053/DeCKXl90Br-date_time20250521_090527..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-053/DeCKXl90Br-date_time20250521_090527..pdf",
+  "sha256": "cf6c5b913cb905ab6d30c2f14df00ebb3a26729f2863723e4db0e2fdedd6570a",
+  "bytes": 112283
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0065",
+  "accreditation_no": "0673",
+  "issue_no": "4",
+  "valid_from": "24 มีนาคม พ.ศ. 2568",
+  "valid_to": "16 พฤษภาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. น้ำ\n(water)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Total Solids (TS)\n50 mg/L to 2 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 B",
+       "key": "APHA 2540B",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Total Dissolved Solids (TDS)\n50 mg/L to 3 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Total Hardness as CaCO3\n5 mg/L to 300 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2340 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2340 C",
+       "key": "APHA 2340C",
+       "family": "APHA 2340",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540B",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2340C",
+     "family": "APHA 2340",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. น้ำ (water)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- pH\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-H+B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-H+B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "2. น้ำเสีย\n(wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Total Dissolved Solids (TDS)\n50 mg/L to 3 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total Suspended Solids (TSS)\n10 mg/L to 3 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- pH\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-H+B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-H+B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (food and food products field)",
+   "product": "1.น้ำดื่ม\n(drinking water)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- pH\n5.0 to 9.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-H+B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-H+B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Total Hardness as CaCO3\n5 mg/L to 300 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2340 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2340 C",
+       "key": "APHA 2340C",
+       "family": "APHA 2340",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Total Solids (TS)\n50 mg/L to 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 B",
+       "key": "APHA 2540B",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Total Dissolved Solids (TDS)\n50 mg/L to 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2340C",
+     "family": "APHA 2340",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540B",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

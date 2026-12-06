@@ -1,0 +1,52 @@
+{
+ "id": 460,
+ "type": "testing",
+ "accreditation_no": "1674",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-985/BskStYMLdj-date_time20261106_111120.pdf/ขอบข่าย มก..pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-985/BskStYMLdj-date_time20261106_111120.pdf/ขอบข่าย มก..pdf",
+  "sha256": "af2cdac0bd1a24de2e620ce8e34554a6eb1b8c96023a4f79a5ca612b2c67b2f3",
+  "bytes": 96731
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0050",
+  "accreditation_no": "1674",
+  "issue_no": "1",
+  "valid_from": "19 ธันวาคม พ.ศ. 2565",
+  "valid_to": "18 ธันวาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. ดิน\n(Soils)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเป็นกรด-ด่าง\n(pH)\n4.0 - 10.0\n- สภาพการนำไฟฟ้า (อัตราส่วน 1:5)\n(Electrical Conductivity: EC (ratio 1:5))\n1413 ไมโครซีเมนต์ต่อเซนติเมตรถึง\n12880 ไมโครซีเมนต์ต่อเซนติเมตร\n(1413 µS/cm to 12880 µS/cm)\n1.413 เดซิซีเมนต์ต่อเมตรถึง\n12.88 เดซิซีเมนต์ต่อเมตร\n(1.413 dS/m to 12.88 dS/m)",
+     "method": "- Thomas, G.W., 1996. Soil pH\nand soil acidity. Methods of\nSoil Analysis: Part 3 Chemical\nMethods, pp.475-490.\n- Rhoades, J.D., 1996. Salinity:\nElectrical conductivity and\ntotal dissolved solids.\nMethods of Soil Analysis:\nPart 3 Chemical Methods,\npp.417-435.",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Thomas, G.W., 1996. Soil pH\nand soil acidity. Methods of\nSoil Analysis: Part 3 Chemical\nMethods, pp.475-490.",
+       "kind": "description"
+      },
+      {
+       "text": "Rhoades, J.D., 1996. Salinity:\nElectrical conductivity and\ntotal dissolved solids.\nMethods of Soil Analysis:\nPart 3 Chemical Methods,\npp.417-435.",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "id": 992,
+ "type": "testing",
+ "accreditation_no": "1791",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-170/13bxVWg4AC-date_time20241106_021104..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-170/13bxVWg4AC-date_time20241106_021104..pdf",
+  "sha256": "33d36dc08a7da3c5ee2fb4d353d301213e04b28aa1df8e6a6a8f7317dc2abc51",
+  "bytes": 122890
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0009",
+  "accreditation_no": "1791",
+  "issue_no": "1",
+  "valid_from": "24 ตุลาคม พ.ศ. 2567",
+  "valid_to": "23 ตุลาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กกล้าทรงแบนรีดเย็นเคลือบ\nสังกะสี โดยกรรมวิธีจุ่มร้อน\n(Galvanized steel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบแรงดึง\n(Tensile test)\n• ความเค้นคราก\n(Yield strength)\n• ความเค้นครากบน\n(Upper Yield strength)\n• ความเค้นครากล่าง\n(Lower Yield strength)\n• ความเค้นพิสูจน์ โดย\nOffset method\n(Proof strength by offset method)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความยืด\n(Elongation)",
+     "method": "- มอก. 2172 เล่ม 1-2565\n(TIS 2172 part 1 – 2565 (2022))\n- JIS Z 2241: 2022\n- ASTM E8/E8M: 2024\n- ISO 6892-1: 2019",
+     "standards": [
+      {
+       "raw": "มอก. 2172 เล่ม 1-2565 | TIS 2172 part 1 – 2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241: 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M: 2024",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1: 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กกล้าทรงแบนรีดเย็นเคลือบ\nสังกะสี โดยกรรมวิธีจุ่มร้อน (Galvanized steel)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบความแข็งแบบรอกเวลล์\n(Rockwell hardness test)\n• HR30TW\n• HRBW",
+     "method": "- ASTM E18: 2024",
+     "standards": [
+      {
+       "raw": "ASTM E18: 2024",
+       "key": "ASTM E18",
+       "family": "ASTM E18",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การทดสอบความหยาบผิว\n(Roughness test)\n• Roughness average (Ra)",
+     "method": "- DIN EN10049: 2014-03",
+     "standards": [
+      {
+       "raw": "DIN EN10049: 2014-03",
+       "key": "DIN EN 10049",
+       "family": "DIN EN 10049",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10049"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E18",
+     "family": "ASTM E18",
+     "role": "หลัก"
+    },
+    {
+     "key": "DIN EN 10049",
+     "family": "DIN EN 10049",
+     "role": "หลัก",
+     "aliases": [
+      "EN 10049"
+     ]
+    }
+   ]
+  }
+ ]
+}

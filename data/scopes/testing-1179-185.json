@@ -1,0 +1,244 @@
+{
+ "id": 185,
+ "type": "testing",
+ "accreditation_no": "1179",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_65_528/FazekVqG2e-date_time20230315_080358.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_65_528/FazekVqG2e-date_time20230315_080358.pdf",
+  "sha256": "277ca73fd05e67618bca762187dbf78d8c40f0141792f7980545f205db3caaba",
+  "bytes": 177397
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0118",
+  "accreditation_no": "1179",
+  "issue_no": "2",
+  "valid_from": "24 กุมภาพันธ์ พ.ศ. 2566",
+  "valid_to": "23 กุมภาพันธ์ พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เต้ารับไฟฟ้า\n(แรงดันไฟฟ้า ≤ 250 โวลต์,\nกระแสไฟฟ้า ≤ 16 แอมแปร์)\n(Socket-outlets (Rated voltage ≤ 250 V,\nRated current ≤ 16 A))",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "• พิกัด\n(Ratings)\n• การจำแนกประเภท\n(Classification)\n• มิติและการทดสอบ\n(Checking of dimensions)\n• การทำเครื่องหมายและฉลาก\n(Marking)\n• การป้องกันช็อกไฟฟ้า\n(Protection against electric shock)\n• การต่อลงดิน\n(Provision for earthing)\n• ขั้วต่อและขั้วต่อถาวร\n(Terminals and terminations)\n• การสร้างเต้ารับหยิบยกได้\n(Construction of portable socket-outlets)\n• การสร้างเต้ารับยึดกับที่\n(Construction of fixed socket-outlets)",
+     "method": "• มอก. 166-2549 อ้างอิง\nมอก. 2162-2547\n(TIS 166-2549 (2006) refer to\nTIS 2162-2547 (2004))\n• IEC60884-1 third edition\n2002-06",
+     "standards": [
+      {
+       "raw": "มอก. 166-2549 | TIS 166-2549 (2006)",
+       "key": "TIS 166",
+       "family": "TIS 166",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2162-2547 | TIS 2162-2547 (2004)",
+       "key": "TIS 2162",
+       "family": "TIS 2162",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC60884-1",
+       "key": "IEC 60884-1",
+       "family": "IEC 60884",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 166",
+     "family": "TIS 166",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2162",
+     "family": "TIS 2162",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 60884-1",
+     "family": "IEC 60884",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เต้ารับไฟฟ้า\n(แรงดันไฟฟ้า ≤ 250 โวลต์,\nกระแสไฟฟ้า ≤ 16 แอมแปร์) (Socket-outlets (Rated voltage ≤ 250 V,\nRated current ≤ 16 A))",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "• ความทนต่อการเสื่อมตามอายุ\nและความต้านทานต่อความชื้น\nยกเว้นข้อ 16.2\n(Resistance to ageing and resistance to\nhumidity except clause 16.2)\n• หน้าสัมผัสขั้วสายดิน\n(Operation of earthing contacts)\n• ความต้านทานของฉนวนและ\nความทนแรงดันไฟฟ้า\n( Insulation resistance and electric\nstrength)\n• อุณหภูมิที่เพิ่มขึ้น\n(Temperature rise)\n• ความสามารถตัดกระแส\n(Breaking capacity)\n• การใช้งานตามปกติ\n(Normal operation)\n• แรงที่ใช้ในการดึงเต้าเสียบ\n(Force necessary to withdraw the plug)\n• ความแข็งแรงทางกล\n(Mechanical strength)\n• ความทนความร้อน\n(Resistance to heat)",
+     "method": "• มอก. 166-2549 อ้างอิง\nมอก. 2162-2547\n(TIS 166-2549 (2006) refer to\nTIS 2162-2547 (2004))\n• IEC60884-1 third edition\n2002-06",
+     "standards": [
+      {
+       "raw": "มอก. 166-2549 | TIS 166-2549 (2006)",
+       "key": "TIS 166",
+       "family": "TIS 166",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2162-2547 | TIS 2162-2547 (2004)",
+       "key": "TIS 2162",
+       "family": "TIS 2162",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC60884-1",
+       "key": "IEC 60884-1",
+       "family": "IEC 60884",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• หมุดเกลียว ส่วนที่มีกระแสไฟฟ้า\nและจุดต่อ\n(Screws, current-carrying parts and\nconnections)\n• ระยะห่างตามผิวฉนวน ระยะห่าง\nในอากาศและระยะห่างผ่าน\nสารประกอบผนึก\n(Creepage distances, clearances and\ndistances through sealing compound)\n• ความทนของวัสดุฉนวนต่อความร้อน\nผิดปกติ ไฟ และการเกิดรอย\nยกเว้นข้อ 28.2\n(Resistance of insulating material\nto abnormal heat, to fire and to\ntracking except clause 28.2)\n• ความต้านทานการเป็นสนิม\n(Resistance to rusting)",
+     "method": "• มอก. 166-2549 อ้างอิง\nมอก. 2162-2547\n(TIS 166-2549 (2006) refer to\nTIS 2162-2547 (2004))\n• IEC60884-1 third edition\n2002-06",
+     "standards": [
+      {
+       "raw": "มอก. 166-2549 | TIS 166-2549 (2006)",
+       "key": "TIS 166",
+       "family": "TIS 166",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2162-2547 | TIS 2162-2547 (2004)",
+       "key": "TIS 2162",
+       "family": "TIS 2162",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC60884-1",
+       "key": "IEC 60884-1",
+       "family": "IEC 60884",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 166",
+     "family": "TIS 166",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2162",
+     "family": "TIS 2162",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 60884-1",
+     "family": "IEC 60884",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. สวิตช์ไฟฟ้า\n(แรงดันไฟฟ้า ≤ 250 โวลต์,\nกระแสไฟฟ้า ≤ 20 แอมแปร์)\n(Switches (Rated voltage ≤ 250 V,\nRated current ≤ 20 A))",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "• พิกัด\n(Ratings)\n• การจำแนกประเภท\n(Classification)\n• การทำเครื่องหมายและฉลาก\nและคำแนะนำ\n(Marking)\n• การป้องกันการช็อกไฟฟ้า\n(Protection against electric shock)\n• ขั้วต่อ\n(Terminals)\n• การสร้าง\n(Constructional requirements)\n• กลไก\n(Mechanism)\n• ความต้านทานต่อการเร่งอายุ\nและความต้านทานต่อความชื้น\nยกเว้นข้อ 15.2\n(Resistance to ageing and resistance\nto humidity except clause 15.2)\n• ความต้านทานฉนวน\nและความทนทานไฟฟ้า\n(Insulation resistance and electric\nstrength)\n• อุณหภูมิที่เพิ่มขึ้น\n(Temperature rise)",
+     "method": "• มอก. 824-2551\n(TIS 824-2551 (2008))\n• IEC60669-1 : 2003-3\nAmendment 2:2006-10",
+     "standards": [
+      {
+       "raw": "มอก. 824-2551 | TIS 824-2551 (2008)",
+       "key": "TIS 824",
+       "family": "TIS 824",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC60669-1 : 2003",
+       "key": "IEC 60669-1",
+       "family": "IEC 60669",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 824",
+     "family": "TIS 824",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60669-1",
+     "family": "IEC 60669",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. สวิตช์ไฟฟ้า\n(แรงดันไฟฟ้า ≤ 250 โวลต์,\nกระแสไฟฟ้า ≤ 20 แอมแปร์) (Switches (Rated voltage ≤ 250 V,\nRated current ≤ 20 A))",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "• ความสามารถต่อ\nและตัดกระแสไฟฟ้า\n(Making and breaking capacity)\n• การทำงานตามปกติ\n(Normal operation)\n• ความแข็งแรงทางกล\n(Mechanical strength)\n• ความต้านทานต่อความร้อน\n(Resistance to heat)\n• หมุดเกลียว ส่วนที่มีกระแสไฟฟ้า\nไหลผ่าน และสิ่งต่อ\n(Screws, current carrying parts and\nconnections)\n• ระยะห่างตามผิวฉนวน ระยะห่าง\nในอากาศ และระยะห่างผ่าน\nสารปิดผนึก\n(Creepage distances, clearances and\ndistances through sealing compound)",
+     "method": "• มอก. 824-2551\n(TIS 824-2551 (2008))\n• IEC60669-1 : 2003-3\nAmendment 2:2006-10",
+     "standards": [
+      {
+       "raw": "มอก. 824-2551 | TIS 824-2551 (2008)",
+       "key": "TIS 824",
+       "family": "TIS 824",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC60669-1 : 2003",
+       "key": "IEC 60669-1",
+       "family": "IEC 60669",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• ความต้านทานของวัสดุฉนวน\nต่อความร้อนผิดปกติ ต่อไฟ และ\nต่อการเกิดรอย ยกเว้นข้อ 24.2\n(Resistance of insulating material to\nabnormal heat, to fire and to tracking\nexcept clause 24.2)\n• ความต้านทานต่อการเป็นสนิม\n(Resistance to rusting)",
+     "method": "• มอก. 824-2551\n(TIS 824-2551 (2008))\n• IEC60669-1 : 2003-3\nAmendment 2:2006-10",
+     "standards": [
+      {
+       "raw": "มอก. 824-2551 | TIS 824-2551 (2008)",
+       "key": "TIS 824",
+       "family": "TIS 824",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC60669-1 : 2003",
+       "key": "IEC 60669-1",
+       "family": "IEC 60669",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 824",
+     "family": "TIS 824",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60669-1",
+     "family": "IEC 60669",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

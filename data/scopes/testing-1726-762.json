@@ -1,0 +1,131 @@
+{
+ "id": 762,
+ "type": "testing",
+ "accreditation_no": "1726",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-185/rgOWbFCFae-date_time20231010_071050..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-185/rgOWbFCFae-date_time20231010_071050..pdf",
+  "sha256": "6fa41b71ddce5421192f6269ad5df2d7ff2fc41cc5ba06f41ad227f73466d614",
+  "bytes": 83788
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0016",
+  "accreditation_no": "1726",
+  "issue_no": "1",
+  "valid_from": "11 กันยายน พ.ศ. 2566",
+  "valid_to": "10 กันยายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (chemical field)",
+   "product": "1. กาวอุตสาหกรรม\n• กาวยาง\n(rubber-based adhesive)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Solid content\n10.0% to 25.0% by weight",
+     "method": "- WI-LA-G03 based on\nASTM D1582-98\n(Reapprove 2017)",
+     "standards": [
+      {
+       "raw": "WI-LA-G03",
+       "key": "IN-HOUSE WI-LA-G03",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1582-98",
+       "key": "ASTM D1582",
+       "family": "ASTM D1582",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-LA-G03",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1582",
+     "family": "ASTM D1582",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (chemical field)",
+   "product": "• กาวน้ำ\n(water-based adhesive)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Solid content\n15.0% to 60.0% by weight",
+     "method": "- WI-LA-G03 based on\nASTM D1582-98\n(Reapprove 2017)",
+     "standards": [
+      {
+       "raw": "WI-LA-G03",
+       "key": "IN-HOUSE WI-LA-G03",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1582-98",
+       "key": "ASTM D1582",
+       "family": "ASTM D1582",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- pH\n4.0 to 10.0",
+     "method": "- WI-LA-G01 based on\nASTM E70-19",
+     "standards": [
+      {
+       "raw": "WI-LA-G01",
+       "key": "IN-HOUSE WI-LA-G01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E70-19",
+       "key": "ASTM E70",
+       "family": "ASTM E70",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-LA-G03",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1582",
+     "family": "ASTM D1582",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE WI-LA-G01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E70",
+     "family": "ASTM E70",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

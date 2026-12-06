@@ -1,0 +1,112 @@
+{
+ "id": 1116,
+ "type": "calibration",
+ "accreditation_no": "0525",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-307/kRQOo494uk-date_time20260501_010533..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-307/kRQOo494uk-date_time20260501_010533..pdf",
+  "sha256": "e054de35c7068436a319903d404dfdb75239e8e94a33dfe022482ec1cff4f985",
+  "bytes": 126451
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0029",
+  "accreditation_no": "0525",
+  "issue_no": "1",
+  "valid_from": "27 มีนาคม พ.ศ. 2569",
+  "valid_to": "26 มีนาคม พ.ศ. 2574",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "อุณหภูมิ (Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature controlled enclosure\n0 ºC to 50 ºC\nWater bath\n5 ºC to 100 ºC\nAutoclave\n110 ºC to 135 ºC",
+     "cmc": "0.50 ºC\n0.46 ºC\n1.1 ºC",
+     "method": "G-20-1/02-08 (E)\nBased on ASTM E715-80\n(2022)\nBased on BS 2646-1 : 2021",
+     "lines": [
+      [
+       "Temperature controlled enclosure",
+       "",
+       "G-20-1/02-08 (E)"
+      ],
+      [
+       "0 ºC to 50 ºC",
+       "0.50 ºC",
+       ""
+      ],
+      [
+       "Water bath",
+       "",
+       "Based on ASTM E715-80"
+      ],
+      [
+       "5 ºC to 100 ºC",
+       "0.46 ºC",
+       "(2022)"
+      ],
+      [
+       "Autoclave",
+       "",
+       "Based on BS 2646-1 : 2021"
+      ],
+      [
+       "110 ºC to 135 ºC",
+       "1.1 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "G-20-1/02-08",
+       "key": "IN-HOUSE G-20-1/02-08",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E715-80\n(2022)",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "BS 2646-1 : 2021",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE G-20-1/02-08",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

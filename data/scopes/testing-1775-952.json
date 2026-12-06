@@ -1,0 +1,138 @@
+{
+ "id": 952,
+ "type": "testing",
+ "accreditation_no": "1775",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-553/RoeKmg3oC5-date_time20240702_020718..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-553/RoeKmg3oC5-date_time20240702_020718..pdf",
+  "sha256": "31902283cfd7ba4944b7d7cbe1b7ce1c355fc19fa2bcd660f1e5024259e401cb",
+  "bytes": 127404
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0189",
+  "accreditation_no": "1775",
+  "issue_no": "1",
+  "valid_from": "24 มิถุนายน พ.ศ. 2567",
+  "valid_to": "23 มิถุนายน พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "น้ำมันเตา น้ำมันไพโรไลซิส และ\nน้ำมันสังเคราะห์\n(Fuel oil, pyrolysis oil and synthetic oil)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Flash point\n40.0 oC to 150.0 oC",
+     "method": "- ASTM D93-20\n(Procedure B)",
+     "standards": [
+      {
+       "raw": "ASTM D93-20",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Kinematic viscosity at 50 oC\n2.000 mm2/s to 195.0 mm2/s\n(2.000 cSt to 195.0 cSt)",
+     "method": "- ASTM D445-21ε2",
+     "standards": [
+      {
+       "raw": "ASTM D445-21ε2",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Sulfur content\n0.500 mass% to 5.00 mass%\n(0.500%wt. to 5.00%wt.)",
+     "method": "- ASTM D4294-21",
+     "standards": [
+      {
+       "raw": "ASTM D4294-21",
+       "key": "ASTM D4294",
+       "family": "ASTM D4294",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Relative density at 15.6/15.6 oC\n(60/60 oF)\n(Specific gravity at 15.6/15.6 oC\n(60/60 oF))\n0.800 0 to 1.100",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Density at 15 oC\n0.800 0 g/mL to 1.100 g/mL\n(0.800 0 g/cm3 to 1.100 g/cm3)\n(0.800 0 kg/L to 1.100 kg/L)",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Pour point\n-24 oC to 9 oC",
+     "method": "- ASTM D97-17b\n(Reapproved 2022)",
+     "standards": [
+      {
+       "raw": "ASTM D97-17b\n(Reapproved 2022)",
+       "key": "ASTM D97",
+       "family": "ASTM D97",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4294",
+     "family": "ASTM D4294",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D97",
+     "family": "ASTM D97",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

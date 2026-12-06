@@ -1,0 +1,64 @@
+{
+ "id": 1136,
+ "type": "testing",
+ "accreditation_no": "1851",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-285/7KECmQoEBl-date_time20260703_030730..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-285/7KECmQoEBl-date_time20260703_030730..pdf",
+  "sha256": "efd61ee11a3ed138da726e61450f56170575317f3a2ba3d1747651e0748e0e59",
+  "bytes": 143227
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0043",
+  "accreditation_no": "1851",
+  "issue_no": "1",
+  "valid_from": "28 พฤษภาคม พ.ศ. 2569",
+  "valid_to": "27 พฤษภาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "เครื่องใช้ไฟฟ้าภายในที่อยู่อาศัย\nเครื่องมือไฟฟ้า และเครื่องใช้ไฟฟ้า\nอื่น ๆ ที่คล้ายกัน\n(Household appliances, electric tools and\nsimilar apparatus)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Full test except radiated\nemission",
+     "method": "- CISPR 14-1 Edition 6.0\n2016-08\n- CISPR 14-1 Edition 7.0\n2020-09\n- EN 55014-1:2021",
+     "standards": [
+      {
+       "raw": "CISPR 14-1 Edition 6.0\n2016-08 | CISPR 14-1 Edition 7.0\n2020-09",
+       "key": "CISPR 14-1",
+       "family": "CISPR 14",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 55014-1:2021",
+       "key": "EN 55014-1",
+       "family": "EN 55014",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CISPR 14-1",
+     "family": "CISPR 14",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 55014-1",
+     "family": "EN 55014",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

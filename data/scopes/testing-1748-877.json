@@ -1,0 +1,104 @@
+{
+ "id": 877,
+ "type": "testing",
+ "accreditation_no": "1748",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-558/8qCDVMrJ36-date_time20240327_080307..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-558/8qCDVMrJ36-date_time20240327_080307..pdf",
+  "sha256": "5670ff4e1bbd5f08dd09724d490978f8bff7009cc26ce4f5e94cab165db5583e",
+  "bytes": 88890
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0110",
+  "accreditation_no": "1748",
+  "issue_no": "1",
+  "valid_from": "19 กุมภาพันธ์ พ.ศ. 2567",
+  "valid_to": "18 กุมภาพันธ์ พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (chemical field)",
+   "product": "สารกำจัดศัตรูพืช\n(pesticide)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Propiconazole\n120.0 g/L to 300.0 g/L",
+     "method": "- TM-QC-001 based on\nCIPAC Volume G, 2008\npart *408/EC/M, Page 134-135",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TM-QC-001 based on\nCIPAC Volume G, 2008\npart *408/EC/M, Page 134-135",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Difenoconazole\n120.0 g/L to 300.0 g/L",
+     "method": "- TM-QC-001 based on\nCIPAC Volume G, 2008\npart *408/EC/M, Page 134-135",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TM-QC-001 based on\nCIPAC Volume G, 2008\npart *408/EC/M, Page 134-135",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Pretilachlor\n240.0 g/L to 360.0 g/L",
+     "method": "- TM-QC-002 based on\nCIPAC Volume G, 2008\npart *408/EC/M, Page 134-135",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TM-QC-002 based on\nCIPAC Volume G, 2008\npart *408/EC/M, Page 134-135",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Pretilachlor\n240.0 g/L to 360.0 g/L",
+     "method": "- TM-QC-003 based on\nCIPAC Volume G, 2008\npart *408/EC/M, Page 134-135",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TM-QC-003 based on\nCIPAC Volume G, 2008\npart *408/EC/M, Page 134-135",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Pyribenzoxim\n16.0 g/L to 24.0 g/L",
+     "method": "- TM-QC-003 based on\nCIPAC Volume G, 2008\npart *408/EC/M, Page 134-135",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TM-QC-003 based on\nCIPAC Volume G, 2008\npart *408/EC/M, Page 134-135",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": 16,
+ "type": "testing",
+ "accreditation_no": "0159",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_168/psZkeHUKpQ-date_time20260924_110932.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_168/psZkeHUKpQ-date_time20260924_110932.pdf",
+  "sha256": "c95cab21f5a53231b598c9da195519c4e571699a237bca9db3ed71e1b05a221e",
+  "bytes": 131130
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "template_values": [
+   "certificate_no",
+   "accreditation_no"
+  ],
+  "issue_no": "1",
+  "valid_from": "23 กันยายน พ.ศ. 2569",
+  "valid_to": "22 กันยายน พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. Water and wastewater",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- pH\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Total solids (TS)\n100 mg/L to 5 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 B",
+       "key": "APHA 2540B",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Total dissolved solids (TDS)\n50 mg/L to 5 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540B",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. water and wastewater",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Total suspended solids (TSS)\n10 mg/L to 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Biological oxygen demand\n(BOD)\n2.0 mg/L to 800 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5210 B and 4500-O G",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5210 B a",
+       "key": "APHA 5210BA",
+       "family": "APHA 5210",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Chemical oxygen demand\n(COD)\n20 mg/L to 900 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5220 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5220 D",
+       "key": "APHA 5220D",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5210BA",
+     "family": "APHA 5210",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5220D",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

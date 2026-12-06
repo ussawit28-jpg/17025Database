@@ -1,0 +1,136 @@
+{
+ "id": 1081,
+ "type": "testing",
+ "accreditation_no": "1826",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-120/Gb0jDKAjre-date_time20250923_100919..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-120/Gb0jDKAjre-date_time20250923_100919..pdf",
+  "sha256": "9adac6cb8b5bcac1c240eadf199c805dd68757c6a2e37692e5e99b4234badd18",
+  "bytes": 118938
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0093",
+  "accreditation_no": "1826",
+  "issue_no": "1",
+  "valid_from": "17 กันยายน พ.ศ. 2568",
+  "valid_to": "16 กันยายน พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "Refractory concrete",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Cold crushing strength",
+     "method": "- API STANDARD 936 FIFTH\nEDITION, MARCH 2024\nRefer to ASTM C 133-24",
+     "standards": [
+      {
+       "raw": "API STANDARD 936",
+       "key": "API 936",
+       "family": "API 936",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 133-24",
+       "key": "ASTM C133",
+       "family": "ASTM C133",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Abrasion resistance",
+     "method": "- API STANDARD 936 FIFTH\nEDITION, MARCH 2024\nRefer to ASTM C 704/C 704M-\n15 (Reapproved 2022)•1",
+     "standards": [
+      {
+       "raw": "API STANDARD 936",
+       "key": "API 936",
+       "family": "API 936",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 704/C 704M",
+       "key": "ASTM C704",
+       "family": "ASTM C704",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Bulk density",
+     "method": "- API STANDARD 936 FIFTH\nEDITION, MARCH 2024\nRefer to ASTM C 134-95\n(Reapproved 2023)",
+     "standards": [
+      {
+       "raw": "API STANDARD 936",
+       "key": "API 936",
+       "family": "API 936",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 134-95\n(Reapproved 2023)",
+       "key": "ASTM C134",
+       "family": "ASTM C134",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Permanent linear change",
+     "method": "- API STANDARD 936 FIFTH\nEDITION, MARCH 2024\nRefer to ASTM C 113-14\n(Reapproved 2019)",
+     "standards": [
+      {
+       "raw": "API STANDARD 936",
+       "key": "API 936",
+       "family": "API 936",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 113-14\n(Reapproved 2019)",
+       "key": "ASTM C113",
+       "family": "ASTM C113",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "API 936",
+     "family": "API 936",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C133",
+     "family": "ASTM C133",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM C704",
+     "family": "ASTM C704",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM C134",
+     "family": "ASTM C134",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM C113",
+     "family": "ASTM C113",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

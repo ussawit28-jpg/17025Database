@@ -1,0 +1,423 @@
+{
+ "id": 171,
+ "type": "testing",
+ "accreditation_no": "0580",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_086/9o5yQvtzsV-date_time20260930_040911.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_086/9o5yQvtzsV-date_time20260930_040911.pdf",
+  "sha256": "96bf5ceec604e7c58ec368b3df300457322df89f98ca11de57cf62fb10a91bad",
+  "bytes": 295773
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0120",
+  "accreditation_no": "0580",
+  "issue_no": "6",
+  "valid_from": "23 กันยายน พ.ศ. 2569",
+  "valid_to": "15 สิงหาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "1. Gas oil, high and low speed\ndiesel",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Distillation\n160.0 oC to 370.0 oC\n- Density at 15 oC\n0.800 0 g/mL to 0.920 0 g/mL\n(800.0 kg/m3 to 920.0 kg/m3)\n- API gravity at 60/60 oF\n29.0 to 45.0\n- Sulfur content\n10 mg/kg to 1 000 mg/kg\n(0.0010%wt to 0.100%wt)\n- Cetane index\n- Pour point\n-18 oC to 30 oC\n- Cloud point\n-5 oC to 10 oC\n- Flash point\n40.0 oC to 90.0 oC\n- Kinematic viscosity at 40 oC\n2.000 mm2/s to 5.000 mm2/s\n- Sulfur content\n10 mg/kg to 100 mg/kg\n100 mg/kg to 1 000 mg/kg\n- Water content\n23 mg/kg to 1 000 mg/kg\n(0.0023%wt to 0.100%wt)",
+     "method": "- ASTM D86-23\n- ASTM D4052-22\n- ASTM D4052-22\n- ASTM D4294-21\n- ASTM D976-21\n- ASTM D4737-21\n- ASTM D97-17b\n(Reapproved 2022)\n- ASTM D2500-23\n- ASTM D93-20\n(Procedure A)\n- ASTM D445-21ε2\n- ASTM D5453-19a\n- ASTM D6304-20\n(Procedure A)",
+     "standards": [
+      {
+       "raw": "ASTM D86-23",
+       "key": "ASTM D86",
+       "family": "ASTM D86",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4294-21",
+       "key": "ASTM D4294",
+       "family": "ASTM D4294",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D976-21",
+       "key": "ASTM D976",
+       "family": "ASTM D976",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4737-21",
+       "key": "ASTM D4737",
+       "family": "ASTM D4737",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D97-17b\n(Reapproved 2022)",
+       "key": "ASTM D97",
+       "family": "ASTM D97",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2500-23",
+       "key": "ASTM D2500",
+       "family": "ASTM D2500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D93-20",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D445-21ε2",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D5453-19a",
+       "key": "ASTM D5453",
+       "family": "ASTM D5453",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D6304-20",
+       "key": "ASTM D6304",
+       "family": "ASTM D6304",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D86",
+     "family": "ASTM D86",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4294",
+     "family": "ASTM D4294",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D976",
+     "family": "ASTM D976",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4737",
+     "family": "ASTM D4737",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D97",
+     "family": "ASTM D97",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2500",
+     "family": "ASTM D2500",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5453",
+     "family": "ASTM D5453",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6304",
+     "family": "ASTM D6304",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "2. Aviation turbine fuels - Jet A-1\n3. Base oil\n4. Fuel oil",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Distillation\n146.0 oC to 370.0 oC\n- Density at 15 oC\n0.770 0 g/mL to 0.820 0 g/mL\n(770.0 kg/m3 to 820.0 kg/m3)\n- Sulfur content\n10 mg/kg to 1 000 mg/kg\n(0.0010%wt to 0.100%wt)\n- Density at 15 oC\n0.800 0 g/mL to 0.930 0 g/mL\n(800.0 kg/m3 to 930.0 kg/m3)\n- Kinematic viscosity at 40 oC\n7.500 mm2/s to 500.0 mm2/s\n- Kinematic viscosity at 100 oC\n3.000 mm2/s to 50.00 mm2/s\n- Viscosity index\n- Water content\n23 mg/kg to 1 000 mg/kg\n(0.0023%wt to 0.100%wt)\n- Density at 15 oC\n0.800 0 g/mL to 0.990 0 g/mL\n(800.0 kg/m3 to 990.0 kg/m3)\n- Sulfur content\n0.250 mass % to 1.00 mass %\n(0.250%wt to 1.00%wt)\n1.00 mass % to 4.00 mass %\n(1.00%wt to 4.00%wt)",
+     "method": "- ASTM D86-23\n- ASTM D4052-22\n- ASTM D4294-21\n- ASTM D4052-22\n- ASTM D445-21ε2\n- ASTM D445-21ε2\n- ASTM D2270-10\n(Reapproved 2016)\n- ASTM D6304-20\n(Procedure A)\n- ASTM D4052-22\n- ASTM D4294-21",
+     "standards": [
+      {
+       "raw": "ASTM D86-23",
+       "key": "ASTM D86",
+       "family": "ASTM D86",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4294-21",
+       "key": "ASTM D4294",
+       "family": "ASTM D4294",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D445-21ε2",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2270-10\n(Reapproved 2016)",
+       "key": "ASTM D2270",
+       "family": "ASTM D2270",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D6304-20",
+       "key": "ASTM D6304",
+       "family": "ASTM D6304",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D86",
+     "family": "ASTM D86",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4294",
+     "family": "ASTM D4294",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2270",
+     "family": "ASTM D2270",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6304",
+     "family": "ASTM D6304",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "4. Fuel oil 5. Biodiesel B100\n6. Condensate and crude oil",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Pour Point\n-18 oC to 30 oC\n- Flash Point\n40.0 oC to 90.0 oC\n- Kinematic viscosity at 50 oC\n60.00 mm2/s to 400.0 mm2/s\n- Aluminum plus silicon\n4 mg/kg to 500 mg/kg\n- Aluminum\n2 mg/kg to 250 mg/kg\n- Silicon\n2 mg/kg to 250 mg/kg\n- Density at 15 oC\n0.800 0 g/mL to 0.920 0 g/mL\n(800.0 kg/m3 to 920.0 kg/m3)\n- Flash Point\n100.0 oC to 300.0 oC\n- Arsenic\n102 µg/kg to 9 945 µg/kg\n- Mercury\n10 ng/g to 10 000 ng/g\n(10 µg/kg to 10 000 µg/kg)",
+     "method": "- ASTM D97-17b\n(Reapproved 2022)\n- ASTM D93-20\n(Procedure B)\n- ASTM D445-21ε2\n- AmSL-IM-026 based on\nIP 501-05\n- AmSL-IM-026 based on\nIP 501-05\n- AmSL-IM-026 based on\nIP 501-05\n- ASTM D4052-22\n- ASTM D93-20\n(Procedure C)\n- AmSL-IM-034 based on\nPetroleum Products Analysis\nDetermination of Arsenic\nGraphite Furnace Electrothermal\nAtomic Absorption Spectrometry,\nInstitute Francais Du Petrole,\nRev. 1, Date 8/12/93\n- UOP 938-20",
+     "standards": [
+      {
+       "raw": "ASTM D97-17b\n(Reapproved 2022)",
+       "key": "ASTM D97",
+       "family": "ASTM D97",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D93-20",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D445-21ε2",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IM-026",
+       "key": "IN-HOUSE IM-026",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IP 501-05",
+       "key": "IP 501",
+       "family": "IP 501",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UOP 938-20",
+       "key": "UOP 938",
+       "family": "UOP 938",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "AmSL-IM-034 based on\nPetroleum Products Analysis\nDetermination of Arsenic\nGraphite Furnace Electrothermal\nAtomic Absorption Spectrometry,\nInstitute Francais Du Petrole,\nRev. 1, Date 8/12/93",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D97",
+     "family": "ASTM D97",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE IM-026",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IP 501",
+     "family": "IP 501",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "UOP 938",
+     "family": "UOP 938",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (petrochemical field)",
+   "product": "1. Benzene",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Density at 15.56 oC\n0.860 0 g/mL to 0.890 0 g/mL\n(860.0 kg/m3 to 890.0 kg/m3)\n- Relative density at 15.56/15.56 oC\n0.860 0 to 0.890 0",
+     "method": "- ASTM D4052-22\n- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (petrochemical field)",
+   "product": "2. Methanol",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Density at 20 oC\n0.790 0 g/mL to 0.792 0 g/mL\n- Relative density at 20/20 oC\n(Specific gravity at 20/20 oC)\n0.791 0 to 0.793 0\n- Distillation\n64.0 oC to 65.0 oC\n- Water content\n0.0023%mass to 0.100%mass\n(0.0023%wt to 0.100%wt)\n(23 mg/kg to 1 000 mg/kg)",
+     "method": "- ASTM D4052-22\n- ASTM D4052-22\n- ASTM D1078-11\n(Reapproved 2019)\n- ASTM E1064-24",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1078-11\n(Reapproved 2019)",
+       "key": "ASTM D1078",
+       "family": "ASTM D1078",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E1064-24",
+       "key": "ASTM E1064",
+       "family": "ASTM E1064",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1078",
+     "family": "ASTM D1078",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1064",
+     "family": "ASTM E1064",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

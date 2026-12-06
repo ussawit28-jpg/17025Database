@@ -1,0 +1,326 @@
+{
+ "id": 949,
+ "type": "testing",
+ "accreditation_no": "0197",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-783/9ZdFuBPdN9-date_time20260811_110849.pdf/วาระที่ 69-1 กรมโรงงานอุตสาหกรรม ศูนย์วิจัยและเตือนภัยมลพิษโรงงานภาคตะวันตก.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-783/9ZdFuBPdN9-date_time20260811_110849.pdf/วาระที่ 69-1 กรมโรงงานอุตสาหกรรม ศูนย์วิจัยและเตือนภัยมลพิษโรงงานภาคตะวันตก.pdf",
+  "sha256": "c3c75fe1fd2aa1c8f82e6f7c4824fb1b78f72686c1b81ea2b1b25e3250476070",
+  "bytes": 182603
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 8,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0182",
+  "accreditation_no": "0197",
+  "issue_no": "3",
+  "valid_from": "27 กรกฎาคม พ.ศ. 2569",
+  "valid_to": "16 พฤษภาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. Wastewater",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- pH\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "-Total dissolved solids (TDS)\n100 mg/L to 20 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition 2023, part 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition 2023, part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Total suspended solids (TSS)\n5 mg/L to 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Biochemical oxygen demand\n(BOD)\n5 mg/L to 2 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 5210 B and part 4500-O G",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 5210 B a",
+       "key": "APHA 5210BA",
+       "family": "APHA 5210",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Biochemical oxygen demand\n(BOD)\n5 mg/L to 2 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 5210 B and part 4500-O C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 5210 B a",
+       "key": "APHA 5210BA",
+       "family": "APHA 5210",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Chemical oxygen demand\n(COD)\n40 mg/L to 4 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5220 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5220 C",
+       "key": "APHA 5220C",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Heavy metals",
+     "method": "- Standard Methods for the",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Methods for the",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Copper (Cu)\n0.05 mg/L to 2.0 mg/L\n• Chromium (Cr)\n0.05 mg/L to 2.0 mg/L\n• Manganese (Mn)\n0.05 mg/L to 5.0 mg/L",
+     "method": "Examination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 3120 B and part 3030 K",
+     "standards": [
+      {
+       "raw": "APHA, AWWA,\nWEF, 24th edition 2023,\npart 3120 B a",
+       "key": "APHA 3120BA",
+       "family": "APHA 3120",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Heavy metals (cont.)\n• Zinc (Zn)\n0.05 mg/L to 5.0 mg/L\n• Cadmium (Cd)\n0.02 mg/L to 1.0 mg/L\n• Nickel (Ni)\n0.02 mg/L to 1.0 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 3120 B and part 3030 K",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 3120 B a",
+       "key": "APHA 3120BA",
+       "family": "APHA 3120",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Color\n10 ADMI to 500 ADMI",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 2120 F",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 2120 F",
+       "key": "APHA 2120F",
+       "family": "APHA 2120",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5210BA",
+     "family": "APHA 5210",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5220C",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 3120BA",
+     "family": "APHA 3120",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2120F",
+     "family": "APHA 2120",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "2. เสียงในสิ่งแวดล้อม",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ระดับเสียง",
+     "method": "- ISO 1996-1 : 2016",
+     "standards": [
+      {
+       "raw": "ISO 1996-1 : 2016",
+       "key": "ISO 1996-1",
+       "family": "ISO 1996",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1996-1",
+     "family": "ISO 1996",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "2. เสียงในสิ่งแวดล้อม (environmental noise) - ระดับเสียงที่เกิดจากการ\nประกอบกิจการโรงงาน\n(sound level generated from\nfactory operation)\n- ระดับเสียงโดยทั่วไป\n(general sound level)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ระดับเสียง\n(sound level)\n• ระดับเสียงเฉลี่ย\n(equivalent A-weighted sound\npressure level: LAeq,T)\nLAeq,T 30.0 เดซิเบลเอ ถึง\n115.0 เดซิเบลเอ\n(LAeq,T 30.0 dB (A) to 115.0 dB (A))\n• ระดับเสียงสูงสุด\n(maximum sound level: Lmax)\nLmax 30.0 เดซิเบลเอ ถึง\n115.0 เดซิเบลเอ\n(Lmax 30.0 dB (A) to 115.0 dB (A))",
+     "method": "- ประกาศคณะกรรมการสิ่งแวดล้อม\nแห่งชาติ ฉบับที่ 15 (พ.ศ. 2540)\nเรื่อง กำหนดมาตรฐานระดับเสียง\nโดยทั่วไป ลงวันที่ 12 มีนาคม 2540\nและประกาศกรมควบคุมมลพิษ เรื่อง\nการคำนวณค่าระดับเสียง ลงวันที่\n11 สิงหาคม 2540\n(Notification of National Environmental\nBoard No. 15 (B.E. 2540 (1997)) on the\nDetermination of General Sound Level\nStandards, March 12, B.E. 2540 (1997) and\nNotification of the Pollution Control\nDepartment on the Calculation of Sound\nLevels, dated August 11, B.E. 2540 (1997))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศคณะกรรมการสิ่งแวดล้อม\nแห่งชาติ ฉบับที่ 15 (พ.ศ. 2540)\nเรื่อง กำหนดมาตรฐานระดับเสียง\nโดยทั่วไป ลงวันที่ 12 มีนาคม 2540\nและประกาศกรมควบคุมมลพิษ เรื่อง\nการคำนวณค่าระดับเสียง ลงวันที่\n11 สิงหาคม 2540\n(Notification of National Environmental\nBoard No. 15 (B.E. 2540 (1997)) on the\nDetermination of General Sound Level\nStandards, March 12, B.E. 2540 (1997) and\nNotification of the Pollution Control\nDepartment on the Calculation of Sound\nLevels, dated August 11, B.E. 2540 (1997))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "2. เสียงในสิ่งแวดล้อม",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- ค่าระดับการรบกวน",
+     "method": "- ISO 1996-1 : 2016",
+     "standards": [
+      {
+       "raw": "ISO 1996-1 : 2016",
+       "key": "ISO 1996-1",
+       "family": "ISO 1996",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1996-1",
+     "family": "ISO 1996",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "2. เสียงในสิ่งแวดล้อม (environmental noise) - ระดับเสียงที่เกิดจากการ\nประกอบกิจการโรงงาน\n(sound level generated from\nfactory operation)\n- ระดับเสียงโดยทั่วไป\n(general sound level)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- ค่าระดับการรบกวน (ต่อ)\n(noise level) (cont.)\n• ระดับเสียงพื้นฐาน\n(background sound level)\nL90 30.0 เดซิเบลเอ ถึง\n100.0 เดซิเบลเอ\n(L90 30.0 dB (A) to 100.0 dB (A))\n• ระดับเสียงขณะมีการรบกวน\n(rating level)\nLAeq,T 30.0 เดซิเบลเอ ถึง\n100.0 เดซิเบลเอ\n(LAeq,T 30.0 dB (A) to 100.0 dB (A))\n• ระดับการรบกวน\n(noise level)\n2.0 เดซิเบลเอ ถึง\n40.0 เดซิเบลเอ\n(2.0 dB (A) to 40.0 dB (A))",
+     "method": "- ประกาศคณะกรรมการสิ่งแวดล้อม\nแห่งชาติ ฉบับที่ 29 (พ.ศ. 2550)\nเรื่อง ค่าระดับเสียงรบกวน ลงวันที่\n29 มิถุนายน 2550 และประกาศ\nคณะกรรมการควบคุมมลพิษ เรื่อง\nวิธีการตรวจวัดระดับเสียงพื้นฐาน\nระดับเสียงขณะไม่มีการรบกวน การ\nตรวจวัดและคำนวณระดับเสียงขณะ\nมีการรบกวน การคำนวณค่าระดับ\nการรบกวน และแบบบันทึกการ\nตรวจวัดเสียงรบกวน พ.ศ. 2565\nลงวันที่ 21 กันยายน 2565\n(Notification of National Environmental\nBoard No. 29 (B.E. 2550 (2007)) on Noise\nLevel, dated June 29, B.E. 2550 (2007)\nand Notification of the Pollution Control\nDepartment on the Methods for\nMeasuring Background Sound Level,\nSound Level in the Absence of\nDisturbance, Measurement of Sound\nLevel in the Presence of Disturbance and\nRecord Form of Noise Measurement,\nB.E. 2565 (2022) dated 21 September,\nB.E. 2565 (2022))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศคณะกรรมการสิ่งแวดล้อม\nแห่งชาติ ฉบับที่ 29 (พ.ศ. 2550)\nเรื่อง ค่าระดับเสียงรบกวน ลงวันที่\n29 มิถุนายน 2550 และประกาศ\nคณะกรรมการควบคุมมลพิษ เรื่อง\nวิธีการตรวจวัดระดับเสียงพื้นฐาน\nระดับเสียงขณะไม่มีการรบกวน การ\nตรวจวัดและคำนวณระดับเสียงขณะ\nมีการรบกวน การคำนวณค่าระดับ\nการรบกวน และแบบบันทึกการ\nตรวจวัดเสียงรบกวน พ.ศ. 2565\nลงวันที่ 21 กันยายน 2565\n(Notification of National Environmental\nBoard No. 29 (B.E. 2550 (2007)) on Noise\nLevel, dated June 29, B.E. 2550 (2007)\nand Notification of the Pollution Control\nDepartment on the Methods for\nMeasuring Background Sound Level,\nSound Level in the Absence of\nDisturbance, Measurement of Sound\nLevel in the Presence of Disturbance and\nRecord Form of Noise Measurement,\nB.E. 2565 (2022) dated 21 September,\nB.E. 2565 (2022))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "3. บริเวณปฏิบัติงาน",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- ระดับเสียง",
+     "method": "- ISO 11202 : 2010",
+     "standards": [
+      {
+       "raw": "ISO 11202 : 2010",
+       "key": "ISO 11202",
+       "family": "ISO 11202",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 11202",
+     "family": "ISO 11202",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

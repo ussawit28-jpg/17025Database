@@ -1,0 +1,2017 @@
+{
+ "id": 138,
+ "type": "testing",
+ "accreditation_no": "0237",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_029/TkXHv8oqXy-date_time20260109_020142.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_029/TkXHv8oqXy-date_time20260109_020142.pdf",
+  "sha256": "329d792251d875b5917c5fb685647ba3b085cedac28b532bce6459988469e444",
+  "bytes": 376755
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 42,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0085",
+  "accreditation_no": "0237",
+  "issue_no": "6",
+  "valid_from": "24 พฤศจิกายน พ.ศ. 2568",
+  "valid_to": "10 ตุลาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "1. Toys",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Mechanical and physical\nproperties",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Sharp point",
+     "method": "- EN 71-1: 2014 + A1: 2018\nclause 8.12\n- ASTM F963-23 clause 4.9\n- US CPSC, Code of Federal\nRegulations, 16 CFR 1500.48\n- ISO 8124-1: 2022 clause 5.9\n- NM 300-1: 2002/ Err.3: 2008\nclause 5.9\n- AS/NZS ISO 8124.1: 2023\nclause 5.9\n- IS 9873 (part 1): 2019 clause 5.9",
+     "standards": [
+      {
+       "raw": "EN 71-1: 2014 + A1: 2018",
+       "key": "EN 71-1",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "16 CFR 1500.48",
+       "key": "CFR 1500.48",
+       "family": "CFR 1500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-1: 2022",
+       "key": "ISO 8124-1",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124.1: 2023",
+       "key": "AS/NZS ISO 8124.1",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124.1"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-1: 2002/ Err.3: 2008\nclause 5.9",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Mechanical and physical\nproperties (cont.)\n• Sharp edges",
+     "method": "- EN 71-1: 2014 + A1: 2018 clause 8.11\n- ASTM F963-23 clause 4.7\n- US CPSC, Code of Federal Regulations,\n16 CFR 1500.49\n- ISO 8124-1: 2022 clause 5.8\n- NM 300-1: 2002/ Err.3: 2008 clause 5.8\n- AS/NZS ISO 8124.1: 2023 clause 5.8\n- IS 9873 (part 1): 2019 clause 5.8",
+     "standards": [
+      {
+       "raw": "EN 71-1: 2014 + A1: 2018",
+       "key": "EN 71-1",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "16 CFR 1500.49",
+       "key": "CFR 1500.49",
+       "family": "CFR 1500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-1: 2022",
+       "key": "ISO 8124-1",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124.1: 2023",
+       "key": "AS/NZS ISO 8124.1",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124.1"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-1: 2002/ Err.3: 2008 clause 5.8",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Mechanical and physical\nproperties (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Small part",
+     "method": "- EN 71-1: 2014 + A1: 2018\nclause 8.2\n- ASTM F963-23 clause 4.6\n- US CPSC, Code of Federal\nRegulations, 16 CFR 1501\n- ISO 8124-1: 2022 clause 5.2\n- NM 300-1: 2002/ Err.3: 2008\nclause 5.2\n- AS/NZS ISO 8124.1: 2023\nclause 5.2\n- IS 9873 (part 1): 2019 clause 5.2",
+     "standards": [
+      {
+       "raw": "EN 71-1: 2014 + A1: 2018",
+       "key": "EN 71-1",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "16 CFR 1501",
+       "key": "CFR 1501",
+       "family": "CFR 1501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-1: 2022",
+       "key": "ISO 8124-1",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124.1: 2023",
+       "key": "AS/NZS ISO 8124.1",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124.1"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-1: 2002/ Err.3: 2008\nclause 5.2",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Mechanical and physical\nproperties (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Torque test",
+     "method": "- EN 71-1: 2014 + A1: 2018 clause 8.3\n- ASTM F963-23 clause 8.8\n- US CPSC, Code of Federal\nRegulations, 16 CFR 1500.50,1500.51\n(e), 1500.52 (e),1500.53 (e)\n- ISO 8124-1: 2022 clause 5.24.5\n- NM 300-1: 2002/ Err.3: 2008\nclause 5.25.5\n- AS/NZS ISO 8124.1: 2023\nclause 5.24.5\n- IS 9873 (part 1): 2019 clause 5.24.5",
+     "standards": [
+      {
+       "raw": "EN 71-1: 2014 + A1: 2018",
+       "key": "EN 71-1",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "16 CFR 1500.50",
+       "key": "CFR 1500.50",
+       "family": "CFR 1500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-1: 2022",
+       "key": "ISO 8124-1",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124.1: 2023",
+       "key": "AS/NZS ISO 8124.1",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124.1"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-1: 2002/ Err.3: 2008\nclause 5.25.5",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Mechanical and physical\nproperties (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Tension test",
+     "method": "- EN 71-1: 2014 + A1: 2018 clause 8.4\n- ASTM F963-23 clause 8.9\n- US CPSC, Code of Federal\nRegulations, 16 CFR1500.50, 1500.51\n(f), 1500.52 (f), 1500.53 (f)\n- ISO 8124-1: 2022 clause 5.24.6.1\n- NM 300-1: 2002/ Err.3: 2008 clause\n5.25.6.1\n- AS/NZS ISO 8124.1: 2023\nclause 5.24.6.1\n- IS 9873 (part 1): 2019 clause 5.24.6.1",
+     "standards": [
+      {
+       "raw": "EN 71-1: 2014 + A1: 2018",
+       "key": "EN 71-1",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "16 CFR1500.50",
+       "key": "CFR 1500.50",
+       "family": "CFR 1500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-1: 2022",
+       "key": "ISO 8124-1",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124.1: 2023",
+       "key": "AS/NZS ISO 8124.1",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124.1"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-1: 2002/ Err.3: 2008 clause\n5.25.6.1",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Mechanical and physical\nproperties (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Compression test",
+     "method": "- EN 71-1: 2014 + A1: 2018\nclause 8.8\n- ASTM F963-23 clause 8.10\n- US CPSC, Code of Federal\nRegulations, 16 CFR\n1500.50,1500.51 (g), 1500.52 (g),\n1500.53 (g)\n- ISO 8124-1: 2022 clause 5.24.7\n- NM 300-1: 2002/ Err.3: 2008\nclause 5.25.7\n- AS/NZS ISO 8124.1: 2023 clause\n5.24.7\n- IS 9873 (part 1): 2019 clause 5.24.7",
+     "standards": [
+      {
+       "raw": "EN 71-1: 2014 + A1: 2018",
+       "key": "EN 71-1",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "16 CFR\n1500.50",
+       "key": "CFR 1500.50",
+       "family": "CFR 1500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-1: 2022",
+       "key": "ISO 8124-1",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124.1: 2023",
+       "key": "AS/NZS ISO 8124.1",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124.1"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-1: 2002/ Err.3: 2008\nclause 5.25.7",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Mechanical and physical\nproperties (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Drop test",
+     "method": "- EN 71-1: 2014 + A1: 2018 clause 8.5\n- ASTM F963-23 clause 8.7.1\n- ISO 8124-1: 2022 clause 5.24.2\n- NM 300-1: 2002/ Err.3: 2008 clause\n5.25.2\n- AS/NZS ISO 8124.1: 2023 clause\n5.24.2\n- US CPSC, Code of Federal\nRegulations, 16 CFR 1500.50,1500.51\n(b), 1500.52 (b), 1500.53 (b)",
+     "standards": [
+      {
+       "raw": "EN 71-1: 2014 + A1: 2018",
+       "key": "EN 71-1",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-1: 2022",
+       "key": "ISO 8124-1",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124.1: 2023",
+       "key": "AS/NZS ISO 8124.1",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124.1"
+       ]
+      },
+      {
+       "raw": "16 CFR 1500.50",
+       "key": "CFR 1500.50",
+       "family": "CFR 1500",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-1: 2002/ Err.3: 2008 clause\n5.25.2",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Mechanical and physical\nproperties (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Impact test\n• Impact test for Toy\nwith magnet",
+     "method": "- EN 71-1: 2014 + A1: 2018 clause 8.7\n- ASTM F963-23 clause 8.7\n- ISO 8124-1: 2022 clause 5.33\n- AS/NZS ISO 8124.1: 2023 clause 5.33\n- IS 9873 (part 1): 2019 clause 5.33",
+     "standards": [
+      {
+       "raw": "EN 71-1: 2014 + A1: 2018",
+       "key": "EN 71-1",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-1: 2022",
+       "key": "ISO 8124-1",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124.1: 2023",
+       "key": "AS/NZS ISO 8124.1",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124.1"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Projections",
+     "method": "- EN 71-1: 2014 + A1: 2018 clause 4.9\n- ASTM F963-23 clause 4.8\n- ISO 8124-1: 2022 clause 4.8\n- NM 300-1: 2002/ Err.3: 2008\nclause 4.8\n- AS/NZS ISO 8124.1: 2023 clause 4.8\n- IS 9873 (part 1): 2019 clause 4.8",
+     "standards": [
+      {
+       "raw": "EN 71-1: 2014 + A1: 2018",
+       "key": "EN 71-1",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-1: 2022",
+       "key": "ISO 8124-1",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124.1: 2023",
+       "key": "AS/NZS ISO 8124.1",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124.1"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-1: 2002/ Err.3: 2008\nclause 4.8",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Mechanical and physical\nproperties (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Accessibility of part or\ncomponent",
+     "method": "- EN 71-1: 2014 + A1: 2018 clause 8.10\n- ASTM F963-23 clause 3.1.2\n- US CPSC, Code of Federal Regulation,\n16 CFR 1500.48 (c), 1500.49 (c)\n- ISO 8124-1: 2022 clause 5.7\n- NM 300-1: 2002/ Err.3: 2008 clause 5.7\n- AS/NZS ISO 8124.1: 2023 clause 5.7\n- IS 9873 (part 1): 2019 clause 5.7",
+     "standards": [
+      {
+       "raw": "EN 71-1: 2014 + A1: 2018",
+       "key": "EN 71-1",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "16 CFR 1500.48",
+       "key": "CFR 1500.48",
+       "family": "CFR 1500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-1: 2022",
+       "key": "ISO 8124-1",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124.1: 2023",
+       "key": "AS/NZS ISO 8124.1",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124.1"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-1: 2002/ Err.3: 2008 clause 5.7",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Wheel axle assembly",
+     "method": "- ASTM F963-23 clause 4.17",
+     "standards": [
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Cup shaped objects",
+     "method": "- EN 71-1: 2014 + A1: 2018 clause 5.12\n- ASTM F963-23 clause 4.36",
+     "standards": [
+      {
+       "raw": "EN 71-1: 2014 + A1: 2018",
+       "key": "EN 71-1",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Entrapment - openings\nin rigid materials",
+     "method": "- ASTM F963-23 clause 4.18\n- ISO 8124-1: 2022 clause 4.13.1\n- NM 300-1: 2002/ Err.3: 2008 clause 4.13\n- AS/NZS ISO 8124.1: 2023 clause 4.13.1\n- IS 9873 (part 1): 2019 clause 4.13.1",
+     "standards": [
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-1: 2022",
+       "key": "ISO 8124-1",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124.1: 2023",
+       "key": "AS/NZS ISO 8124.1",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124.1"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-1: 2002/ Err.3: 2008 clause 4.13",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Mechanical and physical\nproperties (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• Flammability",
+     "method": "- ASTM F963-23 clause 4.2\n- US CPSC, Code of Federal Regulation,\n16 CFR 1500.44\n- EN71-2: 2020 clause 4.1(exclude\nflammable gel & liquid)\n- ISO 8124-2: 2023 clause 4.1 (exclude\nflammable gel & liquid)\n- AS/NZS ISO 8124.2: 2023 clause 4.1\n(exclude flammable gel & liquid)\n- IS 9873 (Part2): 2017 clause 4.1\n(exclude flammable gel & liquid)\n- NM 300-2: 2002 clause 4.1 (exclude\nflammable gel & liquid)\n- Health Canada, Toy regulation\nSOR/2011-17 (Section 21) using method\nof ISO 8124-2: 2023 clause 4.1 (exclude\nflammable gel & liquid)",
+     "standards": [
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "16 CFR 1500.44",
+       "key": "CFR 1500.44",
+       "family": "CFR 1500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN71-2: 2020",
+       "key": "EN 71-2",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-2: 2023",
+       "key": "ISO 8124-2",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124.2: 2023",
+       "key": "AS/NZS ISO 8124.2",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124.2"
+       ]
+      },
+      {
+       "raw": "IS 9873 (Part2): 2017",
+       "key": "IS 9873(PART2)",
+       "family": "IS 9873(PART2)",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-2: 2002 clause 4.1 (exclude\nflammable gel & liquid)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Mechanical and physical\nproperties (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• Thickness of plastic films,\nsheeting and bags",
+     "method": "- ASTM F963-23 clause 4.12\n- EN 71-1: 2014 + A1: 2018 clause 4.3,\n5.3, 8.25\n- ISO 8124-1: 2022 clause 4.10, 5.10\n- AS/NZS ISO 8124.1: 2023 clause\n4.10, 5.10\n- IS 9873 (part 1): 2019 clause 4.10,\n5.10\n- NM 300-1: 2002/ Err.3: 2008 clause\n4.10, 5.10",
+     "standards": [
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 71-1: 2014 + A1: 2018",
+       "key": "EN 71-1",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-1: 2022",
+       "key": "ISO 8124-1",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124.1: 2023",
+       "key": "AS/NZS ISO 8124.1",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124.1"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-1: 2002/ Err.3: 2008 clause\n4.10, 5.10",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Test methods\n• Normal use testing",
+     "method": "- ASTM F963-23 clause 8.5",
+     "standards": [
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• Abuse testing\n• Magnet",
+     "method": "- ASTM F963-23 clause 8.6\n- EN 71-1: 2014 + A1: 2018 clause 4.23,\n8.34, 8.35\n- ASTM F963-23 clause 4.38, 8.25\n- ISO 8124-1:2022 clause 4.31,5.31,5.32\n- AS/NZS ISO 8124. 1:2023 clause 4.31,\n5.31, 5.32\n- IS 9873 (part 1): 2019 clause 4.31, 5.31,\n5.32",
+     "standards": [
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 71-1: 2014 + A1: 2018",
+       "key": "EN 71-1",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-1:2022",
+       "key": "ISO 8124-1",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124",
+       "key": "AS/NZS ISO 8124",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Migration of certain elements:\nSurface coating",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Antimony (Sb)\nLimit of Quantitation:\n5 mg/kg sample\n• Arsenic (As)\nLimit of Quantitation:\n5 mg/kg sample\n• Barium (Ba)\nLimit of Quantitation:\n5 mg/kg sample\n• Cadmium (Cd)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Chromium (Cr)\nLimit of Quantitation:\n2.0 mg/kg sample",
+     "method": "- ISO 8124-3: 2020/ Amd.1: 2023\nclause 9.1\n- NM 300-3: 2002/ERR.1: 2007\nclause 1.10\n- AS/NZS ISO 8124-3: 2021 Amd\n1:2023 clause 9.1\n- IS 9873 (part 3): 2020 clause 9.1",
+     "standards": [
+      {
+       "raw": "ISO 8124-3: 2020",
+       "key": "ISO 8124-3",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124-3: 2021",
+       "key": "AS/NZS ISO 8124-3",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124-3"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-3: 2002/ERR.1: 2007\nclause 1.10",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Migration of certain elements:\nSurface coating (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• Lead (Pb)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Mercury (Hg)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Selenium (Se)\nLimit of Quantitation:\n5 mg/kg sample",
+     "method": "- ISO 8124-3: 2020/ Amd.1: 2023\nclause 9.1\n- NM 300-3: 2002/ERR.1: 2007\nclause 1.10\n- AS/NZS ISO 8124-3: 2021 Amd\n1:2023 clause 9.1\n- IS 9873 (part 3): 2020 clause 9.1",
+     "standards": [
+      {
+       "raw": "ISO 8124-3: 2020",
+       "key": "ISO 8124-3",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124-3: 2021",
+       "key": "AS/NZS ISO 8124-3",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124-3"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-3: 2002/ERR.1: 2007\nclause 1.10",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- Migration of certain elements:\nMetal\n• Antimony (Sb)\nLimit of Quantitation:\n5 mg/kg sample\n• Arsenic (As)\nLimit of Quantitation:\n5 mg/kg sample\n• Barium (Ba)\nLimit of Quantitation:\n5 mg/kg sample\n• Cadmium (Cd)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Chromium (Cr)\nLimit of Quantitation:\n2.0 mg/kg sample",
+     "method": "- ISO 8124-3: 2020/ Amd.1: 2023\nclause 9.5\n- NM 300-3: 2002/ERR.1: 2007\nclause 1.14\n- AS/NZS ISO 8124-3: 2021 Amd\n1:2023 clause 9.5\n- IS 9873 (part 3): 2020 clause 9.5",
+     "standards": [
+      {
+       "raw": "ISO 8124-3: 2020",
+       "key": "ISO 8124-3",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124-3: 2021",
+       "key": "AS/NZS ISO 8124-3",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124-3"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-3: 2002/ERR.1: 2007\nclause 1.14",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- Migration of certain elements:\nMetal\n• Lead (Pb)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Mercury (Hg)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Selenium (Se)\nLimit of Quantitation:\n5 mg/kg sample",
+     "method": "- ISO 8124-3: 2020/ Amd.1: 2023\nclause 9.5\n- NM 300-3: 2002/ERR.1: 2007\nclause 1.14\n- AS/NZS ISO 8124-3: 2021 Amd\n1:2023 clause 9.5\n- IS 9873 (part 3): 2020 clause 9.5",
+     "standards": [
+      {
+       "raw": "ISO 8124-3: 2020",
+       "key": "ISO 8124-3",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124-3: 2021",
+       "key": "AS/NZS ISO 8124-3",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124-3"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-3: 2002/ERR.1: 2007\nclause 1.14",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- Migration of certain elements:\nPlastic and surface coating\n• Antimony (Sb)\nLimit of Quantitation:\n5 mg/kg sample\n• Arsenic (As)\nLimit of Quantitation:\n5 mg/kg sample\n• Barium (Ba)\nLimit of Quantitation:\n5 mg/kg sample\n• Cadmium (Cd)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Chromium (Cr)\nLimit of Quantitation:\n2.0 mg/kg sample",
+     "method": "- EN 71-3: 2019 + A2: 2024\n(category III) clause 8.1.3.3",
+     "standards": [
+      {
+       "raw": "EN 71-3: 2019 + A2: 2024",
+       "key": "EN 71-3",
+       "family": "EN 71",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- Migration of certain elements:\nPlastic and surface coating (cont.)\n• Lead (Pb)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Mercury (Hg)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Selenium (Se)\nLimit of Quantitation:\n5 mg/kg sample\n• Aluminum (Al)\nLimit of Quantitation:\n5 mg/kg sample",
+     "method": "- EN 71-3: 2019 + A2: 2024\n(category III) clause 8.1.3.3",
+     "standards": [
+      {
+       "raw": "EN 71-3: 2019 + A2: 2024",
+       "key": "EN 71-3",
+       "family": "EN 71",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Migration of certain elements:\nPlastic and surface coating (cont.)\n• Boron (B)\nLimit of Quantitation:\n5 mg/kg sample\n• Cobalt (Co)\nLimit of Quantitation:\n5 mg/kg sample\n• Copper (Cu)\nLimit of Quantitation:\n5 mg/kg sample\n• Manganese (Mn)\nLimit of Quantitation:\n5 mg/kg sample",
+     "method": "- EN 71-3: 2019 + A2: 2024\n(category III) clause 8.1.3.3",
+     "standards": [
+      {
+       "raw": "EN 71-3: 2019 + A2: 2024",
+       "key": "EN 71-3",
+       "family": "EN 71",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Migration of certain elements:\nPlastic and surface coating (cont.)\n• Nickel (Ni)\nLimit of Quantitation:\n5 mg/kg sample\n• Tin (Sn)\nLimit of Quantitation:\n2.5 mg/kg sample\n• Strontium (Sr)\nLimit of Quantitation:\n2.5 mg/kg sample\n• Zinc (Zn)\nLimit of Quantitation:\n5 mg/kg sample",
+     "method": "- EN 71-3: 2019 + A2: 2024\n(category III) clause 8.1.3.3",
+     "standards": [
+      {
+       "raw": "EN 71-3: 2019 + A2: 2024",
+       "key": "EN 71-3",
+       "family": "EN 71",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Migration of certain elements:\nMetal\n• Antimony (Sb)\nLimit of Quantitation:\n5 mg/kg sample\n• Arsenic (As)\nLimit of Quantitation:\n5 mg/kg sample\n• Barium (Ba)\nLimit of Quantitation:\n5 mg/kg sample\n• Cadmium (Cd)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Chromium (Cr)\nLimit of Quantitation:\n2.0 mg/kg sample",
+     "method": "-\n- EN 71-3: 2019 + A2: 2024\n(category III) clause 8.1.3.1",
+     "standards": [
+      {
+       "raw": "EN 71-3: 2019 + A2: 2024",
+       "key": "EN 71-3",
+       "family": "EN 71",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- Migration of certain elements:\nMetal\n• Lead (Pb)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Mercury (Hg)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Selenium (Se)\nLimit of Quantitation:\n5 mg/kg sample\n• Aluminum (Al)\nLimit of Quantitation:\n5 mg/kg sample",
+     "method": "- EN 71-3: 2019 + A2: 2024\n(category III) clause 8.1.3.1",
+     "standards": [
+      {
+       "raw": "EN 71-3: 2019 + A2: 2024",
+       "key": "EN 71-3",
+       "family": "EN 71",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "- Migration of certain elements: Metal\n• Boron (B)\nLimit of Quantitation:\n5 mg/kg sample\n• Cobalt (Co)\nLimit of Quantitation:\n5 mg/kg sample\n• Copper (Cu)\nLimit of Quantitation:\n5 mg/kg sample\n• Manganese (Mn)\nLimit of Quantitation:\n5 mg/kg sample",
+     "method": "- EN 71-3: 2019 + A2: 2024\n(category III) clause 8.1.3.1",
+     "standards": [
+      {
+       "raw": "EN 71-3: 2019 + A2: 2024",
+       "key": "EN 71-3",
+       "family": "EN 71",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- Migration of certain elements:\nMetal\n• Nickel (Ni)\nLimit of Quantitation:\n5 mg/kg sample\n• Tin (Sn)\nLimit of Quantitation:\n2.5 mg/kg sample\n• Strontium (Sr)\nLimit of Quantitation:\n2.5 mg/kg sample\n• Zinc (Zn)\nLimit of Quantitation:\n5 mg/kg sample",
+     "method": "- EN 71-3: 2019 + A2: 2024\n(category III) clause 8.1.3.1",
+     "standards": [
+      {
+       "raw": "EN 71-3: 2019 + A2: 2024",
+       "key": "EN 71-3",
+       "family": "EN 71",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "- Total Lead\n• Paint and similar surface\ncoating materials\nLimit of Quantitation:\n0.002% by weight\n• Limit of Quantitation:\n0.0005% by weight",
+     "method": "- US CPSC, Code of Federal\nRegulations, 16 CFR part 1303 using\nmethods of AOAC974.02, 18th\nedition, 2006 and\nASTM E1613-04\n- US CPSC-CH-E1003-09.1: 2011\n- Health Canada, Toy regulation\nSOR/2011-17 (section 23 A) using\nmethod of US CPSC-CH-E1003-\n09.1: 2011",
+     "standards": [
+      {
+       "raw": "16 CFR part 1303",
+       "key": "CFR 1303",
+       "family": "CFR 1303",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC974.02",
+       "key": "AOAC 974.02",
+       "family": "AOAC 974.02",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E1613-04",
+       "key": "ASTM E1613",
+       "family": "ASTM E1613",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US CPSC-CH-E1003-09.1: 2011",
+       "key": "CPSC CH-E1003-09.1",
+       "family": "CPSC CH-E1003-09.1",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Health Canada, Toy regulation\nSOR/2011-17 (section 23 A) using\nmethod of US CPSC-CH-E1003-\n09.1: 2011",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "• Metal substrate\nLimit of Quantitation:\n0.0025% by weight",
+     "method": "- US CPSC-CH-E1001-8.3: 2012\n- ASTM F963-23 clause 8.3.1 with\nreference to clause 4.3.5.2 (2) (a)\nand US CPSC-CH-E1001-08.3: 2012",
+     "standards": [
+      {
+       "raw": "US CPSC-CH-E1001-8.3: 2012",
+       "key": "CPSC CH-E1001-8.3",
+       "family": "CPSC CH-E1001-8.3",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US CPSC-CH-E1001-08.3: 2012",
+       "key": "CPSC CH-E1001-08.3",
+       "family": "CPSC CH-E1001-08.3",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "- Total Lead\n• Non metal substrate\nLimit of Quantitation:\n0.0017 % by weight\n- Soluble migrated elements:\nPaint and similar surface\ncoating materials\n• Antimony (Sb)\nLimit of Quantitation:\n5 mg/kg sample\n• Arsenic (As)\nLimit of Quantitation:\n5 mg/kg sample",
+     "method": "- US CPSC-CH-E1002-8.3: 2012\nclause 2A and clause 3\n- ASTM F963-23 clause 8.3.1 with\nreference to clause 4.3.5.2 (2)(a)\nand US CPSC-CH-E1002-08.3:\n2012 clause 2A and clause 3\n- ASTM F963-23 clause 8.3.2, 8.3.3\nand 8.3.4 with reference to\nclause 4.3.5.1(2)",
+     "standards": [
+      {
+       "raw": "US CPSC-CH-E1002-8.3: 2012",
+       "key": "CPSC CH-E1002-8.3",
+       "family": "CPSC CH-E1002-8.3",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US CPSC-CH-E1002-08.3:\n2012",
+       "key": "CPSC CH-E1002-08.3",
+       "family": "CPSC CH-E1002-08.3",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- Soluble migrated elements:\nPaint and similar surface coating\nmaterials (cont.)\n• Barium (Ba)\nLimit of Quantitation:\n5 mg/kg sample\n• Cadmium (Cd)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Chromium (Cr)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Lead (Pb)\nLimit of Quantitation:\n2.0 mg/kg sample",
+     "method": "- ASTM F963-23 clause 8.3.2, 8.3.3\nand 8.3.4 with reference to clause\n4.3.5.1(2)",
+     "standards": [
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "- Soluble migrated elements:\nPaint and similar surface coating\nmaterials (cont.)\n• Mercury (Hg)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Selenium (Se)\nLimit of Quantitation:\n5 mg/kg sample\n- Substrate materials: polymeric\nand similar materials\n• Antimony (Sb)\nLimit of Quantitation:\n5 mg/kg sample\n• Arsenic (As)\nLimit of Quantitation:\n5 mg/kg sample",
+     "method": "- ASTM F963-23 clause 8.3.2, 8.3.3\nand 8.3.4 with reference to\nclause 4.3.5.1(2)\n- ASTM F963-23 clause 8.3.5.4\nwith reference to\nclause 4.3.5.2 (2) (b)",
+     "standards": [
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 28,
+     "parameter": "- Soluble migrated elements:\nSubstrate materials: polymeric\nand similar materials (cont.)\n• Barium (Ba)\nLimit of Quantitation:\n5 mg/kg sample\n• Cadmium (Cd)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Chromium (Cr)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Lead (Pb)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Mercury (Hg)\nLimit of Quantitation:\n2.0 mg/kg sample",
+     "method": "- ASTM F963-23 clause 8.3.5.4\nwith reference to\nclause 4.3.5.2 (2) (b)",
+     "standards": [
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EN 71-1",
+     "family": "EN 71",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F963",
+     "family": "ASTM F963",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1500.48",
+     "family": "CFR 1500",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 8124-1",
+     "family": "ISO 8124",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS ISO 8124.1",
+     "family": "ISO 8124",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 8124.1"
+     ]
+    },
+    {
+     "key": "IS 9873",
+     "family": "IS 9873",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1500.49",
+     "family": "CFR 1500",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1501",
+     "family": "CFR 1501",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1500.50",
+     "family": "CFR 1500",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1500.44",
+     "family": "CFR 1500",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 71-2",
+     "family": "EN 71",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 8124-2",
+     "family": "ISO 8124",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS ISO 8124.2",
+     "family": "ISO 8124",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 8124.2"
+     ]
+    },
+    {
+     "key": "IS 9873(PART2)",
+     "family": "IS 9873(PART2)",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS ISO 8124",
+     "family": "ISO 8124",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 8124"
+     ]
+    },
+    {
+     "key": "ISO 8124-3",
+     "family": "ISO 8124",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS ISO 8124-3",
+     "family": "ISO 8124",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 8124-3"
+     ]
+    },
+    {
+     "key": "EN 71-3",
+     "family": "EN 71",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1303",
+     "family": "CFR 1303",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 974.02",
+     "family": "AOAC 974.02",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1613",
+     "family": "ASTM E1613",
+     "role": "หลัก"
+    },
+    {
+     "key": "CPSC CH-E1003-09.1",
+     "family": "CPSC CH-E1003-09.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "CPSC CH-E1001-8.3",
+     "family": "CPSC CH-E1001-8.3",
+     "role": "หลัก"
+    },
+    {
+     "key": "CPSC CH-E1001-08.3",
+     "family": "CPSC CH-E1001-08.3",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "CPSC CH-E1002-8.3",
+     "family": "CPSC CH-E1002-8.3",
+     "role": "หลัก"
+    },
+    {
+     "key": "CPSC CH-E1002-08.3",
+     "family": "CPSC CH-E1002-08.3",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "1. ของเล่น (Toys)",
+   "page": 29,
+   "rows": [
+    {
+     "page": 29,
+     "parameter": "- Soluble migrated elements\n• Substrate materials: polymeric\nand similar materials\n• Selenium (Se)\nLimit of Quantitation:\n5 mg/kg sample",
+     "method": "- ASTM F963-23 clause 8.3.5.4 with\nreference to clause 4.3.5.2 (2) (b)",
+     "standards": [
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 29,
+     "parameter": "• Soluble Cadmium: metallic:\nsmall parts\nLimit of Quantitation:\n8 µg",
+     "method": "- ASTM F963-23 clause 8.3.5.5 (3)\nwith reference to clause 4.3.5.2\n(2) (c) and US CPSC-CH-E1004-11:\n2011",
+     "standards": [
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US CPSC-CH-E1004-11:\n2011",
+       "key": "CPSC CH-E1004-11",
+       "family": "CPSC CH-E1004-11",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 29,
+     "parameter": "- Phthalates\n• Dibutyl phthalate (DBP)\nLimit of Quantitation:\n0.006% by weight",
+     "method": "- US CPSC-CH-C1001-09.4: 2018",
+     "standards": [
+      {
+       "raw": "US CPSC-CH-C1001-09.4: 2018",
+       "key": "CPSC CH-C1001-09.4",
+       "family": "CPSC CH-C1001-09.4",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM F963",
+     "family": "ASTM F963",
+     "role": "หลัก"
+    },
+    {
+     "key": "CPSC CH-E1004-11",
+     "family": "CPSC CH-E1004-11",
+     "role": "หลัก"
+    },
+    {
+     "key": "CPSC CH-C1001-09.4",
+     "family": "CPSC CH-C1001-09.4",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "1. Toys",
+   "page": 30,
+   "rows": [
+    {
+     "page": 30,
+     "parameter": "- Phthalates\n• Diisobutyl phthalate (DiBP)\nLimit of Quantitation:\n0.006% by weight\n• Butyl benzyl phthalate (BBP)\nLimit of Quantitation:\n0.006% by weight\n• Di-n-hexyl phthalate\n(DnHP/DHEXP)\nLimit of Quantitation:\n0.006% by weight\n• Diethyl hexyl phthalate (DEHP)\nLimit of Quantitation:\n0.006% by weight\n• Diisononyl phthalate (DINP)\nLimit of Quantitation:\n0.012% by weight",
+     "method": "- US CPSC-CH-C1001-09.4: 2018",
+     "standards": [
+      {
+       "raw": "US CPSC-CH-C1001-09.4: 2018",
+       "key": "CPSC CH-C1001-09.4",
+       "family": "CPSC CH-C1001-09.4",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 31,
+     "parameter": "- Phthalates\n• Di-n-pently phthalate\n(DPP/DPENP)\nLimit of Quantitation:\n0.006% by weight\n• Dicyclohexyl phthalate (DCHP)\nLimit of Quantitation:\n0.006% by weight\n• Di-n-octyl phthalate (DnOP)\nLimit of Quantitation:\n0.007 % by weight",
+     "method": "- US CPSC-CH-C1001-09.4: 2018\n- US CPSC-CH-C1001-09.3: 2010",
+     "standards": [
+      {
+       "raw": "US CPSC-CH-C1001-09.4: 2018",
+       "key": "CPSC CH-C1001-09.4",
+       "family": "CPSC CH-C1001-09.4",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US CPSC-CH-C1001-09.3: 2010",
+       "key": "CPSC CH-C1001-09.3",
+       "family": "CPSC CH-C1001-09.3",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 31,
+     "parameter": "• Diisodecyl phthalate (DIDP)\nLimit of Quantitation:\n0.014% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 31,
+     "parameter": "• Dibutyl phthalate (DBP)\nLimit of Quantitation:\n0.005% by weight",
+     "method": "- LWI151 based on EN 14372: 2004",
+     "standards": [
+      {
+       "raw": "EN 14372: 2004",
+       "key": "EN 14372",
+       "family": "EN 14372",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 32,
+     "parameter": "- Phthalates (cont.)",
+     "method": "- LWI151 based on EN 14372: 2004",
+     "standards": [
+      {
+       "raw": "EN 14372: 2004",
+       "key": "EN 14372",
+       "family": "EN 14372",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 32,
+     "parameter": "• Diisobutylphthalate (DiBP)\nLimit of Quantitation:",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 32,
+     "parameter": "0.005 % by weight\n• Butyl benzyl phthalate (BBP)\nLimit of Quantitation:\n0.005 % by weight\n• Di-n-hexyl phthalate (DnHP)\nLimit of Quantitation:\n0.005 % by weight\n• Diethyl hexyl phthalate (DEHP)\nLimit of Quantitation:\n0.005 % by weight\n• Di-n-octyl phthalate (DnOP)\nLimit of Quantitation:\n0.005 % by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 33,
+     "parameter": "- Phthalates (cont.)\n• Diisononyl phthalate (DINP)\nLimit of Quantitation:\n0.020% by weight\n• Diisodecyl phthalate (DIDP)\nLimit of Quantitation:\n0.020% by weight\n• Di-n-pentyl phthalate\n(DPP/DPENP)\nLimit of Quantitation:\n0.005 % by weight\n• Dicyclohexyl phthalate (DCHP)\nLimit of Quantitation:\n0.005 % by weight",
+     "method": "- LWI151 based on EN 14372: 2004",
+     "standards": [
+      {
+       "raw": "EN 14372: 2004",
+       "key": "EN 14372",
+       "family": "EN 14372",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 33,
+     "parameter": "- Total heavy metal: Paint and\nsimilar surface coating materials\n• Antimony (Sb)\nLimit of Quantitation:\n25 mg/kg sample",
+     "method": "- LWI156 based on ISO 8124-5: 2015",
+     "standards": [
+      {
+       "raw": "ISO 8124-5: 2015",
+       "key": "ISO 8124-5",
+       "family": "ISO 8124",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 34,
+     "parameter": "- Total heavy metal: Paint and\nsimilar surface coating materials",
+     "method": "- LWI156 based on ISO 8124-5: 2015",
+     "standards": [
+      {
+       "raw": "ISO 8124-5: 2015",
+       "key": "ISO 8124-5",
+       "family": "ISO 8124",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 34,
+     "parameter": "• Arsenic (As)\nLimit of Quantitation:\n25 mg/kg sample\n• Barium (Ba)\nLimit of Quantitation:\n25 mg/kg sample\n• Cadmium (Cd)\nLimit of Quantitation:\n10 mg/kg sample\n• Chromium (Cr)\nLimit of Quantitation:\n10 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "- Total heavy metal: Paint and\nsimilar surface coating materials\n(cont.)",
+     "method": "- LWI156 based on ISO 8124-5: 2015",
+     "standards": [
+      {
+       "raw": "ISO 8124-5: 2015",
+       "key": "ISO 8124-5",
+       "family": "ISO 8124",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "• Lead (Pb)\nLimit of Quantitation:\n10 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "• Mercury (Hg)\nLimit of Quantitation:\n8 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "• Selenium (Se)\nLimit of Quantitation:\n25 mg/kg sample\n• Aluminum (Al)\nLimit of Quantitation:\n1250 mg/kg sample\n• Boron (B)\nLimit of Quantitation:\n1250 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "- Total heavy metal: Paint and\nsimilar surface coating materials\n(cont.)",
+     "method": "- LWI156 based on ISO 8124-5:\n2015",
+     "standards": [
+      {
+       "raw": "ISO 8124-5:\n2015",
+       "key": "ISO 8124-5",
+       "family": "ISO 8124",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "• Cobalt (Co)\nLimit of Quantitation:\n25 mg/kg sample\n• Copper (Cu)\nLimit of Quantitation:\n1250 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "• Manganese (Mn)\nLimit of Quantitation:\n1250 mg/kg sample\n• Molybdenum (Mo)\nLimit of Quantitation:\n10 mg/kg sample\n• Nickel (Ni)\nLimit of Quantitation:\n50 mg/kg sample\n• Strontium (Sr)\nLimit of Quantitation:\n1250 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "- Total heavy metal: Paint and\nsimilar surface coating materials\n(cont.)",
+     "method": "- LWI156 based on ISO 8124-5:\n2015",
+     "standards": [
+      {
+       "raw": "ISO 8124-5:\n2015",
+       "key": "ISO 8124-5",
+       "family": "ISO 8124",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "• Tin (Sn)\nLimit of Quantitation:\n12 mg/kg sample\n• Zinc (Zn)\nLimit of Quantitation:\n1250 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CPSC CH-C1001-09.4",
+     "family": "CPSC CH-C1001-09.4",
+     "role": "หลัก"
+    },
+    {
+     "key": "CPSC CH-C1001-09.3",
+     "family": "CPSC CH-C1001-09.3",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 14372",
+     "family": "EN 14372",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 8124-5",
+     "family": "ISO 8124",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "2. Pigments",
+   "page": 37,
+   "rows": [
+    {
+     "page": 37,
+     "parameter": "- Migration of certain elements",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "• Antimony (Sb)\nLimit of Quantitation:\n5 mg/kg sample\n• Arsenic (As)\nLimit of Quantitation:\n5 mg/kg sample\n• Barium (Ba)\nLimit of Quantitation:\n5 mg/kg sample",
+     "method": "- EN 71-3: 2019 + A2: 2024\n(category III) clause 8.1.3.3\n- ISO 8124-3: 2020/ Amd.1: 2023\nclause 9.1\n- NM 300-3: 2002/ERR.1: 2007\nclause 1.10\n- AS/NZS ISO 8124-3: 2021\nAmd 1:2023 clause 9.1\n- IS 9873 (part 3): 2020 clause 9.1",
+     "standards": [
+      {
+       "raw": "EN 71-3: 2019 + A2: 2024",
+       "key": "EN 71-3",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-3: 2020",
+       "key": "ISO 8124-3",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124-3: 2021",
+       "key": "AS/NZS ISO 8124-3",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124-3"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-3: 2002/ERR.1: 2007\nclause 1.10",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "- Migration of certain elements\n(cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "• Cadmium (Cd)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Chromium (Cr)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Lead (Pb)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Mercury (Hg)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Selenium (Se)\nLimit of Quantitation:\n5 mg/kg sample",
+     "method": "- EN 71-3: 2019 + A2: 2024\n(category III) clause 8.1.3.3\n- ISO 8124-3: 2020/ Amd.1: 2023\nclause 9.1\n- NM 300-3: 2002/ERR.1: 2007\nclause 1.10\n- AS/NZS ISO 8124-3: 2021 Amd\n1:2023 clause 9.1\n- IS 9873 (part 3): 2020 clause 9.1",
+     "standards": [
+      {
+       "raw": "EN 71-3: 2019 + A2: 2024",
+       "key": "EN 71-3",
+       "family": "EN 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8124-3: 2020",
+       "key": "ISO 8124-3",
+       "family": "ISO 8124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS ISO 8124-3: 2021",
+       "key": "AS/NZS ISO 8124-3",
+       "family": "ISO 8124",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 8124-3"
+       ]
+      },
+      {
+       "raw": "IS 9873",
+       "key": "IS 9873",
+       "family": "IS 9873",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NM 300-3: 2002/ERR.1: 2007\nclause 1.10",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "- Migration of certain elements\n(cont.)",
+     "method": "- EN 71-3: 2019 + A2: 2024\n(category III) clause 8.1.3.3",
+     "standards": [
+      {
+       "raw": "EN 71-3: 2019 + A2: 2024",
+       "key": "EN 71-3",
+       "family": "EN 71",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "• Aluminum (Al)\nLimit of Quantitation:\n5 mg/kg sample\n• Boron (B)\nLimit of Quantitation:\n5 mg/kg sample\n• Cobalt (Co)\nLimit of Quantitation:\n5 mg/kg sample\n• Copper (Cu)\nLimit of Quantitation:\n5 mg/kg sample\n• Manganese (Mn)\nLimit of Quantitation:\n5 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 40,
+     "parameter": "- Migration of certain elements\n(cont.)",
+     "method": "- EN 71-3: 2019 + A2: 2024\n(category III) clause 8.1.3.3",
+     "standards": [
+      {
+       "raw": "EN 71-3: 2019 + A2: 2024",
+       "key": "EN 71-3",
+       "family": "EN 71",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 40,
+     "parameter": "• Nickel (Ni)\nLimit of Quantitation:\n5 mg/kg sample\n• Tin (Sn)\nLimit of Quantitation:\n2.5 mg/kg sample\n• Strontium (Sr)\nLimit of Quantitation:\n2.5 mg/kg sample\n• Zinc (Zn)\nLimit of Quantitation:\n5 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 41,
+     "parameter": "- Soluble migrated elements",
+     "method": "- ASTM F963-23 clause 8.3.2, 8.3.3",
+     "standards": [
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 41,
+     "parameter": "• Antimony (Sb)\nLimit of Quantitation:\n5 mg/kg sample\n• Arsenic (As)\nLimit of Quantitation:\n5 mg/kg sample\n• Barium (Ba)\nLimit of Quantitation:\n5 mg/kg sample\n• Cadmium (Cd)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Chromium (Cr)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Lead (Pb)\nLimit of Quantitation:\n2.0 mg/kg sample",
+     "method": "and 8.3.4 with reference to clause\n4.3.5.1 (2)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "and 8.3.4 with reference to clause\n4.3.5.1 (2)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 42,
+     "parameter": "- Soluble migrated elements\n(cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 42,
+     "parameter": "• Mercury (Hg)\nLimit of Quantitation:\n2.0 mg/kg sample\n• Selenium (Se)\nLimit of Quantitation:\n5 mg/kg sample",
+     "method": "- ASTM F963-23 clause 8.3.2, 8.3.3\nand 8.3.4 with reference to clause\n4.3.5.1 (2)",
+     "standards": [
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 42,
+     "parameter": "- Total lead",
+     "method": "- US CPSC, Code of Federal",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "US CPSC, Code of Federal",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 42,
+     "parameter": "Limit of Quantitation:",
+     "method": "Regulations, 16 CFR part 1303",
+     "standards": [
+      {
+       "raw": "16 CFR part 1303",
+       "key": "CFR 1303",
+       "family": "CFR 1303",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 42,
+     "parameter": "0.002% by weight",
+     "method": "using method of AOAC 974.02,18th",
+     "standards": [
+      {
+       "raw": "AOAC 974.02",
+       "key": "AOAC 974.02",
+       "family": "AOAC 974.02",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 42,
+     "method": "edition, 2006 and ASTM E 1613-04",
+     "standards": [
+      {
+       "raw": "ASTM E 1613-04",
+       "key": "ASTM E1613",
+       "family": "ASTM E1613",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 42,
+     "method": "- ASTM F963-23 clause 8.3.1 with",
+     "standards": [
+      {
+       "raw": "ASTM F963-23",
+       "key": "ASTM F963",
+       "family": "ASTM F963",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 42,
+     "method": "reference to clause 4.3.5.1 (1)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "reference to clause 4.3.5.1 (1)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EN 71-3",
+     "family": "EN 71",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 8124-3",
+     "family": "ISO 8124",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS ISO 8124-3",
+     "family": "ISO 8124",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 8124-3"
+     ]
+    },
+    {
+     "key": "IS 9873",
+     "family": "IS 9873",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F963",
+     "family": "ASTM F963",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1303",
+     "family": "CFR 1303",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 974.02",
+     "family": "AOAC 974.02",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1613",
+     "family": "ASTM E1613",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

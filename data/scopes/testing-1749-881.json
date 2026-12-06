@@ -1,0 +1,53 @@
+{
+ "id": 881,
+ "type": "testing",
+ "accreditation_no": "1749",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-332/C9bZFfaAtS-date_time20240409_010451..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-332/C9bZFfaAtS-date_time20240409_010451..pdf",
+  "sha256": "43fd240d1f763bb35c5de18a2223482295042a47967f40afb8ba05b124fa52ef",
+  "bytes": 60499
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0115",
+  "accreditation_no": "1749",
+  "issue_no": "1",
+  "valid_from": "19 กุมภาพันธ์ พ.ศ. 2567",
+  "valid_to": "18 กุมภาพันธ์ พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer product field)",
+   "product": "เอทิลแอลกอฮอล์\n(Ethyl Alcohol)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Percent alcohol at 20 °C\n70.00% by volume to 99.90%\nby volume\n- Density at 20 °C\n0.789 8 g/cm3 to 0.885 6 g/cm3",
+     "method": "- European Pharmacopoeia 10.0,\nvolume II, Implementation:\n01/2020\n- European Pharmacopoeia 10.0,\nvolume II, Implementation:\n01/2020",
+     "standards": [
+      {
+       "raw": "European Pharmacopoeia 10.0",
+       "key": "Ph. Eur. 10.0",
+       "family": "Ph. Eur. 10.0",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "Ph. Eur. 10.0",
+     "family": "Ph. Eur. 10.0",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,704 @@
+{
+ "id": 911,
+ "type": "testing",
+ "accreditation_no": "1176",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-373/KQ1Yp6I8hH-date_time20241224_101203.pdf/วาระ 50-6 บริษัท ปตท. น้ำมันและการค้าปลีก จำกัด (มหาชน) ฝ่ายวิเคราะห์คุณภาพและวิจัยผลิตภัณฑ์ (SurLab-67-373)-signed.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-373/KQ1Yp6I8hH-date_time20241224_101203.pdf/วาระ 50-6 บริษัท ปตท. น้ำมันและการค้าปลีก จำกัด (มหาชน) ฝ่ายวิเคราะห์คุณภาพและวิจัยผลิตภัณฑ์ (SurLab-67-373)-signed.pdf",
+  "sha256": "76280968713276feed9cb3d421f82180a300122306177b40efb6147bf46d0c8e",
+  "bytes": 206813
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 10,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0076",
+  "accreditation_no": "1176",
+  "issue_no": "3",
+  "valid_to": "19 ธันวาคม พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. น้ำมันเบนซิน น้ำมันแก๊สโซฮอล์\nและน้ำมันเบนซินพื นฐาน\n(Gasoline, gasohol and gasoline base)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Distillation\n25.0 °C to 250.0 °C",
+     "method": "- ASTM D86-23\n(Automated method)",
+     "standards": [
+      {
+       "raw": "ASTM D86-23",
+       "key": "ASTM D86",
+       "family": "ASTM D86",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D86",
+     "family": "ASTM D86",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "2. น้ำมันเชื อเพลิงอากาศยานไอพ่น\n(Aviation turbine fuels)\n- Jet A-1\n- JP-8",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Distillation\n130.0 °C to 350.0 °C\n- Flash point\n19.0 °C to 70.0 °C\n- Electrical conductivity\n30 pS/m to 600 pS/m\n- Density at 15 °C\n700.0 kg/m3 to 900.0 kg/m3",
+     "method": "- ASTM D86-23\n(Automated method)\n- IP 170/14\n- ASTM D2624-22\n- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D86-23",
+       "key": "ASTM D86",
+       "family": "ASTM D86",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IP 170",
+       "key": "IP 170",
+       "family": "IP 170",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2624-22",
+       "key": "ASTM D2624",
+       "family": "ASTM D2624",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D86",
+     "family": "ASTM D86",
+     "role": "หลัก"
+    },
+    {
+     "key": "IP 170",
+     "family": "IP 170",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2624",
+     "family": "ASTM D2624",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "3. น้ำมันเบนซินอากาศยาน\n(Aviation gasoline)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Distillation\n25.0 °C to 250.0 °C\n- Density at 15 °C\n700.0 kg/m3 to 900.0 kg/m3",
+     "method": "- ASTM D86-23\n(Automated method)\n- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D86-23",
+       "key": "ASTM D86",
+       "family": "ASTM D86",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D86",
+     "family": "ASTM D86",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "4. น้ำมันก๊าด\n(Kerosene)\n5. น้ำมันดีเซลหมุนเร็ว\n(High speed diesel)\n6. น้ำมันไบโอดีเซล\n(Bio-diesel)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Distillation\n130.0 °C to 350.0 °C\n- Kinematic viscosity at 40 °C\n2.000 mm2/s to 6.000 mm2/s\n- Distillation\n140.0 °C to 370.0 °C\n- Flash point\n40.0 °C to 100.0 °C\n- Pour point\n-30 °C to 25 °C\n- Electrical conductivity\n30 pS/m to 600 pS/m\n- Kinematic viscosity at 40 °C\n2.000 mm2/s to 6.000 mm2/s",
+     "method": "- ASTM D86-23\n(Automated method)\n- ASTM D445-21ε2\n- ASTM D86-23\n(Automated method)\n- ASTM D93-20\n(Procedure A)\n- ASTM D5950-14\n(Reapproved 2020)\n- ASTM D2624-22\n- ASTM D445-21ε2",
+     "standards": [
+      {
+       "raw": "ASTM D86-23",
+       "key": "ASTM D86",
+       "family": "ASTM D86",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D445-21ε2",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D93-20",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D5950-14\n(Reapproved 2020)",
+       "key": "ASTM D5950",
+       "family": "ASTM D5950",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2624-22",
+       "key": "ASTM D2624",
+       "family": "ASTM D2624",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D86",
+     "family": "ASTM D86",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5950",
+     "family": "ASTM D5950",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2624",
+     "family": "ASTM D2624",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "7. น้ำมันเตา\n(Fuel oil)\n8. น้ำมันหล่อลื่นเครื่องยนต์\nและน้ำมันหล่อลื่นอุตสาหกรรม\n(Engine lubricating oil and industrial\nlubricating oil)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Kinematic viscosity at 50 °C\n7.000 mm2/s to 390.0 mm2/s\n- Pour point\n-30 °C to 39 °C\n- Flash point\n40.0 °C to 100.0 °C\n- Total sulfur content\n0.700 mass % to 4.00 mass %\n(0.700% wt. to 4.00% wt.)\n- Pour point\n-30 °C to 10 °C\n- Kinematic viscosity\n• at 40 °C\n5.000 mm2/s to 900.0 mm2/s\n• at 100 °C\n2.000 mm2/s to 100.0 mm2/s",
+     "method": "- ASTM D445-21ε2\n- ASTM D5950-14\n(Reapproved 2020)\n- ASTM D93-20\n(Procedure B)\n- ASTM D2622-21\n- ASTM D5950-14\n(Reapproved 2020)\n- ASTM D445-21ε2",
+     "standards": [
+      {
+       "raw": "ASTM D445-21ε2",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D5950-14\n(Reapproved 2020)",
+       "key": "ASTM D5950",
+       "family": "ASTM D5950",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D93-20",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2622-21",
+       "key": "ASTM D2622",
+       "family": "ASTM D2622",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Flash point\n40.0 °C to 230.0 °C\n- Flash point\n80 °C to 300 °C",
+     "method": "- ASTM D93-20\n(Procedure A)\n- ASTM D92-18",
+     "standards": [
+      {
+       "raw": "ASTM D93-20",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D92-18",
+       "key": "ASTM D92",
+       "family": "ASTM D92",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5950",
+     "family": "ASTM D5950",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2622",
+     "family": "ASTM D2622",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D92",
+     "family": "ASTM D92",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "8. น้ำมันหล่อลื่นเครื่องยนต์\nและน้ำมันหล่อลื่นอุตสาหกรรม (Engine lubricating oil and industrial\nlubricating oil)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Density\n• at 15 °C\n0.840 0 g/mL to 0.910 0 g/mL\n• at 20 °C\n0.840 0 g/mL to 0.900 0 g/mL\n• at 30 °C\n0.830 0 g/mL to 0.900 0 g/mL\n- Total base number (TBN)\n3.0 mg KOH/g to 70.0 mg KOH/g\n- Additive elements\n• Zinc\n0.092 4 mass % to 0.269 mass %\n(0.092 4% wt. to 0.269% wt.)\n(12 mg/kg to 35 mg/kg)\n• Phosphorus\n0.084 7 mass % to 0.246 mass %\n(0.084 7% wt. to 0.246% wt.)\n(11 mg/kg to 32 mg/kg)\n• Magnesium\n0.084 7 mass % to 0.254 mass %\n(0.084 7% wt. to 0.254% wt.)\n(11 mg/kg to 33 mg/kg)",
+     "method": "- ASTM D4052-22\n- ASTM D2896-21\n(Procedure B)\n- ASTM D4951-14\n(Reapproved 2019)",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2896-21",
+       "key": "ASTM D2896",
+       "family": "ASTM D2896",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4951-14\n(Reapproved 2019)",
+       "key": "ASTM D4951",
+       "family": "ASTM D4951",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2896",
+     "family": "ASTM D2896",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4951",
+     "family": "ASTM D4951",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "8. น้ำมันหล่อลื่นเครื่องยนต์\nและน้ำมันหล่อลื่นอุตสาหกรรม (Engine lubricating oil and industrial\nlubricating oil) 9. น้ำมันหล่อลื่นพื นฐาน\n(Base lubricating oil)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Additive elements (cont.)\n• Calcium\n0.038 5 mass % to 0.107 mass %\n(0.038 5% wt. to 0.107% wt.)\n(5 mg/kg to 14 mg/kg)\n• Boron\n0.015 4 mass % to 0.038 5 mass %\n(0.015 4% wt. to 0.038 5% wt.)\n(2 mg/kg to 5 mg/kg)\n- Pour point\n-30 °C to 10 °C\n- Kinematic viscosity\n• at 40 °C\n5.000 mm2/s to 900.0 mm2/s\n• at 100 °C\n2.000 mm2/s to 100.0 mm2/s",
+     "method": "- ASTM D4951-14\n(Reapproved 2019)\n- ASTM D5950-14\n(Reapproved 2020)\n- ASTM D445-21ε2",
+     "standards": [
+      {
+       "raw": "ASTM D4951-14\n(Reapproved 2019)",
+       "key": "ASTM D4951",
+       "family": "ASTM D4951",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D5950-14\n(Reapproved 2020)",
+       "key": "ASTM D5950",
+       "family": "ASTM D5950",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D445-21ε2",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Flash point\n80 °C to 300 °C\n- Density\n• at 15 °C\n0.840 0 g/mL to 0.910 0 g/mL\n• at 20 °C\n0.840 0 g/mL to 0.900 0 g/mL\n• at 30 °C\n0.830 0 g/mL to 0.900 0 g/mL",
+     "method": "- ASTM D92-18\n- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D92-18",
+       "key": "ASTM D92",
+       "family": "ASTM D92",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4951",
+     "family": "ASTM D4951",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5950",
+     "family": "ASTM D5950",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D92",
+     "family": "ASTM D92",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำเสีย\n(Wastewater)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Chemical oxygen demand (COD)\n100 mg/L to 900 mg/L\n- pH\n4.0 to 10.0\n- Total suspended solids (TSS)\n10 mg/L to 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 5220 D\n- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-H+ B\n- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 5220 D",
+       "key": "APHA 5220D",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 5220D",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำเสีย (Wastewater)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Total dissolved solids (TDS)\n100 mg/L to 1 000 mg/L\n- Oil and grease\n10 mg/L to 200 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 C\n- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 5520 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 5520 B",
+       "key": "APHA 5520B",
+       "family": "APHA 5520",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5520B",
+     "family": "APHA 5520",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. น้ำมันดีเซลหมุนเร็ว\n(High speed diesel)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- API gravity at 15.6 °C (60 °F)\n29.0 °API to 51.0 °API",
+     "method": "- I-วคธ.-3117 based on\nASTM D1298-12b\n(Reapproved 2017)",
+     "standards": [
+      {
+       "raw": "I-วคธ.-3117",
+       "key": "IN-HOUSE I-วคธ.-3117",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1298-12b\n(Reapproved 2017)",
+       "key": "ASTM D1298",
+       "family": "ASTM D1298",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-วคธ.-3117",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1298",
+     "family": "ASTM D1298",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. แก๊สปิโตรเลียมเหลว\n(Liquefied petroleum gases)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- Gauge vapor pressure at 37.8 °C\n275 kPa to 1 550 kPa\n(40.0 psi to 225.0 psi)\n- Volatility\n(95% Evaporated temperature)\n-18.0 °C to 4.0 °C\n(0.4 °F to 39.2 °F)",
+     "method": "- ASTM D1267-23\n- ASTM D1837-17",
+     "standards": [
+      {
+       "raw": "ASTM D1267-23",
+       "key": "ASTM D1267",
+       "family": "ASTM D1267",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1837-17",
+       "key": "ASTM D1837",
+       "family": "ASTM D1837",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1267",
+     "family": "ASTM D1267",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1837",
+     "family": "ASTM D1837",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "2. น้ำมันเบนซิน น้ำมันแก๊สโซฮอล์ และ\nน้ำมันเบนซินพื นฐาน\n(Gasoline, gasohol and gasoline base)\n3. น้ำมันเชื อเพลิงอากาศยานไอพ่น\n(Aviation turbine fuels)\n- Jet A-1",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- Density at 15 °C\n0.700 0 g/mL to 0.790 0 g/mL\n(700.0 kg/m3 to 790.0 kg/m3)\n- Distillation\n20.0 °C to 250.0 °C\n- Distillation\n145.0 °C to 300.0 °C",
+     "method": "- ASTM D4052-22\n- ASTM D86-23\n(Automated method)\n- ASTM D86-23\n(Automated method)",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D86-23",
+       "key": "ASTM D86",
+       "family": "ASTM D86",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D86",
+     "family": "ASTM D86",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "4. น้ำมันดีเซลหมุนเร็ว\n(High speed diesel)\n5. น้ำมันเตา\n(Fuel oil)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- Kinematic viscosity at 40 °C\n1.600 mm2/s to 5.640 mm2/s\n- Density at 15 °C\n0.800 0 g/mL to 0.890 0 g/mL\n(800.0 kg/m3 to 890.0 kg/m3)\n- Flash point\n40.0 °C to 100.0 °C\n- Distillation\n140.0 °C to 370.0 °C\n- Total sulfur content\n5.0 mg/kg to 100 mg/kg\n- Flash point\n40.0 °C to 100.0 °C\n- Kinematic viscosity at 50 °C\n20.00 mm2/s to 538.0 mm2/s\n- Density at 15 °C\n0.900 0 g/mL to 0.990 0 g/mL\n(900.0 kg/m3 to 990.0 kg/m3)",
+     "method": "- ASTM D445-21ε2\n- ASTM D4052-22\n- ASTM D93-20 (Procedure A)\n- ASTM D86-23\n(Automated method)\n- ASTM D2622-21\n- ASTM D93-20\n(Procedure B)\n- ASTM D445-21ε2\n- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D445-21ε2",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D93-20",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D86-23",
+       "key": "ASTM D86",
+       "family": "ASTM D86",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2622-21",
+       "key": "ASTM D2622",
+       "family": "ASTM D2622",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D86",
+     "family": "ASTM D86",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2622",
+     "family": "ASTM D2622",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

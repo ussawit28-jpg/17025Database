@@ -1,0 +1,218 @@
+{
+ "id": 211,
+ "type": "calibration",
+ "accreditation_no": "0335",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-255/AJaOvw3G2E-date_time20260521_090503.pdf/Scope_E-Acc_C0335_Issue1_CAL-64-312.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-255/AJaOvw3G2E-date_time20260521_090503.pdf/Scope_E-Acc_C0335_Issue1_CAL-64-312.pdf",
+  "sha256": "c34f0871b2db09ad8c2c9f2c9fdf0e5a68779a292ae53559d70bef95ead6d997",
+  "bytes": 137961
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0146",
+  "accreditation_no": "0335",
+  "issue_no": "1",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.มิติ (1. Dimension) 2. ความดัน (2. Pressure)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, dial and digital caliper\nfor external measurement\n0 mm to 100 mm\n> 100 mm to 200 mm\n> 200 mm to 300 mm\nMicrometer caliper for external\nmeasurement\n0 mm to 25 mm\nPressure measuring instrument\nGauge pressure,Pe\n0 MPa to 2 MPa\n> 2 MPa to 7 MPa\n> 7 MPa to 35 MPa\n> 35 MPa to 70 MPa\n> 70 MPa to 140 MPa\n> 140 MPa to 210 MPa",
+     "cmc": "13 µm\n14 µm\n16 µm\n1.5 µm\n8.6 kPa\n27 kPa\n0.10 MPa\n0.20 MPa\n0.30 MPa\n0.50 MPa",
+     "method": "JIS B 7507 : 2016\nJIS B 7502 : 2016\nDKD R6-1 : 2014\npressure medium : oil",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "JIS B 7507 : 2016"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 100 mm",
+       "13 µm",
+       ""
+      ],
+      [
+       "> 100 mm to 200 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "Micrometer caliper for external",
+       "",
+       "JIS B 7502 : 2016"
+      ],
+      [
+       "measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.5 µm",
+       ""
+      ],
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD R6-1 : 2014"
+      ],
+      [
+       "Gauge pressure,Pe",
+       "",
+       "pressure medium : oil"
+      ],
+      [
+       "0 MPa to 2 MPa",
+       "8.6 kPa",
+       ""
+      ],
+      [
+       "> 2 MPa to 7 MPa",
+       "27 kPa",
+       ""
+      ],
+      [
+       "> 7 MPa to 35 MPa",
+       "0.10 MPa",
+       ""
+      ],
+      [
+       "> 35 MPa to 70 MPa",
+       "0.20 MPa",
+       ""
+      ],
+      [
+       "> 70 MPa to 140 MPa",
+       "0.30 MPa",
+       ""
+      ],
+      [
+       "> 140 MPa to 210 MPa",
+       "0.50 MPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7502 : 2016",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DKD R6-1 : 2014",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "หลัก"
+    },
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "3. แรงบิด (3. Torque)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Torque wrench\nfor clockwise direction\nType II (class A, B and G)\n10 N•m to 100 N•m\n> 100 N•m to 800 N•m",
+     "cmc": "1.4 %\n0.8 %",
+     "method": "ISO 6789 : 2017",
+     "lines": [
+      [
+       "Torque wrench",
+       "",
+       "ISO 6789 : 2017"
+      ],
+      [
+       "for clockwise direction",
+       "",
+       ""
+      ],
+      [
+       "Type II (class A, B and G)",
+       "",
+       ""
+      ],
+      [
+       "10 N•m to 100 N•m",
+       "1.4 %",
+       ""
+      ],
+      [
+       "> 100 N•m to 800 N•m",
+       "0.8 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 6789 : 2017",
+       "key": "ISO 6789",
+       "family": "ISO 6789",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 6789",
+     "family": "ISO 6789",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

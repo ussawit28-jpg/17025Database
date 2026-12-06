@@ -1,0 +1,75 @@
+{
+ "id": 1091,
+ "type": "testing",
+ "accreditation_no": "1830",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-175/ZnWwDFI4Kc-date_time20251202_101207..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-175/ZnWwDFI4Kc-date_time20251202_101207..pdf",
+  "sha256": "96a8249ed49b26a5e05ff7dea9c9aa9130ceeada2fdd0805efbb87fa5f97ec13",
+  "bytes": 88947
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0008",
+  "accreditation_no": "1830",
+  "issue_no": "1",
+  "valid_from": "28 พฤศจิกายน พ.ศ. 2568",
+  "valid_to": "27 พฤศจิกายน พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ลวดเหล็ก และลวดเหล็ก\nเคลือบผิว\n(Steel wire and coated steel wire)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n- น้ำหนักของสังกะสีที่เคลือบ\n(Weight (Mass) of coating)\n- เส้นผ่านศูนย์กลาง\n(Dimension)",
+     "method": "- มอก. 71-2532\n(TIS 71-2532 (1989))\n- ASTM E8/E8M-22\n- มอก. 71-2532\n(TIS 71-2532 (1989))\n- ASTM A90/A90M-21\n- มอก. 71-2532\n(TIS 71-2532 (1989))",
+     "standards": [
+      {
+       "raw": "มอก. 71-2532 | TIS 71-2532 (1989)",
+       "key": "TIS 71",
+       "family": "TIS 71",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M-22",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A90/A90M-21",
+       "key": "ASTM A90",
+       "family": "ASTM A90",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 71",
+     "family": "TIS 71",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A90",
+     "family": "ASTM A90",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

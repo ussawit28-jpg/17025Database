@@ -1,0 +1,165 @@
+{
+ "id": 649,
+ "type": "testing",
+ "accreditation_no": "0561",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_014/iuKAu2aX11-date_time20250408_030454.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_014/iuKAu2aX11-date_time20250408_030454.pdf",
+  "sha256": "e32428a7c1e8ae4fbc6acdc3ac6bf8d13f5124f44d14eb35dae4b10e860dc2b0",
+  "bytes": 105818
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0223",
+  "accreditation_no": "0561",
+  "issue_no": "4",
+  "valid_from": "24 มีนาคม พ.ศ. 2568",
+  "valid_to": "11 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "ปุ๋ยเคมี\n(Chemical fertilizers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Total nitrogen\n1.1% by weight to\n46.6% by weight\n- Total phosphorus as P2O5\n1.0% by weight to\n61.7% by weight\n- Water-soluble potassium as K2O\n0.4% by weight to\n60.4% by weight\n- ไนโตรเจนทั้งหมด\n(Total nitrogen)\nร้อยละ 1.1 ถึง 46.6 โดยน้ำหนัก\n(1.1% by weight to 46.6% by weight)",
+     "method": "- WI-010101 based on AOAC\n20th edition, 2016, 955.04\n- WI-010201 based on AOAC\n20th edition, 2016, 958.01\n- WI-010301 based on OMAF\n(2019) clause 4.3.3\n- WI-TEST-TN based on ประกาศ\nกระทรวงเกษตรและสหกรณ์ เรื่อง\nกำหนดกรรมวิธีการตรวจวิเคราะห์\nปุ๋ยเคมี พ.ศ. 2559 ลงวันที่ 25\nพฤศจิกายน 2559, วิธี 1.05.01\n(WI-TEST-TN based on Notification of\nMinistry of Agriculture and\nCooperatives Re: Prescribing the\nmethod of analysis of chemical\nfertilizer B.E. 2559 (2016), 25 November\n2559 (2016), Method 1.05.01)",
+     "standards": [
+      {
+       "raw": "WI-010101",
+       "key": "IN-HOUSE WI-010101",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC\n20th edition, 2016, 955.04",
+       "key": "AOAC 955.04",
+       "family": "AOAC 955.04",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "WI-010201",
+       "key": "IN-HOUSE WI-010201",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC\n20th edition, 2016, 958.01",
+       "key": "AOAC 958.01",
+       "family": "AOAC 958.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-010301 based on OMAF\n(2019) clause 4.3.3",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "WI-TEST-TN based on ประกาศ\nกระทรวงเกษตรและสหกรณ์ เรื่อง\nกำหนดกรรมวิธีการตรวจวิเคราะห์\nปุ๋ยเคมี พ.ศ. 2559 ลงวันที่ 25\nพฤศจิกายน 2559, วิธี 1.05.01\n(WI-TEST-TN based on Notification of\nMinistry of Agriculture and\nCooperatives Re: Prescribing the\nmethod of analysis of chemical\nfertilizer B.E. 2559 (2016), 25 November\n2559 (2016), Method 1.05.01)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-010101",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 955.04",
+     "family": "AOAC 955.04",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE WI-010201",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 958.01",
+     "family": "AOAC 958.01",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "ปุ๋ยเคมี (Chemical fertilizers)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ฟอสฟอรัสทั้งหมด ในรูป P2O5\n(Total phosphorus as P2O5)\nร้อยละ 0.6 ถึง 61.7 โดยน้ำหนัก\n(0.6% by weight to 61.7% by weight)\n- โพแทสเซียมที่ละลายน้ำ ในรูป K2O\n(Water soluble potassium as K2O)\nร้อยละ 0.4 ถึง 60.4 โดยน้ำหนัก\n(0.4% by weight to 60.4% by weight)\n- แคลเซียมทั้งหมด (Ca)\n(Total calcium) (Ca)\nร้อยละ 0.02 ถึง 37.0 โดยน้ำหนัก\n(0.02% by weight to 37.0% by weight)",
+     "method": "- ประกาศกระทรวงเกษตรและสหกรณ์\nเรื่อง กำหนดกรรมวิธีการตรวจ\nวิเคราะห์ปุ๋ยเคมี พ.ศ. 2559 ลงวันที่\n25 พฤศจิกายน 2559, วิธี 1.09.01\n(Notification of Ministry of Agriculture\nand Cooperatives Re: Prescribing the\nmethod of analysis of chemical fertilizer\nB.E. 2559 (2016), 25 November 2559\n(2016), Method 1.09.01)\n- WI-TEST-WK based on ประกาศ\nกระทรวงเกษตรและสหกรณ์ เรื่อง\nกำหนดกรรมวิธีการตรวจวิเคราะห์\nปุ๋ยเคมี พ.ศ. 2559 ลงวันที่ 25\nพฤศจิกายน 2559, วิธี 1.12.01\n(WI-TEST-WK based on Notification of\nMinistry of Agriculture and Cooperatives\nRe: Prescribing the method of analysis of\nchemical fertilizer B.E. 2559 (2016), 25\nNovember 2559 (2016), Method 1.12.01)\n- WI-TEST-Ca based on ประกาศ\nกระทรวงเกษตรและสหกรณ์ เรื่อง\nกำหนดกรรมวิธีการตรวจวิเคราะห์\nปุ๋ยเคมี พ.ศ. 2559 ลงวันที่ 25\nพฤศจิกายน 2559, วิธี 1.13.02\n(WI-TEST-Ca based on Notification of\nMinistry of Agriculture and Cooperatives\nRe: Prescribing the method of analysis of\nchemical fertilizer B.E. 2559 (2016), 25\nNovember 2559 (2016), Method 1.13.02)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกระทรวงเกษตรและสหกรณ์\nเรื่อง กำหนดกรรมวิธีการตรวจ\nวิเคราะห์ปุ๋ยเคมี พ.ศ. 2559 ลงวันที่\n25 พฤศจิกายน 2559, วิธี 1.09.01\n(Notification of Ministry of Agriculture\nand Cooperatives Re: Prescribing the\nmethod of analysis of chemical fertilizer\nB.E. 2559 (2016), 25 November 2559\n(2016), Method 1.09.01)",
+       "kind": "description"
+      },
+      {
+       "text": "WI-TEST-WK based on ประกาศ\nกระทรวงเกษตรและสหกรณ์ เรื่อง\nกำหนดกรรมวิธีการตรวจวิเคราะห์\nปุ๋ยเคมี พ.ศ. 2559 ลงวันที่ 25\nพฤศจิกายน 2559, วิธี 1.12.01\n(WI-TEST-WK based on Notification of\nMinistry of Agriculture and Cooperatives\nRe: Prescribing the method of analysis of\nchemical fertilizer B.E. 2559 (2016), 25\nNovember 2559 (2016), Method 1.12.01)",
+       "kind": "description"
+      },
+      {
+       "text": "WI-TEST-Ca based on ประกาศ\nกระทรวงเกษตรและสหกรณ์ เรื่อง\nกำหนดกรรมวิธีการตรวจวิเคราะห์\nปุ๋ยเคมี พ.ศ. 2559 ลงวันที่ 25\nพฤศจิกายน 2559, วิธี 1.13.02\n(WI-TEST-Ca based on Notification of\nMinistry of Agriculture and Cooperatives\nRe: Prescribing the method of analysis of\nchemical fertilizer B.E. 2559 (2016), 25\nNovember 2559 (2016), Method 1.13.02)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- แคลเซียมออกไซด์ (CaO)\n(Calcium oxide) (CaO)\nร้อยละ 0.02 ถึง 51.8 โดยน้ำหนัก\n(0.02% by weight to 51.8% by weight)\n- แมกนีเซียมทั้งหมด (Mg)\n(Total magnesium) (Mg)\nร้อยละ 0.02 ถึง 48.9 โดยน้ำหนัก\n(0.02% by weight to 48.9% by weight)\n- แมกนีเซียมออกไซด์ (MgO)\n(Magnesium oxide) (MgO)\nร้อยละ 0.02 ถึง 81.0 โดยน้ำหนัก\n(0.02% by weight to 81.0% by weight)",
+     "method": "- WI-TEST-Ca based on ประกาศ\nกระทรวงเกษตรและสหกรณ์ เรื่อง\nกำหนดกรรมวิธีการตรวจวิเคราะห์\nปุ๋ยเคมี พ.ศ. 2559 ลงวันที่ 25\nพฤศจิกายน 2559, วิธี 1.13.02\n(WI-TEST-Ca based on Notification of\nMinistry of Agriculture and Cooperatives\nRe: Prescribing the method of analysis of\nchemical fertilizer B.E. 2559 (2016), 25\nNovember 2559 (2016), Method 1.13.02)\n- WI-TEST-Mg based on ประกาศ\nกระทรวงเกษตรและสหกรณ์ เรื่อง\nกำหนดกรรมวิธีการตรวจวิเคราะห์\nปุ๋ยเคมี พ.ศ. 2559 ลงวันที่ 25\nพฤศจิกายน 2559, วิธี 1.14.02\n(WI-TEST-Mg based on Notification of\nMinistry of Agriculture and Cooperatives\nRe: Prescribing the method of analysis\nof chemical fertilizer B.E. 2559 (2016), 25\nNovember 2559 (2016), Method 1.14.02)\n- WI-TEST-Mg based on ประกาศ\nกระทรวงเกษตรและสหกรณ์ เรื่อง\nกำหนดกรรมวิธีการตรวจวิเคราะห์\nปุ๋ยเคมี พ.ศ. 2559 ลงวันที่ 25\nพฤศจิกายน 2559, วิธี 1.14.02\n(WI-TEST-Mg based on Notification of\nMinistry of Agriculture and Cooperatives\nRe: Prescribing the method of analysis\nof chemical fertilizer B.E. 2559 (2016), 25\nNovember 2559 (2016), Method 1.14.02)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-TEST-Ca based on ประกาศ\nกระทรวงเกษตรและสหกรณ์ เรื่อง\nกำหนดกรรมวิธีการตรวจวิเคราะห์\nปุ๋ยเคมี พ.ศ. 2559 ลงวันที่ 25\nพฤศจิกายน 2559, วิธี 1.13.02\n(WI-TEST-Ca based on Notification of\nMinistry of Agriculture and Cooperatives\nRe: Prescribing the method of analysis of\nchemical fertilizer B.E. 2559 (2016), 25\nNovember 2559 (2016), Method 1.13.02)",
+       "kind": "description"
+      },
+      {
+       "text": "WI-TEST-Mg based on ประกาศ\nกระทรวงเกษตรและสหกรณ์ เรื่อง\nกำหนดกรรมวิธีการตรวจวิเคราะห์\nปุ๋ยเคมี พ.ศ. 2559 ลงวันที่ 25\nพฤศจิกายน 2559, วิธี 1.14.02\n(WI-TEST-Mg based on Notification of\nMinistry of Agriculture and Cooperatives\nRe: Prescribing the method of analysis\nof chemical fertilizer B.E. 2559 (2016), 25\nNovember 2559 (2016), Method 1.14.02)",
+       "kind": "description"
+      },
+      {
+       "text": "WI-TEST-Mg based on ประกาศ\nกระทรวงเกษตรและสหกรณ์ เรื่อง\nกำหนดกรรมวิธีการตรวจวิเคราะห์\nปุ๋ยเคมี พ.ศ. 2559 ลงวันที่ 25\nพฤศจิกายน 2559, วิธี 1.14.02\n(WI-TEST-Mg based on Notification of\nMinistry of Agriculture and Cooperatives\nRe: Prescribing the method of analysis\nof chemical fertilizer B.E. 2559 (2016), 25\nNovember 2559 (2016), Method 1.14.02)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- กำมะถันทั้งหมด (S)\n(Total sulphur) (S)\nร้อยละ 0.10 ถึง 33.1 โดยน้ำหนัก\n(0.10% by weight to 33.1% by weight)",
+     "method": "- ประกาศกระทรวงเกษตรและสหกรณ์\nเรื่อง กำหนดกรรมวิธีการตรวจ\nวิเคราะห์ปุ๋ยเคมี พ.ศ. 2559 ลงวันที่\n25 พฤศจิกายน 2559, วิธี 1.15.02\n(Notification of Ministry of Agriculture\nand Cooperatives Re: Prescribing the\nmethod of analysis of chemical fertilizer\nB.E. 2559 (2016), 25 November 2559\n(2016), Method 1.15.02)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกระทรวงเกษตรและสหกรณ์\nเรื่อง กำหนดกรรมวิธีการตรวจ\nวิเคราะห์ปุ๋ยเคมี พ.ศ. 2559 ลงวันที่\n25 พฤศจิกายน 2559, วิธี 1.15.02\n(Notification of Ministry of Agriculture\nand Cooperatives Re: Prescribing the\nmethod of analysis of chemical fertilizer\nB.E. 2559 (2016), 25 November 2559\n(2016), Method 1.15.02)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

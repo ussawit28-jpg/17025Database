@@ -1,0 +1,80 @@
+{
+ "id": 786,
+ "type": "testing",
+ "accreditation_no": "1734",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-348/5SExKWNPzX-date_time20231204_101248..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-348/5SExKWNPzX-date_time20231204_101248..pdf",
+  "sha256": "5fc40de51ea9948abea36958ea809552f0199dee64cb6833feac2bc112ac8c46",
+  "bytes": 116103
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0044",
+  "accreditation_no": "1734",
+  "issue_no": "1",
+  "valid_from": "28 พฤศจิกายน พ.ศ. 2566",
+  "valid_to": "27 พฤศจิกายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Non-ducted air\nconditioners and heat\npumps",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Cooling capacity test",
+     "method": "- ISO5151 : 2017",
+     "standards": [
+      {
+       "raw": "ISO5151 : 2017",
+       "key": "ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Plastic parts of air\nconditioner",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Weather resistant\n(Ultraviolet aging, cycle No. 1)",
+     "method": "- ISO 4892-3 : 2016",
+     "standards": [
+      {
+       "raw": "ISO 4892-3 : 2016",
+       "key": "ISO 4892-3",
+       "family": "ISO 4892",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 4892-3",
+     "family": "ISO 4892",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

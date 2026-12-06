@@ -1,0 +1,623 @@
+{
+ "id": 142,
+ "type": "calibration",
+ "accreditation_no": "0134",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_391/9FhFJyGNIc-date_time20250923_030956.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_391/9FhFJyGNIc-date_time20250923_030956.pdf",
+  "sha256": "bedbc6d0da20ee36153cf94d2b0c6e6de223ed74513dc24b6c6dd265bf579f8a",
+  "bytes": 210592
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0084",
+  "accreditation_no": "0134",
+  "issue_no": "4",
+  "valid_from": "25 กรกฎาคม พ.ศ. 2568",
+  "valid_to": "20 พฤษภาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.อุณหภูมิ (Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature indicator with\nsensor\nThermocouple type T\n-80 °C to 100 °C\n> 100 oC to 150 oC\n> 150 oC to 200 oC\nThermocouple type E, J, K, N\n-80°C to 200°C\nResistance thermometer\n-80 oC to < -40 oC\n-40 oC to 200 oC\nTemperature gauge\n-38 oC to 100 oC\n> 100 oC to 200 oC",
+     "cmc": "0.31 °C\n0.35 oC\n0.42 oC\n0.63 oC\n0.051 oC\n0.043 oC\n0.63 oC\n1.3 oC",
+     "method": "Comparison with\nstandard thermometer\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       ""
+      ],
+      [
+       "sensor",
+       "",
+       ""
+      ],
+      [
+       "Thermocouple type T",
+       "",
+       "Comparison with"
+      ],
+      [
+       "-80 °C to 100 °C",
+       "0.31 °C",
+       "standard thermometer"
+      ],
+      [
+       "> 100 oC to 150 oC",
+       "0.35 oC",
+       ""
+      ],
+      [
+       "> 150 oC to 200 oC",
+       "0.42 oC",
+       ""
+      ],
+      [
+       "Thermocouple type E, J, K, N",
+       "",
+       ""
+      ],
+      [
+       "-80°C to 200°C",
+       "0.63 oC",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-80 oC to < -40 oC",
+       "0.051 oC",
+       ""
+      ],
+      [
+       "-40 oC to 200 oC",
+       "0.043 oC",
+       ""
+      ],
+      [
+       "Temperature gauge",
+       "",
+       "Comparison with"
+      ],
+      [
+       "-38 oC to 100 oC",
+       "0.63 oC",
+       "standard thermometer"
+      ],
+      [
+       "> 100 oC to 200 oC",
+       "1.3 oC",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nstandard thermometer\nComparison with\nstandard thermometer",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Temperature sensor\nResistance thermometer\n-80 oC to < -40 oC\n-40 oC to 0 oC\n> 0 oC to 200 oC\nTemperature logger with\nsensor\nThermocouple type T\n-80 oC to 100 oC\n> 100 oC to 150 oC\n> 150 oC to 200 oC\nThermocouple type E, J, K, N\n-80 oC to 200 oC\nResistance thermometer\n-80 oC to < -40 oC\n-40 oC to 200 oC",
+     "cmc": "0.051 oC\n0.044 oC\n0.050 oC\n0.31 ºC\n0.35 ºC\n0.42 ºC\n0.63 ºC\n0.052 ºC\n0.043 ºC",
+     "method": "Based on ASTM E644-11\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Temperature sensor",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "Based on ASTM E644-11"
+      ],
+      [
+       "-80 oC to < -40 oC",
+       "0.051 oC",
+       ""
+      ],
+      [
+       "-40 oC to 0 oC",
+       "0.044 oC",
+       ""
+      ],
+      [
+       "> 0 oC to 200 oC",
+       "0.050 oC",
+       ""
+      ],
+      [
+       "Temperature logger with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Thermocouple type T",
+       "",
+       ""
+      ],
+      [
+       "-80 oC to 100 oC",
+       "0.31 ºC",
+       ""
+      ],
+      [
+       "> 100 oC to 150 oC",
+       "0.35 ºC",
+       ""
+      ],
+      [
+       "> 150 oC to 200 oC",
+       "0.42 ºC",
+       ""
+      ],
+      [
+       "Thermocouple type E, J, K, N",
+       "",
+       ""
+      ],
+      [
+       "-80 oC to 200 oC",
+       "0.63 ºC",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-80 oC to < -40 oC",
+       "0.052 ºC",
+       ""
+      ],
+      [
+       "-40 oC to 200 oC",
+       "0.043 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E644-11",
+       "key": "ASTM E644",
+       "family": "ASTM E644",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E644",
+     "family": "ASTM E644",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. ความชื้น (Humidity)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Thermo-hygrograph\nTemperature\n10 ºC to 40 ºC\nRelative humidity\n@ 25 ºC\n35 % to 50 %\n> 50 % to 85 %\nElectronic thermo-hygrometer\nTemperature\n10 ºC to 40 ºC\nRelative humidity\n@ 25 ºC\n11 % to 50 %\n> 50 % to 90 %",
+     "cmc": "0.62 ºC\n1.9 %\n2.2 %\n0.24 ºC\n1.5 %\n1.9 %",
+     "method": "Comparison with\nrelative humidity/\ntemperature standard\nComparison with\nrelative humidity/\ntemperature standard",
+     "lines": [
+      [
+       "Thermo-hygrograph",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Temperature",
+       "",
+       "relative humidity/"
+      ],
+      [
+       "10 ºC to 40 ºC",
+       "0.62 ºC",
+       "temperature standard"
+      ],
+      [
+       "Relative humidity",
+       "",
+       ""
+      ],
+      [
+       "@ 25 ºC",
+       "",
+       ""
+      ],
+      [
+       "35 % to 50 %",
+       "1.9 %",
+       ""
+      ],
+      [
+       "> 50 % to 85 %",
+       "2.2 %",
+       ""
+      ],
+      [
+       "Electronic thermo-hygrometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Temperature",
+       "",
+       "relative humidity/"
+      ],
+      [
+       "10 ºC to 40 ºC",
+       "0.24 ºC",
+       "temperature standard"
+      ],
+      [
+       "Relative humidity",
+       "",
+       ""
+      ],
+      [
+       "@ 25 ºC",
+       "",
+       ""
+      ],
+      [
+       "11 % to 50 %",
+       "1.5 %",
+       ""
+      ],
+      [
+       "> 50 % to 90 %",
+       "1.9 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nrelative humidity/\ntemperature standard\nComparison with\nrelative humidity/\ntemperature standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Mechanical thermo-hygrometer\nTemperature\n10 ºC to 40 ºC\nRelative humidity\n@ 25 ºC\n11 % to 50 %\n> 50 % to 85 %\nHumidity/temperature logger\nTemperature\n10 ºC to 40 ºC\nRelative humidity\n@ 25 ºC\n11 % to 50 %\n> 50 % to 90 %",
+     "cmc": "0.62 ºC\n1.6 %\n2.0 %\n0.24 ºC\n1.5 %\n1.9 %",
+     "method": "Comparison with\nrelative humidity/\ntemperature standard\nComparison with\nrelative humidity/\ntemperature standard",
+     "lines": [
+      [
+       "Mechanical thermo-hygrometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Temperature",
+       "",
+       "relative humidity/"
+      ],
+      [
+       "10 ºC to 40 ºC",
+       "0.62 ºC",
+       "temperature standard"
+      ],
+      [
+       "Relative humidity",
+       "",
+       ""
+      ],
+      [
+       "@ 25 ºC",
+       "",
+       ""
+      ],
+      [
+       "11 % to 50 %",
+       "1.6 %",
+       ""
+      ],
+      [
+       "> 50 % to 85 %",
+       "2.0 %",
+       ""
+      ],
+      [
+       "Humidity/temperature logger",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Temperature",
+       "",
+       "relative humidity/"
+      ],
+      [
+       "10 ºC to 40 ºC",
+       "0.24 ºC",
+       "temperature standard"
+      ],
+      [
+       "Relative humidity",
+       "",
+       ""
+      ],
+      [
+       "@ 25 ºC",
+       "",
+       ""
+      ],
+      [
+       "11 % to 50 %",
+       "1.5 %",
+       ""
+      ],
+      [
+       "> 50 % to 90 %",
+       "1.9 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nrelative humidity/\ntemperature standard\nComparison with\nrelative humidity/\ntemperature standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1.อุณหภูมิ (Temperature)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Autoclave\n105 ºC to 135 ºC\nLiquid bath\n-38 ºC to < -20 ºC\n-20 ºC to < 150 ºC\n150 ºC to 200 ºC\nTemperature controlled\nenclosure\n-80 ºC to < -38 ºC\n-38 ºC to < 0 ºC\n0 ºC to 56 ºC\n> 56 ºC to 105 ºC\n> 105 ºC to 150 ºC\n> 150 ºC to 200 ºC",
+     "cmc": "0.36 ºC\n0.15 ºC\n0.12 ºC\n0.15 ºC\n0.54 ºC\n0.50 ºC\n0.25 ºC\n0.35 ºC\n0.55 ºC\n0.68 ºC",
+     "method": "Based on\nBS 2646-1 : 2021\nBased on\nASTM E715-80\n(re-approved 2016)\nTLAS G-20",
+     "lines": [
+      [
+       "Autoclave",
+       "",
+       "Based on"
+      ],
+      [
+       "105 ºC to 135 ºC",
+       "0.36 ºC",
+       "BS 2646-1 : 2021"
+      ],
+      [
+       "Liquid bath",
+       "",
+       "Based on"
+      ],
+      [
+       "-38 ºC to < -20 ºC",
+       "0.15 ºC",
+       "ASTM E715-80"
+      ],
+      [
+       "-20 ºC to < 150 ºC",
+       "0.12 ºC",
+       "(re-approved 2016)"
+      ],
+      [
+       "150 ºC to 200 ºC",
+       "0.15 ºC",
+       ""
+      ],
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20"
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "-80 ºC to < -38 ºC",
+       "0.54 ºC",
+       ""
+      ],
+      [
+       "-38 ºC to < 0 ºC",
+       "0.50 ºC",
+       ""
+      ],
+      [
+       "0 ºC to 56 ºC",
+       "0.25 ºC",
+       ""
+      ],
+      [
+       "> 56 ºC to 105 ºC",
+       "0.35 ºC",
+       ""
+      ],
+      [
+       "> 105 ºC to 150 ºC",
+       "0.55 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "0.68 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "BS 2646-1 : 2021",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM E715-80",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.อุณหภูมิ (Temperature) 2.ไฟฟ้า (Electrical)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Temperature indicator/ Logger\nwith sensor\nResistance thermometer\n-30 °C to 40 °C\nThermocouple type T\n-30 °C to 40 °C\nThermocouple type E, J, K, N\n-30 °C to 40 °C\nCentrifuge\n500 r/min to 14000 r/min",
+     "cmc": "0.064 °C\n0.31 °C\n0.63 °C\n2.4 r/min",
+     "method": "Comparison with\nstandard thermometer\nComparison with digital\ntachometer",
+     "lines": [
+      [
+       "Temperature indicator/ Logger",
+       "",
+       "Comparison with"
+      ],
+      [
+       "with sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-30 °C to 40 °C",
+       "0.064 °C",
+       ""
+      ],
+      [
+       "Thermocouple type T",
+       "",
+       ""
+      ],
+      [
+       "-30 °C to 40 °C",
+       "0.31 °C",
+       ""
+      ],
+      [
+       "Thermocouple type E, J, K, N",
+       "",
+       ""
+      ],
+      [
+       "-30 °C to 40 °C",
+       "0.63 °C",
+       ""
+      ],
+      [
+       "Centrifuge",
+       "",
+       "Comparison with digital"
+      ],
+      [
+       "500 r/min to 14000 r/min",
+       "2.4 r/min",
+       "tachometer"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nstandard thermometer\nComparison with digital\ntachometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

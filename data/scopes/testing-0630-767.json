@@ -1,0 +1,105 @@
+{
+ "id": 767,
+ "type": "testing",
+ "accreditation_no": "0630",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-081/qhB7ZvrFOM-date_time20231101_041145..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-081/qhB7ZvrFOM-date_time20231101_041145..pdf",
+  "sha256": "681dbd9b003f5875a5ceae5846c6c59ab5feb251e68425ba85bbf6bf9f93b12e",
+  "bytes": 106057
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0003",
+  "accreditation_no": "0630",
+  "issue_no": "1",
+  "valid_from": "19 กันยายน พ.ศ. 2566",
+  "valid_to": "18 กันยายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เครื่องใช้ไฟฟ้าและ อิเล็กทรอนิกส์\n(Electrical and Electronic Products)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full Test)",
+     "method": "- IEC 61000-4-2\nEdition 2.0 : 2008-12\n- BS EN 61000-4-2 : 2009",
+     "standards": [
+      {
+       "raw": "IEC 61000-4-2\nEdition 2.0 : 2008-12",
+       "key": "IEC 61000-4-2",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 61000-4-2 : 2009",
+       "key": "BS EN 61000-4-2",
+       "family": "BS EN 61000",
+       "role": "หลัก",
+       "aliases": [
+        "EN 61000-4-2"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full Test)",
+     "method": "- IEC 61000-4-11\nEdition 2.0 : 2004-03\n- IEC 61000-4-11\nEdition 3.0 : 2020-01\n- BS EN 61000-4-11 : 2004",
+     "standards": [
+      {
+       "raw": "IEC 61000-4-11\nEdition 2.0 : 2004-03 | IEC 61000-4-11\nEdition 3.0 : 2020-01",
+       "key": "IEC 61000-4-11",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 61000-4-11 : 2004",
+       "key": "BS EN 61000-4-11",
+       "family": "BS EN 61000",
+       "role": "หลัก",
+       "aliases": [
+        "EN 61000-4-11"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61000-4-2",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 61000-4-2",
+     "family": "BS EN 61000",
+     "role": "หลัก",
+     "aliases": [
+      "EN 61000-4-2"
+     ]
+    },
+    {
+     "key": "IEC 61000-4-11",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 61000-4-11",
+     "family": "BS EN 61000",
+     "role": "หลัก",
+     "aliases": [
+      "EN 61000-4-11"
+     ]
+    }
+   ]
+  }
+ ]
+}

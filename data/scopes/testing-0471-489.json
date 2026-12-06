@@ -1,0 +1,53 @@
+{
+ "id": 489,
+ "type": "testing",
+ "accreditation_no": "0471",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-936/ELqOm7t4PE-date_time20261106_111110.pdf/ขอบข่าย กปภ.ข.5 งคน.1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-936/ELqOm7t4PE-date_time20261106_111110.pdf/ขอบข่าย กปภ.ข.5 งคน.1.pdf",
+  "sha256": "c991fe5cdd87e65b7f8d2ba71b1b61c83c712f84b2d0352c83c89d26852fc34e",
+  "bytes": 81008
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0084",
+  "accreditation_no": "0471",
+  "issue_no": "2",
+  "valid_from": "19 ธันวาคม พ.ศ. 2565",
+  "valid_to": "10 ตุลาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "น้ำประปา\n(tap water)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- เหล็ก (Iron)\n0.04 mg/L – 2.00 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 3500-Fe B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 3500-Fe B",
+       "key": "APHA 3500FEB",
+       "family": "APHA 3500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 3500FEB",
+     "family": "APHA 3500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

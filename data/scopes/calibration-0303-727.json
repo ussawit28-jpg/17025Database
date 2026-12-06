@@ -1,0 +1,390 @@
+{
+ "id": 727,
+ "type": "calibration",
+ "accreditation_no": "0303",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-643/wQZ7o9jQnI-date_time20260323_020330.pdf/Calibration 0303 Issued no.2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-643/wQZ7o9jQnI-date_time20260323_020330.pdf/Calibration 0303 Issued no.2.pdf",
+  "sha256": "f1051003367f65e0c0499eb6bcc3bd7f6271e43085618f9cc705d9c946be8d5c",
+  "bytes": 178270
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0268",
+  "accreditation_no": "0303",
+  "issue_no": "2",
+  "valid_from": "30 สิงหาคม พ.ศ. 2566",
+  "valid_to": "20 พฤษภาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Micrometer caliper\nfor external measurement\n0 mm to 25 mm\n> 25 mm to 100 mm\n> 100 mm to 150 mm\n> 150 mm to 175 mm\n> 175 mm to 200 mm\nVernier caliper\n0 mm to 500 mm\nMicrometer head\n0 mm to 50 mm\nDial thickness gauge\n0 mm to 20 mm",
+     "cmc": "1.4 µm\n1.6 µm\n1.7 µm\n1.8 µm\n1.9 µm\n15 µm\n0.90 µm\n6.0 µm",
+     "method": "Based on JIS B 7502 : 1994\nBased on JIS B 7507 : 1993\nBased on JIS B 7502 : 1994\nComparison with\nGauge block",
+     "lines": [
+      [
+       "Micrometer caliper",
+       "",
+       "Based on JIS B 7502 : 1994"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.4 µm",
+       ""
+      ],
+      [
+       "> 25 mm to 100 mm",
+       "1.6 µm",
+       ""
+      ],
+      [
+       "> 100 mm to 150 mm",
+       "1.7 µm",
+       ""
+      ],
+      [
+       "> 150 mm to 175 mm",
+       "1.8 µm",
+       ""
+      ],
+      [
+       "> 175 mm to 200 mm",
+       "1.9 µm",
+       ""
+      ],
+      [
+       "Vernier caliper",
+       "",
+       "Based on JIS B 7507 : 1993"
+      ],
+      [
+       "0 mm to 500 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "Micrometer head",
+       "",
+       "Based on JIS B 7502 : 1994"
+      ],
+      [
+       "0 mm to 50 mm",
+       "0.90 µm",
+       ""
+      ],
+      [
+       "Dial thickness gauge",
+       "",
+       "Comparison with"
+      ],
+      [
+       "0 mm to 20 mm",
+       "6.0 µm",
+       "Gauge block"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7502 : 1994",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7507 : 1993",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Dial gauge\n0 mm to 1 mm\n> 1 mm to 3 mm\n> 3 mm to 5 mm\n> 5 mm to 10 mm\n> 10 mm to 50 mm\nDial caliper gauge\nExternal type\n0 mm to 50 mm\nDial test indicator\n0 mm to 0.20 mm\n> 0.20 mm to 0.28 mm\n> 0.28 mm to 1 mm\nBore gauge\n18 mm to 100 mm\nPlain plug gauge\n1 mm to 100 mm",
+     "cmc": "0.90 µm\n1.8 µm\n2.0 µm\n3.0 µm\n4.5 µm\n6.0 µm\n0.90 µm\n1.4 µm\n2.4 µm\n4.5 µm\n0.62 µm",
+     "method": "Based on JIS B 7503 : 1997\nComparison with\nGauge block\nBased on JIS B 7533 : 1990\nBased on JIS B 7515 : 1982\nBased on JIS B 7420 : 1997",
+     "lines": [
+      [
+       "Dial gauge",
+       "",
+       "Based on JIS B 7503 : 1997"
+      ],
+      [
+       "0 mm to 1 mm",
+       "0.90 µm",
+       ""
+      ],
+      [
+       "> 1 mm to 3 mm",
+       "1.8 µm",
+       ""
+      ],
+      [
+       "> 3 mm to 5 mm",
+       "2.0 µm",
+       ""
+      ],
+      [
+       "> 5 mm to 10 mm",
+       "3.0 µm",
+       ""
+      ],
+      [
+       "> 10 mm to 50 mm",
+       "4.5 µm",
+       ""
+      ],
+      [
+       "Dial caliper gauge",
+       "",
+       "Comparison with"
+      ],
+      [
+       "External type",
+       "",
+       "Gauge block"
+      ],
+      [
+       "0 mm to 50 mm",
+       "6.0 µm",
+       ""
+      ],
+      [
+       "Dial test indicator",
+       "",
+       "Based on JIS B 7533 : 1990"
+      ],
+      [
+       "0 mm to 0.20 mm",
+       "0.90 µm",
+       ""
+      ],
+      [
+       "> 0.20 mm to 0.28 mm",
+       "1.4 µm",
+       ""
+      ],
+      [
+       "> 0.28 mm to 1 mm",
+       "2.4 µm",
+       ""
+      ],
+      [
+       "Bore gauge",
+       "",
+       "Based on JIS B 7515 : 1982"
+      ],
+      [
+       "18 mm to 100 mm",
+       "4.5 µm",
+       ""
+      ],
+      [
+       "Plain plug gauge",
+       "",
+       "Based on JIS B 7420 : 1997"
+      ],
+      [
+       "1 mm to 100 mm",
+       "0.62 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7503 : 1997",
+       "key": "JIS B7503",
+       "family": "JIS B7503",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7533 : 1990",
+       "key": "JIS B7533",
+       "family": "JIS B7533",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7515 : 1982",
+       "key": "JIS B7515",
+       "family": "JIS B7515",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7420 : 1997",
+       "key": "JIS B7420",
+       "family": "JIS B7420",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Pin gauge\n0.1 mm to 20 mm\nPlain ring gauge\nPitch diameter\n2.5 mm to 9.5 mm\n> 9.5 mm to 100 mm\nThread plug gauge\nPitch : 0.3 mm to 4 mm\nPitch diameter\n3 mm to < 100 mm\nThread ring gauge\nPitch : 0.45 mm to 8 mm\nPitch diameter\n4 mm to 100 mm\nSnap gauge\n10 mm to 150 mm",
+     "cmc": "0.50 µm\n0.60 µm\n0.90 µm\n4.0 µm\n2.5 µm\n0.81 µm",
+     "method": "Based on JIS B 7420 : 1997\nBased on JIS B 7420 : 1997\nBased on EURAMET cg-10\nVersion 1.0 (07/2007)\nBased on EURAMET cg-10\nVersion 1.0 (07/2007)\nBased on JIS B 7420 : 1997",
+     "lines": [
+      [
+       "Pin gauge",
+       "",
+       "Based on JIS B 7420 : 1997"
+      ],
+      [
+       "0.1 mm to 20 mm",
+       "0.50 µm",
+       ""
+      ],
+      [
+       "Plain ring gauge",
+       "",
+       "Based on JIS B 7420 : 1997"
+      ],
+      [
+       "Pitch diameter",
+       "",
+       ""
+      ],
+      [
+       "2.5 mm to 9.5 mm",
+       "0.60 µm",
+       ""
+      ],
+      [
+       "> 9.5 mm to 100 mm",
+       "0.90 µm",
+       ""
+      ],
+      [
+       "Thread plug gauge",
+       "",
+       "Based on EURAMET cg-10"
+      ],
+      [
+       "Pitch : 0.3 mm to 4 mm",
+       "",
+       "Version 1.0 (07/2007)"
+      ],
+      [
+       "Pitch diameter",
+       "",
+       ""
+      ],
+      [
+       "3 mm to < 100 mm",
+       "4.0 µm",
+       ""
+      ],
+      [
+       "Thread ring gauge",
+       "",
+       "Based on EURAMET cg-10"
+      ],
+      [
+       "Pitch : 0.45 mm to 8 mm",
+       "",
+       "Version 1.0 (07/2007)"
+      ],
+      [
+       "Pitch diameter",
+       "",
+       ""
+      ],
+      [
+       "4 mm to 100 mm",
+       "2.5 µm",
+       ""
+      ],
+      [
+       "Snap gauge",
+       "",
+       "Based on JIS B 7420 : 1997"
+      ],
+      [
+       "10 mm to 150 mm",
+       "0.81 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7420 : 1997",
+       "key": "JIS B7420",
+       "family": "JIS B7420",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "EURAMET cg-10",
+       "key": "EURAMET cg-10",
+       "family": "EURAMET cg-10",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7503",
+     "family": "JIS B7503",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7533",
+     "family": "JIS B7533",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7515",
+     "family": "JIS B7515",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7420",
+     "family": "JIS B7420",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "EURAMET cg-10",
+     "family": "EURAMET cg-10",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

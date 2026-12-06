@@ -1,0 +1,1523 @@
+{
+ "id": 186,
+ "type": "testing",
+ "accreditation_no": "0530",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_065/1VxhpzZSht-date_time20240926_050930.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_065/1VxhpzZSht-date_time20240926_050930.pdf",
+  "sha256": "1f1553c1b2b97fb83600d26b31ca56f345a62f55887b02a7c32ef13532a20adb",
+  "bytes": 191968
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 11,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0126",
+  "accreditation_no": "0530",
+  "issue_no": "5",
+  "valid_from": "26 สิงหาคม พ.ศ. 2567",
+  "valid_to": "9 มกราคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "1. น้ำตาลทรายขาวบริสุทธิ์\n(Refined Sugar)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Moisture\n% by Weight",
+     "method": "− ICUMSA GS2/1/3/9-15 (2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS2/1/3/9-15 (2007)",
+       "key": "ICUMSA GS-2/1/3/9-15",
+       "family": "ICUMSA GS-2/1/3/9-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Colour\nnot exceeding 50 IU",
+     "method": "− ICUMSA GS2/3-10 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS2/3-10 (2011)",
+       "key": "ICUMSA GS-2/3-10",
+       "family": "ICUMSA GS-2/3-10",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Colour MOPS buffer\n10 IU7.0 to 45 IU7.0",
+     "method": "− ICUMSA GS9/1/2/3-8 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS9/1/2/3-8 (2011)",
+       "key": "ICUMSA GS-9/1/2/3-8",
+       "family": "ICUMSA GS-9/1/2/3-8",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Polarization\n99.80 Z to 100.00 Z",
+     "method": "− ICUMSA GS2/3-1 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS2/3-1 (2011)",
+       "key": "ICUMSA GS-2/3-1",
+       "family": "ICUMSA GS-2/3-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Conductivity Ash\n0.001 % to 0.200 % by weight",
+     "method": "− ICUMSA GS2/3/9-17 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS2/3/9-17 (2011)",
+       "key": "ICUMSA GS-2/3/9-17",
+       "family": "ICUMSA GS-2/3/9-17",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Reducing sugar\n0.002 % to 0.050 % by weight",
+     "method": "− ICUMSA GS2/3/9-5 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS2/3/9-5 (2011)",
+       "key": "ICUMSA GS-2/3/9-5",
+       "family": "ICUMSA GS-2/3/9-5",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2/1/3/9-15",
+     "family": "ICUMSA GS-2/1/3/9-15",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-10",
+     "family": "ICUMSA GS-2/3-10",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-9/1/2/3-8",
+     "family": "ICUMSA GS-9/1/2/3-8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-1",
+     "family": "ICUMSA GS-2/3-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3/9-17",
+     "family": "ICUMSA GS-2/3/9-17",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3/9-5",
+     "family": "ICUMSA GS-2/3/9-5",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "2. น้ำตาลทรายขาวบริสุทธิ์พิเศษ\n(Super Refined Sugar)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Moisture\n% by Weight",
+     "method": "− ICUMSA GS2/1/3/9-15 (2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS2/1/3/9-15 (2007)",
+       "key": "ICUMSA GS-2/1/3/9-15",
+       "family": "ICUMSA GS-2/1/3/9-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Colour\n8 IU to 20 IU",
+     "method": "− ICUMSA GS2/3-10 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS2/3-10 (2011)",
+       "key": "ICUMSA GS-2/3-10",
+       "family": "ICUMSA GS-2/3-10",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2/1/3/9-15",
+     "family": "ICUMSA GS-2/1/3/9-15",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-10",
+     "family": "ICUMSA GS-2/3-10",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "2. น้ำตาลทรายขาวบริสุทธิ์พิเศษ (Super Refined Sugar)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− Colour MOPS buffer\n8 IU7.0 to 20 IU7.0",
+     "method": "− ICUMSA GS 9/1/2/3-8 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 9/1/2/3-8 (2011)",
+       "key": "ICUMSA GS-9/1/2/3-8",
+       "family": "ICUMSA GS-9/1/2/3-8",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Polarization\n99.80 Z to 100.00 Z",
+     "method": "− ICUMSA GS 2/3-1 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 2/3-1 (2011)",
+       "key": "ICUMSA GS-2/3-1",
+       "family": "ICUMSA GS-2/3-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Conductivity Ash\n0.001 % to 0.200 % by weight",
+     "method": "− ICUMSA GS 2/3/9-17 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 2/3/9-17 (2011)",
+       "key": "ICUMSA GS-2/3/9-17",
+       "family": "ICUMSA GS-2/3/9-17",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Reducing sugar\n0.002 % to 0.050 % by weight",
+     "method": "− ICUMSA GS 2/3/9-5 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 2/3/9-5 (2011)",
+       "key": "ICUMSA GS-2/3/9-5",
+       "family": "ICUMSA GS-2/3/9-5",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-9/1/2/3-8",
+     "family": "ICUMSA GS-9/1/2/3-8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-1",
+     "family": "ICUMSA GS-2/3-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3/9-17",
+     "family": "ICUMSA GS-2/3/9-17",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3/9-5",
+     "family": "ICUMSA GS-2/3/9-5",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "3. น้ำตาลทรายขาว\n(White Sugar)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− Moisture\n% by Weight",
+     "method": "− ICUMSA GS 2/1/3/9-15 (2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 2/1/3/9-15 (2007)",
+       "key": "ICUMSA GS-2/1/3/9-15",
+       "family": "ICUMSA GS-2/1/3/9-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Colour pH 7.0 (Buffer TEA/HCl)\n50 IU7.0 to 200 IU7.0",
+     "method": "− ICUMSA GS 2/3-9 (2005)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 2/3-9 (2005)",
+       "key": "ICUMSA GS-2/3-9",
+       "family": "ICUMSA GS-2/3-9",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Colour MOPS buffer\n50 IU7.0 to 200 IU7.0",
+     "method": "− ICUMSA GS 9/1/2/3-8 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 9/1/2/3-8 (2011)",
+       "key": "ICUMSA GS-9/1/2/3-8",
+       "family": "ICUMSA GS-9/1/2/3-8",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Polarization\n99.50 Z to 100.00 Z",
+     "method": "− ICUMSA GS 2/3-1 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 2/3-1 (2011)",
+       "key": "ICUMSA GS-2/3-1",
+       "family": "ICUMSA GS-2/3-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Conductivity Ash\n0.001 % to 0.200 % by weight",
+     "method": "− ICUMSA GS 2/3/9-17 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 2/3/9-17 (2011)",
+       "key": "ICUMSA GS-2/3/9-17",
+       "family": "ICUMSA GS-2/3/9-17",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2/1/3/9-15",
+     "family": "ICUMSA GS-2/1/3/9-15",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-9",
+     "family": "ICUMSA GS-2/3-9",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-9/1/2/3-8",
+     "family": "ICUMSA GS-9/1/2/3-8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-1",
+     "family": "ICUMSA GS-2/3-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3/9-17",
+     "family": "ICUMSA GS-2/3/9-17",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "3. น้ำตาลทรายขาว (White Sugar)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− Reducing sugar\n0.002 % to 0.050 % by weight",
+     "method": "− ICUMSA GS 2/3/9-5 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 2/3/9-5 (2011)",
+       "key": "ICUMSA GS-2/3/9-5",
+       "family": "ICUMSA GS-2/3/9-5",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2/3/9-5",
+     "family": "ICUMSA GS-2/3/9-5",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "4. น้ำตาลทรายขาว ชั้นคุณภาพ 3\n(White Sugar grade 3)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− Moisture\n% by Weight",
+     "method": "− ICUMSA GS 2/1/3/9-15 (2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 2/1/3/9-15 (2007)",
+       "key": "ICUMSA GS-2/1/3/9-15",
+       "family": "ICUMSA GS-2/1/3/9-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− Colour\nGreater than 250 IU7.0",
+     "method": "− ICUMSA GS 1/3-7 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 1/3-7 (2011)",
+       "key": "ICUMSA GS-1/3-7",
+       "family": "ICUMSA GS-1/3-7",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− Colour MOPS buffer\nup to 16 000 IU7.0",
+     "method": "− ICUMSA GS 9/1/2/3-8 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 9/1/2/3-8 (2011)",
+       "key": "ICUMSA GS-9/1/2/3-8",
+       "family": "ICUMSA GS-9/1/2/3-8",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− Polarisation\n99.00 Z to 99.80 Z",
+     "method": "− ICUMSA GS 1/2/3/9-1 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 1/2/3/9-1 (2011)",
+       "key": "ICUMSA GS-1/2/3/9-1",
+       "family": "ICUMSA GS-1/2/3/9-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− Conductivity Ash\n0.020 % to 1.000 % by weight",
+     "method": "− ICUMSA GS 1/3/4/7/8-13\n(1994)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 1/3/4/7/8-13\n(1994)",
+       "key": "ICUMSA GS-1/3/4/7/8-13",
+       "family": "ICUMSA GS-1/3/4/7/8-13",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− Reducing sugar\n0.06 % to 1.00 % by Weight",
+     "method": "− ICUMSA GS 1/3/7-3 (2005)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 1/3/7-3 (2005)",
+       "key": "ICUMSA GS-1/3/7-3",
+       "family": "ICUMSA GS-1/3/7-3",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− Sulphate Ash\n0.05 g/100 g to 0.60 g/100 g",
+     "method": "− ICUMSA GS 1-10 (1998)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 1-10 (1998)",
+       "key": "ICUMSA GS-1-10",
+       "family": "ICUMSA GS-1-10",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2/1/3/9-15",
+     "family": "ICUMSA GS-2/1/3/9-15",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-1/3-7",
+     "family": "ICUMSA GS-1/3-7",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-9/1/2/3-8",
+     "family": "ICUMSA GS-9/1/2/3-8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-1/2/3/9-1",
+     "family": "ICUMSA GS-1/2/3/9-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-1/3/4/7/8-13",
+     "family": "ICUMSA GS-1/3/4/7/8-13",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-1/3/7-3",
+     "family": "ICUMSA GS-1/3/7-3",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-1-10",
+     "family": "ICUMSA GS-1-10",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "5. น้ำตาลธรรมชาติ, น้ำตาลไฮโพล\n(Natural sugar, very high pol raw\nsugar)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− Moisture\n% by Weight",
+     "method": "− ICUMSA GS 2/1/3/9-15 (2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 2/1/3/9-15 (2007)",
+       "key": "ICUMSA GS-2/1/3/9-15",
+       "family": "ICUMSA GS-2/1/3/9-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− Colour\nGreater than 250 IU7.0",
+     "method": "− ICUMSA GS 1/3-7 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 1/3-7 (2011)",
+       "key": "ICUMSA GS-1/3-7",
+       "family": "ICUMSA GS-1/3-7",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2/1/3/9-15",
+     "family": "ICUMSA GS-2/1/3/9-15",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-1/3-7",
+     "family": "ICUMSA GS-1/3-7",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "6. น้ำตาลทรายดิบ และน้ำตาลสีรำ (Raw Sugar and Brown Sugar)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "− Polarization\n95.00 Z to 99.50 Z",
+     "method": "− ICUMSA GS 1/2/3/9-1\n(2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 1/2/3/9-1\n(2011)",
+       "key": "ICUMSA GS-1/2/3/9-1",
+       "family": "ICUMSA GS-1/2/3/9-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Conductivity Ash\n0.020 % to 1.000 % by weight",
+     "method": "− ICUMSA GS 1/3/4/7/8-13\n(1994)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 1/3/4/7/8-13\n(1994)",
+       "key": "ICUMSA GS-1/3/4/7/8-13",
+       "family": "ICUMSA GS-1/3/4/7/8-13",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Reducing sugar\n0.05 to 1.00 % by Weight",
+     "method": "− ICUMSA GS 1/3/7-3 (2005)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 1/3/7-3 (2005)",
+       "key": "ICUMSA GS-1/3/7-3",
+       "family": "ICUMSA GS-1/3/7-3",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Sulphate Ash\n0.06 g/100 g to 1.00 g/100 g",
+     "method": "− ICUMSA GS 1-10 (1998)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 1-10 (1998)",
+       "key": "ICUMSA GS-1-10",
+       "family": "ICUMSA GS-1-10",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-1/2/3/9-1",
+     "family": "ICUMSA GS-1/2/3/9-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-1/3/4/7/8-13",
+     "family": "ICUMSA GS-1/3/4/7/8-13",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-1/3/7-3",
+     "family": "ICUMSA GS-1/3/7-3",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-1-10",
+     "family": "ICUMSA GS-1-10",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "7. กากน้ำตาล และน้ำเชื่อม\n(molasses and sugar syrups)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "− Total reducing sugars (as invert\nsugar)\n45.00 % to 60.00% by weight",
+     "method": "− ICUMSA GS 4/3-7 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 4/3-7 (2011)",
+       "key": "ICUMSA GS-4/3-7",
+       "family": "ICUMSA GS-4/3-7",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Reducing sugar\n15.00 % to 40.00 % by Weight",
+     "method": "− ICUMSA GS 4/3-3 (2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 4/3-3 (2007)",
+       "key": "ICUMSA GS-4/3-3",
+       "family": "ICUMSA GS-4/3-3",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Moisture\n% by Weight",
+     "method": "− ICUMSA GS 4/7-11 (1994)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 4/7-11 (1994)",
+       "key": "ICUMSA GS-4/7-11",
+       "family": "ICUMSA GS-4/7-11",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Refractometric dry substance\n60.00 Brix to 85.00 Brix (% RDS)",
+     "method": "− ICUMSA GS 4/3-13 (2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 4/3-13 (2007)",
+       "key": "ICUMSA GS-4/3-13",
+       "family": "ICUMSA GS-4/3-13",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-4/3-7",
+     "family": "ICUMSA GS-4/3-7",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-4/3-3",
+     "family": "ICUMSA GS-4/3-3",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-4/7-11",
+     "family": "ICUMSA GS-4/7-11",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-4/3-13",
+     "family": "ICUMSA GS-4/3-13",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (ต่อ) (Food and food product field) (Cont.)",
+   "product": "7. กากน้ำตาล และน้ำเชื่อม (molasses and sugar syrups)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "− Brix by hydrometer\n(double dilution)\n80.00 Brix to 86.00 Brix",
+     "method": "− ICUMSA GS 4-15 (1994)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 4-15 (1994)",
+       "key": "ICUMSA GS-4-15",
+       "family": "ICUMSA GS-4-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Conductivity Ash\n0.020 % to 1.000 % by weight",
+     "method": "− ICUMSA GS 1/3/4/7/8-13\n(1994)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 1/3/4/7/8-13\n(1994)",
+       "key": "ICUMSA GS-1/3/4/7/8-13",
+       "family": "ICUMSA GS-1/3/4/7/8-13",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-4-15",
+     "family": "ICUMSA GS-4-15",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-1/3/4/7/8-13",
+     "family": "ICUMSA GS-1/3/4/7/8-13",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (ต่อ) (Food and food product field) (Cont.)",
+   "product": "8. น้ำตาลชนิดเหลว และ\nน้ำเชื่อมบริสุทธิ์\n(Liquid Sucrose and pure syrups)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "− Moisture\n% by Weight",
+     "method": "− ICUMSA GS 4/7-11 (1994)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 4/7-11 (1994)",
+       "key": "ICUMSA GS-4/7-11",
+       "family": "ICUMSA GS-4/7-11",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Refractometric dry substance\n30.00 Brix to 80.00 Brix\n(% RDS)",
+     "method": "− ICUMSA GS 4/3-13 (2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 4/3-13 (2007)",
+       "key": "ICUMSA GS-4/3-13",
+       "family": "ICUMSA GS-4/3-13",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Colour\nnot exceeding 50 IU",
+     "method": "− ICUMSA GS 2/3-10 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 2/3-10 (2011)",
+       "key": "ICUMSA GS-2/3-10",
+       "family": "ICUMSA GS-2/3-10",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Reducing sugar\n0.002 % to 0.050 % by weight",
+     "method": "− ICUMSA GS 2/3/9-5 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 2/3/9-5 (2011)",
+       "key": "ICUMSA GS-2/3/9-5",
+       "family": "ICUMSA GS-2/3/9-5",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Conductivity Ash\n0.020 % to 1.000 % by weight",
+     "method": "− ICUMSA GS 1/3/4/7/8-13\n(1994)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 1/3/4/7/8-13\n(1994)",
+       "key": "ICUMSA GS-1/3/4/7/8-13",
+       "family": "ICUMSA GS-1/3/4/7/8-13",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-4/7-11",
+     "family": "ICUMSA GS-4/7-11",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-4/3-13",
+     "family": "ICUMSA GS-4/3-13",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-10",
+     "family": "ICUMSA GS-2/3-10",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3/9-5",
+     "family": "ICUMSA GS-2/3/9-5",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-1/3/4/7/8-13",
+     "family": "ICUMSA GS-1/3/4/7/8-13",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (ต่อ) (Food and food product field) (Cont.)",
+   "product": "9. แป้งมันสำปะหลัง\n(Tapioca Chips)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "− Moisture and other volatile\nmatter content\n10.00 g/100 g to 13.00 g/100 g",
+     "method": "− GAFTA No.130_ Method\n2.1 :2021, refer to\nISO 6496: 1999 (E)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6496: 1999",
+       "key": "ISO 6496",
+       "family": "ISO 6496",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "− Crude protein content\n(%N*6.25)\n0.10 g/100 g to 1.00 g/100 g",
+     "method": "− GAFTA No.130_ Method 4.1:\n2021, refer to\nISO 5983-2: 2009 (E)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 5983-2: 2009",
+       "key": "ISO 5983-2",
+       "family": "ISO 5983",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "− Crude ash\n0.10 g/100 g to 0.30 g/100 g",
+     "method": "− GAFTA No.130_ Method 9.0:\n2021I, refer to\nISO 6865: 2000 (E)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6865: 2000",
+       "key": "ISO 6865",
+       "family": "ISO 6865",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "− Starch content\n80.00 g/100g to 90.00 g/100 g",
+     "method": "− GAFTA No.130_ Method 22.0:\n2021, refer to\nISO 6493: 2000 (E)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6493: 2000",
+       "key": "ISO 6493",
+       "family": "ISO 6493",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GAFTA 130",
+     "family": "GAFTA 130",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6496",
+     "family": "ISO 6496",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 5983-2",
+     "family": "ISO 5983",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 6865",
+     "family": "ISO 6865",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 6493",
+     "family": "ISO 6493",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (ต่อ) (Food and food product field) (Cont.)",
+   "product": "10. ถั่วเหลือง\n(Soya bean)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "− Moisture content\n4.00 g/100 g to 13.00 g/100 g",
+     "method": "− GAFTA No.130_ Method\n2.6 :2021, refer to\nISO 771: 2021 (E)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 771: 2021",
+       "key": "ISO 771",
+       "family": "ISO 771",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GAFTA 130",
+     "family": "GAFTA 130",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 771",
+     "family": "ISO 771",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "10. ถั่วเหลือง (Soya bean)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "− Crude ash\n2.00 g/100 g to 30.00 g/100 g\n(20.0 g/kg to 300.0 g/kg)",
+     "method": "− GAFTA No.130_ Method\n11.1 :2021, refer to\nISO 5984: 2002 (E)\n(Procedure A)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 5984: 2002",
+       "key": "ISO 5984",
+       "family": "ISO 5984",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "− Crude protein content\n(%N*6.25)\n2.00 g/100 g to 50.00 g/100 g",
+     "method": "− GAFTA No.130_ Method 4.1:\n2021, refer to\nISO 5983-2: 2009 (E)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 5983-2: 2009",
+       "key": "ISO 5983-2",
+       "family": "ISO 5983",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "− Fat content\n2.50 g/100 g to 25.00 g/100 g\n(25.0 g/kg to 250.0 g/kg)",
+     "method": "− GAFTA No.130_ Method 3.2:\n2021, refer to\nISO 6492: 1999 (E)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6492: 1999",
+       "key": "ISO 6492",
+       "family": "ISO 6492",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "− Crude fiber content\n0.30 g/100 g to 30.00 g/100 g\n(3.0 g/kg to 300.0 g/kg)",
+     "method": "− GAFTA No.130_ Method 9.0:\n2021, refer to\nISO 6865: 2000 (E)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6865: 2000",
+       "key": "ISO 6865",
+       "family": "ISO 6865",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GAFTA 130",
+     "family": "GAFTA 130",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 5984",
+     "family": "ISO 5984",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 5983-2",
+     "family": "ISO 5983",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 6492",
+     "family": "ISO 6492",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 6865",
+     "family": "ISO 6865",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "11. ธัญพืชและข้าว\n(Cereal and Rice)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "− Moisture content\n10.00 g/100 g to 15.00 g/100 g",
+     "method": "− GAFTA No.130_ Method 2.3:\n2021 refer to\nISO 712: 2009 (E)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 712: 2009",
+       "key": "ISO 712",
+       "family": "ISO 712",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GAFTA 130",
+     "family": "GAFTA 130",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 712",
+     "family": "ISO 712",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "12. อาหารสัตว์ และ\nวัตถุดิบอาหารสัตว์\n(Animal feed and Animal feeding\nstuffs)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "− กากถั่วเหลือง กากปาล์ม\nผลิตภัณฑ์มันสำปะหลังประเภท\nเป็นชิ้น อัดเม็ดแข็ง ป่น และ กากมัน\nกากมันอัดแข็ง\n(Soybean meal, Palm meal, Tapioca\nChips, Tapioca Hard Pellets,\nTapioca Meal and Tapioca residue,\nTapioca Residue Pellets)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "− Moisture and other volatile\nmatter content\n8.00 g/100 g to 15.00 g/100 g",
+     "method": "− GAFTA No.130_ Method\n2.1 :2021, refer to\nISO 6496: 1999 (E)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6496: 1999",
+       "key": "ISO 6496",
+       "family": "ISO 6496",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "− Crude ash\n2.00 g/100 g to 7.00 g/100 g",
+     "method": "− GAFTA No.130_ Method\n11.1 :2021, refer to\nISO 5984: 2002 (E)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 5984: 2002",
+       "key": "ISO 5984",
+       "family": "ISO 5984",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "− Crude protein content\n(%N*6.25)\n5.00 g/100 g to 40.00 g/100 g",
+     "method": "− GAFTA No.130_ Method\n4.1 :2021, refer to\nISO 5983-2: 2009 (E)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 5983-2: 2009",
+       "key": "ISO 5983-2",
+       "family": "ISO 5983",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "− Fat content\n1.00 g/100 g to 18.00 g/100 g\n(10.0 g/kg to 180.0 g/kg)",
+     "method": "− GAFTA No.130_ Method\n3.2 :2021, refer to\nISO 6492: 1999 (E)\n(Category A)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6492: 1999",
+       "key": "ISO 6492",
+       "family": "ISO 6492",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GAFTA 130",
+     "family": "GAFTA 130",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6496",
+     "family": "ISO 6496",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 5984",
+     "family": "ISO 5984",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 5983-2",
+     "family": "ISO 5983",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 6492",
+     "family": "ISO 6492",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "12. อาหารสัตว์ และ\nวัตถุดิบอาหารสัตว์ (Animal feed and Animal\nfeeding stuffs)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "− กากถั่วเหลือง กากปาล์ม\nผลิตภัณฑ์มันสำปะหลังประเภท\nเป็นชิ้น อัดเม็ดแข็ง ป่น และ\nกากมัน กากมันอัดแข็ง (Soybean meal, Palm meal, Tapioca\nChips, Tapioca Hard Pellets,\nTapioca Meal and Tapioca residue,\nTapioca Residue Pellets)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "− Crude fiber content\n3.00 g/100 g to 23.00 g/100 g\n(30.0 g/kg to 230.0 g/kg)",
+     "method": "− GAFTA No.130_ Method 9.0\n:2021, refer to\nISO 6865: 2000 (E)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6865: 2000",
+       "key": "ISO 6865",
+       "family": "ISO 6865",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "− Ash insoluble in hydrochloric\nacid (Sand/Silica)\n1.00 g/100 g to 12.00 g/100 g\n(10.0 g/kg to 120.0 g/kg)",
+     "method": "− GAFTA No.130_ Method 12.0 :\n2021, refer to ISO 5985: 2002\n(E) (Procedure A)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 5985: 2002",
+       "key": "ISO 5985",
+       "family": "ISO 5985",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GAFTA 130",
+     "family": "GAFTA 130",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6865",
+     "family": "ISO 6865",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 5985",
+     "family": "ISO 5985",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food product field)",
+   "product": "− ผลิตภัณฑ์มันสำปะหลังประเภท\nเป็นชิ้น อัดเม็ดแข็ง ป่น และ\nกากมัน กากมันอัดแข็ง\n(Tapioca Chips, Tapioca Hard Pellets,\nTapioca Meal and Tapioca residue,\nTapioca Residue Pellets)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "− Starch content\n30.00 g/100 g to 75.00 g/100 g\n(300.0 g/kg to 750.0 g/kg)",
+     "method": "− GAFTA No.130_ Method 22.0\n:2021, refer to ISO 6493:\n2000(E)",
+     "standards": [
+      {
+       "raw": "GAFTA No.130",
+       "key": "GAFTA 130",
+       "family": "GAFTA 130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6493:\n2000",
+       "key": "ISO 6493",
+       "family": "ISO 6493",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GAFTA 130",
+     "family": "GAFTA 130",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6493",
+     "family": "ISO 6493",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "13. น้ำและน้ำเสีย\n(Water and wastewater)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- Total Solids (TS)\n500 mg/L to 5,000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA,\nAWWA&WEF, 24th edition,\n2023, part 2540 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA,\nAWWA&WEF, 24th edition,\n2023, part 2540 B",
+       "key": "APHA 2540B",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Total Suspended Solids (TSS)\n20 mg/L to 150 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA,\nAWWA&WEF, 24th edition,\n2023, part 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA,\nAWWA&WEF, 24th edition,\n2023, part 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Total Dissolved Solids (TDS)\n500 mg/L to 5,000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA,\nAWWA&WEF, 24th edition,\n2023, part 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA,\nAWWA&WEF, 24th edition,\n2023, part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Ammonia Nitrogen (NH3- N)\n0.20 mg N/L to 2.00 mg N/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA,\nAWWA&WEF, 24th edition,\n2023, part 4500 NH3, F",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA,\nAWWA&WEF, 24th edition,\n2023, part 4500 NH3",
+       "key": "APHA 4500NH3",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540B",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500NH3",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "13. น้ำและน้ำเสีย (Water and wastewater)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- Chemical Oxygen Demand (COD)\n40 mg-O2/L to 900 mg-O2/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA,\nAWWA&WEF, 24th edition, 2023,\npart 5220, C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA,\nAWWA&WEF, 24th edition, 2023,\npart 5220",
+       "key": "APHA 5220",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 5220",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

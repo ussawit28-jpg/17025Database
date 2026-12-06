@@ -1,0 +1,157 @@
+{
+ "id": 897,
+ "type": "testing",
+ "accreditation_no": "1757",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_246/kE1Qy3KZyP-date_time20260610_010650.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_246/kE1Qy3KZyP-date_time20260610_010650.pdf",
+  "sha256": "0d67bcd5bb3145a5af47ce801e474a2294b926bb67b3b634214b5712118e621d",
+  "bytes": 285695
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0138",
+  "accreditation_no": "1757",
+  "issue_no": "3",
+  "valid_from": "28 พฤษภาคม พ.ศ. 2569",
+  "valid_to": "24 มีนาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "1. Exploration and production\ngenerated water",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Salinity\n3.0 ppt to 70.0 ppt",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2520 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2520 B",
+       "key": "APHA 2520B",
+       "family": "APHA 2520",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Conductivity\n84 µS/cm to 110 900 µS/cm",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2510 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2510 B",
+       "key": "APHA 2510B",
+       "family": "APHA 2510",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- pH\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500 H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500 H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2520B",
+     "family": "APHA 2520",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2510B",
+     "family": "APHA 2510",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "2. Natural gas",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Gas Composition\n• Nitrogen\n4.00 mole % to 45.00 mole %\n• Methane\n30.00 mole % to 95.00 mole %\n• Ethane\n0.01 mole % to 15.00 mole %\n• Propane\n0.01 mole % to 10.00 mole %\n• Iso-Butane\n0.01 mole % to 0.50 mole %\n• N-Butane\n0.01 mole % to 0.10 mole %\n• Iso-Pentane\n0.01 mole % to 0.05 mole %\n• N-Pentane\n0.01 mole % to 0.05 mole %\n• Hexane\n0.01 mole % to 0.05 mole %",
+     "method": "- ASTM D1945-25",
+     "standards": [
+      {
+       "raw": "ASTM D1945-25",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (civil field)",
+   "product": "1. Rock",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Compressive Strength",
+     "method": "- ASTM D7012-23",
+     "standards": [
+      {
+       "raw": "ASTM D7012-23",
+       "key": "ASTM D7012",
+       "family": "ASTM D7012",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Young’s Modulus",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Poisson’s Ratio",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D7012",
+     "family": "ASTM D7012",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

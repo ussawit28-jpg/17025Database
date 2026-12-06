@@ -1,0 +1,261 @@
+{
+ "id": 591,
+ "type": "calibration",
+ "accreditation_no": "0338",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_149/hhSFPM049y-date_time20260427_090421.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_149/hhSFPM049y-date_time20260427_090421.pdf",
+  "sha256": "374dc77fadb8fcd90acbe51a8234763a5b6e9ea44d6b149ae2729f0bfc1a376b",
+  "bytes": 164161
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0164",
+  "accreditation_no": "0338",
+  "issue_no": "2",
+  "valid_from": "27 มีนาคม พ.ศ. 2569",
+  "valid_to": "2 เมษายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มวล (1. Mass)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Electronic balance\n50 mg to 200 g\n> 200 g to 400 g\n> 400 g to 600 g\n> 600 g to 1 000 g\n> 1 kg to 2 kg\n> 2 kg to 3 kg\n> 3 kg to 4 kg\n> 4 kg to 5 kg\n> 5 kg to 10 kg\n> 10 kg to 30 kg\n> 30 kg to 60 kg\n> 60 kg to 150 kg\n> 150 kg to 200 kg\n> 200 kg to 300 kg",
+     "cmc": "0.30 mg\n1.2 mg\n8.3 mg\n8.6 mg\n9.4 mg\n11 mg\n12 mg\n83 mg\n84 mg\n1.1 g\n4.3 g\n8.6 g\n8.9 g\n12 g",
+     "method": "Based on\nUKAS LAB 14 : 2022",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "Based on"
+      ],
+      [
+       "50 mg to 200 g",
+       "0.30 mg",
+       "UKAS LAB 14 : 2022"
+      ],
+      [
+       "> 200 g to 400 g",
+       "1.2 mg",
+       ""
+      ],
+      [
+       "> 400 g to 600 g",
+       "8.3 mg",
+       ""
+      ],
+      [
+       "> 600 g to 1 000 g",
+       "8.6 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "9.4 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 3 kg",
+       "11 mg",
+       ""
+      ],
+      [
+       "> 3 kg to 4 kg",
+       "12 mg",
+       ""
+      ],
+      [
+       "> 4 kg to 5 kg",
+       "83 mg",
+       ""
+      ],
+      [
+       "> 5 kg to 10 kg",
+       "84 mg",
+       ""
+      ],
+      [
+       "> 10 kg to 30 kg",
+       "1.1 g",
+       ""
+      ],
+      [
+       "> 30 kg to 60 kg",
+       "4.3 g",
+       ""
+      ],
+      [
+       "> 60 kg to 150 kg",
+       "8.6 g",
+       ""
+      ],
+      [
+       "> 150 kg to 200 kg",
+       "8.9 g",
+       ""
+      ],
+      [
+       "> 200 kg to 300 kg",
+       "12 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 : 2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. อุณหภูมิ (2. Temperature)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Temperature controlled\nenclosures\n-20 °C to 4 °C\n> 4 °C to 50 °C\n> 50 °C to 100 °C\n> 100 °C to 150 °C\n> 150 °C to 200 °C",
+     "cmc": "0.60 °C\n0.45 °C\n0.44 °C\n0.46 °C\n0.60 °C",
+     "method": "Based on G-20-1/02-08 (E)",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "Based on G-20-1/02-08 (E)"
+      ],
+      [
+       "enclosures",
+       "",
+       ""
+      ],
+      [
+       "-20 °C to 4 °C",
+       "0.60 °C",
+       ""
+      ],
+      [
+       "> 4 °C to 50 °C",
+       "0.45 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "0.44 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 150 °C",
+       "0.46 °C",
+       ""
+      ],
+      [
+       "> 150 °C to 200 °C",
+       "0.60 °C",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on G-20-1/02-08 (E)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "3. เคมี (3. Chemical)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "pH meter\nNominal pH\n4\n7\n10\nDC Voltage\n-177.48 mV to 177.48 mV",
+     "cmc": "0.008 4\n0.008 4\n0.008 4\n0.083 mV",
+     "method": "Direct measurement with\ncertified reference\nmaterial (CRM)\nComparison with\nDC voltage standard",
+     "lines": [
+      [
+       "pH meter",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "Nominal pH",
+       "",
+       "certified reference"
+      ],
+      [
+       "4",
+       "0.008 4",
+       "material (CRM)"
+      ],
+      [
+       "7",
+       "0.008 4",
+       ""
+      ],
+      [
+       "10",
+       "0.008 4",
+       ""
+      ],
+      [
+       "DC Voltage",
+       "",
+       "Comparison with"
+      ],
+      [
+       "-177.48 mV to 177.48 mV",
+       "0.083 mV",
+       "DC voltage standard"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\ncertified reference\nmaterial (CRM)\nComparison with\nDC voltage standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

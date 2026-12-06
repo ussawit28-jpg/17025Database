@@ -1,0 +1,831 @@
+{
+ "id": 218,
+ "type": "calibration",
+ "accreditation_no": "0093",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-118/qh6YjF6zrx-date_time20240423_110438.pdf/Calibration 0093 Issue no 1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-118/qh6YjF6zrx-date_time20240423_110438.pdf/Calibration 0093 Issue no 1.pdf",
+  "sha256": "080a0bfd18312796d59c8e88d722be8300e99bab6b19cc21de5799f660ea4e0c",
+  "bytes": 212722
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0154",
+  "accreditation_no": "0093",
+  "issue_no": "1",
+  "valid_from": "21 เมษายน พ.ศ. 2565",
+  "valid_to": "20 เมษายน พ.ศ. 2570",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มิติ (1. Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, Dial and Digital Calipers\n0 mm to 300 mm\n> 300 mm to 600 mm\n> 600 mm to 1 000 mm\nHeight Gauge\n0 mm to 300 mm\n> 300 mm to 1 000 mm\nDial Gauge\n0 mm to 5 mm\n> 5 mm to 10 mm\n> 10 mm to 25 mm",
+     "cmc": "15 µm\n17 µm\n19 µm\n17 µm\n19 µm\n1.5 µm\n6.5 µm\n7.5 µm",
+     "method": "In-house method :\nCP-DV-01 based on\nJIS B 7507 : 2016 by direct\nmeasurement technique\nIn-house method :\nCP-DH-01 based on\nJIS B 7517 : 2018 by direct\nmeasurement technique\nIn-house method :\nCP-DD-01 based on\nJIS B 7503 : 2017 by direct\nmeasurement technique",
+     "lines": [
+      [
+       "Vernier, Dial and Digital Calipers",
+       "",
+       "In-house method :"
+      ],
+      [
+       "0 mm to 300 mm",
+       "15 µm",
+       "CP-DV-01 based on"
+      ],
+      [
+       "> 300 mm to 600 mm",
+       "17 µm",
+       "JIS B 7507 : 2016 by direct"
+      ],
+      [
+       "> 600 mm to 1 000 mm",
+       "19 µm",
+       "measurement technique"
+      ],
+      [
+       "Height Gauge",
+       "",
+       "In-house method :"
+      ],
+      [
+       "0 mm to 300 mm",
+       "17 µm",
+       "CP-DH-01 based on"
+      ],
+      [
+       "> 300 mm to 1 000 mm",
+       "19 µm",
+       "JIS B 7517 : 2018 by direct"
+      ],
+      [
+       "",
+       "",
+       "measurement technique"
+      ],
+      [
+       "Dial Gauge",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 5 mm",
+       "1.5 µm",
+       "In-house method :"
+      ],
+      [
+       "> 5 mm to 10 mm",
+       "6.5 µm",
+       "CP-DD-01 based on"
+      ],
+      [
+       "> 10 mm to 25 mm",
+       "7.5 µm",
+       "JIS B 7503 : 2017 by direct"
+      ],
+      [
+       "",
+       "",
+       "measurement technique"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In-house method :\nCP-DV-01",
+       "key": "IN-HOUSE CP-DV-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "In-house method :\nCP-DH-01",
+       "key": "IN-HOUSE CP-DH-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7517 : 2018",
+       "key": "JIS B7517",
+       "family": "JIS B7517",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "In-house method :\nCP-DD-01",
+       "key": "IN-HOUSE CP-DD-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7503 : 2017",
+       "key": "JIS B7503",
+       "family": "JIS B7503",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE CP-DV-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE CP-DH-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7517",
+     "family": "JIS B7517",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE CP-DD-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7503",
+     "family": "JIS B7503",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1.มิติ (1. Dimension) 2. แรงบิด (2. Torque) 3. ความดัน (3. Pressure)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Micrometer Calipers for external\nmeasurement\n0 mm to 25 mm\n> 25 mm to 50 mm\n> 50 mm to 175 mm\n> 175 mm to 200 mm\nTorque wrench (type II )\nClass A (clockwise)\n14.5 N·m to 100 N·m\nClass B, C (clockwise)\n14.5 N·m to 100 N·m\nMeasuring Instrument\nHydraulic Pressure\n2 MPa to 20 MPa\nPneumatic Pressure\n0 MPa to 2 MPa\n> 2 MPa to 3 MPa",
+     "cmc": "1.1 µm\n1.2 µm\n6.5 µm\n7.6 µm\n1.3 %\n1.0 %\n5.3 kPa\n0.013 MPa\n0.020 MPa",
+     "method": "In-house method :\nCP-DM-01 based on\nJIS B 7502 : 2016 by direct\nmeasurement technique\nIn-house method :\nCP-FW-02 base on\nISO 6789 : 2003\nIn-house method :\nCP-PH-01 base on\nDKD R6-1 : 2003\npressure medium : oil\nIn-house method :\nCP-PP-01, CP-PP-03\nbase on DKD R6-1 : 2003\npressure medium : air, N2",
+     "lines": [
+      [
+       "Micrometer Calipers for external",
+       "",
+       "In-house method :"
+      ],
+      [
+       "measurement",
+       "",
+       "CP-DM-01 based on"
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.1 µm",
+       "JIS B 7502 : 2016 by direct"
+      ],
+      [
+       "> 25 mm to 50 mm",
+       "1.2 µm",
+       "measurement technique"
+      ],
+      [
+       "> 50 mm to 175 mm",
+       "6.5 µm",
+       ""
+      ],
+      [
+       "> 175 mm to 200 mm",
+       "7.6 µm",
+       ""
+      ],
+      [
+       "Torque wrench (type II )",
+       "",
+       "In-house method :"
+      ],
+      [
+       "Class A (clockwise)",
+       "",
+       "CP-FW-02 base on"
+      ],
+      [
+       "14.5 N·m to 100 N·m",
+       "1.3 %",
+       "ISO 6789 : 2003"
+      ],
+      [
+       "Class B, C (clockwise)",
+       "",
+       ""
+      ],
+      [
+       "14.5 N·m to 100 N·m",
+       "1.0 %",
+       ""
+      ],
+      [
+       "Measuring Instrument",
+       "",
+       "In-house method :"
+      ],
+      [
+       "Hydraulic Pressure",
+       "",
+       "CP-PH-01 base on"
+      ],
+      [
+       "2 MPa to 20 MPa",
+       "5.3 kPa",
+       "DKD R6-1 : 2003"
+      ],
+      [
+       "",
+       "",
+       "pressure medium : oil"
+      ],
+      [
+       "Pneumatic Pressure",
+       "",
+       "In-house method :"
+      ],
+      [
+       "0 MPa to 2 MPa",
+       "0.013 MPa",
+       "CP-PP-01, CP-PP-03"
+      ],
+      [
+       "> 2 MPa to 3 MPa",
+       "0.020 MPa",
+       "base on DKD R6-1 : 2003"
+      ],
+      [
+       "",
+       "",
+       "pressure medium : air, N2"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In-house method :\nCP-DM-01",
+       "key": "IN-HOUSE CP-DM-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7502 : 2016",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "In-house method :\nCP-FW-02",
+       "key": "IN-HOUSE CP-FW-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6789 : 2003",
+       "key": "ISO 6789",
+       "family": "ISO 6789",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "In-house method :\nCP-PH-01",
+       "key": "IN-HOUSE CP-PH-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DKD R6-1 : 2003",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "In-house method :\nCP-PP-01",
+       "key": "IN-HOUSE CP-PP-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE CP-DM-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE CP-FW-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6789",
+     "family": "ISO 6789",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE CP-PH-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE CP-PP-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "4. อุณหภูมิ (4. Temperature) 5.ไฟฟ้า (5. Electrical)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Digital Thermometer with Sensor\nResistance thermometer\n-20 ºC to 50 ºC\n> 50 ºC to 150 ºC\nThermocouple Sensor\nType K\n-20 oC to 50 oC\n> 50 oC to 150 oC\nAnalog Thermometer\n0 oC to 50 oC\n> 50 oC to 125 oC\nMeasuring Instrument\nDC Voltage\n100 mV to 200 mV\n> 0.2 V to 2 V\n> 2 V to 20 V\n> 20 V to 200 V\n> 200 V to 1 000 V",
+     "cmc": "0.46 oC\n1.1 oC\n0.63 oC\n1.1 oC\n1.0 oC\n1.3 oC\n93 µV/V + 5.4 µV\n33 µV/V + 24 µV\n24 µV/V + 0.25 mV\n28 µV/V + 2.3 mV\n37 µV/V + 20 mV",
+     "method": "In-house method :\nCP-TR-02 by comparison\nwith standard temperature\nprobe in Dry Block Calibrator\nIn-house method :\nCP-TT-02 by comparison\nwith standard temperature\nprobe in Dry Block Calibrator\nIn-house method :\nCP-TA-02 by comparison\nwith standard temperature\nprobe in Dry Block Calibrator\nIn-house method :\nCP-EV-01 based on\nEURAMET/cg-15/v.01 using\nmultiproduct calibrator\nby direct measurement\ntechnique",
+     "lines": [
+      [
+       "Digital Thermometer with Sensor",
+       "",
+       "In-house method :"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "CP-TR-02 by comparison"
+      ],
+      [
+       "-20 ºC to 50 ºC",
+       "0.46 oC",
+       "with standard temperature"
+      ],
+      [
+       "> 50 ºC to 150 ºC",
+       "1.1 oC",
+       "probe in Dry Block Calibrator"
+      ],
+      [
+       "Thermocouple Sensor",
+       "",
+       "In-house method :"
+      ],
+      [
+       "Type K",
+       "",
+       "CP-TT-02 by comparison"
+      ],
+      [
+       "-20 oC to 50 oC",
+       "0.63 oC",
+       "with standard temperature"
+      ],
+      [
+       "> 50 oC to 150 oC",
+       "1.1 oC",
+       "probe in Dry Block Calibrator"
+      ],
+      [
+       "Analog Thermometer",
+       "",
+       "In-house method :"
+      ],
+      [
+       "0 oC to 50 oC",
+       "1.0 oC",
+       "CP-TA-02 by comparison"
+      ],
+      [
+       "> 50 oC to 125 oC",
+       "1.3 oC",
+       "with standard temperature"
+      ],
+      [
+       "",
+       "",
+       "probe in Dry Block Calibrator"
+      ],
+      [
+       "Measuring Instrument",
+       "",
+       ""
+      ],
+      [
+       "DC Voltage",
+       "",
+       "In-house method :"
+      ],
+      [
+       "100 mV to 200 mV",
+       "93 µV/V + 5.4 µV",
+       "CP-EV-01 based on"
+      ],
+      [
+       "> 0.2 V to 2 V",
+       "33 µV/V + 24 µV",
+       "EURAMET/cg-15/v.01 using"
+      ],
+      [
+       "> 2 V to 20 V",
+       "24 µV/V + 0.25 mV",
+       "multiproduct calibrator"
+      ],
+      [
+       "> 20 V to 200 V",
+       "28 µV/V + 2.3 mV",
+       "by direct measurement"
+      ],
+      [
+       "> 200 V to 1 000 V",
+       "37 µV/V + 20 mV",
+       "technique"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In-house method :\nCP-EV-01",
+       "key": "IN-HOUSE CP-EV-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EURAMET/cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE CP-EV-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "EURAMET cg-15",
+     "family": "EURAMET cg-15",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "5.ไฟฟ้า (5. Electrical)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Measuring Instrument (Cont.)\nDC Current\n0 µA to 200 µA\n> 0.2 mA to 2 mA\n> 2 mA to 20 mA\n> 20 mA to 200 mA\n> 0.2 A to 2 A\n> 2 A to 20 A\nAC Voltage\n@ 45 Hz to 1 kHz\n1 mV to < 33 mV\n33 mV to < 330 mV\n330 mV to < 3.3 V\n3.3 V to < 33 V\n33 V to < 330 V\n330 V to 1 020 V",
+     "cmc": "0.21 mA/A + 11 nA\n0.17 mA/A + 52 nA\n93 µA/A + 0.35 µA\n0.12 mA/A + 4.3 µA\n0.40 mA/A + 0.12 mA\n0.79 mA/A + 2.0 mA\n0.44 mV/V + 0.11 mV\n0.44 mV/V + 0.11 mV\n0.44 mV/V + 0.26 mV\n0.44 mV/V + 2.7 mV\n1.8 mV/V + 18 mV\n1.8 mV/V + 55 mV",
+     "method": "In-house method :\nCP-EA-01 based on\nEURAMET/cg-15/v.01 using\nmultiproduct calibrator\nby direct measurement\ntechnique\nIn-house method :\nCP-EV-05 based on\nEURAMET/cg-15/v.01 using\nmultiproduct calibrator\nby direct measurement\ntechnique",
+     "lines": [
+      [
+       "Measuring Instrument (Cont.)",
+       "",
+       ""
+      ],
+      [
+       "DC Current",
+       "",
+       "In-house method :"
+      ],
+      [
+       "0 µA to 200 µA",
+       "0.21 mA/A + 11 nA",
+       "CP-EA-01 based on"
+      ],
+      [
+       "> 0.2 mA to 2 mA",
+       "0.17 mA/A + 52 nA",
+       "EURAMET/cg-15/v.01 using"
+      ],
+      [
+       "> 2 mA to 20 mA",
+       "93 µA/A + 0.35 µA",
+       "multiproduct calibrator"
+      ],
+      [
+       "> 20 mA to 200 mA",
+       "0.12 mA/A + 4.3 µA",
+       "by direct measurement"
+      ],
+      [
+       "> 0.2 A to 2 A",
+       "0.40 mA/A + 0.12 mA",
+       "technique"
+      ],
+      [
+       "> 2 A to 20 A",
+       "0.79 mA/A + 2.0 mA",
+       ""
+      ],
+      [
+       "AC Voltage",
+       "",
+       "In-house method :"
+      ],
+      [
+       "@ 45 Hz to 1 kHz",
+       "",
+       "CP-EV-05 based on"
+      ],
+      [
+       "1 mV to < 33 mV",
+       "0.44 mV/V + 0.11 mV",
+       "EURAMET/cg-15/v.01 using"
+      ],
+      [
+       "33 mV to < 330 mV",
+       "0.44 mV/V + 0.11 mV",
+       "multiproduct calibrator"
+      ],
+      [
+       "330 mV to < 3.3 V",
+       "0.44 mV/V + 0.26 mV",
+       "by direct measurement"
+      ],
+      [
+       "3.3 V to < 33 V",
+       "0.44 mV/V + 2.7 mV",
+       "technique"
+      ],
+      [
+       "33 V to < 330 V",
+       "1.8 mV/V + 18 mV",
+       ""
+      ],
+      [
+       "330 V to 1 020 V",
+       "1.8 mV/V + 55 mV",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In-house method :\nCP-EA-01",
+       "key": "IN-HOUSE CP-EA-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EURAMET/cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "In-house method :\nCP-EV-05",
+       "key": "IN-HOUSE CP-EV-05",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Measuring Instrument (Cont.)\nAC Current\n@ 30 Hz to 1 kHz\n20 µA to 200 µ A\n> 0.2 mA to 2 mA\n> 2 mA to 20 mA\n> 20 mA to 200 mA\n> 0.2 A to 2 A\n@ 30 Hz to 500 Hz\n> 2 A to 20 A\n@ 500 Hz to 1 kHz\n> 2 A to 20 A\nDC high resistance\n(Test Voltage DC 500 V)\n0.5 MΩ to 1 MΩ\n> 1 MΩ to 10 MΩ\n> 10 MΩ to 100 MΩ",
+     "cmc": "3.3 mA/A + 0.89 µA\n3.3 mA/A + 2.1 µA\n1.4 mA/A + 9.5 µA\n1.4 mA/A + 95 µA\n1.4 mA/A + 0.95 mA\n3.7 mA/A + 9.7 mA\n9.3 mA/A + 47 mA\n0.58 mΩ/Ω + 0.59 kΩ\n2.4 mΩ/Ω + 5.9 kΩ\n2.4 mΩ/Ω + 94 kΩ",
+     "method": "In-house method :\nCP-EA-02 based on\nEURAMET/cg-15/v.01 using\nmultiproduct calibrator\nby direct measurement\ntechnique\nIn-house method :\nCP-EO-05 based on\nJIS C 1302 using decade\nresistance box by direct\nmeasurement technique",
+     "lines": [
+      [
+       "Measuring Instrument (Cont.)",
+       "",
+       "In-house method :"
+      ],
+      [
+       "AC Current",
+       "",
+       "CP-EA-02 based on"
+      ],
+      [
+       "@ 30 Hz to 1 kHz",
+       "",
+       "EURAMET/cg-15/v.01 using"
+      ],
+      [
+       "20 µA to 200 µ A",
+       "3.3 mA/A + 0.89 µA",
+       "multiproduct calibrator"
+      ],
+      [
+       "> 0.2 mA to 2 mA",
+       "3.3 mA/A + 2.1 µA",
+       "by direct measurement"
+      ],
+      [
+       "> 2 mA to 20 mA",
+       "1.4 mA/A + 9.5 µA",
+       "technique"
+      ],
+      [
+       "> 20 mA to 200 mA",
+       "1.4 mA/A + 95 µA",
+       ""
+      ],
+      [
+       "> 0.2 A to 2 A",
+       "1.4 mA/A + 0.95 mA",
+       ""
+      ],
+      [
+       "@ 30 Hz to 500 Hz",
+       "",
+       ""
+      ],
+      [
+       "> 2 A to 20 A",
+       "3.7 mA/A + 9.7 mA",
+       ""
+      ],
+      [
+       "@ 500 Hz to 1 kHz",
+       "",
+       ""
+      ],
+      [
+       "> 2 A to 20 A",
+       "9.3 mA/A + 47 mA",
+       ""
+      ],
+      [
+       "DC high resistance",
+       "",
+       "In-house method :"
+      ],
+      [
+       "(Test Voltage DC 500 V)",
+       "",
+       "CP-EO-05 based on"
+      ],
+      [
+       "0.5 MΩ to 1 MΩ",
+       "0.58 mΩ/Ω + 0.59 kΩ",
+       "JIS C 1302 using decade"
+      ],
+      [
+       "> 1 MΩ to 10 MΩ",
+       "2.4 mΩ/Ω + 5.9 kΩ",
+       "resistance box by direct"
+      ],
+      [
+       "> 10 MΩ to 100 MΩ",
+       "2.4 mΩ/Ω + 94 kΩ",
+       "measurement technique"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In-house method :\nCP-EA-02",
+       "key": "IN-HOUSE CP-EA-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EURAMET/cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "In-house method :\nCP-EO-05",
+       "key": "IN-HOUSE CP-EO-05",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS C 1302",
+       "key": "JIS C1302",
+       "family": "JIS C1302",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "Generating Instrument\nAC/DC High Voltage\n@ 50 Hz to 60 Hz\n0.5 kV to 5 kV\nDC High Voltage\n0.5 kV to 5 kV",
+     "cmc": "12 mV/V + 18 V\n5.8 mV/V + 13 V",
+     "method": "In-house method :\nCP-EV-04 by direct\nmeasurement with\nstandard digital voltmeter",
+     "lines": [
+      [
+       "Generating Instrument",
+       "",
+       "In-house method :"
+      ],
+      [
+       "AC/DC High Voltage",
+       "",
+       "CP-EV-04 by direct"
+      ],
+      [
+       "@ 50 Hz to 60 Hz",
+       "",
+       "measurement with"
+      ],
+      [
+       "0.5 kV to 5 kV",
+       "12 mV/V + 18 V",
+       "standard digital voltmeter"
+      ],
+      [
+       "DC High Voltage",
+       "",
+       ""
+      ],
+      [
+       "0.5 kV to 5 kV",
+       "5.8 mV/V + 13 V",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีภายในของห้องปฏิบัติการ ไม่อ้างถึงมาตรฐาน"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE CP-EA-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "EURAMET cg-15",
+     "family": "EURAMET cg-15",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE CP-EV-05",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE CP-EA-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE CP-EO-05",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS C1302",
+     "family": "JIS C1302",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

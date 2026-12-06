@@ -1,0 +1,190 @@
+{
+ "id": 453,
+ "type": "calibration",
+ "accreditation_no": "0377",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_230/XEV5Qq59Yt-date_time20231218_111244.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_230/XEV5Qq59Yt-date_time20231218_111244.pdf",
+  "sha256": "2570865629cfa05dd0f5e2860d9a39274fb4b4f4f9cf7741f4158e812187af86",
+  "bytes": 164044
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0043",
+  "accreditation_no": "0377",
+  "issue_no": "2",
+  "valid_from": "30 พฤศจิกายน พ.ศ. 2566",
+  "valid_to": "29 ตุลาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ความดัน (Pressure)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Pressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n-90 kPa to -35 kPa\n> -35 kPa to -2.5 kPa\n> -2.5 kPa to 0 kPa\n> 0 to 2.5 kPa\n> 2.5 kPa to 35 kPa\n> 35 kPa to 100 kPa\n> 100 kPa to 1 000 kPa\n> 1 000 kPa to 5 000 kPa",
+     "cmc": "0.31 kPa\n0.30 kPa\n3.0 Pa\n3.2 Pa\n0.38 kPa\n0.54 kPa\n3.0 kPa\n9.5 kPa",
+     "method": "DKD-R 6-1\nPressure medium : Air\nSequence : B, C\nPressure medium : N2\nSequence : B, C",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD-R 6-1"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "Pressure medium : Air"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       "Sequence : B, C"
+      ],
+      [
+       "-90 kPa to -35 kPa",
+       "0.31 kPa",
+       ""
+      ],
+      [
+       "> -35 kPa to -2.5 kPa",
+       "0.30 kPa",
+       ""
+      ],
+      [
+       "> -2.5 kPa to 0 kPa",
+       "3.0 Pa",
+       ""
+      ],
+      [
+       "> 0 to 2.5 kPa",
+       "3.2 Pa",
+       "Pressure medium : N2"
+      ],
+      [
+       "> 2.5 kPa to 35 kPa",
+       "0.38 kPa",
+       "Sequence : B, C"
+      ],
+      [
+       "> 35 kPa to 100 kPa",
+       "0.54 kPa",
+       ""
+      ],
+      [
+       "> 100 kPa to 1 000 kPa",
+       "3.0 kPa",
+       ""
+      ],
+      [
+       "> 1 000 kPa to 5 000 kPa",
+       "9.5 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Pressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n-90 kPa to -35 kPa\n> -35 kPa to -2.5 kPa\n> -2.5 kPa to 0 kPa\n> 0 to 2.5 kPa\n> 2.5 kPa to 35 kPa\n> 35 kPa to 100 kPa\n> 100 kPa to 1 000 kPa\n> 1 000 kPa to 5 000 kPa",
+     "cmc": "0.31 kPa\n0.30 kPa\n3.3 Pa\n3.2 Pa\n0.38 kPa\n0.54 kPa\n3.0 kPa\n9.5 kPa",
+     "method": "Base on DKD-R 6-1 : 2014\nPressure medium : Air\nSequence : B, C\nPressure medium : Air\nSequence : B, C",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "Base on DKD-R 6-1 : 2014"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "Pressure medium : Air"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       "Sequence : B, C"
+      ],
+      [
+       "-90 kPa to -35 kPa",
+       "0.31 kPa",
+       ""
+      ],
+      [
+       "> -35 kPa to -2.5 kPa",
+       "0.30 kPa",
+       ""
+      ],
+      [
+       "> -2.5 kPa to 0 kPa",
+       "3.3 Pa",
+       ""
+      ],
+      [
+       "> 0 to 2.5 kPa",
+       "3.2 Pa",
+       "Pressure medium : Air"
+      ],
+      [
+       "> 2.5 kPa to 35 kPa",
+       "0.38 kPa",
+       "Sequence : B, C"
+      ],
+      [
+       "> 35 kPa to 100 kPa",
+       "0.54 kPa",
+       ""
+      ],
+      [
+       "> 100 kPa to 1 000 kPa",
+       "3.0 kPa",
+       ""
+      ],
+      [
+       "> 1 000 kPa to 5 000 kPa",
+       "9.5 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1 : 2014",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

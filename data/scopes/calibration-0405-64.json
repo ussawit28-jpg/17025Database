@@ -1,0 +1,459 @@
+{
+ "id": 64,
+ "type": "calibration",
+ "accreditation_no": "0405",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_180/bsUbmJhCN1-date_time20261002_041034.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_180/bsUbmJhCN1-date_time20261002_041034.pdf",
+  "sha256": "42a8e381b6cefb49ae4cdfd645e7d04e991debe45e67d2f08b05e1e1ef44ebe8",
+  "bytes": 176122
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0016",
+  "accreditation_no": "0405",
+  "issue_no": "4",
+  "valid_from": "7 ตุลาคม พ.ศ. 2569",
+  "valid_to": "6 ตุลาคม พ.ศ. 2574",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มวล (1. Mass)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Electronic balance\n1 mg to 50 g\n> 50 g to 100 g\n> 100 g to 150 g\n> 150 g to 200 g\n> 200 g to 3 kg\n> 3 kg to 6 kg\n> 6 kg to 20 kg\n> 20 kg to 30 kg\n> 30 kg to 60 kg\n> 60 kg to 75 kg",
+     "cmc": "0.20 mg\n0.28 mg\n0.38 mg\n0.45 mg\n15 mg\n40 mg\n0.15 g\n2.0 g\n4.2 g\n4.7 g",
+     "method": "Based on\nUKAS LAB 14 : Edition 6\n2019",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "Based on"
+      ],
+      [
+       "1 mg to 50 g",
+       "0.20 mg",
+       "UKAS LAB 14 : Edition 6"
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.28 mg",
+       "2019"
+      ],
+      [
+       "> 100 g to 150 g",
+       "0.38 mg",
+       ""
+      ],
+      [
+       "> 150 g to 200 g",
+       "0.45 mg",
+       ""
+      ],
+      [
+       "> 200 g to 3 kg",
+       "15 mg",
+       ""
+      ],
+      [
+       "> 3 kg to 6 kg",
+       "40 mg",
+       ""
+      ],
+      [
+       "> 6 kg to 20 kg",
+       "0.15 g",
+       ""
+      ],
+      [
+       "> 20 kg to 30 kg",
+       "2.0 g",
+       ""
+      ],
+      [
+       "> 30 kg to 60 kg",
+       "4.2 g",
+       ""
+      ],
+      [
+       "> 60 kg to 75 kg",
+       "4.7 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. อุณหภูมิ (2. Temperature)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Temperature indicator with sensor\nResistance thermometer\n-35 °C to < 0 °C\n0 °C to 155 °C\nThermocouple sensor\nType T, K\n-30 °C to 50 °C\n> 50 °C to 100 °C\n> 100 °C to 125 °C\n> 125 °C to 150 °C\n> 150 °C to 185 °C\nDial Thermometer\n-30 °C to 120 °C\nLiquid in glass thermometer for\nretort and pipe\nStraight\n80 °C to 125 °C\n90˚ Back Angle\n80 °C to 121 °C\n>121 °C to 130 °C",
+     "cmc": "0.18 °C\n0.12 °C\n0.40 °C\n0.45 °C\n0.50 °C\n0.60 °C\n0.70 °C\n0.60 °C\n0.13 °C\n0.19 °C\n0.20 °C",
+     "method": "Calibration Guideline for\nDigital Thermometer with\nTemperature Sensors\n(TWA 4009-2024)\nComparison with standard\nthermometer\nComparison with standard\nthermometer",
+     "lines": [
+      [
+       "Temperature indicator with sensor",
+       "",
+       "Calibration Guideline for"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "Digital Thermometer with"
+      ],
+      [
+       "-35 °C to < 0 °C",
+       "0.18 °C",
+       "Temperature Sensors"
+      ],
+      [
+       "0 °C to 155 °C",
+       "0.12 °C",
+       "(TWA 4009-2024)"
+      ],
+      [
+       "Thermocouple sensor",
+       "",
+       ""
+      ],
+      [
+       "Type T, K",
+       "",
+       ""
+      ],
+      [
+       "-30 °C to 50 °C",
+       "0.40 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "0.45 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 125 °C",
+       "0.50 °C",
+       ""
+      ],
+      [
+       "> 125 °C to 150 °C",
+       "0.60 °C",
+       ""
+      ],
+      [
+       "> 150 °C to 185 °C",
+       "0.70 °C",
+       ""
+      ],
+      [
+       "Dial Thermometer",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "-30 °C to 120 °C",
+       "0.60 °C",
+       "thermometer"
+      ],
+      [
+       "Liquid in glass thermometer for",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "retort and pipe",
+       "",
+       "thermometer"
+      ],
+      [
+       "Straight",
+       "",
+       ""
+      ],
+      [
+       "80 °C to 125 °C",
+       "0.13 °C",
+       ""
+      ],
+      [
+       "90˚ Back Angle",
+       "",
+       ""
+      ],
+      [
+       "80 °C to 121 °C",
+       "0.19 °C",
+       ""
+      ],
+      [
+       ">121 °C to 130 °C",
+       "0.20 °C",
+       ""
+      ]
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Calibration Guideline for\nDigital Thermometer with\nTemperature Sensors\n(TWA 4009-2024)\nComparison with standard\nthermometer\nComparison with standard\nthermometer",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1. มวล (1. Mass)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Electronic balance\n1 mg to 50 g\n> 50 g to 100 g\n> 100 g to 150 g\n> 150 g to 200 g\n> 200 g to 400 g\n> 400 g to 4 kg\n> 4 kg to 6 kg\n> 6 kg to 10 kg\n> 10 kg to 20 kg\n> 20 kg to 30 kg\n> 30 kg to 60 kg\n> 60 kg to 75 kg",
+     "cmc": "0.20 mg\n0.28 mg\n0.38 mg\n0.45 mg\n1.5 mg\n15 mg\n40 mg\n62 mg\n0.15 g\n2.0 g\n4.2 g\n4.7 g",
+     "method": "Based on\nUKAS LAB 14 : Edition 6\n2019",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "Based on"
+      ],
+      [
+       "1 mg to 50 g",
+       "0.20 mg",
+       "UKAS LAB 14 : Edition 6"
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.28 mg",
+       "2019"
+      ],
+      [
+       "> 100 g to 150 g",
+       "0.38 mg",
+       ""
+      ],
+      [
+       "> 150 g to 200 g",
+       "0.45 mg",
+       ""
+      ],
+      [
+       "> 200 g to 400 g",
+       "1.5 mg",
+       ""
+      ],
+      [
+       "> 400 g to 4 kg",
+       "15 mg",
+       ""
+      ],
+      [
+       "> 4 kg to 6 kg",
+       "40 mg",
+       ""
+      ],
+      [
+       "> 6 kg to 10 kg",
+       "62 mg",
+       ""
+      ],
+      [
+       "> 10 kg to 20 kg",
+       "0.15 g",
+       ""
+      ],
+      [
+       "> 20 kg to 30 kg",
+       "2.0 g",
+       ""
+      ],
+      [
+       "> 30 kg to 60 kg",
+       "4.2 g",
+       ""
+      ],
+      [
+       "> 60 kg to 75 kg",
+       "4.7 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. อุณหภูมิ (2. Temperature)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Temperature indicator with sensor\nResistance thermometer\n-30 °C to < 0°C\n0 °C to 125 °C\nThermocouple sensor\nType K\n-30 °C to 50 °C\n> 50 °C to 100 °C\n> 100 °C to 125 °C\nDial Thermometer\n-10 °C to 110 °C\nLiquid in glass thermometer for\nretort and pipe\nStraight\n80 °C to 125 °C\n90˚ Back Angle\n80 °C to 121 °C\n>121 °C to 130 °C",
+     "cmc": "0.20 °C\n0.15 °C\n0.40 °C\n0.45 °C\n0.50 °C\n0.60 °C\n0.13 °C\n0.19 °C\n0.20 °C",
+     "method": "Calibration Guideline for\nDigital Thermometer\nwith Temperature Sensors\n(TWA 4009-2024)\nComparison with standard\nthermometer\nComparison with standard\nthermometer",
+     "lines": [
+      [
+       "Temperature indicator with sensor",
+       "",
+       "Calibration Guideline for"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "Digital Thermometer"
+      ],
+      [
+       "-30 °C to < 0°C",
+       "0.20 °C",
+       "with Temperature Sensors"
+      ],
+      [
+       "0 °C to 125 °C",
+       "0.15 °C",
+       "(TWA 4009-2024)"
+      ],
+      [
+       "Thermocouple sensor",
+       "",
+       ""
+      ],
+      [
+       "Type K",
+       "",
+       ""
+      ],
+      [
+       "-30 °C to 50 °C",
+       "0.40 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "0.45 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 125 °C",
+       "0.50 °C",
+       ""
+      ],
+      [
+       "Dial Thermometer",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "-10 °C to 110 °C",
+       "0.60 °C",
+       "thermometer"
+      ],
+      [
+       "Liquid in glass thermometer for",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "retort and pipe",
+       "",
+       "thermometer"
+      ],
+      [
+       "Straight",
+       "",
+       ""
+      ],
+      [
+       "80 °C to 125 °C",
+       "0.13 °C",
+       ""
+      ],
+      [
+       "90˚ Back Angle",
+       "",
+       ""
+      ],
+      [
+       "80 °C to 121 °C",
+       "0.19 °C",
+       ""
+      ],
+      [
+       ">121 °C to 130 °C",
+       "0.20 °C",
+       ""
+      ]
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Calibration Guideline for\nDigital Thermometer\nwith Temperature Sensors\n(TWA 4009-2024)\nComparison with standard\nthermometer\nComparison with standard\nthermometer",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": 123,
+ "type": "testing",
+ "accreditation_no": "0627",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_044/U57MoL26vz-date_time20230920_020938.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_044/U57MoL26vz-date_time20230920_020938.pdf",
+  "sha256": "42ff8380251c9c509fe4eb941b52b6529eafb61f985eb2d75b907e961639bd61",
+  "bytes": 65335
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0071",
+  "accreditation_no": "0627",
+  "issue_no": "4",
+  "valid_from": "29 สิงหาคม พ.ศ. 2566",
+  "valid_to": "7 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Insulation materials",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Thermal conductivity\n0.002 W/(m·K) to 1.000 W/(m·K)",
+     "method": "- ASTM C518-21\n- ISO 8301:1991/Amd.1:2010 (E)",
+     "standards": [
+      {
+       "raw": "ASTM C518-21",
+       "key": "ASTM C518",
+       "family": "ASTM C518",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8301:1991",
+       "key": "ISO 8301",
+       "family": "ISO 8301",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Thermal resistance\n0.1 m2.K/W to 8.0 m2.K/W\n(Maximum thickness 200 mm)",
+     "method": "- ASTM C653-17 referred to test\nprocedure ASTM C518-21\n- AS/NZS 4859.1:2018 section 2.3\n- ISO 8301:1991/Amd.1:2010 (E)",
+     "standards": [
+      {
+       "raw": "ASTM C653-17",
+       "key": "ASTM C653",
+       "family": "ASTM C653",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C518-21",
+       "key": "ASTM C518",
+       "family": "ASTM C518",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "AS/NZS 4859.1:2018",
+       "key": "AS/NZS 4859.1",
+       "family": "AS/NZS 4859",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8301:1991",
+       "key": "ISO 8301",
+       "family": "ISO 8301",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM C518",
+     "family": "ASTM C518",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 8301",
+     "family": "ISO 8301",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C653",
+     "family": "ASTM C653",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 4859.1",
+     "family": "AS/NZS 4859",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

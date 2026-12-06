@@ -1,0 +1,161 @@
+{
+ "id": 596,
+ "type": "testing",
+ "accreditation_no": "0109",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-918/cdqGYNr7vN-date_time20260924_100923.pdf/วาระที่ 71-1 บริษัท  เชลล์แห่งประเทศไทย จำกัด_signed.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-918/cdqGYNr7vN-date_time20260924_100923.pdf/วาระที่ 71-1 บริษัท  เชลล์แห่งประเทศไทย จำกัด_signed.pdf",
+  "sha256": "6ac6819fd68be0295a111cd449cad26c15c98ed147a781b925ffa0e84f9ff106",
+  "bytes": 99685
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0172",
+  "accreditation_no": "0109",
+  "issue_no": "5",
+  "valid_from": "23 กันยายน พ.ศ. 2569",
+  "valid_to": "19 มีนาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. Kerosene",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Density at 15 °C\n0.770 0 g/mL to 0.850 0 g/mL",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "2. Jet fuel",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Density at 15 °C\n0.770 0 g/mL to 0.850 0 g/mL",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "3. High speed diesel",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Density at 15 °C\n0.800 0 g/mL to 0.900 0 g/mL",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "4. Lubricant oil",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Density at 30 °C\n0.700 0 g/mL to 0.980 0 g/mL",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "5. Lubricating grease",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Unworked penetration at 25 °C\n130 to 390",
+     "method": "- ASTM D217-21a",
+     "standards": [
+      {
+       "raw": "ASTM D217-21a",
+       "key": "ASTM D217",
+       "family": "ASTM D217",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D217",
+     "family": "ASTM D217",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

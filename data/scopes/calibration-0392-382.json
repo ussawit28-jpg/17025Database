@@ -1,0 +1,257 @@
+{
+ "id": 382,
+ "type": "calibration",
+ "accreditation_no": "0392",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_65_581/vBB0NVkaWE-date_time20240405_070401.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_65_581/vBB0NVkaWE-date_time20240405_070401.pdf",
+  "sha256": "c4b5928c9b43aa1d101400254101478c88291fdd3798a0f77c22bdb9ca64dd74",
+  "bytes": 186989
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0253",
+  "accreditation_no": "0392",
+  "issue_no": "2",
+  "valid_from": "15 กุมภาพันธ์ พ.ศ. 2567",
+  "valid_to": "4 พฤษภาคม พ.ศ. 2567",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ความดัน (Pressure)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Pressure measuring instrument\nPressure gauge\nGauge pressure, Pe\n10 kPa to 100 kPa\n0.6 MPa to 12 MPa\n0.6 MPa to 6 MPa\n> 6 MPa to 120 MPa",
+     "cmc": "1.1×10-4×Pe\nBut not smaller than\n0.001 1 kPa\n1.0×10-4×Pe\nBut not smaller than 0.12 kPa\n1.3×10-4×Pe\nBut not smaller than\n0.075 kPa\n1.0×10-4×Pe\nBut not smaller than 1.2 kPa",
+     "method": "DKD-R 6-1\nEdition 03/2014\nPressure medium :\nGas (N2)\nPressure medium : oil",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD-R 6-1"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "Edition 03/2014"
+      ],
+      [
+       "Gauge pressure, Pe",
+       "",
+       ""
+      ],
+      [
+       "10 kPa to 100 kPa",
+       "1.1×10-4×Pe",
+       "Pressure medium :"
+      ],
+      [
+       "",
+       "But not smaller than",
+       "Gas (N2)"
+      ],
+      [
+       "",
+       "0.001 1 kPa",
+       ""
+      ],
+      [
+       "0.6 MPa to 12 MPa",
+       "1.0×10-4×Pe",
+       ""
+      ],
+      [
+       "",
+       "But not smaller than 0.12 kPa",
+       ""
+      ],
+      [
+       "0.6 MPa to 6 MPa",
+       "1.3×10-4×Pe",
+       "Pressure medium : oil"
+      ],
+      [
+       "",
+       "But not smaller than",
+       ""
+      ],
+      [
+       "",
+       "0.075 kPa",
+       ""
+      ],
+      [
+       "> 6 MPa to 120 MPa",
+       "1.0×10-4×Pe",
+       ""
+      ],
+      [
+       "",
+       "But not smaller than 1.2 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1\nEdition 03",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "(Field of Calibration)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "(Parameter)",
+     "cmc": "(Calibration and Measurement Capability*)",
+     "method": "(Calibration Method)",
+     "lines": [
+      [
+       "(Parameter)",
+       "",
+       "(Calibration Method)"
+      ],
+      [
+       "",
+       "(Calibration and Measurement Capability*)",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "(Calibration Method)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "ความดัน (Pressure)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Pressure measuring instrument\nPressure balances\nGauge pressure, Pe\n10 kPa to 100 kPa\n0.6 MPa to 12 MPa\n0.6 MPa to 6 MPa\n> 6 MPa to 120 MPa",
+     "cmc": "1.2×10-4×Pe\nBut not smaller than\n0.001 2 kPa\n1.0×10×P\n-4 e\nBut not smaller than 0.12 kPa\n1.3×10×P\n-4 e\nBut not smaller than\n0.076 kPa\n7.5×10×P\n-5 e\nBut not smaller than 0.90 kPa",
+     "method": "EURAMET cg-3\nVersion 1.0 (03/2011)\n(Method A)\nPressure medium :\nGas (N2)\nPressure medium : oil",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "EURAMET cg-3"
+      ],
+      [
+       "Pressure balances",
+       "",
+       "Version 1.0 (03/2011)"
+      ],
+      [
+       "Gauge pressure, Pe",
+       "",
+       "(Method A)"
+      ],
+      [
+       "10 kPa to 100 kPa",
+       "1.2×10-4×Pe",
+       "Pressure medium :"
+      ],
+      [
+       "",
+       "But not smaller than",
+       "Gas (N2)"
+      ],
+      [
+       "",
+       "0.001 2 kPa",
+       ""
+      ],
+      [
+       "0.6 MPa to 12 MPa",
+       "1.0×10×P -4 e",
+       ""
+      ],
+      [
+       "",
+       "But not smaller than 0.12 kPa",
+       ""
+      ],
+      [
+       "0.6 MPa to 6 MPa",
+       "1.3×10×P -4 e",
+       "Pressure medium : oil"
+      ],
+      [
+       "",
+       "But not smaller than",
+       ""
+      ],
+      [
+       "",
+       "0.076 kPa",
+       ""
+      ],
+      [
+       "> 6 MPa to 120 MPa",
+       "7.5×10×P -5 e",
+       ""
+      ],
+      [
+       "",
+       "But not smaller than 0.90 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-3",
+       "key": "EURAMET cg-3",
+       "family": "EURAMET cg-3",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-3",
+     "family": "EURAMET cg-3",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,868 @@
+{
+ "id": 585,
+ "type": "testing",
+ "accreditation_no": "0255",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-588/ZoJks0j1ZW-date_time20260917_040943.pdf/บริษัท ไทยคูน เวิลด์ไวด์ กรุ๊ป (ประเทศไทย) จำกัด (มหาชน).pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-588/ZoJks0j1ZW-date_time20260917_040943.pdf/บริษัท ไทยคูน เวิลด์ไวด์ กรุ๊ป (ประเทศไทย) จำกัด (มหาชน).pdf",
+  "sha256": "edff94728c835f800bff216920f47aafbb2075b5a69551e537e22d7151865bbc",
+  "bytes": 418844
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 13,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0161",
+  "accreditation_no": "0255",
+  "issue_no": "1",
+  "valid_from": "31 มีนาคม พ.ศ. 2566",
+  "valid_to": "30 มีนาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field )",
+   "product": "1. Carbon and low alloy steel",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tension test\n• Tensile Strength\n• Elongation",
+     "method": "- JIS Z 2241 : 2011",
+     "standards": [
+      {
+       "raw": "JIS Z 2241 : 2011",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Rockwell Hardness test\n• HRBS\n• HRC",
+     "method": "- JIS Z 2245 : 2021",
+     "standards": [
+      {
+       "raw": "JIS Z 2245 : 2021",
+       "key": "JIS Z2245",
+       "family": "JIS Z2245",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Bend test\n- Chemical composition\n• Carbon\n0.015% to 0.460% by weight\n• Sulfur\n0.003 8% to 0.024% by weight\n• Phosphorous\n0.008% to 0.033% by weight\n• Molybdenum\n0.012% to 1.46% by weight\n• Nickel\n0.021% to 2.81% by weight\n• Chromium\n0.024% to 2.63% by weight\n• Cobalt\n0.027% to 0.116% by weight",
+     "method": "- JIS Z 2248 : 2022\n- JIS G 1253 : 2002 /\namendment 1 : 2013",
+     "standards": [
+      {
+       "raw": "JIS Z 2248 : 2022",
+       "key": "JIS Z2248",
+       "family": "JIS Z2248",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2245",
+     "family": "JIS Z2245",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2248",
+     "family": "JIS Z2248",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Carbon and low alloy steel",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Chemical composition (Cont.)\n• Silicon\n0.130% to 0.633% by weight\n• Copper\n0.042% to 0.298% by weight\n• Titanium\n0.037% to 0.100% by weight\n• Manganese\n0.144% to 1.584% by weight\n• Vanadium\n0.012% to 0.200% by weight",
+     "method": "- JIS G 1253 : 2002 /\namendment 1 : 2013",
+     "standards": [
+      {
+       "raw": "JIS G 1253 : 2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Aluminum\n0.009% to 0.109% by weight\n• Boron\n0.000 9% to 0.005 4% by\nweight\n• Niobium\n0.010% to 0.100% by weight\n• Lead\n0.002 5% to 0.18% by weight\n• Tungsten (Wolfram)\n0.038% to 0.20% by weight\n• Zirconium\n0.012% to 0.22% by weight",
+     "method": "- In house method : WL2206\nbase on JIS G 1253 : 2002 /\namendment 1 : 2013",
+     "standards": [
+      {
+       "raw": "In house method : WL2206",
+       "key": "IN-HOUSE WL2206",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Microstructure\n• Grain size",
+     "method": "- ASTM E112 : 2013\n(Reapproved 2021) clause 10",
+     "standards": [
+      {
+       "raw": "ASTM E112 : 2013\n(Reapproved 2021)",
+       "key": "ASTM E112",
+       "family": "ASTM E112",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Inclusion test",
+     "method": "- ASTM E45 : 2018 clause 15",
+     "standards": [
+      {
+       "raw": "ASTM E45 : 2018",
+       "key": "ASTM E45",
+       "family": "ASTM E45",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Decarburization depth",
+     "method": "- ASTM E1077 : 2014\n(Reapproved 2021) clause 7.2",
+     "standards": [
+      {
+       "raw": "ASTM E1077 : 2014\n(Reapproved 2021)",
+       "key": "ASTM E1077",
+       "family": "ASTM E1077",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WL2206",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E112",
+     "family": "ASTM E112",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E45",
+     "family": "ASTM E45",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1077",
+     "family": "ASTM E1077",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กเส้นเสริมคอนกรีต :\nเหล็กเส้นกลม\n(Steel bars for reinforced concrete :\nround bars)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ลักษณะทั่วไป\n(General characteristics)\n- มวลต่อเมตร\n(Mass per metre)\n- เครื่องหมายและฉลาก\n(Marking and labelling)\n- ความยาวทั้งเส้น\n(Length)\n- การดัดโค้ง\n(Bend test)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "-แรงดึง\n(Tension test)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความต้านแรงดึงที่จุดคราก\n(Yield strength)\n• ความยืด\n(Elongation)",
+     "method": "- มอก. 20-2559 อ้างอิง มอก. 244\nเล่ม 4-2525\n(TIS 20-2559 (2016) refer to TIS 244\nPart 4-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244\nเล่ม 4-2525 | TIS 244\nPart 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 20",
+     "family": "TIS 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กเส้นเสริมคอนกรีต :\nเหล็กเส้นกลม (Steel bars for reinforced concrete :\nround bars)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)\n• คาร์บอน\n0.015% ถึง 0.460% โดยน้ำหนัก\n(Carbon 0.015% to 0.460% by weight)\n• กำมะถัน\n0.003 8% ถึง 0.024% โดย\nน้ำหนัก\n(Sulfur 0.003 8% to 0.024% by weight)\n• ฟอสฟอรัส\n0.008% ถึง 0.033% โดยน้ำหนัก\n(Phosphorous 0.008% to 0.033% by\nweight)\n• โมลิบดีนัม\n0.012% ถึง 1.46% โดยน้ำหนัก\n(Molybdenum 0.012% to 1.46% by\nweight)\n• นิกเกิล\n0.021% ถึง 2.81% โดยน้ำหนัก\n(Nickel 0.021% to 2.81% by weight)\n• โครเมียม\n0.024% ถึง 2.63% โดยน้ำหนัก\n(Chromium 0.024% to 2.63% by weight)\n• โคบอลต์\n0.027% ถึง 0.116% โดยน้ำหนัก\n(Cobalt 0.027% to 0.116% by weight)",
+     "method": "-มอก. 20-2559 อ้างอิง\nJIS G 1253 : 2002 /\namendment 1 : 2013\n(TIS 20-2559 (2016) refer to\nJIS G 1253 : 2002 / amendment 1 :\n2013)",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)\n• ซิลิคอน\n0.130% ถึง 0.633% โดยน้ำหนัก\n(Silicon 0.130% to 0.633% by weight)\n• ทองแดง\n0.042% ถึง 0.298% โดยน้ำหนัก\n(Copper 0.042% to 0.298% by weight)\n• ไทเทเนียม\n0.037% ถึง 0.100% โดยน้ำหนัก\n(Titanium 0.037% to 0.100% by weight)\n• แมงกานีส\n0.144% ถึง 1.584% โดยน้ำหนัก\n(Manganese 0.144% to 1.584% by\nweight)\n• วาเนเดียม\n0.012% ถึง 0.200% โดยน้ำหนัก\n(Vanadium 0.012% to 0.200% by weight)",
+     "method": "-มอก. 20-2559 อ้างอิง\nJIS G 1253 : 2002 /\namendment 1 : 2013\n(TIS 20-2559 (2016) refer to\nJIS G 1253 : 2002 / amendment 1 :\n2013)",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• อลูมิเนียม\n0.009% ถึง 0.109% โดยน้ำหนัก\n(Aluminum 0.009% to 0.109% by\nweight)\n• โบรอน\n0.000 9% ถึง 0.005 4% โดย\nน้ำหนัก\n(Boron 0.000 9% to 0.005 4% by weight)",
+     "method": "- มอก. 20-2559 อ้างอิง\nIn house method : WL2206\nbase on JIS G 1253 : 2002 /\namendment 1 : 2013\n(TIS 20-2559 (2016) refer to In house\nmethod : WL2206 base on JIS G 1253 :\n2002 / amendment 1 : 2013)",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "In house method : WL2206 | In house\nmethod : WL2206",
+       "key": "IN-HOUSE WL2206",
+       "family": "IN-HOUSE",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 :\n2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)\n• ไนโอเบียม\n0.010% ถึง 0.100% โดยน้ำหนัก\n(Niobium 0.010% to 0.100% by weight)\n• ตะกั่ว\n0.002 5% ถึง 0.18% โดยน้ำหนัก\n(Lead 0.002 5% to 0.18% by weight)\n• ทังสเตน (วุลแฟรม)\n0.038% ถึง 0.20% โดยน้ำหนัก\n(Tungsten (Wolfram) 0.038% to 0.20%\nby weight)\n• เซอร์โคเนียม\n0.012% ถึง 0.22% โดยน้ำหนัก\n(Zirconium 0.012% to 0.22% by weight)",
+     "method": "-มอก. 20-2559 อ้างอิง\nIn house method : WL2206\nbase on JIS G 1253 : 2002 /\namendment 1 : 2013\n(TIS 20-2559 (2016) refer to In house\nmethod : WL2206 base on JIS G 1253 :\n2002 / amendment 1 : 2013)",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "In house method : WL2206 | In house\nmethod : WL2206",
+       "key": "IN-HOUSE WL2206",
+       "family": "IN-HOUSE",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 :\n2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 20",
+     "family": "TIS 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE WL2206",
+     "family": "IN-HOUSE",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. เหล็กเส้นเสริมคอนกรีต :\nเหล็กข้ออ้อย\n(Steel bars for reinforced concrete :\nDeformed bars)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- ลักษณะทั่วไป\n(General characteristics)\n- มวลต่อเมตร\n(Mass per metre)\n- ช่วงระหว่างบั้ง ส่วนสูงของบั้ง ความ\nกว้างของครีบหรือช่องว่าง และมุม\nระหว่างบั้งกับแกน\n(Spacing of transverse rib, height of\ntransverse rib, gap or rib width and angle\nbetween transverse rib and bar axis)\n- เครื่องหมายและฉลาก\n(Marking and Labeling)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016)",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 24",
+     "family": "TIS 24",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. เหล็กเส้นเสริมคอนกรีต :\nเหล็กข้ออ้อย (Steel bars for reinforced concrete :\nDeformed bars)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- ความยาวทั้งเส้น\n(Length)\n-การดัดโค้ง\n(Bend test)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016)",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "-แรงดึง\n(Tension test)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความต้านแรงดึงที่จุดคราก\n(Yield strength)\n• ความยืด\n(Elongation)",
+     "method": "- มอก. 24-2559 อ้างอิง มอก. 244\nเล่ม 4-2525\n(TIS 24-2559 (2016) refer to TIS 244\nPart 4-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244\nเล่ม 4-2525 | TIS 244\nPart 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)\n• คาร์บอน\n0.015% ถึง 0.460% โดยน้ำหนัก\n(Carbon 0.015% to 0.460% by weight)\n• กำมะถัน\n0.003 8% ถึง 0.024% โดย\nน้ำหนัก\n(Sulfur 0.003 8% to 0.024% by weight)\n• ฟอสฟอรัส\n0.008% ถึง 0.033% โดยน้ำหนัก\n(Phosphorous 0.008% to 0.033% by\nweight)\n• โมลิบดีนัม\n0.012% ถึง 1.46% โดยน้ำหนัก\n(Molybdenum 0.012% to 1.46% by\nweight)",
+     "method": "-มอก. 24-2559 อ้างอิง\nJIS G 1253 : 2002 /\namendment 1 : 2013\n(TIS 24-2559 (2016) refer to\nJIS G 1253 : 2002 / amendment 1 : 2013)",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)\n• นิกเกิล\n0.021% ถึง 2.81% โดยน้ำหนัก\n(Nickel 0.021% to 2.81% by weight)\n• โครเมียม\n0.024% ถึง 2.63% โดยน้ำหนัก\n(Chromium 0.024% to 2.63% by weight)\n• โคบอลต์\n0.027% ถึง 0.116% โดยน้ำหนัก\n(Cobalt 0.027% to 0.116% by weight)\n• ซิลิคอน\n0.130% ถึง 0.633% โดยน้ำหนัก\n(Silicon 0.130% to 0.633% by weight)\n• ทองแดง\n0.042% ถึง 0.298% โดยน้ำหนัก\n(Copper 0.042% to 0.298% by weight)\n• ไทเทเนียม\n0.037% ถึง 0.100% โดยน้ำหนัก\n(Titanium 0.037% to 0.100% by weight)\n• แมงกานีส\n0.144% ถึง 1.584% โดยน้ำหนัก\n(Manganese 0.144% to 1.584% by\nweight)",
+     "method": "-มอก. 24-2559 อ้างอิง\nJIS G 1253 : 2002 /\namendment 1 : 2013\n(TIS 24-2559 (2016) refer to\nJIS G 1253 : 2002 / amendment 1 : 2013)",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)\n• วาเนเดียม\n0.012% ถึง 0.200% โดยน้ำหนัก\n(Vanadium 0.012% to 0.200% by weight)",
+     "method": "-มอก. 24-2559 อ้างอิง\nJIS G 1253 : 2002 /\namendment 1 : 2013\n(TIS 24-2559 (2016) refer to\nJIS G 1253 : 2002 / amendment 1 : 2013)",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• อลูมิเนียม\n0.009% ถึง 0.109% โดยน้ำหนัก\n(Aluminum 0.009% to 0.109% by\nweight)\n• โบรอน\n0.000 9% ถึง 0.005 4% โดย\nน้ำหนัก\n(Boron 0.000 9% to 0.005 4% by weight)\n• ไนโอเบียม\n0.010% ถึง 0.100% โดยน้ำหนัก\n(Niobium 0.010% to 0.100% by weight)\n• ตะกั่ว\n0.002 5% ถึง 0.18% โดยน้ำหนัก\n(Lead 0.002 5% to 0.18% by weight)\n• ทังสเตน (วุลแฟรม)\n0.038% ถึง 0.20% โดยน้ำหนัก\n(Tungsten (Wolfram) 0.038% to 0.20%\nby weight)\n• เซอร์โคเนียม\n0.012% ถึง 0.22% โดยน้ำหนัก\n(Zirconium 0.012% to 0.22% by weight)",
+     "method": "- มอก. 24-2559 อ้างอิง\nIn house method : WL2206\nbase on JIS G 1253 : 2002 /\namendment 1 : 2013\n(TIS 24-2559 (2016) refer to In house\nmethod : WL2206 base on JIS G 1253 :\n2002 / amendment 1 : 2013)",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "In house method : WL2206 | In house\nmethod : WL2206",
+       "key": "IN-HOUSE WL2206",
+       "family": "IN-HOUSE",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 :\n2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 24",
+     "family": "TIS 24",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE WL2206",
+     "family": "IN-HOUSE",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กลวดคาร์บอนต่ำ\n(Low carbon steel wire rods)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- ลักษณะทั่วไป\n(General characteristics)\n- เครื่องหมายและฉลาก\n(Marking and Labeling)\n- ขนาดเส้นผ่านศูนย์กลาง\n(Diameter)\n- ความเบี้ยว\n(Roundness)",
+     "method": "- มอก. 348-2559\n(TIS 348-2559 (2016)",
+     "standards": [
+      {
+       "raw": "มอก. 348-2559 | TIS 348-2559 (2016)",
+       "key": "TIS 348",
+       "family": "TIS 348",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)\n• คาร์บอน\n0.015% ถึง 0.460% โดยน้ำหนัก\n(Carbon 0.015% to 0.460% by weight)\n• กำมะถัน\n0.003 8% ถึง 0.024% โดย\nน้ำหนัก\n(Sulfur 0.003 8% to 0.024% by weight)\n• ฟอสฟอรัส\n0.008% ถึง 0.033% โดยน้ำหนัก\n(Phosphorous 0.008% to 0.033% by\nweight)\n• โมลิบดีนัม\n0.012% ถึง 1.46% โดยน้ำหนัก\n(Molybdenum 0.012% to 1.46% by\nweight)\n• นิกเกิล\n0.021% ถึง 2.81% โดยน้ำหนัก\n(Nickel 0.021% to 2.81% by weight)",
+     "method": "-มอก. 348-2559 อ้างอิง\nJIS G 1253 : 2002 /\namendment 1 : 2013\n(TIS 348-2559 (2016) refer to\nJIS G 1253 : 2002 / amendment 1 : 2013)",
+     "standards": [
+      {
+       "raw": "มอก. 348-2559 | TIS 348-2559 (2016)",
+       "key": "TIS 348",
+       "family": "TIS 348",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 348",
+     "family": "TIS 348",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กลวดคาร์บอนต่ำ (Low carbon steel wire rods)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)\n• โครเมียม\n0.024% ถึง 2.63% โดยน้ำหนัก\n(Chromium 0.024% to 2.63% by weight)\n• ซิลิคอน\n0.130% ถึง 0.633% โดยน้ำหนัก\n(Silicon 0.130% to 0.633% by weight)\n• ทองแดง\n0.042% ถึง 0.298% โดยน้ำหนัก\n(Copper 0.042% to 0.298% by weight)\n• ไทเทเนียม\n0.037% ถึง 0.100% โดยน้ำหนัก\n(Titanium 0.037% to 0.100% by weight)\n• แมงกานีส\n0.144% ถึง 1.584% โดยน้ำหนัก\n(Manganese 0.144% to 1.584% by\nweight)",
+     "method": "-มอก. 348-2559 อ้างอิง\nJIS G 1253 : 2002 /\namendment 1 : 2013\n(TIS 348-2559 (2016) refer to\nJIS G 1253 : 2002 / amendment 1 : 2013)",
+     "standards": [
+      {
+       "raw": "มอก. 348-2559 | TIS 348-2559 (2016)",
+       "key": "TIS 348",
+       "family": "TIS 348",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• โบรอน\n0.000 9% ถึง 0.005 4% โดย\nน้ำหนัก\n(Boron 0.000 9% to 0.005 4% by weight)",
+     "method": "-มอก. 348-2559 อ้างอิง\nIn house method : WL2206\nbase on JIS G 1253 : 2002 /\namendment 1 : 2013\n(TIS 348-2559 (2016) refer to In house\nmethod : WL2206 base on JIS G 1253 :\n2002 / amendment 1 : 2013)",
+     "standards": [
+      {
+       "raw": "มอก. 348-2559 | TIS 348-2559 (2016)",
+       "key": "TIS 348",
+       "family": "TIS 348",
+       "role": "หลัก"
+      },
+      {
+       "raw": "In house method : WL2206 | In house\nmethod : WL2206",
+       "key": "IN-HOUSE WL2206",
+       "family": "IN-HOUSE",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 :\n2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 348",
+     "family": "TIS 348",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE WL2206",
+     "family": "IN-HOUSE",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. Bolt\n- Size (Inch.) 1/4\" to 1\"",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- Tension test\n• Maximum force",
+     "method": "- ASTM F606/F606M : 2021\nclause 3.5.1",
+     "standards": [
+      {
+       "raw": "ASTM F606/F606M : 2021",
+       "key": "ASTM F606",
+       "family": "ASTM F606",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Rockwell hardness test\n• HRBW\n• HRC\n• HR30N",
+     "method": "- ASTM F606/F606M : 2021\nclause 3.1 (in accordance\nwith test methods ASTM E18)",
+     "standards": [
+      {
+       "raw": "ASTM F606/F606M : 2021",
+       "key": "ASTM F606",
+       "family": "ASTM F606",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E18",
+       "key": "ASTM E18",
+       "family": "ASTM E18",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Decarburization by hardness\nmethod\n• HV 0.3",
+     "method": "- ASTM F2328 : 2017\n(reapproved 2022) clause 8",
+     "standards": [
+      {
+       "raw": "ASTM F2328 : 2017\n(reapproved 2022)",
+       "key": "ASTM F2328",
+       "family": "ASTM F2328",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM F606",
+     "family": "ASTM F606",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E18",
+     "family": "ASTM E18",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F2328",
+     "family": "ASTM F2328",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "- Size (Metric) M6 to M24",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- Tension test\n• Maximum force\n• Tensile strength",
+     "method": "- ISO 898-1 : 2013 clause 9.1",
+     "standards": [
+      {
+       "raw": "ISO 898-1 : 2013",
+       "key": "ISO 898-1",
+       "family": "ISO 898",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Rockwell hardness test\n• HRBW\n• HRC",
+     "method": "- ISO 898-1 : 2013 clause 9.9.3 C",
+     "standards": [
+      {
+       "raw": "ISO 898-1 : 2013",
+       "key": "ISO 898-1",
+       "family": "ISO 898",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "-Decarburization by hardness\nmethod\n• HV 0.3",
+     "method": "- ISO 898-1 : 2013 clause 9.10.3",
+     "standards": [
+      {
+       "raw": "ISO 898-1 : 2013",
+       "key": "ISO 898-1",
+       "family": "ISO 898",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "-Vickers hardness test\n• HV 10\n• HV 30",
+     "method": "- ISO 898-1 : 2013 clause 9.9.3 A",
+     "standards": [
+      {
+       "raw": "ISO 898-1 : 2013",
+       "key": "ISO 898-1",
+       "family": "ISO 898",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 898-1",
+     "family": "ISO 898",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. Bolt - Size (Inch.) 1/4\" to 1\"\n- Size (Metric) M6 to M24",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- Size and geometry : external\nthread\n• Major diameter of external\nthread",
+     "method": "- JIS B 1071 : 2010\n• Clause 4.1.2 b method 2",
+     "standards": [
+      {
+       "raw": "JIS B 1071 : 2010",
+       "key": "JIS B1071",
+       "family": "JIS B1071",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Clause 4.1.2 b method 2",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Size and geometry : external\ndimension\n• Length of threaded portion\n• Length\n• Width across flats\n• Width across corners\n• Height of head\n• Diameter of head\n• Diameter of body",
+     "method": "- JIS B 1071 : 2010\n• Clause 4.2.1 a\n• Clause 4.2.1 b\n• Clause 4.2.1 c method 1\n• Clause 4.2.1 d method 1\n• Clause 4.2.1 e method 2\n• Clause 4.2.1 h method 1\n• Clause 4.2.1 i method 1",
+     "standards": [
+      {
+       "raw": "JIS B 1071 : 2010",
+       "key": "JIS B1071",
+       "family": "JIS B1071",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Clause 4.2.1 a",
+       "kind": "description"
+      },
+      {
+       "text": "Clause 4.2.1 b",
+       "kind": "description"
+      },
+      {
+       "text": "Clause 4.2.1 c method 1",
+       "kind": "description"
+      },
+      {
+       "text": "Clause 4.2.1 d method 1",
+       "kind": "description"
+      },
+      {
+       "text": "Clause 4.2.1 e method 2",
+       "kind": "description"
+      },
+      {
+       "text": "Clause 4.2.1 h method 1",
+       "kind": "description"
+      },
+      {
+       "text": "Clause 4.2.1 i method 1",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B1071",
+     "family": "JIS B1071",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

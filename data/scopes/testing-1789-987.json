@@ -1,0 +1,64 @@
+{
+ "id": 987,
+ "type": "testing",
+ "accreditation_no": "1789",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-146/GN61BzYynN-date_time20241016_011003..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-146/GN61BzYynN-date_time20241016_011003..pdf",
+  "sha256": "a3f242309a0596d2a58bbc177fb5305cfbef1cd15e4afbb357002f005bb0296f",
+  "bytes": 110856
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0001",
+  "accreditation_no": "1789",
+  "issue_no": "1",
+  "valid_from": "24 กันยายน พ.ศ. 2567",
+  "valid_to": "23 กันยายน พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. ชิ้นส่วนอิเล็กทรอนิกส์ ชนิด\nNickel-Phosphorous\nCoating on metal\n(Electronic parts - Nickel-\nPhosphorous Coating on\nmetal)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ปริมาณแอนไอออน\n(Anions)\n• ฟอสเฟต\n(Phosphate)\n5 – 150 µg/l",
+     "method": "- WI-SYS-LAB-007 based on\nASTM D4327-17",
+     "standards": [
+      {
+       "raw": "WI-SYS-LAB-007",
+       "key": "IN-HOUSE WI-SYS-LAB-007",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4327-17",
+       "key": "ASTM D4327",
+       "family": "ASTM D4327",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-SYS-LAB-007",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4327",
+     "family": "ASTM D4327",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

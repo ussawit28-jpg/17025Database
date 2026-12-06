@@ -1,0 +1,90 @@
+{
+ "id": 403,
+ "type": "calibration",
+ "accreditation_no": "0435",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-268/WBNkMu5il5-date_time20240909_120948.pdf/Calibration 0435 Issue no 2_TEQ.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-268/WBNkMu5il5-date_time20240909_120948.pdf/Calibration 0435 Issue no 2_TEQ.pdf",
+  "sha256": "4182a631dfa64b02f47aafef0f9c52efee09aac918da91d39dfcfc7b5c1a794a",
+  "bytes": 143477
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0003",
+  "accreditation_no": "0435",
+  "issue_no": "2",
+  "valid_from": "27 สิงหาคม พ.ศ. 2567",
+  "valid_to": "14 กันยายน พ.ศ. 2570",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "แรง (Force)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Force Measuring System and\nUniversal Testing Machine\nCompression\n2 kN to 20 kN\n60 kN to 300 kN\n500 kN to 3 000 kN",
+     "cmc": "0.67 %\n0.32 %\n0.54 %",
+     "method": "ISO 7500-1",
+     "lines": [
+      [
+       "Force Measuring System and",
+       "",
+       "ISO 7500-1"
+      ],
+      [
+       "Universal Testing Machine",
+       "",
+       ""
+      ],
+      [
+       "Compression",
+       "",
+       ""
+      ],
+      [
+       "2 kN to 20 kN",
+       "0.67 %",
+       ""
+      ],
+      [
+       "60 kN to 300 kN",
+       "0.32 %",
+       ""
+      ],
+      [
+       "500 kN to 3 000 kN",
+       "0.54 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 7500-1",
+       "key": "ISO 7500-1",
+       "family": "ISO 7500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 7500-1",
+     "family": "ISO 7500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

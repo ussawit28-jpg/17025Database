@@ -1,0 +1,80 @@
+{
+ "id": 729,
+ "type": "testing",
+ "accreditation_no": "0625",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-091/A7L7q3CwkP-date_time20230918_020946..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-091/A7L7q3CwkP-date_time20230918_020946..pdf",
+  "sha256": "0919e1413ddec7f4717c71cb5469edeed4a27ac73265a5eb8a77726c811e75f8",
+  "bytes": 112425
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0262",
+  "accreditation_no": "0625",
+  "issue_no": "1",
+  "valid_from": "29 สิงหาคม พ.ศ. 2566",
+  "valid_to": "28 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ลวดเหล็กกล้าสำหรับคอนกรีต\nอัดแรง\n(Steel wires for prestressed\nconcrete)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- แรงดึงสูงสุด\n(Maximum force)\n- แรงดึงพิสูจน์\n(Proof force)\n- ความยืด\n(Elongation)\n- การดัดโค้งแบบดัดกลับ\n(Reverse bend)",
+     "method": "- มอก. 95-2540\n(TIS 95-2540 (1997))",
+     "standards": [
+      {
+       "raw": "มอก. 95-2540 | TIS 95-2540 (1997)",
+       "key": "TIS 95",
+       "family": "TIS 95",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 95",
+     "family": "TIS 95",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. ลวดเหล็กกล้าตีเกลียวสำหรับ\nคอนกรีตอัดแรง\n- ลวดตีเกลียวชนิด 7 เส้น\n(Steel wires strands for prestressed\nconcrete\n– PC strand – 7 wire ordinary)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- แรงดึงสูงสุด\n(Maximum force)\n- แรงดึงพิสูจน์\n(Proof force)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 420-2540\n(TIS 420-2540 (1997))",
+     "standards": [
+      {
+       "raw": "มอก. 420-2540 | TIS 420-2540 (1997)",
+       "key": "TIS 420",
+       "family": "TIS 420",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 420",
+     "family": "TIS 420",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

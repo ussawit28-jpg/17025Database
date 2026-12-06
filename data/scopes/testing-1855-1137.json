@@ -1,0 +1,227 @@
+{
+ "id": 1137,
+ "type": "testing",
+ "accreditation_no": "1855",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-027/JXeCm9bSiA-date_time20260702_030754..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-027/JXeCm9bSiA-date_time20260702_030754..pdf",
+  "sha256": "03b1e3cff4cf628254447cef40fe67ca2d8d17131f06d4e530f7c0392d0b4bd0",
+  "bytes": 182602
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0049",
+  "accreditation_no": "1855",
+  "issue_no": "1",
+  "valid_from": "26 มิถุนายน พ.ศ. 2569",
+  "valid_to": "25 มิถุนายน พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. ตู้เย็นและตู้เย็นแบบมีช่องแช่\nเยือกแข็ง สำหรับใช้ในที่อยู่้อาศัย\nข้อกำหนดด้านความปลอดภัย\n(Household refrigerator and\nrefrigerator-freezer safety\nrequirements)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 14, 15.1, 19.11.4 และ\nภาคผนวก R\n(Full test\nexcept clause 14, 15.1, 19.11.4 and Annex R)",
+     "method": "- มอก. 2214-2561 อ้างถึง\nมอก. 1375-2563\n(TIS 2214-2561 (2018) refer to\nTIS 1375-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 2214-2561 | TIS 2214-2561 (2018)",
+       "key": "TIS 2214",
+       "family": "TIS 2214",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1375-2563 | TIS 1375-2563 (2020)",
+       "key": "TIS 1375",
+       "family": "TIS 1375",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2214",
+     "family": "TIS 2214",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1375",
+     "family": "TIS 1375",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Refrigerating appliances,\nice-cream appliances and\nicemakers",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Full test\nexcept clause 14, 15.1, 19.11.4\nand annex R",
+     "method": "- IEC 60335-2-24 Ed.7.1:2012-05\nrefer to IEC 60335-1-1\nEd.4.1:2004-07",
+     "standards": [
+      {
+       "raw": "IEC 60335-2-24 Ed.7.1:2012-05",
+       "key": "IEC 60335-2-24",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-1-1\nEd.4.1:2004-07",
+       "key": "IEC 60335-1-1",
+       "family": "IEC 60335",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60335-2-24",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-1-1",
+     "family": "IEC 60335",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. ตู้เย็นและตู้เย็นแบบมีช่องแช่\nเยือกแข็ง สำหรับใช้ในที่อยู่้อาศัย\nข้อกำหนดด้านสิ่งแวดล้อม :\nประสิทธิภาพพลังงาน\n(Household refrigerator and\nrefrigerator-freezer environmental\nrequirements : Energy efficiency)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2186-2561\n(TIS 2186-2561 (2018))",
+     "standards": [
+      {
+       "raw": "มอก. 2186-2561 | TIS 2186-2561 (2018)",
+       "key": "TIS 2186",
+       "family": "TIS 2186",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2186",
+     "family": "TIS 2186",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. เครื่องใช้ทำความเย็นสำหรับใช้\nในที่อยู่อาศัย\nลักษณะเฉพาะและวิธีทดสอบ\n(Household refrigerating appliances\n– characteristics and test methods)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การวัดมิติเชิงเส้น ปริมาตร และพื้นที่\n(Determination of linear dimensions, volumes\nand areas)\n- การทดสอบพลังงานที่ใช้\n(Energy consumption test)\n- ภาวะการทำงานของตู้เย็น\n(Performance requirements for refrigerating\nappliances)",
+     "method": "- มอก. 455 เล่ม 1-2560\n(TIS 455 Part 1-2560 (2017))\n- มอก. 455 เล่ม 2-2560\n(TIS 455 Part 2-2560 (2017))\n- มอก. 455 เล่ม 3-2560\n(TIS 455 Part 3-2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก. 455 เล่ม 1-2560 | TIS 455 Part 1-2560 (2017)",
+       "key": "TIS 455-1",
+       "family": "TIS 455",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 455 เล่ม 2-2560 | TIS 455 Part 2-2560 (2017)",
+       "key": "TIS 455-2",
+       "family": "TIS 455",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 455 เล่ม 3-2560 | TIS 455 Part 3-2560 (2017)",
+       "key": "TIS 455-3",
+       "family": "TIS 455",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 455-1",
+     "family": "TIS 455",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 455-2",
+     "family": "TIS 455",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 455-3",
+     "family": "TIS 455",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. Household refrigerating\nappliances",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Full test",
+     "method": "- IEC 62552-1 Ed.1.1:2020\n- IEC 62552-2 Ed.1.1:2020\n- IEC 62552-3 Ed.1.1:2020",
+     "standards": [
+      {
+       "raw": "IEC 62552-1 Ed.1.1:2020",
+       "key": "IEC 62552-1",
+       "family": "IEC 62552",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62552-2 Ed.1.1:2020",
+       "key": "IEC 62552-2",
+       "family": "IEC 62552",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62552-3 Ed.1.1:2020",
+       "key": "IEC 62552-3",
+       "family": "IEC 62552",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62552-1",
+     "family": "IEC 62552",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62552-2",
+     "family": "IEC 62552",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62552-3",
+     "family": "IEC 62552",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

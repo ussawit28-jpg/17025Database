@@ -1,0 +1,241 @@
+{
+ "id": 904,
+ "type": "calibration",
+ "accreditation_no": "0242",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-815/hm7PcNtGT8-date_time20260915_100909.pdf/Calibration 0242 Issue no 2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-815/hm7PcNtGT8-date_time20260915_100909.pdf/Calibration 0242 Issue no 2.pdf",
+  "sha256": "028fff81b88204dbfef0e5011355a8be8b28344f9dc2929980dd71d9422433d5",
+  "bytes": 156768
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0142",
+  "accreditation_no": "0242",
+  "issue_no": "2",
+  "valid_from": "25 เมษายน พ.ศ. 2567",
+  "valid_to": "17 กุมภาพันธ์ พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มิติ (1. Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, dial and digital caliper\nfor external measurement\n0 mm to 200 mm\n> 200 mm to 300 mm\n> 300 mm to 600 mm\nMicrometer caliper for external\nmeasurement\n0 mm to 25 mm\n> 25 mm to 50 mm\n> 50 mm to 75 mm\n> 75 mm to 100 mm\n> 100 mm to 125 mm",
+     "cmc": "14 µm\n15 µm\n21 µm\n1.6 µm\n2.2 µm\n2.7 µm\n3.2 µm\n3.9 µm",
+     "method": "Based on JIS B 7507 : 1993\nBased on JIS B 7502 : 1994",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "Based on JIS B 7507 : 1993"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 200 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 300 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "> 300 mm to 600 mm",
+       "21 µm",
+       ""
+      ],
+      [
+       "Micrometer caliper for external",
+       "",
+       "Based on JIS B 7502 : 1994"
+      ],
+      [
+       "measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.6 µm",
+       ""
+      ],
+      [
+       "> 25 mm to 50 mm",
+       "2.2 µm",
+       ""
+      ],
+      [
+       "> 50 mm to 75 mm",
+       "2.7 µm",
+       ""
+      ],
+      [
+       "> 75 mm to 100 mm",
+       "3.2 µm",
+       ""
+      ],
+      [
+       "> 100 mm to 125 mm",
+       "3.9 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 1993",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7502 : 1994",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1.มิติ (1. Dimension) 2. แรงบิด (2. Torque)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Micrometer caliper for internal\nmeasurement\n5 mm to 30 mm\n> 30 mm to 50 mm\nDial gauge\n0 mm to 10 mm\nTorque wrench\nType I Class A, B, C\nType II, Class A, B, C\n4 N·m to 20 N·m\n> 40 N·m to 200 N·m",
+     "cmc": "2.5 µm\n2.7 µm\n9.2 µm\n3.5 %\n1.7 %",
+     "method": "Based on JIS B 7502 : 1994\nBased on JIS B 7503 : 1997\nBased on ISO 6789 : 2003",
+     "lines": [
+      [
+       "Micrometer caliper for internal",
+       "",
+       "Based on JIS B 7502 : 1994"
+      ],
+      [
+       "measurement",
+       "",
+       ""
+      ],
+      [
+       "5 mm to 30 mm",
+       "2.5 µm",
+       ""
+      ],
+      [
+       "> 30 mm to 50 mm",
+       "2.7 µm",
+       ""
+      ],
+      [
+       "Dial gauge",
+       "",
+       "Based on JIS B 7503 : 1997"
+      ],
+      [
+       "0 mm to 10 mm",
+       "9.2 µm",
+       ""
+      ],
+      [
+       "Torque wrench",
+       "",
+       "Based on ISO 6789 : 2003"
+      ],
+      [
+       "Type I Class A, B, C",
+       "",
+       ""
+      ],
+      [
+       "Type II, Class A, B, C",
+       "",
+       ""
+      ],
+      [
+       "4 N·m to 20 N·m",
+       "3.5 %",
+       ""
+      ],
+      [
+       "> 40 N·m to 200 N·m",
+       "1.7 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7502 : 1994",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7503 : 1997",
+       "key": "JIS B7503",
+       "family": "JIS B7503",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 6789 : 2003",
+       "key": "ISO 6789",
+       "family": "ISO 6789",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7503",
+     "family": "JIS B7503",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 6789",
+     "family": "ISO 6789",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

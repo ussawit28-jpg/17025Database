@@ -1,0 +1,499 @@
+{
+ "id": 377,
+ "type": "testing",
+ "accreditation_no": "0273",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_005/9LvS3xpemR-date_time20260629_030635.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_005/9LvS3xpemR-date_time20260629_030635.pdf",
+  "sha256": "d0d635c2d400c9376337146b8096f8e32af9ef352a0bda1c4ea531738270dd99",
+  "bytes": 416525
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 11,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0237",
+  "accreditation_no": "0273",
+  "issue_no": "6",
+  "valid_from": "25 พฤษภาคม พ.ศ. 2569",
+  "valid_to": "20 ธันวาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาพอลิเมอร์ (polymer field)",
+   "product": "1. พอลิสไตรีน : เรซิน\nและสารประกอบ\n(polystyrene : resin and compound)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Melt flow rate at 200 C/5.00 kg\n- º\n0.500 g/10 min to 20.0 g/10 min\nMelt mass-flow rate at 220 C/10.00 kg\n- º\n0.50 g/10 min to 50.0 g/10 min",
+     "method": "- ASTM D1238-23\n(Procedure B)\n- ISO 1133-1 : 2022\n(Procedure B)",
+     "standards": [
+      {
+       "raw": "ASTM D1238-23",
+       "key": "ASTM D1238",
+       "family": "ASTM D1238",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1133-1 : 2022",
+       "key": "ISO 1133-1",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1238",
+     "family": "ASTM D1238",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1133-1",
+     "family": "ISO 1133",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (polymer field)",
+   "product": "2. พอลิโอเลฟิน : เรซิน\nและสารประกอบ\n(polyolefin : resin and compound)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Melt mass-flow rate\n-\n•at 190 ºC/2.16, 5.00, 21.60 kg\n•at 230 ºC/2.16 kg\n0.10 g/10 min to 70.0 g/10 min\nMelt mass-flow rate\n-\n•at 190 ºC/2.16, 5.00, 21.60 kg\n•at 230 ºC/2.16 kg\n0.10 g/10 min to 100 g/10 min\nOxidation induction time\n-\nat 180 ºC to 220 ºC\n10.0 min to 150 min",
+     "method": "- ISO 1133-1 : 2022\n(Procedure A)\nISO 1133-1 : 2022\n-\n(Procedure B)\n- ISO 11357-6 : 2018",
+     "standards": [
+      {
+       "raw": "ISO 1133-1 : 2022",
+       "key": "ISO 1133-1",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 11357-6 : 2018",
+       "key": "ISO 11357-6",
+       "family": "ISO 11357",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "(Procedure B)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1133-1",
+     "family": "ISO 1133",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 11357-6",
+     "family": "ISO 11357",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (polymer field)",
+   "product": "2. พอลิโอเลฟิน : เรซิน\nและสารประกอบ (polyolefin : resin and compound)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Carbon black content\n-\n0.50% by weight to\n5.0% by weight",
+     "method": "- ISO 6964 : 2019 (Method A)",
+     "standards": [
+      {
+       "raw": "ISO 6964 : 2019",
+       "key": "ISO 6964",
+       "family": "ISO 6964",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Carbon black dispersion\n-\ngrade 0.0 to grade 7.0",
+     "method": "- ISO 18553 : 2002",
+     "standards": [
+      {
+       "raw": "ISO 18553 : 2002",
+       "key": "ISO 18553",
+       "family": "ISO 18553",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Volatile content\n-\n10.0 mg/kg to 500.0 mg/kg",
+     "method": "- EN 12099 : 1997",
+     "standards": [
+      {
+       "raw": "EN 12099 : 1997",
+       "key": "EN 12099",
+       "family": "EN 12099",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 6964",
+     "family": "ISO 6964",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 18553",
+     "family": "ISO 18553",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 12099",
+     "family": "EN 12099",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "1. ดีเซล น้ำมันแก๊ส และไบโอดีเซล\n(diesel, gas oils and bio-diesels)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Density at 15 ºC\n-\n0.700 0 g/mL to 0.900 0 g/mL\n(700.0 kg/m3 to 900.0 kg/m3)",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "2. แนฟทาหนัก เคโรซีน\nและไวท์สปิริต และน้ำมัน\nอากาศยาน\n(heavy naphtha, kerosene and white\nspirit, Jet A-1)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Density at 15 C\n- º\n0.700 0 g/mL to 0.900 0 g/mL\n(700.0 kg/m3 to 900.0 kg/m3)",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "3. ยางมะตอย\n(asphalt)\n4. น้ำมันอากาศยานไอพ่น\n(aviation turbine fuel)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Penetration at 25 C\n- º\n40 to 100\n- Flash point\n30.0 ºC to 50.0 ºC\n- Freezing point\n-70 ºC to -47 ºC",
+     "method": "- ASTM D5/D5M-20\n- IP 170-23\n- ASTM D7153-22aε1",
+     "standards": [
+      {
+       "raw": "ASTM D5/D5M-20",
+       "key": "ASTM D5",
+       "family": "ASTM D5",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IP 170-23",
+       "key": "IP 170",
+       "family": "IP 170",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D7153-22aε1",
+       "key": "ASTM D7153",
+       "family": "ASTM D7153",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D5",
+     "family": "ASTM D5",
+     "role": "หลัก"
+    },
+    {
+     "key": "IP 170",
+     "family": "IP 170",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D7153",
+     "family": "ASTM D7153",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. น้ำธรรมชาติ น้ำในกระบวนการ\nและน้ำเสีย\n(natural water, In-process water and\nwastewater)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Total suspended solids (TSS)\n-\n2.5 mg/L to 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "2. บรรยากาศ\n(ambient air)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "VOCs component\n-\n• Acetone\n0.50 ppbv to 25 ppbv\n(1.2 µg/m³ to 59 µg/m³)\n• Benzene\n0.50 ppbv to 25 ppbv\n(1.6 µg/m³ to 79 µg/m³)\n• Bromodichloromethane\n0.50 ppbv to 25 ppbv\n(3.4 µg/m³ to 167 µg/m3)\n• Bromoform\n0.50 ppbv to 25 ppbv\n(5.2 µg/m³ to 258 µg/m³)",
+     "method": "- U.S.EPA, Compendium Method\nTO-15, EPA/625/R-96/010b,\n2nd edition, January 1999",
+     "standards": [
+      {
+       "raw": "U.S.EPA, Compendium Method\nTO-15",
+       "key": "US EPA TO-15",
+       "family": "US EPA TO-15",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "US EPA TO-15",
+     "family": "US EPA TO-15",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "2. บรรยากาศ (ambient air)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "VOC component (cont.)\n-\n• Bromomethane\n0.50 ppbv to 25 ppbv\n(1.9 µg/m³ to 97 µg/m³)\n• 1,3-Butadiene\n0.50 ppbv to 25 ppbv\n(1.1 µg/m³ to 55 µg/m³)",
+     "method": "- U.S.EPA, Compendium Method\nTO-15, EPA/625/R-96/010b,\n2nd edition, January 1999",
+     "standards": [
+      {
+       "raw": "U.S.EPA, Compendium Method\nTO-15",
+       "key": "US EPA TO-15",
+       "family": "US EPA TO-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Carbon disulfide\n0.50 ppbv to 25 ppbv\n(1.6 µg/m³ to 77 µg/m³)\n• Carbon tetrachloride\n0.50 ppbv to 25 ppbv\n(3.2 µg/m³ to 157 µg/m³)\n• Chlorobenzene\n0.50 ppbv to 25 ppbv\n(2.3 µg/m³ to 115 µg/m³)\n• Chlorodifluoromethane (HCFC-22)\n0.50 ppbv to 25 ppbv\n(1.8 µg/m³ to 88 µg/m³)\n• Chloroethane\n0.50 ppbv to 25 ppbv\n(1.3 µg/m³ to 65 µg/m³)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "VOC component (cont.)\n-\n• Chloroform\n0.50 ppbv to 25 ppbv\n(2.4 µg/m³ to 122 µg/m³)\n• Chloromethane\n0.50 ppbv to 25 ppbv\n(1.0 µg/m³ to 51 µg/m³)\n• 1,2-Dibromoethane\n0.50 ppbv to 25 ppbv\n(3.9 µg/m³ to 192 µg/m³)\n• Dichlorodifluoromethane (Freon 12)\n0.50 ppbv to 25 ppbv\n(2.5 µg/m³ to 123 µg/m³)\n• 1,1-Dichloroethane\n0.50 ppbv to 25 ppbv\n(2.0 µg/m³ to 101 µg/m³)\n• 1,2-Dichloroethane\n0.50 ppbv to 25 ppbv\n(2.0 µg/m³ to 101 µg/m³)\n• 1,1-Dichloroethene\n0.50 ppbv to 25 ppbv\n(2.0 µg/m³ to 99 µg/m³)",
+     "method": "- U.S.EPA, Compendium Method\nTO-15, EPA/625/R-96/010b,\n2nd edition, January 1999",
+     "standards": [
+      {
+       "raw": "U.S.EPA, Compendium Method\nTO-15",
+       "key": "US EPA TO-15",
+       "family": "US EPA TO-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "VOC component (cont.)\n-\n• cis-1,2-Dichloroethene\n0.50 ppbv to 25 ppbv\n(2.0 µg/m³ to 99 µg/m³)\n• Dichloromethane (methylene\nchloride)\n0.50 ppbv to 25 ppbv\n(1.7 µg/m³ to 86 µg/m³)\n• 1,2-Dichloropropane\n0.50 ppbv to 25 ppbv\n(2.3 µg/m³ to 115 µg/m³)\n• 1,2-Dichlorotetrafluoroethane\n(Freon 114)\n0.50 ppbv to 25 ppbv\n(3.5 µg/m³ to 174 µg/m³)\n• lsobutene\n0.50 ppbv to 25 ppbv\n(1.2 µg/m³ to 57 µg/m³)\n• Methyl iodide\n0.50 ppbv to 25 ppbv\n(2.9 µg/m³ to 145 µg/m³)",
+     "method": "- U.S.EPA, Compendium Method\nTO-15, EPA/625/R-96/010b,\n2nd edition, January 1999",
+     "standards": [
+      {
+       "raw": "U.S.EPA, Compendium Method\nTO-15",
+       "key": "US EPA TO-15",
+       "family": "US EPA TO-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- VOC component (cont.)\n• Propene\n0.50 ppbv to 25 ppbv\n(0.9 µg/m³ to 43 µg/m³)\n• 1,1,2,2-Tetrachloroethane\n0.50 ppbv to 25 ppbv\n(3.4 µg/m³ to 171 µg/m³)\n• Tetrachloroethylene\n0.50 ppbv to 25 ppbv\n(3.4 µg/m³ to 169 µg/m³)\n• Toluene\n0.50 ppbv to 25 ppbv\n(1.9 µg/m³ to 94 µg/m³)\n• 1,1,1-Trichloroethane\n0.50 ppbv to 25 ppbv\n(2.7 µg/m³ to 136 µg/m³)\n• 1,1,2-Trichloroethane\n0.50 ppbv to 25 ppbv\n(2.7 µg/m³ to 136 µg/m³)",
+     "method": "- U.S.EPA, Compendium Method\nTO-15, EPA/625/R-96/010b,\n2nd edition, January 1999",
+     "standards": [
+      {
+       "raw": "U.S.EPA, Compendium Method\nTO-15",
+       "key": "US EPA TO-15",
+       "family": "US EPA TO-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- VOC component (cont.)\n• Trichloroethylene\n0.50 ppbv to 25 ppbv\n2.7 µg/m³ to 134 µg/m³)\n• Trichloro monofluoromethane\n(Freon 11)\n0.50 ppbv to 25 ppbv\n(2.8 µg/m³ to 140 µg/m³)\n• 1,1,2-Trichlorotrifluoroethane\n(Freon 113)\n0.50 ppbv to 25 ppbv\n(3.8 µg/m³ to 191 µg/m³)\n• Vinyl chloride\n0.50 ppbv to 25 ppbv\n(1.3 µg/m³ to 63 µg/m³)",
+     "method": "- U.S.EPA, Compendium Method\nTO-15, EPA/625/R-96/010b,\n2nd edition, January 1999",
+     "standards": [
+      {
+       "raw": "U.S.EPA, Compendium Method\nTO-15",
+       "key": "US EPA TO-15",
+       "family": "US EPA TO-15",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "US EPA TO-15",
+     "family": "US EPA TO-15",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agricultural and agricultural products field)",
+   "product": "ทุเรียน\n(durian)\n- เนื้อทุเรียน\n(pulp)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- Cadmium\n0.017 mg/kg to 0.083 mg/kg\n- Basic yellow 2 (Auramine O)\n2.0 µg/kg to 50.0 µg/kg",
+     "method": "- AOAC 999.10 (2023)\n- S10907600-2055 based on\nBJS 202204 (2022-02-07)",
+     "standards": [
+      {
+       "raw": "AOAC 999.10 (2023)",
+       "key": "AOAC 999.10",
+       "family": "AOAC 999.10",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "S10907600-2055 based on\nBJS 202204 (2022-02-07)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AOAC 999.10",
+     "family": "AOAC 999.10",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agricultural and agricultural products field)",
+   "product": "- เปลือกทุเรียน\n(peel)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- Basic yellow 2 (Auramine O)\n2.0 µg/kg to 50.0 µg/kg",
+     "method": "- S10907600-2055 based on\nBJS 202204 (2022-02-07)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "S10907600-2055 based on\nBJS 202204 (2022-02-07)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "น้ำมันหล่อลื่น\nและน้ำมันหล่อลื่นพื้นฐาน\n(lubricating oils and lube base oil)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "Flash point\n-\n100 ºC to 360 ºC",
+     "method": "- ASTM D92-18",
+     "standards": [
+      {
+       "raw": "ASTM D92-18",
+       "key": "ASTM D92",
+       "family": "ASTM D92",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D92",
+     "family": "ASTM D92",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

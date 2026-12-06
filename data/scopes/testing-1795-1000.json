@@ -1,0 +1,261 @@
+{
+ "id": 1000,
+ "type": "testing",
+ "accreditation_no": "1795",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-898/u07NQuhIxl-date_time20261105_121133.pdf/ทดสอบ 1795.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-898/u07NQuhIxl-date_time20261105_121133.pdf/ทดสอบ 1795.pdf",
+  "sha256": "15bdfe5da6617ab232b5f565fc86b6f16d4f3984eb96c3c1b85f30e83eb9e99b",
+  "bytes": 129393
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0019",
+  "accreditation_no": "1795",
+  "issue_no": "1",
+  "valid_from": "28 ตุลาคม พ.ศ. 2567",
+  "valid_to": "27 ตุลาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. ยางมะตอย\n(Asphalt)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Ductility at 25 °C\n50 cm to 150 cm+\n- Penetration at 25 °C\n20 to 100\n- Solubility in trichloroethylene\n% by weight\n- Density at 15.6 °C and 25 °C\nkg/m3\n- Flash point\n80 °C to 370 °C\n- Softening point\n30.0 °C to 80.0 °C\n- Effects of heat and air\n(Thin-film oven test)\n• Mass change\n% by weight\n• Retained penetration as %\nof original\n0% to 100 %\n• Ductility of residue at 25 °C\n50 cm to 150 cm+",
+     "method": "- ASTM D113/D113M-17\n(Reapproved 2023)ε1\n- ASTM D5/D5M-20\n- ASTM D2042-22\n- ASTM D70/D70M-21\n- ASTM D92-18\n- ASTM D36/D36M-14\n(Reapproved 2020)\n- ASTM D1754/D1754M-20\n- ASTM D1754/D1754M-20\nrefer to ASTM D5/D5M-20\n- ASTM D1754/D1754M-20\nrefer to ASTM D113/D113M-17\n(Reapproved 2023)ε1",
+     "standards": [
+      {
+       "raw": "ASTM D113/D113M-17\n(Reapproved 2023)",
+       "key": "ASTM D113",
+       "family": "ASTM D113",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D5/D5M-20",
+       "key": "ASTM D5",
+       "family": "ASTM D5",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2042-22",
+       "key": "ASTM D2042",
+       "family": "ASTM D2042",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D70/D70M-21",
+       "key": "ASTM D70",
+       "family": "ASTM D70",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D92-18",
+       "key": "ASTM D92",
+       "family": "ASTM D92",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D36/D36M-14\n(Reapproved 2020)",
+       "key": "ASTM D36",
+       "family": "ASTM D36",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1754/D1754M-20",
+       "key": "ASTM D1754",
+       "family": "ASTM D1754",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D113",
+     "family": "ASTM D113",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5",
+     "family": "ASTM D5",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2042",
+     "family": "ASTM D2042",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D70",
+     "family": "ASTM D70",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D92",
+     "family": "ASTM D92",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D36",
+     "family": "ASTM D36",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1754",
+     "family": "ASTM D1754",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "2. แนฟทา รีฟอร์เมท น้ำมันเบนซิน\nน้ำมันเบนซินพื้นฐาน น้ำมันแก๊สโซฮอล์\nน้ำมันก๊าด น้ำมันอากาศยาน น้ำมัน\nดีเซล น้ำมันไบโอดีเซลบี 20 น้ำมัน\nแก๊สออยล์ และน้ำมันไบโอดีเซลบี 100\n(Naphthas, reformate, gasolines, base\nfuel for gasolines, gasohols, kerosenes,\njet A-1, diesel oils, bio-diesel B20, gas oils\nand bio-diesel B100)\n3. น้ำมันก๊าด น้ำมันอากาศยาน และ\nน้ำมันแก๊สออยล์\n(Kerosenes, jet A-1 and gas oils)\n4. น้ำมันก๊าด และน้ำมันอากาศยาน\n(Kerosenes and jet A-1)\n5. น้ำมันดีเซล น้ำมันไบโอดีเซลบี 20\nน้ำมันแก๊สออยล์ และน้ำมันไบโอดีเซล\nบี 100\n(Diesel oils, bio-diesel B20, gas oils and\nbio-diesel B100)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Density at 15 oC\n0.690 0 g/mL to 0.990 0 g/mL\n(690.0 kg/m3 to 990.0 kg/m3)\n- Total sulfur content\n3.0 mg/kg to 1 000 mg/kg\n- Total sulfur content\n0.100 mass % to 1.00 mass %\n- Kinematic viscosity at -20 oC\n2.000 mm2/s to 10.00 mm2/s\n(2.000 cSt to 10.00 cSt)\n- Carbon residue in 10%\ndistillation bottoms\n0.3% (m/m) to 10.0% (m/m)\n- Kinematic viscosity at 40 oC\n2.000 mm2/s to 10.00 mm2/s\n(2.000 cSt to 10.00 cSt)\n- Flash point\n40.0 °C to 150.0 °C",
+     "method": "- ASTM D4052-22\n- ASTM D2622-21\n- ASTM D2622-21\n- ASTM D445-24\n- ASTM D4530-15\n(Reapproved 2020)\n- ASTM D445-24\n- ASTM D93-20\n(Procedure A)",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2622-21",
+       "key": "ASTM D2622",
+       "family": "ASTM D2622",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D445-24",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4530-15\n(Reapproved 2020)",
+       "key": "ASTM D4530",
+       "family": "ASTM D4530",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D93-20",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2622",
+     "family": "ASTM D2622",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4530",
+     "family": "ASTM D4530",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "6. น้ำมันเตา ดีแคนเทดออยล์ น้ำมัน\nสายโซ่ยาว น้ำมันแก๊สออยล์หนัก\nจากการกลั่นที่สูญญากาศ และ\nน้ำมันแก๊สออยล์หนักมากจากการ\nกลั่นที่สูญญากาศ\n(Fuel oils, decanted oils, long residue\noils heavy vacuum gas oils and very\nheavy vacuum gas oils)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Density at 15 oC\n0.690 0 g/mL to 0.990 0 g/mL\n(690.0 kg/m3 to 990.0 kg/m3)\n- Total sulfur content\n1.00 mass % to 4.50 mass %\n- Flash point\n40.0 oC to 150.0 oC\n- Carbon residue in oridinal\nsample\n0.30% (m/m) to 24.2% (m/m)\n- Kinematic viscosity at 50 oC\n25.00 mm2/s to 500.0 mm2/s\n(25.00 cSt to 500.0 cSt)",
+     "method": "- ASTM D4052-22\n- ASTM D2622-21\n- ASTM D93-20\n(Procedure B)\n- ASTM D4530-15\n(Reapproved 2020)\n- ASTM D445-24",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2622-21",
+       "key": "ASTM D2622",
+       "family": "ASTM D2622",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D93-20",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4530-15\n(Reapproved 2020)",
+       "key": "ASTM D4530",
+       "family": "ASTM D4530",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D445-24",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2622",
+     "family": "ASTM D2622",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4530",
+     "family": "ASTM D4530",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

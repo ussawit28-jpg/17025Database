@@ -1,0 +1,371 @@
+{
+ "id": 721,
+ "type": "testing",
+ "accreditation_no": "1718",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-515/Ei21WoRzwl-date_time20250911_020909.pdf/วาระที่ 57-2 บริษัท พี.เอส.พี.สเปเชียลตี้ส์ จำกัด (มหาชน) (SurLab-68-515)-signed.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-515/Ei21WoRzwl-date_time20250911_020909.pdf/วาระที่ 57-2 บริษัท พี.เอส.พี.สเปเชียลตี้ส์ จำกัด (มหาชน) (SurLab-68-515)-signed.pdf",
+  "sha256": "48de0ce574d1b13d151146e9f227f5ffc234d77bf556b5c3780d8b1420dde424",
+  "bytes": 133030
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0276",
+  "accreditation_no": "1718",
+  "issue_no": "2",
+  "valid_from": "21 กรกฎาคม พ.ศ. 2568",
+  "valid_to": "20 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. จาระบี\n(Lubricating grease)\n2. น้ำมันหล่อลื่นพื้นฐานและ\nน้ำมันหล่อลื่นยานยนต์\n(Lube base oil and engine lube oil)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Dropping point\n80 •C to 288 •C\n- Dropping point\n80 •C to 304 •C\n- Kinematic viscosity\n• at 40 •C\n3.000 mm2/s to 500.0 mm2/s\n(3.000 cSt to 500.0 cSt)\n• at 100 •C\n2.500 mm2/s to 120.0 mm2/s\n(2.500 cSt to 120.0 cSt)",
+     "method": "- ASTM D566-20\n(Withdraw 2023)\n- ASTM D2265-20\n- ASTM D445-21",
+     "standards": [
+      {
+       "raw": "ASTM D566-20",
+       "key": "ASTM D566",
+       "family": "ASTM D566",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2265-20",
+       "key": "ASTM D2265",
+       "family": "ASTM D2265",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D445-21",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D566",
+     "family": "ASTM D566",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2265",
+     "family": "ASTM D2265",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "2. น้ำมันหล่อลื่นพื้นฐานและ\nน้ำมันหล่อลื่นยานยนต์ (Lube base oil and engine lube oil)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Density\n• at 15 •C\n0.800 0 g/mL to 0.990 0 g/mL\n(0.800 0 g/cm3 to 0.990 0 g/cm3)\n(0.800 0 kg/L to 0.990 0 kg/L)\n(0.800 0 kg/m3 to 0.990 0 kg/m3)\n• at 30 •C\n0.800 0 g/mL to 0.990 0 g/mL\n(0.800 0 g/cm3 to 0.990 0 g/cm3)\n(0.800 0 kg/L to 0.990 0 kg/L)\n(0.800 0 kg/m3 to 0.990 0 kg/m3)\n- Pour point\n-42 •C to 45 •C\n- Pour point\n-57 •C to 51 •C\n- Color\nL0.5 to 7.0\n- Color\nL0.5 to 7.0",
+     "method": "- ASTM D4052-18a\n- ASTM D5950-14\n(Reapproved 2020)\n- ASTM D6749-02\n(Reapproved 2018)\n- ASTM D1500-12\n(Reapproved 2017)\n- ASTM D6045-20",
+     "standards": [
+      {
+       "raw": "ASTM D4052-18a",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D5950-14\n(Reapproved 2020)",
+       "key": "ASTM D5950",
+       "family": "ASTM D5950",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D6749-02\n(Reapproved 2018)",
+       "key": "ASTM D6749",
+       "family": "ASTM D6749",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1500-12\n(Reapproved 2017)",
+       "key": "ASTM D1500",
+       "family": "ASTM D1500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D6045-20",
+       "key": "ASTM D6045",
+       "family": "ASTM D6045",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Cold-cranking simulator\n• at -15 •C\n• at -20 •C\n• at -25 •C\n• at -30 •C\n• at -35 •C\n1 200 mPa.s to 15 000 mPa.s",
+     "method": "- ASTM D5293-20",
+     "standards": [
+      {
+       "raw": "ASTM D5293-20",
+       "key": "ASTM D5293",
+       "family": "ASTM D5293",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5950",
+     "family": "ASTM D5950",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6749",
+     "family": "ASTM D6749",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1500",
+     "family": "ASTM D1500",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6045",
+     "family": "ASTM D6045",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5293",
+     "family": "ASTM D5293",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "3. น้ำมันหล่อลื่นอุตสาหกรรม\n(Industrial lube oil)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Kinematic viscosity\n• at 40 •C\n3.000 mm2/s to 500.0 mm2/s\n(3.000 cSt to 500.0 cSt)\n• at 100 •C\n2.500 mm2/s to 120.0 mm2/s\n(2.500 cSt to 120.0 cSt)\n- Density\n• at 15 •C\n0.800 0 g/mL to 0.990 0 g/mL\n(0.800 0 g/cm3 to 0.990 0 g/cm3)\n(0.800 0 kg/L to 0.990 0 kg/L)\n(0.800 0 kg/m3 to 0.990 0 kg/m3)",
+     "method": "- ASTM D445-21\n- ASTM D4052-18a",
+     "standards": [
+      {
+       "raw": "ASTM D445-21",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4052-18a",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "3. น้ำมันหล่อลื่นอุตสาหกรรม (Industrial lube oil)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Density (cont.)\n• at 30 •C\n0.800 0 g/mL to 0.990 0 g/mL\n(0.800 0 g/cm3 to 0.990 0 g/cm3)\n(0.800 0 kg/L to 0.990 0 kg/L)\n(0.800 0 kg/m3 to 0.990 0 kg/m3)\n- Pour point\n-42 •C to 45 •C\n- Pour point\n-57 •C to 51 •C\n- Color\nL0.5 to 7.0\n- Color\nL0.5 to 7.0",
+     "method": "- ASTM D4052-18a\n- ASTM D5950-14\n(Reapproved 2020)\n- ASTM D6749-02\n(Reapproved 2018)\n- ASTM D1500\n(Reapproved 2017)\n- ASTM D6045-20",
+     "standards": [
+      {
+       "raw": "ASTM D4052-18a",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D5950-14\n(Reapproved 2020)",
+       "key": "ASTM D5950",
+       "family": "ASTM D5950",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D6749-02\n(Reapproved 2018)",
+       "key": "ASTM D6749",
+       "family": "ASTM D6749",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1500\n(Reapproved 2017)",
+       "key": "ASTM D1500",
+       "family": "ASTM D1500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D6045-20",
+       "key": "ASTM D6045",
+       "family": "ASTM D6045",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5950",
+     "family": "ASTM D5950",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6749",
+     "family": "ASTM D6749",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1500",
+     "family": "ASTM D1500",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6045",
+     "family": "ASTM D6045",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "4. น้ำมันหม้อแปลงไฟฟ้า\n(Transformer oil)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Kinematic viscosity\n• at 40 •C\n3.000 mm2/s to 50.00 mm2/s\n(3.000 cSt to 50.00 cSt)\n• at 100 •C\n2.500 mm2/s to 50.00 mm2/s\n(2.500 cSt to 50.00 cSt)",
+     "method": "- ASTM D445-21",
+     "standards": [
+      {
+       "raw": "ASTM D445-21",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "4. น้ำมันหม้อแปลงไฟฟ้า (Transformer oil)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Density\n• at 15 •C\n0.800 0 g/mL to 0.900 0 g/mL\n(0.800 0 g/cm3 to 0.900 0 g/cm3)\n(0.800 0 kg/L to 0.900 0 kg/L)\n(0.800 0 kg/m3 to 0.900 0 kg/m3)\n• at 30 •C\n0.800 0 g/mL to 0.900 0 g/mL\n(0.800 0 g/cm3 to 0.900 0 g/cm3)\n(0.800 0 kg/L to 0.900 0 kg/L)\n(0.800 0 kg/m3 to 0.900 0 kg/m3)\n- Pour point\n-42 •C to 45 •C\n- Pour point\n-57 •C to 51 •C\n- Color\nL0.5 to 7.0\n- Color\nL0.5 to 7.0",
+     "method": "- ASTM D4052-18a\n- ASTM D5950-14\n(Reapproved 2020)\n- ASTM D6749-02\n(Reapproved 2018)\n- ASTM D1500\n(Reapproved 2017)\n- ASTM D6045-20",
+     "standards": [
+      {
+       "raw": "ASTM D4052-18a",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D5950-14\n(Reapproved 2020)",
+       "key": "ASTM D5950",
+       "family": "ASTM D5950",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D6749-02\n(Reapproved 2018)",
+       "key": "ASTM D6749",
+       "family": "ASTM D6749",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1500\n(Reapproved 2017)",
+       "key": "ASTM D1500",
+       "family": "ASTM D1500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D6045-20",
+       "key": "ASTM D6045",
+       "family": "ASTM D6045",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5950",
+     "family": "ASTM D5950",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6749",
+     "family": "ASTM D6749",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1500",
+     "family": "ASTM D1500",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6045",
+     "family": "ASTM D6045",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

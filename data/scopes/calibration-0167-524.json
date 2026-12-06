@@ -1,0 +1,105 @@
+{
+ "id": 524,
+ "type": "calibration",
+ "accreditation_no": "0167",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_346/V6AE36eoS4-date_time20250328_070350.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_346/V6AE36eoS4-date_time20250328_070350.pdf",
+  "sha256": "341fa8af354e3b07e73706df9bdd57194045e8ceb879d886129832eb0dd99c1e",
+  "bytes": 135613
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0112",
+  "accreditation_no": "0167",
+  "issue_no": "2",
+  "valid_from": "19 มีนาคม พ.ศ. 2568",
+  "valid_to": "29 มกราคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ปริมาตร (Volume)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Piston pipette\n1 •l to 5 •l\n> 5 •l to 10 •l\n> 10 •l to 20 •l\n> 20 •l to 50 •l\n> 50 •l to 100 •l\n> 100 •l to 200 •l\n> 200 •l to 500 •l\n> 500 •l to 1 000 •l",
+     "cmc": "0.036 •l\n0.072 •l\n0.093 •l\n0.099 •l\n0.13 •l\n0.21 •l\n0.28 •l\n0.30 •l",
+     "method": "Based on\nISO 8655-6 : 2002\nISO 8655-6 : 2002",
+     "lines": [
+      [
+       "Piston pipette",
+       "",
+       ""
+      ],
+      [
+       "1 •l to 5 •l",
+       "0.036 •l",
+       "Based on"
+      ],
+      [
+       "> 5 •l to 10 •l",
+       "0.072 •l",
+       "ISO 8655-6 : 2002"
+      ],
+      [
+       "> 10 •l to 20 •l",
+       "0.093 •l",
+       "ISO 8655-6 : 2002"
+      ],
+      [
+       "> 20 •l to 50 •l",
+       "0.099 •l",
+       ""
+      ],
+      [
+       "> 50 •l to 100 •l",
+       "0.13 •l",
+       ""
+      ],
+      [
+       "> 100 •l to 200 •l",
+       "0.21 •l",
+       ""
+      ],
+      [
+       "> 200 •l to 500 •l",
+       "0.28 •l",
+       ""
+      ],
+      [
+       "> 500 •l to 1 000 •l",
+       "0.30 •l",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 8655-6 : 2002",
+       "key": "ISO 8655-6",
+       "family": "ISO 8655",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8655-6",
+     "family": "ISO 8655",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

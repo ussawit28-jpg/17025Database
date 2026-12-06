@@ -1,0 +1,500 @@
+{
+ "id": 529,
+ "type": "testing",
+ "accreditation_no": "0470",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_113/gq2DFDSeEW-date_time20241118_021117.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_113/gq2DFDSeEW-date_time20241118_021117.pdf",
+  "sha256": "265644bfb6f719517b532a0fe8e3fa1d4138a3607f05e7a2e115403a9a49a7ba",
+  "bytes": 185864
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0119",
+  "accreditation_no": "0470",
+  "issue_no": "4",
+  "valid_from": "28 ตุลาคม พ.ศ. 2567",
+  "valid_to": "10 พฤศจิกายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำและน้ำเสีย\n(Water and wastewater)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Heavy metal\n• Barium (Ba)\n0.01 mg/L to 10 mg/L\n• Cadmium (Cd)\n0.002 mg/L to 10 mg/L\n• Chromium (Cr)\n0.01 mg/L to 10 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 3030 K and part 3120 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 3030 K a",
+       "key": "APHA 3030KA",
+       "family": "APHA 3030",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Copper (Cu)\n0.01 mg/L to 10 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Iron (Fe)\n0.02 mg/L to 10 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Lead (Pb)\n0.01 mg/L to 10 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Manganese (Mn)\n0.01 mg/L to 5 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Nickel (Ni)\n0.004 mg/L to 10 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Silver (Ag)\n0.01 mg/L to 10 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Zinc (Zn)\n0.02 mg/L to 10 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Arsenic (As)\n0.001 mg/L to 0.50 mg/L\n• Selenium (Se)\n0.003 mg/L to 0.50 mg/L",
+     "method": "- ENWA-02142 based on\nStandard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 3030 K and part 3114 C",
+     "standards": [
+      {
+       "raw": "ENWA-02142",
+       "key": "IN-HOUSE ENWA-02142",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 3030 K a",
+       "key": "APHA 3030KA",
+       "family": "APHA 3030",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 3030KA",
+     "family": "APHA 3030",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE ENWA-02142",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำและน้ำเสีย (Water and wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Biochemical oxygen demand\n(BOD)\n2 mg/L to 5 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5210 B and part 4500-O G",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5210 B a",
+       "key": "APHA 5210BA",
+       "family": "APHA 5210",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Chemical oxygen demand (COD)\n40 mg/L to 10 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 5220 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 5220 C",
+       "key": "APHA 5220C",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Chloride (Cl-)\n1 mg/L to 10 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-Cl- D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-Cl- D",
+       "key": "APHA 4500CLD",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Chromium hexavalent (Cr(VI))\n0.01 mg/L to 2.00 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 3500-Cr B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 3500-Cr B",
+       "key": "APHA 3500CRB",
+       "family": "APHA 3500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Oil and grease\n2 mg/L to 100 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 5520 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 5520 B",
+       "key": "APHA 5520B",
+       "family": "APHA 5520",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- pH\n2.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Phenols\n0.50 mg/L to 1.00 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5530 B and part 5530 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5530 B a",
+       "key": "APHA 5530BA",
+       "family": "APHA 5530",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Phenols\n0.01 mg/L to 0.50 mg/L",
+     "method": "- ENWA-10232 based on\nStandard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5530 B and part 5530 D",
+     "standards": [
+      {
+       "raw": "ENWA-10232",
+       "key": "IN-HOUSE ENWA-10232",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5530 B a",
+       "key": "APHA 5530BA",
+       "family": "APHA 5530",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Sulfate (SO42-)\n1 mg/L to 40 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-SO42- E",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-SO42- E",
+       "key": "APHA 4500SO42E",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Total hardness\n1 mg/L to 1 000 mg/L\n(expressed as CaCO3)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2340 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2340 C",
+       "key": "APHA 2340C",
+       "family": "APHA 2340",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Total solids (TS)\n2.5 mg/L to 10 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 B",
+       "key": "APHA 2540B",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Total dissolved solids (TDS)\n2.5 mg/L to 20 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "method": "- ENWA-10243 based on\nStandard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 C\n(dried at 103 - 105 ⸰C)",
+     "standards": [
+      {
+       "raw": "ENWA-10243",
+       "key": "IN-HOUSE ENWA-10243",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Total suspended solids (TSS)\n2.5 mg/L to 10 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 5210BA",
+     "family": "APHA 5210",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5220C",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500CLD",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 3500CRB",
+     "family": "APHA 3500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5520B",
+     "family": "APHA 5520",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5530BA",
+     "family": "APHA 5530",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE ENWA-10232",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500SO42E",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2340C",
+     "family": "APHA 2340",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540B",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE ENWA-10243",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "2. อากาศที่ระบายออก\n(Emission air)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Hydrogen chloride (HCl)\n1.54 µg/sample to 257.00 µg/sample",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR 60\nappendix A Method 26,\n30 May 2023 (Exclude sampling)",
+     "standards": [
+      {
+       "raw": "40 CFR 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Hydrogen chloride (HCl)\n15.42 µg/sample to 2 570.00 µg/sample",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR 60\nappendix A Method 26A,\n7 October 2020 (Exclude sampling)",
+     "standards": [
+      {
+       "raw": "40 CFR 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Hydrogen fluoride (HF)\n1.05 µg/sample to 263.25 µg/sample",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR 60\nappendix A Method 26,\n30 May 2023 (Exclude sampling)",
+     "standards": [
+      {
+       "raw": "40 CFR 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Hydrogen fluoride (HF)\n10.53 µg/sample to 2 632.50 µg/sample",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR 60\nappendix A Method 26A,\n7 October 2020 (Exclude sampling)",
+     "standards": [
+      {
+       "raw": "40 CFR 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CFR 60",
+     "family": "CFR 60",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "3. บรรยากาศของสถานที่ทำงาน\n(Workplace air)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Benzene\n1 µg/tube to 20 µg/tube",
+     "method": "- NIOSH Manual of Analytical\nMethod (NMAM), 4th edition,\nmethod 1501, Issue 3,\n15 March 2003 (Exclude sampling)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "NIOSH Manual of Analytical\nMethod (NMAM), 4th edition,\nmethod 1501, Issue 3,\n15 March 2003 (Exclude sampling)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Ethylbenzene\n1 µg/tube to 20 µg/tube",
+     "method": "- NIOSH Manual of Analytical\nMethod (NMAM), 4th edition,\nmethod 1501, Issue 3,\n15 March 2003 (Exclude sampling)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "NIOSH Manual of Analytical\nMethod (NMAM), 4th edition,\nmethod 1501, Issue 3,\n15 March 2003 (Exclude sampling)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

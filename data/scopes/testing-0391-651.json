@@ -1,0 +1,416 @@
+{
+ "id": 651,
+ "type": "testing",
+ "accreditation_no": "0391",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-485/5G8MgQHHDt-date_time20250911_030937.pdf/6axdh9fb0I-date_time20230710_030714..pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-485/5G8MgQHHDt-date_time20250911_030937.pdf/6axdh9fb0I-date_time20230710_030714..pdf",
+  "sha256": "b50c14cb6e36259a3fde6245aa7432e946a41335d7e37c55f1ea64d2fec23a34",
+  "bytes": 152580
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0224",
+  "accreditation_no": "0391",
+  "issue_no": "2",
+  "valid_from": "22 พฤษภาคม พ.ศ. 2566",
+  "valid_to": "21 พฤษภาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาพอลิเมอร์ (polymer field)",
+   "product": "1. พอลิเอไมด์เรซิน\n(polyamide resin)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Water content\n0.01% to 0.20% by weight",
+     "method": "- ISO 15512 : 2016\n(method B1)",
+     "standards": [
+      {
+       "raw": "ISO 15512 : 2016",
+       "key": "ISO 15512",
+       "family": "ISO 15512",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tensile properties\n• Tensile strength\n60.0 MPa to 225 MPa\n• Strain at break\n1.5% to 10%\n• Tensile modulus\n4 000 MPa to 20 000 MPa",
+     "method": "- ISO 527-1 : 2019 and\nISO 527-2 : 2012",
+     "standards": [
+      {
+       "raw": "ISO 527-1 : 2019",
+       "key": "ISO 527-1",
+       "family": "ISO 527",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 527-2 : 2012",
+       "key": "ISO 527-2",
+       "family": "ISO 527",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Flexural properties\n• Flexural strength\n110 MPa to 1 080 MPa\n• Flexural modulus\n3 000 MPa to 15 000 MPa",
+     "method": "- ISO 178 : 2010\n(method A)",
+     "standards": [
+      {
+       "raw": "ISO 178 : 2010",
+       "key": "ISO 178",
+       "family": "ISO 178",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 15512",
+     "family": "ISO 15512",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-1",
+     "family": "ISO 527",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-2",
+     "family": "ISO 527",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 178",
+     "family": "ISO 178",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (polymer field)",
+   "product": "1. พอลิเอไมด์เรซิน (polyamide resin)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Melt mass flow rate (MFR)\n• 235 oC/1.0 kg\n• 235 oC/2.16 kg\n4.00 g/10 min to 35.0 g/10 min",
+     "method": "- ISO 1133-2 : 2011 (Procedure A)\nand ISO 1133-1 : 2011",
+     "standards": [
+      {
+       "raw": "ISO 1133-2 : 2011",
+       "key": "ISO 1133-2",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1133-1 : 2011",
+       "key": "ISO 1133-1",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Charpy impact strength at 23 °C\n1.5 kJ/m2 to 20 kJ/m2",
+     "method": "- ISO 179-1 : 2010",
+     "standards": [
+      {
+       "raw": "ISO 179-1 : 2010",
+       "key": "ISO 179-1",
+       "family": "ISO 179",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Izod impact strength at 23 °C\n1.5 kJ/m2 to 20 kJ/m2",
+     "method": "- ISO 180 : 2000",
+     "standards": [
+      {
+       "raw": "ISO 180 : 2000",
+       "key": "ISO 180",
+       "family": "ISO 180",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Density at 23 °C\n1.00 g/cm3 to 1.60 g/cm3",
+     "method": "- ISO 1183-1 : 2019\n(method A)",
+     "standards": [
+      {
+       "raw": "ISO 1183-1 : 2019",
+       "key": "ISO 1183-1",
+       "family": "ISO 1183",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1133-2",
+     "family": "ISO 1133",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1133-1",
+     "family": "ISO 1133",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 179-1",
+     "family": "ISO 179",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 180",
+     "family": "ISO 180",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1183-1",
+     "family": "ISO 1183",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (polymer field)",
+   "product": "2. พอลิเอไมด์คอมพาวนด์\n(polyamide compound)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Water content\n0.01% to 0.20% by weight",
+     "method": "- ISO 15512 : 2016\n(method B1)",
+     "standards": [
+      {
+       "raw": "ISO 15512 : 2016",
+       "key": "ISO 15512",
+       "family": "ISO 15512",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Tensile properties\n• Tensile strength\n60.0 MPa to 225 MPa\n• Strain at break\n1.5% to 10%\n• Tensile modulus\n4 000 MPa to 20 000 MPa",
+     "method": "- ISO 527-1 : 2019 and\nISO 527-2 : 2012",
+     "standards": [
+      {
+       "raw": "ISO 527-1 : 2019",
+       "key": "ISO 527-1",
+       "family": "ISO 527",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 527-2 : 2012",
+       "key": "ISO 527-2",
+       "family": "ISO 527",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Flexural properties\n• Flexural strength\n110 MPa to 1 080 MPa\n• Flexural modulus\n3 000 MPa to 15 000 MPa",
+     "method": "- ISO 178 : 2010\n(method A)",
+     "standards": [
+      {
+       "raw": "ISO 178 : 2010",
+       "key": "ISO 178",
+       "family": "ISO 178",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Melt mass flow rate (MFR)\n• 240 oC/2.16 kg\n• 250 oC/2.16 kg\n4.00 g/10 min to 35.0 g/10 min",
+     "method": "- ISO 1133-2 : 2011 (Procedure A)\nand ISO 1133-1 : 2011",
+     "standards": [
+      {
+       "raw": "ISO 1133-2 : 2011",
+       "key": "ISO 1133-2",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1133-1 : 2011",
+       "key": "ISO 1133-1",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Charpy impact strength at 23 °C\n1.5 kJ/m2 to 20 kJ/m2",
+     "method": "- ISO 179-1 : 2010",
+     "standards": [
+      {
+       "raw": "ISO 179-1 : 2010",
+       "key": "ISO 179-1",
+       "family": "ISO 179",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 15512",
+     "family": "ISO 15512",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-1",
+     "family": "ISO 527",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-2",
+     "family": "ISO 527",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 178",
+     "family": "ISO 178",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1133-2",
+     "family": "ISO 1133",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1133-1",
+     "family": "ISO 1133",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 179-1",
+     "family": "ISO 179",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (polymer field)",
+   "product": "2. พอลิเอไมด์คอมพาวนด์ (polyamide compound)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Ash content\n8.00% to 47.00% by weight",
+     "method": "- ISO 3451-4 : 1998 and\nISO 3451-1 : 2019 (method A)",
+     "standards": [
+      {
+       "raw": "ISO 3451-4 : 1998",
+       "key": "ISO 3451-4",
+       "family": "ISO 3451",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 3451-1 : 2019",
+       "key": "ISO 3451-1",
+       "family": "ISO 3451",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Heat deflection temperature\n(HDT) at 1.8 MPa\n190 to 220 oC",
+     "method": "- ISO 75-1 : 2013 and\nISO 75-2 : 2013",
+     "standards": [
+      {
+       "raw": "ISO 75-1 : 2013",
+       "key": "ISO 75-1",
+       "family": "ISO 75",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 75-2 : 2013",
+       "key": "ISO 75-2",
+       "family": "ISO 75",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Izod impact strength at 23 °C\n1.5 kJ/m2 to 20 kJ/m2",
+     "method": "- ISO 180 : 2000",
+     "standards": [
+      {
+       "raw": "ISO 180 : 2000",
+       "key": "ISO 180",
+       "family": "ISO 180",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Density at 23 °C\n1.00 g/cm3 to 1.60 g/cm3",
+     "method": "- ISO 1183-1 : 2019\n(method A)",
+     "standards": [
+      {
+       "raw": "ISO 1183-1 : 2019",
+       "key": "ISO 1183-1",
+       "family": "ISO 1183",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 3451-4",
+     "family": "ISO 3451",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3451-1",
+     "family": "ISO 3451",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 75-1",
+     "family": "ISO 75",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 75-2",
+     "family": "ISO 75",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 180",
+     "family": "ISO 180",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1183-1",
+     "family": "ISO 1183",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

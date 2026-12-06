@@ -1,0 +1,523 @@
+{
+ "id": 392,
+ "type": "calibration",
+ "accreditation_no": "0370",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_065/IdwWBp2j28-date_time20231031_011036.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_065/IdwWBp2j28-date_time20231031_011036.pdf",
+  "sha256": "2bda28bb9b0e6bf74c2bae4f5a46414869930cf96531e7de4ccb17ac6e7270b1",
+  "bytes": 204718
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0229",
+  "accreditation_no": "0370",
+  "issue_no": "4",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มวล (1.Mass)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Electronic Balance\n1g\n> 1 g to 2 g\n> 2 g to 5 g\n> 5 g to 10 g\n> 10 g to 20 g\n> 20 g to 50 g\n> 50 g to 100 g\n> 100 g to 200 g\n> 200 g to 500 g\n> 500 g to 1 000 g\n> 1 kg to 2 kg\n> 2 kg to 5 kg\n> 5 kg to 10 kg",
+     "cmc": "18 µg\n21 µg\n27 µg\n34 µg\n46 µg\n75 µg\n0.14 mg\n0.29 mg\n1.1 mg\n1.7 mg\n2.9 mg\n11 mg\n44 mg",
+     "method": "UKAS LAB-14 : 2022",
+     "lines": [
+      [
+       "Electronic Balance",
+       "",
+       "UKAS LAB-14 : 2022"
+      ],
+      [
+       "1g",
+       "18 µg",
+       ""
+      ],
+      [
+       "> 1 g to 2 g",
+       "21 µg",
+       ""
+      ],
+      [
+       "> 2 g to 5 g",
+       "27 µg",
+       ""
+      ],
+      [
+       "> 5 g to 10 g",
+       "34 µg",
+       ""
+      ],
+      [
+       "> 10 g to 20 g",
+       "46 µg",
+       ""
+      ],
+      [
+       "> 20 g to 50 g",
+       "75 µg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.14 mg",
+       ""
+      ],
+      [
+       "> 100 g to 200 g",
+       "0.29 mg",
+       ""
+      ],
+      [
+       "> 200 g to 500 g",
+       "1.1 mg",
+       ""
+      ],
+      [
+       "> 500 g to 1 000 g",
+       "1.7 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "2.9 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 5 kg",
+       "11 mg",
+       ""
+      ],
+      [
+       "> 5 kg to 10 kg",
+       "44 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB-14 : 2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. แสง (2.Photometry)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Gloss Meter\nat geometries of 20°, 60° and\n85°\n> 90 GU to 95 GU\n> 95 GU to 100 GU",
+     "cmc": "0.92 GU\n0.88 GU",
+     "method": "Direct measurement\nwith gloss standard",
+     "lines": [
+      [
+       "Gloss Meter",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "at geometries of 20°, 60° and",
+       "",
+       "with gloss standard"
+      ],
+      [
+       "85°",
+       "",
+       ""
+      ],
+      [
+       "> 90 GU to 95 GU",
+       "0.92 GU",
+       ""
+      ],
+      [
+       "> 95 GU to 100 GU",
+       "0.88 GU",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement\nwith gloss standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "3. ความหนืด (3.Viscosity)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Dynamic Rotational Viscometer\nNominal\n300 mPa.s\n900 mPa.s\n2 000 mPa.s\n5 000 mPa.s\n50 000 mPa.s\n100 000 mPa.s\nKinematic Viscosity Cup\nNominal\n100 mm2/s\n400 mm2/s\n1 000 mm2/s",
+     "cmc": "5.4 mPa.s\n19 mPa.s\n38 mPa.s\n33 mPa.s\n0.39 Pa.s\n0.67 Pa.s\n2.1 mm2/s\n6.3 mm2/s\n22 mm2/s",
+     "method": "Comparison with certified\nviscosity standard\nComparison with certified\nviscosity standard",
+     "lines": [
+      [
+       "Dynamic Rotational Viscometer",
+       "",
+       "Comparison with certified"
+      ],
+      [
+       "Nominal",
+       "",
+       "viscosity standard"
+      ],
+      [
+       "300 mPa.s",
+       "5.4 mPa.s",
+       ""
+      ],
+      [
+       "900 mPa.s",
+       "19 mPa.s",
+       ""
+      ],
+      [
+       "2 000 mPa.s",
+       "38 mPa.s",
+       ""
+      ],
+      [
+       "5 000 mPa.s",
+       "33 mPa.s",
+       ""
+      ],
+      [
+       "50 000 mPa.s",
+       "0.39 Pa.s",
+       ""
+      ],
+      [
+       "100 000 mPa.s",
+       "0.67 Pa.s",
+       ""
+      ],
+      [
+       "Kinematic Viscosity Cup",
+       "",
+       "Comparison with certified"
+      ],
+      [
+       "Nominal",
+       "",
+       "viscosity standard"
+      ],
+      [
+       "100 mm2/s",
+       "2.1 mm2/s",
+       ""
+      ],
+      [
+       "400 mm2/s",
+       "6.3 mm2/s",
+       ""
+      ],
+      [
+       "1 000 mm2/s",
+       "22 mm2/s",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with certified\nviscosity standard\nComparison with certified\nviscosity standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1. มวล (1.Mass)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Electronic Balance\n1g\n> 1 g to 2 g\n> 2 g to 5 g\n> 5 g to 10 g\n> 10 g to 20 g\n> 20 g to 50 g\n> 50 g to 100 g\n> 100 g to 200 g\n> 200 g to 500 g\n> 500 g to 1 000 g\n> 1 kg to 2 kg\n> 2 kg to 5 kg\n> 5 kg to 10 kg",
+     "cmc": "18 µg\n21 µg\n27 µg\n34 µg\n46 µg\n75 µg\n0.14 mg\n0.29 mg\n1.1 mg\n1.7 mg\n2.9 mg\n11 mg\n44 mg",
+     "method": "UKAS LAB-14 : 2022",
+     "lines": [
+      [
+       "Electronic Balance",
+       "",
+       "UKAS LAB-14 : 2022"
+      ],
+      [
+       "1g",
+       "18 µg",
+       ""
+      ],
+      [
+       "> 1 g to 2 g",
+       "21 µg",
+       ""
+      ],
+      [
+       "> 2 g to 5 g",
+       "27 µg",
+       ""
+      ],
+      [
+       "> 5 g to 10 g",
+       "34 µg",
+       ""
+      ],
+      [
+       "> 10 g to 20 g",
+       "46 µg",
+       ""
+      ],
+      [
+       "> 20 g to 50 g",
+       "75 µg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.14 mg",
+       ""
+      ],
+      [
+       "> 100 g to 200 g",
+       "0.29 mg",
+       ""
+      ],
+      [
+       "> 200 g to 500 g",
+       "1.1 mg",
+       ""
+      ],
+      [
+       "> 500 g to 1 000 g",
+       "1.7 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "2.9 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 5 kg",
+       "11 mg",
+       ""
+      ],
+      [
+       "> 5 kg to 10 kg",
+       "44 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB-14 : 2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. แสง (2.Photometry)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Gloss Meter\nat geometries of 20°, 60° and\n85°\n> 90 GU to 95 GU\n> 95 GU to 100 GU",
+     "cmc": "0.92 GU\n0.88 GU",
+     "method": "Direct measurement\nwith gloss standard",
+     "lines": [
+      [
+       "Gloss Meter",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "at geometries of 20°, 60° and",
+       "",
+       "with gloss standard"
+      ],
+      [
+       "85°",
+       "",
+       ""
+      ],
+      [
+       "> 90 GU to 95 GU",
+       "0.92 GU",
+       ""
+      ],
+      [
+       "> 95 GU to 100 GU",
+       "0.88 GU",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement\nwith gloss standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "3. ความหนืด (3.Viscosity)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Dynamic Rotational Viscometer\nNominal\n300 mPa.s\n900 mPa.s\n2 000 mPa.s\n5 000 mPa.s\n50 000 mPa.s\n100 000 mPa.s\nKinematic Viscosity Cup\nNominal\n100 mm2/s\n400 mm2/s\n1 000 mm2/s",
+     "cmc": "5.4 mPa.s\n19 mPa.s\n38 mPa.s\n33 mPa.s\n0.39 Pa.s\n0.67 Pa.s\n2.1 mm2/s\n6.3 mm2/s\n22 mm2/s",
+     "method": "Comparison with certified\nviscosity standard\nComparison with certified\nviscosity standard",
+     "lines": [
+      [
+       "Dynamic Rotational Viscometer",
+       "",
+       "Comparison with certified"
+      ],
+      [
+       "Nominal",
+       "",
+       "viscosity standard"
+      ],
+      [
+       "300 mPa.s",
+       "5.4 mPa.s",
+       ""
+      ],
+      [
+       "900 mPa.s",
+       "19 mPa.s",
+       ""
+      ],
+      [
+       "2 000 mPa.s",
+       "38 mPa.s",
+       ""
+      ],
+      [
+       "5 000 mPa.s",
+       "33 mPa.s",
+       ""
+      ],
+      [
+       "50 000 mPa.s",
+       "0.39 Pa.s",
+       ""
+      ],
+      [
+       "100 000 mPa.s",
+       "0.67 Pa.s",
+       ""
+      ],
+      [
+       "Kinematic Viscosity Cup",
+       "",
+       "Comparison with certified"
+      ],
+      [
+       "Nominal",
+       "",
+       "viscosity standard"
+      ],
+      [
+       "100 mm2/s",
+       "2.1 mm2/s",
+       ""
+      ],
+      [
+       "400 mm2/s",
+       "6.3 mm2/s",
+       ""
+      ],
+      [
+       "1 000 mm2/s",
+       "22 mm2/s",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with certified\nviscosity standard\nComparison with certified\nviscosity standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

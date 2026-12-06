@@ -1,0 +1,215 @@
+{
+ "id": 929,
+ "type": "testing",
+ "accreditation_no": "0678",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_337/uE1bLCFYGi-date_time20260527_020512.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_337/uE1bLCFYGi-date_time20260527_020512.pdf",
+  "sha256": "b79d8ae1c939514ed56d4b74e4a07295520e00ae5d0c5d42f8d9eb1036ced895",
+  "bytes": 207451
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0168",
+  "accreditation_no": "0678",
+  "issue_no": "3",
+  "valid_from": "25 พฤษภาคม พ.ศ. 2569",
+  "valid_to": "16 พฤษภาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agricultural and agricultural products field)",
+   "product": "น้ำตาลทรายดิบ\n(raw sugar)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Moisture\n0.01% by weight to\n0.70% by weight",
+     "method": "- ICUMSA Method GS2-15 (2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2-15 (2007)",
+       "key": "ICUMSA GS-2-15",
+       "family": "ICUMSA GS-2-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Polarisation\n95.00 oZ to 99.50 oZ",
+     "method": "- ICUMSA Method GS1-1 (2022)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS1-1 (2022)",
+       "key": "ICUMSA GS-1-1",
+       "family": "ICUMSA GS-1-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Colour MOPS buffer\nUp to 5 000 IU7.0",
+     "method": "- ICUMSA Method GS9-8 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS9-8 (2011)",
+       "key": "ICUMSA GS-9-8",
+       "family": "ICUMSA GS-9-8",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2-15",
+     "family": "ICUMSA GS-2-15",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-1-1",
+     "family": "ICUMSA GS-1-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-9-8",
+     "family": "ICUMSA GS-9-8",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (food and food products field)",
+   "product": "1. น้ำตาลทรายขาว\n(white sugar)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Moisture\n0.01% by weight to\n0.10% by weight",
+     "method": "- ICUMSA Method GS2 -15 (2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2",
+       "key": "ICUMSA GS-2",
+       "family": "ICUMSA GS-2",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Polarisation\n99.80 oZ to 100.00 oZ",
+     "method": "- ICUMSA Method GS2-1 (2022)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2-1 (2022)",
+       "key": "ICUMSA GS-2-1",
+       "family": "ICUMSA GS-2-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Colour MOPS buffer\nUp to 600 IU7.0",
+     "method": "- ICUMSA Method GS9-8 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS9-8 (2011)",
+       "key": "ICUMSA GS-9-8",
+       "family": "ICUMSA GS-9-8",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2",
+     "family": "ICUMSA GS-2",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2-1",
+     "family": "ICUMSA GS-2-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-9-8",
+     "family": "ICUMSA GS-9-8",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (food and food products field)",
+   "product": "2. น้ำตาลทรายขาวบริสุทธิ์\n(refined sugar)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Moisture\n0.01% by weight to\n0.10% by weight",
+     "method": "- ICUMSA Method GS2 -15 (2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2",
+       "key": "ICUMSA GS-2",
+       "family": "ICUMSA GS-2",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Polarisation\n99.80 oZ to 100.00 oZ",
+     "method": "- ICUMSA Method GS2-1 (2022)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2-1 (2022)",
+       "key": "ICUMSA GS-2-1",
+       "family": "ICUMSA GS-2-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Colour MOPS buffer\nUp to 50 IU7.0",
+     "method": "- ICUMSA Method GS9-8 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS9-8 (2011)",
+       "key": "ICUMSA GS-9-8",
+       "family": "ICUMSA GS-9-8",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2",
+     "family": "ICUMSA GS-2",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2-1",
+     "family": "ICUMSA GS-2-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-9-8",
+     "family": "ICUMSA GS-9-8",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

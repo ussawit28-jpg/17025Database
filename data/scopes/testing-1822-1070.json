@@ -1,0 +1,355 @@
+{
+ "id": 1070,
+ "type": "testing",
+ "accreditation_no": "1822",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-374/sK1cryppWA-date_time20250723_090752..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-374/sK1cryppWA-date_time20250723_090752..pdf",
+  "sha256": "6ce6f7d9ab1bb4e976b97c4f2c2df1ae166d34d985b0a551072af618befbf0bc",
+  "bytes": 491738
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0084",
+  "accreditation_no": "1822",
+  "issue_no": "1",
+  "valid_from": "26 มิถุนายน พ.ศ. 2568",
+  "valid_to": "25 มิถุนายน พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Lithium battery",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Shock test",
+     "method": "- UN 38.3 ST/SG/AC.10/11Rev.8",
+     "standards": [
+      {
+       "raw": "UN 38",
+       "key": "UN R38",
+       "family": "UN R38",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UN R38",
+     "family": "UN R38",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Electrical and electronics\nparts/components",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Test A: Cold",
+     "method": "- IEC 60068-2-1:2007",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-1:2007",
+       "key": "IEC 60068-2-1",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Test B: Dry heat",
+     "method": "- IEC 60068-2-2:2007",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-2:2007",
+       "key": "IEC 60068-2-2",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Test Na: Rapid change of\ntemperature with prescribed\ntime transfer\n- Test Nb: Change of\ntemperature with specified\nrate of change",
+     "method": "- IEC 60068-2-14: 2023",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-14: 2023",
+       "key": "IEC 60068-2-14",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Test Db: Damp heat, cyclic\n(12 + 12 h cycle)",
+     "method": "- IEC 60068-2-30: 2005",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-30: 2005",
+       "key": "IEC 60068-2-30",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Test Z/AD: Composite\ntemperature/humidity cyclic\ntest",
+     "method": "- IEC 60068-2-38: 2021",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-38: 2021",
+       "key": "IEC 60068-2-38",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Test Cab: Damp heat, steady\nstate",
+     "method": "- IEC 60068-2-78: 2012",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-78: 2012",
+       "key": "IEC 60068-2-78",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60068-2-1",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-2",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-14",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-30",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-38",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-78",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive Field)",
+   "product": "1. Automotive parts,\nelectrical and electronics\ncomponents",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Test Ea and guidance: Shock",
+     "method": "- IEC 60068-2-27:2008\n- ISO 16750-3:2023",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-27:2008",
+       "key": "IEC 60068-2-27",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16750-3:2023",
+       "key": "ISO 16750-3",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Test Fc: Vibration (sinusoidal)",
+     "method": "- IEC 60068-2-6: 2007\n- ISO 16750-3: 2023",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-6: 2007",
+       "key": "IEC 60068-2-6",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16750-3: 2023",
+       "key": "ISO 16750-3",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Test Ec: Rough handling\nshocks, primarily for\nequipment-type specimen",
+     "method": "- IEC 60068-2-31: 2008",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-31: 2008",
+       "key": "IEC 60068-2-31",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Test Ff: Vibration - Time-\nhistory and sine-beat\nmethod",
+     "method": "- IEC 60068-2-57: 2013",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-57: 2013",
+       "key": "IEC 60068-2-57",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Test Fh: Vibration,\nbroadband random and\nguidance",
+     "method": "- IEC 60068-2-64: 2019\n- ISO 16750-3:2023",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-64: 2019",
+       "key": "IEC 60068-2-64",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16750-3:2023",
+       "key": "ISO 16750-3",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Low -temperature test\n- High -temperature test\n- Temperature cycling tests\n- Humid heat, cyclic tests\n- Damp heat cyclic test\n- Damp heat , steady state\ntest",
+     "method": "- ISO 16750-4:2023",
+     "standards": [
+      {
+       "raw": "ISO 16750-4:2023",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Salt spray tests",
+     "method": "- ISO 9227: 2022",
+     "standards": [
+      {
+       "raw": "ISO 9227: 2022",
+       "key": "ISO 9227",
+       "family": "ISO 9227",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60068-2-27",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16750-3",
+     "family": "ISO 16750",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-6",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-31",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-57",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-64",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16750-4",
+     "family": "ISO 16750",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 9227",
+     "family": "ISO 9227",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive Field)",
+   "product": "2. Degrees of protection\nprovided by enclosure",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- IPX1, IPX2, IPX3, IPX4, IPX5,\nIPX6, IPX7, IPX8, IPX9, IP2X,\nIP3X, IP4X, IPXXB, IPXXD",
+     "method": "- IEC 60529: 2013",
+     "standards": [
+      {
+       "raw": "IEC 60529: 2013",
+       "key": "IEC 60529",
+       "family": "IEC 60529",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60529",
+     "family": "IEC 60529",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

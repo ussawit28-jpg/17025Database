@@ -1,0 +1,258 @@
+{
+ "id": 935,
+ "type": "calibration",
+ "accreditation_no": "0031",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_154/7eIWwHayUY-date_time20260507_050503.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_154/7eIWwHayUY-date_time20260507_050503.pdf",
+  "sha256": "249d88eac1ded25bcf2e8c92049127aeb4babfccdd11039d182febf6257aa593",
+  "bytes": 157687
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0173",
+  "accreditation_no": "0031",
+  "issue_no": "3",
+  "valid_to": "20 เมษายน พ.ศ. 2570",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. อุณหภูมิ (1. Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Liquid in glass thermometer\nTotal immersion\n-70 oC to < -45 oC\n-45 oC to 151 oC\n> 151 oC to 190 oC\n> 190 oC to 400 oC\nPartial immersion\n-70 oC to < -46 oC\n-46 oC to 170 oC\n> 170 oC to 400 oC\nPlatinum resistance Thermometer\nPt 25Ω / Pt 100 Ω\n-80 oC to 190 oC\n> 190 oC to 400 oC",
+     "cmc": "0.065 oC\n0.020 oC\n0.030 oC\n0.20 oC\n0.15 oC\n0.050 oC\n0.25 oC\n0.025 ºC\n0.050 ºC",
+     "method": "ASTM E 77\nBased on\nASTM E644-11 (2019)",
+     "lines": [
+      [
+       "Liquid in glass thermometer",
+       "",
+       "ASTM E 77"
+      ],
+      [
+       "Total immersion",
+       "",
+       ""
+      ],
+      [
+       "-70 oC to < -45 oC",
+       "0.065 oC",
+       ""
+      ],
+      [
+       "-45 oC to 151 oC",
+       "0.020 oC",
+       ""
+      ],
+      [
+       "> 151 oC to 190 oC",
+       "0.030 oC",
+       ""
+      ],
+      [
+       "> 190 oC to 400 oC",
+       "0.20 oC",
+       ""
+      ],
+      [
+       "Partial immersion",
+       "",
+       ""
+      ],
+      [
+       "-70 oC to < -46 oC",
+       "0.15 oC",
+       ""
+      ],
+      [
+       "-46 oC to 170 oC",
+       "0.050 oC",
+       ""
+      ],
+      [
+       "> 170 oC to 400 oC",
+       "0.25 oC",
+       ""
+      ],
+      [
+       "Platinum resistance Thermometer",
+       "",
+       "Based on"
+      ],
+      [
+       "Pt 25Ω / Pt 100 Ω",
+       "",
+       "ASTM E644-11 (2019)"
+      ],
+      [
+       "-80 oC to 190 oC",
+       "0.025 ºC",
+       ""
+      ],
+      [
+       "> 190 oC to 400 oC",
+       "0.050 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 77",
+       "key": "ASTM E77",
+       "family": "ASTM E77",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E644-11 (2019)",
+       "key": "ASTM E644",
+       "family": "ASTM E644",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E77",
+     "family": "ASTM E77",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E644",
+     "family": "ASTM E644",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1.อุณหภูมิ (1.Temperature) 2. ไฟฟ้า (2. Electrical) 3. ความหนาแน่น (3. Density)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Temperature indicator with sensor\nResistance thermometer\n-80 oC to 190 oC\n> 190 oC to 400 oC\nThermocouple Type K\n-70 °C to 100 °C\n> 100 °C to 200 °C\n> 200 °C to 400 °C\nMeasuring instrument\nDC resistance\n10 Ω\n25 Ω\n100 Ω\n200 Ω\n400 Ω\nHydrometer\nDensity\n0.60 g/cm3 to 2.0 g/cm3",
+     "cmc": "0.020 oC\n0.050 oC\n0.50 °C\n0.80 °C\n1.5 °C\n0.20 mΩ\n0.20 mΩ\n0.50 mΩ\n1.0 mΩ\n2.0 mΩ\n0.000 16 g/cm3",
+     "method": "Comparison with standard\nthermometer\nComparison with DC\nresistance standard\nHydrostatic weighing\nmethod",
+     "lines": [
+      [
+       "Temperature indicator with sensor",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "thermometer"
+      ],
+      [
+       "-80 oC to 190 oC",
+       "0.020 oC",
+       ""
+      ],
+      [
+       "> 190 oC to 400 oC",
+       "0.050 oC",
+       ""
+      ],
+      [
+       "Thermocouple Type K",
+       "",
+       ""
+      ],
+      [
+       "-70 °C to 100 °C",
+       "0.50 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 200 °C",
+       "0.80 °C",
+       ""
+      ],
+      [
+       "> 200 °C to 400 °C",
+       "1.5 °C",
+       ""
+      ],
+      [
+       "Measuring instrument",
+       "",
+       "Comparison with DC"
+      ],
+      [
+       "DC resistance",
+       "",
+       "resistance standard"
+      ],
+      [
+       "10 Ω",
+       "0.20 mΩ",
+       ""
+      ],
+      [
+       "25 Ω",
+       "0.20 mΩ",
+       ""
+      ],
+      [
+       "100 Ω",
+       "0.50 mΩ",
+       ""
+      ],
+      [
+       "200 Ω",
+       "1.0 mΩ",
+       ""
+      ],
+      [
+       "400 Ω",
+       "2.0 mΩ",
+       ""
+      ],
+      [
+       "Hydrometer",
+       "",
+       "Hydrostatic weighing"
+      ],
+      [
+       "Density",
+       "",
+       "method"
+      ],
+      [
+       "0.60 g/cm3 to 2.0 g/cm3",
+       "0.000 16 g/cm3",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with standard\nthermometer\nComparison with DC\nresistance standard\nHydrostatic weighing\nmethod",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

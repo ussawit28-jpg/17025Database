@@ -1,0 +1,64 @@
+{
+ "id": 883,
+ "type": "testing",
+ "accreditation_no": "1756",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-435/4ywr6pVsLf-date_time20240403_100426..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-435/4ywr6pVsLf-date_time20240403_100426..pdf",
+  "sha256": "b72ee0ecafb74bfd08a3bef274d7e9cb60bf00af26e34f342dbefb35a6d334d3",
+  "bytes": 78597
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0125",
+  "accreditation_no": "1756",
+  "issue_no": "1",
+  "valid_from": "25 มีนาคม พ.ศ. 2567",
+  "valid_to": "24 มีนาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "ฟิล์มพลาสติก\n(Plastic film)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- อัตราการซึมผ่านของไอน้ำ (WVTR)\n(Water vapor transmission rate (WVTR))\n0.300 0 กรัม/(ตารางเมตร·วัน) ถึง\n950.0 กรัม/(ตารางเมตร·วัน)\n(0.300 0 g/(m2·day) to 950.0 g/(m2·day))\n- อัตราการซึมผ่านของออกซิเจน (OTR)\n(Oxygen gas transmission rate (OTR))\n3.000 ซีซี/(ตารางเมตร·วัน) ถึง\n1 980 ซีซี/(ตารางเมตร·วัน)\n(3.000 cc/(m2·day) to 1 980 cc/(m2·day))",
+     "method": "- ASTM F1249-20\n- ASTM D3985-17",
+     "standards": [
+      {
+       "raw": "ASTM F1249-20",
+       "key": "ASTM F1249",
+       "family": "ASTM F1249",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D3985-17",
+       "key": "ASTM D3985",
+       "family": "ASTM D3985",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM F1249",
+     "family": "ASTM F1249",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3985",
+     "family": "ASTM D3985",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

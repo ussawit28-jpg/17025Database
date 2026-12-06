@@ -1,0 +1,322 @@
+{
+ "id": 804,
+ "type": "calibration",
+ "accreditation_no": "0383",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_318/zrt0RsNPjX-date_time20260609_020619.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_318/zrt0RsNPjX-date_time20260609_020619.pdf",
+  "sha256": "3298384ef505b7a8628bd41d46e1e73ace6f77034363e3ce739a795e6a9093b9",
+  "bytes": 156930
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0053",
+  "accreditation_no": "0383",
+  "issue_no": "3",
+  "valid_from": "30 เมษายน พ.ศ. 2569",
+  "valid_to": "5 มกราคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.อุณหภูมิ (1. Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature indicator with\nsensor\nResistance thermometer\n0 ºC\n50 ºC to 250 ºC\n> 250 ºC to 350 ºC",
+     "cmc": "0.045 ºC\n0.060 ºC\n0.089 ºC",
+     "method": "Comparison with\nStandard thermometer",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "0 ºC",
+       "0.045 ºC",
+       ""
+      ],
+      [
+       "50 ºC to 250 ºC",
+       "0.060 ºC",
+       ""
+      ],
+      [
+       "> 250 ºC to 350 ºC",
+       "0.089 ºC",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nStandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1. อุณหภูมิ (1. Temperature)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Temperature indicator with\nsensor\nResistance thermometer\n50 ºC to 100 ºC\n> 100 ºC to 200 ºC\n> 200 ºC to 350 ºC\nTemperature indicator with\nsensor on testing machine\nResistance thermometer\n85 ºC to 145 ºC\n> 145 ºC to 160 ºC\nTemperature indicator with\nsensor on testing machine\nby adapter\nResistance thermometer\n100 ºC to 210 ºC",
+     "cmc": "0.27 ºC\n0.35 ºC\n0.45 ºC\n0.35 ºC\n0.37 ºC\n0.50 ºC",
+     "method": "Comparison with\nStandard thermometer\nComparison with\nStandard thermometer\nComparison with\nStandard thermometer",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "50 ºC to 100 ºC",
+       "0.27 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 200 ºC",
+       "0.35 ºC",
+       ""
+      ],
+      [
+       "> 200 ºC to 350 ºC",
+       "0.45 ºC",
+       ""
+      ],
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor on testing machine",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "85 ºC to 145 ºC",
+       "0.35 ºC",
+       ""
+      ],
+      [
+       "> 145 ºC to 160 ºC",
+       "0.37 ºC",
+       ""
+      ],
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor on testing machine",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "by adapter",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "100 ºC to 210 ºC",
+       "0.50 ºC",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nStandard thermometer\nComparison with\nStandard thermometer\nComparison with\nStandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1.อุณหภูมิ (1. Temperature) 2.แรง (2. Force)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Temperature indicator with\nsensor on parallel-plate\nplastimeter\nResistance thermometer\n95 ºC to 105 ºC\nTemperature indicator with\nsensor on testing machine\n(ODR Type)\nResistance thermometer\n100 ºC to 200 ºC\nExtrusion plastometer\nTemperature control system\n190 ºC to 300 ºC\nUniversal testing machine\n(Tension mode\nboth increasing and decreasing)\n4 N to < 100 N\n100 N to 1 000 N",
+     "cmc": "0.56 ºC\n0.40 ºC\n0.44 ºC\n60 mN\n0.47 N",
+     "method": "Comparison with\nStandard thermometer\nComparison with\nStandard thermometer\nComparison with\nStandard thermometer\nISO 7500-1 : 2018",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor on parallel-plate",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "plastimeter",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "95 ºC to 105 ºC",
+       "0.56 ºC",
+       ""
+      ],
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor on testing machine",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "(ODR Type)",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "100 ºC to 200 ºC",
+       "0.40 ºC",
+       ""
+      ],
+      [
+       "Extrusion plastometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Temperature control system",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "190 ºC to 300 ºC",
+       "0.44 ºC",
+       ""
+      ],
+      [
+       "Universal testing machine",
+       "",
+       "ISO 7500-1 : 2018"
+      ],
+      [
+       "(Tension mode",
+       "",
+       ""
+      ],
+      [
+       "both increasing and decreasing)",
+       "",
+       ""
+      ],
+      [
+       "4 N to < 100 N",
+       "60 mN",
+       ""
+      ],
+      [
+       "100 N to 1 000 N",
+       "0.47 N",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 7500-1 : 2018",
+       "key": "ISO 7500-1",
+       "family": "ISO 7500",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nStandard thermometer\nComparison with\nStandard thermometer\nComparison with\nStandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 7500-1",
+     "family": "ISO 7500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

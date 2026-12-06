@@ -1,0 +1,238 @@
+{
+ "id": 989,
+ "type": "testing",
+ "accreditation_no": "1790",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-066/c8UTW93SsT-date_time20241029_091034..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-066/c8UTW93SsT-date_time20241029_091034..pdf",
+  "sha256": "791ade3436e0040336efb897737b33a12be4b7c6bbc0714ca5e524cd6a675297",
+  "bytes": 131739
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0005",
+  "accreditation_no": "1790",
+  "issue_no": "1",
+  "valid_from": "24 กันยายน พ.ศ. 2567",
+  "valid_to": "23 กันยายน พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. แผ่นยิปซัม\n(Gypsum Panel Products)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− ค่าแรงกดแตก\n(Breaking load)",
+     "method": "− มอก. 219-2552\n(TIS 219-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 219-2552 | TIS 219-2552 (2009)",
+       "key": "TIS 219",
+       "family": "TIS 219",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Flexural strength",
+     "method": "− ASTM C473-19 (Method A)",
+     "standards": [
+      {
+       "raw": "ASTM C473-19",
+       "key": "ASTM C473",
+       "family": "ASTM C473",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Flexural strength",
+     "method": "− ASTM C473-19 (Method B)",
+     "standards": [
+      {
+       "raw": "ASTM C473-19",
+       "key": "ASTM C473",
+       "family": "ASTM C473",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Bending strength",
+     "method": "− AS/NZS 2588:2018 (Method A)",
+     "standards": [
+      {
+       "raw": "AS/NZS 2588:2018",
+       "key": "AS/NZS 2588",
+       "family": "AS/NZS 2588",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Flexural strength",
+     "method": "− EN 520:2004+A1:2009\n− BS/EN 520:2004+A1:2009",
+     "standards": [
+      {
+       "raw": "EN 520:2004+A1:2009",
+       "key": "EN 520",
+       "family": "EN 520",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS/EN 520:2004+A1:2009",
+       "key": "BS EN 520",
+       "family": "EN 520",
+       "role": "หลัก",
+       "aliases": [
+        "EN 520"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Bending breaking load",
+     "method": "− KS F 3504:2018",
+     "standards": [
+      {
+       "raw": "KS F 3504:2018",
+       "key": "KS F3504",
+       "family": "KS F3504",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Bending strength",
+     "method": "− CNS 4458:2004",
+     "standards": [
+      {
+       "raw": "CNS 4458:2004",
+       "key": "CNS 4458",
+       "family": "CNS 4458",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Breaking Load",
+     "method": "− GB/T 9775-2008",
+     "standards": [
+      {
+       "raw": "GB/T 9775-2008",
+       "key": "GB/T 9775",
+       "family": "GB/T 9775",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "(Max. 2000 N)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 219",
+     "family": "TIS 219",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C473",
+     "family": "ASTM C473",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 2588",
+     "family": "AS/NZS 2588",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 520",
+     "family": "EN 520",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 520",
+     "family": "EN 520",
+     "role": "หลัก",
+     "aliases": [
+      "EN 520"
+     ]
+    },
+    {
+     "key": "KS F3504",
+     "family": "KS F3504",
+     "role": "หลัก"
+    },
+    {
+     "key": "CNS 4458",
+     "family": "CNS 4458",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB/T 9775",
+     "family": "GB/T 9775",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Dry wall/Partition wall/\nPrecast wall",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− Determination of partition\nstiffness (Annex A)\n− Determination of surface\ndamage by small hard\nbody impact (Annex B)\n− Determination of\nresistance to damage by\nlarge soft body impact\n(Annex C)\n− Determination of\nresistance to perforation\nby small hard body\nimpact (Annex D)\n− Determination of\nresistance to structural\ndamage by multiple\nimpacts from a large soft\nbody (Annex E)\n− Determination of the\neffect of door slamming\n(Annex F)\n− Determination of\nresistance to crowd\npressure (Annex G)",
+     "method": "− BS 5234-2:1992",
+     "standards": [
+      {
+       "raw": "BS 5234-2:1992",
+       "key": "BS 5234-2",
+       "family": "BS 5234",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− Lightweight anchorage\npull-out test (Annex H)\n− Lightweight anchorage\npull-down test (Annex J)\n− Heavyweight anchorage\n(wash basin) eccentric\ndownward loading test\n(Annex K)\n− Heavyweight anchorage\n(high level wall cupboard)\neccentric downward\nloading test (Annex L)",
+     "method": "− BS 5234-2:1992",
+     "standards": [
+      {
+       "raw": "BS 5234-2:1992",
+       "key": "BS 5234-2",
+       "family": "BS 5234",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS 5234-2",
+     "family": "BS 5234",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

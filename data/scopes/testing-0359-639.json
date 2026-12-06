@@ -1,0 +1,354 @@
+{
+ "id": 639,
+ "type": "testing",
+ "accreditation_no": "0359",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-490/yneiCs4vPE-date_time20230627_010654..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-490/yneiCs4vPE-date_time20230627_010654..pdf",
+  "sha256": "c8c20af83521c7953f2c9c3ea7cb04be2d006e9d44c35f9a0b4ca826de59e2f9",
+  "bytes": 146862
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0213",
+  "accreditation_no": "0359",
+  "issue_no": "3",
+  "valid_from": "29 พฤษภาคม พ.ศ. 2566",
+  "valid_to": "2 เมษายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำ\n(Water)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเป็นกรด-ด่าง (pH)\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- คลอไรด์ (Cl-)\n(Chloride (Cl-))\n10.0 mg/L to 10 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-Cl- B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-Cl- B",
+       "key": "APHA 4500CLB",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ของแข็งทั้งหมด (TS)\n(Total solids (TS))\n25 mg/L to 2 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 B",
+       "key": "APHA 2540B",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ของแข็งที่ละลายได้ทั้งหมด (TDS)\n(Total dissolved solids (TDS))\n25 mg/L to 2 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ของแข็งแขวนลอยทั้งหมด (TSS)\n(Total suspended solids (TSS))\n25 mg/L to 2 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500CLB",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540B",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "2. น้ำเสีย\n(Wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความเป็นกรด-ด่าง (pH)\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ของแข็งทั้งหมด (TS)\n(Total solids (TS))\n25 mg/L to 2 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 B",
+       "key": "APHA 2540B",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ของแข็งที่ละลายได้ทั้งหมด (TDS)\n(Total dissolved solids (TDS))\n25 mg/L to 2 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ของแข็งแขวนลอยทั้งหมด (TSS)\n(Total suspended solids (TSS))\n25 mg/L to 2 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540B",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "1. น้ำดื่ม\n(Drinking water)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- คลอไรด์ (Cl-)\n(Chloride (Cl-))\n10.0 mg/L to 400 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-Cl- B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-Cl- B",
+       "key": "APHA 4500CLB",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ของแข็งทั้งหมด (TS)\n(Total solids (TS))\n25 mg/L to 2 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 B",
+       "key": "APHA 2540B",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500CLB",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540B",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "2. น้ำประปา\n(Tap water)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ความเป็นกรด-ด่าง (pH)\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- คลอไรด์ (Cl-)\n(Chloride (Cl-))\n10.0 mg/L to 10 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-Cl- B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-Cl- B",
+       "key": "APHA 4500CLB",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ของแข็งทั้งหมด (TS)\n(Total solids (TS))\n25 mg/L to 2 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 B",
+       "key": "APHA 2540B",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ของแข็งที่ละลายได้ทั้งหมด (TDS)\n(Total dissolved solids (TDS))\n25 mg/L to 2 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500CLB",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540B",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (Agricultural and agricultural products field)",
+   "product": "น้ำมันกัญชาและน้ำมันกัญชง\n(Cannabis oil and hemp oil)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Cannabinoids\n9\n• Δ-Tetrahydrocannabinol\n9\n(Δ-THC)\n0.0124% w/w to 1.24% w/w\n(0.0124 g/100 g sample to\n1.24 g/100 g sample)\n• Cannabidiol (CBD)\n0.0133% w/w to 1.33% w/w\n(0.0133 g/100 g sample to\n1.33 g/100 g sample)",
+     "method": "- T-Che-CAN-01 based on\nQuantitative determination of\nCBD and THC and their acid\nprecursors in confiscated\ncannabis samples by HPLC-DAD,\nForensic Science International,\n2019, 299, 142-150.",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "T-Che-CAN-01 based on\nQuantitative determination of\nCBD and THC and their acid\nprecursors in confiscated\ncannabis samples by HPLC-DAD,\nForensic Science International,\n2019, 299, 142-150.",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

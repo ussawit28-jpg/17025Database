@@ -1,0 +1,118 @@
+{
+ "id": 706,
+ "type": "testing",
+ "accreditation_no": "1714",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-412/SEciMmYDf9-date_time20230906_100922..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-412/SEciMmYDf9-date_time20230906_100922..pdf",
+  "sha256": "eff1b596a527f0337fe7cdc829abcf0321edacce84756565d830a85c2a2cade9",
+  "bytes": 310986
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0259",
+  "accreditation_no": "1714",
+  "issue_no": "1",
+  "valid_from": "29 สิงหาคม พ.ศ. 2566",
+  "valid_to": "28 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Iron and steel",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Intergranular corrosion test",
+     "method": "- ASTM G28-22 Method A\n- ASTM A262-15 Practice E",
+     "standards": [
+      {
+       "raw": "ASTM G28-22",
+       "key": "ASTM G28",
+       "family": "ASTM G28",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A262-15",
+       "key": "ASTM A262",
+       "family": "ASTM A262",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Pitting corrosion test\n(Ferric chloride corrosion test)",
+     "method": "- ASTM G48-11 Method A",
+     "standards": [
+      {
+       "raw": "ASTM G48-11",
+       "key": "ASTM G48",
+       "family": "ASTM G48",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Determining volume fraction by\nsystematic manual point count",
+     "method": "- ASTM E562-19ϵ1",
+     "standards": [
+      {
+       "raw": "ASTM E562-19ϵ1",
+       "key": "ASTM E562",
+       "family": "ASTM E562",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Qualitative analysis of structure\nby optical microscope\n• Microstructure analysis\n(austenitic/ duplex/ high nickel\nalloy material)",
+     "method": "- ASM Handbook Volume 9\nMetallography and\nMicrostructures: 2004",
+     "standards": [
+      {
+       "raw": "ASM Handbook Volume 9",
+       "key": "ASM Handbook 9",
+       "family": "ASM Handbook 9",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM G28",
+     "family": "ASTM G28",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A262",
+     "family": "ASTM A262",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM G48",
+     "family": "ASTM G48",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E562",
+     "family": "ASTM E562",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASM Handbook 9",
+     "family": "ASM Handbook 9",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

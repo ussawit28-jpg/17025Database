@@ -1,0 +1,357 @@
+{
+ "id": 1037,
+ "type": "calibration",
+ "accreditation_no": "0503",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-063/5dKwFVbh4m-date_time20250320_090339..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-063/5dKwFVbh4m-date_time20250320_090339..pdf",
+  "sha256": "89038a2ab2321da60f3a3ce9a9dd95ce30b623268d2e7a9575b2c0cd1182fb6d",
+  "bytes": 186878
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0045",
+  "accreditation_no": "0503",
+  "issue_no": "1",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.มิติ (1. Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Dial test indicator\n0 mm to 0.14 mm\n> 0.14 mm to 0.20 mm\n> 0.20 mm to 1.50 mm\nDial gauge\n0 mm to 12 mm\nPlug gauge and Pin gauge\n0.30 mm to 22 mm\n> 22 mm to 52 mm",
+     "cmc": "1.3 µm\n2.5 µm\n3.0 µm\n0.88 µm\n0.81 µm\n1.6 µm",
+     "method": "JIS B 7533 : 2015\nJIS B 7503 : 2017\nJIS B 7420 : 1997",
+     "lines": [
+      [
+       "Dial test indicator",
+       "",
+       "JIS B 7533 : 2015"
+      ],
+      [
+       "0 mm to 0.14 mm",
+       "1.3 µm",
+       ""
+      ],
+      [
+       "> 0.14 mm to 0.20 mm",
+       "2.5 µm",
+       ""
+      ],
+      [
+       "> 0.20 mm to 1.50 mm",
+       "3.0 µm",
+       ""
+      ],
+      [
+       "Dial gauge",
+       "",
+       "JIS B 7503 : 2017"
+      ],
+      [
+       "0 mm to 12 mm",
+       "0.88 µm",
+       ""
+      ],
+      [
+       "Plug gauge and Pin gauge",
+       "",
+       "JIS B 7420 : 1997"
+      ],
+      [
+       "0.30 mm to 22 mm",
+       "0.81 µm",
+       ""
+      ],
+      [
+       "> 22 mm to 52 mm",
+       "1.6 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7533 : 2015",
+       "key": "JIS B7533",
+       "family": "JIS B7533",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7503 : 2017",
+       "key": "JIS B7503",
+       "family": "JIS B7503",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7420 : 1997",
+       "key": "JIS B7420",
+       "family": "JIS B7420",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Vernier and digital caliper\nExternal measurement\n0 mm to 300 mm\n> 300 mm to 450 mm\n> 450 mm to 550 mm\nInternal measurement\n20 mm to 300 mm\n> 300 mm to 450 mm\n> 450 mm to 600 mm\nHeight gauge\n0 mm to 300 mm\n> 300 mm to 600 mm",
+     "cmc": "16 µm\n18 µm\n20 µm\n16 µm\n18 µm\n20 µm\n16 µm\n20 µm",
+     "method": "JIS B 7507 : 2016\nJIS B 7517 : 2018",
+     "lines": [
+      [
+       "Vernier and digital caliper",
+       "",
+       "JIS B 7507 : 2016"
+      ],
+      [
+       "External measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "> 300 mm to 450 mm",
+       "18 µm",
+       ""
+      ],
+      [
+       "> 450 mm to 550 mm",
+       "20 µm",
+       ""
+      ],
+      [
+       "Internal measurement",
+       "",
+       ""
+      ],
+      [
+       "20 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "> 300 mm to 450 mm",
+       "18 µm",
+       ""
+      ],
+      [
+       "> 450 mm to 600 mm",
+       "20 µm",
+       ""
+      ],
+      [
+       "Height gauge",
+       "",
+       "JIS B 7517 : 2018"
+      ],
+      [
+       "0 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "> 300 mm to 600 mm",
+       "20 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7517 : 2018",
+       "key": "JIS B7517",
+       "family": "JIS B7517",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7533",
+     "family": "JIS B7533",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7503",
+     "family": "JIS B7503",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7420",
+     "family": "JIS B7420",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7517",
+     "family": "JIS B7517",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.มิติ (1. Dimension) 2. แรงบิด (2. Torque)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Micrometer for external\nmeasurement\n0 mm to 25 mm\nThread plug gauge\n2 mm to 17 mm\n> 17 mm to 40 mm\nPlain ring gauge\n5 mm to 25 mm\n> 25 mm to 64 mm\nTorque wrench\nType II: class A, B and C\n1 N·m to 10 N·m\n> 10 N·m to 126 N·m\n> 126 N·m to 210 N·m",
+     "cmc": "0.97 µm\n1.9 µm\n2.1 µm\n1.0 µm\n2.2 µm\n0.17 N·m\n0.90 N·m\n1.5 N·m",
+     "method": "JIS B 7502 : 2016\nJIS B 0261 : 2020\nJIS B 7420 : 1997\nISO 6789-1:2017 (E)\nClockwise only",
+     "lines": [
+      [
+       "Micrometer for external",
+       "",
+       "JIS B 7502 : 2016"
+      ],
+      [
+       "measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "0.97 µm",
+       ""
+      ],
+      [
+       "Thread plug gauge",
+       "",
+       "JIS B 0261 : 2020"
+      ],
+      [
+       "2 mm to 17 mm",
+       "1.9 µm",
+       ""
+      ],
+      [
+       "> 17 mm to 40 mm",
+       "2.1 µm",
+       ""
+      ],
+      [
+       "Plain ring gauge",
+       "",
+       "JIS B 7420 : 1997"
+      ],
+      [
+       "5 mm to 25 mm",
+       "1.0 µm",
+       ""
+      ],
+      [
+       "> 25 mm to 64 mm",
+       "2.2 µm",
+       ""
+      ],
+      [
+       "Torque wrench",
+       "",
+       "ISO 6789-1:2017 (E)"
+      ],
+      [
+       "Type II: class A, B and C",
+       "",
+       "Clockwise only"
+      ],
+      [
+       "1 N·m to 10 N·m",
+       "0.17 N·m",
+       ""
+      ],
+      [
+       "> 10 N·m to 126 N·m",
+       "0.90 N·m",
+       ""
+      ],
+      [
+       "> 126 N·m to 210 N·m",
+       "1.5 N·m",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7502 : 2016",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 0261 : 2020",
+       "key": "JIS B0261",
+       "family": "JIS B0261",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7420 : 1997",
+       "key": "JIS B7420",
+       "family": "JIS B7420",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6789-1:2017",
+       "key": "ISO 6789-1",
+       "family": "ISO 6789",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B0261",
+     "family": "JIS B0261",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7420",
+     "family": "JIS B7420",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6789-1",
+     "family": "ISO 6789",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

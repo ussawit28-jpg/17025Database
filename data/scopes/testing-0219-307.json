@@ -1,0 +1,1877 @@
+{
+ "id": 307,
+ "type": "testing",
+ "accreditation_no": "0219",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_188/IxtUawRpRx-date_time20251212_011212.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_188/IxtUawRpRx-date_time20251212_011212.pdf",
+  "sha256": "7a320abf11e0b487d803c4d42b414007a838fe04c5c8fa57aae2ea358c55c11f",
+  "bytes": 692736
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 66,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0226",
+  "accreditation_no": "0219",
+  "issue_no": "6",
+  "valid_from": "28 พฤศจิกายน พ.ศ. 2568",
+  "valid_to": "7 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "Lubricating oil",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Kinematic viscosity at 40 oC\n25.00 mm2/s to 300.0 mm2/s\n- Kinematic viscosity at 100 oC\n5.000 mm2/s to 30.00 mm2/s\n- Flash point\n180 oC to 300 oC",
+     "method": "- ASTM D445-24\n- ASTM D445-24\n- ASTM D92-24",
+     "standards": [
+      {
+       "raw": "ASTM D445-24",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D92-24",
+       "key": "ASTM D92",
+       "family": "ASTM D92",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D92",
+     "family": "ASTM D92",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "1. Leafy greens",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "• Pesticide residues\n- Dichlorvos (DDVP)\n0.064 mg/kg to 0.755 mg/kg\n- 3-Hydroxycarbofuran\n0.006 mg/kg to 0.149 mg/kg\n- Methiocarb\n0.013 mg/kg to 0.150 mg/kg\n- Transfluthrin\n0.013 mg/kg to 0.150 mg/kg\n- Demeton-s-methyl\n0.006 mg/kg to 0.301 mg/kg\n- alpha-BHC\n0.006 mg/kg to 0.302 mg/kg\n- gamma-BHC\n0.026 mg/kg to 0.302 mg/kg\n- beta-BHC (beta-HCH)\n0.006 mg/kg to 0.299 mg/kg\n- Tefluthrin\n0.013 mg/kg to 0.150 mg/kg",
+     "method": "- I-ววม.-0158 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0158",
+       "key": "IN-HOUSE I-ววม.-0158",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Pesticide residues (cont.)\n- delta-BHC\n0.006 mg/kg to 0.299 mg/kg\n- Tolclofos-methyl\n0.003 mg/kg to 0.151 mg/kg\n- Heptachlor\n0.013 mg/kg to 0.150 mg/kg\n- Pirimiphos methyl\n0.003 mg/kg to 0.150 mg/kg\n- Malathion\n0.013 mg/kg to 0.302 mg/kg\n- Aldrin\n0.013 mg/kg to 0.299 mg/kg\n- cis-Heptachlor epoxide (isomer B)\n0.013 mg/kg to 0.299 mg/kg\n- Allethrin\n0.013 mg/kg to 0.150 mg/kg\n- trans-Chlordane\n0.013 mg/kg to 0.301 mg/kg",
+     "method": "- I-ววม.-0158 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0158",
+       "key": "IN-HOUSE I-ววม.-0158",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Pesticide residues (cont.)\n- cis-Chlordane\n0.013 mg/kg to 0.301 mg/kg\n- Endosulfan I\n0.006 mg/kg to 0.302 mg/kg\n- 4,4'-DDE\n0.013 mg/kg to 0.300 mg/kg\n- Dieldrin\n0.006 mg/kg to 0.300 mg/kg\n- Endrin\n0.006 mg/kg to 0.300 mg/kg)\n- Endosulfan II\n0.013 mg/kg to 0.299 mg/kg)\n- Ethion\n0.025 mg/kg to 0.299 mg/kg)\n- 4,4’-DDD\n0.013 mg/kg to 0.301 mg/kg\n- Endrin aldehyde\n0.013 mg/kg to 0.300 mg/kg",
+     "method": "- I-ววม.-0158 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0158",
+       "key": "IN-HOUSE I-ววม.-0158",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Pesticide residues (cont.)\n- Bifenthrin\n0.013 mg/kg to 0.151 mg/kg\n- Endrin ketone\n0.013 mg/kg to 0.300 mg/kg\n- Phenothrin (cis & trans)\n0.013 mg/kg to 0.150 mg/kg\n- lambda-Cyhalothrin\n0.006 mg/kg to 0.151 mg/kg\n- trans-Permethrin\n0.013 mg/kg to 0.151 mg/kg\n- Flucythrinate\n0.006 mg/kg to 0.150 mg/kg",
+     "method": "- I-ววม.-0158 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0158",
+       "key": "IN-HOUSE I-ววม.-0158",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Pesticide residues (cont.)\n- Acephate\n0.003 mg/kg to 0.153 mg/kg\n- Alanycarb\n0.003 mg/kg to 0.153 mg/kg\n- Azaconazole\n0.003 mg/kg to 0.153 mg/kg\n- Azamethiphos\n0.003 mg/kg to 0.153 mg/kg\n- Azinphos-ethyl (Guthion\nethyl)\n0.012 mg/kg to 0.153 mg/kg\n- Azoxystrobin\n0.003 mg/kg to 0.153 mg/kg\n- Beflubutamid\n0.003 mg/kg to 0.153 mg/kg\n- Benalaxyl\n0.003 mg/kg to 0.153 mg/kg\n- Benzoximate\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Pesticide residues (cont.)\n- Bifenthrin\n0.003 mg/kg to 0.153 mg/kg\n- Bitertanol\n0.003 mg/kg to 0.153 mg/kg\n- Bosclid (Nicobifen)\n0.003 mg/kg to 0.153 mg/kg\n- Bromuconazole\n0.003 mg/kg to 0.153 mg/kg\n- Bupirimate\n0.003 mg/kg to 0.153 mg/kg\n- Buprofezin\n0.003 mg/kg to 0.153 mg/kg\n- Carbaryl\n0.003 mg/kg to 0.153 mg/kg\n- Carboxin\n0.003 mg/kg to 0.153 mg/kg\n- Chlorfenvinphos\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Pesticide residues (cont.)\n- Chloridazon (Pyrazon)\n0.003 mg/kg to 0.153 mg/kg\n- Chlorotoluron\n0.003 mg/kg to 0.153 mg/kg\n- Chloroxuron\n0.003 mg/kg to 0.153 mg/kg\n- Chlorpyriphos-methyl\n0.003 mg/kg to 0.153 mg/kg\n- Clethodim\n0.003 mg/kg to 0.153 mg/kg\n- Cyazofamid\n0.003 mg/kg to 0.153 mg/kg\n- Cycloate\n0.003 mg/kg to 0.153 mg/kg\n- Cycluron\n0.006 mg/kg to 0.153 mg/kg\n- Cymiazol\n0.003 mg/kg to 0.153 mg/kg\n- Cyproconazole\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Pesticide residues (cont.)\n- DEET (Diethyltoluamide)\n0.003 mg/kg to 0.153 mg/kg\n- Diazinon (Dimpylate)\n0.003 mg/kg to 0.153 mg/kg\n- Diethofencarb\n0.003 mg/kg to 0.153 mg/kg\n- Dimethomorph(E)\n0.003 mg/kg to 0.153 mg/kg\n- Dimoxystrobin\n0.003 mg/kg to 0.153 mg/kg\n- Diniconazole\n0.012 mg/kg to 0.153 mg/kg\n- Disulfoton (Ethylthiometon)\n0.003 mg/kg to 0.153 mg/kg\n- Diuron\n0.003 mg/kg to 0.153 mg/kg\n- Epoxyconazol\n0.003 mg/kg to 0.153 mg/kg\n- Ethidimuron (Sulfadiazol)\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• Pesticide residues (cont.)\n- Etofenprox\n0.003 mg/kg to 0.153 mg/kg\n- Famoxadone\n0.003 mg/kg to 0.153 mg/kg\n- Fenamiphos\n0.003 mg/kg to 0.153 mg/kg\n- Fenarimol\n0.003 mg/kg to 0.153 mg/kg\n- Fenbuconazole\n0.003 mg/kg to 0.153 mg/kg\n- Fenhexamid\n0.003 mg/kg to 0.153 mg/kg\n- Fenoxycarb\n0.003 mg/kg to 0.153 mg/kg\n- Fenuron (N,N-Dimethyl-N-\nphenylurea)\n0.003 mg/kg to 0.153 mg/kg\n- Flonicamid\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• Pesticide residues (cont.)\n- Fluazinam (Shirlan (VAN)\n0.003 mg/kg to 0.153 mg/kg\n- Flubendiamide\n0.003 mg/kg to 0.153 mg/kg\n- Fludioxonil\n- 0.003 mg/kg to 0.153 mg/kg\n- Flufenacet (Fluthiamide)\n0.003 mg/kg to 0.153 mg/kg\n- Flumetsulam\n0.003 mg/kg to 0.153 mg/kg\n- Flumioxazin\n0.003 mg/kg to 0.153 mg/kg)\n- Fluometuron\n0.003 mg/kg to 0.153 mg/kg)\n- Fluopicolide\n0.003 mg/kg to 0.153 mg/kg)\n- Fluoxastrobin\n0.003 mg/kg to 0.153 mg/kg)\n- Fluquinconazole\n0.003 mg/kg to 0.153 mg/kg)",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Pesticide residues (cont.)\n- Furathiocarb\n0.003 mg/kg to 0.153 mg/kg)\n- Halosulfuron-methyl\n0.003 mg/kg to 0.153 mg/kg)\n- Hexaconazole\n0.003 mg/kg to 0.153 mg/kg)\n- Hexythiazox\n0.003 mg/kg to 0.153 mg/kg\n- Imazalil (Enilconazole)\n0.003 mg/kg to 0.153 mg/kg\n- Indoxacarb\n0.003 mg/kg to 0.153 mg/kg\n- Ipconazole\n0.003 mg/kg to 0.153 mg/kg\n- Isofenphos-methyl\n0.003 mg/kg to 0.153 mg/kg\n- Isoprothiolane\n0.003 mg/kg to 0.153 mg/kg\n- Isoxaben\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• Pesticide residues (cont.)\n- Lenacil\n0.003 mg/kg to 0.153 mg/kg\n- Linuron\n0.003 mg/kg to 0.153 mg/kg\n- Mandipropamid\n0.003 mg/kg to 0.153 mg/kg\n- Mecarbam\n0.003 mg/kg to 0.153 mg/kg\n- Metalaxyl\n0.003 mg/kg to 0.153 mg/kg\n- Metamitron\n0.003 mg/kg to 0.153 mg/kg\n- Metazachlor\n0.003 mg/kg to 0.153 mg/kg\n- Metconazole\n0.003 mg/kg to 0.153 mg/kg\n- Methiocarb\n(Mercaptodimethur)\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• Pesticide residues (cont.)\n- Methoprotryne\n0.003 mg/kg to 0.153 mg/kg\n- Methoxyfenozide\n0.003 mg/kg to 0.153 mg/kg\n- Metobromuron\n0.003 mg/kg to 0.153 mg/kg\n- Metolachlor\n0.003 mg/kg to 0.153 mg/kg\n- Metrafenone\n0.003 mg/kg to 0.153 mg/kg\n- Monocrotophos (Azodrin)\n0.003 mg/kg to 0.153 mg/kg\n- Myclobutanil\n0.003 mg/kg to 0.153 mg/kg\n- Nitenpyram\n0.003 mg/kg to 0.153 mg/kg\n- Paclobutrazol\n0.003 mg/kg to 0.153 mg/kg\n- Penconazole\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Pesticide residues (cont.)\n- Pencycuron\n0.003 mg/kg to 0.153 mg/kg\n- Pendimethalin (Penoxalin)\n0.003 mg/kg to 0.153 mg/kg\n- Phosalone\n0.003 mg/kg to 0.153 mg/kg\n- Phosmet (Imidan)\n0.003 mg/kg to 0.153 mg/kg\n- Phoxim\n0.003 mg/kg to 0.153 mg/kg\n- Picoxystrobin\n0.003 mg/kg to 0.153 mg/kg\n- Pirimicarb\n0.003 mg/kg to 0.153 mg/kg\n- Pirimiphos-methyl\n0.003 mg/kg to 0.153 mg/kg\n- Prochloraz\n0.012 mg/kg to 0.153 mg/kg\n- Profenofos\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "• Pesticide residues (cont.)\n- Promecarb\n0.003 mg/kg to 0.153 mg/kg\n- Prometon\n0.003 mg/kg to 0.153 mg/kg\n- Propargite\n0.003 mg/kg to 0.153 mg/kg\n- Propham\n0.003 mg/kg to 0.153 mg/kg\n- Prosulfocarb\n0.003 mg/kg to 0.153 mg/kg\n- Pyracarbolid\n0.003 mg/kg to 0.153 mg/kg\n- Pyridaben\n0.003 mg/kg to 0.153 mg/kg\n- Pyriproxyfen\n0.003 mg/kg to 0.153 mg/kg\n- Quinalphos\n(Diethquinalphione)\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "• Pesticide residues (cont.)\n- Rotenone\n0.003 mg/kg to 0.153 mg/kg\n- Secbumeton\n0.003 mg/kg to 0.153 mg/kg\n- Silthiopham\n0.003 mg/kg to 0.153 mg/kg\n- Spiromesifen\n0.003 mg/kg to 0.153 mg/kg\n- Spirotetramat\n0.003 mg/kg to 0.153 mg/kg\n- Tebuconazole\n0.003 mg/kg to 0.153 mg/kg\n- Tebufenpyrad\n0.003 mg/kg to 0.153 mg/kg\n- Tebuthiuron\n0.003 mg/kg to 0.153 mg/kg\n- Tepraloxydim\n0.003 mg/kg to 0.153 mg/kg\n- Terbufos\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "• Pesticide residues (cont.)\n- Thiacloprid\n0.003 mg/kg to 0.153 mg/kg\n- Thiodicarb\n0.003 mg/kg to 0.153 mg/kg\n- Tolclofos-methyl\n0.003 mg/kg to 0.153 mg/kg\n- Tolylfluanide\n0.003 mg/kg to 0.153 mg/kg\n- Tralkoxydim\n0.003 mg/kg to 0.153 mg/kg\n- Triadimefon\n0.003 mg/kg to 0.153 mg/kg\n- Triasulfuron (Logran)\n0.003 mg/kg to 0.153 mg/kg\n- Triazophos\n0.003 mg/kg to 0.153 mg/kg\n- Trietazine\n0.003 mg/kg to 0.153 mg/kg\n- Trifloxystrobin\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "• Pesticide residues (cont.)\n- Triflumizol\n0.003 mg/kg to 0.153 mg/kg\n- Uniconazole-P\n0.003 mg/kg to 0.153 mg/kg\n- Vamidothion\n0.003 mg/kg to 0.153 mg/kg\n- Zoxamide\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-ววม.-0158",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 2007.01",
+     "family": "AOAC 2007.01",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE I-ววม.-0161",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "2. Low growing berries",
+   "page": 19,
+   "rows": [
+    {
+     "page": 19,
+     "parameter": "• Pesticide residues\n- Methamidophos\n0.032 mg/kg to 0.753 mg/kg\n- Methiocarb\n0.013 mg/kg to 0.150 mg/kg\n- Dichlorvos (DDVP)\n0.064 mg/kg to 0.755 mg/kg\n- 3-Hydroxycarbofuran\n0.006 mg/kg to 0.149 mg/kg\n- 1-Naphthol\n0.013 mg/kg to 0.150 mg/kg",
+     "method": "- I-ววม.-0158 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0158",
+       "key": "IN-HOUSE I-ววม.-0158",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "• Pesticide residues (cont.)\n- Demeton-s-methyl\n0.013 mg/kg to 0.301 mg/kg\n- alpha-BHC\n0.013 mg/kg to 0.302 mg/kg\n- gamma-BHC\n0.013 mg/kg to 0.302 mg/kg\n- beta-BHC\n0.013 mg/kg to 0.299 mg/kg\n- Tefluthrin\n0.013 mg/kg to 0.150 mg/kg\n- delta-BHC\n0.006 mg/kg to 0.299 mg/kg\n- Tolclofos-methyl\n0.006 mg/kg to 0.151 mg/kg\n- Transfluthrin\n0.013 mg/kg to 0.150 mg/kg\n- Heptachlor\n0.025 mg/kg to 0.300 mg/kg\n- Aldrin\n0.013 mg/kg to 0.299 mg/kg\n- Pirimiphos methyl\n0.013 mg/kg to 0.150 mg/kg",
+     "method": "- I-ววม.-0158 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0158",
+       "key": "IN-HOUSE I-ววม.-0158",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "• Pesticide residues (cont.)\n- Malathion\n0.026 mg/kg to 0.302 mg/kg\n- cis-Heptachlor epoxide (isomer B)\n0.025 mg/kg to 0.299 mg/kg\n- Allethrin\n0.013 mg/kg to 0.150 mg/kg\n- trans-Chlordane\n0.026 mg/kg to 0.301 mg/kg\n- cis-Chlordane\n0.026 mg/kg to 0.301 mg/kg\n- Endosulfan I\n0.026 mg/kg to 0.302 mg/kg\n- 4,4'-DDE\n0.025 mg/kg to 0.300 mg/kg\n- Dieldrin\n0.025 mg/kg to 0.300 mg/kg\n- Endrin\n0.025 mg/kg to 0.300 mg/kg\n- Endosulfan II\n0.025 mg/kg to 0.299 mg/kg\n- Endrin aldehyde\n0.025 mg/kg to 0.300 mg/kg",
+     "method": "- I-ววม.-0158 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0158",
+       "key": "IN-HOUSE I-ววม.-0158",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "• Pesticide residues (cont.)\n- Endosulfan sulfate\n0.026 mg/kg to 0.302 mg/kg\n- Resmethrin\n0.013 mg/kg to 0.151 mg/kg\n- Bifenthrin\n0.013 mg/kg to 0.151 mg/kg\n- Endrin ketone\n0.025 mg/kg to 0.300 mg/kg\n- Tetramethrin\n0.013 mg/kg to 0.150 mg/kg\n- Phenothrin (cis & trans)\n0.013 mg/kg to 0.150 mg/kg",
+     "method": "- I-ววม.-0158 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0158",
+       "key": "IN-HOUSE I-ววม.-0158",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "• Pesticide residues\n- 3,4,5-Trimethacarb\n0.003 mg/kg to 0.153 mg/kg\n- Acephate\n0.003 mg/kg to 0.153 mg/kg\n- Acetamiprid\n0.003 mg/kg to 0.153 mg/kg\n- Alanycarb\n0.003 mg/kg to 0.153 mg/kg\n- Aldicarb\n0.003 mg/kg to 0.153 mg/kg\n- Aminocarb\n0.003 mg/kg to 0.153 mg/kg\n- Azaconazole\n0.003 mg/kg to 0.153 mg/kg\n- Azamethiphos\n0.003 mg/kg to 0.153 mg/kg\n- Azoxystrobin\n0.003 mg/kg to 0.153 mg/kg\n- Beflubutamid\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "• Pesticide residues (cont.)\n- Benalaxyl\n0.003 mg/kg to 0.153 mg/kg\n- Benzoximate\n0.003 mg/kg to 0.153 mg/kg\n- Bifenthrin\n0.012 mg/kg to 0.153 mg/kg\n- Bitertanol\n0.003 mg/kg to 0.153 mg/kg\n- Bromuconazole\n0.003 mg/kg to 0.153 mg/kg\n- Bupirimate\n0.003 mg/kg to 0.153 mg/kg\n- Buprofezin\n0.003 mg/kg to 0.153 mg/kg\n- Butocarboxim\n0.003 mg/kg to 0.153 mg/kg\n- Carbaryl\n0.003 mg/kg to 0.153 mg/kg\n- Carboxin\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "• Pesticide residues (cont.)\n- Chlorfenvinphos\n0.003 mg/kg to 0.153 mg/kg\n- Chloridazon (Pyrazon)\n0.003 mg/kg to 0.153 mg/kg\n- Chlorotoluron\n0.003 mg/kg to 0.076 mg/kg\n- Chloroxuron\n0.003 mg/kg to 0.153 mg/kg\n- Chlorpyriphos\n0.003 mg/kg to 0.153 mg/kg\n- Chlorpyriphos-methyl\n0.012 mg/kg to 0.153 mg/kg\n- Clethodim\n0.003 mg/kg to 0.153 mg/kg\n- Cyazofamid\n0.003 mg/kg to 0.153 mg/kg\n- Cycloate\n0.003 mg/kg to 0.153 mg/kg\n- Cycluron\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "• Pesticide residues (cont.)\n- Cymiazol\n0.003 mg/kg to 0.153 mg/kg\n- Cymoxanil (Curzate)\n0.003 mg/kg to 0.153 mg/kg\n- Cyproconazole\n0.003 mg/kg to 0.153 mg/kg\n- DEET (Diethyltoluamide)\n0.003 mg/kg to 0.153 mg/kg\n- Diazinon (Dimpylate)\n0.003 mg/kg to 0.153 mg/kg\n- Diethofencarb\n0.003 mg/kg to 0.153 mg/kg\n- Dimethachlor\n0.003 mg/kg to 0.153 mg/kg\n- Dimethomorph(E)\n0.003 mg/kg to 0.153 mg/kg\n- Dimoxystrobin\n0.003 mg/kg to 0.153 mg/kg\n- Dioxacarb\n0.012 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "• Pesticide residues (cont.)\n- Disulfoton\n(Ethylthiometon)\n0.003 mg/kg to 0.153 mg/kg\n- Ethidimuron (Sulfadiazole)\n0.003 mg/kg to 0.153 mg/kg\n- Ethion\n0.003 mg/kg to 0.153 mg/kg\n- Ethofumesate\n0.003 mg/kg to 0.153 mg/kg\n- Ethoprop (Ethoprophos)\n0.003 mg/kg to 0.153 mg/kg\n- Ethoxyquin\n0.003 mg/kg to 0.153 mg/kg\n- Etofenprox\n0.003 mg/kg to 0.153 mg/kg\n- Famoxadone\n0.003 mg/kg to 0.153 mg/kg\n- Fenamidone\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 28,
+     "parameter": "• Pesticide residues (cont.)\n- Fenamiphos\n0.003 mg/kg to 0.153 mg/kg\n- Fenarimol\n0.003 mg/kg to 0.153 mg/kg\n- Fenbuconazole\n0.003 mg/kg to 0.153 mg/kg\n- Fenhexamid\n0.003 mg/kg to 0.153 mg/kg\n- Fenobucarb (Baycarb)\n0.003 mg/kg to 0.153 mg/kg\n- Fenoxycarb\n0.003 mg/kg to 0.153 mg/kg\n- Fenuron (N,N-Dimethyl-N-\nphenylurea)\n0.003 mg/kg to 0.153 mg/kg\n- Fipronil\n0.003 mg/kg to 0.153 mg/kg\n- Fluazinam (Shirlan (VAN)\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 29,
+     "parameter": "• Pesticide residues (cont.)\n- Flubendiamide\n0.003 mg/kg to 0.153 mg/kg\n- Fludioxonil\n0.003 mg/kg to 0.153 mg/kg\n- Flufenacet (Fluthiamide)\n0.003 mg/kg to 0.153 mg/kg\n- Flumetsulam\n0.003 mg/kg to 0.153 mg/kg\n- Flumioxazin\n0.003 mg/kg to 0.153 mg/kg\n- Fluometuron\n0.003 mg/kg to 0.153 mg/kg\n- Fluopicolide\n0.003 mg/kg to 0.153 mg/kg\n- Fluoxastrobin\n0.003 mg/kg to 0.153mg/kg\n- Fluquinconazole\n0.003 mg/kg to 0.153 mg/kg\n- Flusilazole\n0.003 mg/kg to 0.038mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 30,
+     "parameter": "• Pesticide residues (cont.)\n- Flutriafol\n0.003 mg/kg to 0.153 mg/kg\n- Fosthiazate\n0.003 mg/kg to 0.153 mg/kg\n- Furalaxyl\n0.003 mg/kg to 0.153 mg/kg\n- Furathiocarb\n0.003 mg/kg to 0.153 mg/kg\n- Halofenozide\n0.003 mg/kg to 0.153 mg/kg\n- Hexaconazole\n0.003 mg/kg to 0.153 mg/kg\n- Hexythiazox\n0.003 mg/kg to 0.153 mg/kg\n- Imazalil (Enilconazole)\n0.003 mg/kg to 0.153 mg/kg\n- Imidacloprid\n0.006 mg/kg to 0.153 mg/kg\n- Indoxacarb\n0.003 mg/kg to 0.153mg/ kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 31,
+     "parameter": "• Pesticide residues (cont.)\n- Ipconazole\n0.003 mg/kg to 0.153 mg/kg\n- Iprovalicarb\n0.003 mg/kg to 0.153 mg/kg\n- Isofenphos-methyl\n0.003 mg/kg to 0.153 mg/kg\n- Isoprothiolane\n0.003 mg/kg to 0.153 mg/kg\n- Isoxaben\n0.003 mg/kg to 0.153 mg/kg\n- Kresoxim-methyl\n0.003 mg/kg to 0.153 mg/kg\n- Lenacil\n0.003 mg/kg to 0.153 mg/kg\n- Linuron\n0.003 mg/kg to 0.153 mg/kg\n- Malaoxon\n0.003 mg/kg to 0.153 mg/kg\n- Malathion\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 32,
+     "parameter": "• Pesticide residues (cont.)\n- Mandipropamid\n0.003 mg/kg to 0.153 mg/kg\n- Mecarbam\n0.003 mg/kg to 0.153 mg/kg\n- Metalaxyl\n0.003 mg/kg to 0.153 mg/kg\n- Metamitron\n0.003 mg/kg to 0.153 mg/kg\n- Metazachlor\n0.003 mg/kg to 0.153 mg/kg\n- Metconazole\n0.003 mg/kg to 0.153 mg/kg\n- Methidathion\n0.003 mg/kg to 0.153 mg/kg\n- Methiocarb\n(Mercaptodimethur)\n0.003 mg/kg to 0.153 mg/kg\n- Methomyl\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 33,
+     "parameter": "• Pesticide residues (cont.)\n- Methoprotryne\n0.003 mg/kg to 0.153 mg/kg\n- Methoxyfenozide\n0.003 mg/kg to 0.153 mg/kg\n- Metobromuron\n0.003 mg/kg to 0.153 mg/kg\n- Metolachlor\n0.003 mg/kg to 0.153 mg/kg\n- Metrafenone\n0.003 mg/kg to 0.153 mg/kg\n- Metribuzin\n0.003 mg/kg to 0.153 mg/kg\n- Mevinphos (Phosdrin)\n0.003 mg/kg to 0.153 mg/kg\n- Mexacarbate\n0.003 mg/kg to 0.153 mg/kg\n- Molinate\n0.003 mg/kg to 0.153 mg/kg\n- Monocrotophos (Azodrin)\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 34,
+     "parameter": "• Pesticide residues (cont.)\n- Myclobutanil\n0.003 mg/kg to 0.153 mg/kg\n- Nitenpyram\n0.003 mg/kg to 0.153 mg/kg\n- Omethoate\n0.003 mg/kg to 0.153 mg/kg\n- Oxadiazon\n0.003 mg/kg to 0.153 mg/kg\n- Oxadixyl\n0.003 mg/kg to 0.153 mg/kg\n- Oxamyl\n0.003 mg/kg to 0.153 mg/kg\n- Paclobutrazol\n0.003 mg/kg to 0.153 mg/kg\n- Penconazole\n0.003 mg/kg to 0.153 mg/kg\n- Pencycuron\n0.003 mg/kg to 0.153 mg/kg\n- Pendimethalin (Penoxalin)\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "• Pesticide residues (cont.)\n- Phenthoate (Fenthoate)\n0.003 mg/kg to 0.153 mg/kg\n- Phosphamidon\n0.003 mg/kg to 0.153 mg/kg\n- Phoxim\n0.003 mg/kg to 0.153 mg/kg\n- Picoxystrobin\n0.003 mg/kg to 0.153 mg/kg\n- Pirimicarb\n0.003 mg/kg to 0.153 mg/kg\n- Pirimiphos-methyl\n0.003 mg/kg to 0.153 mg/kg\n- Profenofos\n0.003 mg/kg to 0.153 mg/kg\n- Promecarb\n0.003 mg/kg to 0.153 mg/kg\n- Prometon\n0.003 mg/kg to 0.153 mg/kg\n- Propargite\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "• Pesticide residues (cont.)\n- Propetamophos\n0.003 mg/kg to 0.153 mg/kg\n- Propham\n0.003 mg/kg to 0.153 mg/kg\n- Propoxur\n0.003 mg/kg to 0.153 mg/kg\n- Prosulfocarb\n0.003 mg/kg to 0.153 mg/kg\n- Pyracarbolid\n0.003 mg/kg to 0.153 mg/kg\n- Pyridaben\n0.003 mg/kg to 0.153 mg/kg\n- Pyriproxyfen\n0.003 mg/kg to 0.153 mg/kg\n- Rotenone\n0.003 mg/kg to 0.153 mg/kg\n- Secbumeton\n0.003 mg/kg to 0.153 mg/kg\n- Silthiopham\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "• Pesticide residues (cont.)\n- Spirodiclofen\n0.003 mg/kg to 0.153 mg/kg\n- Spiromesifen\n0.003 mg/kg to 0.153 mg/kg\n- Spirotetramat\n0.003 mg/kg to 0.153 mg/kg\n- Sulfentrazone\n0.003 mg/kg to 0.153 mg/kg\n- Tebuconazole\n0.003 mg/kg to 0.153 mg/kg\n- Tebufenozid\n0.003 mg/kg to 0.153 mg/kg\n- Tebufenpyrad\n0.003 mg/kg to 0.153 mg/kg\n- Tebuthiuron\n0.003 mg/kg to 0.153 mg/kg\n- Terbufos\n0.003 mg/kg to 0.153 mg/kg\n- Tetraconazole\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "• Pesticide residues (cont.)\n- Thiacloprid\n0.003 mg/kg to 0.153 mg/kg\n- Thiamethoxam\n0.003 mg/kg to 0.153 mg/kg\n- Thiodicarb\n0.003 mg/kg to 0.153 mg/kg\n- Tolclofos-methyl\n0.003 mg/kg to 0.153 mg/kg\n- Tolylfluanide\n0.003 mg/kg to 0.153 mg/kg\n- Tralkoxydim\n0.003 mg/kg to 0.153 mg/kg\n- Triadimefon\n0.003 mg/kg to 0.153 mg/kg\n- Triadimenol\n0.003 mg/kg to 0.153mg/kg\n- Triasulfuron (Logran)\n0.003 mg/kg to 0.153 mg/kg\n- Triazophos\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "• Pesticide residues (cont.)\n- Trietazine\n0.003 mg/kg to 0.153 mg/kg\n- Trifloxystrobin\n0.003 mg/kg to 0.153 mg/kg\n- Triflumizol\n0.003 mg/kg to 0.153 mg/kg\n- Triticonazole\n0.003 mg/kg to 0.153 mg/kg\n- Uniconazole-P\n0.003 mg/kg to 0.153 mg/kg\n- Vamidothion\n0.003 mg/kg to 0.153 mg/kg\n- Zoxamide\n0.003 mg/kg to 0.153 mg/kg",
+     "method": "- I-ววม.-0161 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0161",
+       "key": "IN-HOUSE I-ววม.-0161",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-ววม.-0158",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 2007.01",
+     "family": "AOAC 2007.01",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE I-ววม.-0161",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "3. Pulses",
+   "page": 40,
+   "rows": [
+    {
+     "page": 40,
+     "parameter": "• Pesticide residues\n- Bifenthrin\n0.005 mg/kg to 0.112 mg/kg\n- delta-BHC\n0.009 mg/kg to 0.880 mg/kg\n- Demeton-s-methyl\n0.009 mg/kg to 0.884 mg/kg\n- Endosulfan sulfate\n0.009 mg/kg to 0.880 mg/kg\n- Endrin ketone\n0.019 mg/kg to 0.880 mg/kg\n- lambda-Cyhalothrin\n0.009 mg/kg to 0.443 mg/kg\n- Malathion\n0.009 mg/kg to 0.444 mg/kg\n- Pirimiphos methyl\n0.005 mg/kg to 0.444 mg/kg\n- Tetramethrin\n0.009 mg/kg to 0.444 mg/kg",
+     "method": "- I-ววม.-0162 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0162",
+       "key": "IN-HOUSE I-ววม.-0162",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 41,
+     "parameter": "• Pesticide residues (cont.)\n- 3,4,5-Trimethacarb\n0.009 mg/kg to 0.442 mg/kg\n- Acephate\n0.009 mg/kg to 0.441 mg/kg\n- Acetamiprid\n0.009 mg/kg to 0.441 mg/kg\n- Aldicarb\n0.009 mg/kg to 0.441 mg/kg\n- Aminocarb\n0.009 mg/kg to 0.112 mg/kg\n- Azaconazole\n0.009 mg/kg to 0.440 mg/kg\n- Azoxystrobin\n0.009 mg/kg to 0.442 mg/kg\n- Beflubutamid\n0.009 mg/kg to 0.442 mg/kg\n- Benalaxyl\n0.009 mg/kg to 0.442 mg/kg\n- Bitertanol\n0.009 mg/kg to 0.441 mg/kg",
+     "method": "- I-ววม.-0163 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0163",
+       "key": "IN-HOUSE I-ววม.-0163",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 42,
+     "parameter": "• Pesticide residues (cont.)\n- Bosclid (Nicobifen)\n0.009 mg/kg to 0.112 mg/kg\n- Bromuconazole\n0.009 mg/kg to 0.441 mg/kg\n- Bupirimate\n0.009 mg/kg to 0.442 mg/kg\n- Carbaryl\n0.009 mg/kg to 0.441 mg/kg\n- Carbofuran\n0.009 mg/kg to 0.112 mg/kg\n- Chloridazon (Pyrazon)\n0.009 mg/kg to 0.441 mg/kg\n- Chloroxuron\n0.009 mg/kg to 0.441 mg/kg\n- Cyazofamid\n0.009 mg/kg to 0.441 mg/kg\n- Cycluron\n0.009 mg/kg to 0.441 mg/kg",
+     "method": "- I-ววม.-0163 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0163",
+       "key": "IN-HOUSE I-ววม.-0163",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 43,
+     "parameter": "• Pesticide residues (cont.)\n- Cymoxanil (Curzate)\n0.009 mg/kg to 0.111 mg/kg\n- Cyproconazole\n0.009 mg/kg to 0.112 mg/kg\n- Diazinon (Dimpylate)\n0.009 mg/kg to 0.442 mg/kg\n- Diethofencarb\n0.009 mg/kg to 0.441 mg/kg\n- Dimethachlor\n0.009 mg/kg to 0.440 mg/kg\n- Dimethomorph(E)\n0.009 mg/kg to 0.111 mg/kg\n- Dimoxystrobin\n0.009 mg/kg to 0.440 mg/kg\n- Dinotefuran\n0.009 mg/kg to 0.441 mg/kg\n- Dioxacarb\n0.009 mg/kg to 0.442 mg/kg",
+     "method": "- I-ววม.-0163 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0163",
+       "key": "IN-HOUSE I-ววม.-0163",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 44,
+     "parameter": "• Pesticide residues (cont.)\n- Epoxyconazol\n0.009 mg/kg to 0.442 mg/kg\n- Ethoprop (Ethoprophos)\n0.009 mg/kg to 0.441 mg/kg\n- Fenamidone\n0.009 mg/kg to 0.441 mg/kg\n- Fenamiphos\n0.009 mg/kg to 0.440 mg/kg\n- Fenarimol\n0.037 mg/kg to 0.441 mg/kg\n- Fenbuconazole\n0.009 mg/kg to 0.441 mg/kg\n- Fenhexamid\n0.009 mg/kg to 0.441 mg/kg\n- Fenobucarb (Baycarb)\n0.009 mg/kg to 0.441 mg/kg\n- Fenoxycarb\n0.009 mg/kg to 0.442 mg/kg",
+     "method": "- I-ววม.-0163 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0163",
+       "key": "IN-HOUSE I-ววม.-0163",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 45,
+     "parameter": "• Pesticide residues (cont.)\n- Fenuron (N,N-Dimethyl-N-\nphenylurea)\n0.009 mg/kg to 0.442 mg/kg\n- Fluazinam (Shirlan (VAN)\n0.009 mg/kg to 0.442 mg/kg\n- Flubendiamide\n0.009 mg/kg to 0.442 mg/kg\n- Fludioxonil\n0.009 mg/kg to 0.442 mg/kg\n- Flufenacet (Fluthiamide)\n0.009 mg/kg to 0.442 mg/kg\n- Flumioxazin\n0.009 mg/kg to 0.112 mg/kg\n- Fluometuron\n0.009 mg/kg to 0.441 mg/kg\n- Fluopicolide\n0.009 mg/kg to 0.441 mg/kg\n- Fluoxastrobin\n0.009 mg/kg to 0.112 mg/kg",
+     "method": "- I-ววม.-0163 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0163",
+       "key": "IN-HOUSE I-ววม.-0163",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 46,
+     "parameter": "• Pesticide residues (cont.)\n- Fluquinconazole\n0.009 mg/kg to 0.440 mg/kg\n- Flutriafol\n0.009 mg/kg to 0.112 mg/kg\n- Furalaxyl\n0.009 mg/kg to 0.440 mg/kg\n- Halofenozide\n0.009 mg/kg to 0.441 mg/kg\n- Hexaconazole\n0.019 mg/kg to 0.442 mg/kg\n- Imazalil (Enilconazole)\n0.009 mg/kg to 0.441 mg/kg\n- Indoxacarb\n0.009 mg/kg to 0.441 mg/kg\n- Ipconazole\n0.009 mg/kg to 0.442 mg/kg\n- Iprovalicarb\n0.009 mg/kg to 0.442 mg/kg",
+     "method": "- I-ววม.-0163 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0163",
+       "key": "IN-HOUSE I-ววม.-0163",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 47,
+     "parameter": "• Pesticide residues (cont.)\n- Isofenphos-methyl\n0.009 mg/kg to 0.441 mg/kg\n- Isoprothiolane\n0.009 mg/kg to 0.440 mg/kg\n- Isoxaben\n0.009 mg/kg to 0.440 mg/kg\n- Lenacil\n0.009 mg/kg to 0.441 mg/kg\n- Linuron\n0.009 mg/kg to 0.441 mg/kg\n- Malaoxon\n0.037 mg/kg to 0.441 mg/kg\n- Mandipropamid\n0.009 mg/kg to 0.112 mg/kg\n- Mecarbam\n0.009 mg/kg to 0.440 mg/kg\n- Metalaxyl\n0.009 mg/kg to 0.112 mg/kg",
+     "method": "- I-ววม.-0163 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0163",
+       "key": "IN-HOUSE I-ววม.-0163",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 48,
+     "parameter": "• Pesticide residues (cont.)\n- Metazachlor\n0.009 mg/kg to 0.441 mg/kg\n- Metconazole\n0.009 mg/kg to 0.441 mg/kg\n- Methidathion\n0.009 mg/kg to 0.441 mg/kg\n- Methiocarb\n(Mercaptodimethur)\n0.009 mg/kg to 0.441 mg/kg\n- Methoprotryne\n0.009 mg/kg to 0.442 mg/kg\n- Methoxyfenozide\n0.009 mg/kg to 0.442 mg/kg\n- Metobromuron\n0.009 mg/kg to 0.441 mg/kg\n- Metolachlor\n0.009 mg/kg to 0.441 mg/kg\n- Metribuzin\n0.009 mg/kg to 0.112 mg/kg",
+     "method": "- I-ววม.-0163 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0163",
+       "key": "IN-HOUSE I-ววม.-0163",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 49,
+     "parameter": "• Pesticide residues (cont.)\n- Mevinphos (Phosdrin)\n0.009 mg/kg to 0.441 mg/kg\n- Molinate\n0.009 mg/kg to 0.440 mg/kg\n- Monocrotophos (Azodrin)\n0.009 mg/kg to 0.440 mg/kg\n- Omethoate\n0.009 mg/kg to 0.112 mg/kg\n- Oxadiazon\n0.009 mg/kg to 0.441 mg/kg\n- Oxamyl\n0.009 mg/kg to 0.442 mg/kg\n- Paclobutrazol\n0.009 mg/kg to 0.112 mg/kg\n- Penconazole\n0.009 mg/kg to 0.441 mg/kg\n- Phenthoate (Fenthoate)\n0.009 mg/kg to 0.441 mg/kg",
+     "method": "- I-ววม.-0163 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0163",
+       "key": "IN-HOUSE I-ววม.-0163",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 50,
+     "parameter": "• Pesticide residues (cont.)\n- Phosmet (Imidan)\n0.009 mg/kg to 0.441 mg/kg\n- Picoxystrobin\n0.009 mg/kg to 0.222 mg/kg\n- Prochloraz\n0.009 mg/kg to 0.440 mg/kg\n- Profenofos\n0.009 mg/kg to 0.440 mg/kg\n- Promecarb\n0.009 mg/kg to 0.442 mg/kg\n- Prometon\n0.009 mg/kg to 0.441 mg/kg\n- Propetamophos\n0.009 mg/kg to 0.441 mg/kg\n- Propham\n0.009 mg/kg to 0.440 mg/kg\n- Rotenone\n0.009 mg/kg to 0.442 mg/kg",
+     "method": "- I-ววม.-0163 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0163",
+       "key": "IN-HOUSE I-ววม.-0163",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 51,
+     "parameter": "• Pesticide residues (cont.)\n- Secbumeton\n0.009 mg/kg to 0.441 mg/kg\n- Silthiopham\n0.009 mg/kg to 0.442 mg/kg\n- Spirotetramat\n0.009 mg/kg to 0.441 mg/kg\n- Sulfentrazone\n0.009 mg/kg to 0.441 mg/kg\n- Tebufenozid\n0.009 mg/kg to 0.112 mg/kg\n- Tebuthiuron\n0.009 mg/kg to 0.441 mg/kg\n- Tepraloxydim\n0.009 mg/kg to 0.442 mg/kg\n- Tetraconazole\n0.009 mg/kg to 0.111 mg/kg\n- Thiacloprid\n0.009 mg/kg to 0.111 mg/kg",
+     "method": "- I-ววม.-0163 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0163",
+       "key": "IN-HOUSE I-ววม.-0163",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 52,
+     "parameter": "• Pesticide residues (cont.)\n- Triadimefon\n0.009 mg/kg to 0.112 mg/kg\n- Triadimenol\n0.009 mg/kg to 0.441 mg/kg\n- Triazophos\n0.009 mg/kg to 0.441 mg/kg\n- Trifloxystrobin\n0.009 mg/kg to 0.440 mg/kg\n- Triflumizol\n0.009 mg/kg to 0.441 mg/kg\n- Triflumuron\n0.009 mg/kg to 0.440 mg/kg\n- Uniconazole-P\n0.009 mg/kg to 0.440 mg/kg\n- Vamidothion\n0.009 mg/kg to 0.442 mg/kg\n- Zoxamide\n0.009 mg/kg to 0.441 mg/kg",
+     "method": "- I-ววม.-0163 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0163",
+       "key": "IN-HOUSE I-ววม.-0163",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-ววม.-0162",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 2007.01",
+     "family": "AOAC 2007.01",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE I-ววม.-0163",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "4. Green coffee bean",
+   "page": 53,
+   "rows": [
+    {
+     "page": 53,
+     "parameter": "• Pesticide residues\n- Acephate\n0.005 mg/kg to 0.441 mg/kg\n- Carbofuran\n0.005 mg/kg to 0.442 mg/kg\n- Carbosulfan\n0.005 mg/kg to 0.442 mg/kg\n- Diazinon (dimpylate)\n0.005 mg/kg to 0.442 mg/kg\n- Omethoate\n0.005 mg/kg to 0.442 mg/kg\n- Triazophos\n0.005 mg/kg to 0.442 mg/kg",
+     "method": "- I-ววม.-0166 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0166",
+       "key": "IN-HOUSE I-ววม.-0166",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 54,
+     "parameter": "• Pesticide residues (cont.)\n- Ametryn\n0.010 mg/kg to 0.889 mg/kg\n- Heptachlor\n0.010 mg/kg to 0.884 mg/kg\n- Fenitrothion\n0.020 mg/kg to 0.950 mg/kg\n- Aldrin\n0.010 mg/kg to 0.883 mg/kg\n- trans-Chlordane\n0.010 mg/kg to 0.872 mg/kg\n- cis-Chlordane\n0.010 mg/kg to 0.884 mg/kg\n- Dieldrin\n0.010 mg/kg to 0.883 mg/kg\n- Endrin\n0.010 mg/kg to 0.883 mg/kg\n- 4,4’-DDT\n0.010 mg/kg to 0.883 mg/kg\n- Deltamethrin\n0.020 mg/kg to 0.442 mg/kg\n- 3-Hydroxycarbofuran\n0.019 mg/kg to 0.440 mg/kg",
+     "method": "- I-ววม.-0167 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01",
+     "standards": [
+      {
+       "raw": "I-ววม.-0167",
+       "key": "IN-HOUSE I-ววม.-0167",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 55,
+     "parameter": "• Pesticide residues (cont.)\n- cis-Heptachlor epoxide\n0.010 mg/kg to 0.883 mg/kg\n- 4,4'-DDE\n0.010 mg/kg to 0.883 mg/kg\n- 4,4'-DDD\n0.010 mg/kg to 0.884 mg/kg\n- Endrin ketone\n0.010 mg/kg to 0.884 mg/kg\n- Ochratoxin A\n1.32 µg/kg to 77.00 µg/kg",
+     "method": "- I-ววม.-0167 based on\nAOAC 22nd edition, 2023,\nmethod 2007.01\n- I-ววม.-0165 based on\nAOAC 22nd edition, 2023,\nmethod 2004.10",
+     "standards": [
+      {
+       "raw": "I-ววม.-0167",
+       "key": "IN-HOUSE I-ววม.-0167",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2007.01",
+       "key": "AOAC 2007.01",
+       "family": "AOAC 2007.01",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "I-ววม.-0165",
+       "key": "IN-HOUSE I-ววม.-0165",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 22nd edition, 2023,\nmethod 2004.10",
+       "key": "AOAC 2004.10",
+       "family": "AOAC 2004.10",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-ววม.-0166",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 2007.01",
+     "family": "AOAC 2007.01",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE I-ววม.-0167",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE I-ววม.-0165",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 2004.10",
+     "family": "AOAC 2004.10",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (automotive field)",
+   "product": "1. Gasoline engines",
+   "page": 56,
+   "rows": [
+    {
+     "page": 56,
+     "parameter": "- Deposit forming tendency on\nintake valves",
+     "method": "- CEC F-20-98",
+     "standards": [
+      {
+       "raw": "CEC F-20-98",
+       "key": "CEC F-20",
+       "family": "CEC F-20",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CEC F-20",
+     "family": "CEC F-20",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (automotive field)",
+   "product": "2. Direct injection, common-rail\ndiesel engines",
+   "page": 56,
+   "rows": [
+    {
+     "page": 56,
+     "parameter": "- Direct injection, common rail\ndiesel engine nozzle coking test",
+     "method": "- CEC F-98-08",
+     "standards": [
+      {
+       "raw": "CEC F-98-08",
+       "key": "CEC F-98",
+       "family": "CEC F-98",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CEC F-98",
+     "family": "CEC F-98",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (automotive field)",
+   "product": "3. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์แบบ\nจุดระเบิดด้วยการอัด\n(light duty compress ignition engine vehicles)",
+   "page": 56,
+   "rows": [
+    {
+     "page": 56,
+     "parameter": "- การทดสอบลักษณะที่ 1 ปริมาณสาร\nมลพิษภายหลังติดเครื่องขณะเย็น\n(type I : verifying the average tailpipe after\na cold start)",
+     "method": "- มอก. 2550-2554\n(TIS 2550-2554 (2011))",
+     "standards": [
+      {
+       "raw": "มอก. 2550-2554 | TIS 2550-2554 (2011)",
+       "key": "TIS 2550",
+       "family": "TIS 2550",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2550",
+     "family": "TIS 2550",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (automotive field)",
+   "product": "4. Internal combustion engine\nvehicle",
+   "page": 56,
+   "rows": [
+    {
+     "page": 56,
+     "parameter": "- Type I test : verifying exhaust\nemissions after a cold start",
+     "method": "- UN Regulation No.83 Rev.5\n(Euro 5 and Euro 6)",
+     "standards": [
+      {
+       "raw": "UN Regulation No.83 Rev.5",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (automotive field)",
+   "product": "5. รถยนต์ที่ใช้เครื่องยนต์จุดระเบิดด้วย\nประกายไฟ เฉพาะด้านความปลอดภัย\n:สารมลพิษจากเครื่องยนต์ ระดับที่ 8\n(positive Ignition engined vehicles: safety\nrequirements; emission from engine, level 8)",
+   "page": 56,
+   "rows": [
+    {
+     "page": 56,
+     "parameter": "- การทดสอบลักษณะที่ 1 ปริมาณสาร\nมลพิษไอเสียเฉลี่ยภายหลังติดเครื่อง\nขณะเย็น\n(type I : verifying the average tailpipe\nemissions after a cold start)\n- การทดสอบลักษณะที่ 2 ปริมาณ\nคาร์บอนมอนอกไซด์ในขณะ\nเครื่องยนต์เดินเบา\n(type II : carbon monoxide emission test at\nidling speed)\n- การทดสอบลักษณะที่ 3 ปริมาณสาร\nมลพิษจากห้องข้อเหวี่ยง\n(type III : verifying emission of crankcase\ngases)\n- การทดสอบลักษณะที่ 4 ปริมาณสาร\nมลพิษระเหย\n(type IV : determination of evaporative\nemission)",
+     "method": "- มอก. 2540-2554\n(TIS 2540-2554 (2011))",
+     "standards": [
+      {
+       "raw": "มอก. 2540-2554 | TIS 2540-2554 (2011)",
+       "key": "TIS 2540",
+       "family": "TIS 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2540",
+     "family": "TIS 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (automotive field)",
+   "product": "6. รถยนต์สันดาปภายใน รถยนต์ไฮบริด\nและรถยนต์ปลั๊กอินไฮบริด\n(internal combustion engine vehicle,\nhybrid electric vehicle and plug-in hybrid\nelectric vehicle)",
+   "page": 57,
+   "rows": [
+    {
+     "page": 57,
+     "parameter": "- การปลดปล่อยปริมาณ CO2\n(emission of carbon dioxide)\n- อัตราการสิ้นเปลืองเชื้อเพลิง\n(fuel consumption)\n- อัตราการสิ้นเปลืองพลังงานไฟฟ้า\n(electric consumption)\n- ระยะทางขับเคลื่อนด้วยไฟฟ้า\n(electric range)",
+     "method": "- มอก. 2335-2558\n(TIS 2335-2558 (2015))\n- UN Regulation No.101 Rev.3",
+     "standards": [
+      {
+       "raw": "มอก. 2335-2558 | TIS 2335-2558 (2015)",
+       "key": "TIS 2335",
+       "family": "TIS 2335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.101 Rev.3",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2335",
+     "family": "TIS 2335",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (automotive field)",
+   "product": "7. Internal combustion engine",
+   "page": 57,
+   "rows": [
+    {
+     "page": 57,
+     "parameter": "- Uniform provisions concerning\nthe approval of internal\ncombustion engines or electric\ndrive trains intended for the\npropulsion of motor vehicles of\ncategories M and N with regard to\nthe measurement of net power\nand the maximum 30 minutes\npower of electric drive trains",
+     "method": "- UN Regulation No.85 Rev.1",
+     "standards": [
+      {
+       "raw": "UN Regulation No.85 Rev.1",
+       "key": "UN R85",
+       "family": "UN R85",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UN R85",
+     "family": "UN R85",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (automotive field)",
+   "product": "8. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์แบบ\nจุดระเบิดด้วยประกายไฟ เฉพาะด้าน\nความปลอดภัย : สารมลพิษจาก\nเครื่องยนต์ ระดับที่ 9\n(light duty positive ignition engined\nvehicles: safety requirements; emission\nfrom engine, level 9)",
+   "page": 57,
+   "rows": [
+    {
+     "page": 57,
+     "parameter": "- การทดสอบลักษณะที่ 1 ปริมาณสารมลพิษ\nไอเสียเฉลี่ยภายหลังติดเครื่องขณะเย็น\n(type I : verifying the average tailpipe\nemissions after a cold start)\n- การทดสอบลักษณะที่ 2 ปริมาณ\nคาร์บอนมอนอกไซด์ในขณะ\nเครื่องยนต์เดินเบา\n(type II : carbon monoxide emission test at\nidling speed)",
+     "method": "- มอก. 3016-2563\n(TIS 3016-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 3016-2563 | TIS 3016-2563 (2020)",
+       "key": "TIS 3016",
+       "family": "TIS 3016",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3016",
+     "family": "TIS 3016",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (automotive field)",
+   "product": "8. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์แบบ\nจุดระเบิดด้วยประกายไฟ เฉพาะด้าน\nความปลอดภัย : สารมลพิษจาก\nเครื่องยนต์ ระดับที่ 9 (light duty positive ignition engined\nvehicles: safety requirements; emission\nfrom engine, level 9)",
+   "page": 58,
+   "rows": [
+    {
+     "page": 58,
+     "parameter": "- การทดสอบลักษณะที่ 3 ปริมาณสาร\nมลพิษจากห้องข้อเหวี่ยง\n(type III : verifying emissions of crankcase\ngases)\n- การทดสอบลักษณะที่ 4 ปริมาณสาร\nมลพิษระเหย\n(type IV : determination of evaporative\nemission)\n- การทดสอบลักษณะที่ 5 ความทนทาน\nของอุปกรณ์ควบคุมสารมลพิษ\n(type V : description of the endurance test\nfor verifying the durability of pollution\ncontrol devices)\n- การทดสอบระบบวินิจฉัยอุปกรณ์\nควบคุมสารมลพิษ\n(on-board diagnostic system for emission\ncontrol (OBD))",
+     "method": "- มอก. 3016-2563\n(TIS 3016-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 3016-2563 | TIS 3016-2563 (2020)",
+       "key": "TIS 3016",
+       "family": "TIS 3016",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3016",
+     "family": "TIS 3016",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (automotive field)",
+   "product": "9. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์แบบ\nจุดระเบิดด้วยประกายไฟ เฉพาะด้าน\nความปลอดภัย : สารมลพิษจาก\nเครื่องยนต์ ระดับที่ 10\n(light duty positive ignition engined vehicles:\nSafety requirements; emission from engine,\nlevel 10)",
+   "page": 58,
+   "rows": [
+    {
+     "page": 58,
+     "parameter": "- การทดสอบลักษณะที่ 1 ปริมาณสารมลพิษ\nไอเสียเฉลี่ยภายหลังติดเครื่องขณะเย็น\n(type I : verifying the average tailpipe\nemissions after a cold start)\n- การทดสอบลักษณะที่ 2 ปริมาณ\nคาร์บอนมอนอกไซด์ในขณะ\nเครื่องยนต์เดินเบา\n(type II : carbon monoxide emission test at\nidling speed)\n- การทดสอบลักษณะที่ 3 ปริมาณสาร\nมลพิษจากห้องข้อเหวี่ยง\n(type III : verifying emissions of crankcase\ngases)",
+     "method": "- มอก. 3017-2563\n(TIS 3017-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 3017-2563 | TIS 3017-2563 (2020)",
+       "key": "TIS 3017",
+       "family": "TIS 3017",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3017",
+     "family": "TIS 3017",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (automotive field)",
+   "product": "9. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์แบบ\nจุดระเบิดด้วยประกายไฟ เฉพาะด้าน\nความปลอดภัย : สารมลพิษจาก\nเครื่องยนต์ ระดับที่ 10 (light duty positive ignition engined\nvehicles: Safety requirements; emission\nfrom engine, level 10)",
+   "page": 59,
+   "rows": [
+    {
+     "page": 59,
+     "parameter": "- การทดสอบลักษณะที่ 4 ปริมาณสาร\nมลพิษระเหย\n(type IV : determination of evaporative\nemission)\n- การทดสอบลักษณะที่ 5 ความทนทาน\nของอุปกรณ์ควบคุมสารมลพิษ\n(type V : description of the endurance test\nfor verifying the durability of pollution\ncontrol devices)\n- การทดสอบระบบวินิจฉัยอุปกรณ์\nควบคุมสารมลพิษ\n(on-board diagnostic system for emission\ncontrol (OBD))",
+     "method": "- มอก. 3017-2563\n(TIS 3017-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 3017-2563 | TIS 3017-2563 (2020)",
+       "key": "TIS 3017",
+       "family": "TIS 3017",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3017",
+     "family": "TIS 3017",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (automotive field)",
+   "product": "10. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยการอัด เฉพาะ\nด้านความปลอดภัย : สารมลพิษ\nจากเครื่องยนต์ ระดับที่ 8\n(light duty compression ignition engine\nvehicles : safety requirements; emission\nfrom engine, level 8)",
+   "page": 59,
+   "rows": [
+    {
+     "page": 59,
+     "parameter": "- การทดสอบลักษณะที่ 1 ปริมาณสาร\nมลพิษภายหลังติดเครื่องขณะเย็น\n(type I : verifying the average tailpipe\nemissions after a cold start)\n- การทดสอบลักษณะที่ 5 ความทนทาน\nของอุปกรณ์ควบคุมสารมลพิษ\n(type V : description of the endurance test\nfor verifying the durability of pollution\ncontrol devices)\n- การทดสอบระบบวินิจฉัยอุปกรณ์\nควบคุมสารมลพิษ\n(on-board diagnostic system for emission\ncontrol (OBD))",
+     "method": "- มอก. 3018-2563\n(TIS 3018-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 3018-2563 | TIS 3018-2563 (2020)",
+       "key": "TIS 3018",
+       "family": "TIS 3018",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3018",
+     "family": "TIS 3018",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (automotive field)",
+   "product": "11. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยการอัด เฉพาะ\nด้านความปลอดภัย : สารมลพิษ\nจากเครื่องยนต์ ระดับที่ 9\n(light duty compression ignition engine\nvehicles : safety requirements; emission\nfrom engine, level 9)",
+   "page": 60,
+   "rows": [
+    {
+     "page": 60,
+     "parameter": "- การทดสอบลักษณะที่ 1 ปริมาณสาร\nมลพิษภายหลังติดเครื่องขณะเย็น\n(type I : verifying the average tailpipe\nemissions after a cold start)\n- การทดสอบลักษณะที่ 5 ความทนทาน\nของอุปกรณ์ควบคุมสารมลพิษ\n(type V : description of the endurance test\nfor verifying the durability of pollution\ncontrol devices)\n- การทดสอบระบบวินิจฉัยอุปกรณ์\nควบคุมสารมลพิษ\n(on-board diagnostic system for emission\ncontrol (OBD))",
+     "method": "- มอก. 3019-2563\n(TIS 3019-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 3019-2563 | TIS 3019-2563 (2020)",
+       "key": "TIS 3019",
+       "family": "TIS 3019",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3019",
+     "family": "TIS 3019",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (automotive field)",
+   "product": "12. รถยนต์สันดาปภายใน รถยนต์\nไฮบริดและรถยนต์ปลั๊กอินไฮบริด\nและรถจักรยานยนต์\n(internal combustion engine vehicle,\nhybrid electric vehicle and plug-in\nhybrid electric vehicle and motorcycle)",
+   "page": 60,
+   "rows": [
+    {
+     "page": 60,
+     "parameter": "- การทดสอบเพื่อรับรองแบบมาตรวัด\nความเร็วสำหรับรถยนต์ และ\nรถจักรยานยนต์\n(speedometer and odometer equipment\nincluding its installation)",
+     "method": "- ประกาศกรมการขนส่งทางบกเรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ และ\nการติดตั้ง และกำหนดหลักเกณฑ์\nวิธีการและเงื่อนไขการรับรองแบบ\nมาตรวัดความเร็วและมาตรวัด\nระยะทางสำหรับรถยนต์ และ\nรถจักรยานยนต์ พ.ศ. 2566\n(announcement of department of land\ntransport on properties,\ncharacteristic and installation of\nspeedometers for motor vehicles and\nmotorcycles B.E. 2566 (2023))\n- UN Regulation No. 39.01 (Rev.2)",
+     "standards": [
+      {
+       "raw": "UN Regulation No. 39",
+       "key": "UN R39",
+       "family": "UN R39",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบกเรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ และ\nการติดตั้ง และกำหนดหลักเกณฑ์\nวิธีการและเงื่อนไขการรับรองแบบ\nมาตรวัดความเร็วและมาตรวัด\nระยะทางสำหรับรถยนต์ และ\nรถจักรยานยนต์ พ.ศ. 2566\n(announcement of department of land\ntransport on properties,\ncharacteristic and installation of\nspeedometers for motor vehicles and\nmotorcycles B.E. 2566 (2023))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UN R39",
+     "family": "UN R39",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ไฟฟ้า (electric vehicle field)",
+   "product": "1. รถยนต์ไฟฟ้า\n(battery electric vehicle)",
+   "page": 61,
+   "rows": [
+    {
+     "page": 61,
+     "parameter": "- อัตราการสิ้นเปลืองพลังงานไฟฟ้า\n(electric energy consumption)\n- ระยะขับเคลื่อนด้วยไฟฟ้า\n(electric range)\n- Electric energy consumption\n- Electric range\n- การทดสอบเพื่อรับรองแบบมาตรวัด\nความเร็วสำหรับรถยนต์ไฟฟ้า\n(speedometer and odometer equipment\nincluding its installation)\n- กำลังของมอเตอร์ไฟฟ้าที่ใช้ขับเคลื่อนรถ\n(the power of the electric motor to drive the\nvehicle)",
+     "method": "- มอก. 2335-2558\n(TIS 2335-2558 (2015))\n- UN Regulation No.101 Rev.3\n- UN Regulation No.154\nRev.3 Annex B8\n- ประกาศกรมการขนส่งทางบกเรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ และ\nการติดตั้ง และกำหนดหลักเกณฑ์\nวิธีการและเงื่อนไขการรับรองแบบ\nมาตรวัดความเร็วและมาตรวัด\nระยะทางสำหรับรถยนต์ และ\nรถจักรยานยนต์ พ.ศ. 2566\n(announcement of department of land\ntransport on properties,\ncharacteristic and installation of\nspeedometers for motor vehicles and\nmotorcycles B.E. 2566 (2023))\n- UN Regulation No. 39.01 (Rev.2)\n- ประกาศกรมการขนส่งทางบก เรื่อง\nกำหนดกำลังของมอเตอร์ไฟฟ้าที่ใช้\nขับเคลื่อนรถตามกฎหมายว่าด้วย\nรถยนต์ พ.ศ. 2563 (ประกาศวันที่\n3 กุมภาพันธ์ พ.ศ. 2564)\n(announcement of department of land\ntransport on power of electric motors\nto drive vehicle in compliance with the\nlaw of motor vehicle B.E.2563 (2020))\n(3 february B.E.2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 2335-2558 | TIS 2335-2558 (2015)",
+       "key": "TIS 2335",
+       "family": "TIS 2335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.101 Rev.3",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.154\nRev.3",
+       "key": "UN R154",
+       "family": "UN R154",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 39",
+       "key": "UN R39",
+       "family": "UN R39",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบกเรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ และ\nการติดตั้ง และกำหนดหลักเกณฑ์\nวิธีการและเงื่อนไขการรับรองแบบ\nมาตรวัดความเร็วและมาตรวัด\nระยะทางสำหรับรถยนต์ และ\nรถจักรยานยนต์ พ.ศ. 2566\n(announcement of department of land\ntransport on properties,\ncharacteristic and installation of\nspeedometers for motor vehicles and\nmotorcycles B.E. 2566 (2023))",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศกรมการขนส่งทางบก เรื่อง\nกำหนดกำลังของมอเตอร์ไฟฟ้าที่ใช้\nขับเคลื่อนรถตามกฎหมายว่าด้วย\nรถยนต์ พ.ศ. 2563 (ประกาศวันที่\n3 กุมภาพันธ์ พ.ศ. 2564)\n(announcement of department of land\ntransport on power of electric motors\nto drive vehicle in compliance with the\nlaw of motor vehicle B.E.2563 (2020))\n(3 february B.E.2564 (2021))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2335",
+     "family": "TIS 2335",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R154",
+     "family": "UN R154",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R39",
+     "family": "UN R39",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ไฟฟ้า (electric vehicle field)",
+   "product": "2. โมเปดไฟฟ้าและรถจักรยานยนต์ไฟฟ้า\n(battery-electric mopeds and motorcycles)",
+   "page": 62,
+   "rows": [
+    {
+     "page": 62,
+     "parameter": "- สมรรถนะของโมเปดไฟฟ้าและ\nรถจักรยานยนต์ไฟฟ้า\n(battery-electric mopeds and motorcycles-\nperformance)\n− การใช้พลังงานและระยะทางอ้างอิง\n(reference consumption and range)\n− การทดสอบเพื่อรับรองแบบมาตรวัด\nความเร็วสำหรับรถจักรยานยนต์ไฟฟ้า\n(speedometer and odometer equipment\nincluding its installation)",
+     "method": "- มอก. 3105 เล่ม 1-2563\n(TIS 3105 part 1-2563 (2020))\n- มอก. 3105 เล่ม 1-2563\n(TIS 3105 part 1-2563 (2020))\n- Regulation (EU) No. 134/2014\nAnnex VII\n- ประกาศกรมการขนส่งทางบกเรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและการติดตั้ง และกำหนด\nหลักเกณฑ์ วิธีการและเงื่อนไขการ\nรับรองแบบมาตรวัดความเร็วและ\nมาตรวัดระยะทางสำหรับรถยนต์\nและรถจักรยานยนต์ พ.ศ. 2566\n(announcement of department of\nland transport on properties,\ncharacteristic and installation of\nspeedometers for motor vehicles and\nmotorcycles B.E. 2566 (2023))\n- UN Regulation No. 39.01\n(Rev.2)",
+     "standards": [
+      {
+       "raw": "มอก. 3105 เล่ม 1-2563 | TIS 3105 part 1-2563 (2020)",
+       "key": "TIS 3105-1",
+       "family": "TIS 3105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation (EU) No. 134/2014",
+       "key": "EU Regulation 134/2014",
+       "family": "EU Regulation 134/2014",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 39",
+       "key": "UN R39",
+       "family": "UN R39",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบกเรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและการติดตั้ง และกำหนด\nหลักเกณฑ์ วิธีการและเงื่อนไขการ\nรับรองแบบมาตรวัดความเร็วและ\nมาตรวัดระยะทางสำหรับรถยนต์\nและรถจักรยานยนต์ พ.ศ. 2566\n(announcement of department of\nland transport on properties,\ncharacteristic and installation of\nspeedometers for motor vehicles and\nmotorcycles B.E. 2566 (2023))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3105-1",
+     "family": "TIS 3105",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 134/2014",
+     "family": "EU Regulation 134/2014",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R39",
+     "family": "UN R39",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาระบบและชิ้นส่วนยานยนต์ไฟฟ้า (electric vehicle system and parts field)",
+   "product": "1.ยานยนต์ประเภท M และ N :\nคุณลักษณะเฉพาะสำหรับระบบส่ง\nกำลังด้วยไฟฟ้า\n(vehicles of category M and N with regard\nto specific requirements for the electric\npower train)",
+   "page": 63,
+   "rows": [
+    {
+     "page": 63,
+     "parameter": "- ส่วนที่ 2 คุณลักษณะที่ต้องการของ\nREESS ด้านความปลอดภัย\n(part II : requirements of a rechargeable\nelectrical energy storage system (REESS) with\nregard to its safety)\n- ระบบป้องกันการชาร์จเกิน\n(overcharge protection)\n- ระบบป้องกันการดิสชาร์จเกิน\n(over-discharge protection)\n- ระบบป้องกันอุณหภูมิเกิน\n(over-temperature protection)\n- ระบบป้องกันกระแสเกิน\n(over-current protection)\n- ส่วนที่ 1 คุณลักษณะที่ต้องการของ\nยานยนต์ด้านความปลอดภัยทางไฟฟ้า\n(part I : requirements of a vehicle with regard\nto its electrical safety)\n5.1 การป้องกันอันตรายจากไฟฟ้าช็อก\n(5.1 protection against electrical shock)\n5.2 ระบบกักเก็บพลังงานไฟฟ้าแบบ\nประจุซ้ำ\n(5.2 rechargeable energy storage system\n(REESS))\n5.3 ความปลอดภัยด้านการทำงาน\nของระบบ\n(5.3 functional safety)",
+     "method": "- มอก. 3026-2563\n(TIS 3026-2563 (2020))\n- UN Regulation No. 100\nRev.3 Annex 9\n- มอก. 3026-2563\n(TIS 3026-2563 (2020))\n- UN Regulation No. 100\nRev.2 Item 5.1, 5.2, 5.3\nAnnex 3, 4",
+     "standards": [
+      {
+       "raw": "มอก. 3026-2563 | TIS 3026-2563 (2020)",
+       "key": "TIS 3026",
+       "family": "TIS 3026",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 100\nRev.3 | UN Regulation No. 100\nRev.2",
+       "key": "UN R100",
+       "family": "UN R100",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3026",
+     "family": "TIS 3026",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R100",
+     "family": "UN R100",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาระบบและชิ้นส่วนยานยนต์ไฟฟ้า (electric vehicle system and parts field)",
+   "product": "1. ยานยนต์ประเภท M และ N :\nคุณลักษณะเฉพาะสำหรับระบบส่ง\nกำลังด้วยไฟฟ้า (vehicles of category M and N with regard\nto specific requirements for the electric\npower train)",
+   "page": 64,
+   "rows": [
+    {
+     "page": 64,
+     "parameter": "- Performance tests\n- Energy and capacity at room\ntemperature\n- Energy and capacity at different\ntemperatures and discharge rates\n- Power and internal resistance\n- No load SOC loss\n- SOC loss at storage\n- Cranking power at low\ntemperature\n- Cranking power at high\ntemperature\n- Energy efficiency\n- Energy efficiency at fast charging\n- Cycle life",
+     "method": "- ISO 12405-4 : 2018",
+     "standards": [
+      {
+       "raw": "ISO 12405-4 : 2018",
+       "key": "ISO 12405-4",
+       "family": "ISO 12405",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 12405-4",
+     "family": "ISO 12405",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาระบบและชิ้นส่วนยานยนต์ไฟฟ้า (electric vehicle system and parts field)",
+   "product": "2.ยานยนต์ประเภท L : คุณลักษณะ\nเฉพาะสำหรับระบบส่งกำลังด้วยไฟฟ้า\n(vehicles of category L with regard to\nspecific requirements for the electric power\ntrain)",
+   "page": 65,
+   "rows": [
+    {
+     "page": 65,
+     "parameter": "- ส่วนที่ 2 คุณลักษณะที่ต้องการของ\nREESS ด้านความปลอดภัย\n(part II : requirements of a rechargeable\nelectrical energy storage system (REESS) with\nregard to its safety)\n- ระบบป้องกันการชาร์จเกิน\n(overcharge protection)\n- ระบบป้องกันการดิสชาร์จเกิน\n(over-discharge protection)\n- ระบบป้องกันอุณหภูมิเกิน\n(over-temperature protection)\n- ส่วนที่ 1 คุณลักษณะที่ต้องการของ\nยานยนต์ด้านความปลอดภัยทางไฟฟ้า\n(part I: requirements of a vehicle with regard to\nspecific requirements for the electric power train)\n5.1 การป้องกันอันตรายจากไฟฟ้าช็อก\n(5.1 protection against electrical shock)\n5.2 ระบบกักเก็บพลังงานไฟฟ้าแบบ\nประจุซ้ำ\n(5.2 rechargeable energy storage system\n(REESS))\n5.3 ความปลอดภัยด้านการทำงาน\nของระบบ\n(5.3 functional safety)",
+     "method": "- มอก. 2952-2561\n(TIS 2952-2561 (2018))\n- UN Regulation No. 136\nRev.2 Annex 8\n- มอก. 2952-2561\n(TIS 2952-2561 (2018))\n- UN Regulation No. 136\nRev.2 Item 5.1, 5.2, 5.3\nAnnex 3, 4",
+     "standards": [
+      {
+       "raw": "มอก. 2952-2561 | TIS 2952-2561 (2018)",
+       "key": "TIS 2952",
+       "family": "TIS 2952",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 136\nRev.2",
+       "key": "UN R136",
+       "family": "UN R136",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2952",
+     "family": "TIS 2952",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R136",
+     "family": "UN R136",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาระบบและชิ้นส่วนยานยนต์ไฟฟ้า (electric vehicle system and parts field)",
+   "product": "2. ยานยนต์ประเภท L : คุณลักษณะ\nเฉพาะสำหรับระบบส่งกำลังด้วยไฟฟ้า (vehicles of category L with regard to\nspecific requirements for the electric power\ntrain)",
+   "page": 66,
+   "rows": [
+    {
+     "page": 66,
+     "parameter": "- Performance tests\n- Energy and capacity at\nroom temperature\n- Energy and capacity at\ndifferent temperatures and\ndischarge rates\n- Power and internal resistance\n- No load SOC loss\n- SOC loss at storage\n- Cycle life",
+     "method": "- ISO 18243 : 2017",
+     "standards": [
+      {
+       "raw": "ISO 18243 : 2017",
+       "key": "ISO 18243",
+       "family": "ISO 18243",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 18243",
+     "family": "ISO 18243",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

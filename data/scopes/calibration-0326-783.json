@@ -1,0 +1,257 @@
+{
+ "id": 783,
+ "type": "calibration",
+ "accreditation_no": "0326",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-742/MYptibqAaP-date_time20260430_050441.pdf/Calibration 0326 Issued no.1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-742/MYptibqAaP-date_time20260430_050441.pdf/Calibration 0326 Issued no.1.pdf",
+  "sha256": "8669b6162f23844103ab06b18a2ba18167a2194f5f838a4337e4f1cf990e357a",
+  "bytes": 164732
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0034",
+  "accreditation_no": "0326",
+  "issue_no": "1",
+  "valid_from": "17 พฤศจิกายน พ.ศ. 2566",
+  "valid_to": "16 พฤศจิกายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มิติ (1. Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, dial and digital caliper\nfor external measurement\n0 mm to 50 mm\n> 50 mm to 200 mm\n> 200 mm to 300 mm\n> 300 mm to 400 mm\n> 400 mm to 500 mm\n> 500 mm to 600 mm\nMicrometer caliper\nfor external measurement\n0 mm to 25 mm",
+     "cmc": "13 µm\n14 µm\n16 µm\n17 µm\n19 µm\n21 µm\n1.5 µm",
+     "method": "JIS B 7507 : 2016\nJIS B 7502 : 2016",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "JIS B 7507 : 2016"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 50 mm",
+       "13 µm",
+       ""
+      ],
+      [
+       "> 50 mm to 200 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "> 300 mm to 400 mm",
+       "17 µm",
+       ""
+      ],
+      [
+       "> 400 mm to 500 mm",
+       "19 µm",
+       ""
+      ],
+      [
+       "> 500 mm to 600 mm",
+       "21 µm",
+       ""
+      ],
+      [
+       "Micrometer caliper",
+       "",
+       "JIS B 7502 : 2016"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.5 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7502 : 2016",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. ความดัน (2. Pressure)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Pressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n0 MPa to 2 MPa\n> 2 MPa to 7 MPa\n> 7 MPa to 35 MPa\n> 35 MPa to 70 MPa\n> 70 MPa to 138 MPa",
+     "cmc": "2.0 kPa\n7.8 kPa\n25 kPa\n54 kPa\n0.66 MPa",
+     "method": "DKD R 6-1 : 2014\nPressure medium : Oil",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "DKD R 6-1 : 2014"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "0 MPa to 2 MPa",
+       "2.0 kPa",
+       "Pressure medium : Oil"
+      ],
+      [
+       "> 2 MPa to 7 MPa",
+       "7.8 kPa",
+       ""
+      ],
+      [
+       "> 7 MPa to 35 MPa",
+       "25 kPa",
+       ""
+      ],
+      [
+       "> 35 MPa to 70 MPa",
+       "54 kPa",
+       ""
+      ],
+      [
+       "> 70 MPa to 138 MPa",
+       "0.66 MPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R 6-1 : 2014",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "3. แรงบิด (3. Torque)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Torque wrench\nfor clockwise direction\nType I (Class A, B and C)\nType II (Class A, B and G)\n10 N·m to 800 N·m",
+     "cmc": "1.2 %",
+     "method": "ISO 6789 : 2003",
+     "lines": [
+      [
+       "Torque wrench",
+       "",
+       "ISO 6789 : 2003"
+      ],
+      [
+       "for clockwise direction",
+       "",
+       ""
+      ],
+      [
+       "Type I (Class A, B and C)",
+       "",
+       ""
+      ],
+      [
+       "Type II (Class A, B and G)",
+       "",
+       ""
+      ],
+      [
+       "10 N·m to 800 N·m",
+       "1.2 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 6789 : 2003",
+       "key": "ISO 6789",
+       "family": "ISO 6789",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 6789",
+     "family": "ISO 6789",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

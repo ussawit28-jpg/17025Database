@@ -1,0 +1,457 @@
+{
+ "id": 905,
+ "type": "testing",
+ "accreditation_no": "1760",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-022/7vswN4uXk3-date_time20240502_010539..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-022/7vswN4uXk3-date_time20240502_010539..pdf",
+  "sha256": "938bfb1bc912a4fcb6ec3e6b4d4c72ad5d0468851cc1a2fb72e04aa4d813ed94",
+  "bytes": 204355
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0145",
+  "accreditation_no": "1760",
+  "issue_no": "1",
+  "valid_from": "26 เมษายน พ.ศ. 2567",
+  "valid_to": "25 เมษายน พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กและเหล็กกล้า\n(Iron and steel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "−\nความเค้นครากบน\n(Upper yield strength)\n−\nความต้านแรงดึง\n(Tensile strength)\n−\nความยืด\n(Elongation)",
+     "method": "− มอก. 244 เล่ม 4–2525\n(TIS 244 Part 4-2525 (1982))\n− มอก. 244 เล่ม 5–2525\n(TIS 244 Part 5-2525 (1982))\n− มอก. 244 เล่ม 7–2525\n(TIS 244 Part 7-2525 (1982))\n− มอก. 2172 เล่ม 1–2565\n(TIS 2172 Part 1-2565 (2022))\n− JIS Z 2241:2022\n− ASTM A370 – 2020\n− ASTM E8/E8M - 22\n− BS EN ISO 6892-1:2016\n− ISO 6892-1:2019",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 4–2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 5–2525 | TIS 244 Part 5-2525 (1982)",
+       "key": "TIS 244-5",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 7–2525 | TIS 244 Part 7-2525 (1982)",
+       "key": "TIS 244-7",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1–2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241:2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370 – 2020",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 6892-1:2016",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "ISO 6892-1:2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-5",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-7",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 6892-1",
+     "family": "BS EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6892-1",
+      "ISO 6892-1"
+     ]
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. ท่อเหล็กกล้า\n(Steel Tubes)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "−\nความเค้นครากบน\n(Upper yield strength)\n−\nความต้านแรงดึง\n(Tensile strength)\n−\nความยืด\n(Elongation)",
+     "method": "− มอก. 244 เล่ม 6–2525\n(TIS 244 Part 6-2525 (1982))\n− มอก. 2172 เล่ม 1–2565\n(TIS 2172 Part 1-2565 (2022))\n− JIS Z 2241:2022\n− ASTM A370 – 2020\n− ASTM E8/E8M - 22\n− BS EN ISO 6892-1:2016\n− ISO 6892-1:2019",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 6–2525 | TIS 244 Part 6-2525 (1982)",
+       "key": "TIS 244-6",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1–2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241:2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370 – 2020",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 6892-1:2016",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "ISO 6892-1:2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244-6",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 6892-1",
+     "family": "BS EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6892-1",
+      "ISO 6892-1"
+     ]
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. วัสดุโลหะ\n(Metallic Materials)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− ความเค้นครากบน\n(Upper yield strength)\n− ความต้านแรงดึง\n(Tensile strength)\n− ความยืด\n(Elongation)",
+     "method": "− มอก. 2172 เล่ม 1–2565\n(TIS 2172 Part 1-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 2172 เล่ม 1–2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Yield strength (Autographic\ndiagram method)\n− Tensile strength\n− Elongation",
+     "method": "− ASTM A370 – 2020\n− ASTM E8/E8M – 22\n− BS EN 10002-1:2001\n− BS EN ISO 6892-1:2016\n− JIS Z 2241:2022\n− ISO 6892-1:2019",
+     "standards": [
+      {
+       "raw": "ASTM A370 – 2020",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10002-1:2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 6892-1:2016",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "JIS Z 2241:2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1:2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 10002-1",
+     "family": "BS EN 10002",
+     "role": "หลัก",
+     "aliases": [
+      "EN 10002-1"
+     ]
+    },
+    {
+     "key": "BS EN ISO 6892-1",
+     "family": "BS EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6892-1",
+      "ISO 6892-1"
+     ]
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4.Weld specimen of metallic\nmaterials",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− Yield strength (Autographic\ndiagram method)\n− Tensile strength\n− Elongation",
+     "method": "− AWS D1.6/D1.6M:2017\n− AWS D1.1/D1.1M: 2020\n− AWS D1.2/1.2 M: 2014\n− ASME IX-2021\n− API 1104 21st Edition:\nJuly 2021\n− ISO 15614-1: 2017\n− ISO 4136-2012",
+     "standards": [
+      {
+       "raw": "AWS D1.6/D1.6M:2017",
+       "key": "AWS D1.6",
+       "family": "AWS D1.6",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.1/D1.1M: 2020",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.2",
+       "key": "AWS D1.2",
+       "family": "AWS D1.2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME IX-2021",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      },
+      {
+       "raw": "API 1104",
+       "key": "API 1104",
+       "family": "API 1104",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15614-1: 2017",
+       "key": "ISO 15614-1",
+       "family": "ISO 15614",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 4136-2012",
+       "key": "ISO 4136",
+       "family": "ISO 4136",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AWS D1.6",
+     "family": "AWS D1.6",
+     "role": "หลัก"
+    },
+    {
+     "key": "AWS D1.1",
+     "family": "AWS D1.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "AWS D1.2",
+     "family": "AWS D1.2",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME BPVC IX",
+     "family": "ASME BPVC IX",
+     "role": "หลัก"
+    },
+    {
+     "key": "API 1104",
+     "family": "API 1104",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 15614-1",
+     "family": "ISO 15614",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 4136",
+     "family": "ISO 4136",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

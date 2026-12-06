@@ -1,0 +1,151 @@
+{
+ "id": 814,
+ "type": "testing",
+ "accreditation_no": "1736",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-692/9q9Mgmvjn7-date_time20261009_031042.pdf/1736.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-692/9q9Mgmvjn7-date_time20261009_031042.pdf/1736.pdf",
+  "sha256": "a30a086ef4d3a813514c0ce16b0a96308ca3dd91c2279a321e5ad0949dfef04e",
+  "bytes": 91371
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0069",
+  "accreditation_no": "1736",
+  "issue_no": "1",
+  "valid_from": "20 พฤศจิกายน พ.ศ. 2566",
+  "valid_to": "19 พฤศจิกายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "สารประกอบเติมแต่งอาหาร\nโซเดียมฟอสเฟตและ\nสารประกอบโปแตสเซียมฟอสเฟต\n(Food additive Sodium\nphosphate compounds and\nPotassium phosphate\ncompounds)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Phosphate as (P2O5)\n30.00 – 70.00 % w/w",
+     "method": "- QWI-TM-0001 based on\nASTM D501-03 (section 102-107)\n(Re approved-2016)",
+     "standards": [
+      {
+       "raw": "QWI-TM-0001",
+       "key": "IN-HOUSE QWI-TM-0001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D501-03",
+       "key": "ASTM D501",
+       "family": "ASTM D501",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Arsenic (As)\nLimit of Quantitation :\n0.20 mg/kg",
+     "method": "- QWI-TM-0002 based on ASTM D\n2972-15 (Test method B.)",
+     "standards": [
+      {
+       "raw": "QWI-TM-0002",
+       "key": "IN-HOUSE QWI-TM-0002",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D\n2972-15",
+       "key": "ASTM D2972",
+       "family": "ASTM D2972",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Cadmium (Cd)\nLimit of Quantitation :\n0.20 mg/kg",
+     "method": "- QWI-TM-0003 based on ASTM D\n1976-18",
+     "standards": [
+      {
+       "raw": "QWI-TM-0003",
+       "key": "IN-HOUSE QWI-TM-0003",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D\n1976-18",
+       "key": "ASTM D1976",
+       "family": "ASTM D1976",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Mercury (Hg)\nLimit of Quantitation :\n0.20 mg/kg",
+     "method": "- QWI-TM-0007 based on\nIEC 62321-4 edition 1.1: 2017\nby ICP-OES",
+     "standards": [
+      {
+       "raw": "QWI-TM-0007",
+       "key": "IN-HOUSE QWI-TM-0007",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-4 edition 1.1: 2017",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE QWI-TM-0001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D501",
+     "family": "ASTM D501",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE QWI-TM-0002",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2972",
+     "family": "ASTM D2972",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE QWI-TM-0003",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1976",
+     "family": "ASTM D1976",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE QWI-TM-0007",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "id": 80,
+ "type": "calibration",
+ "accreditation_no": "0202",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_083/ji9EneGAFx-date_time20261030_061059.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_083/ji9EneGAFx-date_time20261030_061059.pdf",
+  "sha256": "275f7c04f3a8a9d1294c2ce36ef10e8fba08747a05deebfc14604125c63257ae",
+  "bytes": 141518
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0048",
+  "accreditation_no": "0202",
+  "issue_no": "3",
+  "valid_from": "22 ตุลาคม พ.ศ. 2569",
+  "valid_to": "13 กันยายน พ.ศ. 2574",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.ความแข็ง (Hardness)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Rockwell hardness\nTesting machine\nScale A\n20 HRA to 95 HRA\nScale B\n10 HRBW to 100 HRBW\nScale C\n10 HRC to 70 HRC",
+     "cmc": "0.45 HRA\n0.55 HRBW\n0.45 HRC",
+     "method": "ISO 6508-2\nindirect method",
+     "lines": [
+      [
+       "Rockwell hardness",
+       "",
+       "ISO 6508-2"
+      ],
+      [
+       "Testing machine",
+       "",
+       "indirect method"
+      ],
+      [
+       "Scale A",
+       "",
+       ""
+      ],
+      [
+       "20 HRA to 95 HRA",
+       "0.45 HRA",
+       ""
+      ],
+      [
+       "Scale B",
+       "",
+       ""
+      ],
+      [
+       "10 HRBW to 100 HRBW",
+       "0.55 HRBW",
+       ""
+      ],
+      [
+       "Scale C",
+       "",
+       ""
+      ],
+      [
+       "10 HRC to 70 HRC",
+       "0.45 HRC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 6508-2",
+       "key": "ISO 6508-2",
+       "family": "ISO 6508",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Vickers hardness\nTesting machine\nScale 0.1\n< 250 HV 0.1\n400 HV 0.1 to 600 HV 0.1\nScale 0.3\n< 250 HV 0.3\n400 HV 0.3 to 600 HV 0.3\n> 700 HV 0.3\nScale 0.5\n< 250 HV 0.5\n400 HV 0.5 to 600 HV 0.5\n> 700 HV 0.5\nScale 1.0\n< 250 HV 1.0\n400 HV 1.0 to 600 HV 1.0\n> 700 HV 1.0",
+     "cmc": "6.5 % of HV\n7.0 % of HV\n4.0 % of HV\n4.3 % of HV\n5.2 % of HV\n3.5 % of HV\n3.5 % of HV\n4.2 % of HV\n2.5 % of HV\n2.6 % of HV\n3.1 % of HV",
+     "method": "ISO 6507-2\nindirect method",
+     "lines": [
+      [
+       "Vickers hardness",
+       "",
+       "ISO 6507-2"
+      ],
+      [
+       "Testing machine",
+       "",
+       "indirect method"
+      ],
+      [
+       "Scale 0.1",
+       "",
+       ""
+      ],
+      [
+       "< 250 HV 0.1",
+       "6.5 % of HV",
+       ""
+      ],
+      [
+       "400 HV 0.1 to 600 HV 0.1",
+       "7.0 % of HV",
+       ""
+      ],
+      [
+       "Scale 0.3",
+       "",
+       ""
+      ],
+      [
+       "< 250 HV 0.3",
+       "4.0 % of HV",
+       ""
+      ],
+      [
+       "400 HV 0.3 to 600 HV 0.3",
+       "4.3 % of HV",
+       ""
+      ],
+      [
+       "> 700 HV 0.3",
+       "5.2 % of HV",
+       ""
+      ],
+      [
+       "Scale 0.5",
+       "",
+       ""
+      ],
+      [
+       "< 250 HV 0.5",
+       "3.5 % of HV",
+       ""
+      ],
+      [
+       "400 HV 0.5 to 600 HV 0.5",
+       "3.5 % of HV",
+       ""
+      ],
+      [
+       "> 700 HV 0.5",
+       "4.2 % of HV",
+       ""
+      ],
+      [
+       "Scale 1.0",
+       "",
+       ""
+      ],
+      [
+       "< 250 HV 1.0",
+       "2.5 % of HV",
+       ""
+      ],
+      [
+       "400 HV 1.0 to 600 HV 1.0",
+       "2.6 % of HV",
+       ""
+      ],
+      [
+       "> 700 HV 1.0",
+       "3.1 % of HV",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 6507-2",
+       "key": "ISO 6507-2",
+       "family": "ISO 6507",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 6508-2",
+     "family": "ISO 6508",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6507-2",
+     "family": "ISO 6507",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

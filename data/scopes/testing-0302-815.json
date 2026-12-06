@@ -1,0 +1,349 @@
+{
+ "id": 815,
+ "type": "testing",
+ "accreditation_no": "0302",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-082/aYxVmk1z6U-date_time20231222_011257..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-082/aYxVmk1z6U-date_time20231222_011257..pdf",
+  "sha256": "625f0a82fb4c5000fab514301a2d09970f96892b988ab27fc3ad662f5983dfe7",
+  "bytes": 140586
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0070",
+  "accreditation_no": "0302",
+  "issue_no": "2",
+  "valid_from": "30 ตุลาคม พ.ศ. 2566",
+  "valid_to": "11 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "1. แคโพรแล็กแทม :\nชนิดแข็งและชนิดเหลว\n(caprolactam: flake and molten)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- เลขจำนวนเพอร์แมงกาเนต\n5 000 วินาที ถึง 45 000 วินาที",
+     "method": "- มอก. 1777-2558 ข้อ 8.2",
+     "standards": [
+      {
+       "raw": "มอก. 1777-2558",
+       "key": "TIS 1777",
+       "family": "TIS 1777",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- เหล็ก\n0.01 มิลลิกรัมต่อกิโลกรัม\nถึง 0.10 มิลลิกรัมต่อกิโลกรัม",
+     "method": "- มอก. 1777-2558 ข้อ 8.3",
+     "standards": [
+      {
+       "raw": "มอก. 1777-2558",
+       "key": "TIS 1777",
+       "family": "TIS 1777",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความชื้น\nร้อยละโดยน้ำหนัก 0.01 ถึง 0.10",
+     "method": "- มอก. 1777-2558 ข้อ 8.4",
+     "standards": [
+      {
+       "raw": "มอก. 1777-2558",
+       "key": "TIS 1777",
+       "family": "TIS 1777",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ด่างอิสระ/ กรดอิสระ\n0.02 มิลลิอิควิเวเลนต์ต่อกิโลกรัม\nถึง 0.10 มิลลิอิควิเวเลนต์ต่อกิโลกรัม",
+     "method": "- มอก. 1777-2558 ข้อ 8.5",
+     "standards": [
+      {
+       "raw": "มอก. 1777-2558",
+       "key": "TIS 1777",
+       "family": "TIS 1777",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1777",
+     "family": "TIS 1777",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemicals field)",
+   "product": "1. แคโพรแล็กแทม :\nชนิดแข็งและชนิดเหลว (caprolactam: flake and molten)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ค่าการดูดกลืนแสง\nร้อยละ 90.0 ถึง 100.0",
+     "method": "- มอก. 1777-2558\nอ้างอิง ISO 7059 : 1982",
+     "standards": [
+      {
+       "raw": "มอก. 1777-2558",
+       "key": "TIS 1777",
+       "family": "TIS 1777",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 7059 : 1982",
+       "key": "ISO 7059",
+       "family": "ISO 7059",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- จุดตกผลึก\n69.0 องศาเซลเซียส\nถึง 69.5 องศาเซลเซียส",
+     "method": "- WI-QC9-16-004 based on\nมอก. 1777-2558\nอ้างอิง ISO 1392 : 1977",
+     "standards": [
+      {
+       "raw": "WI-QC9-16-004",
+       "key": "IN-HOUSE WI-QC9-16-004",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1777-2558",
+       "key": "TIS 1777",
+       "family": "TIS 1777",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 1392 : 1977",
+       "key": "ISO 1392",
+       "family": "ISO 1392",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- สี\n1 หน่วยฮาเซน ถึง 5 หน่วยฮาเซน",
+     "method": "- มอก. 1777-2558\nอ้างอิง ISO 8112 : 1984\nand Standard Methods for\nthe Examination of Water\nand Wastewater, APHA,\nAWWA, WEF, 23rd edition,\n2017, part 2120 B",
+     "standards": [
+      {
+       "raw": "มอก. 1777-2558",
+       "key": "TIS 1777",
+       "family": "TIS 1777",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8112 : 1984",
+       "key": "ISO 8112",
+       "family": "ISO 8112",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "Standard Methods for\nthe Examination of Water\nand Wastewater, APHA,\nAWWA, WEF, 23rd edition,\n2017, part 2120 B",
+       "key": "APHA 2120B",
+       "family": "APHA 2120",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ปริมาณด่างและเกลือของด่าง\nที่ระเหยได้\n0.1 มิลลิอิควิเวเลนต์ต่อกิโลกรัม\nถึง 0.5 มิลลิอิควิเวเลนต์ต่อกิโลกรัม",
+     "method": "- มอก. 1777-2558\nอ้างอิง ISO 8661 : 1988",
+     "standards": [
+      {
+       "raw": "มอก. 1777-2558",
+       "key": "TIS 1777",
+       "family": "TIS 1777",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8661 : 1988",
+       "key": "ISO 8661",
+       "family": "ISO 8661",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1777",
+     "family": "TIS 1777",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7059",
+     "family": "ISO 7059",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE WI-QC9-16-004",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1392",
+     "family": "ISO 1392",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 8112",
+     "family": "ISO 8112",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "APHA 2120B",
+     "family": "APHA 2120",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 8661",
+     "family": "ISO 8661",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemicals field)",
+   "product": "2. แอมโมเนียม ซัลเฟต: สีขาวและมีสี\n(ammonium sulphate: white and color)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- แอมโมเนียในรูปไนโตรเจน\nร้อยละโดยน้ำหนัก 20.5 ถึง 21.3",
+     "method": "- มอก. 1771-2542\n- ISO 3332 : 1975",
+     "standards": [
+      {
+       "raw": "มอก. 1771-2542",
+       "key": "TIS 1771",
+       "family": "TIS 1771",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 3332 : 1975",
+       "key": "ISO 3332",
+       "family": "ISO 3332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- กรดอิสระในรูปกรดซัลฟุริก\nร้อยละโดยน้ำหนัก 0.010 ถึง 0.050",
+     "method": "- มอก. 2021-2543\n- ISO 2993 : 1974",
+     "standards": [
+      {
+       "raw": "มอก. 2021-2543",
+       "key": "TIS 2021",
+       "family": "TIS 2021",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 2993 : 1974",
+       "key": "ISO 2993",
+       "family": "ISO 2993",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Water content\n0.10% to 1.00% by weight",
+     "method": "- AOAC, 19th edition, 2012,\n950.01",
+     "standards": [
+      {
+       "raw": "AOAC, 19th edition, 2012,\n950.01",
+       "key": "AOAC 950.01",
+       "family": "AOAC 950.01",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Residue on sieve\n% by weight\n• Sieve size > 1.00 mm\n• Sieve size > 1.40 mm\n• Sieve size > 2.00 mm\n• Sieve size > 2.80 mm\n• Sieve size > 3.35 mm",
+     "method": "- JIS K 0069-1992",
+     "standards": [
+      {
+       "raw": "JIS K 0069-1992",
+       "key": "JIS K0069",
+       "family": "JIS K0069",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1771",
+     "family": "TIS 1771",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3332",
+     "family": "ISO 3332",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2021",
+     "family": "TIS 2021",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 2993",
+     "family": "ISO 2993",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 950.01",
+     "family": "AOAC 950.01",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS K0069",
+     "family": "JIS K0069",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemicals field)",
+   "product": "2. แอมโมเนียม ซัลเฟต: สีขาวและมีสี (ammonium sulphate: white and color)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- กำมะถันทั้งหมด\nร้อยละโดยน้ำหนัก 23.0 ถึง 25.0",
+     "method": "- WI-QC9-16-041 based on\nประกาศกระทรวงเกษตรและ\nสหกรณ์ เรื่อง กำหนดกรรมวิธี\nการตรวจวิเคราะห์ปุ๋ยเคมี พ.ศ.\n2559 ลงวันที่ 25 พฤศจิกายน\nพ.ศ.2559",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-QC9-16-041 based on\nประกาศกระทรวงเกษตรและ\nสหกรณ์ เรื่อง กำหนดกรรมวิธี\nการตรวจวิเคราะห์ปุ๋ยเคมี พ.ศ.\n2559 ลงวันที่ 25 พฤศจิกายน\nพ.ศ.2559",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

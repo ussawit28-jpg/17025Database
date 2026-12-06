@@ -1,0 +1,234 @@
+{
+ "id": 664,
+ "type": "testing",
+ "accreditation_no": "1706",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-017/lERcNRLoym-date_time20230721_110704..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-017/lERcNRLoym-date_time20230721_110704..pdf",
+  "sha256": "6e765b48cf1427113b0fcb2fadc6eca925cbcd973d585a14832a009508576868",
+  "bytes": 130362
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0216",
+  "accreditation_no": "1706",
+  "issue_no": "1",
+  "valid_from": "30 มิถุนายน พ.ศ. 2566",
+  "valid_to": "29 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "1. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยการอัด\n(Light duty vehicles for compression-\nignition engines)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบลักษณะที่ 1\nปริมาณสารมลพิษไอเสียเฉลี่ย\nภายหลังติดเครื่องขณะเย็น\n(Type I test\nVerifying the average emission of\ntailpipe emissions after a cold start)",
+     "method": "- มอก. 2550-2554 (ระดับที่ 7)\nอ้างถึง มอก. 2560-2554\n(TIS 2550-2554 (2011) (Level 7)\nRefer to TIS 2560-2554 (2011))\n- มอก. 3018-2563 (ระดับที่ 8)\n(TIS 3018-2563 (2020) (Level 8))\n- มอก. 3019-2563 (ระดับที่ 9)\n(TIS 3019-2563 (2020) (Level 9))\n- Directive 98/69/EC\n- Regulation (EC) No.\n715/2007\n- Commission Regulation\n(EU) No. 459/2012\n- UN Regulation No.83, the\n05 series of amendments\n(Euro 4)\n- UN Regulation No.83, the\n06 series of amendments\n(Euro 5)\n- UN Regulation No.83, the\n07 series of amendments\n(Euro 6)",
+     "standards": [
+      {
+       "raw": "มอก. 2550-2554 | TIS 2550-2554 (2011)",
+       "key": "TIS 2550",
+       "family": "TIS 2550",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2560-2554 | TIS 2560-2554 (2011)",
+       "key": "TIS 2560",
+       "family": "TIS 2560",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 3018-2563 | TIS 3018-2563 (2020)",
+       "key": "TIS 3018",
+       "family": "TIS 3018",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3019-2563 | TIS 3019-2563 (2020)",
+       "key": "TIS 3019",
+       "family": "TIS 3019",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Directive 98/69/EC",
+       "key": "EU Directive 98/69/EC",
+       "family": "EU Directive 98/69/EC",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation (EC) No.\n715/2007",
+       "key": "EU Regulation 715/2007",
+       "family": "EU Regulation 715/2007",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Commission Regulation\n(EU) No. 459/2012",
+       "key": "EU Regulation 459/2012",
+       "family": "EU Regulation 459/2012",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.83",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2550",
+     "family": "TIS 2550",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2560",
+     "family": "TIS 2560",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 3018",
+     "family": "TIS 3018",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3019",
+     "family": "TIS 3019",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Directive 98/69/EC",
+     "family": "EU Directive 98/69/EC",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 715/2007",
+     "family": "EU Regulation 715/2007",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 459/2012",
+     "family": "EU Regulation 459/2012",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "2. รถยนต์ที่ใช้เครื่องยนต์แบบจุด\nระเบิดด้วยประกายไฟ\n(Positive-ignition engines vehicles)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบลักษณะที่ 1\nปริมาณสารมลพิษไอเสียเฉลี่ย\nภายหลังติดเครื่องขณะเย็น\n(Type I test\nVerifying the average emission of\ntailpipe emissions after a cold start)\n- การทดสอบลักษณะที่ 2\nปริมาณคาร์บอนมอนอกไซด์\nในขณะเครื่องยนต์เดินเบา\n(Type II test\nCarbon monoxide emission test at\nidling speed)\n- การทดสอบลักษณะที่ 3\nปริมาณสารมลพิษจากห้องข้อ\nเหวี่ยง\n(Type III test\nVerifying emission of crankcase gases)\n- การทดสอบลักษณะที่ 4\nปริมาณสารมลพิษไอระเหย\n(Type IV test\nDetermination of evaporative emission)",
+     "method": "- มอก. 2540-2554 (ระดับที่ 8)\nอ้างถึง มอก. 2560-2554\n(TIS 2540-2554 (2011) (Level 8)\nRefer to TIS 2560-2554 (2011))\n- มอก. 3016-2563 (ระดับที่ 9)\n(TIS 3016-2563 (2020) (level 9))\n- มอก. 3017-2563 (ระดับที่ 10)\n(TIS 3017-2563 (2020) (level 10))\n- Directive 98/69/EC\n- Regulation (EC) No.\n715/2007\n- Commission Regulation\n(EU) No. 459/2012\n- UN Regulation No.83, the\n05 series of amendments\n(Euro 4)\n- UN Regulation No.83, the\n06 series of amendments\n(Euro 5)\n- UN Regulation No.83, the\n07 series of amendments\n(Euro 6)",
+     "standards": [
+      {
+       "raw": "มอก. 2540-2554 | TIS 2540-2554 (2011)",
+       "key": "TIS 2540",
+       "family": "TIS 2540",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2560-2554 | TIS 2560-2554 (2011)",
+       "key": "TIS 2560",
+       "family": "TIS 2560",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 3016-2563 | TIS 3016-2563 (2020)",
+       "key": "TIS 3016",
+       "family": "TIS 3016",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3017-2563 | TIS 3017-2563 (2020)",
+       "key": "TIS 3017",
+       "family": "TIS 3017",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Directive 98/69/EC",
+       "key": "EU Directive 98/69/EC",
+       "family": "EU Directive 98/69/EC",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation (EC) No.\n715/2007",
+       "key": "EU Regulation 715/2007",
+       "family": "EU Regulation 715/2007",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Commission Regulation\n(EU) No. 459/2012",
+       "key": "EU Regulation 459/2012",
+       "family": "EU Regulation 459/2012",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.83",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2540",
+     "family": "TIS 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2560",
+     "family": "TIS 2560",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 3016",
+     "family": "TIS 3016",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3017",
+     "family": "TIS 3017",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Directive 98/69/EC",
+     "family": "EU Directive 98/69/EC",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 715/2007",
+     "family": "EU Regulation 715/2007",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 459/2012",
+     "family": "EU Regulation 459/2012",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

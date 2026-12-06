@@ -1,0 +1,105 @@
+{
+ "id": 746,
+ "type": "testing",
+ "accreditation_no": "0617",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-549/3zcuMCFMOH-date_time20250707_020740.pdf/วาระ 56-1 มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี บัณฑิตวิทยาลัยร่วมด้านพลังงานและสิ่งแวดล้อม SurLab-68-549-signed.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-549/3zcuMCFMOH-date_time20250707_020740.pdf/วาระ 56-1 มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี บัณฑิตวิทยาลัยร่วมด้านพลังงานและสิ่งแวดล้อม SurLab-68-549-signed.pdf",
+  "sha256": "fa12b8276a908d0ae282c50255b44927ded1bb801e00aed7c0c8bfb50641e628",
+  "bytes": 93764
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0299",
+  "accreditation_no": "0617",
+  "issue_no": "3",
+  "valid_from": "23 มิถุนายน พ.ศ. 2568",
+  "valid_to": "16 เมษายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. ถ่านหิน\n(Coal)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Carbon\n66.39 % by weight to 83.16 %\nby weight\n- Hydrogen\n4.30 % by weight to 5.17 %\nby weight\n- Nitrogen\n0.98 % by weight to 1.51 %\nby weight",
+     "method": "- ASTM D5373-16 (Method A)",
+     "standards": [
+      {
+       "raw": "ASTM D5373-16",
+       "key": "ASTM D5373",
+       "family": "ASTM D5373",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D5373",
+     "family": "ASTM D5373",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "2. ชีวมวล\n(Biomass)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "กระถินยักษ์\n(Leucaena)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Carbon\n42.90 % by weight to 50.10 %\nby weight\n- Hydrogen\n6.05 % by weight to 6.35 % by\nweight\n- Nitrogen\n0.47 % by weight to 1.67 % by\nweight",
+     "method": "- WI-CHN-03 base on\nASTM D5373-16 (Method A)",
+     "standards": [
+      {
+       "raw": "WI-CHN-03",
+       "key": "IN-HOUSE WI-CHN-03",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D5373-16",
+       "key": "ASTM D5373",
+       "family": "ASTM D5373",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-CHN-03",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5373",
+     "family": "ASTM D5373",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

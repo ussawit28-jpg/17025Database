@@ -1,0 +1,524 @@
+{
+ "id": 801,
+ "type": "calibration",
+ "accreditation_no": "0362",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_197/DC1SK8cYJ3-date_time20261127_111110.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_197/DC1SK8cYJ3-date_time20261127_111110.pdf",
+  "sha256": "0e90147997a2a48e336a8ead2a79733ad801aa9e07b4d0c44d2d26a3e7cd0118",
+  "bytes": 169254
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0027",
+  "accreditation_no": "0362",
+  "issue_no": "4",
+  "valid_from": "23 พฤศจิกายน พ.ศ. 2569",
+  "valid_to": "20 พฤษภาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มวล (1. Mass)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Conventional mass\nClass F2\n1 mg\n2 mg\n5 mg\n10 mg\n20 mg\n50 mg\n100 mg\n200 mg\n500 mg\n1 g\n2 g\n5 g\n10 g\n20 g\n50 g",
+     "cmc": "0.020 mg\n0.020 mg\n0.020 mg\n0.025 mg\n0.030 mg\n0.040 mg\n0.050 mg\n0.060 mg\n0.080 mg\n0.10 mg\n0.12 mg\n0.16 mg\n0.20 mg\n0.25 mg\n0.30 mg",
+     "method": "Based on\nOIML R 111-1 : 2004 (E)",
+     "lines": [
+      [
+       "Conventional mass",
+       "",
+       "Based on"
+      ],
+      [
+       "Class F2",
+       "",
+       "OIML R 111-1 : 2004 (E)"
+      ],
+      [
+       "1 mg",
+       "0.020 mg",
+       ""
+      ],
+      [
+       "2 mg",
+       "0.020 mg",
+       ""
+      ],
+      [
+       "5 mg",
+       "0.020 mg",
+       ""
+      ],
+      [
+       "10 mg",
+       "0.025 mg",
+       ""
+      ],
+      [
+       "20 mg",
+       "0.030 mg",
+       ""
+      ],
+      [
+       "50 mg",
+       "0.040 mg",
+       ""
+      ],
+      [
+       "100 mg",
+       "0.050 mg",
+       ""
+      ],
+      [
+       "200 mg",
+       "0.060 mg",
+       ""
+      ],
+      [
+       "500 mg",
+       "0.080 mg",
+       ""
+      ],
+      [
+       "1 g",
+       "0.10 mg",
+       ""
+      ],
+      [
+       "2 g",
+       "0.12 mg",
+       ""
+      ],
+      [
+       "5 g",
+       "0.16 mg",
+       ""
+      ],
+      [
+       "10 g",
+       "0.20 mg",
+       ""
+      ],
+      [
+       "20 g",
+       "0.25 mg",
+       ""
+      ],
+      [
+       "50 g",
+       "0.30 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "OIML R 111-1 : 2004",
+       "key": "OIML R111-1",
+       "family": "OIML R111",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OIML R111-1",
+     "family": "OIML R111",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1. มวล (1. Mass) 2. เครื่องมือแพทย์ (2. Medical devices)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Conventional mass\nClass F2\n100 g\n200 g\n500 g\n1 kg\n2 kg\n5 kg\n10 kg\n20 kg\nInfrared Ear Thermometer\n35 °C to 41.5 °C\nBlackbody Calibrator for\nInfrared Ear Thermometer\n35 °C to 41.5 °C",
+     "cmc": "0.50 mg\n1.0 mg\n2.5 mg\n5.0 mg\n10 mg\n25 mg\n50 mg\n0.10 g\n0.10 °C\n0.080 °C",
+     "method": "Based on\nOIML R 111-1 : 2004 (E)\nComparison with\nstandard thermometer\nComparison with\nstandard blackbody\nsource which used as a\nstandard thermometer\nthrough infrared ear\nthermometer",
+     "lines": [
+      [
+       "Conventional mass",
+       "",
+       "Based on"
+      ],
+      [
+       "Class F2",
+       "",
+       "OIML R 111-1 : 2004 (E)"
+      ],
+      [
+       "100 g",
+       "0.50 mg",
+       ""
+      ],
+      [
+       "200 g",
+       "1.0 mg",
+       ""
+      ],
+      [
+       "500 g",
+       "2.5 mg",
+       ""
+      ],
+      [
+       "1 kg",
+       "5.0 mg",
+       ""
+      ],
+      [
+       "2 kg",
+       "10 mg",
+       ""
+      ],
+      [
+       "5 kg",
+       "25 mg",
+       ""
+      ],
+      [
+       "10 kg",
+       "50 mg",
+       ""
+      ],
+      [
+       "20 kg",
+       "0.10 g",
+       ""
+      ],
+      [
+       "Infrared Ear Thermometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "35 °C to 41.5 °C",
+       "0.10 °C",
+       "standard thermometer"
+      ],
+      [
+       "Blackbody Calibrator for",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Infrared Ear Thermometer",
+       "",
+       "standard blackbody"
+      ],
+      [
+       "35 °C to 41.5 °C",
+       "0.080 °C",
+       "source which used as a"
+      ],
+      [
+       "",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "",
+       "",
+       "through infrared ear"
+      ],
+      [
+       "",
+       "",
+       "thermometer"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "OIML R 111-1 : 2004",
+       "key": "OIML R111-1",
+       "family": "OIML R111",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OIML R111-1",
+     "family": "OIML R111",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. เครื่องมือแพทย์ (2. Medical devices)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Vital signs simulator\nECG simulator\nAmplitude\n0.5 mV to 2.0 mV\nInvasive blood pressure\nsignal simulator\n0 mV\n1.25 mV\n2.5 mV\n6.0 mV\nBaseline Respiration\n500 Ω to 2000 Ω\nBody temperature simulator\n1200 Ω\n1355 Ω\n3197 Ω\n3610 Ω\n16150 Ω\n18210 Ω",
+     "cmc": "9.5 μV\n6.0 μV\n9.0 μV\n12 μV\n20 μV\n0.60 Ω\n0.87 Ω\n0.47 Ω\n0.90 Ω\n0.90 Ω\n4.0 Ω\n7.0 Ω",
+     "method": "Direct measurement\nwith DC Voltage standard\nDirect measurement\nwith DC Voltage standard\nDirect measurement with\nDC Resistance standard\nDirect measurement with\nDC Resistance standard",
+     "lines": [
+      [
+       "Vital signs simulator",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "ECG simulator",
+       "",
+       "with DC Voltage standard"
+      ],
+      [
+       "Amplitude",
+       "",
+       ""
+      ],
+      [
+       "0.5 mV to 2.0 mV",
+       "9.5 μV",
+       ""
+      ],
+      [
+       "Invasive blood pressure",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "signal simulator",
+       "",
+       "with DC Voltage standard"
+      ],
+      [
+       "0 mV",
+       "6.0 μV",
+       ""
+      ],
+      [
+       "1.25 mV",
+       "9.0 μV",
+       ""
+      ],
+      [
+       "2.5 mV",
+       "12 μV",
+       ""
+      ],
+      [
+       "6.0 mV",
+       "20 μV",
+       ""
+      ],
+      [
+       "Baseline Respiration",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "500 Ω to 2000 Ω",
+       "0.60 Ω",
+       "DC Resistance standard"
+      ],
+      [
+       "Body temperature simulator",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "1200 Ω",
+       "0.87 Ω",
+       "DC Resistance standard"
+      ],
+      [
+       "1355 Ω",
+       "0.47 Ω",
+       ""
+      ],
+      [
+       "3197 Ω",
+       "0.90 Ω",
+       ""
+      ],
+      [
+       "3610 Ω",
+       "0.90 Ω",
+       ""
+      ],
+      [
+       "16150 Ω",
+       "4.0 Ω",
+       ""
+      ],
+      [
+       "18210 Ω",
+       "7.0 Ω",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement\nwith DC Voltage standard\nDirect measurement\nwith DC Voltage standard\nDirect measurement with\nDC Resistance standard\nDirect measurement with\nDC Resistance standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "3. อุณหภูมิ (3. Temperature) 4. ความดัน (4. Pressure) 5. ไฟฟ้า (5. Electrical) 6. การไหล (6. Flow)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Temperature indicator with sensor\nResistance thermometer\n-20 °C to 120 °C\nPressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n-67 kPa to 0 kPa\n> 0 kPa to 200 kPa\nMeasuring Instrument\nDC Voltage\n0 mV to < 330 mV\n0.33 V to < 3.3 V\n3.3 V to < 33 V\nGas flow meter\nFlow rate\n1 L/min to 10 L/min",
+     "cmc": "0.035 ºC\n0.060 kPa\n0.072 kPa\n47 µV/V + 3.0 µV\n47 µV/V + 58 µV\n47 µV/V + 0.59 mV\n2 %",
+     "method": "TWA 4009-2024\nDKD R 6-1 (Sequence A)\nPressure medium : N2, air\nEURAMET cg-15\nComparison with standard\nflow meter",
+     "lines": [
+      [
+       "Temperature indicator with sensor",
+       "",
+       "TWA 4009-2024"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-20 °C to 120 °C",
+       "0.035 ºC",
+       ""
+      ],
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD R 6-1 (Sequence A)"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "Pressure medium : N2, air"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "-67 kPa to 0 kPa",
+       "0.060 kPa",
+       ""
+      ],
+      [
+       "> 0 kPa to 200 kPa",
+       "0.072 kPa",
+       ""
+      ],
+      [
+       "Measuring Instrument",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "DC Voltage",
+       "",
+       ""
+      ],
+      [
+       "0 mV to < 330 mV",
+       "47 µV/V + 3.0 µV",
+       ""
+      ],
+      [
+       "0.33 V to < 3.3 V",
+       "47 µV/V + 58 µV",
+       ""
+      ],
+      [
+       "3.3 V to < 33 V",
+       "47 µV/V + 0.59 mV",
+       ""
+      ],
+      [
+       "Gas flow meter",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "Flow rate",
+       "",
+       "flow meter"
+      ],
+      [
+       "1 L/min to 10 L/min",
+       "2 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EURAMET cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TWA 4009-2024",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    },
+    {
+     "key": "EURAMET cg-15",
+     "family": "EURAMET cg-15",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

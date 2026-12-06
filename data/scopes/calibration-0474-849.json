@@ -1,0 +1,205 @@
+{
+ "id": 849,
+ "type": "calibration",
+ "accreditation_no": "0474",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-704/3P8yyMg1C4-date_time20251208_021229.pdf/Scope_Volchatex CAL-66-375.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-704/3P8yyMg1C4-date_time20251208_021229.pdf/Scope_Volchatex CAL-66-375.pdf",
+  "sha256": "2bb6da2d230b921740e72cbb8b9c5512e2b54d6b4c83177555f5c76afb832726",
+  "bytes": 168511
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0090",
+  "accreditation_no": "0474",
+  "issue_no": "1",
+  "valid_from": "19 มกราคม พ.ศ. 2567",
+  "valid_to": "18 มกราคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Airborne Particle Counter\nSampling Flow Rate Error\n2.83 l/min\n28.3 l/min\nSize Setting Error\n0.2 µm\n0.24 µm\n0.3 µm\n0.35 µm\n0.5 µm\n0.7 µm\n1.0 µm\n2.5 µm\n3.0 µm\n5.0 µm\n10.0 µm",
+     "cmc": "0.020 l/min\n0.20 l/min\n0.0045 µm\n0.0055 µm\n0.0065 µm\n0.0075 µm\n0.0075 µm\n0.010 µm\n0.015 µm\n0.030 µm\n0.040 µm\n0.085 µm\n0.25 µm",
+     "method": "ISO 21501-4 : 2018",
+     "lines": [
+      [
+       "Airborne Particle Counter",
+       "",
+       ""
+      ],
+      [
+       "Sampling Flow Rate Error",
+       "",
+       "ISO 21501-4 : 2018"
+      ],
+      [
+       "2.83 l/min",
+       "0.020 l/min",
+       ""
+      ],
+      [
+       "28.3 l/min",
+       "0.20 l/min",
+       ""
+      ],
+      [
+       "Size Setting Error",
+       "",
+       ""
+      ],
+      [
+       "0.2 µm",
+       "0.0045 µm",
+       ""
+      ],
+      [
+       "0.24 µm",
+       "0.0055 µm",
+       ""
+      ],
+      [
+       "0.3 µm",
+       "0.0065 µm",
+       ""
+      ],
+      [
+       "0.35 µm",
+       "0.0075 µm",
+       ""
+      ],
+      [
+       "0.5 µm",
+       "0.0075 µm",
+       ""
+      ],
+      [
+       "0.7 µm",
+       "0.010 µm",
+       ""
+      ],
+      [
+       "1.0 µm",
+       "0.015 µm",
+       ""
+      ],
+      [
+       "2.5 µm",
+       "0.030 µm",
+       ""
+      ],
+      [
+       "3.0 µm",
+       "0.040 µm",
+       ""
+      ],
+      [
+       "5.0 µm",
+       "0.085 µm",
+       ""
+      ],
+      [
+       "10.0 µm",
+       "0.25 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 21501-4 : 2018",
+       "key": "ISO 21501-4",
+       "family": "ISO 21501",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Airborne Particle Counter\nCounting Efficiency\n0.2 µm\n0.3 µm\n0.5 µm\nSize Resolution\n0.24 µm\n0.35 µm\n0.7 µm",
+     "cmc": "4.0 %\n4.0 %\n4.0 %\n3.0 %\n3.0 %\n3.0 %",
+     "method": "ISO 21501-4 : 2018\nISO 21501-4 : 2018",
+     "lines": [
+      [
+       "Airborne Particle Counter",
+       "",
+       ""
+      ],
+      [
+       "Counting Efficiency",
+       "",
+       "ISO 21501-4 : 2018"
+      ],
+      [
+       "0.2 µm",
+       "4.0 %",
+       ""
+      ],
+      [
+       "0.3 µm",
+       "4.0 %",
+       ""
+      ],
+      [
+       "0.5 µm",
+       "4.0 %",
+       ""
+      ],
+      [
+       "Size Resolution",
+       "",
+       "ISO 21501-4 : 2018"
+      ],
+      [
+       "0.24 µm",
+       "3.0 %",
+       ""
+      ],
+      [
+       "0.35 µm",
+       "3.0 %",
+       ""
+      ],
+      [
+       "0.7 µm",
+       "3.0 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 21501-4 : 2018",
+       "key": "ISO 21501-4",
+       "family": "ISO 21501",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 21501-4",
+     "family": "ISO 21501",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

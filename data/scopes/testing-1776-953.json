@@ -1,0 +1,314 @@
+{
+ "id": 953,
+ "type": "testing",
+ "accreditation_no": "1776",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-032/jGfBjZcSqm-date_time20240702_030717..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-032/jGfBjZcSqm-date_time20240702_030717..pdf",
+  "sha256": "724f7e864bb7603a57ead944b8acb5e3a17ad3940720543cedc0ee74a18b6c3c",
+  "bytes": 104807
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0190",
+  "accreditation_no": "1776",
+  "issue_no": "1",
+  "valid_from": "24 มิถุนายน พ.ศ. 2567",
+  "valid_to": "23 มิถุนายน พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "1. สารส้มชนิดที่ 1 อะลูมิเนียมซัลเฟต\nชั้นคุณภาพ 1 และชั้นคุณภาพ 2\n(Alum type 1 aluminium sulphate :\nquality class 1 and class 2)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเป็นกรด-ด่าง\n(pH)\nไม่น้อยกว่า 2.8\n(minimum 2.8)",
+     "method": "- มอก. 165-2554 ข้อ 8.3\n(TIS 165-2554 (2011) clause 8.3)",
+     "standards": [
+      {
+       "raw": "มอก. 165-2554 | TIS 165-2554 (2011)",
+       "key": "TIS 165",
+       "family": "TIS 165",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- อะลูมินา (คำนวณเป็น Al2O3)\n(Alumina (calculated as Al2O3))\nไม่น้อยกว่าร้อยละ 16.0 โดยมวล\n(minimum 16.0% (m/m))",
+     "method": "- WI-LAB-001 based on\nมอก. 165-2554 ข้อ 8.4\n(WI-LAB-001 based on TIS 165-2554 (2011)\nclause 8.4)",
+     "standards": [
+      {
+       "raw": "WI-LAB-001",
+       "key": "IN-HOUSE WI-LAB-001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 165-2554 | TIS 165-2554 (2011)",
+       "key": "TIS 165",
+       "family": "TIS 165",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 165",
+     "family": "TIS 165",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-LAB-001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "2. สารส้มน้ำชนิดที่ 1 อะลูมิเนียม\nซัลเฟต ชั้นคุณภาพ 1 และชั้น\nคุณภาพ 2\n(Liquid alum type 1 aluminium\nsulphate : quality class 1 and class 2)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเป็นกรด-ด่าง\n(pH)\nไม่น้อยกว่า 2.8\n(minimum 2.8)",
+     "method": "- มอก. 165-2554 ข้อ 8.3\n(TIS 165-2554 (2011) clause 8.3)",
+     "standards": [
+      {
+       "raw": "มอก. 165-2554 | TIS 165-2554 (2011)",
+       "key": "TIS 165",
+       "family": "TIS 165",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- อะลูมินา (คำนวณเป็น Al2O3)\n(Alumina (calculated as Al2O3))\nไม่น้อยกว่าร้อยละ 8.0 โดยมวล\n(minimum 8.0% (m/m))",
+     "method": "- WI-LAB-001 based on\nมอก. 165-2554 ข้อ 8.4\n(WI-LAB-001 based on TIS 165-2554 (2011)\nclause 8.4)",
+     "standards": [
+      {
+       "raw": "WI-LAB-001",
+       "key": "IN-HOUSE WI-LAB-001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 165-2554 | TIS 165-2554 (2011)",
+       "key": "TIS 165",
+       "family": "TIS 165",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 165",
+     "family": "TIS 165",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-LAB-001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "3. สารส้มชนิดที่ 1 อะลูมิเนียมซัลเฟต\nชั้นคุณภาพ 1 ชั้นคุณภาพ 2 และ\nชั้นคุณภาพ 3\n(Alum type 1 aluminium sulphate :\nquality class 1, class 2 and class 3)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- สารที่ไม่ละลายในน้ำ\n(Insoluble substances in water)\nไม่เกินร้อยละ 0.3 โดยมวล\n(minimum 0.3% (m/m))",
+     "method": "- มอก. 165-2554 ข้อ 8.2\n(TIS 165-2554 (2011) clause 8.2)",
+     "standards": [
+      {
+       "raw": "มอก. 165-2554 | TIS 165-2554 (2011)",
+       "key": "TIS 165",
+       "family": "TIS 165",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 165",
+     "family": "TIS 165",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "4. สารส้มน้ำชนิดที่ 1 อะลูมิเนียม\nซัลเฟต ชั้นคุณภาพ 1 ชั้น\nคุณภาพ 2 และชั้นคุณภาพ 3\n(Liquid alum type 1 aluminium sulphate\n: quality class 1, class 2 and class 3)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- สารที่ไม่ละลายในน้ำ\n(Insoluble substances in water)\nไม่เกินร้อยละ 0.15 โดยมวล\n(minimum 0.15% (m/m))",
+     "method": "- มอก. 165-2554 ข้อ 8.2\n(TIS 165-2554 (2011) clause 8.2)",
+     "standards": [
+      {
+       "raw": "มอก. 165-2554 | TIS 165-2554 (2011)",
+       "key": "TIS 165",
+       "family": "TIS 165",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 165",
+     "family": "TIS 165",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "5. สารส้มชนิดที่ 3 แอมโมเนียมอะลัม\n(Alum type 3 aluminium alum)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- สารที่ไม่ละลายในน้ำ\n(Insoluble substances in water)\nไม่เกินร้อยละ 0.02 โดยมวล\n(minimum 0.02% (m/m))",
+     "method": "- มอก. 165-2554 ข้อ 8.2\n(TIS 165-2554 (2011) clause 8.2)",
+     "standards": [
+      {
+       "raw": "มอก. 165-2554 | TIS 165-2554 (2011)",
+       "key": "TIS 165",
+       "family": "TIS 165",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ปริมาณแอมโมเนียมอะลัม\n(Aluminium alum)\nไม่น้อยกว่าร้อยละ 98.0 โดยมวล\n(minimum 98.0% (m/m))",
+     "method": "- มอก. 165-2554 ข้อ 8.14\n(TIS 165-2554 (2011) clause 8.14)",
+     "standards": [
+      {
+       "raw": "มอก. 165-2554 | TIS 165-2554 (2011)",
+       "key": "TIS 165",
+       "family": "TIS 165",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 165",
+     "family": "TIS 165",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "6. กรดซัลฟิวริก\n(Sulphuric acid)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความเข้มข้นของกรดซัลฟิวริก\n(Concentration of sulphuric acid)\nไม่น้อยกว่าร้อยละ 98.0 โดยมวล\n(minimum 98.0% (m/m))",
+     "method": "- มอก. 41-2554 ข้อ 8.2\n(TIS 41-2554 (2011) clause 8.2)",
+     "standards": [
+      {
+       "raw": "มอก. 41-2554 | TIS 41-2554 (2011)",
+       "key": "TIS 41",
+       "family": "TIS 41",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 41",
+     "family": "TIS 41",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "7. คลอรีนเหลว\n(Liquid chlorine)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความบริสุทธิ์\n(Purity)\nไม่น้อยกว่าร้อยละ 99.5 โดยปริมาตร\n(minimum 99.5% by volume)",
+     "method": "- มอก. 207-2562 ข้อ 3.2 อ้างถึง\nJIS K 1102 : 2000\n(TIS 207-2562 (2019) clause 3.2 refer to\nJIS K 1102 : 2000)",
+     "standards": [
+      {
+       "raw": "มอก. 207-2562 | TIS 207-2562 (2019)",
+       "key": "TIS 207",
+       "family": "TIS 207",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS K 1102 : 2000",
+       "key": "JIS K1102",
+       "family": "JIS K1102",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 207",
+     "family": "TIS 207",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS K1102",
+     "family": "JIS K1102",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "น้ำทิ้ง และน้ำใต้ดิน\n(Wastewater and ground water)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความเป็นกรด-ด่าง\n(pH)\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA, WEF,\n24th edition, 2023, part 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA, WEF,\n24th edition, 2023, part 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

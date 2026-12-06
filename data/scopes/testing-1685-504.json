@@ -1,0 +1,70 @@
+{
+ "id": 504,
+ "type": "testing",
+ "accreditation_no": "1685",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-113/u2YDQMjAfC-date_time20260522_040518.pdf/ทดสอบ 1685.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-113/u2YDQMjAfC-date_time20260522_040518.pdf/ทดสอบ 1685.pdf",
+  "sha256": "a90c5e0216ec96a77d0d49a4a768d129c519be91b6515824d779a38eaad5c523",
+  "bytes": 147129
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0093",
+  "accreditation_no": "1685",
+  "issue_no": "1",
+  "valid_to": "18 ธันวาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "น้ำตาลทรายขาว และ\nน้ำตาลทรายขาวบริสุทธิ์\n(White sugar and refined sugar)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Polarisation\n99.50 oZ to 100.00 oZ",
+     "method": "- ICUMSA Method GS2/3-1 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/3-1 (2011)",
+       "key": "ICUMSA GS-2/3-1",
+       "family": "ICUMSA GS-2/3-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Colour\nnot exceeding 50 IU",
+     "method": "- ICUMSA Method GS2/3-10 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/3-10 (2011)",
+       "key": "ICUMSA GS-2/3-10",
+       "family": "ICUMSA GS-2/3-10",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2/3-1",
+     "family": "ICUMSA GS-2/3-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-10",
+     "family": "ICUMSA GS-2/3-10",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

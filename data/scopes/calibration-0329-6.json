@@ -1,0 +1,1386 @@
+{
+ "id": 6,
+ "type": "calibration",
+ "accreditation_no": "0329",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_036/JrRuMY0rho-date_time20260831_080855.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_036/JrRuMY0rho-date_time20260831_080855.pdf",
+  "sha256": "fabced9a44ee07be4293cfcea2e4fdda83e498a3154805df88d9185cf8390544",
+  "bytes": 274553
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 7,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0009",
+  "accreditation_no": "0329",
+  "issue_no": "3",
+  "valid_from": "21 สิงหาคม พ.ศ. 2569",
+  "valid_to": "11 กรกฎาคม พ.ศ. 2574",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 7,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Roughness Specimen",
+     "method": "Based on",
+     "lines": [
+      [
+       "Roughness Specimen",
+       "",
+       "Based on"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "Arithmetical mean deviation of",
+     "method": "ISO 4287 : 1997",
+     "lines": [
+      [
+       "Arithmetical mean deviation of",
+       "",
+       "ISO 4287 : 1997"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 4287 : 1997",
+       "key": "ISO 4287",
+       "family": "ISO 4287",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "the roughness profile",
+     "method": "ISO 4288 : 1996",
+     "lines": [
+      [
+       "the roughness profile",
+       "",
+       "ISO 4288 : 1996"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 4288 : 1996",
+       "key": "ISO 4288",
+       "family": "ISO 4288",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "0.3 µm to 4 µm",
+     "lines": [
+      [
+       "0.3 µm to 4 µm",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "Ra",
+     "cmc": "√0.0512 + (0.008 Zm)2 µm",
+     "method": "Zm : measured value\nin µm",
+     "lines": [
+      [
+       "Ra",
+       "√0.0512 + (0.008 Zm)2 µm",
+       "Zm : measured value"
+      ],
+      [
+       "",
+       "",
+       "in µm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Zm : measured value\nin µm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "Maximum height of the",
+     "lines": [
+      [
+       "Maximum height of the",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "roughness profile",
+     "lines": [
+      [
+       "roughness profile",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "1 µm to 20 µm",
+     "lines": [
+      [
+       "1 µm to 20 µm",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "Rz",
+     "cmc": "√0.0932 + (0.011 Zm)2 µm",
+     "method": "Zm : measured value",
+     "lines": [
+      [
+       "Rz",
+       "√0.0932 + (0.011 Zm)2 µm",
+       "Zm : measured value"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Zm : measured value",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "method": "in µm",
+     "lines": [
+      [
+       "",
+       "",
+       "in µm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "in µm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "Mean width of the roughness",
+     "lines": [
+      [
+       "Mean width of the roughness",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "profile elements",
+     "lines": [
+      [
+       "profile elements",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "15 µm up to 100 µm",
+     "lines": [
+      [
+       "15 µm up to 100 µm",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "Rsm",
+     "cmc": "√0.7012 + (0.001 Xm)2 µm",
+     "method": "Xm : measured value",
+     "lines": [
+      [
+       "Rsm",
+       "√0.7012 + (0.001 Xm)2 µm",
+       "Xm : measured value"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Xm : measured value",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "method": "in µm",
+     "lines": [
+      [
+       "",
+       "",
+       "in µm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "in µm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Depth Reference Specimen",
+     "method": "Based on",
+     "lines": [
+      [
+       "Depth Reference Specimen",
+       "",
+       "Based on"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Depth 1 µm to 22 µm",
+     "cmc": "0.054 µm",
+     "method": "ISO 5436-1 : 2000",
+     "lines": [
+      [
+       "Depth 1 µm to 22 µm",
+       "0.054 µm",
+       "ISO 5436-1 : 2000"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 5436-1 : 2000",
+       "key": "ISO 5436-1",
+       "family": "ISO 5436",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Hemisphere / Master ball",
+     "method": "Based on",
+     "lines": [
+      [
+       "Hemisphere / Master ball",
+       "",
+       "Based on"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "1 mm to 300 mm",
+     "cmc": "√(0.029)2+(0.012 R)2 µm",
+     "method": "ISO 4291 : 1985",
+     "lines": [
+      [
+       "1 mm to 300 mm",
+       "√(0.029)2+(0.012 R)2 µm",
+       "ISO 4291 : 1985"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 4291 : 1985",
+       "key": "ISO 4291",
+       "family": "ISO 4291",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "method": "R : Roundness in µm",
+     "lines": [
+      [
+       "",
+       "",
+       "R : Roundness in µm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "R : Roundness in µm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Coordinate measuring machine (CMM)",
+     "method": "ISO 10360-2 : 2009",
+     "lines": [
+      [
+       "Coordinate measuring machine (CMM)",
+       "",
+       "ISO 10360-2 : 2009"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 10360-2 : 2009",
+       "key": "ISO 10360-2",
+       "family": "ISO 10360",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Measuring volume (mm3)",
+     "lines": [
+      [
+       "Measuring volume (mm3)",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "XYZ up to (850 × 1 000 × 600)",
+     "lines": [
+      [
+       "XYZ up to (850 × 1 000 × 600)",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Length measurement error",
+     "cmc": "√(0.305)2+(0.0033 L)2 µm",
+     "method": "L : length",
+     "lines": [
+      [
+       "Length measurement error",
+       "√(0.305)2+(0.0033 L)2 µm",
+       "L : length"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "L : length",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "with zero ram axis stylus tip",
+     "method": "measurement in mm",
+     "lines": [
+      [
+       "with zero ram axis stylus tip",
+       "",
+       "measurement in mm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "measurement in mm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "offset (E0)",
+     "lines": [
+      [
+       "offset (E0)",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Length measurement error",
+     "cmc": "√(0.305)2+(0.0033 L)2 µm",
+     "method": "L : length",
+     "lines": [
+      [
+       "Length measurement error",
+       "√(0.305)2+(0.0033 L)2 µm",
+       "L : length"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "L : length",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "with ram axis stylus tip offset",
+     "method": "measurement in mm",
+     "lines": [
+      [
+       "with ram axis stylus tip offset",
+       "",
+       "measurement in mm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "measurement in mm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "of 150 mm (E150)",
+     "lines": [
+      [
+       "of 150 mm (E150)",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Repeatability range of the",
+     "cmc": "0.42 µm",
+     "lines": [
+      [
+       "Repeatability range of the",
+       "0.42 µm",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "length measurement error (R0)",
+     "lines": [
+      [
+       "length measurement error (R0)",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Single stylus form error (PFTU)",
+     "cmc": "0.49 µm",
+     "method": "ISO 10360-5 : 2010",
+     "lines": [
+      [
+       "Single stylus form error (PFTU)",
+       "0.49 µm",
+       "ISO 10360-5 : 2010"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 10360-5 : 2010",
+       "key": "ISO 10360-5",
+       "family": "ISO 10360",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "method": "clause 6.2",
+     "lines": [
+      [
+       "",
+       "",
+       "clause 6.2"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "clause 6.2",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Contour stylus instrument",
+     "method": "Based on",
+     "lines": [
+      [
+       "Contour stylus instrument",
+       "",
+       "Based on"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Detector Z–axis up to 60 mm",
+     "method": "ISO 12179 : 2000",
+     "lines": [
+      [
+       "Detector Z–axis up to 60 mm",
+       "",
+       "ISO 12179 : 2000"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 12179 : 2000",
+       "key": "ISO 12179",
+       "family": "ISO 12179",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "X–axis up to 200 mm",
+     "lines": [
+      [
+       "X–axis up to 200 mm",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Radius of master ball unit",
+     "cmc": "0.90 µm",
+     "lines": [
+      [
+       "Radius of master ball unit",
+       "0.90 µm",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Z–axis measuring accuracy",
+     "cmc": "√1.22+(5.0 ×10-3 Hm)2 µm",
+     "method": "𝐻𝑚 : Height in mm",
+     "lines": [
+      [
+       "Z–axis measuring accuracy",
+       "√1.22+(5.0 ×10-3 Hm)2 µm",
+       "𝐻𝑚 : Height in mm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "𝐻𝑚 : Height in mm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Straightness of drive unit",
+     "cmc": "√0.182+(2.0×10-3 l)2µm",
+     "method": "𝑙 : length in mm",
+     "lines": [
+      [
+       "Straightness of drive unit",
+       "√0.182+(2.0×10-3 l)2µm",
+       "𝑙 : length in mm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "𝑙 : length in mm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "X-axis measuring accuracy",
+     "cmc": "√3.12+(4.0×10-5 Xm)2µm",
+     "method": "𝑋𝑚 : length in mm",
+     "lines": [
+      [
+       "X-axis measuring accuracy",
+       "√3.12+(4.0×10-5 Xm)2µm",
+       "𝑋𝑚 : length in mm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "𝑋𝑚 : length in mm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Surface roughness stylus",
+     "method": "Based on",
+     "lines": [
+      [
+       "Surface roughness stylus",
+       "",
+       "Based on"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "instrument",
+     "method": "ISO 12179 : 2000",
+     "lines": [
+      [
+       "instrument",
+       "",
+       "ISO 12179 : 2000"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 12179 : 2000",
+       "key": "ISO 12179",
+       "family": "ISO 12179",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Detector Z–axis up to 1 000 µm",
+     "lines": [
+      [
+       "Detector Z–axis up to 1 000 µm",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "X–axis up to 200 mm",
+     "lines": [
+      [
+       "X–axis up to 200 mm",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Ra",
+     "cmc": "√0.0242+(0.0090 Zm)2 µm",
+     "method": "𝑍𝑚 : measured value\nin µm",
+     "lines": [
+      [
+       "Ra",
+       "√0.0242+(0.0090 Zm)2 µm",
+       "𝑍𝑚 : measured value"
+      ],
+      [
+       "",
+       "",
+       "in µm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "𝑍𝑚 : measured value\nin µm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Rz",
+     "cmc": "√0.0382+(0.014 Zm)2 µm",
+     "method": "𝑍𝑚 : measured value\nin µm",
+     "lines": [
+      [
+       "Rz",
+       "√0.0382+(0.014 Zm)2 µm",
+       "𝑍𝑚 : measured value"
+      ],
+      [
+       "",
+       "",
+       "in µm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "𝑍𝑚 : measured value\nin µm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Rsm",
+     "cmc": "√0.7012+(0.0001 Xm)2 µm",
+     "method": "𝑋𝑚 : measured value\nin µm",
+     "lines": [
+      [
+       "Rsm",
+       "√0.7012+(0.0001 Xm)2 µm",
+       "𝑋𝑚 : measured value"
+      ],
+      [
+       "",
+       "",
+       "in µm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "𝑋𝑚 : measured value\nin µm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "d",
+     "cmc": "0.053 µm",
+     "lines": [
+      [
+       "d",
+       "0.053 µm",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "Roundness tester",
+     "method": "Based on",
+     "lines": [
+      [
+       "Roundness tester",
+       "",
+       "Based on"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "Perform the calibration of",
+     "method": "JIS B 7451 : 1997",
+     "lines": [
+      [
+       "Perform the calibration of",
+       "",
+       "JIS B 7451 : 1997"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7451 : 1997",
+       "key": "JIS B7451",
+       "family": "JIS B7451",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "detector ± 1 000 µm",
+     "lines": [
+      [
+       "detector ± 1 000 µm",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "Z–axis up to 400 mm",
+     "lines": [
+      [
+       "Z–axis up to 400 mm",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "R–axis up to 300 mm",
+     "lines": [
+      [
+       "R–axis up to 300 mm",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "Rotational accuracy in radius",
+     "cmc": "√ 2 2\n(0.019)+ (0.012 R) µm",
+     "method": "𝑅 : Roundness in µm",
+     "lines": [
+      [
+       "Rotational accuracy in radius",
+       "√ 2 2 (0.019)+ (0.012 R) µm",
+       "𝑅 : Roundness in µm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "𝑅 : Roundness in µm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "direction",
+     "lines": [
+      [
+       "direction",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "Rotational accuracy in axial",
+     "cmc": "0.035 µm",
+     "lines": [
+      [
+       "Rotational accuracy in axial",
+       "0.035 µm",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "direction",
+     "lines": [
+      [
+       "direction",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "Straightness of column–axis",
+     "cmc": "√ 2 -3 2\n(0.27)+ (1.0×10 l) µm",
+     "method": "𝑙 : length in mm",
+     "lines": [
+      [
+       "Straightness of column–axis",
+       "√ 2 -3 2 (0.27)+ (1.0×10 l) µm",
+       "𝑙 : length in mm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "𝑙 : length in mm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "Parallelism of column and",
+     "cmc": "√(0.081)2+(4.0×10-3 l)2 µm",
+     "method": "𝑙 : length in mm",
+     "lines": [
+      [
+       "Parallelism of column and",
+       "√(0.081)2+(4.0×10-3 l)2 µm",
+       "𝑙 : length in mm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "𝑙 : length in mm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "rotating axis",
+     "lines": [
+      [
+       "rotating axis",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "Straightness of arm–axis",
+     "cmc": "√(0.077)2+(6.2 ×10-3 l)2 µm",
+     "method": "𝑙 : length in mm",
+     "lines": [
+      [
+       "Straightness of arm–axis",
+       "√(0.077)2+(6.2 ×10-3 l)2 µm",
+       "𝑙 : length in mm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "𝑙 : length in mm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "Parallelism of arm–axis and",
+     "cmc": "√(0.21)2+(0.024 l)2 µm",
+     "method": "𝑙 : length in mm",
+     "lines": [
+      [
+       "Parallelism of arm–axis and",
+       "√(0.21)2+(0.024 l)2 µm",
+       "𝑙 : length in mm"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "𝑙 : length in mm",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "rotating axis",
+     "lines": [
+      [
+       "rotating axis",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "Roundness tester (Cont.)",
+     "method": "Based on",
+     "lines": [
+      [
+       "Roundness tester (Cont.)",
+       "",
+       "Based on"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "Perform the calibration of",
+     "method": "JIS B 7451 : 1997",
+     "lines": [
+      [
+       "Perform the calibration of",
+       "",
+       "JIS B 7451 : 1997"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7451 : 1997",
+       "key": "JIS B7451",
+       "family": "JIS B7451",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "detector ± 1 000 µm",
+     "lines": [
+      [
+       "detector ± 1 000 µm",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "Z–axis up to 400 mm",
+     "lines": [
+      [
+       "Z–axis up to 400 mm",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "R–axis up to 300 mm",
+     "lines": [
+      [
+       "R–axis up to 300 mm",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "Relative Error of Measured",
+     "cmc": "0.078 µm",
+     "lines": [
+      [
+       "Relative Error of Measured",
+       "0.078 µm",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "magnification",
+     "lines": [
+      [
+       "magnification",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 4287",
+     "family": "ISO 4287",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 4288",
+     "family": "ISO 4288",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 5436-1",
+     "family": "ISO 5436",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 4291",
+     "family": "ISO 4291",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 10360-2",
+     "family": "ISO 10360",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 10360-5",
+     "family": "ISO 10360",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 12179",
+     "family": "ISO 12179",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7451",
+     "family": "JIS B7451",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

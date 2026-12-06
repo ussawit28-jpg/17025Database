@@ -1,0 +1,1031 @@
+{
+ "id": 661,
+ "type": "calibration",
+ "accreditation_no": "0355",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-420/mOXnlQ81SP-date_time20250403_020408.pdf/scope_EAcc_C0355 Issue2_CAL-65-370_2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-420/mOXnlQ81SP-date_time20250403_020408.pdf/scope_EAcc_C0355 Issue2_CAL-65-370_2.pdf",
+  "sha256": "34afd4955fb4aa18125d2d66f24d01763d7f246667c0a7c8eaa36e0f994939b9",
+  "bytes": 210284
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 8,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0230",
+  "accreditation_no": "0355",
+  "issue_no": "2",
+  "valid_from": "25 พฤษภาคม พ.ศ. 2566",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 7,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 8,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. ไฟฟ้า (1. Electrical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Measuring Instrument\nDC voltage\n0 mV to < 330 mV\n0.33 V to < 3.3 V\n3.3 V to < 33 V\n33 V to < 330 V\n330 V to 1 000 V\nAC voltage\n@ 10 Hz to < 45 Hz\n1 mV to < 33 mV\n33 mV to < 330 mV\n330 mV to < 3.3 V\n3.3 V to 33 V\n@ 45 Hz to 10 kHz\n1 mV to < 33 mV\n33 mV to < 330 mV\n330 mV to < 3.3 V\n3.3 V to 33 V",
+     "cmc": "24 µV/V + 2.0 µV\n17 µV/V + 13 µV\n14 µV/V + 0.10 mV\n24 µV/V + 1.0 mV\n21 µV/V + 2.0 mV\n0.93 mV/V + 7.0 µV\n0.35 mV/V + 9.0 µV\n0.80 mV/V + 2.7 mV\n0.35 mV/V + 0.80 mV\n0.18 mV/V + 7.0 µV\n0.18 mV/V + 9.0 µV\n0.18 mV/V + 70 µV\n0.18 mV/V + 0.70 mV",
+     "method": "Direct measurement\nwith DC voltage standard\nDirect measurement\nwith AC voltage standard",
+     "lines": [
+      [
+       "Measuring Instrument",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "DC voltage",
+       "",
+       "with DC voltage standard"
+      ],
+      [
+       "0 mV to < 330 mV",
+       "24 µV/V + 2.0 µV",
+       ""
+      ],
+      [
+       "0.33 V to < 3.3 V",
+       "17 µV/V + 13 µV",
+       ""
+      ],
+      [
+       "3.3 V to < 33 V",
+       "14 µV/V + 0.10 mV",
+       ""
+      ],
+      [
+       "33 V to < 330 V",
+       "24 µV/V + 1.0 mV",
+       ""
+      ],
+      [
+       "330 V to 1 000 V",
+       "21 µV/V + 2.0 mV",
+       ""
+      ],
+      [
+       "AC voltage",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "@ 10 Hz to < 45 Hz",
+       "",
+       "with AC voltage standard"
+      ],
+      [
+       "1 mV to < 33 mV",
+       "0.93 mV/V + 7.0 µV",
+       ""
+      ],
+      [
+       "33 mV to < 330 mV",
+       "0.35 mV/V + 9.0 µV",
+       ""
+      ],
+      [
+       "330 mV to < 3.3 V",
+       "0.80 mV/V + 2.7 mV",
+       ""
+      ],
+      [
+       "3.3 V to 33 V",
+       "0.35 mV/V + 0.80 mV",
+       ""
+      ],
+      [
+       "@ 45 Hz to 10 kHz",
+       "",
+       ""
+      ],
+      [
+       "1 mV to < 33 mV",
+       "0.18 mV/V + 7.0 µV",
+       ""
+      ],
+      [
+       "33 mV to < 330 mV",
+       "0.18 mV/V + 9.0 µV",
+       ""
+      ],
+      [
+       "330 mV to < 3.3 V",
+       "0.18 mV/V + 70 µV",
+       ""
+      ],
+      [
+       "3.3 V to 33 V",
+       "0.18 mV/V + 0.70 mV",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement\nwith DC voltage standard\nDirect measurement\nwith AC voltage standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1.ไฟฟ้า (1. Electrical)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Measuring Instrument\nAC voltage (Cont.)\n@ > 10 kHz to 20 kHz\n1 mV to < 33 mV\n33 mV to < 330 mV\n330 mV to < 3.3 V\n3.3 V to 33 V\n33 V to < 330 V\n@ > 20 kHz to 50 kHz\n1 mV to < 33 mV\n33 mV to < 330 mV\n330 mV to < 3.3 V\n3.3 V to 33 V\n33 V to < 330 V\n@ > 50 kHz to 100 kHz\n1 mV to < 33 mV\n33 mV to < 330 mV\n330 mV to < 3.3 V\n3.3 V to 33 V\n33 V to < 330 V\n@ 45 Hz to 1 kHz\n33 V to < 330 V\n330 V to 750 V",
+     "cmc": "0.24 mV/V + 7.0 µV\n0.20 mV/V + 9.0 µV\n0.23 mV/V + 70 µV\n0.29 mV/V + 0.70 mV\n0.30 mV/V + 7.0 mV\n1.2 mV/V + 7.0 µV\n0.41 mV/V + 9.0 µV\n0.35 mV/V + 60 µV\n0.41 mV/V + 0.70 mV\n0.36 mV/V + 8.0 mV\n4.1 mV/V + 14 µV\n0.93 mV/V + 37 µV\n0.81 mV/V + 0.15 mV\n1.1 mV/V + 1.9 mV\n2.4 mV/V + 58 mV\n0.23 mV/V + 3.0 mV\n0.37 mV/V + 14 mV",
+     "method": "Direct measurement\nwith AC voltage standard",
+     "lines": [
+      [
+       "Measuring Instrument",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "AC voltage (Cont.)",
+       "",
+       "with AC voltage standard"
+      ],
+      [
+       "@ > 10 kHz to 20 kHz",
+       "",
+       ""
+      ],
+      [
+       "1 mV to < 33 mV",
+       "0.24 mV/V + 7.0 µV",
+       ""
+      ],
+      [
+       "33 mV to < 330 mV",
+       "0.20 mV/V + 9.0 µV",
+       ""
+      ],
+      [
+       "330 mV to < 3.3 V",
+       "0.23 mV/V + 70 µV",
+       ""
+      ],
+      [
+       "3.3 V to 33 V",
+       "0.29 mV/V + 0.70 mV",
+       ""
+      ],
+      [
+       "33 V to < 330 V",
+       "0.30 mV/V + 7.0 mV",
+       ""
+      ],
+      [
+       "@ > 20 kHz to 50 kHz",
+       "",
+       ""
+      ],
+      [
+       "1 mV to < 33 mV",
+       "1.2 mV/V + 7.0 µV",
+       ""
+      ],
+      [
+       "33 mV to < 330 mV",
+       "0.41 mV/V + 9.0 µV",
+       ""
+      ],
+      [
+       "330 mV to < 3.3 V",
+       "0.35 mV/V + 60 µV",
+       ""
+      ],
+      [
+       "3.3 V to 33 V",
+       "0.41 mV/V + 0.70 mV",
+       ""
+      ],
+      [
+       "33 V to < 330 V",
+       "0.36 mV/V + 8.0 mV",
+       ""
+      ],
+      [
+       "@ > 50 kHz to 100 kHz",
+       "",
+       ""
+      ],
+      [
+       "1 mV to < 33 mV",
+       "4.1 mV/V + 14 µV",
+       ""
+      ],
+      [
+       "33 mV to < 330 mV",
+       "0.93 mV/V + 37 µV",
+       ""
+      ],
+      [
+       "330 mV to < 3.3 V",
+       "0.81 mV/V + 0.15 mV",
+       ""
+      ],
+      [
+       "3.3 V to 33 V",
+       "1.1 mV/V + 1.9 mV",
+       ""
+      ],
+      [
+       "33 V to < 330 V",
+       "2.4 mV/V + 58 mV",
+       ""
+      ],
+      [
+       "@ 45 Hz to 1 kHz",
+       "",
+       ""
+      ],
+      [
+       "33 V to < 330 V",
+       "0.23 mV/V + 3.0 mV",
+       ""
+      ],
+      [
+       "330 V to 750 V",
+       "0.37 mV/V + 14 mV",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement\nwith AC voltage standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Measuring Instrument\nAC voltage (Cont.)\n@ > 1 kHz to 5 kHz\n330 V to 750 V\n@ > 5 kHz to 10 kHz\n330 V to 750 V\n@ > 1 kHz to 10 kHz\n330 V to 750 V\nDC current\n0 µA to < 330 µA\n330 µA to < 3.3 mA\n3.3 mA to < 33 mA\n33 mA to < 330 mA\n330 mA to < 1.1 A\n1.1 A to < 3 A\n3 A to < 11 A\nAC current\n@ 10 Hz to < 20 Hz\n3.3 mA to < 33 mA\n33 mA to < 330 mA\n330 mA to < 1.1 A",
+     "cmc": "0.30 mV/V + 13 mV\n0.35 mV/V + 12 mV\n0.24 mV/V + 7.0 mV\n0.18 mA/A + 27 nA\n0.12 mA/A + 59 nA\n0.12 mA/A + 0.30 µA\n0.12 mA/A + 3.0 µA\n0.23 mA/A + 46 µA\n0.49 mA/A + 70 µA\n0.58 mA/A + 6 mA\n4.7 mA/A + 40 µA\n2.1 mA/A + 20 µA\n2.1 mA/A + 0.12 mA",
+     "method": "Direct measurement\nwith AC voltage standard\nDirect measurement\nwith DC current standard\nDirect measurement\nwith AC current standard",
+     "lines": [
+      [
+       "Measuring Instrument",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "AC voltage (Cont.)",
+       "",
+       "with AC voltage standard"
+      ],
+      [
+       "@ > 1 kHz to 5 kHz",
+       "",
+       ""
+      ],
+      [
+       "330 V to 750 V",
+       "0.30 mV/V + 13 mV",
+       ""
+      ],
+      [
+       "@ > 5 kHz to 10 kHz",
+       "",
+       ""
+      ],
+      [
+       "330 V to 750 V",
+       "0.35 mV/V + 12 mV",
+       ""
+      ],
+      [
+       "@ > 1 kHz to 10 kHz",
+       "",
+       ""
+      ],
+      [
+       "330 V to 750 V",
+       "0.24 mV/V + 7.0 mV",
+       ""
+      ],
+      [
+       "DC current",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "0 µA to < 330 µA",
+       "0.18 mA/A + 27 nA",
+       "with DC current standard"
+      ],
+      [
+       "330 µA to < 3.3 mA",
+       "0.12 mA/A + 59 nA",
+       ""
+      ],
+      [
+       "3.3 mA to < 33 mA",
+       "0.12 mA/A + 0.30 µA",
+       ""
+      ],
+      [
+       "33 mA to < 330 mA",
+       "0.12 mA/A + 3.0 µA",
+       ""
+      ],
+      [
+       "330 mA to < 1.1 A",
+       "0.23 mA/A + 46 µA",
+       ""
+      ],
+      [
+       "1.1 A to < 3 A",
+       "0.49 mA/A + 70 µA",
+       ""
+      ],
+      [
+       "3 A to < 11 A",
+       "0.58 mA/A + 6 mA",
+       ""
+      ],
+      [
+       "AC current",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "@ 10 Hz to < 20 Hz",
+       "",
+       "with AC current standard"
+      ],
+      [
+       "3.3 mA to < 33 mA",
+       "4.7 mA/A + 40 µA",
+       ""
+      ],
+      [
+       "33 mA to < 330 mA",
+       "2.1 mA/A + 20 µA",
+       ""
+      ],
+      [
+       "330 mA to < 1.1 A",
+       "2.1 mA/A + 0.12 mA",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement\nwith AC voltage standard\nDirect measurement\nwith DC current standard\nDirect measurement\nwith AC current standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Measuring Instrument\nAC current (cont.)\n@ 10 Hz to 45 Hz\n1.1 A to 3 A\n@ 20 Hz to < 45 Hz\n3.3 mA to < 33 mA\n33 mA to < 330 mA\n@ 20 Hz to 1 kHz\n330 mA to < 1.1 A\n@ 45 Hz to 1 kHz\n3.3 mA to < 33 mA\n33 mA to < 330 mA\n1.1 A to < 3 A\n3 A to < 10 A\n@ > 1 kHz to 5 kHz\n3.3 mA to < 33 mA\n33 mA to < 330 mA\n330 mA to < 1.1 A\n1.1 A to 3 A\n3 A to < 10 A",
+     "cmc": "2.1 mA/A + 0.12 mA\n1.7 mA/A + 20 µA\n1.1 mA/A + 30 µA\n0.60 mA/A + 0.12 mA\n1.1 mA/A + 41 µA\n0.50 mA/A + 20 µA\n0.70 mA/A + 0.13 mA\n1.2 mA/A + 6.5 mA\n2.1 mA/A + 30 µA\n1.2 mA/A + 50 µA\n6.9 mA/A + 1.2 mA\n6.9 mA/A + 1.2 mA\n35 mA/A + 6.5 mA",
+     "method": "Direct measurement\nwith AC current standard",
+     "lines": [
+      [
+       "Measuring Instrument",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "AC current (cont.)",
+       "",
+       "with AC current standard"
+      ],
+      [
+       "@ 10 Hz to 45 Hz",
+       "",
+       ""
+      ],
+      [
+       "1.1 A to 3 A",
+       "2.1 mA/A + 0.12 mA",
+       ""
+      ],
+      [
+       "@ 20 Hz to < 45 Hz",
+       "",
+       ""
+      ],
+      [
+       "3.3 mA to < 33 mA",
+       "1.7 mA/A + 20 µA",
+       ""
+      ],
+      [
+       "33 mA to < 330 mA",
+       "1.1 mA/A + 30 µA",
+       ""
+      ],
+      [
+       "@ 20 Hz to 1 kHz",
+       "",
+       ""
+      ],
+      [
+       "330 mA to < 1.1 A",
+       "0.60 mA/A + 0.12 mA",
+       ""
+      ],
+      [
+       "@ 45 Hz to 1 kHz",
+       "",
+       ""
+      ],
+      [
+       "3.3 mA to < 33 mA",
+       "1.1 mA/A + 41 µA",
+       ""
+      ],
+      [
+       "33 mA to < 330 mA",
+       "0.50 mA/A + 20 µA",
+       ""
+      ],
+      [
+       "1.1 A to < 3 A",
+       "0.70 mA/A + 0.13 mA",
+       ""
+      ],
+      [
+       "3 A to < 10 A",
+       "1.2 mA/A + 6.5 mA",
+       ""
+      ],
+      [
+       "@ > 1 kHz to 5 kHz",
+       "",
+       ""
+      ],
+      [
+       "3.3 mA to < 33 mA",
+       "2.1 mA/A + 30 µA",
+       ""
+      ],
+      [
+       "33 mA to < 330 mA",
+       "1.2 mA/A + 50 µA",
+       ""
+      ],
+      [
+       "330 mA to < 1.1 A",
+       "6.9 mA/A + 1.2 mA",
+       ""
+      ],
+      [
+       "1.1 A to 3 A",
+       "6.9 mA/A + 1.2 mA",
+       ""
+      ],
+      [
+       "3 A to < 10 A",
+       "35 mA/A + 6.5 mA",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement\nwith AC current standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Measuring Instrument\nDC resistance\n0 Ω to < 11 Ω\n11 Ω to < 33 Ω\n33 Ω to < 110 Ω\n110 Ω to < 330 Ω\n330 Ω to < 1.1 kΩ\n1.1 kΩ to < 3.3 kΩ\n3.3 kΩ to < 11 kΩ\n11 kΩ to < 33 kΩ\n33 kΩ to < 110 kΩ\n110 kΩ to < 330 kΩ\n330 kΩ to < 1.1 MΩ\n1.1 MΩ to < 3.3 MΩ\n3.3 MΩ to < 11 MΩ\n11 MΩ to < 33 MΩ\n33 MΩ to < 110 MΩ",
+     "cmc": "47 µΩ/Ω + 12 mΩ\n35 µΩ/Ω + 18 mΩ\n33 µΩ/Ω + 18 mΩ\n33 µΩ/Ω + 23 mΩ\n33 µΩ/Ω + 23 mΩ\n33 µΩ/Ω + 0.23 Ω\n33 µΩ/Ω + 0.12 Ω\n33 µΩ/Ω + 1.2 Ω\n35 µΩ/Ω + 1.5 Ω\n37 µΩ/Ω + 12 Ω\n38 µΩ/Ω + 12 Ω\n70 µΩ/Ω + 0.12 kΩ\n0.22 mΩ/Ω + 0.70 kΩ\n0.30 mΩ/Ω + 3.5 kΩ\n0.69 mΩ/Ω + 5.7 kΩ",
+     "method": "Direct measurement\nwith DC resistance\nstandard",
+     "lines": [
+      [
+       "Measuring Instrument",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "DC resistance",
+       "",
+       "with DC resistance"
+      ],
+      [
+       "0 Ω to < 11 Ω",
+       "47 µΩ/Ω + 12 mΩ",
+       "standard"
+      ],
+      [
+       "11 Ω to < 33 Ω",
+       "35 µΩ/Ω + 18 mΩ",
+       ""
+      ],
+      [
+       "33 Ω to < 110 Ω",
+       "33 µΩ/Ω + 18 mΩ",
+       ""
+      ],
+      [
+       "110 Ω to < 330 Ω",
+       "33 µΩ/Ω + 23 mΩ",
+       ""
+      ],
+      [
+       "330 Ω to < 1.1 kΩ",
+       "33 µΩ/Ω + 23 mΩ",
+       ""
+      ],
+      [
+       "1.1 kΩ to < 3.3 kΩ",
+       "33 µΩ/Ω + 0.23 Ω",
+       ""
+      ],
+      [
+       "3.3 kΩ to < 11 kΩ",
+       "33 µΩ/Ω + 0.12 Ω",
+       ""
+      ],
+      [
+       "11 kΩ to < 33 kΩ",
+       "33 µΩ/Ω + 1.2 Ω",
+       ""
+      ],
+      [
+       "33 kΩ to < 110 kΩ",
+       "35 µΩ/Ω + 1.5 Ω",
+       ""
+      ],
+      [
+       "110 kΩ to < 330 kΩ",
+       "37 µΩ/Ω + 12 Ω",
+       ""
+      ],
+      [
+       "330 kΩ to < 1.1 MΩ",
+       "38 µΩ/Ω + 12 Ω",
+       ""
+      ],
+      [
+       "1.1 MΩ to < 3.3 MΩ",
+       "70 µΩ/Ω + 0.12 kΩ",
+       ""
+      ],
+      [
+       "3.3 MΩ to < 11 MΩ",
+       "0.22 mΩ/Ω + 0.70 kΩ",
+       ""
+      ],
+      [
+       "11 MΩ to < 33 MΩ",
+       "0.30 mΩ/Ω + 3.5 kΩ",
+       ""
+      ],
+      [
+       "33 MΩ to < 110 MΩ",
+       "0.69 mΩ/Ω + 5.7 kΩ",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement\nwith DC resistance\nstandard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "2. อุณหภูมิ (2. Temperature)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Temperature sensor\nResistance Thermometer\n-20 ºC to 0 ºC\n> 0 ºC to 150 ºC\n> 150 ºC to 200 ºC\n> 200 ºC to 400 ºC\nThermocouple\nType J, K\n-20 ºC to 150 ºC\n> 150 ºC to 200 ºC\n> 200 ºC to 300 ºC\n> 300 ºC to 400 ºC\n> 400 ºC to 600 ºC\nType T\n-20 ºC to 150 ºC\n> 150 ºC to 200 ºC\n> 200 ºC to 300 ºC\nTemperature indicator with\nsensor\nResistance Thermometer\n-20 ºC to 0 ºC\n> 0 ºC to 150 ºC\n> 150 ºC to 200 ºC\n> 200 ºC to 400 ºC",
+     "cmc": "0.080 ºC\n0.11 ºC\n0.42 ºC\n0.43 ºC\n0.82 ºC\n1.1 ºC\n1.6 ºC\n2.0 ºC\n2.9 ºC\n0.82 ºC\n1.1 ºC\n1.5 ºC\n0.080 ºC\n0.090 ºC\n0.42 ºC\n0.43 ºC",
+     "method": "Based on\nASTM E 1137-97\nBased on\nASTM E 230-98\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Temperature sensor",
+       "",
+       ""
+      ],
+      [
+       "Resistance Thermometer",
+       "",
+       "Based on"
+      ],
+      [
+       "-20 ºC to 0 ºC",
+       "0.080 ºC",
+       "ASTM E 1137-97"
+      ],
+      [
+       "> 0 ºC to 150 ºC",
+       "0.11 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "0.42 ºC",
+       ""
+      ],
+      [
+       "> 200 ºC to 400 ºC",
+       "0.43 ºC",
+       ""
+      ],
+      [
+       "Thermocouple",
+       "",
+       "Based on"
+      ],
+      [
+       "Type J, K",
+       "",
+       "ASTM E 230-98"
+      ],
+      [
+       "-20 ºC to 150 ºC",
+       "0.82 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "1.1 ºC",
+       ""
+      ],
+      [
+       "> 200 ºC to 300 ºC",
+       "1.6 ºC",
+       ""
+      ],
+      [
+       "> 300 ºC to 400 ºC",
+       "2.0 ºC",
+       ""
+      ],
+      [
+       "> 400 ºC to 600 ºC",
+       "2.9 ºC",
+       ""
+      ],
+      [
+       "Type T",
+       "",
+       ""
+      ],
+      [
+       "-20 ºC to 150 ºC",
+       "0.82 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "1.1 ºC",
+       ""
+      ],
+      [
+       "> 200 ºC to 300 ºC",
+       "1.5 ºC",
+       ""
+      ],
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance Thermometer",
+       "",
+       ""
+      ],
+      [
+       "-20 ºC to 0 ºC",
+       "0.080 ºC",
+       ""
+      ],
+      [
+       "> 0 ºC to 150 ºC",
+       "0.090 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "0.42 ºC",
+       ""
+      ],
+      [
+       "> 200 ºC to 400 ºC",
+       "0.43 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 1137-97",
+       "key": "ASTM E1137",
+       "family": "ASTM E1137",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM E 230-98",
+       "key": "ASTM E230",
+       "family": "ASTM E230",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1137",
+     "family": "ASTM E1137",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E230",
+     "family": "ASTM E230",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2.อุณหภูมิ (2. Temperature)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "Temperature indicator with\nsensor\nThermocouple\nType J, K\n-20 ºC to 100 ºC\n> 100 ºC to 150 ºC\n> 150 ºC to 200 ºC\n> 200 ºC to 400 ºC\n> 400 ºC to 600 ºC\nType T\n-20 ºC to 100 ºC\n> 100 ºC to 150 ºC\n> 150 ºC to 200 ºC\n> 200 ºC to 300 ºC\nDial thermometer / temperature\ngauge (mechanical type)\n0 ºC to 400 ºC\nTemperature block calibrator\n(drywell)\n-20 ºC to 140 ºC\n> 140 ºC to 200 ºC\n> 200 ºC to 400 ºC\n> 400 ºC to 600 ºC",
+     "cmc": "0.60 ºC\n0.80 ºC\n1.1 ºC\n2.0 ºC\n2.9 ºC\n0.60 ºC\n0.80 ºC\n1.1 ºC\n1.5 ºC\n3.0 ºC\n0.10 ºC\n0.35 ºC\n0.50 ºC\n0.75 ºC",
+     "method": "Comparison with\nstandard thermometer\nComparison with\nstandard thermometer\nBased on\nEURAMET /cg-13/v.01",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Thermocouple",
+       "",
+       ""
+      ],
+      [
+       "Type J, K",
+       "",
+       ""
+      ],
+      [
+       "-20 ºC to 100 ºC",
+       "0.60 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 150 ºC",
+       "0.80 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "1.1 ºC",
+       ""
+      ],
+      [
+       "> 200 ºC to 400 ºC",
+       "2.0 ºC",
+       ""
+      ],
+      [
+       "> 400 ºC to 600 ºC",
+       "2.9 ºC",
+       ""
+      ],
+      [
+       "Type T",
+       "",
+       ""
+      ],
+      [
+       "-20 ºC to 100 ºC",
+       "0.60 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 150 ºC",
+       "0.80 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "1.1 ºC",
+       ""
+      ],
+      [
+       "> 200 ºC to 300 ºC",
+       "1.5 ºC",
+       ""
+      ],
+      [
+       "Dial thermometer / temperature",
+       "",
+       "Comparison with"
+      ],
+      [
+       "gauge (mechanical type)",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "0 ºC to 400 ºC",
+       "3.0 ºC",
+       ""
+      ],
+      [
+       "Temperature block calibrator",
+       "",
+       "Based on"
+      ],
+      [
+       "(drywell)",
+       "",
+       "EURAMET /cg-13/v.01"
+      ],
+      [
+       "-20 ºC to 140 ºC",
+       "0.10 ºC",
+       ""
+      ],
+      [
+       "> 140 ºC to 200 ºC",
+       "0.35 ºC",
+       ""
+      ],
+      [
+       "> 200 ºC to 400 ºC",
+       "0.50 ºC",
+       ""
+      ],
+      [
+       "> 400 ºC to 600 ºC",
+       "0.75 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET /cg-13",
+       "key": "EURAMET cg-13",
+       "family": "EURAMET cg-13",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-13",
+     "family": "EURAMET cg-13",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "3. มิติ (3. Dimension)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "Micrometer caliper for\nexternal measurement\n0 mm to 25 mm\nVernier, dial and digital caliper\n0 mm to 150 mm\n> 150 mm to 200 mm\n> 200 mm to 300 mm",
+     "cmc": "1.0 µm\n14 µm\n15 µm\n16 µm",
+     "method": "Based on\nJIS B 7502 : 2016\nBased on\nJIS B 7507 : 2016",
+     "lines": [
+      [
+       "Micrometer caliper for",
+       "",
+       "Based on"
+      ],
+      [
+       "external measurement",
+       "",
+       "JIS B 7502 : 2016"
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.0 µm",
+       ""
+      ],
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "Based on"
+      ],
+      [
+       "0 mm to 150 mm",
+       "14 µm",
+       "JIS B 7507 : 2016"
+      ],
+      [
+       "> 150 mm to 200 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 300 mm",
+       "16 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7502 : 2016",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

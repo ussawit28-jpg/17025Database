@@ -1,0 +1,2943 @@
+{
+ "id": 741,
+ "type": "testing",
+ "accreditation_no": "0667",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_311/15Mc4k5gn0-date_time20260619_030602.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_311/15Mc4k5gn0-date_time20260619_030602.pdf",
+  "sha256": "b906f36aa3cd32eaf7836af7012432be126b121ae9316f824e0c3e2a27c72c64",
+  "bytes": 442968
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 45,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0297",
+  "accreditation_no": "0667",
+  "issue_no": "5",
+  "valid_from": "28 พฤษภาคม พ.ศ. 2569",
+  "valid_to": "18 กุมภาพันธ์ พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งทอ (textile field)",
+   "product": "1. Textiles and garment",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- pH of aqueous extract\n4.0 to 9.0",
+     "method": "- ISO 3071:2020(E)\n- BS EN ISO 3071:2020\n- SASO 2144/2003",
+     "standards": [
+      {
+       "raw": "ISO 3071:2020",
+       "key": "ISO 3071",
+       "family": "ISO 3071",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 3071:2020",
+       "key": "BS EN ISO 3071",
+       "family": "BS EN ISO 3071",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 3071",
+        "ISO 3071"
+       ]
+      },
+      {
+       "raw": "SASO 2144",
+       "key": "SASO 2144",
+       "family": "SASO 2144",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "-pH of the water extract\n4.0 to 9.0",
+     "method": "- AATCC TM81-2022",
+     "standards": [
+      {
+       "raw": "AATCC TM81-2022",
+       "key": "AATCC 81",
+       "family": "AATCC 81",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "-Free formaldehyde content\n16 mg/kg to 450 mg/kg",
+     "method": "- ISO 14184-1:2011\n- SASO 2142/2003",
+     "standards": [
+      {
+       "raw": "ISO 14184-1:2011",
+       "key": "ISO 14184-1",
+       "family": "ISO 14184",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SASO 2142",
+       "key": "SASO 2142",
+       "family": "SASO 2142",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "-Free formaldehyde content\n• 0.020 Abs to 0.620 Abs\n• 15 mg/kg to 450 mg/kg",
+     "method": "- JIS L1041:2011 (Method A)\n- JIS L1041:2011 (Method B)",
+     "standards": [
+      {
+       "raw": "JIS L1041:2011",
+       "key": "JIS L1041",
+       "family": "JIS L1041",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Release Formaldehyde content\n16 mg/kg to 450 mg/kg",
+     "method": "- ISO 14184-2:2011\n- AATCC TM112-2020\n- SASO 2143/2003",
+     "standards": [
+      {
+       "raw": "ISO 14184-2:2011",
+       "key": "ISO 14184-2",
+       "family": "ISO 14184",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AATCC TM112-2020",
+       "key": "AATCC 112",
+       "family": "AATCC 112",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SASO 2143",
+       "key": "SASO 2143",
+       "family": "SASO 2143",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "-Colour fastness test\n• Domestic and commercial\nlaundering",
+     "method": "- ISO 105-C06:2010\n- ISO 105-C10:2006\n- BS EN ISO 105-C06:2010\n- BS EN ISO 105-C10:2007",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Domestic and commercial\nlaundering",
+     "method": "- AATCC TM61-2013(2020)\n- JIS L0844:2011\n(Method A1, A2)\n- มอก. 121 เล่ม 3–2552\n(TIS 121 part 3-2552 (2009))",
+     "standards": [
+      {
+       "raw": "AATCC TM61-2013(2020)",
+       "key": "AATCC 61",
+       "family": "AATCC 61",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS L0844:2011",
+       "key": "JIS L0844",
+       "family": "JIS L0844",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 3–2552 | TIS 121 part 3-2552 (2009)",
+       "key": "TIS 121-3",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Perspiration",
+     "method": "- ISO 105-E04:2013\n- BS EN ISO 105-E04:2013\n- AATCC TM15-2021e1\n- UAE.S GSO 1268/2002\n- JIS L0848:2004\n- มอก. 121 เล่ม 4–2552\n(TIS 121 part 4-2552 (2009))",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      },
+      {
+       "raw": "AATCC TM15-2021e",
+       "key": "AATCC 15",
+       "family": "AATCC 15",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 1268",
+       "key": "GSO 1268",
+       "family": "GSO 1268",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS L0848:2004",
+       "key": "JIS L0848",
+       "family": "JIS L0848",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 4–2552 | TIS 121 part 4-2552 (2009)",
+       "key": "TIS 121-4",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "-Colour fastness test (cont.)\n• Rubbing / Crocking",
+     "method": "- ISO 105-X12: 2016\n(except clause 4.1.1)\n- BS EN ISO 105-X12:2016\n(except clause 4.1.1)\n- AATCC TM8-2016e(2022)e\n- JIS L0849:2013\n- มอก. 121 เล่ม 5–2552\n(TIS 121 part 5-2552 (2009))",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      },
+      {
+       "raw": "AATCC TM8-2016e(2022)e",
+       "key": "AATCC 8",
+       "family": "AATCC 8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS L0849:2013",
+       "key": "JIS L0849",
+       "family": "JIS L0849",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 5–2552 | TIS 121 part 5-2552 (2009)",
+       "key": "TIS 121-5",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Water",
+     "method": "- ISO 105-E01:2013\n- BS EN ISO 105-E01:2013\n- AATCC TM107-2022\n- JIS L0846:2004\n- มอก. 121 เล่ม 25–2552\n(TIS 121 part 25-2552 (2009))",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      },
+      {
+       "raw": "AATCC TM107-2022",
+       "key": "AATCC 107",
+       "family": "AATCC 107",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS L0846:2004",
+       "key": "JIS L0846",
+       "family": "JIS L0846",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 25–2552 | TIS 121 part 25-2552 (2009)",
+       "key": "TIS 121-25",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Sea water",
+     "method": "- ISO 105-E02 : 2013\n- BS EN ISO 105-E02 : 2013\n- AATCC TM106-2009e\n(2013)e3",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      },
+      {
+       "raw": "AATCC TM106-2009e\n(2013)",
+       "key": "AATCC 106",
+       "family": "AATCC 106",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "-Colour fastness test (cont.)\n• Dry cleaning",
+     "method": "- ISO 105-D01 : 2010\n- BS EN ISO 105-D01 : 2010\n- AATCC TM132-2004e3\n(2013)e3",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      },
+      {
+       "raw": "AATCC TM132-2004e",
+       "key": "AATCC 132",
+       "family": "AATCC 132",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Sublimation",
+     "method": "- JIS L0854:2013",
+     "standards": [
+      {
+       "raw": "JIS L0854:2013",
+       "key": "JIS L0854",
+       "family": "JIS L0854",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Chlorinated water",
+     "method": "- ISO 105-E03:2010\n- BS EN ISO 105-E03:2010",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Saliva",
+     "method": "- DIN 53160-1:2010-10",
+     "standards": [
+      {
+       "raw": "DIN 53160-1:2010-10",
+       "key": "DIN 53160-1",
+       "family": "DIN 53160",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "-Care performance test\n• Dimensional stability to\nwashing and drying",
+     "method": "- ISO 5077:2007 refer to\n• ISO 3759:2011\n• ISO 6330:2021\n- BS EN ISO 5077:2008 refer to\n• BS EN ISO 3759:2011\n• BS EN ISO 6330:2021\n- AATCC TM135-2018t\n- AATCC TM150-2018t\n- JIS L1096 : 2010 Clause 8.39\n(Method A-D, E, G, H)\n- JIS L1930 : 2014\n- มอก. 121 เล่ม 21-2552\n(ยกเว้นวิธีการทำแห้งแบบอัดเรียบ)\n(TIS 121 part 21-2552 (2009) except dry\nheated flat-bed press method)",
+     "standards": [
+      {
+       "raw": "ISO 5077:2007",
+       "key": "ISO 5077",
+       "family": "ISO 5077",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 3759:2011",
+       "key": "ISO 3759",
+       "family": "ISO 3759",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6330:2021",
+       "key": "ISO 6330",
+       "family": "ISO 6330",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 5077:2008",
+       "key": "BS EN ISO 5077",
+       "family": "BS EN ISO 5077",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 5077",
+        "ISO 5077"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 3759:2011",
+       "key": "BS EN ISO 3759",
+       "family": "BS EN ISO 3759",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 3759",
+        "ISO 3759"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 6330:2021",
+       "key": "BS EN ISO 6330",
+       "family": "BS EN ISO 6330",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6330",
+        "ISO 6330"
+       ]
+      },
+      {
+       "raw": "AATCC TM135-2018t",
+       "key": "AATCC 135",
+       "family": "AATCC 135",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AATCC TM150-2018t",
+       "key": "AATCC 150",
+       "family": "AATCC 150",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS L1096 : 2010",
+       "key": "JIS L1096",
+       "family": "JIS L1096",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS L1930 : 2014",
+       "key": "JIS L1930",
+       "family": "JIS L1930",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 21-2552 | TIS 121 part 21-2552 (2009)",
+       "key": "TIS 121-21",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Flammability of general\nclothing textite",
+     "method": "- US CPSC 16 CFR part 1610\n- ASTM D1230–22a\n- มอก 121 เล่ม 31-2553\n(TIS 121 part 31-2553 (2010))",
+     "standards": [
+      {
+       "raw": "16 CFR part 1610",
+       "key": "CFR 1610",
+       "family": "CFR 1610",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1230",
+       "key": "ASTM D1230",
+       "family": "ASTM D1230",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก 121 เล่ม 31-2553 | TIS 121 part 31-2553 (2010)",
+       "key": "TIS 121-31",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "-Care performance test (cont.)\n• Flammability of children’s\nsleepwear\n(all children’s sleepwear)",
+     "method": "- US CPSC 16 CFR part 1615 and\n1616",
+     "standards": [
+      {
+       "raw": "16 CFR part 1615",
+       "key": "CFR 1615",
+       "family": "CFR 1615",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "-Strength test\n• Tensile strength",
+     "method": "- ISO 13934-1:2013\n(except clause 8.4, 9.5)\n- ISO 13934-2:2014\n(except clause 8.4, 9.5)\n- BS EN ISO 13934-1:2013\n(except clause 8.4, 9.5)\n- BS EN ISO 13934-2:2014\n(except clause 8.4, 9.5)\n- ASTM D5034-09\n(Reapproved 2017)\n(except clause 8.2)\n- ASTM D5035-11\n(Reapproved 2019)\n(except clause 8.2)",
+     "standards": [
+      {
+       "raw": "ISO 13934-1:2013",
+       "key": "ISO 13934-1",
+       "family": "ISO 13934",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 13934-2:2014",
+       "key": "ISO 13934-2",
+       "family": "ISO 13934",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 13934-1:2013",
+       "key": "BS EN ISO 13934-1",
+       "family": "BS EN ISO 13934",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13934-1",
+        "ISO 13934-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 13934-2:2014",
+       "key": "BS EN ISO 13934-2",
+       "family": "BS EN ISO 13934",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13934-2",
+        "ISO 13934-2"
+       ]
+      },
+      {
+       "raw": "ASTM D5034-09\n(Reapproved 2017)",
+       "key": "ASTM D5034",
+       "family": "ASTM D5034",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D5035-11\n(Reapproved 2019)",
+       "key": "ASTM D5035",
+       "family": "ASTM D5035",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "-Strength test (cont.)\n• Tensile strength (cont.)",
+     "method": "- มอก. 121 เล่ม 9-2552\n(ยกเว้นข้อ 7.2.3.2, 8.5)\n(TIS 121 part 9-2552 (2009) except clause\n7.2.3.2, 8.5)\n- มอก. 121 เล่ม 16-2553\n(ยกเว้นข้อ 7.2.3, 8.5)\n(TIS 121 part 16-2553 (2010) except clause\n7.2.3, 8.5)",
+     "standards": [
+      {
+       "raw": "มอก. 121 เล่ม 9-2552 | TIS 121 part 9-2552 (2009)",
+       "key": "TIS 121-9",
+       "family": "TIS 121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 16-2553 | TIS 121 part 16-2553 (2010)",
+       "key": "TIS 121-16",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Tensile strength (Breaking\nstrength and elongation\npercentage)",
+     "method": "- JIS L1096: 2010 Clause 8.14\n(Method A, B, E, F)",
+     "standards": [
+      {
+       "raw": "JIS L1096: 2010",
+       "key": "JIS L1096",
+       "family": "JIS L1096",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Tearing strength",
+     "method": "- ISO 13937-1:2000\n- ISO 13937-2:2000\n- BS EN ISO 13937-1:2000\n- BS EN ISO 13937-2:2000\n- ASTM D1424-09\n(Reapproved 2019)\n(except clause 10.5)",
+     "standards": [
+      {
+       "raw": "ISO 13937-1:2000",
+       "key": "ISO 13937-1",
+       "family": "ISO 13937",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 13937-2:2000",
+       "key": "ISO 13937-2",
+       "family": "ISO 13937",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 13937-1:2000",
+       "key": "BS EN ISO 13937-1",
+       "family": "BS EN ISO 13937",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13937-1",
+        "ISO 13937-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 13937-2:2000",
+       "key": "BS EN ISO 13937-2",
+       "family": "BS EN ISO 13937",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13937-2",
+        "ISO 13937-2"
+       ]
+      },
+      {
+       "raw": "ASTM D1424-09\n(Reapproved 2019)",
+       "key": "ASTM D1424",
+       "family": "ASTM D1424",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "-Strength test (cont.)\n• Tearing strength (cont.)",
+     "method": "- ASTM D2261-13\n(Reapproved 2017)E1\n(except clause 9.2)\n- JIS L1096:2010 Clause 8.17.1\nMethod E (Annex L)\n- มอก. 121 เล่ม 18-2553\n(TIS 121 part 18-2553 (2010))",
+     "standards": [
+      {
+       "raw": "ASTM D2261-13\n(Reapproved 2017)",
+       "key": "ASTM D2261",
+       "family": "ASTM D2261",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS L1096:2010",
+       "key": "JIS L1096",
+       "family": "JIS L1096",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 18-2553 | TIS 121 part 18-2553 (2010)",
+       "key": "TIS 121-18",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Snagging Resistance",
+     "method": "- JIS L1058:2021 (Method D-1)",
+     "standards": [
+      {
+       "raw": "JIS L1058:2021",
+       "key": "JIS L1058",
+       "family": "JIS L1058",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "-Strength test (cont.)\n• Bursting strength",
+     "method": "- ISO 13938-1:2019\n- BS EN ISO 13938-1:2019\n- ASTM D3786/D3786M-18\n(Reapproved 2023)\n- JIS L1096:2010 Clause 8.18\n(Method A)\n- มอก. 121 เล่ม 19-2553\n(TIS 121 part 19-2553 (2010))",
+     "standards": [
+      {
+       "raw": "ISO 13938-1:2019",
+       "key": "ISO 13938-1",
+       "family": "ISO 13938",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 13938-1:2019",
+       "key": "BS EN ISO 13938-1",
+       "family": "BS EN ISO 13938",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13938-1",
+        "ISO 13938-1"
+       ]
+      },
+      {
+       "raw": "ASTM D3786/D3786M-18\n(Reapproved 2023)",
+       "key": "ASTM D3786",
+       "family": "ASTM D3786",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS L1096:2010",
+       "key": "JIS L1096",
+       "family": "JIS L1096",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 19-2553 | TIS 121 part 19-2553 (2010)",
+       "key": "TIS 121-19",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Seam properties",
+     "method": "- ASTM D434-1995\n- ASTM D1683/D1683M-22",
+     "standards": [
+      {
+       "raw": "ASTM D434-1995",
+       "key": "ASTM D434",
+       "family": "ASTM D434",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1683/D1683M-22",
+       "key": "ASTM D1683",
+       "family": "ASTM D1683",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Seam strength",
+     "method": "- JIS L1093:2011",
+     "standards": [
+      {
+       "raw": "JIS L1093:2011",
+       "key": "JIS L1093",
+       "family": "JIS L1093",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "-Performance test\n• Determination of number of\nthread per unit length",
+     "method": "- ISO 7211-2:1984 method A\n- ISO 7211-2:1984 method C\n- ASTM D3775-17E1\n- ASTM D3887-96\n(Reapproved 2008)\n- มอก. 121 เล่ม 13-2553\n(TIS 121 part 13-2553 (2010))",
+     "standards": [
+      {
+       "raw": "ISO 7211-2:1984",
+       "key": "ISO 7211-2",
+       "family": "ISO 7211",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D3775-17",
+       "key": "ASTM D3775",
+       "family": "ASTM D3775",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D3887-96\n(Reapproved 2008)",
+       "key": "ASTM D3887",
+       "family": "ASTM D3887",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 13-2553 | TIS 121 part 13-2553 (2010)",
+       "key": "TIS 121-13",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• Measurement of width of\npieces",
+     "method": "- ISO 22198:2006\n- ASTM D3774-2018",
+     "standards": [
+      {
+       "raw": "ISO 22198:2006",
+       "key": "ISO 22198",
+       "family": "ISO 22198",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D3774-2018",
+       "key": "ASTM D3774",
+       "family": "ASTM D3774",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• Determination of mass per unit\nlength and mass per unit area",
+     "method": "- ISO 3801:1977 method 5\n- BS EN 12127:1998\n- BS 2471:2005\n- ASTM D3776/D3776M–20\nOption C\n- SASO 1938/2001",
+     "standards": [
+      {
+       "raw": "ISO 3801:1977",
+       "key": "ISO 3801",
+       "family": "ISO 3801",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 12127:1998",
+       "key": "BS EN 12127",
+       "family": "BS EN 12127",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12127"
+       ]
+      },
+      {
+       "raw": "BS 2471:2005",
+       "key": "BS 2471",
+       "family": "BS 2471",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D3776/D3776M",
+       "key": "ASTM D3776",
+       "family": "ASTM D3776",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SASO 1938",
+       "key": "SASO 1938",
+       "family": "SASO 1938",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "-Performance test (cont.)\n• Determination of mass per unit\nlength and mass per unit area\n(cont.)",
+     "method": "- JIS L1096:2010 Clause 8.3.2\n(Method A)\n- มอก 121 เล่ม 12-2553\n(TIS 121 part 12-2553 (2010))",
+     "standards": [
+      {
+       "raw": "JIS L1096:2010",
+       "key": "JIS L1096",
+       "family": "JIS L1096",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก 121 เล่ม 12-2553 | TIS 121 part 12-2553 (2010)",
+       "key": "TIS 121-12",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• Abrasion Resistance",
+     "method": "- ISO 12947-2:2016\n(except clause 7.5)\n- BS EN ISO 12947-2:2016\n(except clause 7.5)\n- ASTM D4966-22\n(Reapproved 2016) Option 1, 2",
+     "standards": [
+      {
+       "raw": "ISO 12947-2:2016",
+       "key": "ISO 12947-2",
+       "family": "ISO 12947",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 12947-2:2016",
+       "key": "BS EN ISO 12947-2",
+       "family": "BS EN ISO 12947",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 12947-2",
+        "ISO 12947-2"
+       ]
+      },
+      {
+       "raw": "ASTM D4966-22\n(Reapproved 2016)",
+       "key": "ASTM D4966",
+       "family": "ASTM D4966",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• Pilling Resistance",
+     "method": "- ISO 12945-1:2020\n- ISO 12945-2:2020\n- BS EN ISO 12945-1:2020\n- BS EN ISO 12945-2:2020\n- ASTM D3512/D3512M-22\n- JIS L1076:2012 Method A",
+     "standards": [
+      {
+       "raw": "ISO 12945-1:2020",
+       "key": "ISO 12945-1",
+       "family": "ISO 12945",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 12945-2:2020",
+       "key": "ISO 12945-2",
+       "family": "ISO 12945",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 12945-1:2020",
+       "key": "BS EN ISO 12945-1",
+       "family": "BS EN ISO 12945",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 12945-1",
+        "ISO 12945-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 12945-2:2020",
+       "key": "BS EN ISO 12945-2",
+       "family": "BS EN ISO 12945",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 12945-2",
+        "ISO 12945-2"
+       ]
+      },
+      {
+       "raw": "ASTM D3512/D3512M-22",
+       "key": "ASTM D3512",
+       "family": "ASTM D3512",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS L1076:2012",
+       "key": "JIS L1076",
+       "family": "JIS L1076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "-Performance test (cont.)\n• Water repellency",
+     "method": "- ISO 4920 : 2012\n- AATCC TM22-2017e\n- JIS L1092 : 2009 Clause 7.2\n(Spray Method)\n- มอก. 121 เล่ม 22–2552\n(TIS 121 part 22-2552 (2009))",
+     "standards": [
+      {
+       "raw": "ISO 4920 : 2012",
+       "key": "ISO 4920",
+       "family": "ISO 4920",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AATCC TM22-2017e",
+       "key": "AATCC 22",
+       "family": "AATCC 22",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS L1092 : 2009",
+       "key": "JIS L1092",
+       "family": "JIS L1092",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 22–2552 | TIS 121 part 22-2552 (2009)",
+       "key": "TIS 121-22",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Water absorbency",
+     "method": "- JIS L1907 : 2010\n(Sinking Method)",
+     "standards": [
+      {
+       "raw": "JIS L1907 : 2010",
+       "key": "JIS L1907",
+       "family": "JIS L1907",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Phenolic yellowing test",
+     "method": "- ISO 105-X18 : 2007",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Fiber analysis",
+     "method": "- AATCC TM20-2021\nClause 9.2, 9.3, 9.5 and 9.7",
+     "standards": [
+      {
+       "raw": "AATCC TM20-2021",
+       "key": "AATCC 20",
+       "family": "AATCC 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Fiber content",
+     "method": "- ISO 1833-1:2020(E)\n- ISO 1833-3:2020(E)\n- ISO 1833-4:2017(E)\n- ISO 1833-7:2017(E)\n- ISO 1833-11:2017(E)\n- ISO 1833-12:2020(E)",
+     "standards": [
+      {
+       "raw": "ISO 1833-1:2020",
+       "key": "ISO 1833-1",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-3:2020",
+       "key": "ISO 1833-3",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-4:2017",
+       "key": "ISO 1833-4",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-7:2017",
+       "key": "ISO 1833-7",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-11:2017",
+       "key": "ISO 1833-11",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-12:2020",
+       "key": "ISO 1833-12",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "-Performance test (cont.)\n• Fiber content (cont.)",
+     "method": "- ISO 1833–18:2020(E)\n- AATCC TM20A-2021,\nMethod 1-7\n- JIS L1030-1:2012 clause 6.4, 6.7\n- JIS L1030-2:2012 clause 6.2\n(except clause 6.2.14,\n6.2.22-6.2.23, 6.2.29-6.2.40)\n- มอก. 121 เล่ม 15–2554\n(TIS 121 part 15-2554 (2011))",
+     "standards": [
+      {
+       "raw": "ISO 1833",
+       "key": "ISO 1833",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AATCC TM20A-2021",
+       "key": "AATCC 20",
+       "family": "AATCC 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS L1030-1:2012",
+       "key": "JIS L1030-1",
+       "family": "JIS L1030",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS L1030-2:2012",
+       "key": "JIS L1030-2",
+       "family": "JIS L1030",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 15–2554 | TIS 121 part 15-2554 (2011)",
+       "key": "TIS 121-15",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 3071",
+     "family": "ISO 3071",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 3071",
+     "family": "BS EN ISO 3071",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 3071",
+      "ISO 3071"
+     ]
+    },
+    {
+     "key": "SASO 2144",
+     "family": "SASO 2144",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 81",
+     "family": "AATCC 81",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 14184-1",
+     "family": "ISO 14184",
+     "role": "หลัก"
+    },
+    {
+     "key": "SASO 2142",
+     "family": "SASO 2142",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L1041",
+     "family": "JIS L1041",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 14184-2",
+     "family": "ISO 14184",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 112",
+     "family": "AATCC 112",
+     "role": "หลัก"
+    },
+    {
+     "key": "SASO 2143",
+     "family": "SASO 2143",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 105",
+     "family": "ISO 105",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 105",
+     "family": "BS EN ISO 105",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 105",
+      "ISO 105"
+     ]
+    },
+    {
+     "key": "AATCC 61",
+     "family": "AATCC 61",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L0844",
+     "family": "JIS L0844",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-3",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 15",
+     "family": "AATCC 15",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 1268",
+     "family": "GSO 1268",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L0848",
+     "family": "JIS L0848",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-4",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 8",
+     "family": "AATCC 8",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L0849",
+     "family": "JIS L0849",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-5",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 107",
+     "family": "AATCC 107",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L0846",
+     "family": "JIS L0846",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-25",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 106",
+     "family": "AATCC 106",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 132",
+     "family": "AATCC 132",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L0854",
+     "family": "JIS L0854",
+     "role": "หลัก"
+    },
+    {
+     "key": "DIN 53160-1",
+     "family": "DIN 53160",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 5077",
+     "family": "ISO 5077",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3759",
+     "family": "ISO 3759",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6330",
+     "family": "ISO 6330",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 5077",
+     "family": "BS EN ISO 5077",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 5077",
+      "ISO 5077"
+     ]
+    },
+    {
+     "key": "BS EN ISO 3759",
+     "family": "BS EN ISO 3759",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 3759",
+      "ISO 3759"
+     ]
+    },
+    {
+     "key": "BS EN ISO 6330",
+     "family": "BS EN ISO 6330",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6330",
+      "ISO 6330"
+     ]
+    },
+    {
+     "key": "AATCC 135",
+     "family": "AATCC 135",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 150",
+     "family": "AATCC 150",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L1096",
+     "family": "JIS L1096",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L1930",
+     "family": "JIS L1930",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-21",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1610",
+     "family": "CFR 1610",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1230",
+     "family": "ASTM D1230",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-31",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1615",
+     "family": "CFR 1615",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13934-1",
+     "family": "ISO 13934",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13934-2",
+     "family": "ISO 13934",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13934-1",
+     "family": "BS EN ISO 13934",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13934-1",
+      "ISO 13934-1"
+     ]
+    },
+    {
+     "key": "BS EN ISO 13934-2",
+     "family": "BS EN ISO 13934",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13934-2",
+      "ISO 13934-2"
+     ]
+    },
+    {
+     "key": "ASTM D5034",
+     "family": "ASTM D5034",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5035",
+     "family": "ASTM D5035",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-9",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-16",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13937-1",
+     "family": "ISO 13937",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13937-2",
+     "family": "ISO 13937",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13937-1",
+     "family": "BS EN ISO 13937",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13937-1",
+      "ISO 13937-1"
+     ]
+    },
+    {
+     "key": "BS EN ISO 13937-2",
+     "family": "BS EN ISO 13937",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13937-2",
+      "ISO 13937-2"
+     ]
+    },
+    {
+     "key": "ASTM D1424",
+     "family": "ASTM D1424",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2261",
+     "family": "ASTM D2261",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-18",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L1058",
+     "family": "JIS L1058",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13938-1",
+     "family": "ISO 13938",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13938-1",
+     "family": "BS EN ISO 13938",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13938-1",
+      "ISO 13938-1"
+     ]
+    },
+    {
+     "key": "ASTM D3786",
+     "family": "ASTM D3786",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-19",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D434",
+     "family": "ASTM D434",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1683",
+     "family": "ASTM D1683",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L1093",
+     "family": "JIS L1093",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7211-2",
+     "family": "ISO 7211",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3775",
+     "family": "ASTM D3775",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3887",
+     "family": "ASTM D3887",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-13",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 22198",
+     "family": "ISO 22198",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3774",
+     "family": "ASTM D3774",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3801",
+     "family": "ISO 3801",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 12127",
+     "family": "BS EN 12127",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12127"
+     ]
+    },
+    {
+     "key": "BS 2471",
+     "family": "BS 2471",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3776",
+     "family": "ASTM D3776",
+     "role": "หลัก"
+    },
+    {
+     "key": "SASO 1938",
+     "family": "SASO 1938",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-12",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 12947-2",
+     "family": "ISO 12947",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 12947-2",
+     "family": "BS EN ISO 12947",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 12947-2",
+      "ISO 12947-2"
+     ]
+    },
+    {
+     "key": "ASTM D4966",
+     "family": "ASTM D4966",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 12945-1",
+     "family": "ISO 12945",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 12945-2",
+     "family": "ISO 12945",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 12945-1",
+     "family": "BS EN ISO 12945",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 12945-1",
+      "ISO 12945-1"
+     ]
+    },
+    {
+     "key": "BS EN ISO 12945-2",
+     "family": "BS EN ISO 12945",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 12945-2",
+      "ISO 12945-2"
+     ]
+    },
+    {
+     "key": "ASTM D3512",
+     "family": "ASTM D3512",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L1076",
+     "family": "JIS L1076",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 4920",
+     "family": "ISO 4920",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 22",
+     "family": "AATCC 22",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L1092",
+     "family": "JIS L1092",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-22",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L1907",
+     "family": "JIS L1907",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 20",
+     "family": "AATCC 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-1",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-3",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-4",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-7",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-11",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-12",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L1030-1",
+     "family": "JIS L1030",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L1030-2",
+     "family": "JIS L1030",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-15",
+     "family": "TIS 121",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (textile field)",
+   "product": "2. Leather",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "pH\n-\n4.0 to 9.0",
+     "method": "- ISO 4045:2018(E)\n- BS EN ISO 4045:2018",
+     "standards": [
+      {
+       "raw": "ISO 4045:2018",
+       "key": "ISO 4045",
+       "family": "ISO 4045",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 4045:2018",
+       "key": "BS EN ISO 4045",
+       "family": "BS EN ISO 4045",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 4045",
+        "ISO 4045"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 4045",
+     "family": "ISO 4045",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 4045",
+     "family": "BS EN ISO 4045",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 4045",
+      "ISO 4045"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "1. Children’s products",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "Total lead\n-\n• In paints and similar surface\ncoating laundering\n5 mg/kg to 1 250 mg/kg",
+     "method": "- US.CPSC-CH-E1003-09.1:2011\n- US.CPSC, Code of federal\nregulations, 16 CFR part 1303\n(using methods of ASTM\nE1645-16 and ASTM E1613-12)",
+     "standards": [
+      {
+       "raw": "CPSC-CH-E1003-09.1:2011",
+       "key": "CPSC CH-E1003-09.1",
+       "family": "CPSC CH-E1003-09.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "16 CFR part 1303",
+       "key": "CFR 1303",
+       "family": "CFR 1303",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM\nE1645-16",
+       "key": "ASTM E1645",
+       "family": "ASTM E1645",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E1613-12",
+       "key": "ASTM E1613",
+       "family": "ASTM E1613",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• In metal substrates\n10 mg/kg to 1 250 mg/kg",
+     "method": "- US.CPSC-CH-E1001-08.3:2012",
+     "standards": [
+      {
+       "raw": "CPSC-CH-E1001-08.3:2012",
+       "key": "CPSC CH-E1001-08.3",
+       "family": "CPSC CH-E1001-08.3",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• In non-metal substrates\n10 mg/kg to 1 250 mg/kg",
+     "method": "- US.CPSC-CH-E1002-08.3:2012",
+     "standards": [
+      {
+       "raw": "CPSC-CH-E1002-08.3:2012",
+       "key": "CPSC CH-E1002-08.3",
+       "family": "CPSC CH-E1002-08.3",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "Phthalate\n-\n• Dibutyl Phthalate (DBP)\n50 mg/kg to 1 000 mg/kg",
+     "method": "- US.CPSC-CH-C1001-09.4:2018",
+     "standards": [
+      {
+       "raw": "CPSC-CH-C1001-09.4:2018",
+       "key": "CPSC CH-C1001-09.4",
+       "family": "CPSC CH-C1001-09.4",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "Phthalate (cont.)\n-\n• Diisobutyl phthalate (DIBP)\n50 mg/kg to 1 000 mg/kg\n• Di-n-pentyl phthalate (DPENP\n/ DnPP)\n50 mg/kg to 1 000 mg/kg\n• Di-n-hexyl phthalate (DHEXP /\nDHP)\n50 mg/kg to 1 000 mg/kg\nDicyclohexyl phthalate (DCHP)\n50 mg/kg to 1 000 mg/kg\n• Di(2-ethylhexyl) phthalate\n(DEHP)\n50 mg/kg to 1 000 mg/kg\n• Benzyl Butyl Phthalate (BBP)\n50 mg/kg to 1 000 mg/kg\n• Diisononyl Phthalate (DINP)\n50 mg/kg to 1 000 mg/kg",
+     "method": "- US.CPSC-CH-C1001-09.4:2018",
+     "standards": [
+      {
+       "raw": "CPSC-CH-C1001-09.4:2018",
+       "key": "CPSC CH-C1001-09.4",
+       "family": "CPSC CH-C1001-09.4",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CPSC CH-E1003-09.1",
+     "family": "CPSC CH-E1003-09.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1303",
+     "family": "CFR 1303",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1645",
+     "family": "ASTM E1645",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1613",
+     "family": "ASTM E1613",
+     "role": "หลัก"
+    },
+    {
+     "key": "CPSC CH-E1001-08.3",
+     "family": "CPSC CH-E1001-08.3",
+     "role": "หลัก"
+    },
+    {
+     "key": "CPSC CH-E1002-08.3",
+     "family": "CPSC CH-E1002-08.3",
+     "role": "หลัก"
+    },
+    {
+     "key": "CPSC CH-C1001-09.4",
+     "family": "CPSC CH-C1001-09.4",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "2. ภาชนะและเครื่องใช้พลาสติก\nสำหรับอาหาร เล่ม 1 พอลิเอทิลีน\nพอลิพรอพิลีน พอลิสไตรีน\nพอลิเอทิลีนเทเรฟแทเลต\nพอลิไวนิลแอลกอฮอล์ และ\nพอลิเมทิลเพนทีน\n(plastic utensils for food part 1\npolyethylene, polypropylene,\npolystyrene, poly (ethylene\nterephthalate), poly (vinyl alcohol) and\npoly (methyl pentene))",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "- ลักษณะทั่วไป\n(general requirements)\n- ความทนอุณหภูมิ\n(resistance to temperature)\n- กลิ่นและรส\n(odor and taste)\n- ความทนแรงกระแทก\n(resistance to impact)",
+     "method": "- มอก. 655 เล่ม 1-2553 ข้อ 5.1\n(TIS 655 part 1-2553 (2010) clause 5.1)\n- มอก. 655 เล่ม 1-2553 ข้อ 5.2\n(TIS 655 part 1-2553 (2010) clause 5.2)\n- มอก. 655 เล่ม 1-2553 ข้อ 5.3\n(TIS 655 part 1-2553 (2010) clause 5.3)\n- มอก. 655 เล่ม 1-2553 ข้อ 5.4\n(TIS 655 part 1-2553 (2010) clause 5.4)",
+     "standards": [
+      {
+       "raw": "มอก. 655 เล่ม 1-2553 | TIS 655 part 1-2553 (2010)",
+       "key": "TIS 655-1",
+       "family": "TIS 655",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- ความคงทนของสีที่ใช้พิมพ์\n(resistance of printed color)",
+     "method": "- มอก. 655 เล่ม 1-2553 ข้อ 5.5.1.2\n(TIS 655 part 1-2553 (2010) clause\n5.5.1.2)",
+     "standards": [
+      {
+       "raw": "มอก. 655 เล่ม 1-2553 | TIS 655 part 1-2553 (2010)",
+       "key": "TIS 655-1",
+       "family": "TIS 655",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 655-1",
+     "family": "TIS 655",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "2. ภาชนะและเครื่องใช้พลาสติก\nสำหรับอาหาร เล่ม 1 พอลิเอทิลีน\nพอลิพรอพิลีน พอลิสไตรีน\nพอลิเอทิลีนเทเรฟแทเลต\nพอลิไวนิลแอลกอฮอล์ และ\nพอลิเมทิลเพนทีน (plastic utensils for food part 1\npolyethylene, polypropylene,\npolystyrene, poly (ethylene\nterephthalate), poly (vinyl alcohol) and\npoly (methyl pentene))",
+   "page": 17,
+   "rows": [
+    {
+     "page": 17,
+     "parameter": "- สีผสมในพลาสติกที่ละลายออกมา\n(dissolve color in plastic)\n- ปริมาณสารที่ละลายออกมา\n(เฉพาะชั้นสัมผัสอาหาร)\n(migration into aqueous (for food contact layer))\n• สิ่งที่เหลือจากการระเหย\n(residue after evaporation test)\n5 มิลลิกรัมต่อลูกบาศก์เดซิเมตร ถึง\n30 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(5 mg/dm3 to 30 mg/dm3)\n• พลวง (Sb)\n(antimony (Sb))\n0.020 มิลลิกรัมต่อลูกบาศก์\nเดซิเมตร ถึง 0.100 มิลลิกรัมต่อ\nลูกบาศก์เดซิเมตร\n(0.020 mg/dm3 to 0.100 mg/dm3)",
+     "method": "- มอก. 655 เล่ม 1-2553 ข้อ 5.5.2\n(TIS 655 part 1-2553 (2010) clause 5.5.2)\n- มอก. 655 เล่ม 1-2553 ข้อ 5.5.3\nอ้างถึง มอก. 656-2556\n(TIS 655 part 1-2553 (2010) clause 5.5.3\nrefer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 655 เล่ม 1-2553 | TIS 655 part 1-2553 (2010)",
+       "key": "TIS 655-1",
+       "family": "TIS 655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- ปริมาณสารที่ละลายออกมา\n(เฉพาะชั้นสัมผัสอาหาร) (ต่อ)\n(migration into aqueous (for food contact layer))\n(cont.)\n• เจอร์เมเนียม (Ge)\n(germanium (Ge))\n0.020 มิลลิกรัมต่อลูกบาศก์\nเดซิเมตร ถึง 0.100 มิลลิกรัมต่อ\nลูกบาศก์เดซิเมตร\n(0.020 mg/dm3 to 0.100 mg/dm3)\n• โลหะหนัก (เทียบเป็นตะกั่ว)\n(heavy metal (as Pb))\n• โพแทสเซียมเพอร์แมงกาเนตที่ใช้ทำ\nปฏิกริยายา\n(quantity of potassium permanganate\nconsumption)\n2 มิลลิกรัมต่อลูกบาศก์เดซิเมตร ถึง\n10 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(2 mg/dm3 to 10 mg/dm3)",
+     "method": "- มอก. 655 เล่ม 1-2553 ข้อ 5.5.3\nอ้างถึง มอก. 656-2556\n(TIS 655 part 1-2553 (2010) clause 5.5.3\nrefer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 655 เล่ม 1-2553 | TIS 655 part 1-2553 (2010)",
+       "key": "TIS 655-1",
+       "family": "TIS 655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- โลหะและสารอินทรีย์ในพลาสติก\n(heavy metals and organic substance in\nplastic)\n• ตะกั่ว (Pb)\n(lead) ((Pb))\n2.0 มิลลิกรัมต่อกิโลกรัม ถึง\n40.0 มิลลิกรัมต่อกิโลกรัม\n(2.0 mg/kg to 40.0 mg/kg)\n• แคดเมียม (Cd)\n(cadmium) ((Cd))\n2.0 มิลลิกรัมต่อกิโลกรัม ถึง\n40.0 มิลลิกรัมต่อกิโลกรัม\n(2.0 mg/kg to 40.0 mg/kg)",
+     "method": "- มอก. 655 เล่ม 1-2553 ข้อ 5.5.4\nอ้างถึง มอก. 656-2556\n(TIS 655 Part 1-2553 (2010) clause 5.5.4\nrefer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 655 เล่ม 1-2553 | TIS 655 Part 1-2553 (2010)",
+       "key": "TIS 655-1",
+       "family": "TIS 655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 655-1",
+     "family": "TIS 655",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "3. พลาสติกที่สัมผัสอาหาร\n(food contact plastics)",
+   "page": 20,
+   "rows": [
+    {
+     "page": 20,
+     "parameter": "- สิ่งที่เหลือจากการระเหย\n(residue after evaporation test)\n5 มิลลิกรัมต่อลูกบาศก์เดซิเมตร ถึง\n30 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(5 mg/dm3 to 30 mg/dm3)\n- ตะกั่ว (Pb)\n(lead (Pb))\n2.0 มิลลิกรัมต่อกิโลกรัม ถึง\n40.0 มิลลิกรัมต่อกิโลกรัม\n(2.0 mg/kg to 40.0 mg/kg)\n- แคดเมียม (Cd)\n(cadmium (Cd))\n2.0 มิลลิกรัมต่อกิโลกรัม ถึง\n40.0 มิลลิกรัมต่อกิโลกรัม\n(2.0 mg/kg to 40.0 mg/kg)",
+     "method": "- มอก. 656-2556 ข้อ 4.4\n(TIS 656-2556 (2013) clause 4.4)",
+     "standards": [
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "3. พลาสติกที่สัมผัสอาหาร (food contact plastics)",
+   "page": 21,
+   "rows": [
+    {
+     "page": 21,
+     "parameter": "- พลวง (Sb)\n(antimony (Sb))\n0.020 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\nถึง 0.100 มิลลิกรัมต่อลูกบาศก์\nเดซิเมตร\n(0.020 mg/dm3 to 0.100 mg/dm3)\n- เจอร์เมเนียม (Ge)\n(germanium (Ge))\n0.020 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\nถึง 0.100 มิลลิกรัมต่อลูกบาศก์\nเดซิเมตร\n(0.020 mg/dm3 to 0.100 mg/dm3)\n- โลหะหนัก (เทียบเป็นตะกั่ว)\n(heavy metal (as Pb))",
+     "method": "- มอก. 656-2556\n(TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "- โพแทสเซียมเพอร์แมงกาเนตที่ใช้ ทำ\nปฏิกริยา\n(potassium permanganate consumption)\n2 มิลลิกรัมต่อลูกบาศก์เดซิเมตร ถึง\n10 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(2 mg/dm3 to 10 mg/dm3)\n- Lead (Pb)\n2.0 µg/g to 40.0 µg/g\n- Cadmium (Cd)\n2.0 µg/g to 40.0 µg/g\n- Antimony (Sb)\n0.020 µg/ml to 0.100 µg/ml\n- Germanium (Ge)\n0.020 µg/ml to 0.100 µg/ml\n- Heavy metal as Pb",
+     "method": "- มอก. 656-2556\n(TIS 656-2556 (2013))\n- Specifications, Standards and\nTesting Method for Foodstuff,\nImplements, Containers and\nPackaging, Toy, Detergents, by\nJETRO, January 2009\n- Specifications and Standards\nfor Foods, Food Additives, etc.\nUnder the Food Sanitation Act\n(Abstract) 2010",
+     "standards": [
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Specifications, Standards and\nTesting Method for Foodstuff,\nImplements, Containers and\nPackaging, Toy, Detergents, by\nJETRO, January 2009",
+       "kind": "description"
+      },
+      {
+       "text": "Specifications and Standards\nfor Foods, Food Additives, etc.\nUnder the Food Sanitation Act\n(Abstract) 2010",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- Potassium Permanganate\nconsumption\n2 µg/ml to 10 ug/ml\n- Residue after evaporation test\n5 µg/ml to 30 ug/ml",
+     "method": "- Specifications, Standards and\nTesting Method for Foodstuff,\nImplements, Containers and\nPackaging, Toy, Detergents, by\nJETRO, January 2009\n- Specifications and Standards\nfor Foods, Food Additives, etc.\nUnder the Food Sanitation Act\n(Abstract) 2010",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Specifications, Standards and\nTesting Method for Foodstuff,\nImplements, Containers and\nPackaging, Toy, Detergents, by\nJETRO, January 2009",
+       "kind": "description"
+      },
+      {
+       "text": "Specifications and Standards\nfor Foods, Food Additives, etc.\nUnder the Food Sanitation Act\n(Abstract) 2010",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- Overall migration\n• 3% Acetic acid\n• 10% Ethanol\n• 20% Ethanol\n• 50% Ethanol\n• 95% Ethanol\n• Iso-octane\n3 mg/dm2 to 30 mg/dm2",
+     "method": "- BS EN 1186: 2002 part 1, BS EN\n1186: 2022 part 3 and\nRegulation EU No.10/2011\n- BS EN 1186: 2002 part 1 and\nBS EN 1186: 2022 part 3",
+     "standards": [
+      {
+       "raw": "BS EN 1186: 2002 | BS EN\n1186: 2022 | BS EN 1186: 2022",
+       "key": "BS EN 1186",
+       "family": "BS EN 1186",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1186"
+       ]
+      },
+      {
+       "raw": "Regulation EU No.10/2011",
+       "key": "EU Regulation 10/2011",
+       "family": "EU Regulation 10/2011",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "- Specific Migration of heavy\nmetals in 3% acetic acid\n• Aluminum (Al)\n0.1 mg/kg to 2.0 mg/kg\n• Calcium (Ca)\n0.3 mg/kg to 2.0 mg/kg\n• Copper (Cu)\n0.1 mg/kg to 2.0 mg/kg\n• Iron (Fe)\n0.1 mg/kg to 2.0 mg/kg\n• Lithium (Li)\n0.1 mg/kg to 2.0 mg/kg\n• Magnesium (Mg)\n0.3 mg/kg to 2.0 mg/kg\n• Potassium (K)\n0.3 mg/kg to 2.0 mg/kg\n• Sodium (Na)\n0.3 mg/kg to 2.0 mg/kg\n• Zinc (Zn)\n0.1 mg/kg to 2.0 mg/kg",
+     "method": "- BS EN 13130-1: 2004 and\nRegulation EU No. 10/2011 by\nICP-OES",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "Regulation EU No. 10/2011",
+       "key": "EU Regulation 10/2011",
+       "family": "EU Regulation 10/2011",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "- Specific Migration of heavy\nmetals in 3% acetic acid (cont.)\n• Antimony (Sb)\n0.01 mg/kg to 0.60 mg/kg\n• Arsenic (As)\n0.01 mg/kg to 0.60 mg/kg\n• Barium (Ba)\n0.01 mg/kg to 0.60 mg/kg\n• Cadmium (Cd)\n0.001 mg/kg to 0.020 mg/kg\n• Chromium (Cr)\n0.01 mg/kg to 0.60 mg/kg\n• Cobalt (Co)\n0.01 mg/kg to 0.60 mg/kg\n• Europium (Eu)\n0.01 mg/kg to 0.60 mg/kg\n• Gadolinium (Gd)\n0.01 mg/kg to 0.60 mg/kg\n• Lanthanum (La)\n0.01 mg/kg to 0.60 mg/kg\n• Lead (Pb)\n0.01 mg/kg to 0.60 mg/kg",
+     "method": "- BS EN 13130-1: 2004 and\nRegulation EU No. 10/2011 by\nICP-MS",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "Regulation EU No. 10/2011",
+       "key": "EU Regulation 10/2011",
+       "family": "EU Regulation 10/2011",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- Specific Migration of heavy\nmetals in 3% acetic acid (cont.)\n• Manganese (Mn)\n0.01 mg/kg to 0.60 mg/kg\n• Mercury (Hg)\n0.01 mg/kg to 0.60 mg/kg\n• Nickel (Ni)\n0.01 mg/kg to 0.60 mg/kg\n• Terbium (Tb)\n0.001 mg/kg to 0.020 mg/kg\n- Specific Migration of Bisphenol A\nin 3% acetic acid\n0.001 mg/kg to 0.05 mg/kg\n- Specific Migration of Phenol in\n3% acetic acid\n0.2 mg/kg to 2.0 mg/kg",
+     "method": "- BS EN 13130-1: 2004 and\nRegulation EU No. 10/2011 by\nICP-MS\n- BS EN 13130-1: 2004 and DD\nCEN/TS 13130-13: 2005\n- BS EN 13130-1: 2004 and BS\nEN 71-11: 2005 and EC\nNo.1935/2004",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "Regulation EU No. 10/2011",
+       "key": "EU Regulation 10/2011",
+       "family": "EU Regulation 10/2011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CEN/TS 13130-13: 2005",
+       "key": "CEN/TS 13130-13",
+       "family": "CEN/TS 13130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS\nEN 71-11: 2005",
+       "key": "BS EN 71-11",
+       "family": "BS EN 71",
+       "role": "หลัก",
+       "aliases": [
+        "EN 71-11"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "- Specific Migration of\nTerephthalic acid in 3% acetic\nacid\n0.3 mg/kg to 5.0 mg/kg\n- Specific Migration of melamine\nin 3% acetic acid\n0.01 mg/kg to 0.20 mg/kg",
+     "method": "- MTHD-AN-026 based on BS EN\n13130-1: 2004 and BS EN\n13130-2:2004\n- MTHD-AN-024 based on BS EN\n13130-1: 2004 and DD CEN/TS\n13130-27:2005",
+     "standards": [
+      {
+       "raw": "MTHD-AN-026",
+       "key": "IN-HOUSE MTHD-AN-026",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN\n13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "BS EN\n13130-2:2004",
+       "key": "BS EN 13130-2",
+       "family": "BS EN 13130",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN 13130-2"
+       ]
+      },
+      {
+       "raw": "MTHD-AN-024",
+       "key": "IN-HOUSE MTHD-AN-024",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CEN/TS\n13130-27:2005",
+       "key": "CEN/TS 13130-27",
+       "family": "CEN/TS 13130",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "- Specific Migration of\nFormaldehyde in 3% acetic\nacid\n1.5 mg/kg to 30.0 mg/kg\n- Specific Migration of\nIsophthalic acid in 3% acetic\nacid\n0.3 mg/kg to 5.0 mg/kg",
+     "method": "- BS EN 13130-1: 2004 and DD\nCEN/TS 13130-23:2005\n- MTHD-AN-026 based on BS\nEN 13130-1: 2004 and BS EN\n13130-2:2004",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004 | BS\nEN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "CEN/TS 13130-23:2005",
+       "key": "CEN/TS 13130-23",
+       "family": "CEN/TS 13130",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MTHD-AN-026",
+       "key": "IN-HOUSE MTHD-AN-026",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN\n13130-2:2004",
+       "key": "BS EN 13130-2",
+       "family": "BS EN 13130",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN 13130-2"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 28,
+     "parameter": "- Specific migration of primary\naromatic amines (PAAs) in 3%\nacetic acid\n• Biphenyl-4-ylamine or 4-\naminobiphenyl xenylamine\n0.002 mg/kg to 0.020 mg/kg\n• Benzidine\n0.002 mg/kg to 0.020 mg/kg\n• 4-chloro-o-toluidine\n0.002 mg/kg to 0.020 mg/kg\n• 2-naphthylamine\n0.002 mg/kg to 0.020 mg/kg\n• O-aminoazotoluene or\n4-amino-2’,3’\ndimethylazobenzene or\n4-o-tolylazo-o-toluidine\n0.002 mg/kg to 0.020 mg/kg\n• 5-nitro-o-toluidine\n0.002 mg/kg to 0.020 mg/kg",
+     "method": "- BS EN 13130-1: 2004, EUR\n24815 EN 2011 Technical\nguidelines on testing the\nmigration of primary aromatic\namines from polyamide\nkitchenware and of\nformaldehyde from\nmelamine kitchenware\n1st edition 2011 and Regulation\nEU No. 10/2011 by LC-MS/MS",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "EN 2011",
+       "key": "EN 2011",
+       "family": "EN 2011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation\nEU No. 10/2011",
+       "key": "EU Regulation 10/2011",
+       "family": "EU Regulation 10/2011",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 29,
+     "parameter": "- Specific migration of primary\naromatic amines (PAAs) in 3%\nacetic acid (cont.)\n• 4-chloroaniline or p-\nchloroaniline\n0.002 mg/kg to 0.020 mg/kg\n• 4-methoxy-m\nphenylenediamine or 2,4-\ndiaminoanisole\n0.002 mg/kg to 0.020 mg/kg\n• 4,4’-methylenedianiline or\n4,4’diaminodiphenylmethane\n0.002 mg/kg to 0.020 mg/kg\n• 3,3’-dichlorobenzidine or\n3,3’-dichlorobiphenyl-4,4’-\nylenediamine\n0.002 mg/kg to 0.020 mg/kg\n3,3’-dimethoxybenzidine or\no-dianisidine\n0.002 mg/kg to 0.020 mg/kg",
+     "method": "- BS EN 13130-1: 2004, EUR\n24815 EN 2011 Technical\nguidelines on testing the\nmigration of primary\naromatic amines from\npolyamide kitchenware and\nof formaldehyde from\nmelamine kitchenware\n1st edition 2011 and\nRegulation EU No. 10/2011\nby LC-MS/MS",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "EN 2011",
+       "key": "EN 2011",
+       "family": "EN 2011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation EU No. 10/2011",
+       "key": "EU Regulation 10/2011",
+       "family": "EU Regulation 10/2011",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 30,
+     "parameter": "- Specific migration of primary\naromatic amines (PAAs) in 3%\nacetic acid (cont.)\n• 3,3’-dimethylbenzidine or\n4,4’-bi-o-toluidine\n0.002 mg/kg to 0.020 mg/kg\n• 4,4’-methylenedi-o-toluidine\n0.002 mg/kg to 0.020 mg/kg\n• 2-Methoxy-5-methylaniline\nor p-cresidine\n0.002 mg/kg to 0.020 mg/kg\n• 4,4’methylene-bis-(2-chloro-\naniline) or 2,2’-dichloro-\n4,4’methylene-dianiline\n0.002 mg/kg to 0.020 mg/kg\n• 4,4’-oxydianiline or 4,4’-\nDiaminodiphenylether\n0.002 mg/kg to 0.020 mg/kg\n4,4’thiodianiline\n0.002 mg/kg to 0.020 mg/kg",
+     "method": "- BS EN 13130-1: 2004, EUR\n24815 EN 2011 Technical\nguidelines on testing the\nmigration of primary aromatic\namines from polyamide\nkitchenware and of\nformaldehyde from\nmelamine kitchenware\n1st edition 2011 and\nRegulation EU No. 10/2011 by\nLC-MS/MS",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "EN 2011",
+       "key": "EN 2011",
+       "family": "EN 2011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation EU No. 10/2011",
+       "key": "EU Regulation 10/2011",
+       "family": "EU Regulation 10/2011",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 31,
+     "parameter": "- Specific migration of primary\naromatic amines (PAAs) in 3%\nacetic acid (cont.)\n• O-toluidine or 2-\naminotoluene\n0.002 mg/kg to 0.020 mg/kg\n• 4-methyl-m-\nphenylenediamine or 2,4-\nToluenediamine\n0.002 mg/kg to 0.020 mg/kg\n• 2,4,5-trimethylaniline\n0.002 mg/kg to 0.020 mg/kg\n• O-anisidine or 2-\nmethoxyaniline\n0.002 mg/kg to 0.020 mg/kg\n• 4-amino azobenzene\n0.002 mg/kg to 0.020 mg/kg\n• 1,3 phenylenediamine or m-\nPhenylenediamine\n0.002 mg/kg to 0.020 mg/kg",
+     "method": "- BS EN 13130-1: 2004, EUR\n24815 EN 2011 Technical\nguidelines on testing the\nmigration of primary aromatic\namines from polyamide\nkitchenware and of\nformaldehyde from\nmelamine kitchenware\n1st edition 2011 and\nRegulation EU No. 10/2011 by\nLC-MS/MS",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "EN 2011",
+       "key": "EN 2011",
+       "family": "EN 2011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation EU No. 10/2011",
+       "key": "EU Regulation 10/2011",
+       "family": "EU Regulation 10/2011",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 32,
+     "parameter": "- Specific migration of primary\naromatic amines (PAAs) in 3%\nacetic acid (cont.)\n• 4,4′-methylenebis (3 chloro-\n2,6- diethylaniline\n0.002 mg/kg to 0.020 mg/kg\n• 4,4′-diaminodiphenyl\nsulphone\n0.002 mg/kg to 0.020 mg/kg\n• 2-aminobenzamide\n0.002 mg/kg to 0.020 mg/kg\n• 2,6-toluenediamine\n0.002 mg/kg to 0.020 mg/kg\n• 5-Amino-6-methyl-1,3-\ndihydro-2H benzimidazol-2-\none\n0.002 mg/kg to 0.020 mg/kg\n• o-phenylenediamine\n0.002 mg/kg to 0.020 mg/kg\n• 4-aminobenzamide\n0.002 mg/kg to 0.020 mg/kg",
+     "method": "- BS EN 13130-1: 2004, EUR\n24815 EN 2011 Technical\nguidelines on testing the\nmigration of primary aromatic\namines from polyamide\nkitchenware and of\nformaldehyde from\nmelamine kitchenware\n1st edition 2011 and\nRegulation EU No. 10/2011 by\nLC-MS/MS",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "EN 2011",
+       "key": "EN 2011",
+       "family": "EN 2011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation EU No. 10/2011",
+       "key": "EU Regulation 10/2011",
+       "family": "EU Regulation 10/2011",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 33,
+     "parameter": "- Specific migration of primary\naromatic amines (PAAs) in 3%\nacetic acid (cont.)\n• Aniline\n0.002 mg/kg to 0.020 mg/kg\n• 1,5-naphthylenediamine\n0.002 mg/kg to 0.020 mg/kg\n• 3-Amino-4 methylbenzamide\n0.002 mg/kg to 0.020 mg/kg\n• N-Methylaniline\n0.002 mg/kg to 0.020 mg/kg\n• 4-Aminotoluene-3-sulfonic\nacid\n0.002 mg/kg to 0.020 mg/kg\n• m-Anisidine or 3-\nMethoxyaniline\n0.002 mg/kg to 0.020 mg/kg\n• m-toluidine or 3-\naminotoluene\n0.002 mg/kg to 0.020 mg/kg",
+     "method": "- BS EN 13130-1: 2004, EUR\n24815 EN 2011 Technical\nguidelines on testing the\nmigration of primary aromatic\namines from polyamide\nkitchenware and of\nformaldehyde from\nmelamine kitchenware\n1st edition 2011 and\nRegulation EU No. 10/2011 by\nLC-MS/MS",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "EN 2011",
+       "key": "EN 2011",
+       "family": "EN 2011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation EU No. 10/2011",
+       "key": "EU Regulation 10/2011",
+       "family": "EU Regulation 10/2011",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 34,
+     "parameter": "- Specific migration of primary\naromatic amines (PAAs) in 3%\nacetic acid (cont.)\n• p-toluidine or 4-\naminotoluene\n0.002 mg/kg to 0.020 mg/kg\n• N-Ethylaniline\n0.002 mg/kg to 0.020 mg/kg\n• 4-Ethoxyaniline or p-\nphenetidine\n0.002 mg/kg to 0.020 mg/kg\n• N,N-Diethylaniline\n0.002 mg/kg to 0.020 mg/kg\n• Benzoguanamine\n0.002 mg/kg to 0.020 mg/kg\n• 2,4-Dimethylaniline or 2,4-\nxylidine\n0.002 mg/kg to 0.020 mg/kg\n• 2-ethoxyaniline or o-\nphenetidine\n0.002 mg/kg to 0.020 mg/kg",
+     "method": "- BS EN 13130-1: 2004, EUR\n24815 EN 2011 Technical\nguidelines on testing the\nmigration of primary aromatic\namines from polyamide\nkitchenware and of\nformaldehyde from\nmelamine kitchenware\n1st edition 2011 and\nRegulation EU No. 10/2011 by\nLC-MS/MS",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "EN 2011",
+       "key": "EN 2011",
+       "family": "EN 2011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation EU No. 10/2011",
+       "key": "EU Regulation 10/2011",
+       "family": "EU Regulation 10/2011",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "- Specific migration of primary\naromatic amines (PAAs) in 3%\nacetic acid (cont.)\n• 2-Amino-1-\nnaphthalenesulfanic\n0.002 mg/kg to 0.020 mg/kg\n• 3-Phenetidine or m-\nphenetidine\n0.002 mg/kg to 0.020 mg/kg\n• 2,5-Dimethylaniline or\n2,5-Xylidine\n0.002 mg/kg to 0.020 mg/kg\n• 2-Amino-5-nitrothiazole\n0.002 mg/kg to 0.020 mg/kg\n• 2,6-Dimethylaniline or 2,6-\nxylidine\n0.002 mg/kg to 0.020 mg/kg\n• 2-amino-5-methylbenzoic\nacid\n0.002 mg/kg to 0.020 mg/kg",
+     "method": "- BS EN 13130-1: 2004, EUR\n24815 EN 2011 Technical\nguidelines on testing the\nmigration of primary aromatic\namines from polyamide\nkitchenware and of\nformaldehyde from\nmelamine kitchenware\n1st edition 2011 and\nRegulation EU No. 10/2011 by\nLC-MS/MS",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "EN 2011",
+       "key": "EN 2011",
+       "family": "EN 2011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation EU No. 10/2011",
+       "key": "EU Regulation 10/2011",
+       "family": "EU Regulation 10/2011",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "- Specific migration of primary\naromatic amines (PAAs) in 3%\nacetic acid (cont.)\n• 3-Amino-4-\nmethoxybenzanilide\n0.002 mg/kg to 0.020 mg/kg\n• 3-Chloroaniline\n0.002 mg/kg to 0.020 mg/kg\n• 2-Methoxy-4-nitroaniline\n0.002 mg/kg to 0.020 mg/kg\n• 2-Methyl-4-nitroaniline\n0.002 mg/kg to 0.020 mg/kg\n2-Chloroaniline\n0.002 mg/kg to 0.020 mg/kg\n• 5-Chloro-2-methoxyaniline\n0.002 mg/kg to 0.020 mg/kg\n• 2-Chloro-4-nitroaniline\n0.002 mg/kg to 0.020 mg/kg\n• 4-Chloro-2-nitroaniline\n0.002 mg/kg to 0.020 mg/kg",
+     "method": "- BS EN 13130-1: 2004, EUR\n24815 EN 2011 Technical\nguidelines on testing the\nmigration of primary aromatic\namines from polyamide\nkitchenware and of\nformaldehyde from\nmelamine kitchenware\n1st edition 2011 and\nRegulation EU No. 10/2011 by\nLC-MS/MS",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "EN 2011",
+       "key": "EN 2011",
+       "family": "EN 2011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation EU No. 10/2011",
+       "key": "EU Regulation 10/2011",
+       "family": "EU Regulation 10/2011",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "- Specific migration of primary\naromatic amines (PAAs) in 3%\nacetic acid (cont.)\n• 5-chloro-o-toluidine\n0.002 mg/kg to 0.020 mg/kg\n• Dimethyl-2-\naminoterephthalate\n0.002 mg/kg to 0.020 mg/kg\n• Biphenyl-2-ylamine\n0.002 mg/kg to 0.020 mg/kg",
+     "method": "- BS EN 13130-1: 2004, EUR\n24815 EN 2011 Technical\nguidelines on testing the\nmigration of primary aromatic\namines from polyamide\nkitchenware and of\nformaldehyde from\nmelamine kitchenware\n1st edition 2011 and\nRegulation EU No. 10/2011 by\nLC-MS/MS",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "EN 2011",
+       "key": "EN 2011",
+       "family": "EN 2011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation EU No. 10/2011",
+       "key": "EU Regulation 10/2011",
+       "family": "EU Regulation 10/2011",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "- Visible Migration\n• DI-Water\n• 3% acetic acid\n• 15% Ethanol\n• 20% Ethanol\n• Coconut oil",
+     "method": "- Council of Europe Resolution\nAP (89) 1 (Adopted by the\nCommittee of Ministers: 1989)\n- NOTIFICATION OF THE\nMINISTRY OF PUBLIC HEALTH\n(NO. 435), B.E. 2565 (2022)\nrefer to Council of Europe\nresolution AP 89 (1)\n(Adopted by the Committee\nof Ministers: 1989)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Council of Europe Resolution\nAP (89) 1 (Adopted by the\nCommittee of Ministers: 1989)",
+       "kind": "description"
+      },
+      {
+       "text": "NOTIFICATION OF THE\nMINISTRY OF PUBLIC HEALTH\n(NO. 435), B.E. 2565 (2022)\nrefer to Council of Europe\nresolution AP 89 (1)\n(Adopted by the Committee\nof Ministers: 1989)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 1186",
+     "family": "BS EN 1186",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1186"
+     ]
+    },
+    {
+     "key": "EU Regulation 10/2011",
+     "family": "EU Regulation 10/2011",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 13130-1",
+     "family": "BS EN 13130",
+     "role": "หลัก",
+     "aliases": [
+      "EN 13130-1"
+     ]
+    },
+    {
+     "key": "CEN/TS 13130-13",
+     "family": "CEN/TS 13130",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 71-11",
+     "family": "BS EN 71",
+     "role": "หลัก",
+     "aliases": [
+      "EN 71-11"
+     ]
+    },
+    {
+     "key": "IN-HOUSE MTHD-AN-026",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 13130-2",
+     "family": "BS EN 13130",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "EN 13130-2"
+     ]
+    },
+    {
+     "key": "IN-HOUSE MTHD-AN-024",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "CEN/TS 13130-27",
+     "family": "CEN/TS 13130",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "CEN/TS 13130-23",
+     "family": "CEN/TS 13130",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 2011",
+     "family": "EN 2011",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "4. ภาชนะพลาสติกบรรจุอาหาร\nสำหรับเตาไมโครเวฟ เล่ม 1\nสำหรับการอุ่น\n(plastic food containers for microwave\noven part 1 for reheating)",
+   "page": 38,
+   "rows": [
+    {
+     "page": 38,
+     "parameter": "- ลักษณะทั่วไป\n(general requirements)\n- การใช้ในเตาไมโครเวฟ\n(residue after evaporation test)\n- ความทนความร้อน\n(resistance to temperature)",
+     "method": "- มอก. 2493 เล่ม 1-2554 ข้อ 4.1\n(TIS 2493 part 1-2554 (2011) clause 4.1)\n- มอก. 2493 เล่ม 1-2554 ข้อ 4.2.1\n(TIS 2493 part 1-2554 (2011) clause\n4.2.1)\n- มอก. 2493 เล่ม 1-2554 ข้อ 4.2.2\n(TIS 2493 part 1-2554 (2011) clause 4.2.2)",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 1-2554 | TIS 2493 part 1-2554 (2011)",
+       "key": "TIS 2493-1",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2493-1",
+     "family": "TIS 2493",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "4. ภาชนะพลาสติกบรรจุอาหาร\nสำหรับเตาไมโครเวฟ เล่ม 1\nสำหรับการอุ่น (Plastic food containers for microwave\noven part 1 for reheating)",
+   "page": 39,
+   "rows": [
+    {
+     "page": 39,
+     "parameter": "- ความทนแรงกระแทก\n(resistance to impact)",
+     "method": "- มอก. 2493 เล่ม 1-2554 ข้อ 4.2.3\n(TIS 2493 part 1-2554 (2011) clause 4.2.3)",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 1-2554 | TIS 2493 part 1-2554 (2011)",
+       "key": "TIS 2493-1",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "- ความทนการใช้งาน\n(resistance to use)",
+     "method": "- มอก. 2493 เล่ม 1-2554 ข้อ 4.2.4\n(TIS 2493 part 1-2554 (2011) clause 4.2.4)",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 1-2554 | TIS 2493 part 1-2554 (2011)",
+       "key": "TIS 2493-1",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "- กลิ่นและรส\n(odor and taste)",
+     "method": "- มอก. 2493 เล่ม 1-2554 ข้อ 4.2.5\n(TIS 2493 part 1-2554 (2011) clause 4.2.5)",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 1-2554 | TIS 2493 part 1-2554 (2011)",
+       "key": "TIS 2493-1",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "- ตัวยึด\n(attachment)",
+     "method": "- มอก. 2493 เล่ม 1-2554 ข้อ 4.2.6\n(TIS 2493 part 1-2554 (2011) clause 4.2.6)",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 1-2554 | TIS 2493 part 1-2554 (2011)",
+       "key": "TIS 2493-1",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "- ความคงทนของสีที่ใช้พิมพ์\n(resistance to printed color)",
+     "method": "- มอก. 2493 เล่ม 1-2554 ข้อ 4.3.1.2\n(TIS 2493 part 1-2554 (2011) clause\n4.3.1.2)",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 1-2554 | TIS 2493 part 1-2554 (2011)",
+       "key": "TIS 2493-1",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "- สีผสมในพลาสติกที่ละลายออกมา\n(dissolve color in plastic)",
+     "method": "- มอก. 2493 เล่ม 1-2554 ข้อ 4.3.2\n(TIS 2493 part 1-2554 (2011) clause 4.3.2)",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 1-2554 | TIS 2493 part 1-2554 (2011)",
+       "key": "TIS 2493-1",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2493-1",
+     "family": "TIS 2493",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "4. ภาชนะพลาสติกบรรจุอาหาร\nสำหรับเตาไมโครเวฟ เล่ม 1\nสำหรับการอุ่น (plastic food containers for microwave\noven part 1 for reheating)",
+   "page": 40,
+   "rows": [
+    {
+     "page": 40,
+     "parameter": "- ปริมาณสารที่ละลายออกมา\n(migration into aqueous)\n• สิ่งที่เหลือจากการระเหย\n(residue after evaporation test)\n5 มิลลิกรัมต่อลูกบาศก์เดซิเมตร ถึง\n30 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(5 mg/dm3 to 30 mg/dm3)\n• โลหะหนัก (เทียบเป็นตะกั่ว)\n(heavy metal (as Pb))\n• โพแทสเซียมเพอร์แมงกาเนตที่ใช้ทำ\nปฏิกริยายา\n(quantity of potassium\npermanganate consumption)\n2 มิลลิกรัมต่อลูกบาศก์เดซิเมตร ถึง\n10 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(2 mg/dm3 to 10 mg/dm3)",
+     "method": "- มอก. 2493 เล่ม 1-2554 ข้อ 4.3.3\nอ้างถึง มอก. 656-2556\n(TIS 2493 part 1-2554 (2011) clause 4.3.3\nrefer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 1-2554 | TIS 2493 part 1-2554 (2011)",
+       "key": "TIS 2493-1",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 41,
+     "parameter": "- ปริมาณสารที่ละลายออกมา\n(migration into aqueous)\n• พลวง (Sb)\n(antimony (Sb))\n0.020 มิลลิกรัมต่อลูกบาศก์\nเดซิเมตร ถึง 0.100 มิลลิกรัมต่อ\nลูกบาศก์เดซิเมตร\n(0.020 mg/dm3 to 0.100 mg/dm3)\n• เจอร์เมเนียม (Ge)\n(germanium (Ge))\n0.020 มิลลิกรัมต่อลูกบาศก์\nเดซิเมตร ถึง 0.100 มิลลิกรัมต่อ\nลูกบาศก์เดซิเมตร\n(0.020 mg/dm3 to 0.100 mg/dm3)",
+     "method": "- มอก. 2493 เล่ม 1-2554 ข้อ 4.3.3\nอ้างถึง มอก. 656-2556\n(TIS 2493 part 1-2554 (2011) clause 4.3.3\nrefer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 1-2554 | TIS 2493 part 1-2554 (2011)",
+       "key": "TIS 2493-1",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 42,
+     "parameter": "- โลหะและสารอินทรีย์ในพลาสติก\n(heavy metals and organic substance in\nplastic)\n• ตะกั่ว (Pb)\n(lead) ((Pb))\n2.0 มิลลิกรัมต่อกิโลกรัม ถึง\n40.0 มิลลิกรัมต่อกิโลกรัม\n(2.0 mg/kg to 40.0 mg/kg)\n• แคดเมียม (Cd)\n(cadmium) ((Cd))\n2.0 มิลลิกรัมต่อกิโลกรัม ถึง\n40.0 มิลลิกรัมต่อกิโลกรัม\n(2.0 mg/kg to 40.0 mg/kg)",
+     "method": "- มอก. 2493 เล่ม 1-2554 ข้อ 4.3.4\nอ้างถึง มอก. 656-2556\n(TIS 2493 part 1-2554 (2011) clause 4.3.4\nrefer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 1-2554 | TIS 2493 part 1-2554 (2011)",
+       "key": "TIS 2493-1",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2493-1",
+     "family": "TIS 2493",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "5. ภาชนะพลาสติกบรรจุอาหาร\nสำหรับเตาไมโครเวฟ เล่ม 2\nสำหรับการอุ่นครั้งเดียว\n(plastic food containers for microwave\noven part 2 for single reheating)",
+   "page": 43,
+   "rows": [
+    {
+     "page": 43,
+     "parameter": "- สีผสมในพลาสติกที่ละลายออกมา\n(dissolve color in plastic)",
+     "method": "- มอก. 2493 เล่ม 2-2556 ข้อ 4.3.2\n(TIS 2493 part 2-2556 (2013) clause\n4.3.2)",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 2-2556 | TIS 2493 part 2-2556 (2013)",
+       "key": "TIS 2493-2",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 43,
+     "parameter": "- ปริมาณสารที่ละลายออกมา\n(เฉพาะชั้นสัมผัสอาหาร)\n(migration into aqueous (for food\ncontact layer))\n• สิ่งที่เหลือจากการระเหย\n(residue after evaporation test)\n5 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\nถึง 30 มิลลิกรัมต่อลูกบาศก์\nเดซิเมตร\n(5 mg/dm3 to 30 mg/dm3)",
+     "method": "- มอก. 2493 เล่ม 2-2556 ข้อ 4.3.3\nอ้างถึง มอก. 656-2556\n(TIS 2493 part 2-2556 (2013) clause 4.3.3\nrefer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 2-2556 | TIS 2493 part 2-2556 (2013)",
+       "key": "TIS 2493-2",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 43,
+     "parameter": "• โลหะหนัก (เทียบเป็นตะกั่ว)\n(Heavy metal (as Pb))",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2493-2",
+     "family": "TIS 2493",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "5. ภาชนะพลาสติกบรรจุอาหาร\nสำหรับเตาไมโครเวฟ เล่ม 2\nสำหรับการอุ่นครั้งเดียว (plastic food containers for microwave\noven part 2 for single reheating)",
+   "page": 44,
+   "rows": [
+    {
+     "page": 44,
+     "parameter": "- ปริมาณสารที่ละลายออกมา (เฉพาะ\nชั้นสัมผัสอาหาร) (ต่อ)\n(migration into aqueous (for food\ncontact layer)) (cont.)\n• โพแทสเซียมเพอร์แมงกาเนตที่ใช้\nทำปฏิกริยายา\n(quantity of potassium permanganate\nconsumption)\n2 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\nถึง 10 มิลลิกรัมต่อลูกบาศก์\nเดซิเมตร\n(2 mg/dm3 to 10 mg/dm3)",
+     "method": "- มอก. 2493 เล่ม 2-2556 ข้อ 4.3.3\nอ้างถึง มอก. 656-2556\n(TIS 2493 part 2-2556 (2013) clause 4.3.3\nrefer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 2-2556 | TIS 2493 part 2-2556 (2013)",
+       "key": "TIS 2493-2",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 44,
+     "parameter": "• พลวง (Sb)\n(antimony (Sb))\n0.020 มิลลิกรัมต่อลูกบาศก์\nเดซิเมตร ถึง 0.100 มิลลิกรัมต่อ\nลูกบาศก์เดซิเมตร\n(0.020 mg/dm3 to 0.100 mg/dm3)\n• เจอร์เมเนียม (Ge)\n(germanium (Ge))\n0.020 มิลลิกรัมต่อลูกบาศก์\nเดซิเมตร ถึง 0.100 มิลลิกรัมต่อ\nลูกบาศก์เดซิเมตร\n(0.020 mg/dm3 to 0.100 mg/dm3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 45,
+     "parameter": "- ปริมาณสารที่ละลายออกมา (เฉพาะ\nชั้นสัมผัสอาหาร) (ต่อ)\n(migration into aqueous (for food\ncontact layer)) (cont.)\nโลหะและสารอินทรีย์ในพลาสติก\n-\n(heavy metals and organic substance in\nplastic)\n• ตะกั่ว (Pb)\n(lead) ((Pb))\n2.0 มิลลิกรัมต่อกิโลกรัม ถึง\n40.0 มิลลิกรัมต่อกิโลกรัม\n(2.0 mg/kg to 40.0 mg/kg)\n• แคดเมียม (Cd)\n(cadmium) ((Cd))\n2.0 มิลลิกรัมต่อกิโลกรัม ถึง\n40.0 มิลลิกรัมต่อกิโลกรัม\n(2.0 mg/kg to 40.0 mg/kg)",
+     "method": "- มอก. 2493 เล่ม 2-2556 ข้อ 4.3.3\nอ้างถึง มอก. 656-2556\n(TIS 2493 part 2-2556 (2013) clause 4.3.3\nrefer to TIS 656-2556 (2013))\n- มอก. 2493 เล่ม 2-2556 ข้อ 4.3.4\nอ้างถึง มอก. 656-2556\n(TIS 2493 Part 2-2556 (2013) clause 4.3.4\nrefer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 2-2556 | TIS 2493 part 2-2556 (2013) | TIS 2493 Part 2-2556 (2013)",
+       "key": "TIS 2493-2",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2493-2",
+     "family": "TIS 2493",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

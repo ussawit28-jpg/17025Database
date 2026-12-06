@@ -1,0 +1,246 @@
+{
+ "id": 831,
+ "type": "testing",
+ "accreditation_no": "0520",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_091/neokhGfAqa-date_time20251110_091158.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_091/neokhGfAqa-date_time20251110_091158.pdf",
+  "sha256": "689634078a66cef25f14c6b191792b1de1a4da183b8396214e9387b4fa9b28dd",
+  "bytes": 137082
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0059",
+  "accreditation_no": "0520",
+  "issue_no": "4",
+  "valid_from": "27 ตุลาคม พ.ศ. 2568",
+  "valid_to": "2 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. แอสฟัลต์ซีเมนต์\n(Asphalt cement)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- เพนิเทรชัน ที่อุณหภูมิ 25 องศาเซลเซียส\nน้ำหนักกด 100 กรัม 5 วินาที\n(Penetration at 25 °C, load 100 g, 5 s)\n40 ถึง 199\n(40 to 199)",
+     "method": "- ASTM D5/D5M-20",
+     "standards": [
+      {
+       "raw": "ASTM D5/D5M-20",
+       "key": "ASTM D5",
+       "family": "ASTM D5",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- จุดวาบไฟ\n(Flash points)\n200 องศาเซลเซียส ถึง\n370 องศาเซลเซียส\n(200 °C to 370 °C)",
+     "method": "- ASTM D92-24",
+     "standards": [
+      {
+       "raw": "ASTM D92-24",
+       "key": "ASTM D92",
+       "family": "ASTM D92",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- จุดอ่อนตัว\n(Softening point)\n30 องศาเซลเซียส ถึง\n100 องศาเซลเซียส\n(30 °C to 100 °C)",
+     "method": "- ASTM D36/D36M-14\n(Reapproved 2020)",
+     "standards": [
+      {
+       "raw": "ASTM D36/D36M-14\n(Reapproved 2020)",
+       "key": "ASTM D36",
+       "family": "ASTM D36",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความยืดดึง ที่อุณหภูมิ 25 องศาเซลเซียส\nอัตราเร็ว 5 เซนติเมตรต่อนาที\n(Ductility at 25 °C, Speed 5 cm/min)\n0 เซนติเมตร ถึง 150 เซนติเมตร+\n(0 cm to 150 cm+)",
+     "method": "- ASTM D113-17\n(Reapproved 2023)ɛ1",
+     "standards": [
+      {
+       "raw": "ASTM D113-17\n(Reapproved 2023)",
+       "key": "ASTM D113",
+       "family": "ASTM D113",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D5",
+     "family": "ASTM D5",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D92",
+     "family": "ASTM D92",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D36",
+     "family": "ASTM D36",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D113",
+     "family": "ASTM D113",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. แอสฟัลต์ซีเมนต์ (Asphalt cement)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- น้ำหนักที่สูญเสียไปเมื่อให้ความร้อน\n(Weight loss on heating)\nร้อยละโดยน้ำหนัก\n(% by weight)\n- การละลายในไตรคลอโรเอทิลีนหรือโทลูอีน\n(Solubility in trichloroethylene or toluene)\nร้อยละโดยน้ำหนัก\n(% by weight)",
+     "method": "- ASTM D1754/D1754M-20\n- ASTM D2042-22",
+     "standards": [
+      {
+       "raw": "ASTM D1754/D1754M-20",
+       "key": "ASTM D1754",
+       "family": "ASTM D1754",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2042-22",
+       "key": "ASTM D2042",
+       "family": "ASTM D2042",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1754",
+     "family": "ASTM D1754",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2042",
+     "family": "ASTM D2042",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "2. พอลิเมอร์มอดิฟายด์แอสฟัลต์\nซีเมนต์\n(Polymer modified asphalt cement)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- เพนิเทรชัน ที่อุณหภูมิ 25 องศาเซลเซียส\nน้ำหนักกด 100 กรัม 5 วินาที\n(Penetration at 25 °C, load 100 g, 5 s)\n40 ถึง 199\n(40 to 199)",
+     "method": "- ASTM D5/D5M-20",
+     "standards": [
+      {
+       "raw": "ASTM D5/D5M-20",
+       "key": "ASTM D5",
+       "family": "ASTM D5",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- จุดวาบไฟ\n(Flash points)\n200 องศาเซลเซียส ถึง\n370 องศาเซลเซียส\n(200 °C to 370 °C)",
+     "method": "- ASTM D92-24",
+     "standards": [
+      {
+       "raw": "ASTM D92-24",
+       "key": "ASTM D92",
+       "family": "ASTM D92",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- จุดอ่อนตัว\n(Softening point)\n30 องศาเซลเซียส ถึง\n100 องศาเซลเซียส\n(30 °C to 100 °C)",
+     "method": "- ASTM D36/D36M-14\n(Reapproved 2020)",
+     "standards": [
+      {
+       "raw": "ASTM D36/D36M-14\n(Reapproved 2020)",
+       "key": "ASTM D36",
+       "family": "ASTM D36",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D5",
+     "family": "ASTM D5",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D92",
+     "family": "ASTM D92",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D36",
+     "family": "ASTM D36",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "2. พอลิเมอร์มอดิฟายด์แอสฟัลต์\nซีเมนต์ (Polymer modified asphalt cement)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ความยืดดึง ที่อุณหภูมิ 13 องศาเซลเซียส\nอัตราเร็ว 5 เซนติเมตรต่อนาที\n(Ductility at 13 °C, Speed 5 cm/min)\n0 เซนติเมตร ถึง 150 เซนติเมตร+\n(0 cm to 150 cm+)\n- ค่าความเหนียว และความคงทน\nอัตราเร็ว 50 เซนติเมตร\nต่อนาที\n(Toughness and tenacity, Speed 50 cm/min)\nแรง 21 กิโลกรัม ถึง 200 กิโลกรัม\n(Force 21 kg to 200 kg)",
+     "method": "- ASTM D113-17\n(Reapproved 2023)ɛ1\n- ASTM D5801-24",
+     "standards": [
+      {
+       "raw": "ASTM D113-17\n(Reapproved 2023)",
+       "key": "ASTM D113",
+       "family": "ASTM D113",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D5801-24",
+       "key": "ASTM D5801",
+       "family": "ASTM D5801",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D113",
+     "family": "ASTM D113",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5801",
+     "family": "ASTM D5801",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

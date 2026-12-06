@@ -1,0 +1,264 @@
+{
+ "id": 677,
+ "type": "testing",
+ "accreditation_no": "0608",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-337/8NCtaoFsPv-date_time20261002_021021.pdf/aYLcjx9vC6-date_time20230817_080854.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-337/8NCtaoFsPv-date_time20261002_021021.pdf/aYLcjx9vC6-date_time20230817_080854.pdf",
+  "sha256": "a5566bf788ebba0808bb451df202dccbc4a45b9953ba7d926ea568f8910a0c9d",
+  "bytes": 109999
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0243",
+  "accreditation_no": "0608",
+  "issue_no": "2",
+  "valid_from": "29 พฤษภาคม พ.ศ. 2566",
+  "valid_to": "21 กุมภาพันธ์ พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "1. เอทานอล\n(ethanol)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Density at 15 oC\n0.7900 g/cm3 to 0.7960 g/cm3",
+     "method": "- ASTM D4052-18a",
+     "standards": [
+      {
+       "raw": "ASTM D4052-18a",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Density at 20 oC\n0.788 0 g/cm3 to 0.791 0 g/cm3",
+     "method": "- ASTM D4052-18a",
+     "standards": [
+      {
+       "raw": "ASTM D4052-18a",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Density at 30 oC\n0.780 0 g/cm3 to 0.883 0 g/cm3",
+     "method": "- ASTM D4052-18a",
+     "standards": [
+      {
+       "raw": "ASTM D4052-18a",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Ethanol plus higher\nsaturated alcohol\n99.50 % to 99.99 % by volume",
+     "method": "- EC 2870/2000 Appendix 2\nMethod B",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "EC 2870/2000 Appendix 2\nMethod B",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Water content\n0.10 % to 1.00 % by weight",
+     "method": "- ASTM E203-16",
+     "standards": [
+      {
+       "raw": "ASTM E203-16",
+       "key": "ASTM E203",
+       "family": "ASTM E203",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Acidity as acetic acid\n12 ppm to 60 ppm\n(12 mg/l to 60 mg/l)",
+     "method": "- ASTM D1613-17",
+     "standards": [
+      {
+       "raw": "ASTM D1613-17",
+       "key": "ASTM D1613",
+       "family": "ASTM D1613",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- pHe\n6.5 to 9.0",
+     "method": "- ASTM D6423-19",
+     "standards": [
+      {
+       "raw": "ASTM D6423-19",
+       "key": "ASTM D6423",
+       "family": "ASTM D6423",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E203",
+     "family": "ASTM E203",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1613",
+     "family": "ASTM D1613",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6423",
+     "family": "ASTM D6423",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. น้ำ\n(water)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Conductivity\n1 413 µS/cm to 12.88 mS/cm",
+     "method": "- Standard Methods for\nthe Examination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2510 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for\nthe Examination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2510 B",
+       "key": "APHA 2510B",
+       "family": "APHA 2510",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2510B",
+     "family": "APHA 2510",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "2. น้ำเสีย\n(wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Chemical oxygen demand\n(COD)\n100 mg/l to 33 000 mg/l",
+     "method": "- Standard Methods for\nthe Examination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 5220 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for\nthe Examination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 5220 B",
+       "key": "APHA 5220B",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 5220B",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "3. น้ำและน้ำเสีย\n(water and wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- pH\n4.0 to 9.0",
+     "method": "- Standard Methods for\nthe Examination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for\nthe Examination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total dissolved solids (TDS)\n100 mg/l to 15 000 mg/l",
+     "method": "- Standard Methods for\nthe Examination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for\nthe Examination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total suspended solids (TSS)\n50 mg/l to 20 000 mg/l",
+     "method": "- Standard Methods for\nthe Examination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for\nthe Examination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

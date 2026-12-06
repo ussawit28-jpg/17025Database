@@ -1,0 +1,769 @@
+{
+ "id": 616,
+ "type": "testing",
+ "accreditation_no": "1700",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-439/n5ZEfhYD7e-date_time20250430_090453.pdf/sEvFnzLXVR-date_time20230515_080525..pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-439/n5ZEfhYD7e-date_time20250430_090453.pdf/sEvFnzLXVR-date_time20230515_080525..pdf",
+  "sha256": "763666e1db5c5588483a7e5efc6375837329edd607af1ac889a79c52a143cfc3",
+  "bytes": 97875
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0179",
+  "accreditation_no": "1700",
+  "issue_no": "1",
+  "valid_from": "27 เมษายน พ.ศ. 2566",
+  "valid_to": "26 เมษายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "1. Electrical and electronics\ncomponents for road\nvehicles; and Rechargeable\nEnergy Storage System\n(RESS)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Test A: Cold\n(Low temperature test)\n(-40) °C to 5 °C",
+     "method": "- ISO 16750-4 Third edition:\n2010-04-15\n- IEC 60068-2-1 Sixth edition:\n2007-03",
+     "standards": [
+      {
+       "raw": "ISO 16750-4",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60068-2-1",
+       "key": "IEC 60068-2-1",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Test B: Dry heat\n(High temperature test)\n40 °C to 150 °C",
+     "method": "- ISO 16750-4 Third edition:\n2010-04-15\n- IEC 60068-2-2 Edition 5.0:\n2007-07",
+     "standards": [
+      {
+       "raw": "ISO 16750-4",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60068-2-2 Edition 5.0:\n2007-07",
+       "key": "IEC 60068-2-2",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Test Na: Rapid change of\ntemperature with prescribed\ntime of transfer\n(-40) °C to 150 °C",
+     "method": "- ISO 16750-4 Third edition:\n2010-04-15\n- IEC 60068-2-14 Edition 6.0:\n2009-01",
+     "standards": [
+      {
+       "raw": "ISO 16750-4",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60068-2-14 Edition 6.0:\n2009-01",
+       "key": "IEC 60068-2-14",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Test Nb: Change of temperature\nwith specified rate of change\n(-40) °C to 150 °C",
+     "method": "- ISO 16750-4 Third edition:\n2010-04-15\n- IEC 60068-2-14 Edition 6.0:\n2009-01",
+     "standards": [
+      {
+       "raw": "ISO 16750-4",
+       "key": "ISO 16750-4",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60068-2-14 Edition 6.0:\n2009-01",
+       "key": "IEC 60068-2-14",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Test Fc: Vibration (sinusoidal)\n10 Hz to 2 000 Hz, 500 m/s2\"",
+     "method": "- ISO 16750-3 Third edition:\n2012-12-15\n- IEC 60068-2-6 Edition 7.0:\n2007-12",
+     "standards": [
+      {
+       "raw": "ISO 16750-3",
+       "key": "ISO 16750-3",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60068-2-6 Edition 7.0:\n2007-12",
+       "key": "IEC 60068-2-6",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 16750-4",
+     "family": "ISO 16750",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-1",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-2",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-14",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16750-3",
+     "family": "ISO 16750",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-6",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "2. Enclosure of electrical\nequipment of road\nvehicles",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Degrees of protection/ IP Code\n(IP5KX, IP6KX, IPX6K, IPX7 and\nIPX9K)",
+     "method": "- ISO 20653 Second edition:\n2013-02-15",
+     "standards": [
+      {
+       "raw": "ISO 20653",
+       "key": "ISO 20653",
+       "family": "ISO 20653",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 20653",
+     "family": "ISO 20653",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "3. Automotive parts,\nelectrical and electronics\ncomponents",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Test Ea and guidance: Shock",
+     "method": "- IEC 60068-2-27 Edition 4.0:\n2008-02\n- ISO 16750-3 Third edition:\n2012-12-15",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-27 Edition 4.0:\n2008-02",
+       "key": "IEC 60068-2-27",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16750-3",
+       "key": "ISO 16750-3",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Vibration, broadband random\nand guidance",
+     "method": "- IEC 60068-2-64 Edition 2.0:\n2008-04\n- ISO 16750-3 Third edition:\n2012-12-15",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-64 Edition 2.0:\n2008-04",
+       "key": "IEC 60068-2-64",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16750-3",
+       "key": "ISO 16750-3",
+       "family": "ISO 16750",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60068-2-27",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16750-3",
+     "family": "ISO 16750",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-64",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "4. Automotive body cloth,\nfabric, vinyl, leather, trim\nmaterials",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Resistance to abrasion\nOnly Taber abrasion",
+     "method": "- SAE J948 REV. DEC 2003",
+     "standards": [
+      {
+       "raw": "SAE J948",
+       "key": "SAE J948",
+       "family": "SAE J948",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Resistance to scuffing",
+     "method": "- SAE J365 REV. APR 2004",
+     "standards": [
+      {
+       "raw": "SAE J365",
+       "key": "SAE J365",
+       "family": "SAE J365",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Resistance of organic coating by\nTaber abrasion",
+     "method": "- ASTM D 4060-14",
+     "standards": [
+      {
+       "raw": "ASTM D 4060-14",
+       "key": "ASTM D4060",
+       "family": "ASTM D4060",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "SAE J948",
+     "family": "SAE J948",
+     "role": "หลัก"
+    },
+    {
+     "key": "SAE J365",
+     "family": "SAE J365",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4060",
+     "family": "ASTM D4060",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "5. Material property",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Flammability and burning\nbehavior of automotive\nmaterials",
+     "method": "- FMVSS 302, TP-303-03:\nOct 18, 1991\n- ISO 3795 Second edition:\n1989-10-15",
+     "standards": [
+      {
+       "raw": "FMVSS 302",
+       "key": "FMVSS 302",
+       "family": "FMVSS 302",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 3795",
+       "key": "ISO 3795",
+       "family": "ISO 3795",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Fogging characteristic",
+     "method": "- SAE J1756 REV. AUG 2006\n- TSM 0503G Rev.8 (Nov. 2011)\n(Method B)",
+     "standards": [
+      {
+       "raw": "SAE J1756",
+       "key": "SAE J1756",
+       "family": "SAE J1756",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TSM 0503G Rev.8 (Nov. 2011)\n(Method B)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Tensile for plastic materials",
+     "method": "- ISO 527-1 Second edition:\n2012-02-15\n- ISO 527-2 Second edition:\n2012-02-15\n- ISO 527-3 First edition:\n1995-08-01\n- ISO 527-4 First edition:\n1997-04-15\n- ISO 527-5 First edition:\n1997-04-15\n- ASTM E8/E8M-21",
+     "standards": [
+      {
+       "raw": "ISO 527-1",
+       "key": "ISO 527-1",
+       "family": "ISO 527",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 527-2",
+       "key": "ISO 527-2",
+       "family": "ISO 527",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 527-3",
+       "key": "ISO 527-3",
+       "family": "ISO 527",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 527-4",
+       "key": "ISO 527-4",
+       "family": "ISO 527",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 527-5",
+       "key": "ISO 527-5",
+       "family": "ISO 527",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M-21",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FMVSS 302",
+     "family": "FMVSS 302",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3795",
+     "family": "ISO 3795",
+     "role": "หลัก"
+    },
+    {
+     "key": "SAE J1756",
+     "family": "SAE J1756",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-1",
+     "family": "ISO 527",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-2",
+     "family": "ISO 527",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-3",
+     "family": "ISO 527",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-4",
+     "family": "ISO 527",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-5",
+     "family": "ISO 527",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "6. Automotive exterior and\ninterior materials",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Accelerated or artificial\nweathering xenon-arc exposure",
+     "method": "- ASTM D7869-17\n- SAE J1960 REV. OCT 2004\n- SAE J2527 FEB 2004\n- SAE J1885 REV. MAR 2005\n- SAE J2412 REV. MAY 2004\n- ISO 105-B06 Second edition:\n1998-11-01 AMENDMENT 1:\n2002-09-01\n- BS EN ISO 105-B02: 2014\n- ISO 4892-1 Third edition:\n2016-05-01\n- ISO 4892-2 Third edition:\n2013-03-01\n- FLTM BO 116-01: 2018 03 12\n- GMW 3414: April 2002",
+     "standards": [
+      {
+       "raw": "ASTM D7869-17",
+       "key": "ASTM D7869",
+       "family": "ASTM D7869",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SAE J1960",
+       "key": "SAE J1960",
+       "family": "SAE J1960",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SAE J2527",
+       "key": "SAE J2527",
+       "family": "SAE J2527",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SAE J1885",
+       "key": "SAE J1885",
+       "family": "SAE J1885",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SAE J2412",
+       "key": "SAE J2412",
+       "family": "SAE J2412",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      },
+      {
+       "raw": "ISO 4892-1",
+       "key": "ISO 4892-1",
+       "family": "ISO 4892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 4892-2",
+       "key": "ISO 4892-2",
+       "family": "ISO 4892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GMW 3414",
+       "key": "GMW 3414",
+       "family": "GMW 3414",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "FLTM BO 116-01: 2018 03 12",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Accelerated or artificial\nweathering carbon-arc exposure",
+     "method": "- JIS D 0205-1987",
+     "standards": [
+      {
+       "raw": "JIS D 0205-1987",
+       "key": "JIS D0205",
+       "family": "JIS D0205",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Fluorescent UV exposure for\nexterior materials",
+     "method": "- SAE J2020 FEB 2003\n- DIN EN ISO 4892-3 October\n2016",
+     "standards": [
+      {
+       "raw": "SAE J2020",
+       "key": "SAE J2020",
+       "family": "SAE J2020",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DIN EN ISO 4892-3",
+       "key": "DIN EN ISO 4892-3",
+       "family": "DIN EN ISO 4892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 4892-3",
+        "ISO 4892-3"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D7869",
+     "family": "ASTM D7869",
+     "role": "หลัก"
+    },
+    {
+     "key": "SAE J1960",
+     "family": "SAE J1960",
+     "role": "หลัก"
+    },
+    {
+     "key": "SAE J2527",
+     "family": "SAE J2527",
+     "role": "หลัก"
+    },
+    {
+     "key": "SAE J1885",
+     "family": "SAE J1885",
+     "role": "หลัก"
+    },
+    {
+     "key": "SAE J2412",
+     "family": "SAE J2412",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 105",
+     "family": "ISO 105",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 105",
+     "family": "BS EN ISO 105",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 105",
+      "ISO 105"
+     ]
+    },
+    {
+     "key": "ISO 4892-1",
+     "family": "ISO 4892",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 4892-2",
+     "family": "ISO 4892",
+     "role": "หลัก"
+    },
+    {
+     "key": "GMW 3414",
+     "family": "GMW 3414",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS D0205",
+     "family": "JIS D0205",
+     "role": "หลัก"
+    },
+    {
+     "key": "SAE J2020",
+     "family": "SAE J2020",
+     "role": "หลัก"
+    },
+    {
+     "key": "DIN EN ISO 4892-3",
+     "family": "DIN EN ISO 4892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 4892-3",
+      "ISO 4892-3"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "7. Metallic materials",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Neutral salt spray (NSS), acetic\nacid salt spray (AASS) and\ncopper-accelerated acetic acid\nsalt spray (CASS)",
+     "method": "- ISO 9227 Fourth edition:\n2017-03",
+     "standards": [
+      {
+       "raw": "ISO 9227",
+       "key": "ISO 9227",
+       "family": "ISO 9227",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Salt spray",
+     "method": "- ASTM B117-18",
+     "standards": [
+      {
+       "raw": "ASTM B117-18",
+       "key": "ASTM B117",
+       "family": "ASTM B117",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 9227",
+     "family": "ISO 9227",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM B117",
+     "family": "ASTM B117",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "8. Rechargeable Energy\nStorage System (RESS)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Measure of internal D.C.\nresistance",
+     "method": "- IEC 62620 Edition 1.0: 2014-11",
+     "standards": [
+      {
+       "raw": "IEC 62620 Edition 1.0: 2014-11",
+       "key": "IEC 62620",
+       "family": "IEC 62620",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Discharge performance at 25 °C",
+     "method": "- IEC 62620 Edition 1.0: 2014-11",
+     "standards": [
+      {
+       "raw": "IEC 62620 Edition 1.0: 2014-11",
+       "key": "IEC 62620",
+       "family": "IEC 62620",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Vibration",
+     "method": "- UN Regulation No 100:\n15.12.2021",
+     "standards": [
+      {
+       "raw": "UN Regulation No 100",
+       "key": "UN R100",
+       "family": "UN R100",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Mechanical shock",
+     "method": "- ISO 12405-2 First Edition:\n2012-07-01",
+     "standards": [
+      {
+       "raw": "ISO 12405-2",
+       "key": "ISO 12405-2",
+       "family": "ISO 12405",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62620",
+     "family": "IEC 62620",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R100",
+     "family": "UN R100",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 12405-2",
+     "family": "ISO 12405",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

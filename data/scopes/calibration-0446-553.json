@@ -1,0 +1,139 @@
+{
+ "id": 553,
+ "type": "calibration",
+ "accreditation_no": "0446",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-410/JeNQCktWje-date_time20260305_020309.pdf/Scope_E-Acc_Geoworks_Issue1_Cal-65-086.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-410/JeNQCktWje-date_time20260305_020309.pdf/Scope_E-Acc_Geoworks_Issue1_Cal-65-086.pdf",
+  "sha256": "c7b23f49aa85c253926cd9746e9837982543e3fc8b88e5d5f3a0e32ecf623a02",
+  "bytes": 159490
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0142",
+  "accreditation_no": "0446",
+  "issue_no": "1",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Coordinate Measuring Machine\nMeasuring Volume\nXYZ up to (850 x 1 200 x\n1 000) mm3\nLongest diagonal\n50 mm to 1 200 mm\nLength measurement error\nwith zero ram axis stylus tip\noffset\nLength measurement error\nwith ram axis stylus tip offset\nof 150 mm\nSingle stylus form error (PFTU)",
+     "cmc": "√1.52𝜇𝑚+(0.0000067𝐿)2\n√1.62𝜇𝑚+(0.0000067𝐿)2\n0.90 µm",
+     "method": "ISO 10360-2 : 2009\nWhenL= Indication\nlength in µm\nISO 10360-5 : 2020\nclause 5.1",
+     "lines": [
+      [
+       "Coordinate Measuring Machine",
+       "",
+       "ISO 10360-2 : 2009"
+      ],
+      [
+       "Measuring Volume",
+       "",
+       "WhenL= Indication"
+      ],
+      [
+       "XYZ up to (850 x 1 200 x",
+       "",
+       "length in µm"
+      ],
+      [
+       "1 000) mm3",
+       "",
+       ""
+      ],
+      [
+       "Longest diagonal",
+       "",
+       ""
+      ],
+      [
+       "50 mm to 1 200 mm",
+       "",
+       ""
+      ],
+      [
+       "Length measurement error",
+       "√1.52𝜇𝑚+(0.0000067𝐿)2",
+       ""
+      ],
+      [
+       "with zero ram axis stylus tip",
+       "",
+       ""
+      ],
+      [
+       "offset",
+       "",
+       ""
+      ],
+      [
+       "Length measurement error",
+       "√1.62𝜇𝑚+(0.0000067𝐿)2",
+       ""
+      ],
+      [
+       "with ram axis stylus tip offset",
+       "",
+       ""
+      ],
+      [
+       "of 150 mm",
+       "",
+       ""
+      ],
+      [
+       "Single stylus form error (PFTU)",
+       "0.90 µm",
+       "ISO 10360-5 : 2020"
+      ],
+      [
+       "",
+       "",
+       "clause 5.1"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 10360-2 : 2009",
+       "key": "ISO 10360-2",
+       "family": "ISO 10360",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10360-5 : 2020",
+       "key": "ISO 10360-5",
+       "family": "ISO 10360",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 10360-2",
+     "family": "ISO 10360",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 10360-5",
+     "family": "ISO 10360",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "id": 213,
+ "type": "calibration",
+ "accreditation_no": "0421",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-805/pdJmLs9lmg-date_time20260907_120926.pdf/Calibration 0421 Issue no 2 260467.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-805/pdJmLs9lmg-date_time20260907_120926.pdf/Calibration 0421 Issue no 2 260467.pdf",
+  "sha256": "b986877bd84f2122bd5f5c6c1e4d6464dddb6859864448c08752ecedbc55c3a5",
+  "bytes": 175965
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0149",
+  "accreditation_no": "0421",
+  "issue_no": "2",
+  "valid_from": "4 เมษายน พ.ศ. 2567",
+  "valid_to": "20 เมษายน พ.ศ. 2570",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. แรง (1. Force)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Force measuring system of\nthe testing machine\nClass 0.5\nTension\n0.1 kN to 1 kN\n> 1 kN to 10 kN\nCompression\n0.1 kN to 1 kN\n> 1 kN to 10 kN\nClass 1, 2 and 3\nTension\n0.1 kN to 1 kN\n> 1 kN to 10 kN\n> 10 kN to 100 kN\n> 100 kN to 400 kN\nCompression\n0.1 kN to 1 kN\n> 1 kN to 10 kN\n> 10 kN to 100 kN\n> 100 kN to 400 kN",
+     "cmc": "0.42 %\n0.27 %\n0.32 %\n0.27 %\n0.42 %\n0.27 %\n0.89 %\n0.54 %\n0.32 %\n0.27 %\n0.74 %\n0.24 %",
+     "method": "ISO 7500-1",
+     "lines": [
+      [
+       "Force measuring system of",
+       "",
+       "ISO 7500-1"
+      ],
+      [
+       "the testing machine",
+       "",
+       ""
+      ],
+      [
+       "Class 0.5",
+       "",
+       ""
+      ],
+      [
+       "Tension",
+       "",
+       ""
+      ],
+      [
+       "0.1 kN to 1 kN",
+       "0.42 %",
+       ""
+      ],
+      [
+       "> 1 kN to 10 kN",
+       "0.27 %",
+       ""
+      ],
+      [
+       "Compression",
+       "",
+       ""
+      ],
+      [
+       "0.1 kN to 1 kN",
+       "0.32 %",
+       ""
+      ],
+      [
+       "> 1 kN to 10 kN",
+       "0.27 %",
+       ""
+      ],
+      [
+       "Class 1, 2 and 3",
+       "",
+       ""
+      ],
+      [
+       "Tension",
+       "",
+       ""
+      ],
+      [
+       "0.1 kN to 1 kN",
+       "0.42 %",
+       ""
+      ],
+      [
+       "> 1 kN to 10 kN",
+       "0.27 %",
+       ""
+      ],
+      [
+       "> 10 kN to 100 kN",
+       "0.89 %",
+       ""
+      ],
+      [
+       "> 100 kN to 400 kN",
+       "0.54 %",
+       ""
+      ],
+      [
+       "Compression",
+       "",
+       ""
+      ],
+      [
+       "0.1 kN to 1 kN",
+       "0.32 %",
+       ""
+      ],
+      [
+       "> 1 kN to 10 kN",
+       "0.27 %",
+       ""
+      ],
+      [
+       "> 10 kN to 100 kN",
+       "0.74 %",
+       ""
+      ],
+      [
+       "> 100 kN to 400 kN",
+       "0.24 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 7500-1",
+       "key": "ISO 7500-1",
+       "family": "ISO 7500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 7500-1",
+     "family": "ISO 7500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

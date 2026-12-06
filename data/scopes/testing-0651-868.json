@@ -1,0 +1,277 @@
+{
+ "id": 868,
+ "type": "testing",
+ "accreditation_no": "0651",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-715/D2vIqYAzzk-date_time20260213_030226.pdf/scope_กองควบคุมมลพิษ Issue 02.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-715/D2vIqYAzzk-date_time20260213_030226.pdf/scope_กองควบคุมมลพิษ Issue 02.pdf",
+  "sha256": "8e771f507db7eb3078a0bd584a5a67b4ef191b9d9e1d11004498160dcd35b51b",
+  "bytes": 237261
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0100",
+  "accreditation_no": "0651",
+  "issue_no": "2",
+  "valid_from": "28 กุมภาพันธ์ พ.ศ. 2567",
+  "valid_to": "17 พฤศจิกายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายานยนต์ (Automotive Field)",
+   "product": "1. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยการอัด\n(Light duty compress ignition\nengined vehicles)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ลักษณะที่ 1\nปริมาณสารมลพิษภายหลังติดเครื่อง\nขณะเย็น\n(Type I : Cold emission test)\n- อัตราการสิ้นเปลืองเชื้อเพลิงและ CO2\n(Fuel economy and CO2)",
+     "method": "- มอก. 2155-2546\n(TIS 2155-2546 (2003))\n- มอก. 2550-2554\n(TIS 2550-2554 (2011))\n- Directive 70/220/EEC (EURO III\nadd EURO IV) and ECE\nRegulation No.83, the 05 series\nof amendment (EURO III and IV)\n- ECE R101 Economic\nCommission For Europe of the\nUnited Nations",
+     "standards": [
+      {
+       "raw": "มอก. 2155-2546 | TIS 2155-2546 (2003)",
+       "key": "TIS 2155",
+       "family": "TIS 2155",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2550-2554 | TIS 2550-2554 (2011)",
+       "key": "TIS 2550",
+       "family": "TIS 2550",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Directive 70/220/EEC",
+       "key": "EU Directive 70/220/EEC",
+       "family": "EU Directive 70/220/EEC",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ECE\nRegulation No.83",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ECE R101",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2155",
+     "family": "TIS 2155",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2550",
+     "family": "TIS 2550",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Directive 70/220/EEC",
+     "family": "EU Directive 70/220/EEC",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive Field)",
+   "product": "1.รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยการอัด (Light duty compress ignition\nengined vehicles)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ลักษณะที่ 1\nปริมาณสารมลพิษภายหลังติดเครื่อง\nขณะร้อน\n(Type I : Hot emission test)\n- อัตราการสิ้นเปลืองเชื้อเพลิงและ CO2\n(Fuel economy and CO2)",
+     "method": "- WI-09 based on มอก. 2550-\n2554",
+     "standards": [
+      {
+       "raw": "WI-09",
+       "key": "IN-HOUSE WI-09",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2550-\n2554",
+       "key": "TIS 2550",
+       "family": "TIS 2550",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-09",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2550",
+     "family": "TIS 2550",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive Field)",
+   "product": "2. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยประกายไฟ\nและรถยนต์ขนาดเล็กที่ใช้\nเครื่องยนต์แบบจุดระเบิดด้วย\nประกายไฟที่ใช้ก๊าซธรรมชาติ\nหรือก๊าซปิโตรเลียมเหลวเป็น\nเชื้อเพลิง\n(Positive ignition engined vehicles\nand Light motor vehicle equipped\nwith positive ignition engines fuelled\nwith natural gas or liquefied\npetroleum gas)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ลักษณะที่ 1\nปริมาณสารมลพิษภายหลังติดเครื่อง\nขณะเย็น\n(Type I : Cold emission test)\n- ลักษณะที่ 2\nปริมาณคาร์บอนมอนอกไซด์ในขณะ\nเครื่องยนต์เดินเบา\n(Type II : CO as idle test)\n- ลักษณะที่ 3\nปริมาณสารมลพิษจากห้องข้อเหวี่ยง\n(Type III : Emission as crankcase emissions test)\n- อัตราการสิ้นเปลืองเชื้อเพลิงและ CO2\n(Fuel economy and CO2)",
+     "method": "- มอก. 2160-2546\n(TIS 2160-2546 (2003))\n- มอก. 2540-2554\n(TIS 240-2554 (2011))\n- มอก. 2555-2554\n(TIS 2555-2554 (2011))\n- Directive 70/220/EEC (EURO III\nand EURO IV) and ECE\nRegulation No.83, the\n05 series of amendment\n(EURO III and EURO IV)\n- ECE R101 Economic\nCommission for Europe of\nthe United Nations",
+     "standards": [
+      {
+       "raw": "มอก. 2160-2546 | TIS 2160-2546 (2003)",
+       "key": "TIS 2160",
+       "family": "TIS 2160",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2540-2554",
+       "key": "TIS 2540",
+       "family": "TIS 2540",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TIS 240-2554 (2011)",
+       "key": "TIS 240",
+       "family": "TIS 240",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2555-2554 | TIS 2555-2554 (2011)",
+       "key": "TIS 2555",
+       "family": "TIS 2555",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Directive 70/220/EEC",
+       "key": "EU Directive 70/220/EEC",
+       "family": "EU Directive 70/220/EEC",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ECE\nRegulation No.83",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ECE R101",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2160",
+     "family": "TIS 2160",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2540",
+     "family": "TIS 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 240",
+     "family": "TIS 240",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2555",
+     "family": "TIS 2555",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Directive 70/220/EEC",
+     "family": "EU Directive 70/220/EEC",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive Field)",
+   "product": "2.รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยประกายไฟ\nและรถยนต์ขนาดเล็กที่ใช้\nเครื่องยนต์แบบจุดระเบิดด้วย\nประกายไฟที่ใช้ก๊าซธรรมชาติ\nหรือก๊าซปิโตรเลียมเหลวเป็น\nเชื้อเพลิง (Positive ignition engined vehicles\nand Light motor vehicle equipped\nwith positive ignition engines fuelled\nwith natural gas or liquefied\npetroleum gas)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ลักษณะที่ 1\nปริมาณสารมลพิษภายหลังติดเครื่อง\nขณะร้อน\n(Type I : Hot emission test)\n- อัตราการสิ้นเปลืองเชื้อเพลิงและ CO2\n(Fuel economy and CO2)",
+     "method": "- WI-09 based on มอก. 2540-2554\nและ มอก. 2555-2554",
+     "standards": [
+      {
+       "raw": "WI-09",
+       "key": "IN-HOUSE WI-09",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2540-2554",
+       "key": "TIS 2540",
+       "family": "TIS 2540",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 2555-2554",
+       "key": "TIS 2555",
+       "family": "TIS 2555",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-09",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2540",
+     "family": "TIS 2540",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2555",
+     "family": "TIS 2555",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": 843,
+ "type": "testing",
+ "accreditation_no": "1738",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-102/sRmLzS7coC-date_time20240419_080401..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-102/sRmLzS7coC-date_time20240419_080401..pdf",
+  "sha256": "732269b6a45677898abaf0b1c3d2c624f5703ff6d76cb140bb441a7b8d673a7c",
+  "bytes": 91004
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0081",
+  "accreditation_no": "1738",
+  "issue_no": "1",
+  "valid_from": "30 ตุลาคม พ.ศ. 2566",
+  "valid_to": "29 ตุลาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "1. ผลิตภัณฑ์เครื่องสำอาง\n(cosmetic products)\n•ผลิตภัณฑ์บำรุงผิว\n(skin care products)\n- ครีม (cream)\n- ของเหลว (liquid)\n•ผลิตภัณฑ์ป้องกันแสงแดด\n(sunscreen products)\n- โลชั่น (lotion)\n•ผลิตภัณฑ์ทำความสะอาด\nเส้นผม (hair cleaning product)\n- แชมพู (shampoo)\n•ผลิตภัณฑ์บำรุงเส้นผมและ\nหนังศีรษะ\n(hair and scalp care products)\n- ครีมนวดผม (conditioner)\n•ผลิตภัณฑ์ทำความสะอาด\nผิวหน้าและผิวกาย\n(facial and body cleaning products)\n- เจล (gel)\n- ของเหลว (liquid)\n- ครีม (cream)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Antimicrobial Effectiveness\nTesting",
+     "method": "- USP-NF 2022 <51>",
+     "standards": [
+      {
+       "raw": "USP-NF 2022 <51>",
+       "key": "USP <51>",
+       "family": "USP <51>",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "USP <51>",
+     "family": "USP <51>",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

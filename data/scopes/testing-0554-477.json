@@ -1,0 +1,488 @@
+{
+ "id": 477,
+ "type": "testing",
+ "accreditation_no": "0554",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_218/q3DvIe6sQa-date_time20260521_040519.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_218/q3DvIe6sQa-date_time20260521_040519.pdf",
+  "sha256": "1b6b0fdb3d9e72eadf3c7abf21de78649abd4bf383287d8297d5baab93dbe109",
+  "bytes": 256770
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0066",
+  "accreditation_no": "0554",
+  "issue_no": "5",
+  "valid_from": "23 มกราคม พ.ศ. 2569",
+  "valid_to": "19 มกราคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเทคโนโลยีสารสนเทศ (Information technology field)",
+   "product": "1. Software product",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Functional suitability\n- Performance efficiency\n- Usability\n- Security",
+     "method": "- ISO/IEC 25040 : 2011\n- ISO/IEC/IEEE 29119-2 : 2013",
+     "standards": [
+      {
+       "raw": "ISO/IEC 25040 : 2011",
+       "key": "ISO/IEC 25040",
+       "family": "ISO/IEC 25040",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC/IEEE 29119-2 : 2013",
+       "key": "IEC/IEEE 29119-2",
+       "family": "IEC/IEEE 29119",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 29119-2"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO/IEC 25040",
+     "family": "ISO/IEC 25040",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC/IEEE 29119-2",
+     "family": "IEC/IEEE 29119",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 29119-2"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาเทคโนโลยีสารสนเทศ (Information technology field)",
+   "product": "2. IoT",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Functional suitability\n- Performance efficiency\n- Usability\n- Security",
+     "method": "- ISO/IEC 25040 : 2011\n- ISO/IEC/IEEE 29119-2 : 2013",
+     "standards": [
+      {
+       "raw": "ISO/IEC 25040 : 2011",
+       "key": "ISO/IEC 25040",
+       "family": "ISO/IEC 25040",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC/IEEE 29119-2 : 2013",
+       "key": "IEC/IEEE 29119-2",
+       "family": "IEC/IEEE 29119",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 29119-2"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Cyber security",
+     "method": "- ETSI EN 303645 v3.1.3 (2024-09)",
+     "standards": [
+      {
+       "raw": "ETSI EN 303645",
+       "key": "ETSI 303 645",
+       "family": "ETSI 303 645",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO/IEC 25040",
+     "family": "ISO/IEC 25040",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC/IEEE 29119-2",
+     "family": "IEC/IEEE 29119",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 29119-2"
+     ]
+    },
+    {
+     "key": "ETSI 303 645",
+     "family": "ETSI 303 645",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเทคโนโลยีสารสนเทศ (Information technology field)",
+   "product": "3. ระบบเก็บรักษาข้อมูลจราจรทาง\nคอมพิวเตอร์\n(Computer Log System)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มศอ. 4003.1-2560",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "มศอ. 4003.1-2560",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- วิธีการประเมินสมรรถนะ\n(Method to evaluating performance)",
+     "method": "- ศอ. 2006.3-2558",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ศอ. 2006.3-2558",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาเทคโนโลยีสารสนเทศ (Information technology field)",
+   "product": "4. Medical device",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Programmable electrical\nmedical system (PEMS)",
+     "method": "- IEC 60601-1 : 2005+AMD1 : 2012",
+     "standards": [
+      {
+       "raw": "IEC 60601-1 : 2005+AMD1 : 2012",
+       "key": "IEC 60601-1",
+       "family": "IEC 60601",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60601-1",
+     "family": "IEC 60601",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเทคโนโลยีสารสนเทศ (Information technology field)",
+   "product": "5. Medical device Software",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Software life cycle process",
+     "method": "- IEC 62304 : 2006+AMD1 : 2015",
+     "standards": [
+      {
+       "raw": "IEC 62304 : 2006+AMD1 : 2015",
+       "key": "IEC 62304",
+       "family": "IEC 62304",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62304",
+     "family": "IEC 62304",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเทคโนโลยีสารสนเทศ (Information technology field)",
+   "product": "6. เครื่องตรวจเฝ้าระวังอุณหภูมิ\nสำหรับตู้เก็บวัคซีน ด้านสมรรถนะ\n(Electronic temperature monitoring\nsystem for vaccine refrigerators)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาเทคโนโลยีสารสนเทศ (Information technology field)",
+   "product": "- ชนิดรวมกับตู้เก็บวัคซีน\n(Integrate)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทดสอบสัญญาณเตือนสำหรับตู้เก็บ\nวัคซีน\n(Alarm test for vaccine refrigerators)",
+     "method": "- มอก. 3414 เล่ม 1-2565\n(TIS 3414 Part 1-2566 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 3414 เล่ม 1-2565 | TIS 3414 Part 1-2566 (2022)",
+       "key": "TIS 3414-1",
+       "family": "TIS 3414",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3414-1",
+     "family": "TIS 3414",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเทคโนโลยีสารสนเทศ (Information technology field)",
+   "product": "- ชนิดระยะไกลจากตู้เก็บวัคซีน\n(Remote)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ตรวจสอบคุณลักษณะด้านสมรรถนะ\nของส่วนประกอบซอฟท์แวร์\n(Inspect performance characteristics of\nsoftware components)\n- ตรวจสอบการรับประกันคุณภาพ\n(Inspect quality assurance)\n- ตรวจสอบบริการหลังการขาย\n(Inspect product warranty)\n- ตรวจสอบคู่มือการใช้งาน\n(Inspect user manual)",
+     "method": "- มอก. 3414 เล่ม 2-2565\n(TIS 3414 Part 2-2566 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 3414 เล่ม 2-2565 | TIS 3414 Part 2-2566 (2022)",
+       "key": "TIS 3414-2",
+       "family": "TIS 3414",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3414-2",
+     "family": "TIS 3414",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเทคโนโลยีสารสนเทศ (Information technology field)",
+   "product": "7. หุ่นยนต์ดูแลมนุษย์\n(Personal care robots)\nเฉพาะ หุ่นยนต์เคลื่อนที่\n(Mobile servant robot)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- การตอบสนองต่อสิ่งกีดขวางที่\nเกี่ยวข้องกับความปลอดภัยบนพื้น\n(สำหรับหุ่นยนต์เคลื่อนที่)\n(Response to safety-related obstacles\non the ground (for mobile robot))\n- การทดสอบการระบุตำแหน่งของ\nหุ่นยนต์และการนำทางที่เกี่ยวข้อง\nกับความปลอดภัย\n(Test of safety-related localization and\nnavigation)\n- การทดสอบความน่าเชื่อถือของการ\nตัดสินใจและการกระทำที่เป็นอิสระ\n(ทั่วไป)\n(Test of reliability of autonomous\ndecisions and actions (universal))\n- อุปกรณ์สั่งการ (ทั่วไป)\n(Command devices (universal))",
+     "method": "- WI-TC-RO01 based on\nISO/TR 23482-1:2020, Robotics -\nApplication of ISO 13482-Part 1",
+     "standards": [
+      {
+       "raw": "WI-TC-RO01",
+       "key": "IN-HOUSE WI-TC-RO01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO/TR 23482-1:2020",
+       "key": "ISO 23482-1",
+       "family": "ISO 23482",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 13482",
+       "key": "ISO 13482",
+       "family": "ISO 13482",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-TC-RO01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 23482-1",
+     "family": "ISO 23482",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 13482",
+     "family": "ISO 13482",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเทคโนโลยีสารสนเทศ (Information technology field)",
+   "product": "8. AI – based System",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Measuring machine learning\nclassification performance",
+     "method": "- ISO/IEC TR 29119-11 : 2020\n- ISO/IEC TS 4213 : 2022\n- มอก. 3645-2566\n(TIS 3645-2566 (2023))",
+     "standards": [
+      {
+       "raw": "ISO/IEC TR 29119-11 : 2020",
+       "key": "ISO/IEC TR29119-11",
+       "family": "ISO/IEC TR29119",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO/IEC TS 4213 : 2022",
+       "key": "ISO/IEC TS4213",
+       "family": "ISO/IEC TS4213",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3645-2566 | TIS 3645-2566 (2023)",
+       "key": "TIS 3645",
+       "family": "TIS 3645",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO/IEC TR29119-11",
+     "family": "ISO/IEC TR29119",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO/IEC TS4213",
+     "family": "ISO/IEC TS4213",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3645",
+     "family": "TIS 3645",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเทคโนโลยีสารสนเทศ (Information technology field)",
+   "product": "9. ระบบรู้จำชีวมิติอัตโนมัติ\n(AI Biometric Software)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- การทดสอบสมรรถนะการทำงาน\nเทคโนโลยีชีวมิติ\n(Biometric technology performance\ntesting)",
+     "method": "- ขมธอ. 30-2565",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ขมธอ. 30-2565",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาเทคโนโลยีสารสนเทศ (Information technology field)",
+   "product": "10. AI Medical devices",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Measuring machine learning\nclassification performance",
+     "method": "- ISO/IEC TR 29119-11 : 2020\n- ISO/IEC TS 4213 : 2022\n- มอก. 3645-2566\n(TIS 3645-2566 (2023))",
+     "standards": [
+      {
+       "raw": "ISO/IEC TR 29119-11 : 2020",
+       "key": "ISO/IEC TR29119-11",
+       "family": "ISO/IEC TR29119",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO/IEC TS 4213 : 2022",
+       "key": "ISO/IEC TS4213",
+       "family": "ISO/IEC TS4213",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3645-2566 | TIS 3645-2566 (2023)",
+       "key": "TIS 3645",
+       "family": "TIS 3645",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Cyber security",
+     "method": "- WI-TC-SI05 based on\nETSI EN303645 v3.1.3 (2024-09)",
+     "standards": [
+      {
+       "raw": "WI-TC-SI05",
+       "key": "IN-HOUSE WI-TC-SI05",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ETSI EN303645",
+       "key": "ETSI 303 645",
+       "family": "ETSI 303 645",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO/IEC TR29119-11",
+     "family": "ISO/IEC TR29119",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO/IEC TS4213",
+     "family": "ISO/IEC TS4213",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3645",
+     "family": "TIS 3645",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-TC-SI05",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ETSI 303 645",
+     "family": "ETSI 303 645",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

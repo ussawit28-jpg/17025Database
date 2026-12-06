@@ -1,0 +1,165 @@
+{
+ "id": 140,
+ "type": "testing",
+ "accreditation_no": "0434",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_65_329/8AEpYSC5hv-date_time20230203_090255.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_65_329/8AEpYSC5hv-date_time20230203_090255.pdf",
+  "sha256": "919393611e79adee05a1f9dbd0dcc81a503e8d4476de378364bec1907b330683",
+  "bytes": 123474
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0087",
+  "accreditation_no": "0434",
+  "issue_no": "2",
+  "valid_from": "21 พฤศจิกายน พ.ศ. 2565",
+  "valid_to": "12 กุมภาพันธ์ พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเคมี",
+   "product": "1. ก๊าซธรรมชาติ",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Gas composition",
+     "method": "− ASTM D1945-14",
+     "standards": [
+      {
+       "raw": "ASTM D1945-14",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี",
+   "product": "(natural gas)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "• Methane\n41.97 % mole to 100.00 % mole",
+     "method": "(Reapproved 2019)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "(Reapproved 2019)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Ethane\n2.36 % mole to 9.43 % mole",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Propane\n0.75 % mole to 2.99 % mole",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Isobutane\n0.02 % mole to 0.08 % mole",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• n-Butane\n0.01 % mole to 0.04 % mole",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Isopentane\n0.03 % mole to 0.12 % mole",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• n-Pentane\n0.01 % mole to 0.04 % mole",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Hexane\n0.01 % mole to 0.04 % mole",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Nitrogen\n0.85 % mole to 3.40 % mole",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Carbon dioxide\n4.00 % mole to 15.99 % mole",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาปิโตรเคมี",
+   "product": "1. ก๊าซธรรมชาติ\n(natural gas)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− Calculation of\n• heating value (Btu/scf)\n• heating value (MJ/Sm3)\n• specific gravity\npressure at 14.696 psia and\ntemperature 60 oF",
+     "method": "− ASTM D3588-98\n(Reapproved 2017) ɛ1",
+     "standards": [
+      {
+       "raw": "ASTM D3588-98\n(Reapproved 2017)",
+       "key": "ASTM D3588",
+       "family": "ASTM D3588",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D3588",
+     "family": "ASTM D3588",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

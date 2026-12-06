@@ -1,0 +1,385 @@
+{
+ "id": 244,
+ "type": "testing",
+ "accreditation_no": "0490",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_129/pAsDqzqHoW-date_time20250702_020756.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_129/pAsDqzqHoW-date_time20250702_020756.pdf",
+  "sha256": "175dd637d3010de9c71bfb35618635f046c20d42a24e8ef2bfc4e1e70aa6f8a9",
+  "bytes": 716577
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0173",
+  "accreditation_no": "0490",
+  "issue_no": "4",
+  "valid_from": "26 มิถุนายน พ.ศ. 2568",
+  "valid_to": "16 พฤษภาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้า :\nหม้อแปลงไฟฟ้าชนิดจุ่มใน\nของเหลวที่มีแรงดันไฟฟ้าสูงสุด\nสำหรับบริภัณฑ์ไม่เกิน 145 kV\n− ขนาดมากกว่า 1 kVA ขึ้นไปถึง\n20 MVA สำหรับหม้อแปลง\nไฟฟ้า 1 เฟส\n− ขนาดมากกว่า 5 kVA ขึ้นไปถึง\n60 MVA สำหรับหม้อแปลง\nไฟฟ้า 3 เฟส\n(Power transformer:\nLiquid-immersed type transformer\nrated voltage up to and including\n145 kV\n− 1 phase transformer with\nrated power > 1 kVA up to and\nincluding 20 MVA\n− 3 phase transformer with\nrated power > 5 kVA up to and\nincluding 60 MVA)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Measurement of winding\nresistance\n− Measurement of voltage\nratio and check of phase\ndisplacement\n− Measurement of short-circuit\nimpedance and load loss\n− Measurement of no-load\nloss and current\n− Tests on on-load tap-\nchangers-operation test\n− Leak testing with pressure\nfor liquid-immersed\ntransformers (Tightness test)\n− Check of the ratio and\npolarity of built-in current\ntransformers\n− Check of core and frame\ninsulation",
+     "method": "− มอก. 384 เล่ม 1-2567\n(TIS 384 Part 1-2567 (2024))\n− IEC 60076 - 1 Edition 3.0\n2011-04",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1-2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076",
+       "key": "IEC 60076",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Measurement of d.c\ninsulation resistance between\neach winding to earth and\nbetween windings",
+     "method": "− มอก. 384 เล่ม 1-2567\n(TIS 384 Part 1-2567 (2024))\n− IEC 60076 - 1 Edition 3.0\n2011-04 refer to IEEE Std\nC57.12.90 – 2015",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1-2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076",
+       "key": "IEC 60076",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEEE Std\nC57.12.90 – 2015",
+       "key": "IEEE C57.12.90",
+       "family": "IEEE C57",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Measurement of the power\ntaken by the fan and liquid\npump motors",
+     "method": "− มอก. 384 เล่ม 1-2567\n(TIS384 Part 1-2567 (2024))\n− IEC 60076 - 1 Edition 3.0\n2011-04",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1-2567 | TIS384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076",
+       "key": "IEC 60076",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Temperature rise for liquid-\nimmersed transformers",
+     "method": "− มอก. 384 เล่ม 2-2567\n(TIS 384 Part 2-2567 (2024))\n− IEC 60076 - 2 Edition 3.0\n2011-02",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 2-2567 | TIS 384 Part 2-2567 (2024)",
+       "key": "TIS 384-2",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076",
+       "key": "IEC 60076",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Applied voltage test\n− Induced voltage tests\n− Lightning impulse tests\n− Line terminal AC withstand\ntest",
+     "method": "− มอก. 384 เล่ม 3-2567\n(TIS 384 Part 3-2567 (2024))\n− IEC 60076 - 3 Edition 3.1\n2018-03",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 3-2567 | TIS 384 Part 3-2567 (2024)",
+       "key": "TIS 384-3",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076",
+       "key": "IEC 60076",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Determination of sound\nlevels",
+     "method": "− มอก. 384 เล่ม 10-2567\n(TIS 384 Part 10-2567 (2024))\n− IEC 60076 – 10 Edition 2.0\n2016 - 03",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 10-2567 | TIS 384 Part 10-2567 (2024)",
+       "key": "TIS 384-10",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076",
+       "key": "IEC 60076",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-1",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE C57.12.90",
+     "family": "IEEE C57",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 384-2",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-3",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-10",
+     "family": "TIS 384",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้า :\nหม้อแปลงไฟฟ้าชนิดจุ่มใน\nของเหลวที่มีแรงดันไฟฟ้าสูงสุด\nสำหรับบริภัณฑ์ไม่เกิน 145 kV\n− ขนาดมากกว่า 1 kVA ขึ้นไปถึง\n20 MVA สำหรับหม้อแปลง\nไฟฟ้า 1 เฟส\n− ขนาดมากกว่า 5 kVA ขึ้นไปถึง\n60 MVA สำหรับหม้อแปลง\nไฟฟ้า 3 เฟส (Power transformer:\nLiquid-immersed type transformer\nrated voltage up to and including\n145 kV\n− 1 phase transformer with\nrated power > 1 kVA up to and\nincluding 20 MVA\n− 3 phase transformer with\nrated power > 5 kVA up to and\nincluding 60 MVA)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− Resistance measurements\n− Ratio tests\n− Polarity and phase-relation\ntests\n− No-load losses and\nexcitation current\n− Load losses and\nimpedance voltage\n− Insulation resistance tests\n− Temperature rise tests\n− Applied-voltage tests\n− Induced-voltage tests for\ndistribution and class I\npower transformers\n− Induced-voltage test for\nclass II power transformers\n− Partial discharge\nmeasurement\n− Lightning impulse test\n− Audible sound emissions",
+     "method": "− IEEE Std C57.12.90 – 2015",
+     "standards": [
+      {
+       "raw": "IEEE Std C57.12.90 – 2015",
+       "key": "IEEE C57.12.90",
+       "family": "IEEE C57",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEEE C57.12.90",
+     "family": "IEEE C57",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. หม้อแปลงไฟฟ้า :\nหม้อแปลงไฟฟ้าชนิดจุ่มใน\nของเหลวที่มีแรงดันไฟฟ้าสูงสุด\nสำหรับบริภัณฑ์ไม่เกิน 145 kV\n− ขนาดมากกว่า 5 kVA ขึ้นไปถึง\n60 MVA สำหรับหม้อแปลง\nไฟฟ้า 3 เฟส\n(Power transformer:\nLiquid-immersed type transformer\nrated voltage up to and including\n145 kV\n− 3 phase transformer with rated\npower > 5 kVA up to and\nincluding 60 MVA)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "− Measurement of zero-\nsequence impedance(s)\non three-phase\ntransformers",
+     "method": "− มอก. 384 เล่ม 1-2567\n(TIS 384 Part 1-2567 (2024))\n− IEC 60076 - 1 Edition 3.0\n2011-04",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1-2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076",
+       "key": "IEC 60076",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Zero-phase-sequence\nimpedance",
+     "method": "− IEEE Std C57.12.90 – 2015",
+     "standards": [
+      {
+       "raw": "IEEE Std C57.12.90 – 2015",
+       "key": "IEEE C57.12.90",
+       "family": "IEEE C57",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-1",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE C57.12.90",
+     "family": "IEEE C57",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. หม้อแปลงไฟฟ้า :\nหม้อแปลงไฟฟ้าแบบแห้งที่มีแรง\nดันไฟฟ้าสูงสุดสำหรับบริภัณฑ์\nไม่เกิน 36 kV\n− ขนาด 5 kVA ขึ้นไปถึง 5 MVA\nสำหรับหม้อแปลงไฟฟ้า 3 เฟส\n(Power transformer:\nDry type transformer rated voltage\nup to and including 36 kV\n− 3 phase transformer with\nrated power 5 kVA up to and\nincluding 5 MVA)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "− Measurement of winding\nresistance\n− Measurement of voltage\nratio and check of\nphase displacement\n− Measurement of short-circuit\nimpedance and load loss\n− Measurement of no-load loss\nand current",
+     "method": "− IEC 60076 - 11 Edition 2.0\n2018-08 refer to IEC 60076-1\nEdition 3.0 2011-04",
+     "standards": [
+      {
+       "raw": "IEC 60076",
+       "key": "IEC 60076",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-1\nEdition 3.0 2011-04",
+       "key": "IEC 60076-1",
+       "family": "IEC 60076",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Applied-voltage test\n− Induced voltage withstand\ntest\n− Partial discharge measurement\n− Full wave lightning impulse\ntest",
+     "method": "− IEC 60076 - 11 Edition 2.0\n2018 - 08 refer to\nIEC 60076 - 3 Edition 3.0\n2013 - 07",
+     "standards": [
+      {
+       "raw": "IEC 60076",
+       "key": "IEC 60076",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Temperature rise tests",
+     "method": "− IEC 60076 - 11 Edition 2.0\n2018-08 refer to IEC 60076-2\nEdition 3.0 2011-02",
+     "standards": [
+      {
+       "raw": "IEC 60076",
+       "key": "IEC 60076",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-2\nEdition 3.0 2011-02",
+       "key": "IEC 60076-2",
+       "family": "IEC 60076",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Measurement of sound level",
+     "method": "− IEC 60076 - 11 Edition 2.0\n2018-08 refer to IEC 60076-10\nEdition 2.0 2016-03",
+     "standards": [
+      {
+       "raw": "IEC 60076",
+       "key": "IEC 60076",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-10\nEdition 2.0 2016-03",
+       "key": "IEC 60076-10",
+       "family": "IEC 60076",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Insulation resistance tests",
+     "method": "− IEEE Std C57.12.90 - 2015",
+     "standards": [
+      {
+       "raw": "IEEE Std C57.12.90 - 2015",
+       "key": "IEEE C57.12.90",
+       "family": "IEEE C57",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60076",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-1",
+     "family": "IEC 60076",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 60076-2",
+     "family": "IEC 60076",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 60076-10",
+     "family": "IEC 60076",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEEE C57.12.90",
+     "family": "IEEE C57",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

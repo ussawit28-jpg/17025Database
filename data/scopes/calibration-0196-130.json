@@ -1,0 +1,975 @@
+{
+ "id": 130,
+ "type": "calibration",
+ "accreditation_no": "0196",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_279/71ZaR3CwUW-date_time20260612_010659.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_279/71ZaR3CwUW-date_time20260612_010659.pdf",
+  "sha256": "ab3237bb52ea0f0639fcfdbe224beb3c1ab901f763709219b0e69137b18800eb",
+  "bytes": 231295
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 9,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0055",
+  "accreditation_no": "0196",
+  "issue_no": "4",
+  "valid_from": "30 เมษายน พ.ศ. 2569",
+  "valid_to": "31 มีนาคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 7,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 8,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 9,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มวล (1. Mass)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Conventional mass\nClass F1\n100 mg\n200 mg\n500 mg\n1 g\n2 g\n5 g\n10 g\n20 g\n50 g\n100 g\n200 g",
+     "cmc": "0.016 mg\n0.020 mg\n0.026 mg\n0.033 mg\n0.040 mg\n0.053 mg\n0.066 mg\n0.083 mg\n0.10 mg\n0.16 mg\n0.33 mg",
+     "method": "OIML R 111-1 : 2004",
+     "lines": [
+      [
+       "Conventional mass",
+       "",
+       "OIML R 111-1 : 2004"
+      ],
+      [
+       "Class F1",
+       "",
+       ""
+      ],
+      [
+       "100 mg",
+       "0.016 mg",
+       ""
+      ],
+      [
+       "200 mg",
+       "0.020 mg",
+       ""
+      ],
+      [
+       "500 mg",
+       "0.026 mg",
+       ""
+      ],
+      [
+       "1 g",
+       "0.033 mg",
+       ""
+      ],
+      [
+       "2 g",
+       "0.040 mg",
+       ""
+      ],
+      [
+       "5 g",
+       "0.053 mg",
+       ""
+      ],
+      [
+       "10 g",
+       "0.066 mg",
+       ""
+      ],
+      [
+       "20 g",
+       "0.083 mg",
+       ""
+      ],
+      [
+       "50 g",
+       "0.10 mg",
+       ""
+      ],
+      [
+       "100 g",
+       "0.16 mg",
+       ""
+      ],
+      [
+       "200 g",
+       "0.33 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "OIML R 111-1 : 2004",
+       "key": "OIML R111-1",
+       "family": "OIML R111",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OIML R111-1",
+     "family": "OIML R111",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.มวล (1. Mass)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Conventional mass (cont.)\nClass F2\n1 mg\n2 mg\n5 mg\n10 mg\n20 mg\n50 mg\n1 kg\n2 kg\nClass M1\n500 g",
+     "cmc": "0.020 mg\n0.020 mg\n0.020 mg\n0.026 mg\n0.033 mg\n0.040 mg\n5.3 mg\n10 mg\n8.3 mg",
+     "method": "OIML R 111-1 : 2004",
+     "lines": [
+      [
+       "Conventional mass (cont.)",
+       "",
+       "OIML R 111-1 : 2004"
+      ],
+      [
+       "Class F2",
+       "",
+       ""
+      ],
+      [
+       "1 mg",
+       "0.020 mg",
+       ""
+      ],
+      [
+       "2 mg",
+       "0.020 mg",
+       ""
+      ],
+      [
+       "5 mg",
+       "0.020 mg",
+       ""
+      ],
+      [
+       "10 mg",
+       "0.026 mg",
+       ""
+      ],
+      [
+       "20 mg",
+       "0.033 mg",
+       ""
+      ],
+      [
+       "50 mg",
+       "0.040 mg",
+       ""
+      ],
+      [
+       "1 kg",
+       "5.3 mg",
+       ""
+      ],
+      [
+       "2 kg",
+       "10 mg",
+       ""
+      ],
+      [
+       "Class M1",
+       "",
+       ""
+      ],
+      [
+       "500 g",
+       "8.3 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "OIML R 111-1 : 2004",
+       "key": "OIML R111-1",
+       "family": "OIML R111",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OIML R111-1",
+     "family": "OIML R111",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. ปริมาตร (2. Volume)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Volumetric flask\n1 ml\n2 ml\n5 ml\n10 ml\n25 ml\n50 ml\n100 ml\n200 ml\n250 ml\n500 ml\n1 000 ml\n2 000 ml\nPiston pipette\n10 µl to 100 µl\n> 100 µl to 1 000 µl\n> 1 000 µl to 5 000 µl",
+     "cmc": "0.005 9 ml\n0.005 9 ml\n0.005 9 ml\n0.006 0 ml\n0.006 6 ml\n0.011 ml\n0.018 ml\n0.030 ml\n0.036 ml\n0.064 ml\n0.13 ml\n0.25 ml\n0.14 µl\n0.44 µl\n0.73 µl",
+     "method": "ASTM E 542-01 : 2012\nBased on ISO 8655 : 2002\nPart 2 and 6",
+     "lines": [
+      [
+       "Volumetric flask",
+       "",
+       "ASTM E 542-01 : 2012"
+      ],
+      [
+       "1 ml",
+       "0.005 9 ml",
+       ""
+      ],
+      [
+       "2 ml",
+       "0.005 9 ml",
+       ""
+      ],
+      [
+       "5 ml",
+       "0.005 9 ml",
+       ""
+      ],
+      [
+       "10 ml",
+       "0.006 0 ml",
+       ""
+      ],
+      [
+       "25 ml",
+       "0.006 6 ml",
+       ""
+      ],
+      [
+       "50 ml",
+       "0.011 ml",
+       ""
+      ],
+      [
+       "100 ml",
+       "0.018 ml",
+       ""
+      ],
+      [
+       "200 ml",
+       "0.030 ml",
+       ""
+      ],
+      [
+       "250 ml",
+       "0.036 ml",
+       ""
+      ],
+      [
+       "500 ml",
+       "0.064 ml",
+       ""
+      ],
+      [
+       "1 000 ml",
+       "0.13 ml",
+       ""
+      ],
+      [
+       "2 000 ml",
+       "0.25 ml",
+       ""
+      ],
+      [
+       "Piston pipette",
+       "",
+       "Based on ISO 8655 : 2002"
+      ],
+      [
+       "10 µl to 100 µl",
+       "0.14 µl",
+       "Part 2 and 6"
+      ],
+      [
+       "> 100 µl to 1 000 µl",
+       "0.44 µl",
+       ""
+      ],
+      [
+       "> 1 000 µl to 5 000 µl",
+       "0.73 µl",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 542-01 : 2012",
+       "key": "ASTM E542",
+       "family": "ASTM E542",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8655 : 2002",
+       "key": "ISO 8655",
+       "family": "ISO 8655",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E542",
+     "family": "ASTM E542",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 8655",
+     "family": "ISO 8655",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2.ปริมาตร (2. Volume)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Volumetric pipette\n0.5 ml\n1 ml\n2 ml\n3 ml\n4 ml\n5 ml\n6 ml\n7 ml\n8 ml\n9 ml\n10 ml\n15 ml\n20 ml\n25 ml\nMeasuring pipette\n0.5 ml to 1 ml\n> 1 ml to 2 ml\n> 2 ml to 5 ml\n> 5 ml to 10 ml\n> 10 ml to 20 ml",
+     "cmc": "0.002 5 ml\n0.002 4 ml\n0.002 5 ml\n0.002 5 ml\n0.002 5 ml\n0.002 6 ml\n0.003 8 ml\n0.003 8 ml\n0.004 0 ml\n0.004 0 ml\n0.004 0 ml\n0.006 4 ml\n0.006 7 ml\n0.007 4 ml\n0.002 5 ml\n0.002 6 ml\n0.002 9 ml\n0.004 0 ml\n0.007 2 ml",
+     "method": "ASTM E 542-01 : 2012\nASTM E 542-01 : 2012",
+     "lines": [
+      [
+       "Volumetric pipette",
+       "",
+       "ASTM E 542-01 : 2012"
+      ],
+      [
+       "0.5 ml",
+       "0.002 5 ml",
+       ""
+      ],
+      [
+       "1 ml",
+       "0.002 4 ml",
+       ""
+      ],
+      [
+       "2 ml",
+       "0.002 5 ml",
+       ""
+      ],
+      [
+       "3 ml",
+       "0.002 5 ml",
+       ""
+      ],
+      [
+       "4 ml",
+       "0.002 5 ml",
+       ""
+      ],
+      [
+       "5 ml",
+       "0.002 6 ml",
+       ""
+      ],
+      [
+       "6 ml",
+       "0.003 8 ml",
+       ""
+      ],
+      [
+       "7 ml",
+       "0.003 8 ml",
+       ""
+      ],
+      [
+       "8 ml",
+       "0.004 0 ml",
+       ""
+      ],
+      [
+       "9 ml",
+       "0.004 0 ml",
+       ""
+      ],
+      [
+       "10 ml",
+       "0.004 0 ml",
+       ""
+      ],
+      [
+       "15 ml",
+       "0.006 4 ml",
+       ""
+      ],
+      [
+       "20 ml",
+       "0.006 7 ml",
+       ""
+      ],
+      [
+       "25 ml",
+       "0.007 4 ml",
+       ""
+      ],
+      [
+       "Measuring pipette",
+       "",
+       "ASTM E 542-01 : 2012"
+      ],
+      [
+       "0.5 ml to 1 ml",
+       "0.002 5 ml",
+       ""
+      ],
+      [
+       "> 1 ml to 2 ml",
+       "0.002 6 ml",
+       ""
+      ],
+      [
+       "> 2 ml to 5 ml",
+       "0.002 9 ml",
+       ""
+      ],
+      [
+       "> 5 ml to 10 ml",
+       "0.004 0 ml",
+       ""
+      ],
+      [
+       "> 10 ml to 20 ml",
+       "0.007 2 ml",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 542-01 : 2012",
+       "key": "ASTM E542",
+       "family": "ASTM E542",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E542",
+     "family": "ASTM E542",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "3. อุณหภูมิ (3. Temperature)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Liquid in glass thermometer\nTotal immersion\n-30 ºC to 0 ºC\n> 0 ºC to 100 ºC\n> 100 ºC to 200 ºC\nTemperature indicator with\nsensor\nThermocouple\nType T\n-30 ºC to 0 ºC\n> 0 ºC to 37 ºC\n> 37 ºC to 65 ºC\n> 65 ºC to 110 ºC\n> 110 ºC to 150 ºC\n> 150 ºC to 200 ºC\nType K\n-30 ºC to 37 ºC\n> 37 ºC to 70 ºC\n> 70 ºC to 150 ºC\n> 150 ºC to 200 ºC",
+     "cmc": "0.069 ºC\n0.068 ºC\n0.12 ºC\n0.19 ºC\n0.18 ºC\n0.24 ºC\n0.42 ºC\n0.54 ºC\n0.70 ºC\n0.15 ºC\n0.28 ºC\n0.52 ºC\n0.70 ºC",
+     "method": "Based on\nTM/CG02/TT01/V03 : 2012\nComparison with\nStandard thermometer",
+     "lines": [
+      [
+       "Liquid in glass thermometer",
+       "",
+       "Based on"
+      ],
+      [
+       "Total immersion",
+       "",
+       "TM/CG02/TT01/V03 : 2012"
+      ],
+      [
+       "-30 ºC to 0 ºC",
+       "0.069 ºC",
+       ""
+      ],
+      [
+       "> 0 ºC to 100 ºC",
+       "0.068 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 200 ºC",
+       "0.12 ºC",
+       ""
+      ],
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "Thermocouple",
+       "",
+       ""
+      ],
+      [
+       "Type T",
+       "",
+       ""
+      ],
+      [
+       "-30 ºC to 0 ºC",
+       "0.19 ºC",
+       ""
+      ],
+      [
+       "> 0 ºC to 37 ºC",
+       "0.18 ºC",
+       ""
+      ],
+      [
+       "> 37 ºC to 65 ºC",
+       "0.24 ºC",
+       ""
+      ],
+      [
+       "> 65 ºC to 110 ºC",
+       "0.42 ºC",
+       ""
+      ],
+      [
+       "> 110 ºC to 150 ºC",
+       "0.54 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "0.70 ºC",
+       ""
+      ],
+      [
+       "Type K",
+       "",
+       ""
+      ],
+      [
+       "-30 ºC to 37 ºC",
+       "0.15 ºC",
+       ""
+      ],
+      [
+       "> 37 ºC to 70 ºC",
+       "0.28 ºC",
+       ""
+      ],
+      [
+       "> 70 ºC to 150 ºC",
+       "0.52 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "0.70 ºC",
+       ""
+      ]
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on\nTM/CG02/TT01/V03 : 2012\nComparison with\nStandard thermometer",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "3.อุณหภูมิ (3. Temperature)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Temperature indicator with\nsensor (cont.)\nResistance thermometer\n-30 ºC to 0 ºC\n> 0 ºC to 100 ºC\n> 100 ºC to 200 ºC",
+     "cmc": "0.039 ºC\n0.037 ºC\n0.039 ºC",
+     "method": "Comparison with\nStandard thermometer",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor (cont.)",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-30 ºC to 0 ºC",
+       "0.039 ºC",
+       ""
+      ],
+      [
+       "> 0 ºC to 100 ºC",
+       "0.037 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 200 ºC",
+       "0.039 ºC",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nStandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1. มวล (1. Mass)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "Electronic balance\n1 mg to 5 mg\n> 5 mg to 10 mg\n> 10 mg to 50 mg\n> 50 mg to 100 mg\n> 100 mg to 500 mg\n> 500 mg to 1 g\n> 1 g to 5 g\n> 5 g to 10 g\n> 10 g to 20 g\n> 20 g to 50 g\n> 50 g to 100 g\n> 100 g to 200 g\n> 200 g to 500 g\n> 500 g to 1 kg\n> 1 kg to 2 kg\n> 2 kg to 3 kg\n> 3 kg to 5 kg\n> 5 kg to 6 kg",
+     "cmc": "20 µg\n20 µg\n21 µg\n21 µg\n22 µg\n25 µg\n27 µg\n30 µg\n42 µg\n70 µg\n0.14 mg\n0.26 mg\n2.1 mg\n2.3 mg\n0.011 g\n0.012 g\n0.012 g\n0.013 g",
+     "method": "Based on UKAS LAB 14\n: 2022",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "Based on UKAS LAB 14"
+      ],
+      [
+       "1 mg to 5 mg",
+       "20 µg",
+       ": 2022"
+      ],
+      [
+       "> 5 mg to 10 mg",
+       "20 µg",
+       ""
+      ],
+      [
+       "> 10 mg to 50 mg",
+       "21 µg",
+       ""
+      ],
+      [
+       "> 50 mg to 100 mg",
+       "21 µg",
+       ""
+      ],
+      [
+       "> 100 mg to 500 mg",
+       "22 µg",
+       ""
+      ],
+      [
+       "> 500 mg to 1 g",
+       "25 µg",
+       ""
+      ],
+      [
+       "> 1 g to 5 g",
+       "27 µg",
+       ""
+      ],
+      [
+       "> 5 g to 10 g",
+       "30 µg",
+       ""
+      ],
+      [
+       "> 10 g to 20 g",
+       "42 µg",
+       ""
+      ],
+      [
+       "> 20 g to 50 g",
+       "70 µg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.14 mg",
+       ""
+      ],
+      [
+       "> 100 g to 200 g",
+       "0.26 mg",
+       ""
+      ],
+      [
+       "> 200 g to 500 g",
+       "2.1 mg",
+       ""
+      ],
+      [
+       "> 500 g to 1 kg",
+       "2.3 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "0.011 g",
+       ""
+      ],
+      [
+       "> 2 kg to 3 kg",
+       "0.012 g",
+       ""
+      ],
+      [
+       "> 3 kg to 5 kg",
+       "0.012 g",
+       ""
+      ],
+      [
+       "> 5 kg to 6 kg",
+       "0.013 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14\n: 2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1.มวล (1. Mass)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "Non-automatic weighing\nInstruments\n1 mg to 5 mg\n> 5 mg to 10 mg\n> 10 mg to 20 mg\n> 20 mg to 50 mg\n> 50 mg to 100 mg\n> 100 mg to 200 mg\n> 200 mg to 500 mg\n> 0.5 g to 1 g\n> 1 g to 2 g\n> 2 g to 5 g\n> 5 g to 10 g\n> 10 g to 20 g\n> 20 g to 50 g\n> 50 g to 100 g\n> 100 g to 200 g",
+     "cmc": "5.8 µg\n6.0 µg\n8.4 µg\n11 µg\n14 µg\n17 µg\n22 µg\n27 µg\n33 µg\n43 µg\n55 µg\n69 µg\n90 µg\n0.15 mg\n0.29 mg",
+     "method": "EURAMET cg-18\nversion 4.0 (11/2015)",
+     "lines": [
+      [
+       "Non-automatic weighing",
+       "",
+       "EURAMET cg-18"
+      ],
+      [
+       "Instruments",
+       "",
+       "version 4.0 (11/2015)"
+      ],
+      [
+       "1 mg to 5 mg",
+       "5.8 µg",
+       ""
+      ],
+      [
+       "> 5 mg to 10 mg",
+       "6.0 µg",
+       ""
+      ],
+      [
+       "> 10 mg to 20 mg",
+       "8.4 µg",
+       ""
+      ],
+      [
+       "> 20 mg to 50 mg",
+       "11 µg",
+       ""
+      ],
+      [
+       "> 50 mg to 100 mg",
+       "14 µg",
+       ""
+      ],
+      [
+       "> 100 mg to 200 mg",
+       "17 µg",
+       ""
+      ],
+      [
+       "> 200 mg to 500 mg",
+       "22 µg",
+       ""
+      ],
+      [
+       "> 0.5 g to 1 g",
+       "27 µg",
+       ""
+      ],
+      [
+       "> 1 g to 2 g",
+       "33 µg",
+       ""
+      ],
+      [
+       "> 2 g to 5 g",
+       "43 µg",
+       ""
+      ],
+      [
+       "> 5 g to 10 g",
+       "55 µg",
+       ""
+      ],
+      [
+       "> 10 g to 20 g",
+       "69 µg",
+       ""
+      ],
+      [
+       "> 20 g to 50 g",
+       "90 µg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.15 mg",
+       ""
+      ],
+      [
+       "> 100 g to 200 g",
+       "0.29 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-18",
+       "key": "EURAMET cg-18",
+       "family": "EURAMET cg-18",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-18",
+     "family": "EURAMET cg-18",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. อุณหภูมิ (2. Temperature)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "Temperature controlled\nenclosures (incubator)\n20 ºC to 25 ºC\n> 25 ºC to 37 ºC\n> 37 ºC to 65 ºC",
+     "cmc": "0.28 ºC\n0.24 ºC\n0.36 ºC",
+     "method": "TLAS G-20",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20"
+      ],
+      [
+       "enclosures (incubator)",
+       "",
+       ""
+      ],
+      [
+       "20 ºC to 25 ºC",
+       "0.28 ºC",
+       ""
+      ],
+      [
+       "> 25 ºC to 37 ºC",
+       "0.24 ºC",
+       ""
+      ],
+      [
+       "> 37 ºC to 65 ºC",
+       "0.36 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

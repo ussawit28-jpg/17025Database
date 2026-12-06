@@ -1,0 +1,239 @@
+{
+ "id": 699,
+ "type": "testing",
+ "accreditation_no": "0506",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-338/vI8vi8xij3-date_time20261002_021043.pdf/ZaIaJEIk11-date_time20230822_020853.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-338/vI8vi8xij3-date_time20261002_021043.pdf/ZaIaJEIk11-date_time20230822_020853.pdf",
+  "sha256": "47ab5043507cc3e3413e925d0eb5cd887971d806ce87b513d6a239ab2ade4665",
+  "bytes": 140274
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0255",
+  "accreditation_no": "0506",
+  "issue_no": "2",
+  "valid_from": "24 เมษายน พ.ศ. 2566",
+  "valid_to": "9 เมษายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (customer field)",
+   "product": "1. ที่นอน\n(mattresses or mattress sets)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Firmness rating\n4.4 N to 1 770 N",
+     "method": "- ASTM F1566-14\n(reapproved 2021) Section 6",
+     "standards": [
+      {
+       "raw": "ASTM F1566-14\n(reapproved 2021)",
+       "key": "ASTM F1566",
+       "family": "ASTM F1566",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Durability test\nRoller weight 109 kg",
+     "method": "- ASTM F1566-14\n(reapproved 2021) Section 7",
+     "standards": [
+      {
+       "raw": "ASTM F1566-14\n(reapproved 2021)",
+       "key": "ASTM F1566",
+       "family": "ASTM F1566",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Firmness retention and surface\ndeformation\n0 N to 1 025 N",
+     "method": "- ASTM F1566-14\n(reapproved 2021) Section 9",
+     "standards": [
+      {
+       "raw": "ASTM F1566-14\n(reapproved 2021)",
+       "key": "ASTM F1566",
+       "family": "ASTM F1566",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Density test\n10 g/m3 to 65 kg/m3",
+     "method": "- ASTM D3574-17 (Test A)",
+     "standards": [
+      {
+       "raw": "ASTM D3574-17",
+       "key": "ASTM D3574",
+       "family": "ASTM D3574",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Indentation force on deflection\n5.0 N to 400 N",
+     "method": "- AS 2282.8-1999\nMethod 8 (Method A)",
+     "standards": [
+      {
+       "raw": "AS 2282.8-1999",
+       "key": "AS 2282.8",
+       "family": "AS 2282.8",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Dynamic roller compression\nfatigue (constant deflection)",
+     "method": "- AS 2282.12-1999\nMethod 12 (Method B)",
+     "standards": [
+      {
+       "raw": "AS 2282.12-1999",
+       "key": "AS 2282.12",
+       "family": "AS 2282.12",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM F1566",
+     "family": "ASTM F1566",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3574",
+     "family": "ASTM D3574",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2282.8",
+     "family": "AS 2282.8",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2282.12",
+     "family": "AS 2282.12",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (textile field)",
+   "product": "1. ผ้าที่นอน\n(bedding fabrid)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Free formaldehyde content",
+     "method": "- JIS L-1041 : 2011 (method A)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "JIS L-1041 : 2011 (method A)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Free formaldehyde content",
+     "method": "- ISO 14184-2 : 2011",
+     "standards": [
+      {
+       "raw": "ISO 14184-2 : 2011",
+       "key": "ISO 14184-2",
+       "family": "ISO 14184",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Pilling resistance",
+     "method": "- ISO 12945-2 : 2020\n- ASTM D4970/D4970M-22",
+     "standards": [
+      {
+       "raw": "ISO 12945-2 : 2020",
+       "key": "ISO 12945-2",
+       "family": "ISO 12945",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4970/D4970M-22",
+       "key": "ASTM D4970",
+       "family": "ASTM D4970",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Colour fastness test\n• Rubbing",
+     "method": "- ISO 105-X12 : 2016\n(except clause 4.1.1)",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Tensile strength",
+     "method": "- ASTM D5034-21\n(except clause 8.2 and 9.3)",
+     "standards": [
+      {
+       "raw": "ASTM D5034-21",
+       "key": "ASTM D5034",
+       "family": "ASTM D5034",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 14184-2",
+     "family": "ISO 14184",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 12945-2",
+     "family": "ISO 12945",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4970",
+     "family": "ASTM D4970",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 105",
+     "family": "ISO 105",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5034",
+     "family": "ASTM D5034",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

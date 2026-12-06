@@ -1,0 +1,374 @@
+{
+ "id": 363,
+ "type": "calibration",
+ "accreditation_no": "0143",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_498/YlEfTKQlQj-date_time20240624_080657.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_498/YlEfTKQlQj-date_time20240624_080657.pdf",
+  "sha256": "f393354f6e9f27bfa35a34ba2496df86ac7524924c8baa27ecc9b4af574eb772",
+  "bytes": 170069
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0179",
+  "accreditation_no": "0143",
+  "issue_no": "4",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.อุณหภูมิ (1.Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature Indicator with\nsensor\nResistance Thermometer\n-30 •C to 100 •C\nThermocouple Type J,K,T\n-30 •C to 100 •C\nThermo-hygrometer\nTemperature\n20 •C to 30 •C\nRelative humidity\n@ 25•C\n40 % to 60 %\n> 60 % to 80 %",
+     "cmc": "0.22 •C\n0.47 •C\n0.87 •C\n2.9 %\n3.2 %",
+     "method": "Comparison with\nstandard thermometer\nComparison with\nstandard relative humidity\nand standard\nthermometer",
+     "lines": [
+      [
+       "Temperature Indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance Thermometer",
+       "",
+       ""
+      ],
+      [
+       "-30 •C to 100 •C",
+       "0.22 •C",
+       ""
+      ],
+      [
+       "Thermocouple Type J,K,T",
+       "",
+       ""
+      ],
+      [
+       "-30 •C to 100 •C",
+       "0.47 •C",
+       ""
+      ],
+      [
+       "Thermo-hygrometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Temperature",
+       "",
+       "standard relative humidity"
+      ],
+      [
+       "20 •C to 30 •C",
+       "0.87 •C",
+       "and standard"
+      ],
+      [
+       "Relative humidity",
+       "",
+       "thermometer"
+      ],
+      [
+       "@ 25•C",
+       "",
+       ""
+      ],
+      [
+       "40 % to 60 %",
+       "2.9 %",
+       ""
+      ],
+      [
+       "> 60 % to 80 %",
+       "3.2 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nstandard thermometer\nComparison with\nstandard relative humidity\nand standard\nthermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "2 เครื่องมือแพทย์ (2.Medical device)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Non-invasive Sphygmomanometer\nStatic pressure\n0 kPa to 40 kPa\nPulse rate\n30 BPM to 200 BPM\nVolumetric Infusion Pump\nVolume liquid flow rate\n10 ml/h to 200 ml/h",
+     "cmc": "0.20 kPa\n2.5 BPM\n3.0 %",
+     "method": "SMM 02-01\nclause 7.3.2 and 7.3.3\nSMM 03-1 clause 7.5.2",
+     "lines": [
+      [
+       "Non-invasive Sphygmomanometer",
+       "",
+       "SMM 02-01"
+      ],
+      [
+       "Static pressure",
+       "",
+       "clause 7.3.2 and 7.3.3"
+      ],
+      [
+       "0 kPa to 40 kPa",
+       "0.20 kPa",
+       ""
+      ],
+      [
+       "Pulse rate",
+       "",
+       ""
+      ],
+      [
+       "30 BPM to 200 BPM",
+       "2.5 BPM",
+       ""
+      ],
+      [
+       "Volumetric Infusion Pump",
+       "",
+       "SMM 03-1 clause 7.5.2"
+      ],
+      [
+       "Volume liquid flow rate",
+       "",
+       ""
+      ],
+      [
+       "10 ml/h to 200 ml/h",
+       "3.0 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "SMM 02-01",
+       "key": "SMM 02-01",
+       "family": "SMM 02-01",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SMM 03-1",
+       "key": "SMM 03-1",
+       "family": "SMM 03-1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "SMM 02-01",
+     "family": "SMM 02-01",
+     "role": "หลัก"
+    },
+    {
+     "key": "SMM 03-1",
+     "family": "SMM 03-1",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.อุณหภูมิ (1.Temperature)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Temperature controlled\nenclosure\n30 ºC to 37 ºC\n> 37 ºC to 50 ºC\n> 50 ºC to 100 ºC\n> 100 ºC to 200 ºC\nWater bath\n30 ºC to 100 ºC\nTemperature Indicator with\nsensor\nResistance Thermometer\n-40 •C to 100 •C\nThermocouple Type J,K,T\n-40 •C to 100 •C",
+     "cmc": "0.38 •C\n0.41 •C\n0.56 •C\n1.9 •C\n0.37 •C\n0.30 •C\n0.60 •C",
+     "method": "Based on ASTM E145-94\npart 4\nBased on ASTM E715-80\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "Based on ASTM E145-94"
+      ],
+      [
+       "enclosure",
+       "",
+       "part 4"
+      ],
+      [
+       "30 ºC to 37 ºC",
+       "0.38 •C",
+       ""
+      ],
+      [
+       "> 37 ºC to 50 ºC",
+       "0.41 •C",
+       ""
+      ],
+      [
+       "> 50 ºC to 100 ºC",
+       "0.56 •C",
+       ""
+      ],
+      [
+       "> 100 ºC to 200 ºC",
+       "1.9 •C",
+       ""
+      ],
+      [
+       "Water bath",
+       "",
+       "Based on ASTM E715-80"
+      ],
+      [
+       "30 ºC to 100 ºC",
+       "0.37 •C",
+       ""
+      ],
+      [
+       "Temperature Indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance Thermometer",
+       "",
+       ""
+      ],
+      [
+       "-40 •C to 100 •C",
+       "0.30 •C",
+       ""
+      ],
+      [
+       "Thermocouple Type J,K,T",
+       "",
+       ""
+      ],
+      [
+       "-40 •C to 100 •C",
+       "0.60 •C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E145-94",
+       "key": "ASTM E145",
+       "family": "ASTM E145",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM E715-80",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E145",
+     "family": "ASTM E145",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2 เครื่องมือแพทย์ (2.Medical device)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Non-invasive Sphygmomanometer\nStatic pressure\n0 kPa to 40 kPa\nPulse rate\n30 BPM to 200 BPM",
+     "cmc": "0.20 kPa\n2.5 BPM",
+     "method": "SMM 02-01\nclause 7.3.2 and 7.3.3",
+     "lines": [
+      [
+       "Non-invasive Sphygmomanometer",
+       "",
+       "SMM 02-01"
+      ],
+      [
+       "Static pressure",
+       "",
+       "clause 7.3.2 and 7.3.3"
+      ],
+      [
+       "0 kPa to 40 kPa",
+       "0.20 kPa",
+       ""
+      ],
+      [
+       "Pulse rate",
+       "",
+       ""
+      ],
+      [
+       "30 BPM to 200 BPM",
+       "2.5 BPM",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "SMM 02-01",
+       "key": "SMM 02-01",
+       "family": "SMM 02-01",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "SMM 02-01",
+     "family": "SMM 02-01",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": 970,
+ "type": "calibration",
+ "accreditation_no": "0490",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-941/asNXMdZIpQ-date_time20261102_031151.pdf/Calibration 0490 Issued no.1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-941/asNXMdZIpQ-date_time20261102_031151.pdf/Calibration 0490 Issued no.1.pdf",
+  "sha256": "ca136836f49c2f7cccc3e1e1a87da3a7151d48edcad4d481bba8866251a53d2d",
+  "bytes": 141170
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0199",
+  "accreditation_no": "0490",
+  "issue_no": "1",
+  "valid_from": "23 กรกฎาคม พ.ศ. 2567",
+  "valid_to": "22 กรกฎาคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier dial and digital caliper\n0 mm to 200 mm\nMicrometer for external\nmeasurement\n0 mm to 25 mm\n> 25 mm to 50 mm\n> 50 mm to 75 mm\n> 75 mm to 100 mm\n> 100 mm to 125 mm\n> 125 mm to 150 mm\n> 150 mm to 175 mm\n> 175 mm to 200 mm",
+     "cmc": "15 µm\n0.80 µm\n1.3 µm\n1.8 µm\n2.3 µm\n2.8 µm\n6.7 µm\n8.8 µm\n9.7 µm",
+     "method": "JIS B 7507 : 2022\nJIS B 7502 : 2016",
+     "lines": [
+      [
+       "Vernier dial and digital caliper",
+       "",
+       "JIS B 7507 : 2022"
+      ],
+      [
+       "0 mm to 200 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "Micrometer for external",
+       "",
+       "JIS B 7502 : 2016"
+      ],
+      [
+       "measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "0.80 µm",
+       ""
+      ],
+      [
+       "> 25 mm to 50 mm",
+       "1.3 µm",
+       ""
+      ],
+      [
+       "> 50 mm to 75 mm",
+       "1.8 µm",
+       ""
+      ],
+      [
+       "> 75 mm to 100 mm",
+       "2.3 µm",
+       ""
+      ],
+      [
+       "> 100 mm to 125 mm",
+       "2.8 µm",
+       ""
+      ],
+      [
+       "> 125 mm to 150 mm",
+       "6.7 µm",
+       ""
+      ],
+      [
+       "> 150 mm to 175 mm",
+       "8.8 µm",
+       ""
+      ],
+      [
+       "> 175 mm to 200 mm",
+       "9.7 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 2022",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7502 : 2016",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

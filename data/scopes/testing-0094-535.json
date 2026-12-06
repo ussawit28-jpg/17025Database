@@ -1,0 +1,2745 @@
+{
+ "id": 535,
+ "type": "testing",
+ "accreditation_no": "0094",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_238/ChBNuHkTj7-date_time20250128_100158.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_238/ChBNuHkTj7-date_time20250128_100158.pdf",
+  "sha256": "fe4b39728a9bedce1616b5427a86ca3d8b306349db0e5ddb1886d1301d23ad62",
+  "bytes": 428000
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 44,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0102",
+  "accreditation_no": "0094",
+  "issue_no": "2",
+  "valid_from": "24 มกราคม พ.ศ. 2568",
+  "valid_to": "29 มกราคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "1. ยานยนต์ประเภท M1 N1 ที่ใช้\nเครื่องยนต์สันดาปภายใน หรือที่\nขับเคลื่อนด้วยไฟฟ้า หรือไฮบริด\nไฟฟ้า : สารมลพิษคาร์บอนไดออกไซด์\nความสิ้นเปลืองเชื้อเพลิง -พลังงาน\nไฟฟ้าและระยะขับเคลื่อนด้วยไฟฟ้า\n(Passenger cars powered by an internal\ncombustion engine or hybrid cars, M1\nand N1 vehicle powered by electric :\nemission of carbon dioxide, fuel\nconsumption, electric energy\nconsumption and electric range)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- สารมลพิษคาร์บอนไดออกไซด์\nและความสิ้นเปลืองเชื้อเพลิง\n(Emission of carbon dioxide and fuel\nconsumption)",
+     "method": "- มอก. 2335-2558\n(TIS 2335-2558 (2015))\n- UN Regulation No.101\nRevision 3",
+     "standards": [
+      {
+       "raw": "มอก. 2335-2558 | TIS 2335-2558 (2015)",
+       "key": "TIS 2335",
+       "family": "TIS 2335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.101\nRevision 3",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2335",
+     "family": "TIS 2335",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "2. รถจักรยานยนต์ เฉพาะด้าน\nความปลอดภัย : สารมลพิษจาก\nเครื่องยนต์ ระดับที่ 6\n(Motorcycles : safety requirements ;\nemission from engine, Level 6)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ปริมาณคาร์บอนมอนอกไซด์\nไฮโดรคาร์บอน และออกไซด์ของ\nไนโตรเจน\n(Carbon monoxide, Hydrocarbons and Oxides\nof nitrogen)\n- ปริมาณสารมลพิษขณะเครื่องยนต์เดินเบา\n(Carbon monoxide emission test at idling\nspeed)\n- ปริมาณสารมลพิษไอระเหย\n(Determination of evaporative emission)",
+     "method": "- มอก. 2350-2551\n(TIS 2350-2551 (2008))\n- Commission Directive\n2003/77/EC, amending\nDirectives 97/24/EC and\n2002/24/EC (EURO III)",
+     "standards": [
+      {
+       "raw": "มอก. 2350-2551 | TIS 2350-2551 (2008)",
+       "key": "TIS 2350",
+       "family": "TIS 2350",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Directive\n2003/77/EC",
+       "key": "EU Directive 2003/77/EC",
+       "family": "EU Directive 2003/77/EC",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2350",
+     "family": "TIS 2350",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Directive 2003/77/EC",
+     "family": "EU Directive 2003/77/EC",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "3. รถจักรยานยนต์เฉพาะด้าน\nความปลอดภัย : สารมลพิษจาก\nเครื่องยนต์ ระดับที่ 7\n(Motorcycles : safety requirements ;\nemission from engine, Level 7)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ปริมาณคาร์บอนมอนอกไซด์\nไฮโดรคาร์บอน และออกไซด์ของไนโตรเจน\n(Carbon monoxide, Hydrocarbon and Oxides\nof nitrogen )\n- ปริมาณสารมลพิษขณะเครื่องยนต์เดินเบา\n(Carbon monoxide emission test at idling\nspeed)\n- การรั่วซึมจากห้องข้อเหวี่ยง\n(Emission of crankcase gases)\n- ปริมาณสารมลพิษไอระเหย\n(Determination of evaporative emission)\n- สารมลพิษคาร์บอนไดออกไซด์ (CO2)\nและความสิ้นเปลืองเชื้อเพลิง\nและพลังงานไฟฟ้า\n(Emission of carbon dioxide and fuel\nconsumption)",
+     "method": "- มอก. 2915-2561\n(TIS 2915-2561 (2018))\n- Regulation (EU)\nNo. 168/2013 (EURO IV)\n- Regulation (EU)\nNo. 134/2014 (EURO IV)",
+     "standards": [
+      {
+       "raw": "มอก. 2915-2561 | TIS 2915-2561 (2018)",
+       "key": "TIS 2915",
+       "family": "TIS 2915",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation (EU)\nNo. 168/2013",
+       "key": "EU Regulation 168/2013",
+       "family": "EU Regulation 168/2013",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation (EU)\nNo. 134/2014",
+       "key": "EU Regulation 134/2014",
+       "family": "EU Regulation 134/2014",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2915",
+     "family": "TIS 2915",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 168/2013",
+     "family": "EU Regulation 168/2013",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 134/2014",
+     "family": "EU Regulation 134/2014",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "4. Motorcycles",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Type I test – verifying the average\nemission of gaseous pollutants in a\ncongested urban area\n- Type II test – verifying the emission\nof carbon monoxide at idling speed",
+     "method": "- UN Regulation 40 Revision 1",
+     "standards": [
+      {
+       "raw": "UN Regulation 40 Revision 1",
+       "key": "UN R40",
+       "family": "UN R40",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UN R40",
+     "family": "UN R40",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "5. Motorcycles",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Type I test - Test of tailpipe\nemission after a cold start at\nnormal temperature\n- Type II test - Two-speed idle test\n- Type IV test - Evaporative emission\ntest",
+     "method": "- GB 14622-2016 (China IV)",
+     "standards": [
+      {
+       "raw": "GB 14622-2016",
+       "key": "GB 14622",
+       "family": "GB 14622",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GB 14622",
+     "family": "GB 14622",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "6. Motorcycles and mopeds",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Type I test - Measurement of\naverage fuel consumption of\nmotorcycle during conventions\ndriving cycle\n- Type II test - Measurement of\naverage fuel consumption of\nmotorcycle at a constant speed",
+     "method": "- GB 15744-2008\n- GB 15744-2019",
+     "standards": [
+      {
+       "raw": "GB 15744-2008 | GB 15744-2019",
+       "key": "GB 15744",
+       "family": "GB 15744",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GB 15744",
+     "family": "GB 15744",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "7. Motorcycles",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Type IV test – Evaporative emission\nhot soak test",
+     "method": "- GB 20998-2007",
+     "standards": [
+      {
+       "raw": "GB 20998-2007",
+       "key": "GB 20998",
+       "family": "GB 20998",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GB 20998",
+     "family": "GB 20998",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "8. รถยนต์ที่ใช้เครื่องยนต์แบบ\nจุดระเบิดด้วยประกายไฟ เฉพาะ\nด้านความปลอดภัย : สารมลพิษ\nจากเครื่องยนต์ระดับที่ 8\n(Positive ignition engined vehicles :\nsafety requirements ; emission from\nengine, Level 8)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- การทดสอบลักษณะที่ 1\n(Type I Test)\n• ปริมาณสารมลพิษไอเสียเฉลี่ยภายหลัง\nติดเครื่องขณะเย็น\n(Verifying the average tailpipe emissions after a cold\nstart)\n- การทดสอบลักษณะที่ 2\n(Type I Test)\n• ปริมาณคาร์บอนมอนอกไซด์ในขณะที่\nเครื่องยนต์เดินเบา\n(Carbon monoxide emission test at idling speed)\n- การทดสอบลักษณะที่ 3\n(Type III Test)\n• ปริมาณสารมลพิษจากห้องข้อเหวี่ยง\n(Verifying emission of crankcase gases)\n- การทดสอบลักษณะที่ 4\n(Type IV Test)\n• ปริมาณสารมลพิษไอระเหย\n(Determination of evaporative emission)\n- การทดสอบระบบวินิจฉัยอุปกรณ์ควบคุม\nสารมลพิษ (OBD)\n(On-board diagnostic system for emission\ncontrol (OBD))",
+     "method": "- มอก. 2540-2554\n(TIS 2540-2554 (2011))\n- UN Regulation No. 83\nRevision 4\n- UN Regulation No. 101\nRevision 3\n- Commission Regulation\n(EC) No 692/2008",
+     "standards": [
+      {
+       "raw": "มอก. 2540-2554 | TIS 2540-2554 (2011)",
+       "key": "TIS 2540",
+       "family": "TIS 2540",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 83\nRevision 4",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 101\nRevision 3",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Commission Regulation\n(EC) No 692/2008",
+       "key": "EU Regulation 692/2008",
+       "family": "EU Regulation 692/2008",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2540",
+     "family": "TIS 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 692/2008",
+     "family": "EU Regulation 692/2008",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "9. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยการอัด เฉพาะ\nด้านความปลอดภัย : สารมลพิษ\nจากเครื่องยนต์ ระดับที่ 7\n(Light duty compress ignition engined\nvehicles : safety requirements ;\nemission from engine, Level 7)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- การทดสอบลักษณะที่ 1\n(Type I Test)\n• ปริมาณสารมลพิษไอเสียเฉลี่ยภายหลัง\nติดเครื่องขณะเย็น\n(Verifying the average tailpipe after a cold start)\n- การทดสอบระบบวินิจฉัยอุปกรณ์ควบคุม\nสารมลพิษ (OBD)\n(On-board diagnostic system for emission\ncontrol (OBD))",
+     "method": "- มอก. 2550-2554\n(TIS 2550-2554 (2011))\n- UN Regulation No. 83\nRevision 4\n- UN Regulation No. 101\nRevision 3\n- Commission Regulation\n(EC) No 692/2008",
+     "standards": [
+      {
+       "raw": "มอก. 2550-2554 | TIS 2550-2554 (2011)",
+       "key": "TIS 2550",
+       "family": "TIS 2550",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 83\nRevision 4",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 101\nRevision 3",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Commission Regulation\n(EC) No 692/2008",
+       "key": "EU Regulation 692/2008",
+       "family": "EU Regulation 692/2008",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2550",
+     "family": "TIS 2550",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 692/2008",
+     "family": "EU Regulation 692/2008",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "10. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยประกายไฟที่ใช้\nก๊าซธรรมชาติหรือก๊าซปิโตรเลียม\nเหลวเป็นเชื้อเพลิง เฉพาะด้าน\nความปลอดภัย : สารมลพิษจาก\nเครื่องยนต์ ระดับที่ 1\n(Light motor vehicle equipped with\npositive ignition engines fuelled with\nnatural gas of liquefied petroleum gas :\nsafety requirements ; emission from\nengine, Level 1)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- การทดสอบลักษณะที่ 1\n(Type I Test)\n• ปริมาณสารมลพิษไอเสียเฉลี่ยภายหลัง\nติดเครื่องขณะเย็น\n(Verifying the average tailpipe emissions after\na cold start)\n- การทดสอบลักษณะที่ 2\n(Type II test)\n• ปริมาณคาร์บอนมอนอกไซด์ในขณะ\nเครื่องยนต์เดินเบา\n(Carbon monoxide emission test at idling\nspeed)\n- การทดสอบลักษณะที่ 3\n(Type III test)\n• ปริมาณสารมลพิษจากห้องข้อเหวี่ยง\n(Verifying emissions of crankcase gases)\n- การทดสอบระบบวินิจฉัยอุปกรณ์ควบคุม\nสารมลพิษ (OBD)\n(On-board diagnostic system for emission\ncontrol (OBD)",
+     "method": "- มอก. 2555-2554\n(TIS 2555-2554 (2011))\n- UN Regulation No.83\nRevision 4\n- UN Regulation No.101\nRevision 3\n- Commission Regulation\n(EC) No 692/2008",
+     "standards": [
+      {
+       "raw": "มอก. 2555-2554 | TIS 2555-2554 (2011)",
+       "key": "TIS 2555",
+       "family": "TIS 2555",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.83\nRevision 4",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.101\nRevision 3",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Commission Regulation\n(EC) No 692/2008",
+       "key": "EU Regulation 692/2008",
+       "family": "EU Regulation 692/2008",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2555",
+     "family": "TIS 2555",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 692/2008",
+     "family": "EU Regulation 692/2008",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "11. เครื่องยนต์ดีเซลขนาดเล็กระบาย\nความร้อนด้วยน้ำ\n(Small size water cooled diesel\nengines)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- ข้อกำหนดทั่วไป\n(General Specification)\n- การทำงานอย่างต่อเนื่อง\n(Continuous Running Performance)\n- การทำงานขณะมีโหลด\n(Load Running Performance)\n- การทำงานขณะโหลดเกินกำลัง\n(Overload Running Performance)\n- การทำงานขณะให้กำลังสูงสุด\n(Maximum Running Performance)\n- การควบคุมความเร็วรอบ\n(Speed of Revolution)\n- การเริ่มเดินเครื่องยนต์\n(Engine starting)\n- เครื่องหมายและฉลาก\n(Mark and Label)",
+     "method": "- มอก. 787-2551\n(TIS 787-2551 (2008))",
+     "standards": [
+      {
+       "raw": "มอก. 787-2551 | TIS 787-2551 (2008)",
+       "key": "TIS 787",
+       "family": "TIS 787",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 787",
+     "family": "TIS 787",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "12. Vehicles of Categories\nM and N",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Annex 10 Method of measuring the\nnet power of C.I. engines\n- Annex 5 Method for internal\ncombustion engine net power",
+     "method": "- UN Regulation No. 24\nRevision 2\n- UN Regulation No. 85\nRevision 1",
+     "standards": [
+      {
+       "raw": "UN Regulation No. 24\nRevision 2",
+       "key": "UN R24",
+       "family": "UN R24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 85\nRevision 1",
+       "key": "UN R85",
+       "family": "UN R85",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UN R24",
+     "family": "UN R24",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R85",
+     "family": "UN R85",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "13. รถยนต์ที่ใช้เครื่องยนต์แบบจุด\nระเบิดด้วยประกายไฟ เฉพาะด้าน\nความปลอดภัย : สารมลพิษจาก\nเครื่องยนต์ระดับที่ 9\n(Positive ignition engined vehicles :\nsafety requirements ; emission from\nengine, Level 9)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- การทดสอบลักษณะที่ 1\n(Type I Test)\n• ปริมาณสารมลพิษไอเสียเฉลี่ยภายหลัง\nติดเครื่องขณะเย็น\n(Verifying the average tailpipe emissions after\na cold start)\n- การทดสอบลักษณะที่ 2\n(Type II Test)\n• ปริมาณคาร์บอนมอนอกไซด์ในขณะที่\nเครื่องยนต์เดินเบา\n(Carbon monoxide emission test at idling\nspeed)\n- การทดสอบลักษณะที่ 3\n(Type III Test)\n• ปริมาณสารมลพิษจากห้องข้อเหวี่ยง\n(Verifying emission of crankcase gases)\n- การทดสอบลักษณะที่ 4\n(Type IV Test)\n• ปริมาณสารมลพิษไอระเหย\n(Determination of evaporative emission)\n- การทดสอบระบบวินิจฉัยอุปกรณ์ควบคุม\nสารมลพิษ (OBD)\n(On-board diagnostic system for emission\ncontrol (OBD)",
+     "method": "- มอก. 3016-2563\n(TIS 3016-2563 (2020))\n- UN Regulation No. 83\nRevision 4 the 06 series of\namendments (EURO 5b)\n- UN Regulation No. 101\nRevision 3\n- Commission Regulation (EC)\nNo 692/2008",
+     "standards": [
+      {
+       "raw": "มอก. 3016-2563 | TIS 3016-2563 (2020)",
+       "key": "TIS 3016",
+       "family": "TIS 3016",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 83\nRevision 4",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 101\nRevision 3",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Commission Regulation (EC)\nNo 692/2008",
+       "key": "EU Regulation 692/2008",
+       "family": "EU Regulation 692/2008",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3016",
+     "family": "TIS 3016",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 692/2008",
+     "family": "EU Regulation 692/2008",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "14. รถยนต์ที่ใช้เครื่องยนต์แบบจุด\nระเบิดด้วยประกายไฟ เฉพาะด้าน\nความปลอดภัย : สารมลพิษจาก\nเครื่องยนต์ระดับที่ 10\n(Positive ignition engined vehicles :\nsafety requirements ; emission from\nengine, Level 10)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- การทดสอบลักษณะที่ 1\n(Type I Test)\n• ปริมาณสารมลพิษไอเสียเฉลี่ยภายหลัง\nติดเครื่องขณะเย็น\n(Verifying the average tailpipe emissions after\na cold start)\n- การทดสอบลักษณะที่ 2\n(Type II Test)\n• ปริมาณคาร์บอนมอนอกไซด์ในขณะที่\nเครื่องยนต์เดินเบา\n(Carbon monoxide emission test at idling\nspeed)\n- การทดสอบลักษณะที่ 3\n(Type III Test)\n• ปริมาณสารมลพิษจากห้องข้อเหวี่ยง\n(Verifying emission of crankcase gases)\n- การทดสอบลักษณะที่ 4\n(Type IV Test)\n• ปริมาณสารมลพิษไอระเหย\n(Determination of evaporative emission)\n- การทดสอบระบบวินิจฉัยอุปกรณ์ควบคุม\nสารมลพิษ (OBD)\n(On-board diagnostic system for emission\ncontrol (OBD)",
+     "method": "- มอก. 3017-2563\n(TIS 3017-2563 (2020))\n- UN Regulation No. 83\nRevision 5the 07 series of\namendments (EURO 6b)\n- UN Regulation No. 101\nRevision 3\n- Commission Regulation (EC)\nNo 692/2008",
+     "standards": [
+      {
+       "raw": "มอก. 3017-2563 | TIS 3017-2563 (2020)",
+       "key": "TIS 3017",
+       "family": "TIS 3017",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 83\nRevision 5",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 101\nRevision 3",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Commission Regulation (EC)\nNo 692/2008",
+       "key": "EU Regulation 692/2008",
+       "family": "EU Regulation 692/2008",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3017",
+     "family": "TIS 3017",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 692/2008",
+     "family": "EU Regulation 692/2008",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "15. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยการอัด เฉพาะ\nด้านความปลอดภัย : สารมลพิษ\nจากเครื่องยนต์ ระดับที่ 8\n(Light duty compress ignition engined\nvehicles : safety requirements ;\nemission from engine, Level 8)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- การทดสอบลักษณะที่ 1\n(Type I Test)\n• ปริมาณสารมลพิษไอเสียเฉลี่ยภายหลัง\nติดเครื่องขณะเย็น\n(Verifying the average tailpipe emissions after\na cold start)\n- การทดสอบระบบวินิจฉัยอุปกรณ์ควบคุม\nสารมลพิษ (OBD)\n(On-board diagnostic system for emission\ncontrol (OBD)",
+     "method": "- มอก. 3018-2563\n(TIS 3018-2563 (2020))\n- UN Regulation No. 83\nRevision 4 the 06 series of\namendments (EURO 5b)\n- UN Regulation No. 101\nRevision 3\n- Commission Regulation (EC)\nNo 692/2008",
+     "standards": [
+      {
+       "raw": "มอก. 3018-2563 | TIS 3018-2563 (2020)",
+       "key": "TIS 3018",
+       "family": "TIS 3018",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 83\nRevision 4",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 101\nRevision 3",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Commission Regulation (EC)\nNo 692/2008",
+       "key": "EU Regulation 692/2008",
+       "family": "EU Regulation 692/2008",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3018",
+     "family": "TIS 3018",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 692/2008",
+     "family": "EU Regulation 692/2008",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "16. รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยการอัด เฉพาะ\nด้านความปลอดภัย : สารมลพิษ\nจากเครื่องยนต์ ระดับที่ 9\n(Light duty compress ignition engined\nvehicles : safety requirements ;\nemission from engine, Level 9)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- การทดสอบลักษณะที่ 1\n(Type I Test)\n• ปริมาณสารมลพิษไอเสียเฉลี่ยภายหลัง\nติดเครื่องขณะเย็น\n(Verifying the average tailpipe emissions after\na cold start)\n- การทดสอบระบบวินิจฉัยอุปกรณ์ควบคุม\nสารมลพิษ (OBD)\n(On-board diagnostic system for emission\ncontrol (OBD)",
+     "method": "- มอก. 3019-2563\n(TIS 3019-2563 (2020))\n- UN Regulation No. 83\nRevision 5 the 07 series of\namendments (EURO 6b)\n- UN Regulation No. 101\nRevision 3\n- Commission Regulation (EC)\nNo 692/2008",
+     "standards": [
+      {
+       "raw": "มอก. 3019-2563 | TIS 3019-2563 (2020)",
+       "key": "TIS 3019",
+       "family": "TIS 3019",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 83\nRevision 5",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 101\nRevision 3",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Commission Regulation (EC)\nNo 692/2008",
+       "key": "EU Regulation 692/2008",
+       "family": "EU Regulation 692/2008",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3019",
+     "family": "TIS 3019",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 692/2008",
+     "family": "EU Regulation 692/2008",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "17. รถยนต์ขนาดใหญ่ที่ใชเครื่องยนต์\nแบบจุดระเบิดดวยการอัด เฉพาะ\nด้านความปลอดภัย: สารมลพิษ\nจากเครื่องยนต์ ระดับที่ 6\n(Heavy motor vehicle equipped with\ncompression ignition engines: Safety\nrequirements; Emission from engine,\nLevel 6)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- การทดสอบสถานะคงตัว\n(European steady state cycle: ESC Test )\n- การทดสอบแบบสนองภาระ\n(European load response cycle: ELR Test)\n- การทดสอบแบบทำงานชั่วขณะ\n(European transient cycle: ETC Test)\n- ระบบวินิจฉัยอุปกรณ์ควบคุมสารมลพิษ\n(OBD)\n(System for emission control (OBD)",
+     "method": "- มอก. 3046-2563\n(TIS 3046-2563 (2020))\n- UN Regulation No. 49\nRevision 7 (EURO V)",
+     "standards": [
+      {
+       "raw": "มอก. 3046-2563 | TIS 3046-2563 (2020)",
+       "key": "TIS 3046",
+       "family": "TIS 3046",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 49\nRevision 7",
+       "key": "UN R49",
+       "family": "UN R49",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3046",
+     "family": "TIS 3046",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R49",
+     "family": "UN R49",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "18. รถยนต์ขนาดใหญ่ที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยประกายไฟที่ใช้\nก๊าซธรรมชาติหรือก๊าซปิโตรเลียม\nเหลวเป็นเชื้อเพลิง เฉพาะด้าน\nความปลอดภัย : สารมลพิษ\nเครื่องยนต์ ระดับที่ 3\n(Heavy motor vehicle equipped with\npossitive ignition engines engines\nfueled with natural gas or liquefied\npetroleum gas: Safety requirements;\nEmission from engine, Level 3)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- การทดสอบแบบทำงานชั่วขณะ\n(European transient cycle: ETC Test)\n- ระบบวินิจฉัยอุปกรณ์ควบคุมสารมลพิษ\n(OBD)\n(System for emission control (OBD)",
+     "method": "- มอก. 3043-2563\n(TIS 3043-2563 (2020))\n- UN Regulation No. 49\nRevision 7 (EURO V)",
+     "standards": [
+      {
+       "raw": "มอก. 3043-2563 | TIS 3043-2563 (2020)",
+       "key": "TIS 3043",
+       "family": "TIS 3043",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 49\nRevision 7",
+       "key": "UN R49",
+       "family": "UN R49",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3043",
+     "family": "TIS 3043",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R49",
+     "family": "UN R49",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "21. Uniform provisions\nconcerning the measures to\nbe taken against the\nemission of gaseous and\nparticulate pollutants from\ncompression-ignition engines\nand positive ignition engines\nfor use in vehicles",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- European steady state cycle:\nESC Test\n- European load response cycle:\nELR Test\n- European transient cycle: ETC Test\n- System for emission control (OBD)",
+     "method": "- Regulation No. 49 Revision7\nSupplement 7 to the 05\nseries of amendments –\nDate of entry into force: 22\nJanuary 2015",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Regulation No. 49 Revision7\nSupplement 7 to the 05\nseries of amendments –\nDate of entry into force: 22\nJanuary 2015",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. กำลังของมอเตอร์ไฟฟ้าที่ใช้\nขับเคลื่อนรถ\n(Specify rated power of electrical\nmotor regarding to road vehicle’s law)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- กำลังของมอเตอร์ไฟฟ้าขับเคลื่อน\nความเร็วสูงสุดต่อเนื่องเป็นเวลา\nไม่น้อยกว่า 30 นาที\n(Vehicle a driven included gross weight by\ncontinuing maximum speed according with\nduration for than 30 minute)",
+     "method": "- ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดกำลังของมอเตอร์\nไฟฟ้าที่ใช้ขับเคลื่อนรถตาม\nกฎหมายว่าด้วยรถยนต์\nพ.ศ. 2563\n(Announcement of Department of\nLand Transport on power of electric\nmotors to drive vehicle in\ncompliance with the law of motor\nvehicle B.E.2563 (2020)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดกำลังของมอเตอร์\nไฟฟ้าที่ใช้ขับเคลื่อนรถตาม\nกฎหมายว่าด้วยรถยนต์\nพ.ศ. 2563\n(Announcement of Department of\nLand Transport on power of electric\nmotors to drive vehicle in\ncompliance with the law of motor\nvehicle B.E.2563 (2020)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "• รถยนต์รับจ้างระหว่างจังหวัด\nรถยนต์รับจ้างบรรทุกคน\nโดยสารไม่เกินเจ็ดคน รถยนต์\nบริการธุรกิจ รถยนต์บริการ\nทัศนาจร รถยนต์บริการให้เช่า\nรถยนต์นั่งส่วนบุคคลไม่เกินเจ็ด\nคน รถยนต์บรรทุกส่วนบุคคล\nและรถยนต์สี่ล้อเล็กรับจ้าง\n(Inter-provincial vehicle hire,\nhired vehicle carrying not\nmore than 7 passengers, business\nservice vehicle, Sightseeing service\nvehicle, Private vehicle not more\nthan 7 passengers, Personal truck\nand small four-wheel vehicle for\nhire)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "• กำลังพิกัดของมอเตอร์ไฟฟ้าไม่น้อยกว่า\n15 กิโลวัตต์ และสามารถขับเคลื่อนรถ\nให้มีความเร็วสูงสุดได้ไม่น้อยกว่า 90\nกิโลเมตรต่อชั่วโมง\n(Power of electric motors with rated power\nnot less than 15 kW and maximum speed\nnot less than 90 km/h)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. กำลังของมอเตอร์ไฟฟ้าที่ใช้\nขับเคลื่อนรถ (Specify rated power of electrical\nmotor regarding to road vehicle’s law)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- กำลังของมอเตอร์ไฟฟ้าขับเคลื่อน\nความเร็วสูงสุดต่อเนื่องเป็นเวลา\nไม่น้อยกว่า 30 นาที (ต่อ)\n(Vehicle a driven included gross weight by\ncontinuing maximum speed according with\nduration for than 30 minute) (Cont.)",
+     "method": "- ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดกำลังของมอเตอร์\nไฟฟ้าที่ใช้ขับเคลื่อนรถตาม\nกฎหมายว่าด้วยรถยนต์\nพ.ศ. 2563\n(Announcement of Department of\nLand Transport on power of electric\nmotors to drive vehicle in\ncompliance with the law of motor\nvehicle B.E.2563 (2020)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดกำลังของมอเตอร์\nไฟฟ้าที่ใช้ขับเคลื่อนรถตาม\nกฎหมายว่าด้วยรถยนต์\nพ.ศ. 2563\n(Announcement of Department of\nLand Transport on power of electric\nmotors to drive vehicle in\ncompliance with the law of motor\nvehicle B.E.2563 (2020)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "• รถยนต์รับจ้างบรรทุกคน\nโดยสารไม่เกินเจ็ดคนแบบ\nพิเศษ\n(Special vehicle for hire of not\nmore than 7 passengers)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "• กำลังพิกัดของมอเตอร์ไฟฟ้าไม่น้อยกว่า\n100 กิโลวัตต์ และสามารถขับเคลื่อนรถ\nให้มีความเร็วสูงสุดได้ไม่น้อยกว่า 90\nกิโลเมตรต่อชั่วโมง\n(Power of electric motors with rated power\nnot less than 100 kW and maximum speed\nnot less than 90 km/h)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "• รถยนต์นั่งส่วนบุคคลไม่เกิน\nเจ็ดคน รถยนต์นั่งส่วนบุคคล\nเกินเจ็ดคน รถยนต์บรรทุกส่วน\nบุคคล และรถยนต์สี่ล้อเล็ก\nรับจ้าง\n(Personal vehicle not more than 7\npassengers, Personal vehicle not\nless than 7 passengers, Personal\ntruck and Small four-wheel vehicle\nfor hire)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "• กำลังพิกัดของมอเตอร์ไฟฟ้าไม่น้อยกว่า\n4 กิโลวัตต์ และสามารถขับเคลื่อนรถให้\nมีความเร็วสูงสุดได้ไม่น้อยกว่า 45\nกิโลเมตรต่อชั่วโมง\n(Power of electric motors with rated power\nnot less than 4 kW and maximum speed not\nless than 45 km/h)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. กำลังของมอเตอร์ไฟฟ้าที่ใช้\nขับเคลื่อนรถ (Specify rated power of electrical\nmotor regarding to road vehicle’s law)",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- กำลังของมอเตอร์ไฟฟ้าขับเคลื่อน\nความเร็วสูงสุดต่อเนื่องเป็นเวลา\nไม่น้อยกว่า 30 นาที (ต่อ)\n(Vehicle a driven included gross weight by\ncontinuing maximum speed according with\nduration for than 30 minute) (Cont.)",
+     "method": "- ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดกำลังของมอเตอร์\nไฟฟ้าที่ใช้ขับเคลื่อนรถตาม\nกฎหมายว่าด้วยรถยนต์\nพ.ศ. 2563\n(Announcement of Department of\nLand Transport on power of electric\nmotors to drive vehicle in\ncompliance with the law of motor\nvehicle B.E.2563 (2020)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดกำลังของมอเตอร์\nไฟฟ้าที่ใช้ขับเคลื่อนรถตาม\nกฎหมายว่าด้วยรถยนต์\nพ.ศ. 2563\n(Announcement of Department of\nLand Transport on power of electric\nmotors to drive vehicle in\ncompliance with the law of motor\nvehicle B.E.2563 (2020)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "• รถยนต์รับจ้างสามล้อและ\nรถยนต์สามล้อส่วนบุคคล\n(Commercial tricycle and Personal\ntricycles)",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "• กำลังพิกัดของมอเตอร์ไฟฟ้าไม่น้อยกว่า\n4 กิโลวัตต์ และสามารถขับเคลื่อนรถให้\nมีความเร็วสูงสุดได้ไม่น้อยกว่า\n45 กิโลเมตรต่อชั่วโมง\n(Power of electric motors with rated power\nnot less than 4 kW and maximum speed not\nless than 45 km/h)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "• รถจักรยานยนต์ส่วนบุคคล\n(Personal motorcycles)",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "• กำลังพิกัดของมอเตอร์ไฟฟ้าไม่น้อยกว่า\n250 วัตต์ และสามารถขับเคลื่อนรถให้มี\nความเร็วสูงสุดได้ไม่น้อยกว่า 45\nกิโลเมตรต่อชั่วโมง\n(Power of electric motors with rated power\nnot less than 250 W and maximum speed\nnot less than 45 km/h)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. กำลังของมอเตอร์ไฟฟ้าที่ใช้\nขับเคลื่อนรถ (Specify rated power of electrical\nmotor regarding to road vehicle’s law)",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "- กำลังของมอเตอร์ไฟฟ้าขับเคลื่อน\nความเร็วสูงสุดต่อเนื่องเป็นเวลา\nไม่น้อยกว่า 30 นาที (ต่อ)\n(Vehicle a driven included gross weight by\ncontinuing maximum speed according with\nduration for than 30 minute) (Cont.)",
+     "method": "- ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดกำลังของมอเตอร์\nไฟฟ้าที่ใช้ขับเคลื่อนรถตาม\nกฎหมายว่าด้วยรถยนต์\nพ.ศ. 2563\n(Announcement of Department of\nLand Transport on power of electric\nmotors to drive vehicle in\ncompliance with the law of motor\nvehicle B.E.2563 (2020)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดกำลังของมอเตอร์\nไฟฟ้าที่ใช้ขับเคลื่อนรถตาม\nกฎหมายว่าด้วยรถยนต์\nพ.ศ. 2563\n(Announcement of Department of\nLand Transport on power of electric\nmotors to drive vehicle in\ncompliance with the law of motor\nvehicle B.E.2563 (2020)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "• รถจักรยานยนต์สาธารณะ\n(Commercial motorcycles)",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "• กำลังพิกัดของมอเตอร์ไฟฟ้าไม่น้อยกว่า\n250 วัตต์ แต่ไม่เกิน 4 กิโลวัตต์ และ\nสามารถขับเคลื่อนรถให้มีความเร็วสูงสุด\nได้ไม่น้อยกว่า 45 กิโลเมตรต่อชั่วโมง\n(Power of electric motors with rated power\nnot less than 250 but not more than 4 kW\nand maximum speed not less than 45 km/h)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "2. ท่อไอเสียรถยนต์\n(Exhaust system for car, bus and truck)",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "- ความหนาของวัสดุ\n(Material thickness)\n- คุณลักษณะที่ต้องการ\n(Characteristic)\n• ระดับเสียง\n(Sound (pressure) level)",
+     "method": "- มอก. 340-2528\n(TIS 340-2528 (1985))",
+     "standards": [
+      {
+       "raw": "มอก. 340-2528 | TIS 340-2528 (1985)",
+       "key": "TIS 340",
+       "family": "TIS 340",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 340",
+     "family": "TIS 340",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "2. ท่อไอเสียรถจักรยานยนต์\n(Motorcycle exhaust muffler)",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "- ความหนาของวัสดุ\n(Material thickness)\n- คุณลักษณะที่ต้องการ\n(Characteristic)\n• การเคลือบผิว เฉพาะรายการความหนา\n(Thickness of surface coatings)\n• การเคลือบสี เฉพาะรายการความหนา\n(Thickness of paint coatings)\n• ระดับเสียง\n(Sound (pressure) level)",
+     "method": "- มอก. 341-2543\n(TIS 341-2543 (2000))",
+     "standards": [
+      {
+       "raw": "มอก. 341-2543 | TIS 341-2543 (2000)",
+       "key": "TIS 341",
+       "family": "TIS 341",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 341",
+     "family": "TIS 341",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "3. มาตรวัดความเร็วสำหรับยานยนต์\nและการติดตั้ง\n(The speedometer equipment\nincluding its installation of vehicles)\n• รถยนต์นั่ง\n(Passenger cars)\n• รถยนต์บรรทุก\n(Pickup car/ trucks)\n• รถจักรยานยนต์\n(Motorcycles)",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "- Test of speedometer accuracy for\nconformity of production\n• 40 km/h\n• 80 km/h\n• 120 km/h\n- หมายเหตุ ทดสอบบน Chassis\nDynamometer เท่านั้น\n(Remarks : A roller dynamometer is used for\nthe test only)",
+     "method": "- มอก. 2308-2549\n(TIS 2308-2549 (2006))\n- UN Regulation No. 39\nRevision 2\n- ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และการติดตั้งมาตร\nวัดความเร็ว และกำหนด\nหลักเกณฑ์ วิธีการและเงื่อนไข\nการรับรองแบบมาตรวัด\nความเร็วสำหรับรถยนต์ และ\nรถจักรยานยนต์ พ.ศ. 2566\n(Announcement of Department of\nLand Transport on properties,\ncharacteristic and Installation of\nspeedometers for motor vehicles\nand motorcycles issued date : 9\nDecember B.E. 2566 (2023))",
+     "standards": [
+      {
+       "raw": "มอก. 2308-2549 | TIS 2308-2549 (2006)",
+       "key": "TIS 2308",
+       "family": "TIS 2308",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 39\nRevision 2",
+       "key": "UN R39",
+       "family": "UN R39",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และการติดตั้งมาตร\nวัดความเร็ว และกำหนด\nหลักเกณฑ์ วิธีการและเงื่อนไข\nการรับรองแบบมาตรวัด\nความเร็วสำหรับรถยนต์ และ\nรถจักรยานยนต์ พ.ศ. 2566\n(Announcement of Department of\nLand Transport on properties,\ncharacteristic and Installation of\nspeedometers for motor vehicles\nand motorcycles issued date : 9\nDecember B.E. 2566 (2023))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2308",
+     "family": "TIS 2308",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R39",
+     "family": "UN R39",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "4. แตร\n(Audible devices)",
+   "page": 17,
+   "rows": [
+    {
+     "page": 17,
+     "parameter": "- การติดตั้ง\n(Installation)",
+     "method": "- ประกาศกรมการขนส่งทางบก\nเรื่องกำหนดคุณสมบัติ\nคุณลักษณะ และการติดตั้งแตร\nสัญญาณ และกำหนดหลักเกณฑ์\nวิธีการ และเงื่อนไขการรับรอง\nแบบแตรสัญญาณ และแบบการ\nติดตั้งแตรสัญญาณ สำหรับ\nรถยนต์ และรถจักรยานยนต์\nพ.ศ. 2559\n(Department of Land transport’s\nannouncement Uniform provisions\nconcerning specification,\ncharacteristic and Installation of\nAudible warning devices with rules,\nprocedures and conditions for\napproval for Motor vehicles and\nMotorcycles Audible warning\ndevices with regard to the\ninstallation :2016 Section 2\nInstallation, Part 2 Testing)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่องกำหนดคุณสมบัติ\nคุณลักษณะ และการติดตั้งแตร\nสัญญาณ และกำหนดหลักเกณฑ์\nวิธีการ และเงื่อนไขการรับรอง\nแบบแตรสัญญาณ และแบบการ\nติดตั้งแตรสัญญาณ สำหรับ\nรถยนต์ และรถจักรยานยนต์\nพ.ศ. 2559\n(Department of Land transport’s\nannouncement Uniform provisions\nconcerning specification,\ncharacteristic and Installation of\nAudible warning devices with rules,\nprocedures and conditions for\napproval for Motor vehicles and\nMotorcycles Audible warning\ndevices with regard to the\ninstallation :2016 Section 2\nInstallation, Part 2 Testing)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "5. กระจกมองหลัง\n(Rear view mirrors)",
+   "page": 18,
+   "rows": [
+    {
+     "page": 18,
+     "parameter": "- การติดตั้ง\n(Installation)",
+     "method": "- ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และการติดตั้ง\nอุปกรณ์มองภาพของ\nรถจักรยานยนต์ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบอุปกรณ์มองภาพ\nและแบบการติดตั้งอุปกรณ์มอง\nภาพของรถจักรยานยนต์\nพ.ศ. 2557\n(Department of Land transport’s\nannouncement Uniform provisions\nconcerning specification,\ncharacteristic and Installation of\nrear-view mirrors for motorcycles\nwith rules, procedures and\nconditions for approval of Rear-view\nmirrors with regard to the\ninstallation: 2014 Section 2\nInstallation)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และการติดตั้ง\nอุปกรณ์มองภาพของ\nรถจักรยานยนต์ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบอุปกรณ์มองภาพ\nและแบบการติดตั้งอุปกรณ์มอง\nภาพของรถจักรยานยนต์\nพ.ศ. 2557\n(Department of Land transport’s\nannouncement Uniform provisions\nconcerning specification,\ncharacteristic and Installation of\nrear-view mirrors for motorcycles\nwith rules, procedures and\nconditions for approval of Rear-view\nmirrors with regard to the\ninstallation: 2014 Section 2\nInstallation)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "6. กระจกนิรภัยสำหรับยานยนต์\n(Safety glazing materials for vehicles)",
+   "page": 19,
+   "rows": [
+    {
+     "page": 19,
+     "parameter": "- ลักษณะการแตก\n(Fragmentation)\n- การกระแทกโดยลูกเหล็กกลม\n(Ball impact test)\n• ลูกเหล็กกลมมวล 227 กรัม\n(227 g ball)\n- อุณหภูมิ 40 ±2 องศาเซลเซียส\n(Temperature 40 ±2 oC)\n- อุณหภูมิ 23 ±2 องศาเซลเซียส\n(Temperature 23 ±2 oC)\n• ลูกเหล็กกลมมวล 2 260 กรัม\n(2 260 g ball)\n- ทนการกระแทกโดยศีรษะทดสอบแบบไม่\nมีเครื่องวัดหน่วง\n(Headform test without deceleration\nmeasurement)\n- ความทนการขัดถู\n(Test of resistance to abrasion)\n- ความทนอุณหภูมิสูง\n(Test of resistance to high temperature)\n- ความทนรังสี\n(Resistance to radiation)",
+     "method": "- มอก. 2602-2556\n(TIS 2602-2556 (2013))\n- UN Regulation No. 43\nRevision 2",
+     "standards": [
+      {
+       "raw": "มอก. 2602-2556 | TIS 2602-2556 (2013)",
+       "key": "TIS 2602",
+       "family": "TIS 2602",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 43\nRevision 2",
+       "key": "UN R43",
+       "family": "UN R43",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2602",
+     "family": "TIS 2602",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R43",
+     "family": "UN R43",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "6. กระจกนิรภัยสำหรับยานยนต์ (Safety glazing materials for vehicles)",
+   "page": 20,
+   "rows": [
+    {
+     "page": 20,
+     "parameter": "- คุณสมบัติการมองเห็น\n(Optical qualities)\n• การส่งผ่านแสง\n(Light transmission)\n• การเห็นภาพเพี้ยน\n(Optical distortion)\n• การแยกภาพทุติยภูมิ โดยใช้เป้าส่อง\nสว่าง\n(Secondary image separation)\n• การชี้บ่งสี\n(Identification of colors)",
+     "method": "- มอก. 2602-2556\n(TIS 2602-2556 (2013))\n- UN Regulation No. 43\nRevision 2",
+     "standards": [
+      {
+       "raw": "มอก. 2602-2556 | TIS 2602-2556 (2013)",
+       "key": "TIS 2602",
+       "family": "TIS 2602",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 43\nRevision 2",
+       "key": "UN R43",
+       "family": "UN R43",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2602",
+     "family": "TIS 2602",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R43",
+     "family": "UN R43",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "7. Devices for indirect vision and\nmotor vehicle",
+   "page": 20,
+   "rows": [
+    {
+     "page": 20,
+     "parameter": "- General specification\n- Special specification\n• Dimensions\n• Reflecting surface and coefficients\nof reflection\n• Impact test\n• Field of Vision",
+     "method": "- UN Regulation No. 46\nRevision 5",
+     "standards": [
+      {
+       "raw": "UN Regulation No. 46\nRevision 5",
+       "key": "UN R46",
+       "family": "UN R46",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UN R46",
+     "family": "UN R46",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "8. หมวกนิรภัยสำหรับผู้ใช้\nรถจักรยานยนต์\n(Protective helmets for motorcycle\nusers)",
+   "page": 21,
+   "rows": [
+    {
+     "page": 21,
+     "parameter": "- ลักษณะทั่วไป\n(General specifications)\n- มวล\n(Mass)\n- ความคงรูป\n(Rigidity)\n- การคงตำแหน่งบนศีรษะ\n(Retention (detaching) test)\n- คุณลักษณะแผ่นบังลม\n(Characteristics of visor)",
+     "method": "- มอก. 369-2557\n(TIS 369-2557 (2014))",
+     "standards": [
+      {
+       "raw": "มอก. 369-2557 | TIS 369-2557 (2014)",
+       "key": "TIS 369",
+       "family": "TIS 369",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 369",
+     "family": "TIS 369",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "9. ยางล้อแบบสูบลมสำหรับรถยนต์\nและส่วนพ่วง\n(Pneumatic tyres for motor vehicles\nand their trailers)",
+   "page": 21,
+   "rows": [
+    {
+     "page": 21,
+     "parameter": "- Markings\n- Dimensions of tyres\n- Load/speed performance test\n- Tread pattern of tyre",
+     "method": "- มอก. 2718-2560\n(TIS 2718-2560 (2017))\n- UN Regulation No. 30\nRevision 3",
+     "standards": [
+      {
+       "raw": "มอก. 2718-2560 | TIS 2718-2560 (2017)",
+       "key": "TIS 2718",
+       "family": "TIS 2718",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 30\nRevision 3",
+       "key": "UN R30",
+       "family": "UN R30",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2718",
+     "family": "TIS 2718",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R30",
+     "family": "UN R30",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "10. ยางล้อแบบสูบลมสำหรับรถยนต์\nเชิงพาณิชย์ และส่วนพ่วง\n(Pneumatic tyres for commercial\nvehicles and their trailers)",
+   "page": 21,
+   "rows": [
+    {
+     "page": 21,
+     "parameter": "- Markings\n- Dimensions of tyres\n- Load/speed performance test\n- Tread pattern of tyre",
+     "method": "- มอก. 2719-2560\n(TIS 2719-2560 (2017))\n- UN Regulation No.54\nRevision 3\n- ISO 10454-1993",
+     "standards": [
+      {
+       "raw": "มอก. 2719-2560 | TIS 2719-2560 (2017)",
+       "key": "TIS 2719",
+       "family": "TIS 2719",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.54\nRevision 3",
+       "key": "UN R54",
+       "family": "UN R54",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10454-1993",
+       "key": "ISO 10454",
+       "family": "ISO 10454",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2719",
+     "family": "TIS 2719",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R54",
+     "family": "UN R54",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 10454",
+     "family": "ISO 10454",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "11. ยางล้อแบบสูบลมสำหรับ\nรถจักรยานยนต์ และโมเปด\n(Pneumatic tyres for motor –cycles and\nmopeds)",
+   "page": 22,
+   "rows": [
+    {
+     "page": 22,
+     "parameter": "- Markings\n- Dimensions of tyres\n- Load/speed performance test\n- Tread pattern of tyre",
+     "method": "- มอก. 2720-2560\n(TIS 2720-2560 (2017))\n- UN Regulation No. 75\nRevision 3",
+     "standards": [
+      {
+       "raw": "มอก. 2720-2560 | TIS 2720-2560 (2017)",
+       "key": "TIS 2720",
+       "family": "TIS 2720",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 75\nRevision 3",
+       "key": "UN R75",
+       "family": "UN R75",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2720",
+     "family": "TIS 2720",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R75",
+     "family": "UN R75",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "13. วัสดุที่ใช้ภายในห้องโดยสารของ\nรถยนต์\n(Materials used in occupant\ncompartments of motor vehicles)",
+   "page": 22,
+   "rows": [
+    {
+     "page": 22,
+     "parameter": "- การลุกไหม้ของวัสดุภายในรถยนต์\n(Flammability of interior materials)",
+     "method": "- FMV SS No. 302-1998",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "FMV SS No. 302-1998",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1.เหล็กเส้นเสริมคอนกรีต :\nเหล็กเส้นกลม\n(Steel bars for reinforced concrete :\nround bars)",
+   "page": 23,
+   "rows": [
+    {
+     "page": 23,
+     "parameter": "- เครื่องหมายและฉลาก\n(Marking and Labeling)\n- มวลต่อเมตร\n(Mass per metre)\n- ความยาว\n(Length)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)\n• แมงกานีส (Manganese)\n0.195% ถึง 2.0% โดยน้ำหนัก\n(0.195% to 2.0% by weight)\n• ซิลิคอน (Silicon)\n0.057% ถึง 1.18% โดยน้ำหนัก\n(0.057% to 1.18% by weight)\n• นิเกิล (Nickel)\n0.154% ถึง 5.0% โดยน้ำหนัก\n(0.154% to 5.0% by weight)\n• ทองแดง (Copper)\n0.009 1% ถึง 0.50% โดยน้ำหนัก\n(0.009 1% to 0.50% by weight)\n• โครเมียม (Chromium)\n0.051% ถึง 8.14% โดยน้ำหนัก\n(0.051% to 8.14% by weight)",
+     "method": "- มอก. 20-2559\nอ้างอิง ASTM E 415-17\n(TIS 20-2559 (2016)\nreferred to ASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 20",
+     "family": "TIS 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กเส้นเสริมคอนกรีต :\nเหล็กเส้นกลม (Steel bars for reinforced concrete :\nround bars)",
+   "page": 24,
+   "rows": [
+    {
+     "page": 24,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)\n• อะลูมิเนียม (Aluminum)\n0.009% ถึง 0.093% โดยน้ำหนัก\n(0.009% to 0.093% by weight)\n• วาเนเดียม (Vanadium)\n0.008% ถึง 0.3% โดยน้ำหนัก\n(0.008% to 0.3% by weight)\n• ไทเทเนียม (Titanium)\n0.010 0% ถึง 0.2% โดยน้ำหนัก\n(0.010 0% to 0.2% by weight)\n• โมลิบดีนัม (Molybdenum)\n0.007% ถึง 0.98% โดยน้ำหนัก\n(0.007% to 0.98% by weight)\n• โบรอน (Boron)\n0.000 4% ถึง 0.006 6% โดยน้ำหนัก\n(0.000 4% to 0.006 6% by weight)\n• ไนโอเบียม (Niobium)\n0.006 5% ถึง 0.12% โดยน้ำหนัก\n(0.006 5% to 0.12% by weight)\n• โคบอลต์ (Cobalt)\n0.014% ถึง 0.20% โดยน้ำหนัก\n(0.014% ถึง 0.20% by weight)\n• เซอร์โคเนียม (Zirconium)\n0.01% ถึง 0.044% โดยน้ำหนัก\n(0.01% to 0.044% by weight)",
+     "method": "- มอก. 20-2559\nอ้างอิง ASTM E 415-17\n(TIS 20-2559 (2016)\nreferred to ASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)\n• คาร์บอน (Carbon)\n0.02% ถึง 1.03% โดยน้ำหนัก\n(0.02% to 1.03% by weight)\n• ฟอสฟอรัส (Phosphorus)\n0.006% ถึง 0.074% โดยน้ำหนัก\n(0.006% to 0.074% by weight)\n• กำมะถัน (Sulphur)\n0.004% ถึง 0.043% โดยน้ำหนัก\n(0.004% to 0.043% by weight)",
+     "method": "- มอก. 20-2559\nอ้างอิง ASTM E 415-17\n(TIS 20-2559 (2016)\nreferred to ASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "- สมบัติในการดึง\n(Tension test)\n- ความต้านแรงดึง\n(Yield strength)\n- ความต้านแรงดึงที่จุดคราก\n(Yield strength)\n- ความยืด\n(Elongation)\nช่วงแรง 4 กิโลนิวตัน ถึง 980 กิโลนิวตัน\n(Load 4 kN to 980 kN)",
+     "method": "- มอก. 20-2559\nอ้างอิง มอก. 244 เล่ม 4-2525\n- (TIS 20-2559 (2016)\nreferred to TIS 244 part 4-2525\n(1982))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 part 4-2525\n(1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "- การดัดโค้ง\n(Bend test)\nดัดโค้ง 180 องศา\n(at 180 degree (angle))",
+     "method": "- มอก. 20-2559\n- (TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 20",
+     "family": "TIS 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2.เหล็กเส้นเสริมคอนกรีต :\nเหล็กข้ออ้อย\n(Steel bars for reinforced concrete :\ndeformed bars)",
+   "page": 26,
+   "rows": [
+    {
+     "page": 26,
+     "parameter": "- เครื่องหมายและฉลาก\n(Marking and labeling)\n- มวลต่อเมตร\n(Mass per metre)\n- ช่วงระหว่างบั้ง ส่วนสูงของบั้ง ความกว้าง\nของครีบ หรือช่องว่าง และมุมระหว่างบั้ง\nกับแกน\n(Spacing of transverse rib, height of\ntransverse rib, gap or rib width and angle\nbetween transverse rib and bar axis)\n- ความยาว\n(Length)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)\n• แมงกานีส (Manganese)\n0.195% ถึง 2.0% โดยน้ำหนัก\n(0.195% to 2.0% by weight)\n• ซิลิคอน (Silicon)\n0.057% ถึง 1.18% โดยน้ำหนัก\n(0.057% to 1.18% by weight)\n• นิเกิล (Nickel)\n0.154% ถึง 5.0% โดยน้ำหนัก\n(0.154% to 5.0% by weight)\n• ทองแดง (Copper)\n0.009 1% ถึง 0.50% โดยน้ำหนัก\n(0.009 1% to 0.50% by weight)",
+     "method": "- มอก. 24-2559\nอ้างอิง ASTM E 415-17\n(TIS 24-2559 (2016)\nreferred to ASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 24",
+     "family": "TIS 24",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กเส้นเสริมคอนกรีต :\nเหล็กข้ออ้อย (Steel bars for reinforced concrete :\ndeformed bars)",
+   "page": 27,
+   "rows": [
+    {
+     "page": 27,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)\n• โครเมียม (Chromium)\n0.051% ถึง 8.14% โดยน้ำหนัก\n(0.051% to 8.14% by weight)\n• อะลูมิเนียม (Aluminum)\n0.009% ถึง 0.093% โดยน้ำหนัก\n(0.009% to 0.093% by weight)\n• วาเนเดียม (Vanadium)\n0.008% ถึง 0.3% โดยน้ำหนัก\n(0.008% to 0.3% by weight)\n• ไทเทเนียม (Titanium)\n0.010 0% ถึง 0.2% โดยน้ำหนัก\n(0.010 0% to 0.2% by weight)\n• โมลิบดีนัม (Molybdenum)\n0.007% ถึง 0.98% โดยน้ำหนัก\n(0.007% to 0.98% by weight)\n• โบรอน (Boron)\n0.000 4% ถึง 0.006 6% โดยน้ำหนัก\n(0.000 4% to 0.006 6% by weight)\n• ไนโอเบียม (Niobium)\n0.006 5% ถึง 0.12% โดยน้ำหนัก\n(0.006 5% to 0.12% by weight)\n• โคบอลต์ (Cobalt)\n0.014% ถึง 0.20% โดยน้ำหนัก\n(0.014% ถึง 0.20% by weight)",
+     "method": "- มอก. 24-2559\nอ้างอิง ASTM E 415-17\n(TIS 24-2559 (2016)\nreferred to ASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 28,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)\n• เซอร์โคเนียม (Zirconium)\n0.01% ถึง 0.044% โดยน้ำหนัก\n(0.01% to 0.044% by weight)\n• คาร์บอน (Carbon)\n0.02% ถึง 1.03% โดยน้ำหนัก\n(0.02% to 1.03% by weight)\n• แมงกานีส (Manganese)\n0.195% ถึง 2.0% โดยน้ำหนัก\n(0.195% to 2.0% by weight)\n• ฟอสฟอรัส (Phosphorus)\n0.006% ถึง 0.074% โดยน้ำหนัก\n(0.006% to 0.074% by weight)\n• กำมะถัน (Sulphur)\n0.004% ถึง 0.043% โดยน้ำหนัก\n(0.004% ถึง 0.043% by weight)",
+     "method": "- มอก. 24-2559\nอ้างอิง ASTM E 415-17\n(TIS 24-2559 (2016)\nreferred to ASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 29,
+     "parameter": "- แรงดึง\n(Tension test)\n• ความต้านแรงดึงที่จุดคราก\n(Yield strength)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความยืด\n(Elongation)\nช่วงแรง 4 กิโลนิวตัน ถึง 980 กิโลนิวตัน\n(Load 4 kN to 980 kN)",
+     "method": "- มอก. 24-2559\nอ้างอิง มอก. 244 เล่ม 4-2525\n(TIS 24-2559 (2016)\nreferred to TIS 244 part 4-2525\n(1982))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 part 4-2525\n(1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 29,
+     "parameter": "- การดัดโค้ง\n(Bend test )\nดัดโค้ง 90 และ 180 องศา\n(at 90 and 180 degree (angle))",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 24",
+     "family": "TIS 24",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. ท่อเหล็กกล้าคาร์บอนสำหรับ\nงานโครงสร้างทั่วไป\n(Carbon steel tubes for general structure)",
+   "page": 29,
+   "rows": [
+    {
+     "page": 29,
+     "parameter": "- สมบัติทางกล\n(Mechanical properties)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความเค้นคราก\n(Yield strength)\n• ความยืด\n(Elongation)\nช่วงแรง 4 กิโลนิวตัน ถึง 980 กิโลนิวตัน\n(Load 4 kN to 980 kN )",
+     "method": "- มอก. 107-2561\nอ้างอิง มอก. 2172 เล่ม 1-2556\n(TIS 107-2561 (2018)\nreferred to TIS 2127 part 1-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก. 107-2561 | TIS 107-2561 (2018)",
+       "key": "TIS 107",
+       "family": "TIS 107",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "TIS 2127 part 1-2556\n(2013)",
+       "key": "TIS 2127-1",
+       "family": "TIS 2127",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 107",
+     "family": "TIS 107",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2127-1",
+     "family": "TIS 2127",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. ท่อเหล็กกล้าคาร์บอนสำหรับ\nงานโครงสร้างทั่วไป (Carbon steel tubes for general structure)",
+   "page": 30,
+   "rows": [
+    {
+     "page": 30,
+     "parameter": "- การดัดโค้ง (เฉพาะท่อแบบกลมขนาดเส้น\nผ่านศูนย์กลางภายนอกไม่เกิน 50 มม.)\n90 องศา\n(Bending test (Pipe OD < 50 mm) 90 degree\nbending)",
+     "method": "- มอก. 107-2561\nอ้างอิง มอก. 2173-2555\n(TIS 107-2561 (2018)\nreferred to TIS 2173-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 107-2561 | TIS 107-2561 (2018)",
+       "key": "TIS 107",
+       "family": "TIS 107",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2173-2555 | TIS 2173-2555 (2012)",
+       "key": "TIS 2173",
+       "family": "TIS 2173",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 30,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)\n• คาร์บอน (Carbon)\n0.02% ถึง 1.03% โดยน้ำหนัก\n(0.02% to 1.03% by weight)\n• ซิลิคอน (Silicon)\n0.057% ถึง 1.18% โดยน้ำหนัก\n(0.057% to 1.18% by weight)\n• แมงกานีส (Manganese)\n0.195% ถึง 2.0% โดยน้ำหนัก\n(0.195% to 2.0% by weight)\n• ฟอสฟอรัส (Phosphorus)\n0.006% ถึง 0.074% โดยน้ำหนัก\n(0.006% to 0.074% by weight)\n• กำมะถัน (Sulphur)\n0.004% ถึง 0.043% โดยน้ำหนัก\n(0.004% to 0.043% by weight)",
+     "method": "- มอก. 107-2561\nอ้างอิง ASTM E 415-17\n(TIS 107-2561 (2018)\nreferred to ASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 107-2561 | TIS 107-2561 (2018)",
+       "key": "TIS 107",
+       "family": "TIS 107",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 107",
+     "family": "TIS 107",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2173",
+     "family": "TIS 2173",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กกล้าทรงแบนรีดร้อนสำหรับ\nงานทั่วไป และงานดึงขึ้นรูป\n(Hot-rolled flat carbon steel of\ncommercial and drawing qualities)",
+   "page": 31,
+   "rows": [
+    {
+     "page": 31,
+     "parameter": "- สมบัติทางกล\n(Mechanical properties)\n• ความเค้นครากบน\n(Yeild stress)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความยืด\n(Elongation)\nช่วงแรง 4 กิโลนิวตัน ถึง 980 กิโลนิวตัน\n(Load 4 kN to 980 kN)",
+     "method": "- มอก. 528-2560\nอ้างอิง มอก. 2172 เล่ม 1-2556\n(TIS 528-2560 (2017)\nreferred to TIS 2127 part 1-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก. 528-2560 | TIS 528-2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "TIS 2127 part 1-2556\n(2013)",
+       "key": "TIS 2127-1",
+       "family": "TIS 2127",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 31,
+     "parameter": "- การดัดโค้ง\n(Bend test)\n- ดัดโค้ง 180 องศา\n(at 180 degree (angle))",
+     "method": "- มอก. 528-2560\nอ้างอิง มอก. 2173-2555\n(TIS 528-2560 (2017)\nreferred to TIS 2173-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 528-2560 | TIS 528-2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2173-2555 | TIS 2173-2555 (2012)",
+       "key": "TIS 2173",
+       "family": "TIS 2173",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 31,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)\n• คาร์บอน (Carbon)\n0.02% ถึง 1.03% โดยน้ำหนัก\n(0.02% to 1.03% by weight)\n• แมงกานีส (Manganese)\n0.195% ถึง 2.0% โดยน้ำหนัก\n(0.195% to 2.0% by weight)",
+     "method": "- มอก. 528-2560\nอ้างอิง ASTM E 415-17\n(TIS 528-2560 (2017)\nreferred to ASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 528-2560 | TIS 528-2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 528",
+     "family": "TIS 528",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2127-1",
+     "family": "TIS 2127",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2173",
+     "family": "TIS 2173",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กกล้าทรงแบนรีดร้อนสำหรับ\nงานทั่วไป และงานดึงขึ้นรูป (Hot-rolled flat carbon steel of\ncommercial and drawing qualities)",
+   "page": 32,
+   "rows": [
+    {
+     "page": 32,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)\n• ฟอสฟอรัส (Phosphorus)\n0.006% ถึง 0.074% โดยน้ำหนัก\n(0.006% to 0.074% by weight)\n• กำมะถัน (Sulphur)\n0.004% ถึง 0.043% โดยน้ำหนัก\n(0.004% to 0.043% by weight)\n• ทองแดง (Copper)\n0.009 1% ถึง 0.50% โดยน้ำหนัก\n(0.009 1% to 0.50% by weight)\n• นิเกิล (Nickel)\n0.154% ถึง 5.0% โดยน้ำหนัก\n(0.154% to 5.0% by weight)\n• โครเมียม (Chromium)\n0.051% ถึง 8.14% โดยน้ำหนัก\n(0.051% to 8.14% by weight)\n• โมลิบดินัม (Molybdenum)\n0.007% ถึง 0.98% โดยน้ำหนัก\n(0.007% to 0.98% by weight)\n• โบรอน (Boron)\n0.000 4% ถึง 0.006 6% โดยน้ำหนัก\n(0.000 4% to 0.006 6% by weight)",
+     "method": "- มอก. 528-2560\nอ้างอิง ASTM E 415-17\n(TIS 528-2560 (2017)\nreferred to ASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 528-2560 | TIS 528-2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 528",
+     "family": "TIS 528",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. เหล็กโครงสร้างรูปพรรณรีดร้อน\n(Hot-rolled structural steel sections)",
+   "page": 33,
+   "rows": [
+    {
+     "page": 33,
+     "parameter": "- แรงดึง\n(Tension test)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความต้านแรงดึงที่จุดคราก\n(Yield strength)\n• ความยืด\n(Elongation)\nช่วงแรง 4 กิโลนิวตัน ถึง 980 กิโลนิวตัน\n(Load 4 kN to 980 kN)",
+     "method": "- มอก. 1227-2558\nอ้างอิง มอก. 244 เล่ม 4-2525\n(TIS 1227-2558 (2015)\nreferred to TIS 244 part 4-2525\n(1982))",
+     "standards": [
+      {
+       "raw": "มอก. 1227-2558 | TIS 1227-2558 (2015)",
+       "key": "TIS 1227",
+       "family": "TIS 1227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 part 4-2525\n(1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 33,
+     "parameter": "- การดัดโค้ง\n(Bend test)\nดัดโค้ง 180 องศา\n(at 180 degree (angle))",
+     "method": "- มอก. 1227-2558\nอ้างอิง มอก. 244 เล่ม 11-2525\n(TIS 1227-2558 (2015)\nreferred to TIS 244 part 11-2525\n(1982))",
+     "standards": [
+      {
+       "raw": "มอก. 1227-2558 | TIS 1227-2558 (2015)",
+       "key": "TIS 1227",
+       "family": "TIS 1227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 11-2525 | TIS 244 part 11-2525\n(1982)",
+       "key": "TIS 244-11",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1227",
+     "family": "TIS 1227",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 244-11",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. เหล็กโครงสร้างรูปพรรณขึ้นรูปเย็น\nสำหรับงานโครงสร้างทั่วไป\n(Cold formed structural steel sections)",
+   "page": 34,
+   "rows": [
+    {
+     "page": 34,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)\n• คาร์บอน (Carbon)\n0.02% ถึง 1.03% โดยน้ำหนัก\n(0.02% to 1.03% by weight)\n• แมงกานีส (Manganese)\n0.195% ถึง 2.0% โดยน้ำหนัก\n(0.195% to 2.0% by weight)\n• ฟอสฟอรัส (Phosphorus)\n0.006% ถึง 0.074% โดยน้ำหนัก\n(0.006% to 0.074% by weight)\n• กำมะถัน (Sulphur)\n0.004% ถึง 0.043% โดยน้ำหนัก\n(0.004% to 0.043% by weight)",
+     "method": "- มอก. 1228-2561\nอ้างอิง ASTM E 415-17\n(TIS 1228-2561 (2018)\nreferred to ASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 1228-2561 | TIS 1228-2561 (2018)",
+       "key": "TIS 1228",
+       "family": "TIS 1228",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 34,
+     "parameter": "- สมบัติทางกล\n(Mechanical properties)\n• ความเค้นคราก\n(Yeild stress)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความยืด\n(Elongation)\nช่วงแรง 4 กิโลนิวตัน ถึง 980 กิโลนิวตัน\n(Load 4 kN to 980 kN)",
+     "method": "- มอก. 1228-2561\nอ้างอิง มอก. 2172 เล่ม 1-2556\n(TIS 1228-2561 (2018)\nreferred to TIS 2172 part 1-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก. 1228-2561 | TIS 1228-2561 (2018)",
+       "key": "TIS 1228",
+       "family": "TIS 1228",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS 2172 part 1-2556\n(2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1228",
+     "family": "TIS 1228",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "7. เข็มพืดเหล็กกล้ารีดร้อน\n(Hot-rolled steel piles)",
+   "page": 35,
+   "rows": [
+    {
+     "page": 35,
+     "parameter": "- แรงดึง\n(Tension test)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความต้านแรงดึงที่จุดคราก\n(Yield strength)\n• ความยืด\n(Elongation)\nช่วงแรง 4 กิโลนิวตัน ถึง 980 กิโลนิวตัน\n(Load 4 kN to 980 kN)",
+     "method": "- มอก. 1390-2560\nอ้างอิง มอก. 2172 เล่ม 1-2556\n(TIS 1390-2560 (2017)\nreferred to TIS 2172 part 1-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก. 1390-2560 | TIS 1390-2560 (2017)",
+       "key": "TIS 1390",
+       "family": "TIS 1390",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS 2172 part 1-2556\n(2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1390",
+     "family": "TIS 1390",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "8. เหล็กกล้าทรงแบนรีดร้อน สำหรับ\nงานโครงสร้างทั่วไป\n(Hot-rolled flat steel for general\nstructure)",
+   "page": 35,
+   "rows": [
+    {
+     "page": 35,
+     "parameter": "- แรงดึง\n(Tension test)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความเค้นครากบน\n(Yield strength)\n• ความยึด\n(Elongation)\nช่วงแรง 4 กิโลนิวตัน ถึง 980 กิโลนิวตัน\n(Load 4 kN to 980 kN)",
+     "method": "- มอก. 1479-2558\nอ้างอิง มอก. 2172 เล่ม 1-2556\n(TIS 1479-2558 (2015)\nreferred to TIS 2172 part 1-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก. 1479-2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS 2172 part 1-2556\n(2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1479",
+     "family": "TIS 1479",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "9. เหล็กกล้าคาร์บอนรีดร้อน แผ่นม้วน\nและแผ่นแถบสำหรับงานท่อ\n(Hot-rolled carbon steel coil and strip\nfor pipes and tubes)",
+   "page": 36,
+   "rows": [
+    {
+     "page": 36,
+     "parameter": "- การดัดโค้ง\n(Bend test)\nดัดโค้ง 180 องศา\n(at 180 degree (angle))\n- แรงดึง\n(Tension test)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความยึด\n(Elongation)\nช่วงแรง 4 กิโลนิวตัน ถึง 980 กิโลนิวตัน\n(Load 4 kN to 980 kN",
+     "method": "- มอก. 1735-2563\nอ้างอิง มอก. 2173 -2555\n(TIS 1735-2563 (2020)\nreferred to TIS 2173-2555 (2012))\n- มอก. 1735-2563\nอ้างอิง มอก. 2172 เล่ม 1-2556\n(TIS 1735-2563 (2020)\nreferred to TIS 2172 part 1-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก. 1735-2563 | TIS 1735-2563 (2020)",
+       "key": "TIS 1735",
+       "family": "TIS 1735",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2173 -2555 | TIS 2173-2555 (2012)",
+       "key": "TIS 2173",
+       "family": "TIS 2173",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS 2172 part 1-2556\n(2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1735",
+     "family": "TIS 1735",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2173",
+     "family": "TIS 2173",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "10. เหล็กกล้ารีดร้อนทนแรงดึงสูง\nแผ่นม้วน แผ่นแถบ แผ่นหนา และ\nแผ่นบางที่ปรับปรุงสมบัติการ\nขึ้นรูปสำหรับงานโครงสร้างรถยนต์\n(Hot-rolled high strength steel coil strip\nplate and sheet with improved\nformability for automobile structural\nuses)",
+   "page": 36,
+   "rows": [
+    {
+     "page": 36,
+     "parameter": "- การดัดโค้ง\n(Bend test)\nดัดโค้ง 180 องศา\n(at 180 degree (angle))",
+     "method": "- มอก. 1884-2542\n(TIS 1884-2542 (1999))",
+     "standards": [
+      {
+       "raw": "มอก. 1884-2542 | TIS 1884-2542 (1999)",
+       "key": "TIS 1884",
+       "family": "TIS 1884",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1884",
+     "family": "TIS 1884",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "11. เหล็กกล้าทรงแบนรีดร้อน\nสำหรับงานโครงสร้างรถยนต์\n(Hot-rolled steel coil strip plate and\nsheet for automobile structure uses)",
+   "page": 37,
+   "rows": [
+    {
+     "page": 37,
+     "parameter": "- แรงดึง\n(Tension test)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความเค้นครากบน\n(Upper yield stress)\n• ความยืด\n(Elongation)\nช่วงแรง 4 กิโลนิวตัน ถึง 980 กิโลนิวตัน\n(Load 4 kN to 980 kN)",
+     "method": "- มอก. 1999-2560\nอ้างอิง มอก. 2172 เล่ม 1- 2556\n(TIS 1999-2560 (2017)\nreferred to TIS 2172 part 1-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก. 1999-2560 | TIS 1999-2560 (2017)",
+       "key": "TIS 1999",
+       "family": "TIS 1999",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1- 2556 | TIS 2172 part 1-2556\n(2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1999",
+     "family": "TIS 1999",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "12. เหล็กกล้ารีดร้อนแผ่นม้วน\nแผ่นแถบ แผ่นหนา และแผ่นบาง\nต้านการกัดกร่อนได้ดีในบรรยากาศ\n(Superior atmospheric corrosion\nresisting hot-rolled steel coil strip plate\nand sheet)",
+   "page": 37,
+   "rows": [
+    {
+     "page": 37,
+     "parameter": "- การดัดโค้ง\n(Bend test)\nดัดโค้ง 180 องศา\n(at 180 degree (angle))",
+     "method": "- มอก. 2011-2543\n(TIS 2011-2543 (2000))",
+     "standards": [
+      {
+       "raw": "มอก. 2011-2543 | TIS 2011-2543 (2000)",
+       "key": "TIS 2011",
+       "family": "TIS 2011",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2011",
+     "family": "TIS 2011",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "13. เหล็กกล้าทรงแบนรีดร้อน\nสำหรับงานถังก๊าซ\n(Hot-rolled flat steel for gas cylinders)",
+   "page": 37,
+   "rows": [
+    {
+     "page": 37,
+     "parameter": "- แรงดึง\n(Tension test)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความเค้นครากบน\n(Yield strength)\n• ความยืด\n(Elongation)\nช่วงแรง 4 กิโลนิวตัน ถึง 980 กิโลนิวตัน\n(Load 4 kN to 980 kN)",
+     "method": "- มอก. 2060-2560\nอ้างอิง มอก. 2172 เล่ม 1-2556\n(TIS 2060-2560 (2017)\nreferred to TIS 2172 part 1-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2060-2560 | TIS 2060-2560 (2017)",
+       "key": "TIS 2060",
+       "family": "TIS 2060",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS 2172 part 1-2556\n(2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2060",
+     "family": "TIS 2060",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "14. เหล็กกล้าทรงแบนรีดเย็น สำหรับ\nงานทั่วไปและงานดึงขึ้นรูป\n(Cold reduced flat steel of commercial\nand drawing qualities)",
+   "page": 38,
+   "rows": [
+    {
+     "page": 38,
+     "parameter": "- แรงดึง\n(Tension test)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความยืด\n(Elongation)\nช่วงแรง 4 กิโลนิวตัน ถึง 980 กิโลนิวตัน\n(Load 4 kN to 980 kN)",
+     "method": "- มอก. 2012-2558\nอ้างอิง มอก. 2172 เล่ม 1-2556\n(TIS 2012-2558 (2015)\nreferred to TIS 2172 part 1-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2012-2558 | TIS 2012-2558 (2015)",
+       "key": "TIS 2012",
+       "family": "TIS 2012",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS 2172 part 1-2556\n(2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "- การดัดโค้ง\n(Bend test)\nดัดโค้ง 180 องศา\n(at 180 degree (angle))",
+     "method": "- มอก. 2012-2558\nอ้างอิง มอก. 2173-2555\n(TIS 2012-2558 (2015)\nreferred to TIS 2173-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 2012-2558 | TIS 2012-2558 (2015)",
+       "key": "TIS 2012",
+       "family": "TIS 2012",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2173-2555 | TIS 2173-2555 (2012)",
+       "key": "TIS 2173",
+       "family": "TIS 2173",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2012",
+     "family": "TIS 2012",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2173",
+     "family": "TIS 2173",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "15. เหล็กกล้าทรงแบนรีดเย็น สำหรับ\nงานรถยนต์\n(Cold rolled steel coil strip and sheet\nfor automotive uses)",
+   "page": 39,
+   "rows": [
+    {
+     "page": 39,
+     "parameter": "- แรงดึง\n(Tension test)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความเค้นครากบน\n(Yield strength)\n• ความยืด\n(Elongation)\nช่วงแรง 4 กิโลนิวตัน ถึง 980 กิโลนิวตัน\n(Load 4 kN to 980 kN)",
+     "method": "- มอก. 2140-2560\nอ้างอิง มอก. 2172 เล่ม 1 -2556\n(TIS 2140-2560 (2017)\nreferred to TIS 2172 part 1-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2140-2560 | TIS 2140-2560 (2017)",
+       "key": "TIS 2140",
+       "family": "TIS 2140",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1 -2556 | TIS 2172 part 1-2556\n(2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "- การดัดโค้ง\n(Bend test)\nดัดโค้ง 180 องศา\n(at 180 degree (angle))",
+     "method": "- มอก. 2140-2560\nอ้างอิง มอก. 2173-2555\n(TIS 2040-2560 (2017)\nreferred to TIS 2173-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 2140-2560",
+       "key": "TIS 2140",
+       "family": "TIS 2140",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2173-2555 | TIS 2173-2555 (2012)",
+       "key": "TIS 2173",
+       "family": "TIS 2173",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "TIS 2040-2560 (2017)",
+       "key": "TIS 2040",
+       "family": "TIS 2040",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2140",
+     "family": "TIS 2140",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2173",
+     "family": "TIS 2173",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2040",
+     "family": "TIS 2040",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "16. Metallic material",
+   "page": 39,
+   "rows": [
+    {
+     "page": 39,
+     "parameter": "- Tension test\n• Tensile strength\n• Yield strength\n• Elongation\nLoad 4 kN to 980 kN",
+     "method": "- JIS Z 2241-2011",
+     "standards": [
+      {
+       "raw": "JIS Z 2241-2011",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "17. Carbon low-alloy steels",
+   "page": 40,
+   "rows": [
+    {
+     "page": 40,
+     "parameter": "• Carbon\n0.02% to 1.03% by weight\n• Phosphorous\n0.006% to 0.074% by weight\n• Sulfur\n0.004 1% to 0.043% by weight\n• Manganese\n0.195% to 2.0% by weight\n• Silicon\n0.057% to 1.18% by weight\n• Nickel\n0.154% to 5.0% by weight\n• Copper\n0.009 1% to 0.50% by weight\n• Chromium\n0.051% to 8.14% by weight\n• Aluminum\n0.009% to 0.093% by weight\n• Vanadium\n0.008% to 0.3% by weight\n• Titanium\n0.010 0% to 0.2% by weight\n• Molybdenum\n0.007% to 0.98% by weight\n• Boron\n0.000 4% to 0.006 6% by weight",
+     "method": "- ASTM E 415-17\n-",
+     "standards": [
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 41,
+     "parameter": "• Niobium\n0.006 5% to 0.12% by weight\n• Cobalt\n0.014% to 0.20% by weight\n• Tin\n0.005% to 0.046% by weight\n• Zirconium\n0.01% to 0.044% by weight",
+     "method": "- ASTM E 415-17",
+     "standards": [
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "18. Austenitic Stainless Steel",
+   "page": 41,
+   "rows": [
+    {
+     "page": 41,
+     "parameter": "• Chromium\n17.0% to 23.0% by weight\n• Nickel\n7.5% to 13.0% by weight\n• Molybdenum\n0.013 8% to 2.776% by weight\n• Manganese\n0.195% to 1.70% by weight\n• Silicon\n0.057% to 0.90% by weight\n• Copper\n0.01% to 0.30% by weight\n• Carbon\n0.010 3% to 0.25% by weight\n• Phosphorus\n0.003 3% to 0.059 5% by weight\n• Sulphur\n0.004 1% to 0.043% by weight",
+     "method": "- ASTM E 1086-14",
+     "standards": [
+      {
+       "raw": "ASTM E 1086-14",
+       "key": "ASTM E1086",
+       "family": "ASTM E1086",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1086",
+     "family": "ASTM E1086",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "19. ฝักบัวอาบน้ำ\n(Shower units)",
+   "page": 42,
+   "rows": [
+    {
+     "page": 42,
+     "parameter": "- ขนาด\n(Dimensions)\n- การรั่วซึม\n(Leakage)\n- อัตราการไหลของน้ำ\n(Water discharging rate)",
+     "method": "- มอก. 1187-2555\n(TIS 1187-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1187-2555 | TIS 1187-2555 (2012)",
+       "key": "TIS 1187",
+       "family": "TIS 1187",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1187",
+     "family": "TIS 1187",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "20. ก๊อกน้ำสำหรับอ่างล้างชาม\n(Sink faucets)",
+   "page": 42,
+   "rows": [
+    {
+     "page": 42,
+     "parameter": "- มิติ\n(Dimensions)\n- ความทนความดัน\n(Pressure resistance)\n- อัตราการไหลของน้ำ\n(Water discharging rate)\n- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 1277-2555\n(TIS 1277-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1277-2555 | TIS 1277-2555 (2012)",
+       "key": "TIS 1277",
+       "family": "TIS 1277",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1277",
+     "family": "TIS 1277",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "21. ก๊อกน้ำสำหรับอ้างล้างหน้า –\nล้างมือ\n(Wash basins faucets)",
+   "page": 42,
+   "rows": [
+    {
+     "page": 42,
+     "parameter": "- มิติ\n(Dimensions)\n- ความทนความดัน\n(Pressure resistance)\n- อัตราการไหลของน้ำ\n(Water discharging rate)\n- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 1278-2555\n(TIS 1278-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1278-2555 | TIS 1278-2555 (2012)",
+       "key": "TIS 1278",
+       "family": "TIS 1278",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1278",
+     "family": "TIS 1278",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "22. ก๊อกน้ำปิดอัตโนมัติสำหรับ\nอ่างล้างหน้า-ล้างมือ\n(Self-closing faucets for wash basins)",
+   "page": 43,
+   "rows": [
+    {
+     "page": 43,
+     "parameter": "- มิติ\n(Dimensions)\n- ความทนความดัน\n(Pressure resistance)\n- สมรรถนะ\n(Efficiency)\n- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 1377-2555\n(TIS 1377-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1377-2555 | TIS 1377-2555 (2012)",
+       "key": "TIS 1377",
+       "family": "TIS 1377",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1377",
+     "family": "TIS 1377",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "23. ฝักบัวอาบน้ำ\n(Shower units)",
+   "page": 43,
+   "rows": [
+    {
+     "page": 43,
+     "parameter": "- ขนาด\n(Dimensions)\n- การรั่วซึม\n(Leakage)\n- ปริมาตรน้ำ\n(Water discharging rate)\n- ความทนการหมุนของหัวฝักบัวแบบ\nก้านแข็งเฉพาะหัวฝักบัวปรับมุมได้\n(Swivel durability of the shower head)",
+     "method": "- มอก. 2066-2552\n(TIS 2066-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 2066-2552 | TIS 2066-2552 (2009)",
+       "key": "TIS 2066",
+       "family": "TIS 2066",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2066",
+     "family": "TIS 2066",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "24. ก๊อกน้ำสำหรับเครื่องสุขภัณฑ์\n(Faucets for sanitary wares)",
+   "page": 44,
+   "rows": [
+    {
+     "page": 44,
+     "parameter": "- มิติ\n(Dimensions)\n- ความทนความดัน\n(Pressure resistance)\n- ปริมาตรน้ำ\n(Water discharging rate)\n- สมรรถนะ\n(Efficiency)\n- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 2067-2552\n(TIS 2067-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 2067-2552 | TIS 2067-2552 (2009)",
+       "key": "TIS 2067",
+       "family": "TIS 2067",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2067",
+     "family": "TIS 2067",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

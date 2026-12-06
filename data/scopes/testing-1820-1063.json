@@ -1,0 +1,64 @@
+{
+ "id": 1063,
+ "type": "testing",
+ "accreditation_no": "1820",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-060/l6SaY8H2na-date_time20250702_080746..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-060/l6SaY8H2na-date_time20250702_080746..pdf",
+  "sha256": "f33388d4ee7dbd3caeb650a1b3eb318011b115595677caa8a2a68f693bb757c8",
+  "bytes": 237608
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0082",
+  "accreditation_no": "1820",
+  "issue_no": "1",
+  "valid_from": "26 มิถุนายน พ.ศ. 2568",
+  "valid_to": "25 มิถุนายน พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "1.รถยนต์ขนาดใหญ่ที่ใช้\nเครื่องยนต์แบบจุดระเบิดด้วย\nการอัด เฉพาะด้านความ\nปลอดภัย : สารมลพิษจาก\nเครื่องยนต์ ระดับที่ 6\n(Heavy motor vehicle equipped with\ncompression ignition engines : safety\nrequirements ; emission from engine,\nLevel 6)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบแบบสถานะคงตัว\n(European steady state cycle : ESC Test)\n- การทดสอบแบบสนองภาระ\n(European load response cycle : ELR\nTest)\n- การทดสอบแบบทำงานชั่วขณะ\n(European transient cycle : ETC Test)",
+     "method": "- มอก. 3046-2563\n(TIS 3046-2563 (2020))\n- UN Regulation No.49\nRevision 7",
+     "standards": [
+      {
+       "raw": "มอก. 3046-2563 | TIS 3046-2563 (2020)",
+       "key": "TIS 3046",
+       "family": "TIS 3046",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.49\nRevision 7",
+       "key": "UN R49",
+       "family": "UN R49",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3046",
+     "family": "TIS 3046",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R49",
+     "family": "UN R49",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

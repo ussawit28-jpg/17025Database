@@ -1,0 +1,88 @@
+{
+ "id": 833,
+ "type": "calibration",
+ "accreditation_no": "0070",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-727/yNWtf6x7rE-date_time20260108_030126.pdf/calibration 0070 issue no 3_2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-727/yNWtf6x7rE-date_time20260108_030126.pdf/calibration 0070 issue no 3_2.pdf",
+  "sha256": "5ec15b40184d7aa3d7644308c6b9c311360c0f5391402cf48ed82786c4e6a98c",
+  "bytes": 144149
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0062",
+  "accreditation_no": "0070",
+  "issue_no": "3",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ไฟฟ้า (Electrical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Optical Power\nWavelength\n1310 nm and 1550 nm\n-10.00 dBm\n-5.00 dBm\n0.00 dBm",
+     "cmc": "0.095 dB\n0.095 dB\n0.095 dB",
+     "method": "IEC 61315 : 2019",
+     "lines": [
+      [
+       "Optical Power",
+       "",
+       "IEC 61315 : 2019"
+      ],
+      [
+       "Wavelength",
+       "",
+       ""
+      ],
+      [
+       "1310 nm and 1550 nm",
+       "",
+       ""
+      ],
+      [
+       "-10.00 dBm",
+       "0.095 dB",
+       ""
+      ],
+      [
+       "-5.00 dBm",
+       "0.095 dB",
+       ""
+      ],
+      [
+       "0.00 dBm",
+       "0.095 dB",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "IEC 61315 : 2019",
+       "key": "IEC 61315",
+       "family": "IEC 61315",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61315",
+     "family": "IEC 61315",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

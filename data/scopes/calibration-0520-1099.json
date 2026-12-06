@@ -1,0 +1,286 @@
+{
+ "id": 1099,
+ "type": "calibration",
+ "accreditation_no": "0520",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-101/x5D4kzKdlO-date_time20260108_080140..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-101/x5D4kzKdlO-date_time20260108_080140..pdf",
+  "sha256": "d36e3408aeccf5b072b8a7b5cba59b88fe9eacf4b80248e433443c924f90c86b",
+  "bytes": 156656
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0013",
+  "accreditation_no": "0520",
+  "issue_no": "1",
+  "valid_from": "11 ธันวาคม พ.ศ. 2568",
+  "valid_to": "10 ธันวาคม พ.ศ. 2573",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.มิติ (1. Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier and Digital caliper\n0 mm to 150 mm\n> 150 mm to 300 mm\n> 300 mm to 450 mm",
+     "cmc": "14 µm\n16 µm\n18 µm",
+     "method": "JIS B 7507",
+     "lines": [
+      [
+       "Vernier and Digital caliper",
+       "",
+       "JIS B 7507"
+      ],
+      [
+       "0 mm to 150 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "> 150 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "> 300 mm to 450 mm",
+       "18 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2.มวล (2. Mass)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Non-automatic weighing\ninstrument\n1 g to 100 g\n> 100 g to 200 g\n> 200 g to 300 g\n> 300 g to 600 g\n> 600 g to 1 kg\n> 1 kg to 2 kg\n> 2 kg to 3 kg\n> 3 kg to 4 kg\n> 4 kg to 6 kg\n> 6 kg to 8 kg\n> 8 kg to 15 kg\n> 15 kg to 30 kg",
+     "cmc": "0.23 mg\n0.39 mg\n1.1 mg\n2.4 mg\n2.7 mg\n3.9 mg\n20 mg\n26 mg\n38 mg\n39 mg\n0.83 g\n3.9 g",
+     "method": "EURAMET cg-18",
+     "lines": [
+      [
+       "Non-automatic weighing",
+       "",
+       "EURAMET cg-18"
+      ],
+      [
+       "instrument",
+       "",
+       ""
+      ],
+      [
+       "1 g to 100 g",
+       "0.23 mg",
+       ""
+      ],
+      [
+       "> 100 g to 200 g",
+       "0.39 mg",
+       ""
+      ],
+      [
+       "> 200 g to 300 g",
+       "1.1 mg",
+       ""
+      ],
+      [
+       "> 300 g to 600 g",
+       "2.4 mg",
+       ""
+      ],
+      [
+       "> 600 g to 1 kg",
+       "2.7 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "3.9 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 3 kg",
+       "20 mg",
+       ""
+      ],
+      [
+       "> 3 kg to 4 kg",
+       "26 mg",
+       ""
+      ],
+      [
+       "> 4 kg to 6 kg",
+       "38 mg",
+       ""
+      ],
+      [
+       "> 6 kg to 8 kg",
+       "39 mg",
+       ""
+      ],
+      [
+       "> 8 kg to 15 kg",
+       "0.83 g",
+       ""
+      ],
+      [
+       "> 15 kg to 30 kg",
+       "3.9 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-18",
+       "key": "EURAMET cg-18",
+       "family": "EURAMET cg-18",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-18",
+     "family": "EURAMET cg-18",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.มวล (1. Mass)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Non-automatic weighing\ninstrument\n1 g to 100 g\n> 100 g to 200 g\n> 200 g to 300 g\n> 300 g to 600 g\n> 600 g to 1 kg\n> 1 kg to 2 kg\n> 2 kg to 3 kg\n> 3 kg to 4 kg\n> 4 kg to 6 kg\n> 6 kg to 8 kg\n> 8 kg to 15 kg\n> 15 kg to 30 kg",
+     "cmc": "0.23 mg\n0.39 mg\n1.1 mg\n2.4 mg\n2.7 mg\n3.9 mg\n20 mg\n26 mg\n38 mg\n39 mg\n0.83 g\n3.9 g",
+     "method": "EURAMET cg-18",
+     "lines": [
+      [
+       "Non-automatic weighing",
+       "",
+       "EURAMET cg-18"
+      ],
+      [
+       "instrument",
+       "",
+       ""
+      ],
+      [
+       "1 g to 100 g",
+       "0.23 mg",
+       ""
+      ],
+      [
+       "> 100 g to 200 g",
+       "0.39 mg",
+       ""
+      ],
+      [
+       "> 200 g to 300 g",
+       "1.1 mg",
+       ""
+      ],
+      [
+       "> 300 g to 600 g",
+       "2.4 mg",
+       ""
+      ],
+      [
+       "> 600 g to 1 kg",
+       "2.7 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "3.9 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 3 kg",
+       "20 mg",
+       ""
+      ],
+      [
+       "> 3 kg to 4 kg",
+       "26 mg",
+       ""
+      ],
+      [
+       "> 4 kg to 6 kg",
+       "38 mg",
+       ""
+      ],
+      [
+       "> 6 kg to 8 kg",
+       "39 mg",
+       ""
+      ],
+      [
+       "> 8 kg to 15 kg",
+       "0.83 g",
+       ""
+      ],
+      [
+       "> 15 kg to 30 kg",
+       "3.9 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-18",
+       "key": "EURAMET cg-18",
+       "family": "EURAMET cg-18",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-18",
+     "family": "EURAMET cg-18",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

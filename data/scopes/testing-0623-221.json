@@ -1,0 +1,363 @@
+{
+ "id": 221,
+ "type": "testing",
+ "accreditation_no": "0623",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-521/0H3BnnxWJU-date_time20250801_090820.pdf/วาระที่ 57-1 บริษัท ไมน์ เอ็นจิเนียริ่ง คอนซัลแตนท์ จำกัด-signed.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-521/0H3BnnxWJU-date_time20250801_090820.pdf/วาระที่ 57-1 บริษัท ไมน์ เอ็นจิเนียริ่ง คอนซัลแตนท์ จำกัด-signed.pdf",
+  "sha256": "02b75da3f540e32afe26286d289ade6d46a4e34f9506768b53b7d10fea6ffd1d",
+  "bytes": 141700
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0164",
+  "accreditation_no": "0623",
+  "issue_no": "4",
+  "valid_from": "21 กรกฎาคม พ.ศ. 2568",
+  "valid_to": "17 พฤษภาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environment field)",
+   "product": "1. น้ำ\n(Water)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Heavy Metals\n• Cadmium (Cd)\n0.01 mg/L to 5 mg/L\n• Chromium (Cr)\n0.01 mg/L to 5 mg/L\n• Copper (Cu)\n0.10 mg/L to 5 mg/L\n• Iron (Fe)\n0.01 mg/L to 5 mg/L\n• Lead (Pb)\n0.01 mg/L to 5 mg/L\n• Manganese (Mn)\n0.10 mg/L to 5 mg/L\n• Nickel (Ni)\n0.01 mg/L to 5 mg/L\n• Zinc (Zn)\n0.10 mg/L to 5 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 3120 B, and part 3030 F",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 3120 B",
+       "key": "APHA 3120B",
+       "family": "APHA 3120",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 3120B",
+     "family": "APHA 3120",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environment field)",
+   "product": "1. น้ำ (Water)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Total Suspended Solids\n5.0 mg/L to 2 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total Dissolved Solids\n10 mg/L to 2 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total Solids\n10 mg/L to 2 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 B",
+       "key": "APHA 2540B",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total Hardness\n1 mg/L to 2 000 mg/L\n(Expressed as CaCO3)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2340 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2340 C",
+       "key": "APHA 2340C",
+       "family": "APHA 2340",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540B",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2340C",
+     "family": "APHA 2340",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environment field)",
+   "product": "2. น้ำเสีย\n(Wastewater)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Heavy Metals\n• Cadmium (Cd)\n0.01 mg/L to 10 mg/L\n• Chromium (Cr)\n0.01 mg/L to 10 mg/L\n• Copper (Cu)\n0.10 mg/L to 10 mg/L\n• Lead (Pb)\n0.01 mg/L to 10 mg/L\n• Manganese (Mn)\n0.10 mg/L to 10 mg/L\n• Nickel (Ni)\n0.01 mg/L to 10 mg/L\n• Zinc (Zn)\n0.10 mg/L to 10 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 3120 B, and part 3030 F",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 3120 B",
+       "key": "APHA 3120B",
+       "family": "APHA 3120",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Chemical Oxygen Demand (COD)\n40 mg/L to 4 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 5220 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 5220 C",
+       "key": "APHA 5220C",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 3120B",
+     "family": "APHA 3120",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5220C",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environment field)",
+   "product": "2. น้ำเสีย (Wastewater)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Total Suspended Solids\n5.0 mg/L to 10 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Total Dissolved Solids\n10 mg/L to 10 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environment field)",
+   "product": "3. น้ำและน้ำเสีย\n(Water and Wastewater)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- pH\n2.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environment field)",
+   "product": "3. น้ำและน้ำเสีย (Water and Wastewater)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Biochemical Oxygen Demand\n(BOD)\n2 mg/L to 2 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 5210 B and part 4500-O C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 5210 B a",
+       "key": "APHA 5210BA",
+       "family": "APHA 5210",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Chromium Hexavalent (Cr6+)\n0.10 mg/L to 100 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 3500-Cr B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 3500-Cr B",
+       "key": "APHA 3500CRB",
+       "family": "APHA 3500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Sulfate (SO42-)\n10 mg/L to 3 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500- SO42- E",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500- SO42- E",
+       "key": "APHA 4500SO42E",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 5210BA",
+     "family": "APHA 5210",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 3500CRB",
+     "family": "APHA 3500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500SO42E",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environment field)",
+   "product": "4. ดิน\n(Soils)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Heavy Metals\n• Chromium (Cr)\n10 mg/kg sample to\n100 mg/kg sample\n• Copper (Cu)\n10 mg/kg sample to\n100 mg/kg sample\n• Nickel (Ni)\n10 mg/kg sample to\n100 mg/kg sample\n• Zinc (Zn)\n10 mg/kg sample to\n100 mg/kg sample",
+     "method": "- MEC-WI-43 based on\nUS EPA Method 3050 B\nRevision 2: 1996 and\nUS EPA Method 6010 D\nRevision 5: 2018",
+     "standards": [
+      {
+       "raw": "MEC-WI-43",
+       "key": "IN-HOUSE MEC-WI-43",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US EPA Method 3050",
+       "key": "US EPA 3050",
+       "family": "US EPA 3050",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "US EPA Method 6010",
+       "key": "US EPA 6010",
+       "family": "US EPA 6010",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE MEC-WI-43",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "US EPA 3050",
+     "family": "US EPA 3050",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "US EPA 6010",
+     "family": "US EPA 6010",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

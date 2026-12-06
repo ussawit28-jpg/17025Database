@@ -1,0 +1,189 @@
+{
+ "id": 618,
+ "type": "testing",
+ "accreditation_no": "0517",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_058/GmePpzhI9a-date_time20250702_030748.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_058/GmePpzhI9a-date_time20250702_030748.pdf",
+  "sha256": "70c4da0eea7205fce0d953be9ab79548b32845cd84b1f1b4f99b45b569603534",
+  "bytes": 246249
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0162",
+  "accreditation_no": "0517",
+  "issue_no": "4",
+  "valid_from": "26 มิถุนายน พ.ศ. 2568",
+  "valid_to": "14 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เครื่องปรับอากาศ และปั๊ม\nความร้อนแบบไม่มีท่อส่งลม\n(Non-ducted air conditioners and\nheat pumps)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2710-2558\n(TIS 2710-2558 (2015))\n- ISO 5151 Second edition : 2010\n- ISO 5151 Third edition : 2017",
+     "standards": [
+      {
+       "raw": "มอก. 2710-2558 | TIS 2710-2558 (2015)",
+       "key": "TIS 2710",
+       "family": "TIS 2710",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 5151",
+       "key": "ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2710",
+     "family": "TIS 2710",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. เครื่องปรับอากาศ และปั๊ม\nความร้อนแบบมีท่อส่งลม\n(Ducted air-conditioners and air-\nto-air heat pumps)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2711-2558\n(TIS 2711-2558 (2015))\n- ISO 13253 Second edition : 2011\n- ISO 13253 Third edition : 2017",
+     "standards": [
+      {
+       "raw": "มอก. 2711-2558 | TIS 2711-2558 (2015)",
+       "key": "TIS 2711",
+       "family": "TIS 2711",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 13253",
+       "key": "ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2711",
+     "family": "TIS 2711",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. เครื่องปรับอากาศแบบระบาย\nความร้อนด้วยอากาศ และปั๊ม\nความร้อนแบบอากาศสู่อากาศ\n(Air-cooled air-conditioners and\nair-to-air heat pumps)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2714 เล่ม 1-2558\n(TIS 2714 Part 1-2558 (2015))\n- ISO 16358-1 First edition : 2013",
+     "standards": [
+      {
+       "raw": "มอก. 2714 เล่ม 1-2558 | TIS 2714 Part 1-2558 (2015)",
+       "key": "TIS 2714-1",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16358-1",
+       "key": "ISO 16358-1",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2714-1",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16358-1",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. เครื่องปรับอากาศสำหรับห้อง\nด้านประสิทธิภาพพลังงาน\n(Room air conditioners : Energy\nEfficiency)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2134-2565\n(TIS 2134-2022)",
+     "standards": [
+      {
+       "raw": "มอก. 2134-2565 | TIS 2134-2022",
+       "key": "TIS 2134",
+       "family": "TIS 2134",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2134",
+     "family": "TIS 2134",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. เครื่องปรับอากาศ\n(Air conditioner)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้าเบอร์ 5 เครื่องปรับอากาศ\nEGAT AC ED.4/11-2023\n(EGAT’s requirement for energy label\nnumber 5 Air conditioner,\nEGAT AC ED. 4/11-2023)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้าเบอร์ 5 เครื่องปรับอากาศ\nEGAT AC ED.4/11-2023\n(EGAT’s requirement for energy label\nnumber 5 Air conditioner,\nEGAT AC ED. 4/11-2023)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

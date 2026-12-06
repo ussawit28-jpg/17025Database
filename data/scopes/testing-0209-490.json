@@ -1,0 +1,113 @@
+{
+ "id": 490,
+ "type": "testing",
+ "accreditation_no": "0209",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-390/GFlUGVE83d-date_time20230120_090127..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-390/GFlUGVE83d-date_time20230120_090127..pdf",
+  "sha256": "cdceb4e8586b96ff90e25fac968fe8bf440bc786cd0377fe0086ffa20a0465f8",
+  "bytes": 81087
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0073",
+  "accreditation_no": "0209",
+  "issue_no": "2",
+  "valid_from": "20 มกราคม พ.ศ. 2566",
+  "valid_to": "19 มกราคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. แท่งคอนกรีตรูปลูกบาศก์\nและรูปทรงกระบอก\n(Cube concrete specimens\nand cylindrical concrete specimens)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงอัด\nช่วงแรง 200 kN ถึง 2 800 kN\n(Compressive strength\nLoad 200 kN to 2 800)",
+     "method": "- มอก. 409-2562\nยกเว้นข้อ 2.1, 3.2 และ 3.3\n(TIS 409-2562 (2019)\nexcept clause 2.1, 3.2 and 3.3)",
+     "standards": [
+      {
+       "raw": "มอก. 409-2562 | TIS 409-2562 (2019)",
+       "key": "TIS 409",
+       "family": "TIS 409",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 409",
+     "family": "TIS 409",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Cube Concrete Specimens",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Compressive strength\nLoad : 200 kN to 2 800 kN",
+     "method": "- BS EN 12390-3 : 2019 Part 3",
+     "standards": [
+      {
+       "raw": "BS EN 12390-3 : 2019",
+       "key": "BS EN 12390-3",
+       "family": "BS EN 12390",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12390-3"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 12390-3",
+     "family": "BS EN 12390",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12390-3"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. Cylindrical Concrete Specimens",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Compressive strength\nLoad : 200 kN to 2 800 kN",
+     "method": "- ASTM C39/C39M-21",
+     "standards": [
+      {
+       "raw": "ASTM C39/C39M-21",
+       "key": "ASTM C39",
+       "family": "ASTM C39",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM C39",
+     "family": "ASTM C39",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": 346,
+ "type": "testing",
+ "accreditation_no": "1661",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-901/q9DUkD9g50-date_time20260709_090718.pdf/ทดสอบ 1661.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-901/q9DUkD9g50-date_time20260709_090718.pdf/ทดสอบ 1661.pdf",
+  "sha256": "d38cf2271c793ad7a8d49be885120425c2421ea3cfb0fdfbc40bc40e491c8341",
+  "bytes": 78571
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0238",
+  "accreditation_no": "1661",
+  "issue_no": "1",
+  "valid_from": "15 สิงหาคม พ.ศ. 2565",
+  "valid_to": "14 สิงหาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. น้ำ\n(water)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความกระด้างทั้งหมดคำนวณเป็น\nแคลเซียมคาร์บอเนต\n(total hardness as CaCO3)\n10 mg/L to 300 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2340 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2340 C",
+       "key": "APHA 2340C",
+       "family": "APHA 2340",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2340C",
+     "family": "APHA 2340",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "2. น้ำเสีย\n(wastewater)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ของแข็งแขวนลอยทั้งหมด\n(total suspended solids, TSS)\n10 mg/L to 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

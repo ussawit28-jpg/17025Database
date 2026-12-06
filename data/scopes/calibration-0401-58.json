@@ -1,0 +1,94 @@
+{
+ "id": 58,
+ "type": "calibration",
+ "accreditation_no": "0401",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-256/oJGJDZqSas-date_time20260520_030549.pdf/Calibration 0401 Issue no 1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-256/oJGJDZqSas-date_time20260520_030549.pdf/Calibration 0401 Issue no 1.pdf",
+  "sha256": "a6357e1475b20e5fde861e58c30033e72ecb53780b6929585071113fbbfa237d",
+  "bytes": 133659
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0010",
+  "accreditation_no": "0401",
+  "issue_no": "1",
+  "valid_from": "2ndกันยายน พ.ศ. 2564",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ความดัน (Pressure)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Pressure Measuring Instrument\nPressure gauge\nGauge pressure (Pe)\n0 MPa to 2 MPa\n0 MPa to 40 MPa\n> 40 MPa to 100 MPa\n> 100 MPa to 200 MPa",
+     "cmc": "8.3 kPa\n0.30 MPa\n0.65 MPa\n1.2 MPa",
+     "method": "DKD-R6-1\nPressure medium : Air\nPressure medium :\nHydraulic Oil",
+     "lines": [
+      [
+       "Pressure Measuring Instrument",
+       "",
+       "DKD-R6-1"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       ""
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "0 MPa to 2 MPa",
+       "8.3 kPa",
+       "Pressure medium : Air"
+      ],
+      [
+       "0 MPa to 40 MPa",
+       "0.30 MPa",
+       "Pressure medium :"
+      ],
+      [
+       "> 40 MPa to 100 MPa",
+       "0.65 MPa",
+       "Hydraulic Oil"
+      ],
+      [
+       "> 100 MPa to 200 MPa",
+       "1.2 MPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "id": 681,
+ "type": "calibration",
+ "accreditation_no": "0460",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-465/CdRldwRDgf-date_time20260602_030619.pdf/Calibration 0460 Issue no 1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-465/CdRldwRDgf-date_time20260602_030619.pdf/Calibration 0460 Issue no 1.pdf",
+  "sha256": "b6a40b2008b92e09180d1ca82a013922d110cd9294eb70e3419d27076300134f",
+  "bytes": 166061
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0233",
+  "accreditation_no": "0460",
+  "issue_no": "1",
+  "valid_from": "7 กรกฎาคม พ.ศ. 2566",
+  "valid_to": "6 กรกฎาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มิติ (1. Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, dial and digital caliper\nfor external measurement\n0 mm to 150 mm\n> 150 mm to 200 mm\nHeight gauge\n0 mm to 600 mm\nSteel ruler\n0 mm to 150 mm\nTaper gauge\n0.3 mm to 15 mm",
+     "cmc": "0.018 mm\n0.020 mm\n0.044 mm\n0.10 mm\n0.050 mm",
+     "method": "JIS B 7507 : 2016\nJIS B 7517 : 2018\nJIS B 7516 : 2005\nBased on\nJIS B 7516 : 2005",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "JIS B 7507 : 2016"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 150 mm",
+       "0.018 mm",
+       ""
+      ],
+      [
+       "> 150 mm to 200 mm",
+       "0.020 mm",
+       ""
+      ],
+      [
+       "Height gauge",
+       "",
+       "JIS B 7517 : 2018"
+      ],
+      [
+       "0 mm to 600 mm",
+       "0.044 mm",
+       ""
+      ],
+      [
+       "Steel ruler",
+       "",
+       "JIS B 7516 : 2005"
+      ],
+      [
+       "0 mm to 150 mm",
+       "0.10 mm",
+       ""
+      ],
+      [
+       "Taper gauge",
+       "",
+       "Based on"
+      ],
+      [
+       "0.3 mm to 15 mm",
+       "0.050 mm",
+       "JIS B 7516 : 2005"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7517 : 2018",
+       "key": "JIS B7517",
+       "family": "JIS B7517",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7516 : 2005",
+       "key": "JIS B7516",
+       "family": "JIS B7516",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7517",
+     "family": "JIS B7517",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7516",
+     "family": "JIS B7516",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. มวล (2. Mass)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Electronic Balance\n1 g to 3 000 g\n> 3 000 g to 6 000 g\n> 6 000 g to 15 000 g\n> 15 000 g to 30 000 g",
+     "cmc": "0.10 g\n0.18 g\n1.7 g\n10 g",
+     "method": "UKAS LAB 14 : 2019",
+     "lines": [
+      [
+       "Electronic Balance",
+       "",
+       "UKAS LAB 14 : 2019"
+      ],
+      [
+       "1 g to 3 000 g",
+       "0.10 g",
+       ""
+      ],
+      [
+       "> 3 000 g to 6 000 g",
+       "0.18 g",
+       ""
+      ],
+      [
+       "> 6 000 g to 15 000 g",
+       "1.7 g",
+       ""
+      ],
+      [
+       "> 15 000 g to 30 000 g",
+       "10 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 : 2019",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1. มวล (1. Mass)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Electronic Balance\n1 g to 3 000 g\n> 3 000 g to 6 000 g",
+     "cmc": "0.10 g\n0.18 g",
+     "method": "UKAS LAB 14 : 2019",
+     "lines": [
+      [
+       "Electronic Balance",
+       "",
+       "UKAS LAB 14 : 2019"
+      ],
+      [
+       "1 g to 3 000 g",
+       "0.10 g",
+       ""
+      ],
+      [
+       "> 3 000 g to 6 000 g",
+       "0.18 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 : 2019",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

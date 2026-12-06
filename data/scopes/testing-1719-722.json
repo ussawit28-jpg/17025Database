@@ -1,0 +1,107 @@
+{
+ "id": 722,
+ "type": "testing",
+ "accreditation_no": "1719",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-132/uejB7hPVmU-date_time20230913_030943..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-132/uejB7hPVmU-date_time20230913_030943..pdf",
+  "sha256": "0208c72ca5d920fee8eb7b241cd18619321b59b65e2a329650726c8cf6472439",
+  "bytes": 89655
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0277",
+  "accreditation_no": "1719",
+  "issue_no": "1",
+  "valid_from": "21 สิงหาคม พ.ศ. 2566",
+  "valid_to": "20 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "เอทานอล\n(Ethanol)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Percent alcohol at 20 oC\n40.00% by volume to\n99.96% by volume\n(40.00% V/V to 99.96% V/V)",
+     "method": "- T-QAS-001 based on\nAOAC Official Method 982.10\n(2016) and British\nPharmacopoeia 2021, Volume\nV, Supplementary Chapter IV,\nE. Alcoholimetric Tables",
+     "standards": [
+      {
+       "raw": "T-QAS-001",
+       "key": "IN-HOUSE T-QAS-001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC Official Method 982.10\n(2016)",
+       "key": "AOAC 982.10",
+       "family": "AOAC 982.10",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Acidity (expressed as acetic acid)\n0.000 3% (m/m) to 0.006 0% (m/m)\n(3 ppm to 60 ppm)",
+     "method": "- T-QAS-002 based on\nISO 1388/2-1981",
+     "standards": [
+      {
+       "raw": "T-QAS-002",
+       "key": "IN-HOUSE T-QAS-002",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1388",
+       "key": "ISO 1388",
+       "family": "ISO 1388",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Volatile impurities\n• Acetal\n3 ppm V/V to 30 ppm V/V\n(0.000 3% V/V to 0.003 0% V/V)\n•Acetaldehyde\n3 ppm V/V to 30 ppm V/V\n(0.000 3% V/V to 0.003 0% V/V)\n•Benzene\n0.4 ppm V/V to 3 ppm V/V\n(0.000 04% V/V to 0.000 3% V/V)\n•Methanol\n4 ppm V/V to 100 ppm V/V\n(0.000 4% V/V to 0.010 0% V/V)\n•Acetaldehyde and acetal\nexpressed as acetaldehyde\n3 ppm V/V to 40 ppm V/V\n(0.000 3% V/V to 0.004 0% V/V)",
+     "method": "- T-QAS-038 based on\nBritish Pharmacopoeia 2021,\nVolume I",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "T-QAS-038 based on\nBritish Pharmacopoeia 2021,\nVolume I",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE T-QAS-001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 982.10",
+     "family": "AOAC 982.10",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE T-QAS-002",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1388",
+     "family": "ISO 1388",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

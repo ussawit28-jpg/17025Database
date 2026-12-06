@@ -1,0 +1,225 @@
+{
+ "id": 1010,
+ "type": "calibration",
+ "accreditation_no": "0497",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-256/hKXt1GztZD-date_time20250109_110147..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-256/hKXt1GztZD-date_time20250109_110147..pdf",
+  "sha256": "12128a0986bbfd9b3b10f81bca29ffa7f37c5cda2a7c14f19905a3c0e939bfbc",
+  "bytes": 157329
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0030",
+  "accreditation_no": "0497",
+  "issue_no": "1",
+  "valid_from": "23 ธันวาคม พ.ศ. 2567",
+  "valid_to": "22 ธันวาคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ความดัน (Pressure)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Pressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n-90 kPa to 0 kPa\n> 0 kPa to 500 kPa\n> 500 kPa to 600 kPa\n> 600 kPa to 700 kPa\n> 700 kPa to 800 kPa\n> 800 kPa to 900 kPa\n> 900 kPa to 1 000 kPa\n> 1 000 kPa to 1 250 kPa\n> 1.25 MPa to 2.5 MPa\n> 2.5 MPa to 3.75 MPa\n> 3.75 MPa to 5.0 MPa\n> 5.0 MPa to 6.25 MPa\n> 6.25 MPa to 7.5 MPa\n> 7.5 MPa to 8.75 MPa\n> 8.75 MPa to 10.0 MPa",
+     "cmc": "0.10 kPa\n0.10 kPa\n0.11 kPa\n0.13 kPa\n0.14 kPa\n0.16 kPa\n0.18 kPa\n1.2 kPa\n1.7 kPa\n2.1 kPa\n2.5 kPa\n2.8 kPa\n3.0 kPa\n3.3 kPa\n3.5 kPa",
+     "method": "DKD-R 6-1 : 2014\nPressure medium : N2",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "DKD-R 6-1 : 2014"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "-90 kPa to 0 kPa",
+       "0.10 kPa",
+       "Pressure medium : N2"
+      ],
+      [
+       "> 0 kPa to 500 kPa",
+       "0.10 kPa",
+       ""
+      ],
+      [
+       "> 500 kPa to 600 kPa",
+       "0.11 kPa",
+       ""
+      ],
+      [
+       "> 600 kPa to 700 kPa",
+       "0.13 kPa",
+       ""
+      ],
+      [
+       "> 700 kPa to 800 kPa",
+       "0.14 kPa",
+       ""
+      ],
+      [
+       "> 800 kPa to 900 kPa",
+       "0.16 kPa",
+       ""
+      ],
+      [
+       "> 900 kPa to 1 000 kPa",
+       "0.18 kPa",
+       ""
+      ],
+      [
+       "> 1 000 kPa to 1 250 kPa",
+       "1.2 kPa",
+       ""
+      ],
+      [
+       "> 1.25 MPa to 2.5 MPa",
+       "1.7 kPa",
+       ""
+      ],
+      [
+       "> 2.5 MPa to 3.75 MPa",
+       "2.1 kPa",
+       ""
+      ],
+      [
+       "> 3.75 MPa to 5.0 MPa",
+       "2.5 kPa",
+       ""
+      ],
+      [
+       "> 5.0 MPa to 6.25 MPa",
+       "2.8 kPa",
+       ""
+      ],
+      [
+       "> 6.25 MPa to 7.5 MPa",
+       "3.0 kPa",
+       ""
+      ],
+      [
+       "> 7.5 MPa to 8.75 MPa",
+       "3.3 kPa",
+       ""
+      ],
+      [
+       "> 8.75 MPa to 10.0 MPa",
+       "3.5 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1 : 2014",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Pressure measuring instrument\nPressure gauge (cont.)\nGauge pressure (Pe)\n0 MPa to 12.5 MPa\n> 12.5 MPa to 25 MPa\n> 25 MPa to 37.5 MPa\n> 37.5 MPa to 50 MPa\n> 50 MPa to 62.5 MPa\n> 62.5 MPa to 75 MPa\n> 75 MPa to 87.5 MPa\n> 87.5 MPa to 100 MPa",
+     "cmc": "4.0 kPa\n6.0 kPa\n7.0 kPa\n8.7 kPa\n11 kPa\n13 kPa\n16 kPa\n18 kPa",
+     "method": "DKD-R 6-1 : 2014\nPressure medium : Oil",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "Pressure gauge (cont.)",
+       "",
+       "DKD-R 6-1 : 2014"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "0 MPa to 12.5 MPa",
+       "4.0 kPa",
+       "Pressure medium : Oil"
+      ],
+      [
+       "> 12.5 MPa to 25 MPa",
+       "6.0 kPa",
+       ""
+      ],
+      [
+       "> 25 MPa to 37.5 MPa",
+       "7.0 kPa",
+       ""
+      ],
+      [
+       "> 37.5 MPa to 50 MPa",
+       "8.7 kPa",
+       ""
+      ],
+      [
+       "> 50 MPa to 62.5 MPa",
+       "11 kPa",
+       ""
+      ],
+      [
+       "> 62.5 MPa to 75 MPa",
+       "13 kPa",
+       ""
+      ],
+      [
+       "> 75 MPa to 87.5 MPa",
+       "16 kPa",
+       ""
+      ],
+      [
+       "> 87.5 MPa to 100 MPa",
+       "18 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1 : 2014",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

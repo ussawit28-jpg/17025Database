@@ -1,0 +1,359 @@
+{
+ "id": 582,
+ "type": "testing",
+ "accreditation_no": "1697",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_196/KGlnW3Q4Og-date_time20260116_010124.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_196/KGlnW3Q4Og-date_time20260116_010124.pdf",
+  "sha256": "ce65e2d34f609b48a0d807c11f5cfa98cf2415089dece7d8d3c85495f6fa6f64",
+  "bytes": 98565
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0159",
+  "accreditation_no": "1697",
+  "issue_no": "3",
+  "valid_from": "24 ธันวาคม พ.ศ. 2568",
+  "valid_to": "30 มีนาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. High-voltage distribution fuse\ncutouts\n- Rate maximum (design)\nvoltage: 27 kV r.m.s.\n- Rate continuous current:\n100 A r.m.s.",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Power frequency dry withstand\nvoltage tests",
+     "method": "- IEEE Std C37.41TM-2016\n- IEEE Std C37.42 TM-2016\n- PEA Specification no.:\nRPRO-012/2556 Rev.2\n- MEA SPEC.NO. 600 : 02-2019",
+     "standards": [
+      {
+       "raw": "IEEE Std C37.41",
+       "key": "IEEE C37.41",
+       "family": "IEEE C37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEEE Std C37.42",
+       "key": "IEEE C37.42",
+       "family": "IEEE C37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA Specification no.:\nRPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MEA SPEC.NO. 600 : 02-2019",
+       "key": "MEA 600",
+       "family": "MEA 600",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEEE C37.41",
+     "family": "IEEE C37",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE C37.42",
+     "family": "IEEE C37",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RPRO-012",
+     "family": "PEA RPRO-012",
+     "role": "หลัก"
+    },
+    {
+     "key": "MEA 600",
+     "family": "MEA 600",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- Rate interrupting current:\n12 kA r.m.s. asymmetrical\n- Rate frequency: 50 Hz",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Pressure tests for the fuse holder\n- Average of Zn coating\n- Dimensional test for the fuse holder\n- Mechanical strength (operation)\ntest for the fuse cutouts",
+     "method": "- PEA Specification no.:\nRPRO-012/2556 Rev.2",
+     "standards": [
+      {
+       "raw": "PEA Specification no.:\nRPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การทดสอบเกลียวของแท่งโลหะ\nช่วยลดระยะอาร์ค\n(Thread dimension test for arc shortening rod)\n- การทดสอบแรงกดของลูกถ้วยประกอบ\nฟิวส์คัทเอาท์\n(Impact strength test for fuse cutout)\n- การทดสอบปลด-สับฟิวส์คัทเอาท์\n(Manual operation test)",
+     "method": "- MEA SPEC.NO. 600 : 02-2019",
+     "standards": [
+      {
+       "raw": "MEA SPEC.NO. 600 : 02-2019",
+       "key": "MEA 600",
+       "family": "MEA 600",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การทดสอบขันทอร์กของชุดสลักเกลียว\n(เทอร์มินัลต่อสาย)\n(Torque testing of clamp-type connectors for\nfuse cutouts)",
+     "method": "- ANSI C119.4-2004\n- MEA SPEC.NO. 600 : 02-2019",
+     "standards": [
+      {
+       "raw": "ANSI C119.4-2004",
+       "key": "ANSI C119.4",
+       "family": "ANSI C119",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MEA SPEC.NO. 600 : 02-2019",
+       "key": "MEA 600",
+       "family": "MEA 600",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RPRO-012",
+     "family": "PEA RPRO-012",
+     "role": "หลัก"
+    },
+    {
+     "key": "MEA 600",
+     "family": "MEA 600",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI C119.4",
+     "family": "ANSI C119",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. High-voltage distribution fuse\ncutouts\n- Rate maximum (design)\nvoltage: 38 kV r.m.s.\n- Rate continuous current:\n100 A r.m.s.\n- Rate interrupting current:\n8 kA r.m.s. asymmetrical\n- Rate frequency: 50 Hz",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Power frequency dry withstand\nvoltage tests",
+     "method": "- IEEE Std C37.41TM-2016\n- IEEE Std C37.42 TM-2016\n- PEA Specification no.:\nRPRO-012/2556 Rev.2",
+     "standards": [
+      {
+       "raw": "IEEE Std C37.41",
+       "key": "IEEE C37.41",
+       "family": "IEEE C37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEEE Std C37.42",
+       "key": "IEEE C37.42",
+       "family": "IEEE C37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA Specification no.:\nRPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Pressure tests for the fuse holder\n- Average of Zn coating\n- Dimensional test for the fuse holder\n- Mechanical strength (operation)\ntest for the fuse cutouts",
+     "method": "- PEA Specification no.:\nRPRO-012/2556 Rev.02",
+     "standards": [
+      {
+       "raw": "PEA Specification no.:\nRPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEEE C37.41",
+     "family": "IEEE C37",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE C37.42",
+     "family": "IEEE C37",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RPRO-012",
+     "family": "PEA RPRO-012",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. Low-voltage fuse switch\ndisconnectors\n- Rated operational voltage:\n500 V\n- Rated operational current:\n400 A\n- Rated frequency: 50 Hz",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Visual check\n- Dimension test\n- Contact resistance test\n- Indicator check",
+     "method": "- PEA Specification no.:\nRPRO-052/2562",
+     "standards": [
+      {
+       "raw": "PEA Specification no.:\nRPRO-052",
+       "key": "PEA RPRO-052",
+       "family": "PEA RPRO-052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Mechanical endurance test\n- Assembly test",
+     "method": "- PEA Specification no.:\nRPRO-052/2562\n- IEC 60947-3 Edition 4.0\n(2020-04)",
+     "standards": [
+      {
+       "raw": "PEA Specification no.:\nRPRO-052",
+       "key": "PEA RPRO-052",
+       "family": "PEA RPRO-052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60947-3 Edition 4.0",
+       "key": "IEC 60947-3",
+       "family": "IEC 60947",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Torque test",
+     "method": "- PEA Specification no.:\nRPRO-052/2562\n- IEC 60947-1 Edition 6.0\n(2020-04)",
+     "standards": [
+      {
+       "raw": "PEA Specification no.:\nRPRO-052",
+       "key": "PEA RPRO-052",
+       "family": "PEA RPRO-052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60947-1 Edition 6.0",
+       "key": "IEC 60947-1",
+       "family": "IEC 60947",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Temperature rise test\n- Power frequency withstand\nvoltage test",
+     "method": "- PEA Specification no.:\nRPRO-052/2562\n- IEC 60947-3 Edition 4.0\n(2020-04)",
+     "standards": [
+      {
+       "raw": "PEA Specification no.:\nRPRO-052",
+       "key": "PEA RPRO-052",
+       "family": "PEA RPRO-052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60947-3 Edition 4.0",
+       "key": "IEC 60947-3",
+       "family": "IEC 60947",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Leakage current",
+     "method": "- IEC 60947-3 Edition 4.0\n(2020-04)",
+     "standards": [
+      {
+       "raw": "IEC 60947-3 Edition 4.0",
+       "key": "IEC 60947-3",
+       "family": "IEC 60947",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Average of Zn coating",
+     "method": "- PEA Specification no.:\nRPRO-052/2562\n- ASTM A123/A123M-24\n- ASTM A153/A153M-23",
+     "standards": [
+      {
+       "raw": "PEA Specification no.:\nRPRO-052",
+       "key": "PEA RPRO-052",
+       "family": "PEA RPRO-052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A123/A123M-24",
+       "key": "ASTM A123",
+       "family": "ASTM A123",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A153/A153M-23",
+       "key": "ASTM A153",
+       "family": "ASTM A153",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RPRO-052",
+     "family": "PEA RPRO-052",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60947-3",
+     "family": "IEC 60947",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60947-1",
+     "family": "IEC 60947",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A123",
+     "family": "ASTM A123",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A153",
+     "family": "ASTM A153",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

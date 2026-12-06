@@ -1,0 +1,496 @@
+{
+ "id": 306,
+ "type": "testing",
+ "accreditation_no": "0120",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_215/JyFdLK9qDb-date_time20210930_100913.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_215/JyFdLK9qDb-date_time20210930_100913.pdf",
+  "sha256": "234b2f51c82d9f51467157a3d47c54b72f882380bf1e67ba7bee95a52342c1bb",
+  "bytes": 122310
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 7,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0039",
+  "accreditation_no": "0120",
+  "issue_no": "2",
+  "valid_from": "20 กรกฎาคม พ.ศ. 2564",
+  "valid_to": "12 สิงหาคม พ.ศ. 2565",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กและเหล็กกล้า\n(Iron and steel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- แรงดึง\n(Tension test)\n•\nความต้านทานแรงดึง\n(Tensile strength)\n•\nความเค้นคราก\n(Yield stress)\n•\nแรงสูงสุด\n(Maximum force)\n•\nความยืด\n(Elongation)\nช่วงแรง 2.6 kN ถึง 400 kN\n(Load 2.6 kN to 400 kN)",
+     "method": "- มอก. 244 เล่ม 4-2525\n(TIS 244 part 4-2525 (1982))\n- มอก. 244 เล่ม 5-2525\n(TIS 244 part 5-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 5-2525 | TIS 244 part 5-2525 (1982)",
+       "key": "TIS 244-5",
+       "family": "TIS 244",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความเค้นคราก\n(Yield stress)\n- ความยืด\n(Elongation)\nช่วงแรง 2.6 kN ถึง 400 kN\n(Load 2.6 kN to 400 kN)",
+     "method": "- มอก. 2172 เล่ม 1-2556\n(TIS 2172 part 1-2556 (2013))\n- ISO 6892-1 : 2019\n- BS EN ISO 6892-1 : 2019\n- JIS Z 2241 : 2011\n- ASTM A370 – 2020",
+     "standards": [
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS 2172 part 1-2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 6892-1 : 2019",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "JIS Z 2241 : 2011",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370 – 2020",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-5",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 6892-1",
+     "family": "BS EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6892-1",
+      "ISO 6892-1"
+     ]
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กและเหล็กกล้า (Iron and steel)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Rockwell Hardness Test\n•\nHRBW",
+     "method": "- JIS Z 2245 : 2016\n- ISO 6508-1 : 2016\n- ASTM E18 – 20",
+     "standards": [
+      {
+       "raw": "JIS Z 2245 : 2016",
+       "key": "JIS Z2245",
+       "family": "JIS Z2245",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6508-1 : 2016",
+       "key": "ISO 6508-1",
+       "family": "ISO 6508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E18",
+       "key": "ASTM E18",
+       "family": "ASTM E18",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Impact test\n•\nCharpy impact test (V-\nnotch)\nEnergy 26 J to 150 J\nTemperature (-60) oC to 20oC",
+     "method": "- ISO 148-1 : 2016\n- BS EN ISO 148-1 : 2016\n- JIS Z 2242 : 2018\n- มอก. 2582 เล่ม 1-2555\n(TIS 2582 part 1-2555 (2012))",
+     "standards": [
+      {
+       "raw": "ISO 148-1 : 2016",
+       "key": "ISO 148-1",
+       "family": "ISO 148",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 148-1 : 2016",
+       "key": "BS EN ISO 148-1",
+       "family": "BS EN ISO 148",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 148-1",
+        "ISO 148-1"
+       ]
+      },
+      {
+       "raw": "JIS Z 2242 : 2018",
+       "key": "JIS Z2242",
+       "family": "JIS Z2242",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2582 เล่ม 1-2555 | TIS 2582 part 1-2555 (2012)",
+       "key": "TIS 2582-1",
+       "family": "TIS 2582",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การดัดโค้ง\n(Bend test)",
+     "method": "- มอก. 244 เล่ม 11-2525\n(TIS 244 part 11-2525 (1982))\n- มอก. 2173-2555\n(TIS 2173-2555 (2012))\n- JIS Z 2248 : 2006",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 11-2525 | TIS 244 part 11-2525 (1982)",
+       "key": "TIS 244-11",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2173-2555 | TIS 2173-2555 (2012)",
+       "key": "TIS 2173",
+       "family": "TIS 2173",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2248 : 2006",
+       "key": "JIS Z2248",
+       "family": "JIS Z2248",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- การดัดโค้ง (ต่อ)\n(Bend test (cont.))",
+     "method": "- In-house method :\nBS/LA/W/PQA/LB/TM/04\nbased on ASTM E290-09\n(pressing bend method)",
+     "standards": [
+      {
+       "raw": "In-house method :\nBS/LA/W/PQA/LB/TM/04",
+       "key": "IN-HOUSE BS/LA/W/PQA/LB/TM/04",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E290-09",
+       "key": "ASTM E290",
+       "family": "ASTM E290",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Chemical composition\n•\nCarbon 0.015 0 % to\n0.341 % by weight\n•\nManganese 0.067 0 % to\n1.912 % by weight\n•\nSilicon 0.010 0 % to\n0.633 % by weight\n•\nPhosphorus 0.002 0 % to\n0.034 6 % by weight\n•\nSulfur 0.002 4 % to 0.029\n5 % by weight\n•\nAluminium 0.012 0 % to",
+     "method": "- In-house method :\nBS/LA/W/PQA/LB/CH/01\nbased on ASTM E 415-17",
+     "standards": [
+      {
+       "raw": "In-house method :\nBS/LA/W/PQA/LB/CH/01",
+       "key": "IN-HOUSE BS/LA/W/PQA/LB/CH/01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Chemical composition (cont.)\n•\nCopper 0.015 0 % to\n0.118 6 % by weight\n•\nNickel 0.021 0 % to 1.15\n6 % by weight\n•\nChromium 0.024 0 % to\n0.923 % by weight\n•\nVanadium 0.009 0 % to\n0.307 % by weight\n•\nNiobium 0.005 0 % to\n0.100 0 % by weight\n•\nTitanium 0.000 5 % to\n0.308 % by weight\n•\nMolybdenum 0.003 5 %\nto 0.490 % by weight\n•\nBoron 0.000 12 % to\n0.005 4 % by weight\n•\nTin 0.001 5 % to 0.011 0\n% by weight",
+     "method": "- In-house method :\nBS/LA/W/PQA/LB/CH/01\nbased on ASTM E 415-17",
+     "standards": [
+      {
+       "raw": "In-house method :\nBS/LA/W/PQA/LB/CH/01",
+       "key": "IN-HOUSE BS/LA/W/PQA/LB/CH/01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS Z2245",
+     "family": "JIS Z2245",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6508-1",
+     "family": "ISO 6508",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E18",
+     "family": "ASTM E18",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 148-1",
+     "family": "ISO 148",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 148-1",
+     "family": "BS EN ISO 148",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 148-1",
+      "ISO 148-1"
+     ]
+    },
+    {
+     "key": "JIS Z2242",
+     "family": "JIS Z2242",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2582-1",
+     "family": "TIS 2582",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-11",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2173",
+     "family": "TIS 2173",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2248",
+     "family": "JIS Z2248",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE BS/LA/W/PQA/LB/TM/04",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E290",
+     "family": "ASTM E290",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE BS/LA/W/PQA/LB/CH/01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กกล้าทรงแบนรีดร้อนสำหรับ\nงานโครงสร้างทั่วไป\n(Hot rolled flat steel for general\nstructure)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- มิติ\n(Dimension)\n•\nความหนา\n(Thickness)\n•\nความกว้าง\n(Width)\n- เครื่องหมายและฉลาก\n(Marking and labelling)",
+     "method": "- มอก. 1479-2558\n(TIS 1479-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 1479-2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความเค้นคราก\n(Yield stress)\n- ความยืด\n(Elongation)\n- ช่วงแรง 2.6 kN ถึง 400 kN\n(Load 2.6 kN to 400 kN)",
+     "method": "- มอก.1479-2558 อ้างถึง\nมอก. 2172 เล่ม 1-2556\n(TIS 1479-2558 (2015) refer to TIS\n2172 part 1-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก.1479-2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS\n2172 part 1-2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Chemical composition\n•\nCarbon 0.015 0 % to\n0.341 % by weight\n•\nManganese 0.067 0 % to",
+     "method": "- In-house method :\nBS/LA/W/PQA/LB/CH/01\nbased on ASTM E 415-17",
+     "standards": [
+      {
+       "raw": "In-house method :\nBS/LA/W/PQA/LB/CH/01",
+       "key": "IN-HOUSE BS/LA/W/PQA/LB/CH/01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1479",
+     "family": "TIS 1479",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE BS/LA/W/PQA/LB/CH/01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กกล้าทรงแบนรีดร้อนสำหรับ\nงานโครงสร้างทั่วไป (Hot rolled flat steel for general\nstructure)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Chemical composition (cont.)\n•\nSilicon 0.010 0 % to\n0.633 % by weight\n•\nPhosphorus 0.002 0 % to\n0.034 6 % by weight\n•\nSulfur 0.002 4 % to\n0.029 5 % by weight\n•\nAluminium 0.012 0 % to\n0.070 60 % by weight\n•\nCopper 0.015 0 % to\n0.118 6 % by weight\n•\nNickel 0.021 0 % to\n1.156 % by weight\n•\nChromium 0.024 0 % to\n0.923 % by weight\n•\nVanadium 0.009 0 % to",
+     "method": "- In-house method :\nBS/LA/W/PQA/LB/CH/01\nbased on ASTM E 415-17",
+     "standards": [
+      {
+       "raw": "In-house method :\nBS/LA/W/PQA/LB/CH/01",
+       "key": "IN-HOUSE BS/LA/W/PQA/LB/CH/01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Chemical composition (cont.)\n•\nNiobium 0.005 0 % to\n0.100 0 % by weight\n•\nTitanium 0.000 5 % to\n0.308 % by weight\n•\nMolybdenum 0.003 5 %\nto 0.490 % by weight\n•\nBoron 0.000 12 % to\n0.005 4 % by weight\n•\nTin 0.001 5 % to\n0.011 0 % by weight",
+     "method": "- In-house method :\nBS/LA/W/PQA/LB/CH/01\nbased on ASTM E 415-17",
+     "standards": [
+      {
+       "raw": "In-house method :\nBS/LA/W/PQA/LB/CH/01",
+       "key": "IN-HOUSE BS/LA/W/PQA/LB/CH/01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE BS/LA/W/PQA/LB/CH/01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

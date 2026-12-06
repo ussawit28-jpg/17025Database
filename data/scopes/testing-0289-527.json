@@ -1,0 +1,176 @@
+{
+ "id": 527,
+ "type": "testing",
+ "accreditation_no": "0289",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-422/PXRSa0l1z6-date_time20261127_011109.pdf/scope_02.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-422/PXRSa0l1z6-date_time20261127_011109.pdf/scope_02.pdf",
+  "sha256": "8399bcefb5fbb14dddbf35c2ac4280419a6a05b96ad15b890757861a13097572",
+  "bytes": 135378
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0105",
+  "accreditation_no": "0289",
+  "issue_no": "2",
+  "valid_from": "24 กุมภาพันธ์ 2566 กุมภาพันธ์ .ศ.",
+  "valid_to": "23 กุมภาพันธ์ 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กและเหล็กกล้า\n(Iron and Steel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "• การดัดโค้ง 180 องศา\n(Bend 180 degree)",
+     "method": "• มอก. 244-2525 เล่ม 11\n(TIS 244-2525 part 11 (1982))\n• มอก. 244-2525 เล่ม 12\n(TIS 244-2525 part 12 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 244-2525 | TIS 244-2525",
+       "key": "TIS 244",
+       "family": "TIS 244",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Tensile Test\n• Tensile strength\n• Yield strength\n• Elongation",
+     "method": "• มอก.2172 เล่ม 1-2556\n(TIS 2172 part 1-2556 (2013))\n• JIS Z 2241:2011\n• ASTM A370-17(a)\n• ISO 6892-1:2016(E)",
+     "standards": [
+      {
+       "raw": "มอก.2172 เล่ม 1-2556 | TIS 2172 part 1-2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241:2011",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-17",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1:2016",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Chemical Test\n• Carbon\n0.015% to 0.49% by mass\n• Silicon\n0.01% to 0.63% by mass\n• Manganese\n0.022% to 1.79% by mass\n• Phosphorus\n0.002 2% to 0.07% by mass\n• Sulfur\n0.002% to 0.1% by mass\n• Chromium\n0.027% to 3.6% by mass",
+     "method": "• JIS G 1253:2002\n/Amendment 1:2013",
+     "standards": [
+      {
+       "raw": "JIS G 1253:2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กและเหล็กกล้า (Iron and Steel)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "• Chemical Test (Cont.)\n• Molybdenum\n0.002% to 0.54% by mass\n• Nickel\n0.028% to 4.0% by mass\n• Copper\n0.024% to 1.1% by mass\n• Vanadium\n0.01% to 0.400% by mass\n• Boron\n0.000 4% to 0.005 8% by mass\n• Niobium\n0.01% to 0.05 by mass\n• Titanium\n0.015% to 0.07% by mass",
+     "method": "• JIS G 1253:2002\n/Amendment 1:2013",
+     "standards": [
+      {
+       "raw": "JIS G 1253:2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Metallic materials",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "• Rockwell hardness test\n• HRA\n• HRBW\n• HRC",
+     "method": "• ASTM E18-17",
+     "standards": [
+      {
+       "raw": "ASTM E18-17",
+       "key": "ASTM E18",
+       "family": "ASTM E18",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E18",
+     "family": "ASTM E18",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

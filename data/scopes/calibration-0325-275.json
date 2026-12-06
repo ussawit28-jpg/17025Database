@@ -1,0 +1,264 @@
+{
+ "id": 275,
+ "type": "calibration",
+ "accreditation_no": "0325",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-65-404/sdsgB5AzKK-date_time20230203_110201..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-65-404/sdsgB5AzKK-date_time20230203_110201..pdf",
+  "sha256": "76c872a2dde57225f8660ae430837643a9e0680b9098da5d4574b65c955217d9",
+  "bytes": 163149
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0192",
+  "accreditation_no": "0325",
+  "issue_no": "4",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "แสง (Photometry)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Gloss meter\nat geometries of 20•, 60•\nand 85•\n0 GU to < 10 GU\n10 GU to 100 GU\nColor spectrophotometer\n400 nm to 700 nm\nat geometry 45°/0°\nL*\na*\nb*\nat geometry di/8°\nL*\na*\nb*\nat geometry de/8°\nL*\na*\nb*",
+     "cmc": "0.46 GU\n0.92 %\n2.1\n0.68\n1.9\n0.93\n1.3\n1.3\n0.60\n0.77\n0.77",
+     "method": "Direct measurement\nwith gloss standard\nDirect measurement\nwith white standard",
+     "lines": [
+      [
+       "Gloss meter",
+       "",
+       ""
+      ],
+      [
+       "at geometries of 20•, 60•",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "and 85•",
+       "",
+       "with gloss standard"
+      ],
+      [
+       "0 GU to < 10 GU",
+       "0.46 GU",
+       ""
+      ],
+      [
+       "10 GU to 100 GU",
+       "0.92 %",
+       ""
+      ],
+      [
+       "Color spectrophotometer",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "400 nm to 700 nm",
+       "",
+       "with white standard"
+      ],
+      [
+       "at geometry 45°/0°",
+       "",
+       ""
+      ],
+      [
+       "L*",
+       "2.1",
+       ""
+      ],
+      [
+       "a*",
+       "0.68",
+       ""
+      ],
+      [
+       "b*",
+       "1.9",
+       ""
+      ],
+      [
+       "at geometry di/8°",
+       "",
+       ""
+      ],
+      [
+       "L*",
+       "0.93",
+       ""
+      ],
+      [
+       "a*",
+       "1.3",
+       ""
+      ],
+      [
+       "b*",
+       "1.3",
+       ""
+      ],
+      [
+       "at geometry de/8°",
+       "",
+       ""
+      ],
+      [
+       "L*",
+       "0.60",
+       ""
+      ],
+      [
+       "a*",
+       "0.77",
+       ""
+      ],
+      [
+       "b*",
+       "0.77",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement\nwith gloss standard\nDirect measurement\nwith white standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Gloss meter\nat geometries of 20•, 60•\nand 85•\n0 GU to < 10 GU\n10 GU to 100 GU\nColor/spectrophotometer\n400 nm to 700 nm\nat geometry 45°/0°\nL*\na*\nb*\nat geometry di/8°\nL*\na*\nb*\nat geometry de/8°\nL*\na*\nb*",
+     "cmc": "0.46 GU\n0.92 %\n2.1\n0.68\n1.9\n0.93\n1.3\n1.3\n0.60\n0.77\n0.77",
+     "method": "Direct measurement\nwith gloss standard\nDirect measurement\nwith white standard",
+     "lines": [
+      [
+       "Gloss meter",
+       "",
+       ""
+      ],
+      [
+       "at geometries of 20•, 60•",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "and 85•",
+       "",
+       "with gloss standard"
+      ],
+      [
+       "0 GU to < 10 GU",
+       "0.46 GU",
+       ""
+      ],
+      [
+       "10 GU to 100 GU",
+       "0.92 %",
+       ""
+      ],
+      [
+       "Color/spectrophotometer",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "400 nm to 700 nm",
+       "",
+       "with white standard"
+      ],
+      [
+       "at geometry 45°/0°",
+       "",
+       ""
+      ],
+      [
+       "L*",
+       "2.1",
+       ""
+      ],
+      [
+       "a*",
+       "0.68",
+       ""
+      ],
+      [
+       "b*",
+       "1.9",
+       ""
+      ],
+      [
+       "at geometry di/8°",
+       "",
+       ""
+      ],
+      [
+       "L*",
+       "0.93",
+       ""
+      ],
+      [
+       "a*",
+       "1.3",
+       ""
+      ],
+      [
+       "b*",
+       "1.3",
+       ""
+      ],
+      [
+       "at geometry de/8°",
+       "",
+       ""
+      ],
+      [
+       "L*",
+       "0.60",
+       ""
+      ],
+      [
+       "a*",
+       "0.77",
+       ""
+      ],
+      [
+       "b*",
+       "0.77",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement\nwith gloss standard\nDirect measurement\nwith white standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": 1076,
+ "type": "testing",
+ "accreditation_no": "1825",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_319/wM0o7T8MBL-date_time20260304_090350.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_319/wM0o7T8MBL-date_time20260304_090350.pdf",
+  "sha256": "0738701575ab60bcb8dbcbe561e4a092c721d620980e727986a8fc627bbb4df2",
+  "bytes": 197185
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0092",
+  "accreditation_no": "1825",
+  "issue_no": "2",
+  "valid_from": "24 กุมภาพันธ์ พ.ศ. 2569",
+  "valid_to": "28 สิงหาคม พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Composite insulator",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Tensile load test",
+     "method": "−มอก. 61952-2568 อ้างถึง\nIEC 61952:2008 clause 13.1\n(TIS 61952-2568 (2025) refer to\nIEC 61952:2008 clause 13.1)\n−IEC 61952 Edition 2.0: 2008-05,\nclause 10.4.2",
+     "standards": [
+      {
+       "raw": "มอก. 61952-2568 | TIS 61952-2568 (2025)",
+       "key": "TIS 61952",
+       "family": "TIS 61952",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61952 Edition 2.0: 2008-05",
+       "key": "IEC 61952",
+       "family": "IEC 61952",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Transfer of hydrophobicity\n(Method B)",
+     "method": "−EC TR 62039 Edition 2.0:\n2021-08, clause 4.12.2.3\nand 4.12.2.4",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "−EC TR 62039 Edition 2.0:\n2021-08, clause 4.12.2.3\nand 4.12.2.4",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Porosity test\n(Dye penetration test)",
+     "method": "−IEC 62217 Edition 2.0: 2012-09,\nclause 9.4.1",
+     "standards": [
+      {
+       "raw": "IEC 62217 Edition 2.0: 2012-09",
+       "key": "IEC 62217",
+       "family": "IEC 62217",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Water diffusion test",
+     "method": "−IEC 62217 Edition 2.0: 2012-09,\nclause 9.4.2",
+     "standards": [
+      {
+       "raw": "IEC 62217 Edition 2.0: 2012-09",
+       "key": "IEC 62217",
+       "family": "IEC 62217",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Wet power-frequency\nwithstand voltage test",
+     "method": "−IEC 60383-2 First edition\n1993-04, clause 10",
+     "standards": [
+      {
+       "raw": "IEC 60383-2",
+       "key": "IEC 60383-2",
+       "family": "IEC 60383",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Resistance to tracking and\nerosion test",
+     "method": "−IEC TR 62039 Edition 2.0:\n2021-08, clause 4.2 refer to\nIEC 60587 Edition 4.0\n2022-03",
+     "standards": [
+      {
+       "raw": "IEC TR 62039 Edition 2.0:\n2021-08",
+       "key": "IEC TR62039",
+       "family": "IEC TR62039",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60587 Edition 4.0\n2022-03",
+       "key": "IEC 60587",
+       "family": "IEC 60587",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 61952",
+     "family": "TIS 61952",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61952",
+     "family": "IEC 61952",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62217",
+     "family": "IEC 62217",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60383-2",
+     "family": "IEC 60383",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC TR62039",
+     "family": "IEC TR62039",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60587",
+     "family": "IEC 60587",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

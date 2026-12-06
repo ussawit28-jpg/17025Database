@@ -1,0 +1,153 @@
+{
+ "id": 203,
+ "type": "testing",
+ "accreditation_no": "1184",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-163/Mc5K9RU6yB-date_time20251001_101018.pdf/1184.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-163/Mc5K9RU6yB-date_time20251001_101018.pdf/1184.pdf",
+  "sha256": "4fc4bb36c99eba07f3e4c16e4cb383f5fd26803c0662bdd353b0a5184d5a9c8c",
+  "bytes": 76565
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0144",
+  "accreditation_no": "1184",
+  "issue_no": "1",
+  "valid_from": "21 มีนาคม พ.ศ. 2565",
+  "valid_to": "20 มีนาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาพอลิเมอร์",
+   "product": "(Polymer)\n1. ยางคงรูป\n(Vulcanized Rubber)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Durometer Hardness\n43 Shore A to 80 Shore A\n- Tensile Strength\n50 N to 300 N\n(51 kgf/cm2 to 306 kgf/cm2)\n(5 MPa to 30 MPa)",
+     "method": "- ASTM D 2240-15\n- JIS K 6253 (2006)\n- ASTM D 412-16\n- JIS K 6251 (2017)",
+     "standards": [
+      {
+       "raw": "ASTM D 2240-15",
+       "key": "ASTM D2240",
+       "family": "ASTM D2240",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS K 6253 (2006)",
+       "key": "JIS K6253",
+       "family": "JIS K6253",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D 412-16",
+       "key": "ASTM D412",
+       "family": "ASTM D412",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS K 6251 (2017)",
+       "key": "JIS K6251",
+       "family": "JIS K6251",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tear Strength\n30 N to 200 N\n(15.3 kgf/cm to 102 kgf/cm)\n- After accelerated aging at 70°C\nto 200°C\n• Durometer Hardness\n43 Shore A to 80 Shore A\n• Tensile Strength\n50 N to 300 N\n(51 kgf/cm2 to 306 kgf/cm2)\n(5 MPa to 30 MPa)",
+     "method": "- ASTM D 624-00\n(reapproved 2012)\n- JIS K 6252 (2015)\n- JIS K 6257 (2017)",
+     "standards": [
+      {
+       "raw": "ASTM D 624-00\n(reapproved 2012)",
+       "key": "ASTM D624",
+       "family": "ASTM D624",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS K 6252 (2015)",
+       "key": "JIS K6252",
+       "family": "JIS K6252",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS K 6257 (2017)",
+       "key": "JIS K6257",
+       "family": "JIS K6257",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D2240",
+     "family": "ASTM D2240",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS K6253",
+     "family": "JIS K6253",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D412",
+     "family": "ASTM D412",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS K6251",
+     "family": "JIS K6251",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D624",
+     "family": "ASTM D624",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS K6252",
+     "family": "JIS K6252",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS K6257",
+     "family": "JIS K6257",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์",
+   "product": "2. เทอร์โมพลาสติก\n(Thermoplastics)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Specific gravity at 23°C /23°C\n0.800 to 2.000",
+     "method": "- ASTM D 792-13 (Method A)",
+     "standards": [
+      {
+       "raw": "ASTM D 792-13",
+       "key": "ASTM D792",
+       "family": "ASTM D792",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D792",
+     "family": "ASTM D792",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

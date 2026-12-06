@@ -1,0 +1,422 @@
+{
+ "id": 852,
+ "type": "testing",
+ "accreditation_no": "1739",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-196/kzMNckvJ80-date_time20240207_010215..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-196/kzMNckvJ80-date_time20240207_010215..pdf",
+  "sha256": "96b688c0cbfd7086d76b5b774017c29a63c8ccd30fd6b47872a553f53d2dadea",
+  "bytes": 189940
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0082",
+  "accreditation_no": "1739",
+  "issue_no": "1",
+  "valid_from": "24 มกราคม พ.ศ. 2567",
+  "valid_to": "23 มกราคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1.หน้าต่างอะลูมิเนียม\n(Aluminium windows)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "−\nการรั่วซึมของน้ำ\n(Water penetration)",
+     "method": "− มอก. 744-2563\n(TIS 744-2563 (2020))\n− WI-5.5-09 based on\nASTM E 331-00",
+     "standards": [
+      {
+       "raw": "มอก. 744-2563 | TIS 744-2563 (2020)",
+       "key": "TIS 744",
+       "family": "TIS 744",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 331-00",
+       "key": "ASTM E331",
+       "family": "ASTM E331",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "−\nการรั่วของอากาศ\n(Air infiltration)",
+     "method": "− มอก. 744-2563\n(TIS 744-2563 (2020))\n− WI-5.5-09 based on\nASTM E 283-04",
+     "standards": [
+      {
+       "raw": "มอก. 744-2563 | TIS 744-2563 (2020)",
+       "key": "TIS 744",
+       "family": "TIS 744",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 283-04",
+       "key": "ASTM E283",
+       "family": "ASTM E283",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "−\nความต้านทานแรงลม\n(Wind load resistance)",
+     "method": "− มอก. 744-2563\n(TIS 744-2563 (2020))\n− WI-5.5-09 based on\nASTM E 330-02",
+     "standards": [
+      {
+       "raw": "มอก. 744-2563 | TIS 744-2563 (2020)",
+       "key": "TIS 744",
+       "family": "TIS 744",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 330-02",
+       "key": "ASTM E330",
+       "family": "ASTM E330",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "−\nแรงที่ใช้เปิดหน้าต่าง\n(เฉพาะหน้าต่างแบบบานเปิด\nแบบบานเลื่อน แบบบานยก\nและแบบบานกระทุ้ง)\n(Operating force of windows\n(specifically for casement window,\nsliding window, slide hung window\nand projected window))",
+     "method": "− มอก. 744-2563\n(TIS 744-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 744-2563 | TIS 744-2563 (2020)",
+       "key": "TIS 744",
+       "family": "TIS 744",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 744",
+     "family": "TIS 744",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E331",
+     "family": "ASTM E331",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E283",
+     "family": "ASTM E283",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E330",
+     "family": "ASTM E330",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2.ประตูอะลูมิเนียม\n(Aluminium doors)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "−\nการรั่วซึมของน้ำ\n(Water penetration)",
+     "method": "− มอก. 829-2563\n(TIS 829-2563 (2020))\n− WI-5.5-09 based on\nASTM E 331-00",
+     "standards": [
+      {
+       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
+       "key": "TIS 829",
+       "family": "TIS 829",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 331-00",
+       "key": "ASTM E331",
+       "family": "ASTM E331",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "−\nการรั่วของอากาศ\n(Air infiltration)",
+     "method": "− มอก. 829-2563\n(TIS 829-2563 (2020))\n− WI-5.5-09 based on\nASTM E 283-04",
+     "standards": [
+      {
+       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
+       "key": "TIS 829",
+       "family": "TIS 829",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 283-04",
+       "key": "ASTM E283",
+       "family": "ASTM E283",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "−\nความต้านทานแรงลม\n(Wind load resistance)",
+     "method": "− มอก. 829-2563\n(TIS 829-2563 (2020))\n− WI-5.5-09 based on\nASTM E 330-02",
+     "standards": [
+      {
+       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
+       "key": "TIS 829",
+       "family": "TIS 829",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 330-02",
+       "key": "ASTM E330",
+       "family": "ASTM E330",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "−\nแรงที่ใช้เปิดประตูบานเลื่อน\n(Operating force of sliding doors)",
+     "method": "− มอก. 829-2563\n(TIS 829-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
+       "key": "TIS 829",
+       "family": "TIS 829",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 829",
+     "family": "TIS 829",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E331",
+     "family": "ASTM E331",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E283",
+     "family": "ASTM E283",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E330",
+     "family": "ASTM E330",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3.หน้าต่างพีวีซี\n(PVC-U windows)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "−\nการรั่วซึมของน้ำ\n(Water penetration)",
+     "method": "− มอก. 1043-2564\n(TIS 1043-2564 (2021))\n− WI-5.5-09 based on\nASTM E 331-00",
+     "standards": [
+      {
+       "raw": "มอก. 1043-2564 | TIS 1043-2564 (2021)",
+       "key": "TIS 1043",
+       "family": "TIS 1043",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 331-00",
+       "key": "ASTM E331",
+       "family": "ASTM E331",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "−\nการรั่วของอากาศ\n(Air infiltration)",
+     "method": "− มอก. 1043-2564\n(TIS 1043-2564 (2021))\n− WI-5.5-09 based on\nASTM E 283-04",
+     "standards": [
+      {
+       "raw": "มอก. 1043-2564 | TIS 1043-2564 (2021)",
+       "key": "TIS 1043",
+       "family": "TIS 1043",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 283-04",
+       "key": "ASTM E283",
+       "family": "ASTM E283",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "−\nความต้านทานแรงลม\n(Wind load resistance)",
+     "method": "− มอก. 1043-2564\n(TIS 1043-2564 (2021))\n− WI-5.5-09 based on\nASTM E 330-02",
+     "standards": [
+      {
+       "raw": "มอก. 1043-2564 | TIS 1043-2564 (2021)",
+       "key": "TIS 1043",
+       "family": "TIS 1043",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 330-02",
+       "key": "ASTM E330",
+       "family": "ASTM E330",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "−\nแรงที่ใช้เปิดหน้าต่าง\n(เฉพาะหน้าต่างแบบบานเปิด\nแบบบานเลื่อน แบบบานยก\nและแบบบานกระทุ้ง)\n(Operating force of windows\n(specifically for casement window,\nsliding window, slide hung window\nand projected window))",
+     "method": "− มอก. 1043-2564\n(TIS 1043-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 1043-2564 | TIS 1043-2564 (2021)",
+       "key": "TIS 1043",
+       "family": "TIS 1043",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1043",
+     "family": "TIS 1043",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E331",
+     "family": "ASTM E331",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E283",
+     "family": "ASTM E283",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E330",
+     "family": "ASTM E330",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4.ประตูพีวีซี\n(PVC-U doors)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "−\nการรั่วซึมของน้ำ\n(Water penetration)",
+     "method": "− มอก. 3332-2564\n(TIS 3332-2564 (2021))\n− WI-5.5-09 based on\nASTM E 331-00",
+     "standards": [
+      {
+       "raw": "มอก. 3332-2564 | TIS 3332-2564 (2021)",
+       "key": "TIS 3332",
+       "family": "TIS 3332",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 331-00",
+       "key": "ASTM E331",
+       "family": "ASTM E331",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "−\nการรั่วของอากาศ\n(Air infiltration)",
+     "method": "− มอก. 3332-2564\n(TIS 3332-2564 (2021))\n− WI-5.5-09 based on\nASTM E 283-04",
+     "standards": [
+      {
+       "raw": "มอก. 3332-2564 | TIS 3332-2564 (2021)",
+       "key": "TIS 3332",
+       "family": "TIS 3332",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 283-04",
+       "key": "ASTM E283",
+       "family": "ASTM E283",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "−\nความต้านทานแรงลม\n(Wind load resistance)",
+     "method": "− มอก. 3332-2564\n(TIS 3332-2564 (2021))\n− WI-5.5-09 based on\nASTM E 330-02",
+     "standards": [
+      {
+       "raw": "มอก. 3332-2564 | TIS 3332-2564 (2021)",
+       "key": "TIS 3332",
+       "family": "TIS 3332",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 330-02",
+       "key": "ASTM E330",
+       "family": "ASTM E330",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "−\nแรงที่ใช้เปิดประตู\n(เฉพาะประตูบานเลื่อน)\n(Operating force of sliding doors)",
+     "method": "− มอก. 3332-2564\n(TIS 3332-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 3332-2564 | TIS 3332-2564 (2021)",
+       "key": "TIS 3332",
+       "family": "TIS 3332",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3332",
+     "family": "TIS 3332",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E331",
+     "family": "ASTM E331",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E283",
+     "family": "ASTM E283",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E330",
+     "family": "ASTM E330",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "id": 1146,
+ "type": "calibration",
+ "accreditation_no": "0532",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-290/Aqz4FkPYbR-date_time20260831_070817..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-290/Aqz4FkPYbR-date_time20260831_070817..pdf",
+  "sha256": "b9dfd88746dc76007522c65fb7cd8887b585993290cf027022946152a4f4035d",
+  "bytes": 146405
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0057",
+  "accreditation_no": "0532",
+  "issue_no": "1",
+  "valid_from": "21 สิงหาคม พ.ศ. 2569",
+  "valid_to": "20 สิงหาคม พ.ศ. 2574",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "แรง (Force)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Force-measuring system of",
+     "method": "Based on",
+     "lines": [
+      [
+       "Force-measuring system of",
+       "",
+       "Based on"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "Testing machine",
+     "method": "ISO 7500-1 : 2018",
+     "lines": [
+      [
+       "Testing machine",
+       "",
+       "ISO 7500-1 : 2018"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 7500-1 : 2018",
+       "key": "ISO 7500-1",
+       "family": "ISO 7500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "Compression",
+     "lines": [
+      [
+       "Compression",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "10 kN to 100 kN",
+     "cmc": "0.37 %",
+     "lines": [
+      [
+       "10 kN to 100 kN",
+       "0.37 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "> 100 kN to 600 kN",
+     "cmc": "1.3 %",
+     "lines": [
+      [
+       "> 100 kN to 600 kN",
+       "1.3 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "> 600 kN to 1 000 kN",
+     "cmc": "0.48 %",
+     "lines": [
+      [
+       "> 600 kN to 1 000 kN",
+       "0.48 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "> 1 000 kN to 2 000 kN",
+     "cmc": "0.41 %",
+     "lines": [
+      [
+       "> 1 000 kN to 2 000 kN",
+       "0.41 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "Tension",
+     "lines": [
+      [
+       "Tension",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "10 kN to 100 kN",
+     "cmc": "0.20 %",
+     "lines": [
+      [
+       "10 kN to 100 kN",
+       "0.20 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "> 100 kN to 600 kN",
+     "cmc": "0.36 %",
+     "lines": [
+      [
+       "> 100 kN to 600 kN",
+       "0.36 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 7500-1",
+     "family": "ISO 7500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

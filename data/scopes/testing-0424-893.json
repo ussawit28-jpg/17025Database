@@ -1,0 +1,220 @@
+{
+ "id": 893,
+ "type": "testing",
+ "accreditation_no": "0424",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_460/4E2bHH3JcI-date_time20240419_100414.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_460/4E2bHH3JcI-date_time20240419_100414.pdf",
+  "sha256": "847c10d5f5da8bb1ac056cba3be8581ac3266851b978991b955ca67bd470a0d0",
+  "bytes": 87022
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0137",
+  "accreditation_no": "0424",
+  "issue_no": "3",
+  "valid_from": "25 มีนาคม พ.ศ. 2567",
+  "valid_to": "24 มกราคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งทอ (Textiles field)",
+   "product": "1. Woven and knitted fabrics",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Pilling\n- Dimensional change\n(washing test machine method)",
+     "method": "- JIS L 1076 : 2012\n(Method A)\n- JIS L 1096 : 2010 Clause 8.39\n(Method E)",
+     "standards": [
+      {
+       "raw": "JIS L 1076 : 2012",
+       "key": "JIS L1076",
+       "family": "JIS L1076",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS L 1096 : 2010",
+       "key": "JIS L1096",
+       "family": "JIS L1096",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS L1076",
+     "family": "JIS L1076",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L1096",
+     "family": "JIS L1096",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (Textiles field)",
+   "product": "2. Woven fabric",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Breaking strength and elongation\npercentage (strip method)\nMaximum 880 N (maximum 89.7 kgf)\n- Breaking strength and elongation\npercentage (grab method)\nMaximum 880 N (maximum 89.7 kgf)",
+     "method": "- JIS L 1096 : 2010 Clause 8.14\n(Method A) (Dry)\n- JIS L 1096 : 2010 Clause 8.14\n(Method B) (Dry)",
+     "standards": [
+      {
+       "raw": "JIS L 1096 : 2010",
+       "key": "JIS L1096",
+       "family": "JIS L1096",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tearing strength\nMaximum 15.7 N (Maximum 1600 gf)",
+     "method": "- JIS L 1096 : 2010 Clause 8.17\n(Method D)",
+     "standards": [
+      {
+       "raw": "JIS L 1096 : 2010",
+       "key": "JIS L1096",
+       "family": "JIS L1096",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Slippage resistance",
+     "method": "- JIS L 1096 : 2010 Clause 8.23\n(Method B)",
+     "standards": [
+      {
+       "raw": "JIS L 1096 : 2010",
+       "key": "JIS L1096",
+       "family": "JIS L1096",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS L1096",
+     "family": "JIS L1096",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (Textiles field)",
+   "product": "3. Knitted fabric",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Bursting strength",
+     "method": "- JIS L 1096 : 2010 Clause 8.18\n(Method A)",
+     "standards": [
+      {
+       "raw": "JIS L 1096 : 2010",
+       "key": "JIS L1096",
+       "family": "JIS L1096",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS L1096",
+     "family": "JIS L1096",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (Textiles field)",
+   "product": "4. Dyed textiles",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Colour fastness to washing and\nlaundering\n- Colour fastness to perspiration\n- Colour fastness to rubbing",
+     "method": "- JIS L 0844 : 2011\n(Method A–2)\n- JIS L 0848 : 2004\n- JIS L 0849 : 2013 type II\n(GAKUSIN type)",
+     "standards": [
+      {
+       "raw": "JIS L 0844 : 2011",
+       "key": "JIS L0844",
+       "family": "JIS L0844",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS L 0848 : 2004",
+       "key": "JIS L0848",
+       "family": "JIS L0848",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS L 0849 : 2013",
+       "key": "JIS L0849",
+       "family": "JIS L0849",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS L0844",
+     "family": "JIS L0844",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L0848",
+     "family": "JIS L0848",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L0849",
+     "family": "JIS L0849",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (Textiles field)",
+   "product": "5. Resin finished textiles",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Free formaldehyde\n• Limit of Quantitation\n0.015 absorbance\n• Limit of Quantitation\n10 µg/g",
+     "method": "- JIS L 1041 : 2011 (Method A)\n- JIS L 1041 : 2011 (Method B)",
+     "standards": [
+      {
+       "raw": "JIS L 1041 : 2011",
+       "key": "JIS L1041",
+       "family": "JIS L1041",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS L1041",
+     "family": "JIS L1041",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

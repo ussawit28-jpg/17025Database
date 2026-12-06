@@ -1,0 +1,108 @@
+{
+ "id": 583,
+ "type": "testing",
+ "accreditation_no": "1696",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-491/9kJxGnKRKR-date_time20230407_090443..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-491/9kJxGnKRKR-date_time20230407_090443..pdf",
+  "sha256": "02182080900aa05f28a44f3148d012fdd4c781e287e756f3ff9933e8015ae24e",
+  "bytes": 277629
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0157",
+  "accreditation_no": "1696",
+  "issue_no": "1",
+  "valid_from": "31 มีนาคม พ.ศ. 2566",
+  "valid_to": "30 มีนาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "แผงเซลล์แสงอาทิตย์ภาคพื้นดิน\nชนิดผลึกซิลิคอน (กำลังไฟฟ้าสูงสุด\nไม่เกิน 1 000 วัตต์)\n(Terrestrial photovoltaic modules: crystalline\nsilicon (Maximum power ≤ 1 000 W))",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Visual inspection (MQT 01)\n- Maximum power determination\n(MQT 02)",
+     "method": "- มอก. 61215 เล่ม 1-2561\n(TIS 61215 Part 1-2561 (2018))\n- มอก. 61215 เล่ม 1(1)-2561\n(TIS 61215 Part 1(1)-2561 (2018))\n- มอก. 61215 เล่ม 2-2561\n(TIS 61215 Part 2-2561 (2018))\n- IEC 61215-1 edition 1.0 :\n2016-03\n- IEC 61215-1-1 edition 1.0 :\n2016-03\n- IEC 61215-2 edition 1.0 :\n2016-03",
+     "standards": [
+      {
+       "raw": "มอก. 61215 เล่ม 1-2561 | TIS 61215 Part 1-2561 (2018)",
+       "key": "TIS 61215-1",
+       "family": "TIS 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 61215 เล่ม 1(1)-2561 | TIS 61215 Part 1(1)-2561 (2018)",
+       "key": "TIS 61215-1(1)",
+       "family": "TIS 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 61215 เล่ม 2-2561 | TIS 61215 Part 2-2561 (2018)",
+       "key": "TIS 61215-2",
+       "family": "TIS 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-1 edition 1.0 :\n2016-03",
+       "key": "IEC 61215-1",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-1-1 edition 1.0 :\n2016-03",
+       "key": "IEC 61215-1-1",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-2 edition 1.0 :\n2016-03",
+       "key": "IEC 61215-2",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 61215-1",
+     "family": "TIS 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61215-1(1)",
+     "family": "TIS 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61215-2",
+     "family": "TIS 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61215-1",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61215-1-1",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61215-2",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

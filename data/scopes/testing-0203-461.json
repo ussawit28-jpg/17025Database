@@ -1,0 +1,121 @@
+{
+ "id": 461,
+ "type": "testing",
+ "accreditation_no": "0203",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-332/oTUVMpyKEh-date_time20260823_090839.pdf/scope_KCET Issue.03.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-332/oTUVMpyKEh-date_time20260823_090839.pdf/scope_KCET Issue.03.pdf",
+  "sha256": "d128f6c3b9279e7e161dff9379cd56799485684f724c6a4280a86a5769e4c686",
+  "bytes": 68175
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0038",
+  "accreditation_no": "0203",
+  "issue_no": "3",
+  "valid_from": "6 มกราคม พ.ศ. 2566",
+  "valid_to": "5 มกราคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Printed circuit boards",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Environmental testing\n- Test A : Cold\n(-25) °C, (-40) °C and (-65) °C\n- Test B : Dry heat\n100 °C, 125 °C, 140 °C and 155 °C\n- Test Na : Rapid change of\ntemperature with prescribed time\nof transfer\n(-25) °C, (-40) °C and (-65) °C 100 °C,\n125 °C, 140 °C and 155 °C",
+     "method": "- IEC 60068-2-1 : Sixth Edition\n2007-03\n- IEC 60068-2-2 : Fifth Edition\n2007-07\n- IEC 60068-2-14 : Edition 6.0 :\n2009-01",
+     "standards": [
+      {
+       "raw": "IEC 60068-2-1",
+       "key": "IEC 60068-2-1",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60068-2-2",
+       "key": "IEC 60068-2-2",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60068-2-14",
+       "key": "IEC 60068-2-14",
+       "family": "IEC 60068",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Thermal stress, plated-through\nholes\n- Solderability, wave solder method\n- Microsectioning, manual and semi\nor automatic method\n- Acceptability of printed boards\nexcluding clause\n2.1, 4 and 5.2",
+     "method": "- IPC-TM-650 method number\n2.6.8 Rev. E, Date 05/04\n- IPC-TM-650 method number\n2.4.14.1 Date 3/79\n- IPC-TM-650 method number\n2.1.1 Rev. F, Date 6/15\n- IPC-A-600 Revision K, July 2020",
+     "standards": [
+      {
+       "raw": "IPC-TM-650 method number\n2.6.8",
+       "key": "IPC-TM-650 2.6.8",
+       "family": "IPC-TM-650",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IPC-TM-650 method number\n2.4.14.1",
+       "key": "IPC-TM-650 2.4.14.1",
+       "family": "IPC-TM-650",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IPC-TM-650 method number\n2.1.1",
+       "key": "IPC-TM-650 2.1.1",
+       "family": "IPC-TM-650",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "IPC-A-600 Revision K, July 2020",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60068-2-1",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-2",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60068-2-14",
+     "family": "IEC 60068",
+     "role": "หลัก"
+    },
+    {
+     "key": "IPC-TM-650 2.6.8",
+     "family": "IPC-TM-650",
+     "role": "หลัก"
+    },
+    {
+     "key": "IPC-TM-650 2.4.14.1",
+     "family": "IPC-TM-650",
+     "role": "หลัก"
+    },
+    {
+     "key": "IPC-TM-650 2.1.1",
+     "family": "IPC-TM-650",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

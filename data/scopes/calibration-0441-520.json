@@ -1,0 +1,305 @@
+{
+ "id": 520,
+ "type": "calibration",
+ "accreditation_no": "0441",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-327/tUFL4XPtJG-date_time20241126_111121.pdf/Calibration 0441 Issued no.1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-327/tUFL4XPtJG-date_time20241126_111121.pdf/Calibration 0441 Issued no.1.pdf",
+  "sha256": "509ef368289e2d87dc0ba170baec854d6f0fc74fbaba766c79a1f0095c69a457",
+  "bytes": 171621
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0098",
+  "accreditation_no": "0441",
+  "issue_no": "1",
+  "valid_from": "30 มกราคม พ.ศ. 2566",
+  "valid_to": "29 มกราคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. อุณหภูมิ (1. Temperature) 2. ไฟฟ้า (2. Electrical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature Indicator with sensor\nResistance thermometer\n-34 ºC to < 0 ºC\n0 ºC to 134 ºC\nThermocouple type K\n0 ºC to 50 ºC\n> 50 ºC to 100 ºC\nCentrifuge\n300 r/min to < 1 000 r/min\n1 000 r/min to 5 000 r/min\n> 5 000 r/min to 13 000 r/min",
+     "cmc": "0.040 ºC\n0.030 ºC\n0.40 ºC\n0.50 ºC\n1.2 r/min\n2.4 r/min\n2.5 r/min",
+     "method": "Comparison with\nstandard thermometer\nDirect measurement with\ndigital tachometer",
+     "lines": [
+      [
+       "Temperature Indicator with sensor",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "-34 ºC to < 0 ºC",
+       "0.040 ºC",
+       ""
+      ],
+      [
+       "0 ºC to 134 ºC",
+       "0.030 ºC",
+       ""
+      ],
+      [
+       "Thermocouple type K",
+       "",
+       ""
+      ],
+      [
+       "0 ºC to 50 ºC",
+       "0.40 ºC",
+       ""
+      ],
+      [
+       "> 50 ºC to 100 ºC",
+       "0.50 ºC",
+       ""
+      ],
+      [
+       "Centrifuge",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "300 r/min to < 1 000 r/min",
+       "1.2 r/min",
+       "digital tachometer"
+      ],
+      [
+       "1 000 r/min to 5 000 r/min",
+       "2.4 r/min",
+       ""
+      ],
+      [
+       "> 5 000 r/min to 13 000 r/min",
+       "2.5 r/min",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nstandard thermometer\nDirect measurement with\ndigital tachometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1. อุณหภูมิ (1. Temperature)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Temperature indicator with\nsensor\nResistance thermometer\n0 ºC to 120 ºC\nTemperature controlled\nenclosure\n-34 ºC to < 0 ºC\n0 ºC to 40 ºC\n-34 ºC to < 0 ºC\n0 ºC to 40 ºC\n> 40 ºC to 130 ºC\nAutoclave\n110 ºC to 134 ºC\nLiquid Bath\n30 ºC to 100 ºC",
+     "cmc": "0.050 ºC\n1.1 ºC\n0.66 ºC\n0.22 ºC\n0.29 ºC\n1.0 ºC\n0.88 ºC\n0.23 ºC",
+     "method": "Comparison with\nstandard thermometer\nDKD-R 5-7 : 2009\nMethod B\nTLAS G-20\nBS 2646-1\nASTM E715-80",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "0 ºC to 120 ºC",
+       "0.050 ºC",
+       ""
+      ],
+      [
+       "Temperature controlled",
+       "",
+       ""
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "-34 ºC to < 0 ºC",
+       "1.1 ºC",
+       "DKD-R 5-7 : 2009"
+      ],
+      [
+       "0 ºC to 40 ºC",
+       "0.66 ºC",
+       "Method B"
+      ],
+      [
+       "-34 ºC to < 0 ºC",
+       "0.22 ºC",
+       "TLAS G-20"
+      ],
+      [
+       "0 ºC to 40 ºC",
+       "0.29 ºC",
+       ""
+      ],
+      [
+       "> 40 ºC to 130 ºC",
+       "1.0 ºC",
+       ""
+      ],
+      [
+       "Autoclave",
+       "",
+       "BS 2646-1"
+      ],
+      [
+       "110 ºC to 134 ºC",
+       "0.88 ºC",
+       ""
+      ],
+      [
+       "Liquid Bath",
+       "",
+       "ASTM E715-80"
+      ],
+      [
+       "30 ºC to 100 ºC",
+       "0.23 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 5-7 : 2009",
+       "key": "DKD-R 5-7",
+       "family": "DKD-R 5",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS 2646-1",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E715-80",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nstandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 5-7",
+     "family": "DKD-R 5",
+     "role": "หลัก"
+    },
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. ไฟฟ้า (2. Electrical)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Centrifuge\n300 r/min to < 1 000 r/min\n1 000 r/min to 5 000 r/min\n> 5 000 r/min to 13 000 r/min",
+     "cmc": "1.2 r/min\n2.4 r/min\n2.5 r/min",
+     "method": "Direct measurement with\ndigital tachometer",
+     "lines": [
+      [
+       "Centrifuge",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "300 r/min to < 1 000 r/min",
+       "1.2 r/min",
+       "digital tachometer"
+      ],
+      [
+       "1 000 r/min to 5 000 r/min",
+       "2.4 r/min",
+       ""
+      ],
+      [
+       "> 5 000 r/min to 13 000 r/min",
+       "2.5 r/min",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\ndigital tachometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

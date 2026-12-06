@@ -1,0 +1,668 @@
+{
+ "id": 241,
+ "type": "testing",
+ "accreditation_no": "0654",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_298/EFgNaRKFTd-date_time20250312_090313.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_298/EFgNaRKFTd-date_time20250312_090313.pdf",
+  "sha256": "80adea5e588b0e0561247caea0ccc7902a64a9dbb3459a201558b73186d67cb9",
+  "bytes": 176777
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 8,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0167",
+  "accreditation_no": "0654",
+  "issue_no": "6",
+  "valid_from": "28 กุมภาพันธ์ พ.ศ. 2568",
+  "valid_to": "17 พฤศจิกายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. สายไฟฟ้าหุ้มฉนวนพอลิไวนิล\nคลอไรด์ แรงดันไฟฟ้าที่\nกำหนดไม่เกิน 450/750 โวลต์\n(Polyvinyl chloride insulated cables of\nrated voltages up to and including\n450/750 V)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ ยกเว้นรายการ\n(Full test except)\n• ความแข็งแรงทางกลของสายไฟฟ้าอ่อน\n(Mechanical properties of flexible cables)\n• การเร่งอายุการใช้งานของเปลือกโดย\nการจุ่มในน้ำมันแร่\n(Mechanical properties after immersion in\nmineral oil)\n• การทดสอบการดัดโค้งที่อุณหภูมิต่ำ\n(Bending test at low temperature)\n• ความยืดที่อุณหภูมิต่ำ\n(Elongation test at low temperature)\n• การทดสอบแรงกระแทกที่อุณหภูมิต่ำ\n(Impact test at low temperature)\n• ค่าเสถียรภาพทางอุณหภูมิต่ำสุดที่\n200 °C\n(Minimum thermal stability at 200 °C)",
+     "method": "- มอก. 11 เล่ม 1-2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 1-2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- สายไฟฟ้าไม่มีเปลือกสำหรับ\nงานติดตั้งยึดกับที่\n(Non-sheathed cables for fixed\nwiring)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ ยกเว้นรายการ\n(Full test except)\n• เสถียรภาพทางอุณหภูมิ\n(Thermal stability)\n• ความยืดหยุ่นและความทนต่อแรง\nกระแทกที่อุณหภูมิต่ำ\n(Elongation test at low temperature and\nImpact test at low temperature)",
+     "method": "- มอก. 11 เล่ม 1-2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n- มอก. 11 เล่ม 3-2553\n(TIS 11 Part 3-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 1-2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 3-2553 | TIS 11 Part 3-2553 (2010)",
+       "key": "TIS 11-3",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-3",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. สายไฟฟ้าหุ้มฉนวนพอลิไวนิล\nคลอไรด์ แรงดันไฟฟ้าที่\nกำหนดไม่เกิน 450/750 โวลต์ (Polyvinyl chloride insulated cables\nof rated voltages up to and including\n450/750 V)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- สายไฟฟ้ามีเปลือกสำหรับ\nงานติดตั้งยึดกับที่\n(Sheathed cables for fixed wiring)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ ยกเว้นรายการ\n(Full test except)\n• ความยืดหยุ่นและความทนต่อแรง\nกระแทกที่อุณหภูมิต่ำ\n(Elongation test at low temperature and\nImpact test at low temperature)",
+     "method": "- มอก. 11 เล่ม 1-2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n- มอก. 11 เล่ม 4-2553\n(TIS 11 Part 4-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 1-2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 4-2553 | TIS 11 Part 4-2553 (2010)",
+       "key": "TIS 11-4",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-4",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- สายอ่อน\n(Flexible cable (cords))",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ ยกเว้นรายการ\n(Full test except)\n• ความแข็งแรงทางกลของสายไฟฟ้า\nอ่อน\n(Mechanical properties of flexible cables)\n• การทดสอบที่อุณหภูมิต่ำ\n(Low temperature test)\n• การยืดหยุ่นและทนต่อแรงกระแทก\nที่อุณหภูมิต่ำ\n(Elongation test at low temperature and\nImpact test at low temperature)\n• เสถียรภาพทางความร้อน\n(Thermal stability test)",
+     "method": "- มอก. 11 เล่ม 1-2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n- มอก. 11 เล่ม 5-2553\n(TIS 11 Part 5-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 1-2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 5-2553 | TIS 11 Part 5-2553 (2010)",
+       "key": "TIS 11-5",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-5",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. สายไฟฟ้าหุ้มฉนวนพอลิไวนิล\nคลอไรด์ แรงดันไฟฟ้าที่\nกำหนดไม่เกิน 450/750 โวลต์ (Polyvinyl chloride insulated cables\nof rated voltages up to and including\n450/750 V)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- สายไฟฟ้ามีเปลือกสำหรับงาน\nทั่วไป\n(Sheathed cables for general\npurposes)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ทุกรายการทดสอบ ยกเว้นรายการ\n(Full test except)\n• การยืดหยุ่นและทนต่อแรงกระแทก\nที่อุณหภูมิต่ำ\n(Elongation test at low temperature and\nImpact test at low temperature)\n• ความแข็งแรงทางกลของสายไฟฟ้า\n(Mechanical properties of electric wires)",
+     "method": "- มอก. 11 เล่ม 1-2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n- มอก. 11 เล่ม 101-2559\n(TIS 11 Part 101-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 1-2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 101-2559 | TIS 11 Part 101-2559 (2016)",
+       "key": "TIS 11-101",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-101",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. สายไฟฟ้าอะลูมิเนียมหุ้มด้วย\nฉนวนโพลิไวนิลคลอไรด์\n(PVC insulated aluminum cables)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ทุกรายการทดสอบ ยกเว้นรายการ\n(Full test except)\n• ความทนต่อแสงอาทิตย์\n(Sunlight resistance test)",
+     "method": "- มอก. 293-2541\n(TIS 293-2541 (1998))",
+     "standards": [
+      {
+       "raw": "มอก. 293-2541 | TIS 293-2541 (1998)",
+       "key": "TIS 293",
+       "family": "TIS 293",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 293",
+     "family": "TIS 293",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. สายไฟฟ้าแรงดันสูงหุ้มด้วยฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่ 1\nกิโลโวลต์ ถึงไม่เกิน 30 กิโลโวลต์\n(Power cables with extruded\ninsulation and their accessories for\nrated voltages from 1 kV up to 30 kV)\n- Part 1: Cables for rated\nvoltages of 1 kV (Um = 1.2\nkV) and 3 kV (Um = 3.6 kV)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ทุกรายการทดสอบ ยกเว้นรายการ\n(Full test except)\n• Test on PVC insulation and\nsheaths and halogen free\nsheaths at low temperatures\n• Ozone resistance test for EPR\nand HEPR insulation\n• Oil immersion test for\nelastomeric sheaths\n• Water absorption test on\ninsulation\n• pH and conductivity test\n• Fluorine content test\n• Measurement of carbon black\ncontent of black PE\noversheaths\n• Determination of hardness of\nHEPR insulation\n• Determination of the elastic\nmodulus of HEPR insulation\n• Additional tests on halogen\nfree oversheaths",
+     "method": "- มอก. 2143-2546\n(TIS 2143-2546 (2003))\n- IEC 60502-1 Ed.1 (1997-04)\n- IEC 60502-2 Ed.1.1 (1998-11)\n- IEC 60502-4 Ed.1 (1997-03)\n- มอก. 2143 เล่ม 1-2567\n(TIS 2143 Part 1-2567 (2024))\n- IEC 60502-1 Edition 3.0\n2021-02",
+     "standards": [
+      {
+       "raw": "มอก. 2143-2546 | TIS 2143-2546 (2003)",
+       "key": "TIS 2143",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-1 Ed.1 | IEC 60502-1 Edition 3.0\n2021-02",
+       "key": "IEC 60502-1",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-2 Ed.1.1",
+       "key": "IEC 60502-2",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-4 Ed.1",
+       "key": "IEC 60502-4",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2143 เล่ม 1-2567 | TIS 2143 Part 1-2567 (2024)",
+       "key": "TIS 2143-1",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2143",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60502-1",
+     "family": "IEC 60502",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60502-2",
+     "family": "IEC 60502",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60502-4",
+     "family": "IEC 60502",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2143-1",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. สายไฟฟ้าแรงดันสูงหุ้มด้วยฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่ 1\nกิโลโวลต์ ถึงไม่เกิน 30 กิโลโวลต์ (Power cables with extruded\ninsulation and their accessories for\nrated voltages from 1 kV up to 30 kV)\n- Part 2: Cables for rated\nvoltages from 6 kV (Um =\n7.2 kV) up to 30 kV (Um =\n36 kV)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ทุกรายการทดสอบ ยกเว้นรายการ\n(Full test except)\n• Test on PVC insulation and\nsheaths at low temperatures\n• Ozone resistance test for EPR\nand HEPR insulation\n• Oil immersion test for\nelastomeric sheaths\n• Water absorption test on\ninsulation\n• Measurement of carbon black\ncontent of black PE\noversheaths\n• Thermal stability test for PVC\ninsulation\n• Determination of hardness of\nHEPR insulation\n• Determination of the elastic\nmodulus of HEPR insulation",
+     "method": "- มอก. 2143-2546\n(TIS 2143-2546 (2003))\n- IEC 60502-1 Ed.1 (1997-04)\n- IEC 60502-2 Ed.1.1 (1998-11)\n- IEC 60502-4 Ed.1 (1997-03)\n- มอก. 2143 เล่ม 2-2567\n(TIS 2143 Part 2-2567 (2024))\n- IEC 60502-2 Edition 3.0\n2014-02",
+     "standards": [
+      {
+       "raw": "มอก. 2143-2546 | TIS 2143-2546 (2003)",
+       "key": "TIS 2143",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-1 Ed.1",
+       "key": "IEC 60502-1",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-2 Ed.1.1 | IEC 60502-2 Edition 3.0\n2014-02",
+       "key": "IEC 60502-2",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-4 Ed.1",
+       "key": "IEC 60502-4",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2143 เล่ม 2-2567 | TIS 2143 Part 2-2567 (2024)",
+       "key": "TIS 2143-2",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2143",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60502-1",
+     "family": "IEC 60502",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60502-2",
+     "family": "IEC 60502",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60502-4",
+     "family": "IEC 60502",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2143-2",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. Power cables rated\n2000 volts or less for\nthe distribution of\nelectrical energy",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Conductor\n• Conductor size units\n• Conductor diameter\n• Conductor DC resistance per unit\nlength\n- Insulation\n• Insulation thicknesses\n• Insulation resistance\n- Jacket thickness\n- Tensile strength test\n- Elongation test\n- Electrical tests on completed cables\n• Voltage test\n• Insulation resistance\n- Heat shock test\n- Air oven aging test\n• Tensile strength test\n• Elongation test\n- Hot creep test\n- Vertical tray cable flame test",
+     "method": "- NEMA WC70/ICEA S-95-\n658-2009",
+     "standards": [
+      {
+       "raw": "NEMA WC70",
+       "key": "NEMA WC70",
+       "family": "NEMA WC70",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ICEA S-95-\n658-2009",
+       "key": "ICEA S-95-658",
+       "family": "ICEA S-95-658",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "NEMA WC70",
+     "family": "NEMA WC70",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICEA S-95-658",
+     "family": "ICEA S-95-658",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. สายไฟฟ้าอากาศตัวนำ\nอะลูมิเนียมหุ้มด้วยฉนวนและ\nเปลือกครอสลิงกด์พอลิ\nเอทิลีนสำหรับแรงดันไฟฟ้าที่\nกำหนด 25 กิโลโวลต์ และ\n35 กิโลโวลต์\n(Aluminum space aerial power\ncables with XLP insulated and\nsheathed for rated voltage 25 kV\nand 35 kV)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2341- 2564\n(TIS 2341- 2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 2341- 2564 | TIS 2341- 2564 (2021)",
+       "key": "TIS 2341",
+       "family": "TIS 2341",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2341",
+     "family": "TIS 2341",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. Cables",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Test on electric and optical fibre\ncables under fire conditions\n• Part 3-22 : Test for vertical flame\nspread of vertically-mounted\nbunched wires or cables –\nCategory A",
+     "method": "- IEC 60332-3-22 Edition 2.0\n2018-07",
+     "standards": [
+      {
+       "raw": "IEC 60332-3-22 Edition 2.0\n2018-07",
+       "key": "IEC 60332-3-22",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60332-3-22",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7. ตัวนำลวดกลมตีเกลียวร่วม\nศูนย์กลาง สำหรับสายไฟฟ้า\nเหนือดิน\n(Round wire concentric lay\noverhead electrical stranded\nconductor)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- สภาพนำไฟฟ้า\n(Conductivity)\n- พื้นที่หน้าตัด\n(Conductor diameter)\n- อัตราส่วนการตีเกลียว และทิศทางการ\nตีเกลียว\n(Lay ratio and strand direction)",
+     "method": "- มอก. 85-2548\n(TIS 85-2548 (2005))",
+     "standards": [
+      {
+       "raw": "มอก. 85-2548 | TIS 85-2548 (2005)",
+       "key": "TIS 85",
+       "family": "TIS 85",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 85",
+     "family": "TIS 85",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8. Polyethylene plastics\nextrusion materials for\nwire and cable",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Tensile stress at break and elongation\nat break",
+     "method": "- ASTM D 1248-16",
+     "standards": [
+      {
+       "raw": "ASTM D 1248-16",
+       "key": "ASTM D1248",
+       "family": "ASTM D1248",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1248",
+     "family": "ASTM D1248",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "9. Thermoplastic\npolyethylene insulation\nfor electrical wire and\ncable",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Thickness of insulation\n- DC voltage test\n(Cables rated at 5000 V or less)",
+     "method": "- ASTM D 1351-20",
+     "standards": [
+      {
+       "raw": "ASTM D 1351-20",
+       "key": "ASTM D1351",
+       "family": "ASTM D1351",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1351",
+     "family": "ASTM D1351",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "10. ตัวนำไฟฟ้าของสายไฟฟ้า\nหุ้มฉนวน\n(Conductors of insulated cable)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2427-2552\n(TIS 2427-2552 (2009))\n- IEC 60228 Edition 3.0\n2004-11",
+     "standards": [
+      {
+       "raw": "มอก. 2427-2552 | TIS 2427-2552 (2009)",
+       "key": "TIS 2427",
+       "family": "TIS 2427",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60228 Edition 3.0\n2004-11",
+       "key": "IEC 60228",
+       "family": "IEC 60228",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2427",
+     "family": "TIS 2427",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60228",
+     "family": "IEC 60228",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": 409,
+ "type": "calibration",
+ "accreditation_no": "0428",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-318/1ywbChQxcV-date_time20250424_040415.pdf/Calibration 0428 Issue no 1 (1).pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-318/1ywbChQxcV-date_time20250424_040415.pdf/Calibration 0428 Issue no 1 (1).pdf",
+  "sha256": "a88db4549023dd3b20046f6746c88fb80f29675977fce520cf636bd10c25b31d",
+  "bytes": 144191
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0014",
+  "accreditation_no": "0428",
+  "issue_no": "1",
+  "valid_from": "21 มิถุนายน พ.ศ. 2565",
+  "valid_to": "20 มิถุนายน พ.ศ. 2570",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, dial and digital caliper\nExternal measurement\n0 mm to 150 mm",
+     "cmc": "17 µm",
+     "method": "JIS B 7507 : 2016",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "JIS B 7507 : 2016"
+      ],
+      [
+       "External measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 150 mm",
+       "17 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

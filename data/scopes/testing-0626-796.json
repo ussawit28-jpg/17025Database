@@ -1,0 +1,71 @@
+{
+ "id": 796,
+ "type": "testing",
+ "accreditation_no": "0626",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_046/roJkecDbKu-date_time20250827_090837.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_046/roJkecDbKu-date_time20250827_090837.pdf",
+  "sha256": "4940ff07691108fa0826e5684b6f2378d2c53d30cd18253f34ed6b0d07e082d2",
+  "bytes": 98979
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0020",
+  "accreditation_no": "0626",
+  "issue_no": "3",
+  "valid_from": "25 กรกฎาคม พ.ศ. 2568",
+  "valid_to": "7 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "1. Metal and coated metal\nspecimens",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Neutral salt spray tests",
+     "method": "- ISO 9227:2022",
+     "standards": [
+      {
+       "raw": "ISO 9227:2022",
+       "key": "ISO 9227",
+       "family": "ISO 9227",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Salt spray (fog) test",
+     "method": "- ASTM B117-19",
+     "standards": [
+      {
+       "raw": "ASTM B117-19",
+       "key": "ASTM B117",
+       "family": "ASTM B117",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 9227",
+     "family": "ISO 9227",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM B117",
+     "family": "ASTM B117",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3419 @@
+{
+ "id": 174,
+ "type": "testing",
+ "accreditation_no": "0207",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_237/sz3mQzqvQQ-date_time20260324_040316.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_237/sz3mQzqvQQ-date_time20260324_040316.pdf",
+  "sha256": "9e7018c8cdedf366800bebcef32518b8d0ee2f9b1a9525419080b1c6df73fffc",
+  "bytes": 558617
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 49,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0022",
+  "accreditation_no": "0207",
+  "issue_no": "10",
+  "valid_from": "23 กุมภาพันธ์ พ.ศ. 2569",
+  "valid_to": "17 พฤษภาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. Water\n- Surface water\n- Ground water",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Heavy metals",
+     "method": "- UAE.TP.HEM.005,",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "UAE.TP.HEM.005,",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Copper (Cu)\n0.025 mg/L to 20.0 mg/L",
+     "method": "UAE.TP.HEM.003 based on\nStandard Methods for the\nExamination of Water and",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "UAE.TP.HEM.003 based on\nStandard Methods for the\nExamination of Water and",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Nickel (Ni)\n0.050 mg/L to 20.0 mg/L",
+     "method": "Wastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Wastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Zinc (Zn)\n0.025 mg/L to 20.0 mg/L",
+     "method": "part 3030 E and part 3111 B",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "part 3030 E and part 3111 B",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Chromium (Cr)\n0.050 mg/L to 20.0 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Cadmium (Cd)\n0.010 mg/L to 20.0 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Lead (Pb)\n0.100 mg/L to 20.0 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Manganese (Mn)\n0.025 mg/L to 20.0 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Iron (Fe)\n0.050 mg/L to 20.0 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. Water - Surface water\n- Ground water",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Chloride (Cl-)\n2.0 mg/L to 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-CI- B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-CI- B",
+       "key": "APHA 4500CIB",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total hardness\n4.0 mg/L to 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 2340 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 2340 C",
+       "key": "APHA 2340C",
+       "family": "APHA 2340",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- pH\n2.0 to 12.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Sulfate (SO42-)\n4.0 mg/L to 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-SO42- E",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-SO42- E",
+       "key": "APHA 4500SO42E",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500CIB",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2340C",
+     "family": "APHA 2340",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500SO42E",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "-Surface water",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Total suspended solids (TSS)\n5.0 mg/L to 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. Water - Surface water",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Cyanide (CN-)\n• Cyanide (CN-)\n0.004 mg/L to 0.200 mg/L\n• Cyanide as HCN\n0.004 mg/L to 0.208 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-CN– C and\npart 4500-CN– E",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-CN",
+       "key": "APHA 4500CN",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500CN",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "- Ground water",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Volatile organic compounds\n(VOCs)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Benzene\n0.20 µg/L to 1 000 µg/L\n(0.000 2 mg/L to 1.00 mg/L)",
+     "method": "WEF, 24th Edition, 2023,\npart 6200 B",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "WEF, 24th Edition, 2023,\npart 6200 B",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Carbon Tetrachloride\n0.20 µg/L to 1 000 µg/L\n(0.000 2 mg/L to 1.00 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• 1,2-Dichloroethane\n0.20 µg/L to 1 000 µg/L\n(0.000 2 mg/L to 1.00 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• 1,1-Dichloroethylene\n(1,1-Dichloroethene)\n0.20 µg/L to 1 000 µg/L\n(0.000 2 mg/L to 1.00 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• cis-1,2-Dichloroethylene\n(cis-1,2-Dichloroethene)\n0.20 µg/L to 1 000 µg/L\n(0.000 2 mg/Lto 1.00 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. Water",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Volatile organic compounds\n(VOCs) (cont.)",
+     "method": "- Standard Methods for the\nExamination of Water and",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Methods for the\nExamination of Water and",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "- Ground water",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "• trans-1,2-Dichloroethylene\n(trans-1,2-Dichloroethene)\n0.20 µg/L to 1 000 µg/L\n(0.000 2 mg/L to 1.00 mg/L)",
+     "method": "Wastewater, APHA, AWWA, WEF,\n24th Edition, 2023,\npart 6200 B",
+     "standards": [
+      {
+       "raw": "APHA, AWWA, WEF,\n24th Edition, 2023,\npart 6200 B",
+       "key": "APHA 6200B",
+       "family": "APHA 6200",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Dichloromethane\n(Methylene Chloride)\n0.20 µg/L to 1 000 µg/L\n(0.000 2 mg/L to 1.00 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Ethylbenzene\n0.20 µg/L to 1 000 µg/L\n(0.0002 mg/L to 1.00 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Styrene\n0.20 µg/L to 1 000 µg/L\n(0.000 2 mg/L to 1.00 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Tetrachloroethylene\n(Tetrachloroethene)/\n(Perchloroethylene)\n0.20 µg/L to 1 000 µg/L\n(0.000 2 mg/L to 1.00 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Toluene\n0.20 µg/L to 1 000 µg/L\n(0.000 2 mg/L to 1.00 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Trichloroethylene\n(Trichloroethene)\n0.20 µg/L to 1 000 µg/L\n(0.000 2 mg/L to 1.00 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 6200B",
+     "family": "APHA 6200",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. Water - Ground water",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Volatile organic compounds\n(VOCs) (cont.)",
+     "method": "- Standard Methods for the\nExamination of Water and",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Methods for the\nExamination of Water and",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• 1,1,1-Trichloroethane\n0.20 µg/L to 1 000 µg/L\n(0.000 2 mg/L to 1.00 mg/L)",
+     "method": "Wastewater, APHA, AWWA, WEF,\n24th Edition, 2023,\npart 6200 B",
+     "standards": [
+      {
+       "raw": "APHA, AWWA, WEF,\n24th Edition, 2023,\npart 6200 B",
+       "key": "APHA 6200B",
+       "family": "APHA 6200",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• 1,1,2-Trichloroethane\n0.20 µg/L to 1 000 µg/L\n(0.000 2 mg/L to 1.00 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Total xylenes หรือ\nXylene (total)\n0.60 µg/L to 3 000 µg/L\n(0.000 6 mg/L to 3.00 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• o-Xylene\n0.20 µg/L to 1 000 µg/L\n(0.000 2 mg/L to 1.00 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• m,p-Xylene\n0.40 µg/L to 2 000 µg/L\n(0.000 4 mg/L to 2.00 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Cyanide (CN-)\n• Cyanide (CN-)\n0.004 mg/L to 0.200 mg/L\n(4.0 µg/L to 200 µg/L)\n• Cyanide as HCN\n0.004 mg/L to 0.208 mg/L\n(4.2 µg/L to 208 µg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-CN– C and\npart 4500-CN– E",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-CN",
+       "key": "APHA 4500CN",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 6200B",
+     "family": "APHA 6200",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500CN",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "2. Wastewater",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Heavy metals",
+     "method": "- UAE.TP.HEM.004 based on",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "UAE.TP.HEM.004 based on",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Copper (Cu)\n0.050 mg/L to 50.0 mg/L",
+     "method": "Standard Methods for the\nExamination of Water and",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Methods for the\nExamination of Water and",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Nickel (Ni)\n0.100 mg/L to 50.0 mg/L",
+     "method": "Wastewater, APHA, AWWA,",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Wastewater, APHA, AWWA,",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Zinc (Zn)\n0.050 mg/L to 50.0 mg/L",
+     "method": "WEF, 24th Edition, 2023,\npart 3030 E and part 3111 B",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "WEF, 24th Edition, 2023,\npart 3030 E and part 3111 B",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Chromium (Cr)\n0.100 mg/L to 50.0 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Cadmium (Cd)\n0.020 mg/L to 50.0 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Lead (Pb)\n0.200 mg/L to 50.0 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Manganese (Mn)\n0.050 mg/L to 50.0 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Iron (Fe)\n0.100 mg/L to 50.0 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Heavy metals",
+     "method": "- UAE.TP.HEM.008 based on",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "UAE.TP.HEM.008 based on",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Copper (Cu)\n0.010 mg/L to 50.0 mg/L",
+     "method": "Standard Methods for the\nExamination of Water and",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Methods for the\nExamination of Water and",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Nickel (Ni)\n0.010 mg/L to 50.0 mg/L",
+     "method": "Wastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Wastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Zinc (Zn)\n0.010 mg/L to 50.0 mg/L",
+     "method": "part 3030 F and part 3120 B",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "part 3030 F and part 3120 B",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Heavy metals (cont.)",
+     "method": "- UAE.TP.HEM.008 based on",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "UAE.TP.HEM.008 based on",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Chromium (Cr)\n0.010 mg/L to 50.0 mg/L",
+     "method": "Standard Methods for the\nExamination of Water and",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Methods for the\nExamination of Water and",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Cadmium (Cd)\n0.010 mg/L to 50.0 mg/L",
+     "method": "Wastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Wastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Lead (Pb)\n0.010 mg/L to 50.0 mg/L",
+     "method": "part 3030 F and part 3120 B",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "part 3030 F and part 3120 B",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Manganese (Mn)\n0.010 mg/L to 50.0 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Iron (Fe)\n0.010 mg/L to 50.0 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Heavy metals",
+     "method": "- UAE.TP.HEM.037 based on",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "UAE.TP.HEM.037 based on",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Copper (Cu)\n0.010 mg/L to 50.0 mg/L",
+     "method": "Standard Methods for the\nExamination of Water and",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Methods for the\nExamination of Water and",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Cadmium (Cd)\n0.010 mg/L to 50.0 mg/L",
+     "method": "Wastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Wastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Lead (Pb)\n0.010 mg/L to 50.0 mg/L",
+     "method": "part 3030 K and 3120 B",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "part 3030 K and 3120 B",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Silver (Ag)\n0.010 mg/L to 2.00 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Mercury\n2.00 µg/L to 10.0 µg/L\n(0.0020 mg/L to 0.0100 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 3112 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 3112 B",
+       "key": "APHA 3112B",
+       "family": "APHA 3112",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Chemical oxygen demand (COD)\n25.0 mg/L to 20 000 mg/L",
+     "method": "-Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 5220 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 5220 D",
+       "key": "APHA 5220D",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Chemical oxygen demand (COD)\n40.0 mg/L to 2 000 mg/L",
+     "method": "-Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 5220 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 5220 C",
+       "key": "APHA 5220C",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Total suspended solids (TSS)\n5.0 mg/L to 5 000 mg/L",
+     "method": "-Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Biochemical oxygen demand (BOD)\n2.0 mg/L to 10 000 mg/L",
+     "method": "-Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 5210 B and 4500-O G",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 5210 B a",
+       "key": "APHA 5210BA",
+       "family": "APHA 5210",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Oil and grease\n3 mg/L to 200 mg/L",
+     "method": "-Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 5520 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 5520 B",
+       "key": "APHA 5520B",
+       "family": "APHA 5520",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- pH\n2.0 to 12.0",
+     "method": "-Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "-Anionic surfactants as MBAS\n0.20 mg/L to 30.0 mg/L",
+     "method": "-Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 5540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 5540 C",
+       "key": "APHA 5540C",
+       "family": "APHA 5540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Fluoride (F-)\n0.20 mg/L to 100 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023, part\n4500-F- C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023, part\n4500-F- C",
+       "key": "APHA 4500FC",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Phenols\n0.100 mg/L to 1.00 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 5530 B and 5530 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 5530 B a",
+       "key": "APHA 5530BA",
+       "family": "APHA 5530",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Cyanide (CN-)\n• Cyanide (CN-)\n0.005 mg/L to 0.200 mg/L\n• Cyanide as HCN\n0.005 mg/L to 0.208 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-CN– C and\npart 4500-CN– E",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-CN",
+       "key": "APHA 4500CN",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Heavy metals\n• Arsenic (As)\n1.00 µg/L to 250 µg/L\n(0.0010 mg/L to 0.250 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 3114 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 3114 C",
+       "key": "APHA 3114C",
+       "family": "APHA 3114",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 3112B",
+     "family": "APHA 3112",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5220D",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5220C",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5210BA",
+     "family": "APHA 5210",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5520B",
+     "family": "APHA 5520",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5540C",
+     "family": "APHA 5540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500FC",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5530BA",
+     "family": "APHA 5530",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500CN",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 3114C",
+     "family": "APHA 3114",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "3. Seawater",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- Total mercury\n0.020 µg/L to 3.50 µg/L",
+     "method": "-US EPA Method 245.7,\nRevision 2.0, February 2005",
+     "standards": [
+      {
+       "raw": "US EPA Method 245.7",
+       "key": "US EPA 245.7",
+       "family": "US EPA 245.7",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Total mercury\n0.010 µg/L to 0.100 µg/L",
+     "method": "-US EPA Method 1631,\nRevision E, August 2002",
+     "standards": [
+      {
+       "raw": "US EPA Method 1631",
+       "key": "US EPA 1631",
+       "family": "US EPA 1631",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Phytoplankton\n• Chaetoceros spp.\n(Natural Units/mL)\n•Pseudo-nitzschia spp.\n(Cells/mL)\n•Pseudo-nitzschia sp.\n(Cells/mL)",
+     "method": "-Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\nPart 10200 F",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\nPart 10200 F",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "US EPA 245.7",
+     "family": "US EPA 245.7",
+     "role": "หลัก"
+    },
+    {
+     "key": "US EPA 1631",
+     "family": "US EPA 1631",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "4. Sludge",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- Heavy metals",
+     "method": "- US EPA Method 3050B,",
+     "standards": [
+      {
+       "raw": "US EPA Method 3050B",
+       "key": "US EPA 3050B",
+       "family": "US EPA 3050B",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• Barium (Ba)\n5.00 mg/kg to 10 000 mg/kg",
+     "method": "Revision 2 :1996 and\nUS EPA Method 6010D,",
+     "standards": [
+      {
+       "raw": "US EPA Method 6010D",
+       "key": "US EPA 6010D",
+       "family": "US EPA 6010D",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• Cadmium (Cd)\n5.00 mg/kg to 10 000 mg/kg",
+     "method": "Revision 5:2018",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Revision 5:2018",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• Chromium (Cr)\n5.00 mg/kg to 10 000 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• Cobalt (Co)\n5.00 mg/kg to 10 000 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Heavy metals",
+     "method": "- US EPA Method 3050B,",
+     "standards": [
+      {
+       "raw": "US EPA Method 3050B",
+       "key": "US EPA 3050B",
+       "family": "US EPA 3050B",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• Copper (Cu)\n5.00 mg/kg to 10 000 mg/kg",
+     "method": "Revision 2 :1996 and\nUS EPA Method 6010D,",
+     "standards": [
+      {
+       "raw": "US EPA Method 6010D",
+       "key": "US EPA 6010D",
+       "family": "US EPA 6010D",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• Nickel (Ni)\n5.00 mg/kg to 10 000 mg/kg",
+     "method": "Revision 5:2018",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Revision 5:2018",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• Lead (Pb)\n5.00 mg/kg to 10 000 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• Zinc (Zn)\n5.00 mg/kg to 10 000 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "US EPA 3050B",
+     "family": "US EPA 3050B",
+     "role": "หลัก"
+    },
+    {
+     "key": "US EPA 6010D",
+     "family": "US EPA 6010D",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "5. Soil",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- Volatile organic compounds\n(VOCs)",
+     "method": "- US EPA Method 5021A,\nRevision 2 :2014 and",
+     "standards": [
+      {
+       "raw": "US EPA Method 5021A",
+       "key": "US EPA 5021A",
+       "family": "US EPA 5021A",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• 1,1-Dichloroethene\n(1,1-Dichloroethylene)\n0.002 mg/kg to 0.400 mg/kg",
+     "method": "US EPA Method 8260D,\nRevision 4 :2018",
+     "standards": [
+      {
+       "raw": "US EPA Method 8260D",
+       "key": "US EPA 8260D",
+       "family": "US EPA 8260D",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• Methylene chloride\n(Dichloromethane)\n0.002 mg/kg to 0.400 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• trans-1,2-Dichloroethene\n(trans-1,2-Dichloroethylene)\n0.001 mg/kg to 0.200 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Volatile organic compounds\n(VOCs) (cont.)",
+     "method": "- US EPA Method 5021A,\nRevision 2 :2014 and",
+     "standards": [
+      {
+       "raw": "US EPA Method 5021A",
+       "key": "US EPA 5021A",
+       "family": "US EPA 5021A",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• cis-1,2-Dichloroethene\n(cis-1,2-Dichloroethylene)\n0.001 mg/kg to 0.200 mg/kg",
+     "method": "US EPA Method 8260D,\nRevision 4 :2018",
+     "standards": [
+      {
+       "raw": "US EPA Method 8260D",
+       "key": "US EPA 8260D",
+       "family": "US EPA 8260D",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• 1,1,1-Trichloroethane\n0.001 mg/Kg to 0.200 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Carbon tetrachloride\n0.002 mg/kg to 0.400 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Benzene\n0.001 mg/kg to 0.200 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• 1,2-Dichloroethane\n0.001 mg/kg to 0.200 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Trichloroethene\n(Trichloroethylene)\n0.001 mg/kg to 0.200 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Toluene\n0.001 mg/kg to 0.200 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• 1,1,2-Trichloroethane\n0.001 mg/kg to 0.200 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Volatile organic compounds\n(VOCs) (cont.)",
+     "method": "- US EPA Method 5021A,\nRevision 2 :2014 and",
+     "standards": [
+      {
+       "raw": "US EPA Method 5021A",
+       "key": "US EPA 5021A",
+       "family": "US EPA 5021A",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• Tetrachloroethene\n(Tetrachloroethylene)\n0.001 mg/kg to 0.200 mg/kg",
+     "method": "US EPA Method 8260D,\nRevision 4 :2018",
+     "standards": [
+      {
+       "raw": "US EPA Method 8260D",
+       "key": "US EPA 8260D",
+       "family": "US EPA 8260D",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• Ethylbenzene\n0.001 mg/kg to 0.200 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• m, p-Xylene\n0.002 mg/kg to 0.400 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• o-Xylene\n0.001 mg/kg to 0.200 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• Styrene\n0.001 mg/kg to 0.200 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• Total Xylenes หรือ Xylene\n(total)\n0.003 mg/kg to 0.600 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "US EPA 5021A",
+     "family": "US EPA 5021A",
+     "role": "หลัก"
+    },
+    {
+     "key": "US EPA 8260D",
+     "family": "US EPA 8260D",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "6. Ambient",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- Total suspended particulate\nmatter (TSP)\n2.0 µg/m3 to 750 µg/m3\n(0.002 mg/m3 to 0.750 mg/m3)",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR chapter\nI-part 50 appendix B, Reference\nMethod for the Determination\nof Suspended Particulate\nMatter in the Atmosphere\n(High-Volume method)\nRevised as of July 1, 2021",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "US EPA, Code of Federal\nRegulations, 40 CFR chapter\nI-part 50 appendix B, Reference\nMethod for the Determination\nof Suspended Particulate\nMatter in the Atmosphere\n(High-Volume method)\nRevised as of July 1, 2021",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- Particulate matter as PM10\n2.7 µg/m3 to 300 µg/m3\n(0.003 mg/m3 to 0.300 mg/m3)",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR chapter\nI-part 50 appendix J, Reference\nMethod for the Determination\nof Particulate Matter as PM10 in\nthe Atmosphere\n(High-Volume method)\nRevised as of July 1, 2021",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "US EPA, Code of Federal\nRegulations, 40 CFR chapter\nI-part 50 appendix J, Reference\nMethod for the Determination\nof Particulate Matter as PM10 in\nthe Atmosphere\n(High-Volume method)\nRevised as of July 1, 2021",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- Fine particulate matter as PM2.5\n2.00 µg/m3 to 200 µg/m3\n(0.002 mg/m3 to 0.200 mg/m3)",
+     "method": "- US EPA, Code of Federal\nRegulation, 40 CFR Chapter\nI -Part 50, Appendix L,\nReference Method for the\nDetermination of Fine\nParticulate Matter As PM2.5\nin the Atmosphere Revised\nas of October 15, 2021",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "US EPA, Code of Federal\nRegulation, 40 CFR Chapter\nI -Part 50, Appendix L,\nReference Method for the\nDetermination of Fine\nParticulate Matter As PM2.5\nin the Atmosphere Revised\nas of October 15, 2021",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- Volatile organic compounds\n(VOCs)",
+     "method": "- UAE.TP.TOX.003 based on\nU.S.EPA, Compendium Method",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "UAE.TP.TOX.003 based on\nU.S.EPA, Compendium Method",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Benzene\n0.08 ppbv to 25 ppbv\n(0.26 µg/m3 to 79.9µg/m3)",
+     "method": "TO-15, 2nd edition, January\n1999",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TO-15, 2nd edition, January\n1999",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Bromodichloromethane\n0.08 ppbv to 25 ppbv\n(0.53 µg/m3 to 166 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Bromoform\n0.08 ppbv to 25 ppbv\n(0.82 µg/m3 to 256 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Bromomethane\n0.08 ppbv to 25 ppbv\n(0.31 µg/m3 to 96.1 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- Volatile organic compounds\n(VOCs) (cont.)",
+     "method": "- UAE.TP.TOX.003 based on\nU.S.EPA, Compendium Method",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "UAE.TP.TOX.003 based on\nU.S.EPA, Compendium Method",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "• Carbon Disulfide\n0.08 ppbv to 25 ppbv\n(0.25 µg/m3 to 77.7 µg/m3)",
+     "method": "TO-15, 2nd edition, January\n1999",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TO-15, 2nd edition, January\n1999",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "• Carbon Tetrachloride\n0.08 ppbv to 25 ppbv\n(0.50 µg/m3 to 155 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "• Chlorobenzene\n0.08 ppbv to 25 ppbv\n(0.37 µg/m3 to 115 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "• Chloroform\n0.08 ppbv to 25 ppbv\n(0.39 µg/m3 to 121 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "• 1,2-Dichlorobenzene\n0.08 ppbv to 25 ppbv\n(0.48 µg/m3 to 149 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "• 1,3-Dichlorobenzene\n0.08 ppbv to 25 ppbv\n(0.48 µg/m3 to 149 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "• 1,1-Dichloroethane\n0.08 ppbv to 25 ppbv\n(0.32 µg/m3 to 100 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- Volatile organic compounds\n(VOCs) (cont.)",
+     "method": "- UAE.TP.TOX.003 based on\nU.S.EPA, Compendium",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "UAE.TP.TOX.003 based on\nU.S.EPA, Compendium",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "• 1,2-Dichloroethane\n0.08 ppbv to 25 ppbv\n(0.32 µg/m3 to 100 µg/m3)",
+     "method": "Method TO-15, 2nd edition,\nJanuary 1999",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Method TO-15, 2nd edition,\nJanuary 1999",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "• 1,2-Dibromoethane\n0.08 ppbv to 25 ppbv\n(0.61 µg/m3 to 190 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "• Freon-11\n(Trichloromonofluoromethane)\n0.08 ppbv to 25 ppbv\n(0.44 µg/m3 to 139 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "• Freon-113\n(1,1,2-Trichloro-1,2,2-\nTrifluoroethane)\n0.08 ppbv to 25 ppbv\n(0.61 µg/m3 to 190 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "• Freon-114\n(1,2-Dichloro tetrafluoroethane)\n0.08 ppbv to 25 ppbv\n(0.56 µg/m3 to 174 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "• Pentane\n0.08 ppbv to 25 ppbv\n(0.24 µg/m3 to 73.6 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Volatile organic compounds\n(VOCs) (cont.)",
+     "method": "- UAE.TP.TOX.003 based on\nU.S.EPA, Compendium",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "UAE.TP.TOX.003 based on\nU.S.EPA, Compendium",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "• 1,1,2,2-Tetrachloroethane\n0.08 ppbv to 25 ppbv\n(0.54 µg/m3 to 170 µg/m3)",
+     "method": "Method TO-15, 2nd edition,\nJanuary 1999",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Method TO-15, 2nd edition,\nJanuary 1999",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "• Toluene\n0.08 ppbv to 25 ppbv\n(0.30 µg/m3 to 94.1 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "• Tetrachloroethylene\n0.08 ppbv to 25 ppbv\n(0.54 µg/m3 to 168 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "• Trichloroethylene\n0.08 ppbv to 25 ppbv\n(0.43 µg/m3 to 133 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "• 1,1,1-Trichloroethane\n0.08 ppbv to 25 ppbv\n(0.43 µg/m3 to 135 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "• Chloromethane\n0.08 ppbv to 25 ppbv\n(0.16 µg/m3 to 51.1 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "• Isobutene\n0.08 ppbv to 25 ppbv\n(0.18 µg/m3 to 57.3 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Volatile organic compounds\n(VOCs) (cont.)",
+     "method": "- UAE.TP.TOX.003 based on\nU.S.EPA, Compendium",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "UAE.TP.TOX.003 based on\nU.S.EPA, Compendium",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "• Vinyl Chloride\n0.08 ppbv to 25 ppbv\n(0.20 µg/m3 to 63.4 µg/m3)",
+     "method": "Method TO-15, 2nd edition,\nJanuary 1999",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Method TO-15, 2nd edition,\nJanuary 1999",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "• 1,3-Butadiene\n0.08 ppbv to 25 ppbv\n(0.18 µg/m3 to 55.2µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "• Acetaldehyde\n0.08 ppbv to 25 ppbv\n(0.14 µg/m3 to 45.0 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "• Chloroethane\n0.08 ppbv to 25 ppbv\n(0.21 µg/m3 to 65.4 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "• Acrolein\n0.08 ppbv to 25 ppbv\n(0.18 µg/m3 to 57.3 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "• 1,1-Dichloroethene\n(1,1-Dichloroethylene)\n0.08 ppbv to 25 ppbv\n(0.31 µg/m3 to 98.2 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "• Acetone\n0.08 ppbv to 25 ppbv\n(0.19 µg/m3 to 59.4 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Volatile organic compounds\n(VOCs) (cont.)",
+     "method": "- UAE.TP.TOX.003 based on\nU.S.EPA, Compendium",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "UAE.TP.TOX.003 based on\nU.S.EPA, Compendium",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "• Methyl Iodide\n0.08 ppbv to 25 ppbv\n(0.46 µg/m3 to 145 µg/m3)",
+     "method": "Method TO-15, 2nd edition,\nJanuary 1999",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Method TO-15, 2nd edition,\nJanuary 1999",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "• Acetonitrile\n0.08 ppbv to 25 ppbv\n(0.13 µg/m3 to 41.9 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "• Methylene Chloride\n(Dichloromethane)\n0.08 ppbv to 25 ppbv\n(0.27 µg/m3 to 85.9 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "• Acrylonitrile\n0.08 ppbv to 25 ppbv\n(0.17 µg/m3 to 54.2 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "• Hexane\n0.08 ppbv to 25 ppbv\n(0.28 µg/m3 to 87.9 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "• cis-1,2-Dichloroethene\n(cis-1,2-Dichloroethylene)\n0.08 ppbv to 25 ppbv\n(0.31 µg/m3 to 98.2 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- Volatile organic compounds\n(VOCs) (cont.)",
+     "method": "- UAE.TP.TOX.003 based on\nU.S.EPA, Compendium",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "UAE.TP.TOX.003 based on\nU.S.EPA, Compendium",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "• Methyl Ethyl Ketone (MEK)\n0.08 ppbv to 25 ppbv\n(0.24 µg/m3 to 73.6 µg/m3)",
+     "method": "Method TO-15, 2nd edition,\nJanuary 1999",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Method TO-15, 2nd edition,\nJanuary 1999",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "• Cyclohexane\n0.08 ppbv to 25 ppbv\n(0.27 µg/m3 to 85.9 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "• 2-Pentanone\n0.08 ppbv to 25 ppbv\n(0.28 µg/m3 to 87.9 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "• 1,2-Dichloropropane\n0.08 ppbv to 25 ppbv\n(0.37 µg/m3 to 115 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "• 3-Pentanone\n0.08 ppbv to 25 ppbv\n(0.28 µg/m3 to 87.9 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "• 1,4-Dioxane\n0.08 ppbv to 25 ppbv\n(0.29 µg/m3 to 90.0 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "• trans-1,3-Dichloropropene\n0.08 ppbv to 25 ppbv\n(0.36 µg/m3 to 112 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "• 1,1,2-Trichloroethane\n0.08 ppbv to 25 ppbv\n(0.43 µg/m3 to 135 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "- Volatile organic compounds\n(VOCs) (cont.)",
+     "method": "- UAE.TP.TOX.003 based on\nU.S.EPA, Compendium",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "UAE.TP.TOX.003 based on\nU.S.EPA, Compendium",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "• 3-Hexanone\n0.08 ppbv to 25 ppbv\n(0.33 µg/m3 to 102 µg/m3)",
+     "method": "Method TO-15, 2nd edition,\nJanuary 1999",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Method TO-15, 2nd edition,\nJanuary 1999",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "• Ethylbenzene\n0.08 ppbv to 25 ppbv\n(0.35 µg/m3 to 108 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "• m,p-Xylene\n0.16 ppbv to 50 ppbv\n(0.70 µg/m3 to 217 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "• o-Xylene\n0.08 ppbv to 25 ppbv\n(0.35 µg/m3 to 108µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "• 1,4-Dichlorobenzene\n0.08 ppbv to 25 ppbv\n(0.48 µg/m3 to 149 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "• 1,2,3-Trimethylbenzene\n0.08 ppbv to 25 ppbv\n(0.39 µg/m3 to 123 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "• Benzyl Chloride\n0.08 ppbv to 25 ppbv\n(0.41 µg/m3 to 129 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "• Propanal\n0.08 ppbv to 25 ppbv\n(0.19 µg/m3 to 59.3 µg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "6. บรรยากาศ (ambient)",
+   "page": 23,
+   "rows": [
+    {
+     "page": 23,
+     "parameter": "- ค่าความเข้มกลิ่น\n(odour concentration)\n10 to 95",
+     "method": "-Japanese Industrial Standard\n(JIS) JIS Z 9080, 2004 Sensory\nAnalysis, Triangular Odour bag\n-Olfactory Measurement\nMethod in Japan, 1955.\n-กฎกระทรวง กำหนดมาตรฐานและ\nวิธีการตรวจสอบกลิ่นในอากาศ\nจากโรงงาน พ.ศ. 2548\n(Ministerial Regulation on Standards and\nMethods for Odor Measurement in Air\nEmissions from Factories, B.E. 2548 (2005))\n-กฎกระทรวง กำหนดมาตรฐานกลิ่น\nในอากาศจากโรงงาน พ.ศ. 2568\n(Ministerial Regulation on Ambient Air\nOdor Standards from Factories, B.E. 2568\n(2025))",
+     "standards": [
+      {
+       "raw": "JIS Z 9080",
+       "key": "JIS Z9080",
+       "family": "JIS Z9080",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Olfactory Measurement\nMethod in Japan, 1955.",
+       "kind": "description"
+      },
+      {
+       "text": "กฎกระทรวง กำหนดมาตรฐานและ\nวิธีการตรวจสอบกลิ่นในอากาศ\nจากโรงงาน พ.ศ. 2548\n(Ministerial Regulation on Standards and\nMethods for Odor Measurement in Air\nEmissions from Factories, B.E. 2548 (2005))",
+       "kind": "description"
+      },
+      {
+       "text": "กฎกระทรวง กำหนดมาตรฐานกลิ่น\nในอากาศจากโรงงาน พ.ศ. 2568\n(Ministerial Regulation on Ambient Air\nOdor Standards from Factories, B.E. 2568\n(2025))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "- ค่าความเข้มกลิ่น (ต่อ)\n(odour concentration) ((cont.))\n10 to 95",
+     "method": "- ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม เรื่อง กำหนดมาตรฐาน\nค่าความเข้มกลิ่นของอากาศเสีย\nที่ปล่อยทิ้งจากแหล่งกำเนิดมลพิษ\nพ.ศ. 2553\n(Notification of the Ministry of Natural\nResources and Environment on Odor\nIntensity Standards for Air Emissions from\nPollution Sources, B.E. 2553 (2010))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม เรื่อง กำหนดมาตรฐาน\nค่าความเข้มกลิ่นของอากาศเสีย\nที่ปล่อยทิ้งจากแหล่งกำเนิดมลพิษ\nพ.ศ. 2553\n(Notification of the Ministry of Natural\nResources and Environment on Odor\nIntensity Standards for Air Emissions from\nPollution Sources, B.E. 2553 (2010))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "method": "- ประกาศคณะกรรมการควบคุมมลพิษ\nเรื่อง วิธีตรวจวัดค่าความเข้มกลิ่น\nโดยการวิเคราะห์กลิ่นด้วยการดม\n(sensory test) และการขึ้นบัญชี\nรายชื่อผู้ทดสอบกลิ่นของกรมควบคุม\nมลพิษ กระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม พ.ศ. 2554\n(Notification of the Pollution Control\nCommittee on Methods for Measurement\nof Odor Intensity by Sensory Test and\nRegistration of Odor Panelists of the\nPollution Control Department, Ministry of\nNatural Resources and Environment, B.E.\n2554 (2011))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศคณะกรรมการควบคุมมลพิษ\nเรื่อง วิธีตรวจวัดค่าความเข้มกลิ่น\nโดยการวิเคราะห์กลิ่นด้วยการดม\n(sensory test) และการขึ้นบัญชี\nรายชื่อผู้ทดสอบกลิ่นของกรมควบคุม\nมลพิษ กระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม พ.ศ. 2554\n(Notification of the Pollution Control\nCommittee on Methods for Measurement\nof Odor Intensity by Sensory Test and\nRegistration of Odor Panelists of the\nPollution Control Department, Ministry of\nNatural Resources and Environment, B.E.\n2554 (2011))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "- ค่าความเข้มกลิ่น (ต่อ)\n(odour concentration) ((cont.))\n10 to 95",
+     "method": "-ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม เรื่อง กำหนดมาตรฐาน\nค่าความเข้มกลิ่นของอากาศเสีย\nที่ปล่อยทิ้งจากสถานเลี้ยงสัตว์\nพ.ศ. 2556\n(Notification of the Ministry of Natural\nResources and Environment on Odor\nIntensity Standards for Air Emissions from\nLivestock Facilities, B.E. 2556 (2013))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม เรื่อง กำหนดมาตรฐาน\nค่าความเข้มกลิ่นของอากาศเสีย\nที่ปล่อยทิ้งจากสถานเลี้ยงสัตว์\nพ.ศ. 2556\n(Notification of the Ministry of Natural\nResources and Environment on Odor\nIntensity Standards for Air Emissions from\nLivestock Facilities, B.E. 2556 (2013))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 25,
+     "method": "-ประกาศคณะกรรมการควบคุมมลพิษ\nเรื่อง การเก็บตัวอย่างกลิ่นที่ปล่อยทิ้ง\nจากสถานที่เลี้ยงสัตว์\nการตรวจวัดค่าความเข้มกลิ่นด้วยการดม\n(sensory test) และการขึ้นบัญชี\nรายชื่อผู้ทดสอบกลิ่นของกรมควบคุม\nมลพิษ กระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม พ.ศ. 2556\n(Notification of the Pollution Control\nCommittee on Odor Sampling from\nLivestock Facilities, Measurement of Odor\nIntensity by Sensory Test, and Registration\nof Odor Panelists of the Pollution Control\nDepartment, Ministry of Natural Resources\nand Environment, B.E. 2556 (2013))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศคณะกรรมการควบคุมมลพิษ\nเรื่อง การเก็บตัวอย่างกลิ่นที่ปล่อยทิ้ง\nจากสถานที่เลี้ยงสัตว์\nการตรวจวัดค่าความเข้มกลิ่นด้วยการดม\n(sensory test) และการขึ้นบัญชี\nรายชื่อผู้ทดสอบกลิ่นของกรมควบคุม\nมลพิษ กระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม พ.ศ. 2556\n(Notification of the Pollution Control\nCommittee on Odor Sampling from\nLivestock Facilities, Measurement of Odor\nIntensity by Sensory Test, and Registration\nof Odor Panelists of the Pollution Control\nDepartment, Ministry of Natural Resources\nand Environment, B.E. 2556 (2013))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- ค่าความเข้มกลิ่น (ต่อ)\n(odour concentration) ((cont.))\n10 to 95",
+     "method": "- ประกาศกระทรวง\nทรัพยากรธรรมชาติและสิ่งแวดล้อม\nเรื่อง กำหนดมาตรฐานค่าความเข้ม\nกลิ่นของอากาศเสีย\nที่ปล่อยทิ้งจากโรงงานผลิตยาง\nพ.ศ. 2562\n(Notification of the Ministry of Natural\nResources and Environment on Odor\nIntensity Standards for Air Emissions from\nRubber Manufacturing Plants, B.E. 2562\n(2019))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกระทรวง\nทรัพยากรธรรมชาติและสิ่งแวดล้อม\nเรื่อง กำหนดมาตรฐานค่าความเข้ม\nกลิ่นของอากาศเสีย\nที่ปล่อยทิ้งจากโรงงานผลิตยาง\nพ.ศ. 2562\n(Notification of the Ministry of Natural\nResources and Environment on Odor\nIntensity Standards for Air Emissions from\nRubber Manufacturing Plants, B.E. 2562\n(2019))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "-Volatile organic compounds\n(VOCs)\n• Benzene\n0.666 µg/m3 to 13.4 µg/m3",
+     "method": "- US EPA Method 325A,\nJanuary 14, 2019 / US EPA\nMethod 325B, January 14, 2019\n- ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม เรื่อง กำหนดมาตรฐาน\nควบคุมการปล่อยทิ้งอากาศเสียจาก\nโรงงานกลั่นน้ำมันปิโตรเลียม (ฉบับที่ 2)\nพ.ศ. 2567\n(Notification of the Ministry of Natural\nResources and Environment on Standards\nfor Control of Air Emissions from\nPetroleum Refineries (2nd Revision), B.E.\n2567 (2024))",
+     "standards": [
+      {
+       "raw": "US EPA Method 325A",
+       "key": "US EPA 325A",
+       "family": "US EPA 325A",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US EPA\nMethod 325B",
+       "key": "US EPA 325B",
+       "family": "US EPA 325B",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม เรื่อง กำหนดมาตรฐาน\nควบคุมการปล่อยทิ้งอากาศเสียจาก\nโรงงานกลั่นน้ำมันปิโตรเลียม (ฉบับที่ 2)\nพ.ศ. 2567\n(Notification of the Ministry of Natural\nResources and Environment on Standards\nfor Control of Air Emissions from\nPetroleum Refineries (2nd Revision), B.E.\n2567 (2024))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS Z9080",
+     "family": "JIS Z9080",
+     "role": "หลัก"
+    },
+    {
+     "key": "US EPA 325A",
+     "family": "US EPA 325A",
+     "role": "หลัก"
+    },
+    {
+     "key": "US EPA 325B",
+     "family": "US EPA 325B",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "7. Workplace",
+   "page": 27,
+   "rows": [
+    {
+     "page": 27,
+     "parameter": "- Total dust\n0.200 mg/m3 to 15.0 mg/m3",
+     "method": "- NIOSH manual of analytical\nmethod (NMAM), method\n0500, fourth edition,\n15th Aug, 1994",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "NIOSH manual of analytical\nmethod (NMAM), method\n0500, fourth edition,\n15th Aug, 1994",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "- Respirable dust\n0.010 mg/m3 to 5.00 mg/m3",
+     "method": "- NIOSH manual of analytical\nmethod (NMAM), method\n0600, fourth edition,\n15th Aug, 1994",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "NIOSH manual of analytical\nmethod (NMAM), method\n0600, fourth edition,\n15th Aug, 1994",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "-Nitrogen dioxide\n0.500 mg/m3 to 13.4 mg/m3\n(0.266 ppm to 7.11 ppm)",
+     "method": "- NIOSH Manual of Analytical\nMethods (NMAM), method\n6014, 4th Edition, 15 Aug, 1994",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "NIOSH Manual of Analytical\nMethods (NMAM), method\n6014, 4th Edition, 15 Aug, 1994",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "- Particulate Matter (PM2.5)\n7 µg/m3 to 2240 µg/m3\n(0.007 mg/m3 to 2.24 mg/m3)",
+     "method": "- US EPA, Compendium of\nMethods for the Determination\nof Air Pollutants in Indoor Air,\nMethod IP-10 A, April 1990",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "US EPA, Compendium of\nMethods for the Determination\nof Air Pollutants in Indoor Air,\nMethod IP-10 A, April 1990",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "Tap water",
+   "page": 28,
+   "rows": [
+    {
+     "page": 28,
+     "parameter": "-Chloride (CI-)\n2.0 mg/L to 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-CI- B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-CI- B",
+       "key": "APHA 4500CIB",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 28,
+     "parameter": "- Total hardness\n4.0 mg/L to 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 2340 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 2340 C",
+       "key": "APHA 2340C",
+       "family": "APHA 2340",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 28,
+     "parameter": "- Fluoride (F-)\n0.08 mg/L to 5.00 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-F- D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-F- D",
+       "key": "APHA 4500FD",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 28,
+     "parameter": "- Sulfate (SO42-)\n4.0 mg/L to 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-SO42- E",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-SO42- E",
+       "key": "APHA 4500SO42E",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 29,
+     "parameter": "- Trihalomethanes (THMs)",
+     "method": "- Standard Methods for the",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Methods for the",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 29,
+     "parameter": "• Bromodichloromethane\n1.0 µg/L to 200 µg/L\n(0.001 0 mg/L to 0.200 mg/L)",
+     "method": "Examination of Water and\nWastewater, APHA,\nAWWA, WEF, 24th Edition,\n2023, Part 6232 C",
+     "standards": [
+      {
+       "raw": "APHA,\nAWWA, WEF, 24th Edition,\n2023, Part 6232 C",
+       "key": "APHA 6232C",
+       "family": "APHA 6232",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 29,
+     "parameter": "• Dibromochloromethane\n1.0 µg/L to 200 µg/L\n(0.001 0 mg/L to 0.200 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 29,
+     "parameter": "• Bromoform\n1.0 µg/L to 200 µg/L\n(0.001 0 mg/L to 0.200 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 29,
+     "parameter": "• Chloroform\n1.0 µg/L to 200 µg/L\n(0.001 0 mg/L to 0.200 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 29,
+     "parameter": "- Color\n5.00 Pt-Co unit to 50.0 Pt-Co unit\n(5.00 Hazen unit to 50.0 Hazen unit)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 2120 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 2120 C",
+       "key": "APHA 2120C",
+       "family": "APHA 2120",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500CIB",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2340C",
+     "family": "APHA 2340",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500FD",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500SO42E",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 6232C",
+     "family": "APHA 6232",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2120C",
+     "family": "APHA 2120",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (food and food products field)",
+   "product": "Drinking water",
+   "page": 30,
+   "rows": [
+    {
+     "page": 30,
+     "parameter": "-Chloride (CI-)\n2.0 mg/L to 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-CI- B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-CI- B",
+       "key": "APHA 4500CIB",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 30,
+     "parameter": "- Total hardness\n4.0 mg/L to 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 2340 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 2340 C",
+       "key": "APHA 2340C",
+       "family": "APHA 2340",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 30,
+     "parameter": "- Fluoride (F-)\n0.08 mg/L to 5.00 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-F- D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-F- D",
+       "key": "APHA 4500FD",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 30,
+     "parameter": "- Sulfate (SO42-)\n4.0 mg/L to 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-SO42- E",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 4500-SO42- E",
+       "key": "APHA 4500SO42E",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 30,
+     "parameter": "- Color\n5.00 Pt-Co unit to 50.0 Pt-Co unit\n(5.00 Hazen unit to 50.0 Hazen unit)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 2120 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023,\npart 2120 C",
+       "key": "APHA 2120C",
+       "family": "APHA 2120",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500CIB",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2340C",
+     "family": "APHA 2340",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500FD",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500SO42E",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2120C",
+     "family": "APHA 2120",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1.บรรยากาศ\n(ambient)",
+   "page": 31,
+   "rows": [
+    {
+     "page": 31,
+     "parameter": "- ระดับเสียง (sound level)",
+     "method": "- ISO 1996-2: 2017",
+     "standards": [
+      {
+       "raw": "ISO 1996-2: 2017",
+       "key": "ISO 1996-2",
+       "family": "ISO 1996",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 31,
+     "parameter": "• ระดับเสียงเฉลี่ย\n(equivalent continuous sound pressure\nlevel; LAeq T)\n30 dB(A) to 120 dB(A)",
+     "method": "- ประกาศคณะกรรมการสิ่งแวดล้อม\nแห่งชาติ ฉบับที่ 15 (พ.ศ. 2540)\nเรื่อง กำหนดมาตรฐานระดับเสียง\nโดยทั่วไป ลงวันที่ 12 มีนาคม\nพ.ศ. 2540",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศคณะกรรมการสิ่งแวดล้อม\nแห่งชาติ ฉบับที่ 15 (พ.ศ. 2540)\nเรื่อง กำหนดมาตรฐานระดับเสียง\nโดยทั่วไป ลงวันที่ 12 มีนาคม\nพ.ศ. 2540",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 31,
+     "parameter": "• ระดับเสียงสูงสุด\n(maximum sound level; LAmax)\n30 dB(A) to 120 dB(A)",
+     "method": "(Notification of the National Environment\nBoard No. 15 (B.E. 2540) on Environmental\nNoise Standards, dated 12 March 1997)\n- ประกาศกรมควบคุมมลพิษ\n(พ.ศ. 2540) เรื่องวิธีการคำนวณ\nค่าระดับเสียง ลงวันที่ 11 สิงหาคม\nพ.ศ. 2540\n(Notification of the Pollution Control\nDepartment (B.E. 2540) on Methods for\nNoise Level Calculation, dated 11 August\n1997)\n- ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อมเรื่องกำหนดมาตรฐาน\nควบคุมระดับเสียงและความ\nสั่นสะเทือน ลงวันที่ 7 พฤศจิกายน\nพ.ศ. 2548\n(Notification of the Ministry of Natural\nResources and Environment on Standards\nfor Control of Noise and Vibration, dated 7\nNovember 2005)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "(Notification of the National Environment\nBoard No. 15 (B.E. 2540) on Environmental\nNoise Standards, dated 12 March 1997)",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศกรมควบคุมมลพิษ\n(พ.ศ. 2540) เรื่องวิธีการคำนวณ\nค่าระดับเสียง ลงวันที่ 11 สิงหาคม\nพ.ศ. 2540\n(Notification of the Pollution Control\nDepartment (B.E. 2540) on Methods for\nNoise Level Calculation, dated 11 August\n1997)",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อมเรื่องกำหนดมาตรฐาน\nควบคุมระดับเสียงและความ\nสั่นสะเทือน ลงวันที่ 7 พฤศจิกายน\nพ.ศ. 2548\n(Notification of the Ministry of Natural\nResources and Environment on Standards\nfor Control of Noise and Vibration, dated 7\nNovember 2005)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1996-2",
+     "family": "ISO 1996",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. บรรยากาศ (ambient)",
+   "page": 32,
+   "rows": [
+    {
+     "page": 32,
+     "parameter": "- ระดับเสียง (ต่อ)\n(sound level) ((cont.))",
+     "method": "- ประกาศกรมโรงงานอุตสาหกรรม\nเรื่อง วิธีการตรวจวัดระดับเสียงการ",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมโรงงานอุตสาหกรรม\nเรื่อง วิธีการตรวจวัดระดับเสียงการ",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 32,
+     "parameter": "• ระดับเสียงเฉลี่ย\n(equivalent continuous sound pressure\nlevel; LAeq T)\n30 dB(A) to 120 dB(A)",
+     "method": "รบกวน ระดับเสียงเฉลี่ย 24 ชั่วโมง\nและระดับเสียงสูงสุดที่เกิดจากการ\nประกอบกิจการโรงงาน พ.ศ. 2553\nลงวันที่ 20 ธันวาคม พ.ศ. 2553",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "รบกวน ระดับเสียงเฉลี่ย 24 ชั่วโมง\nและระดับเสียงสูงสุดที่เกิดจากการ\nประกอบกิจการโรงงาน พ.ศ. 2553\nลงวันที่ 20 ธันวาคม พ.ศ. 2553",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 32,
+     "parameter": "• ระดับเสียงสูงสุด\n(maximum sound level; LAmax)\n30 dB(A) to 120 dB(A)",
+     "method": "(Notification of the Department of Industrial\nWorks on Methods for Measurement of\nAnnoyance Noise Level, 24-Hour Equivalent\nContinuous Sound Level, and Maximum\nSound Level From Industrial Operations,\nB.E. 2553, dated 20 December 2010)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "(Notification of the Department of Industrial\nWorks on Methods for Measurement of\nAnnoyance Noise Level, 24-Hour Equivalent\nContinuous Sound Level, and Maximum\nSound Level From Industrial Operations,\nB.E. 2553, dated 20 December 2010)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 33,
+     "parameter": "- ระดับเสียง (ต่อ)\n(sound level) ((cont.))",
+     "method": "- ISO 1996-2: 2017\n- ประกาศคณะกรรมการสิ่งแวดล้อม",
+     "standards": [
+      {
+       "raw": "ISO 1996-2: 2017",
+       "key": "ISO 1996-2",
+       "family": "ISO 1996",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศคณะกรรมการสิ่งแวดล้อม",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 33,
+     "parameter": "• ระดับเสียงต่ำสุด\n(minimum sound level; LAmin)\n30.0 dB(A) to 120.0 dB(A)",
+     "method": "แห่งชาติ ฉบับที่ 15 (พ.ศ. 2540)\nเรื่อง กำหนดมาตรฐานระดับเสียง\nโดยทั่วไป ลงวันที่ 12 มีนาคม",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "แห่งชาติ ฉบับที่ 15 (พ.ศ. 2540)\nเรื่อง กำหนดมาตรฐานระดับเสียง\nโดยทั่วไป ลงวันที่ 12 มีนาคม",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 33,
+     "parameter": "• ระดับเสียงเปอร์เซ็นต์ไทล์ที่ N\n(percentile sound level; LAN)\n30.0 dB(A) to 120.0 dB(A)",
+     "method": "พ.ศ. 2540\n(Notification of the National Environment\nBoard No. 15 (B.E. 2540) on Environmental\nNoise Standards, dated 12 March 1997)\n- ประกาศกรมควบคุมมลพิษ\n(พ.ศ. 2540) เรื่องวิธีการคำนวณ\nค่าระดับเสียง ลงวันที่ 11 สิงหาคม\nพ.ศ. 2540\n(Notification of the Pollution Control\nDepartment (B.E. 2540) on Methods for\nNoise Level Calculation, dated 11 August\n1997))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "พ.ศ. 2540\n(Notification of the National Environment\nBoard No. 15 (B.E. 2540) on Environmental\nNoise Standards, dated 12 March 1997)",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศกรมควบคุมมลพิษ\n(พ.ศ. 2540) เรื่องวิธีการคำนวณ\nค่าระดับเสียง ลงวันที่ 11 สิงหาคม\nพ.ศ. 2540\n(Notification of the Pollution Control\nDepartment (B.E. 2540) on Methods for\nNoise Level Calculation, dated 11 August\n1997))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 34,
+     "parameter": "- ระดับเสียง (ต่อ)\n(sound level) ((cont.))",
+     "method": "- ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อมเรื่องกำหนดมาตรฐาน",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อมเรื่องกำหนดมาตรฐาน",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 34,
+     "parameter": "• ระดับเสียงต่ำสุด\n(minimum sound level; LAmin)\n30.0 dB(A) to 120.0 dB(A)",
+     "method": "ควบคุมระดับเสียงและความ\nสั่นสะเทือน ลงวันที่ 7 พฤศจิกายน",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ควบคุมระดับเสียงและความ\nสั่นสะเทือน ลงวันที่ 7 พฤศจิกายน",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 34,
+     "parameter": "• ระดับเสียงเปอร์เซ็นต์ไทล์ที่ N\n(percentile sound level; LAN)\n30.0 dB(A) to 120.0 dB(A)",
+     "method": "พ.ศ. 2548\n(Notification of the Ministry of Natural\nResources and Environment on Standards\nfor Control of Noise and Vibration, dated 7\nNovember 2005))\n- ประกาศกรมโรงงานอุตสาหกรรม\nเรื่อง วิธีการตรวจวัดระดับเสียงการ\nรบกวน ระดับเสียงเฉลี่ย 24 ชั่วโมง\nและระดับเสียงสูงสุดที่เกิดจากการ\nประกอบกิจการโรงงาน พ.ศ. 2553 ลง\nวันที่ 20 ธันวาคม พ.ศ. 2553\n(Notification of the Department of Industrial\nWorks on Methods for Measurement of\nAnnoyance Noise Level, 24-Hour Equivalent\nContinuous Sound Level, and Maximum\nSound Level From Industrial Operations,\nB.E. 2553, dated 20 December 2010))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "พ.ศ. 2548\n(Notification of the Ministry of Natural\nResources and Environment on Standards\nfor Control of Noise and Vibration, dated 7\nNovember 2005))",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศกรมโรงงานอุตสาหกรรม\nเรื่อง วิธีการตรวจวัดระดับเสียงการ\nรบกวน ระดับเสียงเฉลี่ย 24 ชั่วโมง\nและระดับเสียงสูงสุดที่เกิดจากการ\nประกอบกิจการโรงงาน พ.ศ. 2553 ลง\nวันที่ 20 ธันวาคม พ.ศ. 2553\n(Notification of the Department of Industrial\nWorks on Methods for Measurement of\nAnnoyance Noise Level, 24-Hour Equivalent\nContinuous Sound Level, and Maximum\nSound Level From Industrial Operations,\nB.E. 2553, dated 20 December 2010))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "- ระดับเสียงรบกวน\n(noise sound level)",
+     "method": "- ISO 1996-1: 2016\n- ประกาศคณะกรรมการสิ่งแวดล้อม",
+     "standards": [
+      {
+       "raw": "ISO 1996-1: 2016",
+       "key": "ISO 1996-1",
+       "family": "ISO 1996",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศคณะกรรมการสิ่งแวดล้อม",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "• ระดับเสียงพื้นฐานหรือระดับเสียง\nเปอร์เซ็นต์ไทล์ที่ 90\n(background sound level ; LA90)\n30.0 dB(A) to 120.0 dB(A)",
+     "method": "แห่งชาติ ฉบับที่ 29 (พ.ศ. 2550) เรื่อง\nค่าระดับเสียงรบกวน ลงวันที่ 29\nมิถุนายน พ.ศ. 2550\n(Notification of the National Environment Board",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "แห่งชาติ ฉบับที่ 29 (พ.ศ. 2550) เรื่อง\nค่าระดับเสียงรบกวน ลงวันที่ 29\nมิถุนายน พ.ศ. 2550\n(Notification of the National Environment Board",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "• ระดับเสียงขณะไม่มีการรบกวน\n(residual sound level; LAeq,T)\n30.0 dB(A) to 120.0 dB(A)",
+     "method": "No. 29 (B.E. 2550) on Annoyance Noise Levels,\ndated 29 June B.E. 2550 (2007))\n- ประกาศคณะกรรมการควบคุมมลพิษ",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "No. 29 (B.E. 2550) on Annoyance Noise Levels,\ndated 29 June B.E. 2550 (2007))",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศคณะกรรมการควบคุมมลพิษ",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "• ระดับเสียงขณะมีการรบกวน\n(rating level; LAeq,T)\n30.0 dB(A) to 120.0 dB(A)",
+     "method": "เรื่อง วิธีการตรวจวัดระดับเสียงพื้นฐาน\nระดับเสียงขณะไม่มีการรบกวน การ\nตรวจวัดและคำนวณระดับเสียงขณะมี",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "เรื่อง วิธีการตรวจวัดระดับเสียงพื้นฐาน\nระดับเสียงขณะไม่มีการรบกวน การ\nตรวจวัดและคำนวณระดับเสียงขณะมี",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "• ระดับการรบกวน\n0.8 dB(A) to 40.0 dB(A)",
+     "method": "การรบกวน และการคำนวณค่าระดับการ\nรบกวน และแบบบันทึกการตรวจวัดเสียง",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "การรบกวน และการคำนวณค่าระดับการ\nรบกวน และแบบบันทึกการตรวจวัดเสียง",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "method": "รบกวน ลงวันที่ 21 กันยายน พ.ศ. 2565\n(Notification of the Pollution Control\nCommittee on Methods for Measurement of\nBackground Sound Level, Residual Sound\nLevel, Measurement and Calculation of Rating\nLevel, Calculation of Annoyance Noise Level,\nand Measurement Record Forms, dated 21\nSeptember B.E. 2565 (2022))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "รบกวน ลงวันที่ 21 กันยายน พ.ศ. 2565\n(Notification of the Pollution Control\nCommittee on Methods for Measurement of\nBackground Sound Level, Residual Sound\nLevel, Measurement and Calculation of Rating\nLevel, Calculation of Annoyance Noise Level,\nand Measurement Record Forms, dated 21\nSeptember B.E. 2565 (2022))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1996-2",
+     "family": "ISO 1996",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1996-1",
+     "family": "ISO 1996",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. บรรยากาศ\n(ambient)",
+   "page": 37,
+   "rows": [
+    {
+     "page": 37,
+     "parameter": "- ความสั่นสะเทือน (vibration)",
+     "method": "DIN 45669-2:2010\n-",
+     "standards": [
+      {
+       "raw": "DIN 45669-2:2010",
+       "key": "DIN 45669-2",
+       "family": "DIN 45669",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 37,
+     "method": "DIN 4150-3:1999",
+     "standards": [
+      {
+       "raw": "DIN 4150-3:1999",
+       "key": "DIN 4150-3",
+       "family": "DIN 4150",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DIN 45669-2",
+     "family": "DIN 45669",
+     "role": "หลัก"
+    },
+    {
+     "key": "DIN 4150-3",
+     "family": "DIN 4150",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "2. พื้นที่ชุมชนโดยรอบสนามบิน (community areas in\nvicinity of airport)",
+   "page": 38,
+   "rows": [
+    {
+     "page": 38,
+     "parameter": "- ระดับเสียงอากาศยาน (ต่อ)\n(aircraft sound) ((cont.))",
+     "method": "- ประกาศกรมควบคุมมลพิษ (พ.ศ.2540)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมควบคุมมลพิษ (พ.ศ.2540)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "• ระดับเสียงเฉลี่ยกลางวันและกลางคืน\n(day-night average sound level; Ldn)\n30.0 dB(A) to 120.0 dB(A)",
+     "method": "เรื่องการคำนวณระดับเสียง ลงวันที่ 11\nสิงหาคม พ.ศ. 2540\n(Notification of the Pollution Control\nDepartment (B.E. 2540) on Noise Level\nCalculation, dated 11 August B.E. 2540\n(1997))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "เรื่องการคำนวณระดับเสียง ลงวันที่ 11\nสิงหาคม พ.ศ. 2540\n(Notification of the Pollution Control\nDepartment (B.E. 2540) on Noise Level\nCalculation, dated 11 August B.E. 2540\n(1997))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "3. สถานประกอบการ\n(workplace)",
+   "page": 38,
+   "rows": [
+    {
+     "page": 38,
+     "parameter": "- ระดับเสียง (sound level)",
+     "method": "- ประกาศกรมสวัสดิการและคุ้มครอง",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมสวัสดิการและคุ้มครอง",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "• ระดับเสียงเฉลี่ย\n(equivalent continuous sound pressure level;\nLAeqT)\n30.0 dB(A) to 120.0 dB(A)",
+     "method": "แรงงาน เรื่อง หลักเกณฑ์ วิธีการตรวจวัด\nและการวิเคราะห์สภาวะการทำงาน\nเกี่ยวกับระดับความร้อน แสงสว่าง\nหรือเสียง รวมทั้งระยะเวลาและประเภท",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "แรงงาน เรื่อง หลักเกณฑ์ วิธีการตรวจวัด\nและการวิเคราะห์สภาวะการทำงาน\nเกี่ยวกับระดับความร้อน แสงสว่าง\nหรือเสียง รวมทั้งระยะเวลาและประเภท",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "• ระดับเสียงสูงสุด\n(maximum sound level; LAmax)\n30.0 dB(A) to 120.0 dB(A)",
+     "method": "กิจการที่ต้องดำเนินการ ลงวันที่ 8\nกุมภาพันธ์ พ.ศ. 2561\n(Notification of the Department of Labour",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "กิจการที่ต้องดำเนินการ ลงวันที่ 8\nกุมภาพันธ์ พ.ศ. 2561\n(Notification of the Department of Labour",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "• ระดับเสียงต่ำสุด\n(minimum sound level ;LAmin)\n30.0 dB(A) to 120.0 dB(A)",
+     "method": "Protection and Welfare on Criteria, Methods\nfor Measurement, and Analysis of Working\nConditions Related to Heat, Light, or Noise",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Protection and Welfare on Criteria, Methods\nfor Measurement, and Analysis of Working\nConditions Related to Heat, Light, or Noise",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "• ระดับเสียงเปอร์เซ็นต์ไทล์ที่ N\n(percentile sound level;LAN)\n30.0 dB(A) to 120.0 dB(A)",
+     "method": "Levels, Including Duration and\nTypes of Establishments Required to\nComply, dated 8 February\nB.E. 2561 (2018))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Levels, Including Duration and\nTypes of Establishments Required to\nComply, dated 8 February\nB.E. 2561 (2018))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "3. สถานประกอบการ (workplace)",
+   "page": 39,
+   "rows": [
+    {
+     "page": 39,
+     "parameter": "- ระดับเสียง (ต่อ)\n(sound level) ((cont.))",
+     "method": "- กฎกระทรวง (กระทรวงแรงงาน) กำหนด\nมาตรฐานในการบริหารจัดการ และ",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "กฎกระทรวง (กระทรวงแรงงาน) กำหนด\nมาตรฐานในการบริหารจัดการ และ",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "• ระดับเสียงเฉลี่ย\n(equivalent continuous sound pressure level;\nLAeqT)\n30.0 dB(A) to 120.0 dB(A)",
+     "method": "ดำเนินการด้านความปลอดภัย\nอาชีวอนามัยและสภาพแวดล้อมในการ\nทำงานเกี่ยวกับความร้อน แสงสว่าง และ\nเสียง พ.ศ. 2559 ลงวันที่ 7 ตุลาคม พ.ศ.",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ดำเนินการด้านความปลอดภัย\nอาชีวอนามัยและสภาพแวดล้อมในการ\nทำงานเกี่ยวกับความร้อน แสงสว่าง และ\nเสียง พ.ศ. 2559 ลงวันที่ 7 ตุลาคม พ.ศ.",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "• ระดับเสียงสูงสุด\n(maximum sound level; LAmax)\n30.0 dB(A) to 120.0 dB(A)",
+     "method": "2559\n(Ministerial Regulation (Ministry of Labour) on",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "2559\n(Ministerial Regulation (Ministry of Labour) on",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "• ระดับเสียงต่ำสุด\n(minimum sound level ;LAmin)\n30.0 dB(A) to 120.0 dB(A)",
+     "method": "Standards for Administration and\nManagement of Occupational Safety,\nOccupational Health, and Working\nEnvironment Concerning Heat, Light, and",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standards for Administration and\nManagement of Occupational Safety,\nOccupational Health, and Working\nEnvironment Concerning Heat, Light, and",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "• ระดับเสียงเปอร์เซ็นต์ไทล์ที่ N\n(percentile sound level;LAN)",
+     "method": "Noise, B.E. 2559 (2016), dated 7 October B.E.\n2559 (2016))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Noise, B.E. 2559 (2016), dated 7 October B.E.\n2559 (2016))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 40,
+     "parameter": "- ระดับเสียงแบบติดตัวบุคคล\n(noise dose)",
+     "method": "- ประกาศกรมสวัสดิการและคุ้มครอง\nแรงงาน เรื่อง หลักเกณฑ์ วิธีการ",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมสวัสดิการและคุ้มครอง\nแรงงาน เรื่อง หลักเกณฑ์ วิธีการ",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 40,
+     "parameter": "• ระดับเสียงเฉลี่ยตลอดเวลาการทำงาน\n(time weighted average)\n40.0 dB(A) to 140.0 dB(A)",
+     "method": "ตรวจวัด และการวิเคราะห์สภาวะ\nการทำงานเกี่ยวกับระดับความร้อน\nแสงสว่าง หรือเสียง รวมทั้งระยะเวลา\nและประเภทกิจการที่ต้องดำเนินการ",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ตรวจวัด และการวิเคราะห์สภาวะ\nการทำงานเกี่ยวกับระดับความร้อน\nแสงสว่าง หรือเสียง รวมทั้งระยะเวลา\nและประเภทกิจการที่ต้องดำเนินการ",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 40,
+     "parameter": "• ระดับเสียงสูงสุด (peak)\n115.0 dB(A) to 143.0 dB(A)",
+     "method": "ลงวันที่ 8 กุมภาพันธ์ พ.ศ. 2561\n(Notification of the Department of Labour\nProtection and Welfare on Criteria,\nMethods for Measurement, and Analysis of\nWorking Conditions Related to Heat, Light,\nor Noise Levels, Including Duration and\nTypes of Establishments Required to\nComply, dated 8 February B.E. 2561\n(2018))\nกฎกระทรวง (กระทรวงแรงงาน)\n-\nกำหนดมาตรฐานในการบริหาร\nจัดการ และดำเนินการด้านความ\nปลอดภัย อาชีวอนามัยและ\nสภาพแวดล้อมในการทำงานเกี่ยวกับ\nความร้อน แสงสว่าง และเสียง พ.ศ.\n2559 ลงวันที่ 7 ตุลาคม พ.ศ. 2559\n(Ministerial Regulation (Ministry of Labour)\non Standards for Administration and\nManagement of Occupational Safety,\nOccupational Health, and Working\nEnvironment Concerning Heat, Light, and\nNoise, B.E. 2559 (2016), dated 7 October\nB.E. 2559 (2016))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ลงวันที่ 8 กุมภาพันธ์ พ.ศ. 2561\n(Notification of the Department of Labour\nProtection and Welfare on Criteria,\nMethods for Measurement, and Analysis of\nWorking Conditions Related to Heat, Light,\nor Noise Levels, Including Duration and\nTypes of Establishments Required to\nComply, dated 8 February B.E. 2561\n(2018))\nกฎกระทรวง (กระทรวงแรงงาน)",
+       "kind": "description"
+      },
+      {
+       "text": "กำหนดมาตรฐานในการบริหาร\nจัดการ และดำเนินการด้านความ\nปลอดภัย อาชีวอนามัยและ\nสภาพแวดล้อมในการทำงานเกี่ยวกับ\nความร้อน แสงสว่าง และเสียง พ.ศ.\n2559 ลงวันที่ 7 ตุลาคม พ.ศ. 2559\n(Ministerial Regulation (Ministry of Labour)\non Standards for Administration and\nManagement of Occupational Safety,\nOccupational Health, and Working\nEnvironment Concerning Heat, Light, and\nNoise, B.E. 2559 (2016), dated 7 October\nB.E. 2559 (2016))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 42,
+     "parameter": "- ความเข้มของแสงสว่าง (ต่อ)\n(light intensity) ((cont.))\n0 Lux to 20 000 Lux",
+     "method": "- กฎกระทรวง (กระทรวงแรงงาน)\nกำหนดมาตรฐานในการบริหารจัดการ\nและดำเนินการด้านความปลอดภัย\nอาชีวอนามัยและสภาพแวดล้อมในการ\nทำงานเกี่ยวกับความร้อน แสงสว่าง\nและเสียง พ.ศ. 2559 ลงวันที่ 7 ตุลาคม\nพ.ศ. 2559\n(Ministerial Regulation (Ministry of Labour)\non Standards for Administration and\nManagement of Occupational Safety,\nOccupational Health,\nand Working Environment Concerning Heat,\nLight, and Noise, B.E. 2559 (2016), dated\n7 October B.E. 2559 (2016))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "กฎกระทรวง (กระทรวงแรงงาน)\nกำหนดมาตรฐานในการบริหารจัดการ\nและดำเนินการด้านความปลอดภัย\nอาชีวอนามัยและสภาพแวดล้อมในการ\nทำงานเกี่ยวกับความร้อน แสงสว่าง\nและเสียง พ.ศ. 2559 ลงวันที่ 7 ตุลาคม\nพ.ศ. 2559\n(Ministerial Regulation (Ministry of Labour)\non Standards for Administration and\nManagement of Occupational Safety,\nOccupational Health,\nand Working Environment Concerning Heat,\nLight, and Noise, B.E. 2559 (2016), dated\n7 October B.E. 2559 (2016))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "3. สถานประกอบการ\n(workplace)",
+   "page": 43,
+   "rows": [
+    {
+     "page": 43,
+     "parameter": "- ระดับความร้อน (heat stress)",
+     "method": "- ประกาศกรมสวัสดิการและคุ้มครอง",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมสวัสดิการและคุ้มครอง",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 43,
+     "parameter": "• อุณหภูมิเวตบัลบ์โกลบ\nเฉลี่ย (WBGTavg)\n(wet bulb globe temperature average)\n20.0 °C to 40.0 °C\n• อุณหภูมิเวตบัลบ์โกลบ (WBGT)\n(wet bulb globe temperature)\n20.0 °C to 40.0 °C\n• อุณหภูมิกระเปาะเปียกตาม\nธรรมชาติ (NWB)\n(natural wet bulb temperature)\n20.0 °C to 40.0 °C\n• อุณหภูมิกระเปาะแห้ง (DB)\n(dry Bulb temperature)\n20.0°C to 40.0 °C\n• อุณหภูมิโกลบ (GT)\n(globe temperature)\n20.0 °C to 40.0 °C",
+     "method": "แรงงาน เรื่อง หลักเกณฑ์ วิธีการ\nตรวจวัด และการวิเคราะห์สภาวะการ\nทำงานเกี่ยวกับระดับความร้อน แสง\nสว่าง หรือเสียง รวมทั้ง ระยะเวลาและ\nประเภทกิจการที่ต้อง ดำเนินการ\nลงวันที่ 8 กุมภาพันธ์ พ.ศ. 2561\n(Notification of the Department of Labour\nProtection and Welfare on Criteria, Methods\nfor Measurement, and Analysis of Working\nConditions Related to Heat, Light, or Noise\nLevels, Including Duration and Types of\nEstablishments Required to Comply, dated 8\nFebruary B.E. 2561 (2018))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "แรงงาน เรื่อง หลักเกณฑ์ วิธีการ\nตรวจวัด และการวิเคราะห์สภาวะการ\nทำงานเกี่ยวกับระดับความร้อน แสง\nสว่าง หรือเสียง รวมทั้ง ระยะเวลาและ\nประเภทกิจการที่ต้อง ดำเนินการ\nลงวันที่ 8 กุมภาพันธ์ พ.ศ. 2561\n(Notification of the Department of Labour\nProtection and Welfare on Criteria, Methods\nfor Measurement, and Analysis of Working\nConditions Related to Heat, Light, or Noise\nLevels, Including Duration and Types of\nEstablishments Required to Comply, dated 8\nFebruary B.E. 2561 (2018))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "3. สถานประกอบการ (workplace)",
+   "page": 44,
+   "rows": [
+    {
+     "page": 44,
+     "parameter": "- ระดับความร้อน (ต่อ)\n(heat stress) ((cont.))",
+     "method": "- กฎกระทรวง (กระทรวงแรงงาน)\nกำหนดมาตรฐานในการบริหาร จัดการ",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "กฎกระทรวง (กระทรวงแรงงาน)\nกำหนดมาตรฐานในการบริหาร จัดการ",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 44,
+     "parameter": "• อุณหภูมิเวตบัลบ์โกลบ\nเฉลี่ย (WBGTavg)\n(wet bulb globe temperature average)\n20.0 °C to 40.0 °C\n• อุณหภูมิเวตบัลบ์โกลบ (WBGT)\n(wet bulb globe temperature)\n20.0 °C to 40.0 °C\n• อุณหภูมิกระเปาะเปียกตาม\nธรรมชาติ (NWB)\n(natural wet bulb temperature)\n20.0 °C to 40.0 °C\n• อุณหภูมิกระเปาะแห้ง (DB)",
+     "method": "และดำเนินการด้านความ ปลอดภัย อา\nชีวอนามัยและ สภาพแวดล้อมในการ\nทำงานเกี่ยวกับ ความร้อน แสงสว่าง\nและเสียง พ.ศ. 2559 ลงวันที่\n7 ตุลาคม พ.ศ. 2559\n(Ministerial Regulation (Ministry of Labour) on\nStandards for Administration and\nManagement of Occupational Safety,\nOccupational Health, and Working\nEnvironment Concerning Heat, Light, and\nNoise, B.E. 2559 (2016), dated 7 October B.E.\n2559 (2016))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "และดำเนินการด้านความ ปลอดภัย อา\nชีวอนามัยและ สภาพแวดล้อมในการ\nทำงานเกี่ยวกับ ความร้อน แสงสว่าง\nและเสียง พ.ศ. 2559 ลงวันที่\n7 ตุลาคม พ.ศ. 2559\n(Ministerial Regulation (Ministry of Labour) on\nStandards for Administration and\nManagement of Occupational Safety,\nOccupational Health, and Working\nEnvironment Concerning Heat, Light, and\nNoise, B.E. 2559 (2016), dated 7 October B.E.\n2559 (2016))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "4. Stack",
+   "page": 45,
+   "rows": [
+    {
+     "page": 45,
+     "parameter": "- Sulfur dioxide at actual oxygen\n45 ppm to 1 000 ppm",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR Part 60\nAppendix A, Method 6C,\nJuly 2021",
+     "standards": [
+      {
+       "raw": "40 CFR Part 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 45,
+     "parameter": "- Sulfur dioxide at 7% oxygen\n34 ppm to 2 355 ppm",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR Part 60\nAppendix A, Method 6C,\nJuly 2021",
+     "standards": [
+      {
+       "raw": "40 CFR Part 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 45,
+     "parameter": "- Oxide of nitrogen at actual oxygen\n45 ppm to 700 ppm",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR Part 60\nAppendix A, Method 7E,\nJuly 2021",
+     "standards": [
+      {
+       "raw": "40 CFR Part 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 45,
+     "parameter": "- Oxide of nitrogen at 7% oxygen\n34 ppm to 1 649 ppm",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR Part 60\nAppendix A, Method 7E,\nJuly 2021",
+     "standards": [
+      {
+       "raw": "40 CFR Part 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 45,
+     "parameter": "- Carbon monoxide at actual oxygen\n45 ppm to 1 200 ppm",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR Part 60\nAppendix A, Method 10,\nJuly 2021",
+     "standards": [
+      {
+       "raw": "40 CFR Part 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 45,
+     "parameter": "- Carbon monoxide at 7% oxygen\n34 ppm to 2 826 ppm",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR Part 60\nAppendix A, Method 10,\nJuly 2021",
+     "standards": [
+      {
+       "raw": "40 CFR Part 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CFR 60",
+     "family": "CFR 60",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "4. ปล่องระบายอากาศเสีย (stack)",
+   "page": 46,
+   "rows": [
+    {
+     "page": 46,
+     "parameter": "- ค่าความเข้มกลิ่น\n(odour concentration)\n10 to 54 000",
+     "method": "-Japanese Industrial Standard (JIS)\nJIS Z 9080, 2004 Sensory Analysis,\nTriangular Odour bag\n-Olfactory Measurement Method\nin Japan, 1955\n-กฎกระทรวง กำหนดมาตรฐานและ\nวิธีการตรวจสอบกลิ่นในอากาศ\nจากโรงงาน พ.ศ. 2548\n(Ministerial Regulation on Standards and\nMethods for Odor Measurement in Air\nEmissions from Factories, B.E. 2548 (2005))\n-กฎกระทรวง กำหนดมาตรฐานกลิ่นใน\nอากาศจากโรงงาน พ.ศ. 2568\n(Ministerial Regulation on Ambient Air Odor\nStandards from Factories, B.E. 2568 (2025))\n- ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม เรื่อง กำหนดมาตรฐาน\nค่าความเข้มกลิ่นของอากาศเสีย\nที่ปล่อยทิ้งจากแหล่งกำเนิดมลพิษ พ.ศ.\n2553\n(Notification of the Ministry of Natural\nResources and Environment on Odor\nIntensity Standards for Air Emissions from\nPollution Sources, B.E. 2553 (2010))",
+     "standards": [
+      {
+       "raw": "JIS Z 9080",
+       "key": "JIS Z9080",
+       "family": "JIS Z9080",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Japanese Industrial Standard (JIS)",
+       "kind": "description"
+      },
+      {
+       "text": "Olfactory Measurement Method\nin Japan, 1955",
+       "kind": "description"
+      },
+      {
+       "text": "กฎกระทรวง กำหนดมาตรฐานและ\nวิธีการตรวจสอบกลิ่นในอากาศ\nจากโรงงาน พ.ศ. 2548\n(Ministerial Regulation on Standards and\nMethods for Odor Measurement in Air\nEmissions from Factories, B.E. 2548 (2005))",
+       "kind": "description"
+      },
+      {
+       "text": "กฎกระทรวง กำหนดมาตรฐานกลิ่นใน\nอากาศจากโรงงาน พ.ศ. 2568\n(Ministerial Regulation on Ambient Air Odor\nStandards from Factories, B.E. 2568 (2025))",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม เรื่อง กำหนดมาตรฐาน\nค่าความเข้มกลิ่นของอากาศเสีย\nที่ปล่อยทิ้งจากแหล่งกำเนิดมลพิษ พ.ศ.\n2553\n(Notification of the Ministry of Natural\nResources and Environment on Odor\nIntensity Standards for Air Emissions from\nPollution Sources, B.E. 2553 (2010))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS Z9080",
+     "family": "JIS Z9080",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "4. ปล่องระบายอากาศเสีย (Stack)",
+   "page": 47,
+   "rows": [
+    {
+     "page": 47,
+     "parameter": "- ค่าความเข้มกลิ่น (ต่อ)\n(odour concentration) ((cont.))\n10 to 54 000",
+     "method": "- ประกาศคณะกรรมการควบคุมมลพิษ\nเรื่อง วิธีตรวจวัดค่าความเข้มกลิ่น\nโดยการวิเคราะห์กลิ่นด้วยการดม\n(sensory test) และการขึ้นบัญชีรายชื่อ\nผู้ทดสอบกลิ่นของกรมควบคุมมลพิษ\nกระทรวงทรัพยากรธรรมชาติและ\nสิ่งแวดล้อม พ.ศ. 2554\n(Notification of the Pollution Control\nCommittee on Methods for Measurement of\nOdor Intensity by Sensory Test and\nRegistration of Odor Panelists of the Pollution\nControl Department, Ministry of Natural\nResources and Environment, B.E. 2554 (2011))\n- ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม เรื่อง กำหนดมาตรฐาน\nค่าความเข้มกลิ่นของอากาศเสีย\nที่ปล่อยทิ้งจากโรงงานผลิตยาง\nพ.ศ. 2562\n(Notification of the Ministry of Natural\nResources and Environment on Odor\nIntensity Standards for Air Emissions from\nRubber Manufacturing Plants, B.E. 2562\n(2019))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศคณะกรรมการควบคุมมลพิษ\nเรื่อง วิธีตรวจวัดค่าความเข้มกลิ่น\nโดยการวิเคราะห์กลิ่นด้วยการดม\n(sensory test) และการขึ้นบัญชีรายชื่อ\nผู้ทดสอบกลิ่นของกรมควบคุมมลพิษ\nกระทรวงทรัพยากรธรรมชาติและ\nสิ่งแวดล้อม พ.ศ. 2554\n(Notification of the Pollution Control\nCommittee on Methods for Measurement of\nOdor Intensity by Sensory Test and\nRegistration of Odor Panelists of the Pollution\nControl Department, Ministry of Natural\nResources and Environment, B.E. 2554 (2011))",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม เรื่อง กำหนดมาตรฐาน\nค่าความเข้มกลิ่นของอากาศเสีย\nที่ปล่อยทิ้งจากโรงงานผลิตยาง\nพ.ศ. 2562\n(Notification of the Ministry of Natural\nResources and Environment on Odor\nIntensity Standards for Air Emissions from\nRubber Manufacturing Plants, B.E. 2562\n(2019))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "5. Wastewater and\nSurface water",
+   "page": 48,
+   "rows": [
+    {
+     "page": 48,
+     "parameter": "- pH\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th Edition, 2023,\npart 4500-H+ B and 1060 B (Grab\nsamples)",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th Edition, 2023,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "6. Sea water",
+   "page": 48,
+   "rows": [
+    {
+     "page": 48,
+     "parameter": "- pH\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th Edition, 2023,\npart 4500-H+ B and 1060 B\n(Grab samples and Composite\nsamples)",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th Edition, 2023,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "7. น้ำใต้ดิน\n(Ground water)",
+   "page": 48,
+   "rows": [
+    {
+     "page": 48,
+     "parameter": "-pH\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th Edition, 2023, part 4500-H+ B,\nประกาศกรมโรงงานอุตสาหกรรม\nเรื่อง คู่มือการ เก็บตัวอย่างดินและน้ำ\nใต้ดิน ลงวันที่ 20 เมษายน 2560\n(Notification of the Department of\nIndustrial Works, Manual for Soil and\nGroundwater Sampling, B.E. 2560 (2017),\ndated 20 April B.E. 2560 (2017))",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th Edition, 2023, part 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "7. น้ำใต้ดิน (ground water)",
+   "page": 49,
+   "rows": [
+    {
+     "page": 49,
+     "parameter": "-pH (cont.)\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023, part\n4500-H+ B, หลักเกณฑ์การปฏิบัติ\nในการเก็บตัวอย่างน้ำใต้ดิน\nกรมควบคุมมลพิษ มีนาคม 2553\n(Guidelines for the Collection of\nGroundwater Samples\nPollution Control Department, March B.E.\n2553 (2010))",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th Edition, 2023, part\n4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (food and food products field)",
+   "product": "น้ำบริโภค\n(drinking water)\n• บรรจุในภาชนะปิดสนิท\n• ไม่บรรจุในภาชนะบรรจุ",
+   "page": 49,
+   "rows": [
+    {
+     "page": 49,
+     "parameter": "-pH\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th Edition, 2023,\npart 4500-H+ B, Quick Guide\nTo Drinking Water Sample\nCollection US EPA Second Edition\nSeptember 2016",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th Edition, 2023,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

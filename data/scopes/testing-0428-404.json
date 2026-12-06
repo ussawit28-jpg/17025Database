@@ -1,0 +1,1003 @@
+{
+ "id": 404,
+ "type": "testing",
+ "accreditation_no": "0428",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_205/UzM0w4sWAA-date_time20250129_020153.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_205/UzM0w4sWAA-date_time20250129_020153.pdf",
+  "sha256": "deaa28af2bd143da66267559596d73314c20ed14eb6930fa60cf6a5e4eef12ba",
+  "bytes": 187494
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 8,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0006",
+  "accreditation_no": "0428",
+  "issue_no": "5",
+  "valid_from": "27 ธันวาคม พ.ศ. 2567",
+  "valid_to": "19 เมษายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กเส้นเสริมคอนกรีต :\nเหล็กข้ออ้อย\n(Steel bars for reinforced concrete :\ndeformed bars)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n- ความต้านแรงดึงที่จุดคราก\n(Yield strength)\n- ความยืด\n(Elongation)\nช่วงแรง 1 kN ถึง 2 000 kN\n(Load 1 kN to 2 000 kN)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 24",
+     "family": "TIS 24",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Steel reinforcing bars",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tensile strength\n- Yield strength\n- Elongation\n- 0.2 % Proof strength\nLoad 1 kN to 2 000 kN",
+     "method": "- ASTM A370-14",
+     "standards": [
+      {
+       "raw": "ASTM A370-14",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tensile strength\n- Yield strength\n- Elongation\n- 0.2 % Proof strength\n- Percentage total elongation at\nmaximum force (Agt.)\nLoad 1 kN to 2 000 kN",
+     "method": "- ISO 15630-1: 2019",
+     "standards": [
+      {
+       "raw": "ISO 15630-1: 2019",
+       "key": "ISO 15630-1",
+       "family": "ISO 15630",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 15630-1",
+     "family": "ISO 15630",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. Mechanical splice",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Tensile strength\nLoad 1 kN to 2 000 kN",
+     "method": "- ASTM A1034/A1034M-10a\n- California test 670, December 2013",
+     "standards": [
+      {
+       "raw": "ASTM A1034/A1034M-10a",
+       "key": "ASTM A1034",
+       "family": "ASTM A1034",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "California test 670, December 2013",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Tensile strength\n- Percentage total elongation at\nmaximum force (Agt)\nLoad 1 kN to 2 000 kN",
+     "method": "- ISO 15835-2: 2009\n- ISO 15835-2: 2018\n- NF A35-020-2-1, 25 November 2017\n- BS 8597: 2015\n- ISO 15630-1: 2019\n- JGJ 107: 2016\n- JSCE: 2007\n- IS 16172: 2014\n- RMS SF2013/184115-Issue3",
+     "standards": [
+      {
+       "raw": "ISO 15835-2: 2009 | ISO 15835-2: 2018",
+       "key": "ISO 15835-2",
+       "family": "ISO 15835",
+       "role": "หลัก"
+      },
+      {
+       "raw": "NF A35-020-2-1",
+       "key": "NF A35-020-2-1",
+       "family": "NF A35",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS 8597: 2015",
+       "key": "BS 8597",
+       "family": "BS 8597",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15630-1: 2019",
+       "key": "ISO 15630-1",
+       "family": "ISO 15630",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IS 16172: 2014",
+       "key": "IS 16172",
+       "family": "IS 16172",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "JGJ 107: 2016",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "JSCE: 2007",
+       "kind": "description"
+      },
+      {
+       "text": "RMS SF2013/184115-Issue3",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Stiffness value\nLoad 1 kN to 2 000 kN",
+     "method": "- JSCE: 2007",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "JSCE: 2007",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Strain value\nLoad 1 kN to 2 000 kN",
+     "method": "- ACI 349-13 clause 12.14.3.7\n- Sellafield Technical Standard\nES_0_3110_2 – Issue 3\n- ASME BPVC Sec III Div 2 (2013)\nclause CC-3532 (e)",
+     "standards": [
+      {
+       "raw": "ASME BPVC Sec III Div 2 (2013)",
+       "key": "ASME BPVC III Div 2",
+       "family": "ASME BPVC III",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ACI 349-13 clause 12.14.3.7",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "Sellafield Technical Standard\nES_0_3110_2 – Issue 3",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Tensile test at low\ntemperature of (-7oC) or less\nLoad 1 kN to 2 000 kN",
+     "method": "- ASME BPVC Sec III Div 2 (2013)\nclause CC-4333.2.3 (a)\n- Sellafield Technical Standard\nES_0_3110_2 – Issue 3",
+     "standards": [
+      {
+       "raw": "ASME BPVC Sec III Div 2 (2013)",
+       "key": "ASME BPVC III Div 2",
+       "family": "ASME BPVC III",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Sellafield Technical Standard\nES_0_3110_2 – Issue 3",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Slip in tension test\nLoad 1 kN to 2 000 kN -\n-\n-\n-\n-\n-\n-",
+     "method": "- ASTM A1034/A1034M-10a\n- ISO 15835-2: 2009\n- ISO 15835-2: 2018\n- California test 670, December 2013\n- BS 8597: 2015\n- JGJ 107: 2016\n- JSCE: 2007\n- IS 16172: 2014\n- RMS SF2013/184115-Issue3",
+     "standards": [
+      {
+       "raw": "ASTM A1034/A1034M-10a",
+       "key": "ASTM A1034",
+       "family": "ASTM A1034",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15835-2: 2009 | ISO 15835-2: 2018",
+       "key": "ISO 15835-2",
+       "family": "ISO 15835",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS 8597: 2015",
+       "key": "BS 8597",
+       "family": "BS 8597",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IS 16172: 2014",
+       "key": "IS 16172",
+       "family": "IS 16172",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "California test 670, December 2013",
+       "kind": "description"
+      },
+      {
+       "text": "JGJ 107: 2016",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "JSCE: 2007",
+       "kind": "description"
+      },
+      {
+       "text": "RMS SF2013/184115-Issue3",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Slip in compression test -\nLoad 1 kN to 2 000 kN",
+     "method": "- BS 8597: 2015",
+     "standards": [
+      {
+       "raw": "BS 8597: 2015",
+       "key": "BS 8597",
+       "family": "BS 8597",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Permanent deformation after\nloading\nLoad 1 kN to 2 000 kN",
+     "method": "- NF A35-020-2-1, 25 November 2017",
+     "standards": [
+      {
+       "raw": "NF A35-020-2-1",
+       "key": "NF A35-020-2-1",
+       "family": "NF A35",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Static compression test\nLoad 1 kN to 2 000 kN",
+     "method": "- ICC Evaluation service AC133\napproved October 2015\n- ICC Evaluation service AC133\napproved October 2020",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ICC Evaluation service AC133\napproved October 2015",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "ICC Evaluation service AC133\napproved October 2020",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Static tension test\nLoad 1 kN to 2 000 kN",
+     "method": "- ICC Evaluation service AC133\napproved October 2015\n- ICC Evaluation service AC133\napproved October 2020",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ICC Evaluation service AC133\napproved October 2015",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "ICC Evaluation service AC133\napproved October 2020",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Cyclic tension test\nLoad 1 kN to 2 000 kN",
+     "method": "- Sellafield Technical Standard\nES_0_3110_2 – Issue 3\n- ASME BPVC Sec III Div 2 (2013)\nclause CC-4333.2.3 (b)\n- IS 16172: 2014\n- California test 670, December 2013",
+     "standards": [
+      {
+       "raw": "ASME BPVC Sec III Div 2 (2013)",
+       "key": "ASME BPVC III Div 2",
+       "family": "ASME BPVC III",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IS 16172: 2014",
+       "key": "IS 16172",
+       "family": "IS 16172",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Sellafield Technical Standard\nES_0_3110_2 – Issue 3",
+       "kind": "description"
+      },
+      {
+       "text": "California test 670, December 2013",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Cyclic tension and compression test\nLoad 1 kN to 1 000 kN",
+     "method": "- ICC Evaluation service AC133\napproved October 2015\n- ICC Evaluation service AC133\napproved October 2020",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ICC Evaluation service AC133\napproved October 2015",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "ICC Evaluation service AC133\napproved October 2020",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Low cyclic loading test\nLoad 1 kN to 1 000 kN",
+     "method": "- ISO 15835-2: 2018",
+     "standards": [
+      {
+       "raw": "ISO 15835-2: 2018",
+       "key": "ISO 15835-2",
+       "family": "ISO 15835",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Low cyclic loading test:\nAlternating tension and\ncompression of high stress (S1)\nLoad 1 kN to 1 000 kN",
+     "method": "- ISO 15835-2: 2009\n- JGJ 107: 2016\n- JSCE: 2007",
+     "standards": [
+      {
+       "raw": "ISO 15835-2: 2009",
+       "key": "ISO 15835-2",
+       "family": "ISO 15835",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "JGJ 107: 2016",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "JSCE: 2007",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Low cyclic loading test:\nAlternating tension and\ncompression of large strain (S2)\nLoad 1 kN to 1 000 kN",
+     "method": "- ISO 15835-2: 2009\n- JGJ 107: 2016\n- JSCE: 2007",
+     "standards": [
+      {
+       "raw": "ISO 15835-2: 2009",
+       "key": "ISO 15835-2",
+       "family": "ISO 15835",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "JGJ 107: 2016",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "JSCE: 2007",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Oligocyclic test\nLoad 1 kN to 1 000 kN",
+     "method": "- NF A35-020-2-1, 25 November 2017",
+     "standards": [
+      {
+       "raw": "NF A35-020-2-1",
+       "key": "NF A35-020-2-1",
+       "family": "NF A35",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Fatigue test\nLoad 1 kN to 500 kN",
+     "method": "- AASHTO LFRD Bridge design\nspec 2007\n- California test 670, Dec 2013\n- TxDOT Designation: Tex-744-I\nJanuary 2023\n- DPWH item 737: 2016",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "AASHTO LFRD Bridge design\nspec 2007",
+       "kind": "description"
+      },
+      {
+       "text": "California test 670, Dec 2013",
+       "kind": "description"
+      },
+      {
+       "text": "TxDOT Designation: Tex-744-I\nJanuary 2023",
+       "kind": "description"
+      },
+      {
+       "text": "DPWH item 737: 2016",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Low-cycle fatigue test\nLoad 1 kN to 500 kN",
+     "method": "- IS 16172:2014\n- IS 16172:2023",
+     "standards": [
+      {
+       "raw": "IS 16172:2014 | IS 16172:2023",
+       "key": "IS 16172",
+       "family": "IS 16172",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- High-cycle fatigue test\nLoad 1 kN to 500 kN",
+     "method": "- ASTM A1034/A1034M-10a (2015)\n- BS 8597:2015\n- BS EN 1992-1-1:2023\n- IS 16172:2014\n- IS 16172:2023\n- ISO 15835-2:2009\n- ISO 15835-2:2018\n- JGJ 107:2016\n- NF A35-020-2-1:2017",
+     "standards": [
+      {
+       "raw": "ASTM A1034/A1034M-10a (2015)",
+       "key": "ASTM A1034",
+       "family": "ASTM A1034",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS 8597:2015",
+       "key": "BS 8597",
+       "family": "BS 8597",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 1992-1-1:2023",
+       "key": "BS EN 1992-1-1",
+       "family": "BS EN 1992",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1992-1-1"
+       ]
+      },
+      {
+       "raw": "IS 16172:2014 | IS 16172:2023",
+       "key": "IS 16172",
+       "family": "IS 16172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15835-2:2009 | ISO 15835-2:2018",
+       "key": "ISO 15835-2",
+       "family": "ISO 15835",
+       "role": "หลัก"
+      },
+      {
+       "raw": "NF A35-020-2-1:2017",
+       "key": "NF A35-020-2-1",
+       "family": "NF A35",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "JGJ 107:2016",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM A1034",
+     "family": "ASTM A1034",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 15835-2",
+     "family": "ISO 15835",
+     "role": "หลัก"
+    },
+    {
+     "key": "NF A35-020-2-1",
+     "family": "NF A35",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS 8597",
+     "family": "BS 8597",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 15630-1",
+     "family": "ISO 15630",
+     "role": "หลัก"
+    },
+    {
+     "key": "IS 16172",
+     "family": "IS 16172",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME BPVC III Div 2",
+     "family": "ASME BPVC III",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 1992-1-1",
+     "family": "BS EN 1992",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1992-1-1"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. Mechanical anchorage",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Static loading test\nLoad 1 kN to 2 000 kN",
+     "method": "- ISO 15698-2: 2012",
+     "standards": [
+      {
+       "raw": "ISO 15698-2: 2012",
+       "key": "ISO 15698-2",
+       "family": "ISO 15698",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Wedge tensile test\nLoad 1 kN to 2 000 kN",
+     "method": "- ISO 15698-2: 2012",
+     "standards": [
+      {
+       "raw": "ISO 15698-2: 2012",
+       "key": "ISO 15698-2",
+       "family": "ISO 15698",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Tensile test\nLoad 1 kN to 2 000 kN",
+     "method": "- NF A35-020-2-2, 25 November 2017\n- ASTM A970/A970M-18",
+     "standards": [
+      {
+       "raw": "NF A35-020-2-2",
+       "key": "NF A35-020-2-2",
+       "family": "NF A35",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A970/A970M-18",
+       "key": "ASTM A970",
+       "family": "ASTM A970",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Permanent deformation after\nloading\nLoad 1 kN to 2 000 kN",
+     "method": "- NF A35-020-2-2, 25 November 2017",
+     "standards": [
+      {
+       "raw": "NF A35-020-2-2",
+       "key": "NF A35-020-2-2",
+       "family": "NF A35",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Oligocyclic test\nLoad 1 kN to 1 000 kN",
+     "method": "- NF A35-020-2-2, 25 November 2017",
+     "standards": [
+      {
+       "raw": "NF A35-020-2-2",
+       "key": "NF A35-020-2-2",
+       "family": "NF A35",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Cyclic tension test\nLoad 1 kN to 2 000 kN",
+     "method": "- ICC Evaluation service AC347\napproved January 2013\n(Editorially revised April 2020)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ICC Evaluation service AC347\napproved January 2013\n(Editorially revised April 2020)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Tension test\nLoad 1 kN to 2 000 kN",
+     "method": "- ICC Evaluation service AC347\napproved January 2013\n(Editorially revised April 2020)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ICC Evaluation service AC347\napproved January 2013\n(Editorially revised April 2020)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Head rigidity test\nLoad 1 kN to 2 000 kN",
+     "method": "- ICC Evaluation service AC347\napproved January 2013\n(Editorially revised April 2020)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ICC Evaluation service AC347\napproved January 2013\n(Editorially revised April 2020)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- High-cycle fatigue test\nLoad 1 kN to 500 kN",
+     "method": "- ISO 15698-2:2012\n- NF A35-020-2-2:2017",
+     "standards": [
+      {
+       "raw": "ISO 15698-2:2012",
+       "key": "ISO 15698-2",
+       "family": "ISO 15698",
+       "role": "หลัก"
+      },
+      {
+       "raw": "NF A35-020-2-2:2017",
+       "key": "NF A35-020-2-2",
+       "family": "NF A35",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 15698-2",
+     "family": "ISO 15698",
+     "role": "หลัก"
+    },
+    {
+     "key": "NF A35-020-2-2",
+     "family": "NF A35",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A970",
+     "family": "ASTM A970",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. Round bars",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Tensile strength\n- Yield strength\n- Elongation\n- Reduction of area\nLoad 1 kin to 2 000 kN",
+     "method": "- ASTM A370-14\n- ASTM E8/E8M-16a\n- BS EN 10002-1: 2001\n- ISO 6892-1: 2019\n- JIS Z 2241: 2011\n- AS 1391: 2007",
+     "standards": [
+      {
+       "raw": "ASTM A370-14",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M-16a",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10002-1: 2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "ISO 6892-1: 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241: 2011",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1391: 2007",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Percentage total elongation at\nmaximum force (Agt)",
+     "method": "- ISO 15630-1: 2019",
+     "standards": [
+      {
+       "raw": "ISO 15630-1: 2019",
+       "key": "ISO 15630-1",
+       "family": "ISO 15630",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 10002-1",
+     "family": "BS EN 10002",
+     "role": "หลัก",
+     "aliases": [
+      "EN 10002-1"
+     ]
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1391",
+     "family": "AS 1391",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 15630-1",
+     "family": "ISO 15630",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. Tubular bars",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Tensile strength\n- Yield strength\n- Elongation\nLoad 1 kN to 2 000 kN",
+     "method": "- ASTM A370-14\n- ASTM E8/E8M-16a\n- BS EN 10002-1: 2001\n- ISO 6892-1: 2019\n- JIS Z 2241: 2011",
+     "standards": [
+      {
+       "raw": "ASTM A370-14",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M-16a",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10002-1: 2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "ISO 6892-1: 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241: 2011",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 10002-1",
+     "family": "BS EN 10002",
+     "role": "หลัก",
+     "aliases": [
+      "EN 10002-1"
+     ]
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "7. Metallic materials",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Hardness test\n• HRB\n• HRC",
+     "method": "- ASTM E18-19\n- JIS Z 2245: 2016\n- ISO 6508-1: 2016",
+     "standards": [
+      {
+       "raw": "ASTM E18-19",
+       "key": "ASTM E18",
+       "family": "ASTM E18",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2245: 2016",
+       "key": "JIS Z2245",
+       "family": "JIS Z2245",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6508-1: 2016",
+       "key": "ISO 6508-1",
+       "family": "ISO 6508",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E18",
+     "family": "ASTM E18",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2245",
+     "family": "JIS Z2245",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6508-1",
+     "family": "ISO 6508",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

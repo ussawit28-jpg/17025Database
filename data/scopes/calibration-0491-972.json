@@ -1,0 +1,121 @@
+{
+ "id": 972,
+ "type": "calibration",
+ "accreditation_no": "0491",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-846/EmW8BRqpkW-date_time20260916_080917.pdf/Calibration 0491 Issue No.1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-846/EmW8BRqpkW-date_time20260916_080917.pdf/Calibration 0491 Issue No.1.pdf",
+  "sha256": "7f94041397dce7a49f14ce908965367fd2c8489b495fb4ec7a65372a649d2f19",
+  "bytes": 151244
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0201",
+  "accreditation_no": "0491",
+  "issue_no": "1",
+  "valid_from": "23 กรกฎาคม พ.ศ. 2567",
+  "valid_to": "22 กรกฎาคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Micrometer caliper for\nexternal measurement\n0 mm to 25 mm\nCan seam micrometer\n0 mm to 13 mm\nVernier, dial and digital caliper\nFor external and internal\nmeasurement\n0 mm to 150 mm\n• 150 mm to 200 mm",
+     "cmc": "1.2 µm\n5.8 µm\n14 µm\n15 µm",
+     "method": "JIS B 7502 : 1994\nDirect measurement with\ngauge block\nJIS B 7507 : 1993",
+     "lines": [
+      [
+       "Micrometer caliper for",
+       "",
+       "JIS B 7502 : 1994"
+      ],
+      [
+       "external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.2 µm",
+       ""
+      ],
+      [
+       "Can seam micrometer",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "0 mm to 13 mm",
+       "5.8 µm",
+       "gauge block"
+      ],
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "JIS B 7507 : 1993"
+      ],
+      [
+       "For external and internal",
+       "",
+       ""
+      ],
+      [
+       "measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 150 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "• 150 mm to 200 mm",
+       "15 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7502 : 1994",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7507 : 1993",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

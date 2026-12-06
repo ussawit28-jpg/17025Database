@@ -1,0 +1,613 @@
+{
+ "id": 423,
+ "type": "calibration",
+ "accreditation_no": "0230",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-307/OjHKVKi4Xy-date_time20250311_030309.pdf/Calibration 0230 Issue no 1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-307/OjHKVKi4Xy-date_time20250311_030309.pdf/Calibration 0230 Issue no 1.pdf",
+  "sha256": "900bc5a5074e174257ace3f847fc1756c8eca34db6aee7f14124486f90c5671e",
+  "bytes": 208191
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0009",
+  "accreditation_no": "0230",
+  "issue_no": "1",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ไฟฟ้า (Electrical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Measuring instrument\nDC Voltage\n0 mV to < 330 mV\n0.33 V to < 3.3 V\n3.3 V to < 33 V\n33 V to < 330 V\n330 V to 1 000 V\nDC Current\n0 µA to < 330 µA\n0.33 mA to < 3.3 mA\n3.3 mA to < 33 mA\n33 mA to < 330 mA\n0.33 A to < 1.1 A\n1.1 A to 3 A",
+     "cmc": "24 µV/V + 2.3 µV\n13 µV/V + 11 µV\n14 µV/V + 0.17 mV\n22 µV/V + 1.5 mV\n22 µV/V + 4.5 mV\n0.18 mA/A + 27 nA\n0.12 mA/A + 0.12 µA\n0.12 mA/A + 0.32 µA\n0.12 mA/A + 3.0 µA\n0.24 mA/A + 47 µA\n0.44 mA/A + 61 µA",
+     "method": "Direct Measurement\nwith DC Voltage standard\nDirect Measurement\nwith DC Current standard",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "DC Voltage",
+       "",
+       "Direct Measurement"
+      ],
+      [
+       "0 mV to < 330 mV",
+       "24 µV/V + 2.3 µV",
+       "with DC Voltage standard"
+      ],
+      [
+       "0.33 V to < 3.3 V",
+       "13 µV/V + 11 µV",
+       ""
+      ],
+      [
+       "3.3 V to < 33 V",
+       "14 µV/V + 0.17 mV",
+       ""
+      ],
+      [
+       "33 V to < 330 V",
+       "22 µV/V + 1.5 mV",
+       ""
+      ],
+      [
+       "330 V to 1 000 V",
+       "22 µV/V + 4.5 mV",
+       ""
+      ],
+      [
+       "DC Current",
+       "",
+       "Direct Measurement"
+      ],
+      [
+       "0 µA to < 330 µA",
+       "0.18 mA/A + 27 nA",
+       "with DC Current standard"
+      ],
+      [
+       "0.33 mA to < 3.3 mA",
+       "0.12 mA/A + 0.12 µA",
+       ""
+      ],
+      [
+       "3.3 mA to < 33 mA",
+       "0.12 mA/A + 0.32 µA",
+       ""
+      ],
+      [
+       "33 mA to < 330 mA",
+       "0.12 mA/A + 3.0 µA",
+       ""
+      ],
+      [
+       "0.33 A to < 1.1 A",
+       "0.24 mA/A + 47 µA",
+       ""
+      ],
+      [
+       "1.1 A to 3 A",
+       "0.44 mA/A + 61 µA",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct Measurement\nwith DC Voltage standard\nDirect Measurement\nwith DC Current standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Measuring instrument\nResistance\n0 Ω to < 11 Ω\n11 Ω to < 33 Ω\n33 Ω to < 110 Ω\n110 Ω to < 330 Ω\n330 Ω to < 1.1 kΩ\n1.1 kΩ to < 3.3 kΩ\n3.3 kΩ to < 11 kΩ\n11 kΩ to < 33 kΩ\n33 kΩ to < 110 kΩ\n110 kΩ to < 330 kΩ\n330 kΩ to < 1.1 MΩ\n1.1 MΩ to < 3.3 MΩ\n3.3 MΩ to < 11 MΩ\n11 MΩ to < 33 MΩ\n33 MΩ to < 100 MΩ",
+     "cmc": "47 µΩ/Ω + 0.15 mΩ\n35 µΩ/Ω + 0.65 mΩ\n33 µΩ/Ω + 1.7 mΩ\n33 µΩ/Ω + 2.7 mΩ\n33 µΩ/Ω + 9.3 mΩ\n33 µΩ/Ω + 27 mΩ\n33 µΩ/Ω + 0.11 Ω\n33 µΩ/Ω + 0.26 Ω\n33 µΩ/Ω + 1.1 Ω\n37 µΩ/Ω + 4.8 Ω\n37 µΩ/Ω + 59 Ω\n70 µΩ/Ω + 60 Ω\n0.16 mΩ/Ω + 83 Ω\n0.29 mΩ/Ω + 0.39 kΩ\n0.58 mΩ/Ω + 2.3 kΩ",
+     "method": "Direct Measurement\nwith Resistance standard",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "Resistance",
+       "",
+       "Direct Measurement"
+      ],
+      [
+       "0 Ω to < 11 Ω",
+       "47 µΩ/Ω + 0.15 mΩ",
+       "with Resistance standard"
+      ],
+      [
+       "11 Ω to < 33 Ω",
+       "35 µΩ/Ω + 0.65 mΩ",
+       ""
+      ],
+      [
+       "33 Ω to < 110 Ω",
+       "33 µΩ/Ω + 1.7 mΩ",
+       ""
+      ],
+      [
+       "110 Ω to < 330 Ω",
+       "33 µΩ/Ω + 2.7 mΩ",
+       ""
+      ],
+      [
+       "330 Ω to < 1.1 kΩ",
+       "33 µΩ/Ω + 9.3 mΩ",
+       ""
+      ],
+      [
+       "1.1 kΩ to < 3.3 kΩ",
+       "33 µΩ/Ω + 27 mΩ",
+       ""
+      ],
+      [
+       "3.3 kΩ to < 11 kΩ",
+       "33 µΩ/Ω + 0.11 Ω",
+       ""
+      ],
+      [
+       "11 kΩ to < 33 kΩ",
+       "33 µΩ/Ω + 0.26 Ω",
+       ""
+      ],
+      [
+       "33 kΩ to < 110 kΩ",
+       "33 µΩ/Ω + 1.1 Ω",
+       ""
+      ],
+      [
+       "110 kΩ to < 330 kΩ",
+       "37 µΩ/Ω + 4.8 Ω",
+       ""
+      ],
+      [
+       "330 kΩ to < 1.1 MΩ",
+       "37 µΩ/Ω + 59 Ω",
+       ""
+      ],
+      [
+       "1.1 MΩ to < 3.3 MΩ",
+       "70 µΩ/Ω + 60 Ω",
+       ""
+      ],
+      [
+       "3.3 MΩ to < 11 MΩ",
+       "0.16 mΩ/Ω + 83 Ω",
+       ""
+      ],
+      [
+       "11 MΩ to < 33 MΩ",
+       "0.29 mΩ/Ω + 0.39 kΩ",
+       ""
+      ],
+      [
+       "33 MΩ to < 100 MΩ",
+       "0.58 mΩ/Ω + 2.3 kΩ",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct Measurement\nwith Resistance standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Measuring instrument\nAC Voltage\n@ 10 Hz to < 45 Hz\n1 mV to < 33 mV\n33 mV to < 330 mV\n0.33 V to < 3.3 V\n3.3 V to < 33 V\n@ 45 Hz to < 1 kHz\n33 V to < 330 V\n330 V to 750 V\n@ 1 kHz to < 10 kHz\n33 V to < 330 V\n@ 1 kHz to 5 kHz\n330 V to 750 V\n@ 45 Hz to < 10 kHz\n1 mV to < 33 mV\n33 mV to < 330 mV\n0.33 V to < 3.3 V\n3.3 V to < 33 V",
+     "cmc": "0.93 mV/V + 7.9 µV\n0.36 mV/V + 16 µV\n0.36 mV/V+ 0.31 mV\n0.36 mV/V+ 1.4 mV\n0.23 mV/V + 12 mV\n0.36 mV/V + 40 mV\n0.24 mV/V + 14 mV\n0.30 mV/V + 39 mV\n0.19 mV/V + 7.9 µV\n0.18 mV/V + 16 µV\n0.19 mV/V+ 0.13 mV\n0.19 mV/V+ 1.3 mV",
+     "method": "Direct Measurement\nwith AC Voltage standard",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "AC Voltage",
+       "",
+       "Direct Measurement"
+      ],
+      [
+       "@ 10 Hz to < 45 Hz",
+       "",
+       "with AC Voltage standard"
+      ],
+      [
+       "1 mV to < 33 mV",
+       "0.93 mV/V + 7.9 µV",
+       ""
+      ],
+      [
+       "33 mV to < 330 mV",
+       "0.36 mV/V + 16 µV",
+       ""
+      ],
+      [
+       "0.33 V to < 3.3 V",
+       "0.36 mV/V+ 0.31 mV",
+       ""
+      ],
+      [
+       "3.3 V to < 33 V",
+       "0.36 mV/V+ 1.4 mV",
+       ""
+      ],
+      [
+       "@ 45 Hz to < 1 kHz",
+       "",
+       ""
+      ],
+      [
+       "33 V to < 330 V",
+       "0.23 mV/V + 12 mV",
+       ""
+      ],
+      [
+       "330 V to 750 V",
+       "0.36 mV/V + 40 mV",
+       ""
+      ],
+      [
+       "@ 1 kHz to < 10 kHz",
+       "",
+       ""
+      ],
+      [
+       "33 V to < 330 V",
+       "0.24 mV/V + 14 mV",
+       ""
+      ],
+      [
+       "@ 1 kHz to 5 kHz",
+       "",
+       ""
+      ],
+      [
+       "330 V to 750 V",
+       "0.30 mV/V + 39 mV",
+       ""
+      ],
+      [
+       "@ 45 Hz to < 10 kHz",
+       "",
+       ""
+      ],
+      [
+       "1 mV to < 33 mV",
+       "0.19 mV/V + 7.9 µV",
+       ""
+      ],
+      [
+       "33 mV to < 330 mV",
+       "0.18 mV/V + 16 µV",
+       ""
+      ],
+      [
+       "0.33 V to < 3.3 V",
+       "0.19 mV/V+ 0.13 mV",
+       ""
+      ],
+      [
+       "3.3 V to < 33 V",
+       "0.19 mV/V+ 1.3 mV",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct Measurement\nwith AC Voltage standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Measuring instrument\nAC Voltage (cont.)\n@ 10 kHz to < 20 kHz\n1 mV to < 33 mV\n33 mV to < 330 mV\n0.33 V to < 3.3 V\n3.3 V to < 33 V\n33 V to < 330 V\n@ 20 kHz to 50 kHz\n1 mV to < 33 mV\n33 mV to < 330 mV\n0.33 V to < 3.3 V\n3.3 V to < 33 V\n33 V to < 330 V",
+     "cmc": "0.24 mV/V + 7.8 µV\n0.20 mV/V + 15 µV\n0.23 mV/V + 0.12 mV\n0.29 mV/V + 1.2 mV\n0.30 mV/V+ 14 mV\n1.2 mV/V + 9.2 µV\n0.41 mV/V + 20 µV\n0.36 mV/V + 0.17 mV\n0.41 mV/V + 1.9 mV\n0.36 mV/V + 37 mV",
+     "method": "Direct Measurement\nwith AC Voltage standard",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "AC Voltage (cont.)",
+       "",
+       "Direct Measurement"
+      ],
+      [
+       "@ 10 kHz to < 20 kHz",
+       "",
+       "with AC Voltage standard"
+      ],
+      [
+       "1 mV to < 33 mV",
+       "0.24 mV/V + 7.8 µV",
+       ""
+      ],
+      [
+       "33 mV to < 330 mV",
+       "0.20 mV/V + 15 µV",
+       ""
+      ],
+      [
+       "0.33 V to < 3.3 V",
+       "0.23 mV/V + 0.12 mV",
+       ""
+      ],
+      [
+       "3.3 V to < 33 V",
+       "0.29 mV/V + 1.2 mV",
+       ""
+      ],
+      [
+       "33 V to < 330 V",
+       "0.30 mV/V+ 14 mV",
+       ""
+      ],
+      [
+       "@ 20 kHz to 50 kHz",
+       "",
+       ""
+      ],
+      [
+       "1 mV to < 33 mV",
+       "1.2 mV/V + 9.2 µV",
+       ""
+      ],
+      [
+       "33 mV to < 330 mV",
+       "0.41 mV/V + 20 µV",
+       ""
+      ],
+      [
+       "0.33 V to < 3.3 V",
+       "0.36 mV/V + 0.17 mV",
+       ""
+      ],
+      [
+       "3.3 V to < 33 V",
+       "0.41 mV/V + 1.9 mV",
+       ""
+      ],
+      [
+       "33 V to < 330 V",
+       "0.36 mV/V + 37 mV",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct Measurement\nwith AC Voltage standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Measuring instrument\nAC Current\n@ 10 Hz to < 45 Hz\n33 mA to < 330 mA\n0.33 A to < 1.1 A\n1.1 A to 3 A\n@ 45 Hz to < 1 kHz\n33 mA to < 330 mA\n0.33 A to < 1.1 A\n1.1 A to 3 A\n@ 1 kHz to 5 kHz\n33 mA to < 330 mA\n0.33 A to < 1.1 A\n1.1 A to 3 A",
+     "cmc": "1.1 mA/A + 37 µA\n2.1 mA/A + 0.13 mA\n2.1 mA/A + 0.18 mA\n0.47 mA/A + 38 µA\n0.58 mA/A + 0.13 mA\n0.70 mA/A + 0.18 mA\n1.2 mA/A + 65 µA\n7.0 mA/A + 1.2 mA\n7.0 mA/A + 1.2 mA",
+     "method": "Direct Measurement\nwith AC Current standard",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "AC Current",
+       "",
+       "Direct Measurement"
+      ],
+      [
+       "@ 10 Hz to < 45 Hz",
+       "",
+       "with AC Current standard"
+      ],
+      [
+       "33 mA to < 330 mA",
+       "1.1 mA/A + 37 µA",
+       ""
+      ],
+      [
+       "0.33 A to < 1.1 A",
+       "2.1 mA/A + 0.13 mA",
+       ""
+      ],
+      [
+       "1.1 A to 3 A",
+       "2.1 mA/A + 0.18 mA",
+       ""
+      ],
+      [
+       "@ 45 Hz to < 1 kHz",
+       "",
+       ""
+      ],
+      [
+       "33 mA to < 330 mA",
+       "0.47 mA/A + 38 µA",
+       ""
+      ],
+      [
+       "0.33 A to < 1.1 A",
+       "0.58 mA/A + 0.13 mA",
+       ""
+      ],
+      [
+       "1.1 A to 3 A",
+       "0.70 mA/A + 0.18 mA",
+       ""
+      ],
+      [
+       "@ 1 kHz to 5 kHz",
+       "",
+       ""
+      ],
+      [
+       "33 mA to < 330 mA",
+       "1.2 mA/A + 65 µA",
+       ""
+      ],
+      [
+       "0.33 A to < 1.1 A",
+       "7.0 mA/A + 1.2 mA",
+       ""
+      ],
+      [
+       "1.1 A to 3 A",
+       "7.0 mA/A + 1.2 mA",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct Measurement\nwith AC Current standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "Generating Instrument\nDC Voltage\n0 mV to 100 mV\n> 0.1 V to 1 V\n> 1 V to 10 V\n> 10 V to 100 V\n> 100 V to 1 000 V\nDC Current\n0 µA to 100 µA\n> 0.1 mA to 1 mA\n> 1 mA to 10 mA\n> 10 mA to 100 mA\n> 0.1 A to 1 A",
+     "cmc": "13 µV/V + 1.8 µV\n12 µV/V + 4.6 µV\n12 µV/V + 38 µV\n14 µV/V + 0.57 mV\n28 µV/V + 6.0 mV\n29 µA/A + 2.0 nA\n29 µA/A + 18 nA\n29 µA/A + 0.18 µA\n47 µA/A + 2.2 µA\n0.14 mA/A + 56 µA",
+     "method": "Direct measurement\nwith DC Voltage standard\nDirect measurement\nwith DC Current standard",
+     "lines": [
+      [
+       "Generating Instrument",
+       "",
+       ""
+      ],
+      [
+       "DC Voltage",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "0 mV to 100 mV",
+       "13 µV/V + 1.8 µV",
+       "with DC Voltage standard"
+      ],
+      [
+       "> 0.1 V to 1 V",
+       "12 µV/V + 4.6 µV",
+       ""
+      ],
+      [
+       "> 1 V to 10 V",
+       "12 µV/V + 38 µV",
+       ""
+      ],
+      [
+       "> 10 V to 100 V",
+       "14 µV/V + 0.57 mV",
+       ""
+      ],
+      [
+       "> 100 V to 1 000 V",
+       "28 µV/V + 6.0 mV",
+       ""
+      ],
+      [
+       "DC Current",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "0 µA to 100 µA",
+       "29 µA/A + 2.0 nA",
+       "with DC Current standard"
+      ],
+      [
+       "> 0.1 mA to 1 mA",
+       "29 µA/A + 18 nA",
+       ""
+      ],
+      [
+       "> 1 mA to 10 mA",
+       "29 µA/A + 0.18 µA",
+       ""
+      ],
+      [
+       "> 10 mA to 100 mA",
+       "47 µA/A + 2.2 µA",
+       ""
+      ],
+      [
+       "> 0.1 A to 1 A",
+       "0.14 mA/A + 56 µA",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement\nwith DC Voltage standard\nDirect measurement\nwith DC Current standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

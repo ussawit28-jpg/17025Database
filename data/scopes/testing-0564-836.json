@@ -1,0 +1,107 @@
+{
+ "id": 836,
+ "type": "testing",
+ "accreditation_no": "0564",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-302/WHCbtjkwP7-date_time20240117_110111..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-302/WHCbtjkwP7-date_time20240117_110111..pdf",
+  "sha256": "c0153e75e2d209cb6ff1f1b51c6320b3d57c0f038643a4345303c2e7d40af539",
+  "bytes": 91219
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0077",
+  "accreditation_no": "0564",
+  "issue_no": "2",
+  "valid_from": "25 มกราคม พ.ศ. 2567",
+  "valid_to": "24 มกราคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งทอ (Textile field)",
+   "product": "1. ผ้าบุพื้นรองเท้า\n(Footwear fabrics)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Colorfastness to crocking",
+     "method": "- AATCC Test Method 8-2016",
+     "standards": [
+      {
+       "raw": "AATCC Test Method 8-2016",
+       "key": "AATCC 8",
+       "family": "AATCC 8",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AATCC 8",
+     "family": "AATCC 8",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (Textile field)",
+   "product": "2. ผ้าเทปพันสายไฟในรถยนต์\n(Wire harness tape fabrics)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tear resistance\n- Air permeability",
+     "method": "- DIN EN ISO 13937-1 : 2000\n- DIN EN ISO 9237 : 1995",
+     "standards": [
+      {
+       "raw": "DIN EN ISO 13937-1 : 2000",
+       "key": "DIN EN ISO 13937-1",
+       "family": "DIN EN ISO 13937",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13937-1",
+        "ISO 13937-1"
+       ]
+      },
+      {
+       "raw": "DIN EN ISO 9237 : 1995",
+       "key": "DIN EN ISO 9237",
+       "family": "DIN EN ISO 9237",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 9237",
+        "ISO 9237"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DIN EN ISO 13937-1",
+     "family": "DIN EN ISO 13937",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13937-1",
+      "ISO 13937-1"
+     ]
+    },
+    {
+     "key": "DIN EN ISO 9237",
+     "family": "DIN EN ISO 9237",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 9237",
+      "ISO 9237"
+     ]
+    }
+   ]
+  }
+ ]
+}

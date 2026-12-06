@@ -1,0 +1,242 @@
+{
+ "id": 190,
+ "type": "testing",
+ "accreditation_no": "1182",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_204/KXEG5kOCyo-date_time20220329_010327.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_204/KXEG5kOCyo-date_time20220329_010327.pdf",
+  "sha256": "2a227ce89dd0487dfcfd1017d45a176bec83b990e92e5f644f9bc75f6adc1c0f",
+  "bytes": 117784
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0136",
+  "accreditation_no": "1182",
+  "issue_no": "1",
+  "valid_from": "21 มีนาคม พ.ศ. 2565",
+  "valid_to": "20 มีนาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. น้ำและน้ำเสีย\n(water and wastewater)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Heavy metals\n• Cadmium (Cd)\n0.02 mg/L to 10.00 mg/L\n• Chromium (Cr)\n0.02 mg/L to 10.00 mg/L\n• Copper (Cu)\n0.10 mg/L to 10.00 mg/L\n• Iron (Fe)\n1.00 mg/L to 10.00 mg/L\n• Lead (Pb)\n0.05 mg/L to 10.00 mg/L\n• Manganese (Mn)\n0.20 mg/L to 10.00 mg/L\n• Nickel (Ni)\n0.05 mg/L to 10.00 mg/L\n• Zinc (Zn)\n0.05 mg/L to 10.00 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 3120 B and part 3030 F",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 3120 B a",
+       "key": "APHA 3120BA",
+       "family": "APHA 3120",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 3120BA",
+     "family": "APHA 3120",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. น้ำและน้ำเสีย (water and wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Chloride (Cl)\n10.0 mg/L to 1 000.0 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-Cl- B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-Cl- B",
+       "key": "APHA 4500CLB",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- pH\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total dissolved solids (TDS)\n50 mg/L to 5 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total kjedahl nitrogen (TKN)\n1.0 mg/L to 100 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-Norg B and part\n4500-NH3 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-Norg B",
+       "key": "APHA 4500NORGB",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Total suspended solids (TSS)\n5 mg/L to 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500CLB",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500NORGB",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "2. น้ำ\n(water)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Total hardness\n5.0 mg/L to 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2340 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2340 C",
+       "key": "APHA 2340C",
+       "family": "APHA 2340",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2340C",
+     "family": "APHA 2340",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "3. อากาศในปล่องระบายอากาศ\n(stack)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Total suspended particulate\n2.0 mg/filter to 1 000 mg/filter",
+     "method": "- US EPA, Standards of\nPerformance for New\nStationary Sources, 40 CFR\nPart 60, Appendix A, Method 5\nDetermination of Particulate\nMatter Emissions from\nStationary Sources, 7\nDecember 2020\n(excluded sampling)",
+     "standards": [
+      {
+       "raw": "40 CFR\nPart 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CFR 60",
+     "family": "CFR 60",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "4. สถานที่ทำงาน\n(workplace)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Respirable dust\n0.10 mg/filter to 2.00 mg/filter",
+     "method": "- LAB-SOP-144 based on NIOSH\nmanual of analytical method\n(NMAM), method 0600, fourth\nedition, 15 January 1998\n(excluded sampling)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "LAB-SOP-144 based on NIOSH\nmanual of analytical method\n(NMAM), method 0600, fourth\nedition, 15 January 1998\n(excluded sampling)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Total dust\n0.10 mg/filter to 2.00 mg/filter",
+     "method": "- LAB-SOP-143 based on NIOSH\nmanual of analytical method\n(NMAM), method 0500, fourth\nedition, 15 August 1994\n(excluded sampling)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "LAB-SOP-143 based on NIOSH\nmanual of analytical method\n(NMAM), method 0500, fourth\nedition, 15 August 1994\n(excluded sampling)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

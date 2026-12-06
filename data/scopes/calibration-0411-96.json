@@ -1,0 +1,138 @@
+{
+ "id": 96,
+ "type": "calibration",
+ "accreditation_no": "0411",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-248/WjHuaC5Nmo-date_time20260522_020509.pdf/Calibration 0411 Issue no 1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-248/WjHuaC5Nmo-date_time20260522_020509.pdf/Calibration 0411 Issue no 1.pdf",
+  "sha256": "b0fe53be4b537181c01a47a98d901f45f92aa1afbf391b2a5c2d2c555a5bd579",
+  "bytes": 173899
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0053",
+  "accreditation_no": "0411",
+  "issue_no": "1",
+  "valid_from": "8 พฤศจิกายน พ.ศ. 2564",
+  "valid_to": "7 พฤศจิกายน พ.ศ. 2569",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "อุณหภูมิ (Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature controlled enclosure\n0 ºC to 50 ºC\nWater bath\n5 ºC to 100 ºC\nAutoclave\n110 ºC to 135 ºC",
+     "cmc": "0.50 ºC\n0.46 ºC\n1.1 ºC",
+     "method": "In house method : BIO WI 23\nbased on TLAS: G-20\nIn house method : BIO WI 24\nbased on ASTM E 715\nIn house method : BIO WI 25\nbased on BS 2646: part 5:\n1993",
+     "lines": [
+      [
+       "Temperature controlled enclosure",
+       "",
+       "In house method : BIO WI 23"
+      ],
+      [
+       "0 ºC to 50 ºC",
+       "0.50 ºC",
+       "based on TLAS: G-20"
+      ],
+      [
+       "Water bath",
+       "",
+       ""
+      ],
+      [
+       "5 ºC to 100 ºC",
+       "0.46 ºC",
+       "In house method : BIO WI 24"
+      ],
+      [
+       "",
+       "",
+       "based on ASTM E 715"
+      ],
+      [
+       "Autoclave",
+       "",
+       ""
+      ],
+      [
+       "110 ºC to 135 ºC",
+       "1.1 ºC",
+       "In house method : BIO WI 25"
+      ],
+      [
+       "",
+       "",
+       "based on BS 2646: part 5:"
+      ],
+      [
+       "",
+       "",
+       "1993"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In house method",
+       "key": "IN-HOUSE",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TLAS: G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM E 715",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "BS 2646",
+       "key": "BS 2646",
+       "family": "BS 2646",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "BS 2646",
+     "family": "BS 2646",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

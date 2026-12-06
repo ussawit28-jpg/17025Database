@@ -1,0 +1,1337 @@
+{
+ "id": 545,
+ "type": "testing",
+ "accreditation_no": "0069",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_112/VdcOJ1pOSG-date_time20260105_100130.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_112/VdcOJ1pOSG-date_time20260105_100130.pdf",
+  "sha256": "6ed093d1c831991f17fffe0fe73d5a66555ee5fbb3b316d6350a46831b165583",
+  "bytes": 219477
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 8,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0129",
+  "accreditation_no": "0069",
+  "issue_no": "5",
+  "valid_from": "24 พฤศจิกายน พ.ศ. 2568",
+  "valid_to": "18 ตุลาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "1. กระดาษพิมพ์และเขียนที่มีน้ำหนัก\n2\nมาตรฐานต่ำกว่า 300 g/m\nกระดาษและกระดาษแข็ง\n(printing and writing paper: grammage\nless than 300 g/m2, paper and board)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- มวลมาตรฐาน\n(grammage)\nไม่เกิน 300 กรัมต่อตารางเมตร\n(not more than 300 g/m2)",
+     "method": "- มอก. 287-2565\n(TIS 287-2565 (2022))\n- ISO 536:2019\n- SCGP-RLS-1-WI-008 based on\nISO 536:2019",
+     "standards": [
+      {
+       "raw": "มอก. 287-2565 | TIS 287-2565 (2022)",
+       "key": "TIS 287",
+       "family": "TIS 287",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 536:2019",
+       "key": "ISO 536",
+       "family": "ISO 536",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-1-WI-008",
+       "key": "IN-HOUSE SCGP-RLS-1-WI-008",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Thickness\n100 •m to 1 000 •m",
+     "method": "- ISO 534:2011\n- SCGP-RLS-WI-0017 based on\nISO 534:2011",
+     "standards": [
+      {
+       "raw": "ISO 534:2011",
+       "key": "ISO 534",
+       "family": "ISO 534",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-0017",
+       "key": "IN-HOUSE SCGP-RLS-WI-0017",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Apparent density\nnot more than 10.0 g/cm3",
+     "method": "- ISO 534:2011\n- SCGP-RLS-WI-0016 based on\nISO 534:2011",
+     "standards": [
+      {
+       "raw": "ISO 534:2011",
+       "key": "ISO 534",
+       "family": "ISO 534",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-0016",
+       "key": "IN-HOUSE SCGP-RLS-WI-0016",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tearing resistance\nnot more than 3 200 mN",
+     "method": "- ISO 1974:2012\n- SCGP-RLS-WI-0010 based on\nISO 1974:2012",
+     "standards": [
+      {
+       "raw": "ISO 1974:2012",
+       "key": "ISO 1974",
+       "family": "ISO 1974",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-0010",
+       "key": "IN-HOUSE SCGP-RLS-WI-0010",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงดึง แนวขนานเครื่อง\n(tensile strength)\nไม่เกิน 25.0 kN/m\n(not more than 25.0 kN/m)",
+     "method": "- มอก. 287-2565\n(TIS 287-2565 (2022))\n- ISO 1924-2:2008\n- SCGP-RLS-WI-0009 based on\nISO 1924-2:2008",
+     "standards": [
+      {
+       "raw": "มอก. 287-2565 | TIS 287-2565 (2022)",
+       "key": "TIS 287",
+       "family": "TIS 287",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1924-2:2008",
+       "key": "ISO 1924-2",
+       "family": "ISO 1924",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-0009",
+       "key": "IN-HOUSE SCGP-RLS-WI-0009",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Bursting strength\n70 kPa to 1 400 kPa",
+     "method": "- ISO 2758:2014\n- SCGP-RLS-WI-0011 based on\nISO 2758:2014",
+     "standards": [
+      {
+       "raw": "ISO 2758:2014",
+       "key": "ISO 2758",
+       "family": "ISO 2758",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-0011",
+       "key": "IN-HOUSE SCGP-RLS-WI-0011",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 287",
+     "family": "TIS 287",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 536",
+     "family": "ISO 536",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-1-WI-008",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 534",
+     "family": "ISO 534",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0017",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0016",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1974",
+     "family": "ISO 1974",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0010",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1924-2",
+     "family": "ISO 1924",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0009",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 2758",
+     "family": "ISO 2758",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0011",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "1. กระดาษพิมพ์และเขียนที่มีน้ำหนัก\n2\nมาตรฐานต่ำกว่า 300 g/m\nกระดาษและกระดาษแข็ง (printing and writing paper: grammage\nless than 300 g/m2, paper and board)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความหยาบอากาศผ่าน\n(roughness)\n50.0 mL/min to 3 000 mL/min\n(50.0 mL/min to 3 000 mL/min)",
+     "method": "- มอก. 287-2565\n(TIS 287-2565(2022))\n- ISO 8791-2:2013 (Bendtsen\nmethod)\n- SCGP-RLS-WI-0022 based on\nISO 8791-2:2013",
+     "standards": [
+      {
+       "raw": "มอก. 287-2565 | TIS 287-2565(2022)",
+       "key": "TIS 287",
+       "family": "TIS 287",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8791-2:2013",
+       "key": "ISO 8791-2",
+       "family": "ISO 8791",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-0022",
+       "key": "IN-HOUSE SCGP-RLS-WI-0022",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Air permeance\n0.35 •m/Pa.s to 56.5 •m/Pa.s",
+     "method": "- ISO 5636-3:2013 (Bendtsen\nmethod)",
+     "standards": [
+      {
+       "raw": "ISO 5636-3:2013",
+       "key": "ISO 5636-3",
+       "family": "ISO 5636",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Porosity\nnot more than 5 000 ml/min",
+     "method": "- SCGP-RLS-WI-0018 based on\nISO 5636-3:2013",
+     "standards": [
+      {
+       "raw": "SCGP-RLS-WI-0018",
+       "key": "IN-HOUSE SCGP-RLS-WI-0018",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 5636-3:2013",
+       "key": "ISO 5636-3",
+       "family": "ISO 5636",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การดูดซึมน้ำ 1 นาที\n(water absorptiveness (Cobb60))\nไม่เกิน 500 กรัมต่อตารางเมตร\n(not more than 500 g/m2)",
+     "method": "- มอก. 287-2565\n(TIS 287-2565 (2022))\n- ISO 535:2023\n- SCGP-RLS-WI-0019 based on\nISO 535:2023",
+     "standards": [
+      {
+       "raw": "มอก. 287-2565 | TIS 287-2565 (2022)",
+       "key": "TIS 287",
+       "family": "TIS 287",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 535:2023",
+       "key": "ISO 535",
+       "family": "ISO 535",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-0019",
+       "key": "IN-HOUSE SCGP-RLS-WI-0019",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ความขาวสว่าง\n(brightness)\nไม่เกิน 100 เปอร์เซ็นต์\n(not more than 100 %)",
+     "method": "- มอก. 287-2565\n(TIS 287-2565 (2022))\n- SCGP-RLS-WI-0028 based on\nISO 2470-1:2016\n- SCGP-RLS-WI-0028 based on\nISO 2470-2:2008",
+     "standards": [
+      {
+       "raw": "มอก. 287-2565 | TIS 287-2565 (2022)",
+       "key": "TIS 287",
+       "family": "TIS 287",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-0028",
+       "key": "IN-HOUSE SCGP-RLS-WI-0028",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 2470-1:2016",
+       "key": "ISO 2470-1",
+       "family": "ISO 2470",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 2470-2:2008",
+       "key": "ISO 2470-2",
+       "family": "ISO 2470",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 287",
+     "family": "TIS 287",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 8791-2",
+     "family": "ISO 8791",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0022",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 5636-3",
+     "family": "ISO 5636",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0018",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 535",
+     "family": "ISO 535",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0019",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0028",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 2470-1",
+     "family": "ISO 2470",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 2470-2",
+     "family": "ISO 2470",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "1. กระดาษพิมพ์และเขียนที่มี\nน้ำหนักมาตรฐานต่ำกว่า\n300 g/m2\nกระดาษและกระดาษแข็ง (printing and writing paper:\ngrammage less than 300 g/m2, paper\nand board)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ความทึบแสง\n(opacity)\nไม่เกิน 100 เปอร์เซ็นต์\n(not more than 100 %)\n- Color (L*,a*,b*)\n± 0 C/2๐ illuminant to 100 C/2๐\nilluminant",
+     "method": "- มอก. 287-2565\n(TIS 287-2565 (2022))\n- SCGP-RLS-WI-0029 based on\nISO 2471:2008\n- SCGP-RLS-WI-0030 based on\nISO 5631-1:2022",
+     "standards": [
+      {
+       "raw": "มอก. 287-2565 | TIS 287-2565 (2022)",
+       "key": "TIS 287",
+       "family": "TIS 287",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-0029",
+       "key": "IN-HOUSE SCGP-RLS-WI-0029",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 2471:2008",
+       "key": "ISO 2471",
+       "family": "ISO 2471",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "SCGP-RLS-WI-0030",
+       "key": "IN-HOUSE SCGP-RLS-WI-0030",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 5631-1:2022",
+       "key": "ISO 5631-1",
+       "family": "ISO 5631",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 287",
+     "family": "TIS 287",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0029",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 2471",
+     "family": "ISO 2471",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0030",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 5631-1",
+     "family": "ISO 5631",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "2. กระดาษทำลอนลูกฟูกและ\nกระดาษทำผิวกล่อง\n(corrugated medium and liner board)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- มวลมาตรฐาน\n(grammage)\nไม่เกิน 300 g/m3\n(not more than 300 g/m3)",
+     "method": "- มอก. 321-2560\n(TIS 321-2560 (2017))\n- ISO 536:2019\n- SCGP-RLS-WI-0008 based on\nISO 536:2019",
+     "standards": [
+      {
+       "raw": "มอก. 321-2560 | TIS 321-2560 (2017)",
+       "key": "TIS 321",
+       "family": "TIS 321",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 536:2019",
+       "key": "ISO 536",
+       "family": "ISO 536",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-0008",
+       "key": "IN-HOUSE SCGP-RLS-WI-0008",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Thickness\n100 •m to 1 000 •m",
+     "method": "- ISO 534:2011 (single sheet\nmeasurement)\n- SCGP-RLS-WI-0017 based on\nISO 534:2011 (single sheet\nmeasurement)",
+     "standards": [
+      {
+       "raw": "ISO 534:2011",
+       "key": "ISO 534",
+       "family": "ISO 534",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-0017",
+       "key": "IN-HOUSE SCGP-RLS-WI-0017",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Apparent density\nnot more than 10.0 g/cm3",
+     "method": "- ISO 534:2011\n- SCGP-RLS-WI-0016 based on\nISO 534:2011",
+     "standards": [
+      {
+       "raw": "ISO 534:2011",
+       "key": "ISO 534",
+       "family": "ISO 534",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-0016",
+       "key": "IN-HOUSE SCGP-RLS-WI-0016",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 321",
+     "family": "TIS 321",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 536",
+     "family": "ISO 536",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0008",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 534",
+     "family": "ISO 534",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0017",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0016",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "2. กระดาษทำลอนลูกฟูกและ\nกระดาษทำผิวกล่อง (corrugated medium and liner board)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Roughness\n50.0 ml/min to 3 000 ml/min",
+     "method": "- ISO 8791-2:2013 (Bendtsen\nmethod)\n- SCGP-RLS-WI-0022 based on\nISO 8791-2:2013",
+     "standards": [
+      {
+       "raw": "ISO 8791-2:2013",
+       "key": "ISO 8791-2",
+       "family": "ISO 8791",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-0022",
+       "key": "IN-HOUSE SCGP-RLS-WI-0022",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Bursting strength\n350 kPa to 5 500 kPa",
+     "method": "- ISO 2759:2014\n- SCGP-RLS-WI-0011 based on\nISO 2759:2014",
+     "standards": [
+      {
+       "raw": "ISO 2759:2014",
+       "key": "ISO 2759",
+       "family": "ISO 2759",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-0011",
+       "key": "IN-HOUSE SCGP-RLS-WI-0011",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความต้านแรงกดวงแหวนแนวขวาง\nเครื่อง\n(compressive strength)",
+     "method": "- มอก. 321-2560\n(TIS 321-2560 (2017))\n- ISO 12192:2011 (Ring crush\nmethod)\n- SCGP-RLS-WI-013 based on\nISO 12192:2011",
+     "standards": [
+      {
+       "raw": "มอก. 321-2560 | TIS 321-2560 (2017)",
+       "key": "TIS 321",
+       "family": "TIS 321",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 12192:2011",
+       "key": "ISO 12192",
+       "family": "ISO 12192",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-013",
+       "key": "IN-HOUSE SCGP-RLS-WI-013",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความต้านแรงกดลอนลูกฟูก\nแนวขนานเครื่อง\n(Flat crush resistance after laboratory -\nfluting)\nไม่เกิน 2 000 นิวตัน\n(not more than 2 000 N)",
+     "method": "- มอก. 321-2560\n(TIS 321-2560 (2017))\n- ISO 7263:2011 (corrugating\nmedium test)\n- SCGP-RLS-WI-014 based on\nISO 7263:2011",
+     "standards": [
+      {
+       "raw": "มอก. 321-2560 | TIS 321-2560 (2017)",
+       "key": "TIS 321",
+       "family": "TIS 321",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 7263:2011",
+       "key": "ISO 7263",
+       "family": "ISO 7263",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SCGP-RLS-WI-014",
+       "key": "IN-HOUSE SCGP-RLS-WI-014",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- การดูดซึมหยดน้ำ\n(water drop absorption test)",
+     "method": "- มอก. 321-2560\n(TIS 321-2560 (2017))\n- TAPPI/ANSI T835 om-22",
+     "standards": [
+      {
+       "raw": "มอก. 321-2560 | TIS 321-2560 (2017)",
+       "key": "TIS 321",
+       "family": "TIS 321",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ANSI T835",
+       "key": "ANSI T835",
+       "family": "ANSI T835",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ปริมาณความชื้น\n(moisture)",
+     "method": "- มอก. 321-2560\n(TIS 321-2560 (2017))\n- TAPPI/ANSI T412 om-22",
+     "standards": [
+      {
+       "raw": "มอก. 321-2560 | TIS 321-2560 (2017)",
+       "key": "TIS 321",
+       "family": "TIS 321",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ANSI T412",
+       "key": "ANSI T412",
+       "family": "ANSI T412",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8791-2",
+     "family": "ISO 8791",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0022",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 2759",
+     "family": "ISO 2759",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0011",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 321",
+     "family": "TIS 321",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 12192",
+     "family": "ISO 12192",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-013",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7263",
+     "family": "ISO 7263",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-014",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI T835",
+     "family": "ANSI T835",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI T412",
+     "family": "ANSI T412",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "3. กระดาษสัมผัสอาหาร\n(paper for food contact)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ตะกั่ว\n(lead)\nปริมาณต่ำสุดที่สามารถรายงานค่าเป็น\nตัวเลขได้ 1.5 มิลลิกรัมต่อกิโลกรัม\n(limit of quantitation 1.5 mg/kg)",
+     "method": "- มอก. 2948-2562\nTIS 2948-2562 (2019))\n- BS EN 12498:2018",
+     "standards": [
+      {
+       "raw": "มอก. 2948-2562 | TIS 2948-2562 (2019)",
+       "key": "TIS 2948",
+       "family": "TIS 2948",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 12498:2018",
+       "key": "BS EN 12498",
+       "family": "BS EN 12498",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12498"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- แคดเมียม\n(cadmium)\nปริมาณต่ำสุดที่สามารถรายงานค่าเป็น\nตัวเลขได้ 0.15 มิลลิกรัมต่อกิโลกรัม\n(limit of quantitation 0.15 mg/kg)",
+     "method": "- มอก. 2948-2562\nTIS 2948-2562 (2019))\n- BS EN 12498:2018",
+     "standards": [
+      {
+       "raw": "มอก. 2948-2562 | TIS 2948-2562 (2019)",
+       "key": "TIS 2948",
+       "family": "TIS 2948",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 12498:2018",
+       "key": "BS EN 12498",
+       "family": "BS EN 12498",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12498"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- ปรอท\n(mercury)\nปริมาณต่ำสุดที่สามารถรายงานค่าเป็น\nตัวเลขได้ 0.050 มิลลิกรัมต่อกิโลกรัม\n(limit of quantitation 0.050 mg/kg)",
+     "method": "- มอก. 2948-2562\nTIS 2948-2562 (2019))\n- BS EN 12497:2005",
+     "standards": [
+      {
+       "raw": "มอก. 2948-2562 | TIS 2948-2562 (2019)",
+       "key": "TIS 2948",
+       "family": "TIS 2948",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 12497:2005",
+       "key": "BS EN 12497",
+       "family": "BS EN 12497",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12497"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- สารฟอกนวล\n(optical brightening agent)",
+     "method": "- SCGP-RLS-WI-0207 อ้างถึง\nมอก. 2948-2562\n(SCGP-RLS-WI-0207 based on TIS 2948-\n2562 (2019))\n- SCGP-RLS-WI-0207 based on\nBS EN 648:2018",
+     "standards": [
+      {
+       "raw": "SCGP-RLS-WI-0207",
+       "key": "IN-HOUSE SCGP-RLS-WI-0207",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2948-2562 | TIS 2948-\n2562 (2019)",
+       "key": "TIS 2948",
+       "family": "TIS 2948",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "BS EN 648:2018",
+       "key": "BS EN 648",
+       "family": "BS EN 648",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN 648"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- สารต้านจุลินทรีย์\n(antimicrobial constituent)",
+     "method": "- มอก. 2948-2562\nTIS 2948-2562 (2019))\n- BS EN 1104:2018",
+     "standards": [
+      {
+       "raw": "มอก. 2948-2562 | TIS 2948-2562 (2019)",
+       "key": "TIS 2948",
+       "family": "TIS 2948",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 1104:2018",
+       "key": "BS EN 1104",
+       "family": "BS EN 1104",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1104"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2948",
+     "family": "TIS 2948",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 12498",
+     "family": "BS EN 12498",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12498"
+     ]
+    },
+    {
+     "key": "BS EN 12497",
+     "family": "BS EN 12497",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12497"
+     ]
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0207",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 648",
+     "family": "BS EN 648",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "EN 648"
+     ]
+    },
+    {
+     "key": "BS EN 1104",
+     "family": "BS EN 1104",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1104"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "4. paper, board product and\ncellulose fiber-based\nproduct",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Recyclability test",
+     "method": "- CEPI recyclability laboratory\ntest method Version 2,\nOctober 2022",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "CEPI recyclability laboratory\ntest method Version 2,\nOctober 2022",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "5. Paper and paper products",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Lead\nLimit of Quantitation\n12.5 mg/kg sample",
+     "method": "- SCGP-RLS-WI-0178 based on\nIEC 62321-5:2013",
+     "standards": [
+      {
+       "raw": "SCGP-RLS-WI-0178",
+       "key": "IN-HOUSE SCGP-RLS-WI-0178",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-5:2013",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Cadmium\nLimit of Quantitation\n12.5 mg/kg sample",
+     "method": "- SCGP-RLS-WI-0178 based on\nIEC 62321-5:2013",
+     "standards": [
+      {
+       "raw": "SCGP-RLS-WI-0178",
+       "key": "IN-HOUSE SCGP-RLS-WI-0178",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-5:2013",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Hexavalent chromium\nLimit of Quantitation\n40.0 mg/kg",
+     "method": "- SCGP-RLS-WI-0173 based on\nIEC 62321-7-2:2017",
+     "standards": [
+      {
+       "raw": "SCGP-RLS-WI-0173",
+       "key": "IN-HOUSE SCGP-RLS-WI-0173",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-7-2:2017",
+       "key": "IEC 62321-7-2",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Phthalate substances\n• Diisobutyl phthalate (DIBP)\nLimit of Quantitation\n11.29 µg/g\n• Dibutyl phthalate (DBP)\nLimit of Quantitation\n29.62 µg/g",
+     "method": "- SCGP-RLS-WI-0237 based on\nIEC 62321-12:2023",
+     "standards": [
+      {
+       "raw": "SCGP-RLS-WI-0237",
+       "key": "IN-HOUSE SCGP-RLS-WI-0237",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-12:2023",
+       "key": "IEC 62321-12",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Benzyl butyl phthalate (BBP)\nLimit of Quantitation\n8.80 µg/g\n• Bis(2-ethylhexyl) phthalate\n(DEHP)\nLimit of Quantitation\n22.26 µg/g",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0178",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-5",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0173",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-7-2",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE SCGP-RLS-WI-0237",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-12",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "6. Plastic film",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Thickness",
+     "method": "- ASTM D6988-21 (method D)",
+     "standards": [
+      {
+       "raw": "ASTM D6988-21",
+       "key": "ASTM D6988",
+       "family": "ASTM D6988",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Tensile strength",
+     "method": "- ASTM D882-18",
+     "standards": [
+      {
+       "raw": "ASTM D882-18",
+       "key": "ASTM D882",
+       "family": "ASTM D882",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Water Vapor Transmission Rate,\n(WVTR)\n0.300 g/(m2.day) to 17.0 g/(m2.day)",
+     "method": "- ASTM F1249-20",
+     "standards": [
+      {
+       "raw": "ASTM F1249-20",
+       "key": "ASTM F1249",
+       "family": "ASTM F1249",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Oxygen Gas Transmission Rate\n(OTR)\n3.000 cc/(m2.day) to\n40.00 cc/(m2.day)",
+     "method": "- ASTM D3985-17",
+     "standards": [
+      {
+       "raw": "ASTM D3985-17",
+       "key": "ASTM D3985",
+       "family": "ASTM D3985",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D6988",
+     "family": "ASTM D6988",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D882",
+     "family": "ASTM D882",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F1249",
+     "family": "ASTM F1249",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3985",
+     "family": "ASTM D3985",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "7. Food contact plastics",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Overall migration in evaporable\nsimulants\n3.0 mg/dm2 to 20.0 mg/dm2",
+     "method": "- BS EN 1186-3:2022\n- Commission Regulation (EU)\nNo. 10/2011 of 14 January\n2011",
+     "standards": [
+      {
+       "raw": "BS EN 1186-3:2022",
+       "key": "BS EN 1186-3",
+       "family": "BS EN 1186",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1186-3"
+       ]
+      },
+      {
+       "raw": "Commission Regulation (EU)\nNo. 10/2011",
+       "key": "EU Regulation 10/2011",
+       "family": "EU Regulation 10/2011",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 1186-3",
+     "family": "BS EN 1186",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1186-3"
+     ]
+    },
+    {
+     "key": "EU Regulation 10/2011",
+     "family": "EU Regulation 10/2011",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. บรรยากาศที่บริเวณรั้วหรือ\nขอบเขตภายในโรงงาน\n(ambient)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- ค่าความเข้มกลิ่น\n(odour concentration)\n10 – 1 000",
+     "method": "- JIS Z 9080:2004\n- Olfactory Measurement\nMethod in Japan 1955\n- กฎกระทรวง กำหนดมาตรฐานและ\nวิธีการตรวจสอบกลิ่นในอากาศจาก\nโรงงาน พ.ศ. 2548\n- กฎกระทรวง กำหนดมาตรฐานกลิ่น\nในอากาศจากโรงงาน พ.ศ. 2568",
+     "standards": [
+      {
+       "raw": "JIS Z 9080:2004",
+       "key": "JIS Z9080",
+       "family": "JIS Z9080",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Olfactory Measurement\nMethod in Japan 1955",
+       "kind": "description"
+      },
+      {
+       "text": "กฎกระทรวง กำหนดมาตรฐานและ\nวิธีการตรวจสอบกลิ่นในอากาศจาก\nโรงงาน พ.ศ. 2548",
+       "kind": "description"
+      },
+      {
+       "text": "กฎกระทรวง กำหนดมาตรฐานกลิ่น\nในอากาศจากโรงงาน พ.ศ. 2568",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS Z9080",
+     "family": "JIS Z9080",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "2. ปล่องระบายอากาศของโรงงาน\n(stack)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- ค่าความเข้มกลิ่น\n(odour concentration)\n10 – 17 000",
+     "method": "- JIS Z 9080:2004\n- Olfactory Measurement Method in\nJapan 1955\n- กฎกระทรวงกำหนดมาตรฐานและวิธีการ\nตรวจสอบกลิ่นในอากาศจากโรงงาน พ.ศ.\n2548\n- กฎกระทรวงกำหนดมาตรฐานกลิ่นใน\nอากาศจากโรงงาน พ.ศ. 2568",
+     "standards": [
+      {
+       "raw": "JIS Z 9080:2004",
+       "key": "JIS Z9080",
+       "family": "JIS Z9080",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Olfactory Measurement Method in\nJapan 1955",
+       "kind": "description"
+      },
+      {
+       "text": "กฎกระทรวงกำหนดมาตรฐานและวิธีการ\nตรวจสอบกลิ่นในอากาศจากโรงงาน พ.ศ.\n2548",
+       "kind": "description"
+      },
+      {
+       "text": "กฎกระทรวงกำหนดมาตรฐานกลิ่นใน\nอากาศจากโรงงาน พ.ศ. 2568",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS Z9080",
+     "family": "JIS Z9080",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "3. บรรยากาศที่บริเวณรั้วหรือ\nขอบเขตภายในแหล่งกำเนิด\nมลพิษ\n(ambient)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- ค่าความเข้มกลิ่น\n(odour concentration)\n10 – 1 000",
+     "method": "- JIS Z 9080:2004\n- Olfactory Measurement Method in\nJapan 1955\n- ประกาศคณะกรรมการควบคุมมลพิษเรื่อง\nวิธีการตรวจวัดค่าความเข้มกลิ่นด้วยการดม\n(Sensory Test) และการขึ้นบัญชีรายชื่อผู้\nทดสอบกลิ่นของกรมควบคุมมลพิษ\nกระทรวงทรัพยากรธรรมชาติและ\nสิ่งแวดล้อม",
+     "standards": [
+      {
+       "raw": "JIS Z 9080:2004",
+       "key": "JIS Z9080",
+       "family": "JIS Z9080",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Olfactory Measurement Method in\nJapan 1955",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศคณะกรรมการควบคุมมลพิษเรื่อง\nวิธีการตรวจวัดค่าความเข้มกลิ่นด้วยการดม\n(Sensory Test) และการขึ้นบัญชีรายชื่อผู้\nทดสอบกลิ่นของกรมควบคุมมลพิษ\nกระทรวงทรัพยากรธรรมชาติและ\nสิ่งแวดล้อม",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS Z9080",
+     "family": "JIS Z9080",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "4. ปล่องระบายอากาศของ\nแหล่งกำเนิดมลพิษ\n(stack)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- ค่าความเข้มกลิ่น\n(odour concentration)\n10 – 17 000",
+     "method": "- Olfactory Measurement Method in\nJapan 1955\n- ประกาศคณะกรรมการควบคุมมลพิษ เรื่อง\nวิธีตรวจวัดค่าความเข้มกลิ่นด้วยการดม\n(Sensory Test) และการขึ้นบัญชีรายชื่อผู้\nทดสอบกลิ่นของกรมควบคุมมลพิษ\nกระทรวงทรัพยากรธรรมชาติและ\nสิ่งแวดล้อม",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Olfactory Measurement Method in\nJapan 1955",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศคณะกรรมการควบคุมมลพิษ เรื่อง\nวิธีตรวจวัดค่าความเข้มกลิ่นด้วยการดม\n(Sensory Test) และการขึ้นบัญชีรายชื่อผู้\nทดสอบกลิ่นของกรมควบคุมมลพิษ\nกระทรวงทรัพยากรธรรมชาติและ\nสิ่งแวดล้อม",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

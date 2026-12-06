@@ -1,0 +1,392 @@
+{
+ "id": 267,
+ "type": "testing",
+ "accreditation_no": "1200",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-295/hay7529zGB-date_time20261001_011037.pdf/scope 01.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-295/hay7529zGB-date_time20261001_011037.pdf/scope 01.pdf",
+  "sha256": "2d8e554f9c09083eb48f052b9cec5eb55c6303560eeae85139b41ed94d9976f3",
+  "bytes": 116481
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0206",
+  "accreditation_no": "1200",
+  "issue_no": "1",
+  "valid_from": "29 มิถุนายน พ.ศ. 2565",
+  "valid_to": "28 มิถุนายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1.ลูกถ้วยแขวนในระบบจำหน่าย\nไฟฟ้า : พอร์ซเลน\n(Distribution suspension type\nporcelain insulators)\n- แบบ 52-1\n(Class 52-1)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− การตรวจพินิจ และมิติ\n(Visual and dimensional tests)\n− การทดสอบการชุบสังกะสี\n(Galvanizing test)\n− การทดสอบความพรุน\n(Porosity test)\n− การทดสอบความแข็งแรงต่อ\nแรงดึง (การทดสอบประจำ)\n(Tension proof test (Routine tests))\n− การทดสอบวาบไฟตามผิว\n(การทดสอบประจำ)\n(Flashover test (Routine tests))\n• การทดสอบด้วยความถี่สูงวิธีที่ 1\n(High-frequency test – Method 1)\n• การทดสอบด้วยความถี่ต่ำ\n(Low-frequency test)",
+     "method": "− มอก. 2623 เล่ม 2(1)-2560\n(TIS 2623 part 2(1)-2560)\n− มอก. 2623 เล่ม 1-2563\n(TIS 2623 part 1-2563)",
+     "standards": [
+      {
+       "raw": "มอก. 2623 เล่ม 2(1)-2560 | TIS 2623 part 2(1)-2560",
+       "key": "TIS 2623-2(1)",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2623 เล่ม 1-2563 | TIS 2623 part 1-2563",
+       "key": "TIS 2623-1",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2623-2(1)",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2623-1",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2.ลูกถ้วยแขวนในระบบจำหน่าย\nไฟฟ้า : พอร์ซเลน\n(Distribution suspension type\nporcelain insulators)\n- แบบ 52-1\n(Class 52-1)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Hydraulic inner pressure test\nHigh-frequency test follow\nby low-frequency test",
+     "method": "− Provincial Electricity\nAuthority Specification No.:\nRINS-002/2561 Rev. No.: 2",
+     "standards": [
+      {
+       "raw": "Provincial Electricity\nAuthority Specification No.:\nRINS-002",
+       "key": "PEA RINS-002",
+       "family": "PEA RINS-002",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RINS-002",
+     "family": "PEA RINS-002",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3.Wet process porcelain and\ntoughened glass\n- Distribution suspension type\n• แบบ 52-1\n(ANSI Class 52-1)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− Visual and dimensional tests\n− Porosity test\n− Galvanizing test\n− Tension proof test\n(Routine tests)\n− Flashover test (Routine tests)",
+     "method": "− ANSI/NEMA C29.2A-2020",
+     "standards": [
+      {
+       "raw": "ANSI/NEMA C29.2A-2020",
+       "key": "ANSI/NEMA C29.2A",
+       "family": "ANSI/NEMA C29.2A",
+       "role": "หลัก",
+       "aliases": [
+        "NEMA C29.2A"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ANSI/NEMA C29.2A",
+     "family": "ANSI/NEMA C29.2A",
+     "role": "หลัก",
+     "aliases": [
+      "NEMA C29.2A"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4.ลูกถ้วยหลักรับสายไฟฟ้า :\nพอร์ซเลน\n(Line post type – Porcelain Insulators)\n- แบบ 57-2\n(Class 57-2)\n- แบบ 57-3\n(Class 57-3)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− การตรวจพินิจ และมิติ\n(Visual and dimensional tests)\n− การทดสอบการชุบสังกะสี\n(Galvanizing test)\n− การทดสอบความพรุน\n(Porosity test)\n− การทดสอบความแข็งแรงทางยื่น\n(Cantilever-strength test)\n− การทดสอบวาบไฟตามผิวแห้ง\nความถี่ต่ำ\n(Low-frequency dry flashover test)\n− การทดสอบความแข็งแรงทางยื่น\n(การทดสอบประจำ)\n(Routine cantilever test)",
+     "method": "− มอก. 2623 เล่ม 7(1)-2564\n(TIS 2623 part 7(1)-2564)\n− มอก. 2623 เล่ม 1-2563\n(TIS 2623 part 1-2563)",
+     "standards": [
+      {
+       "raw": "มอก. 2623 เล่ม 7(1)-2564 | TIS 2623 part 7(1)-2564",
+       "key": "TIS 2623-7(1)",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2623 เล่ม 1-2563 | TIS 2623 part 1-2563",
+       "key": "TIS 2623-1",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2623-7(1)",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2623-1",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. ลูกถ้วยหลักรับสายไฟฟ้า :\nพอร์ซเลน (Line post type – Porcelain Insulators) - แบบ 57-2\n(Class 57-2)\n- แบบ 57-3\n(Class 57-3)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− การทดสอบวาบไฟตามผิว\n(การทดสอบประจำ)\n(Routine flashover test)\n• การทดสอบด้วยความถี่สูงวิธีที่ 1\n(High-frequency test – Method 1)\n• การทดสอบด้วยความถี่ต่ำ\n(Low-frequency test)",
+     "method": "− มอก. 2623 เล่ม 7(1)-2564\n(TIS 2623 part 7(1)-2564)\n− มอก. 2623 เล่ม 1-2563\n(TIS 2623 part 1-2563)",
+     "standards": [
+      {
+       "raw": "มอก. 2623 เล่ม 7(1)-2564 | TIS 2623 part 7(1)-2564",
+       "key": "TIS 2623-7(1)",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2623 เล่ม 1-2563 | TIS 2623 part 1-2563",
+       "key": "TIS 2623-1",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2623-7(1)",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2623-1",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5.Wet-process porcelain\ninsulators high-voltage\nline post-type\n- แบบ 57-2\n(ANSI Class 57-2)\n- แบบ 57-3\n(ANSI Class 57-3)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− Visual and dimensional tests\n− Porosity test\n− Galvanizing test\n− Cantilever-strength test\n− Low-frequency dry\nFlashover test\n− Routine flashover test\n− Routine cantilever test",
+     "method": "− ANSI/NEMA C29.7-2015",
+     "standards": [
+      {
+       "raw": "ANSI/NEMA C29.7-2015",
+       "key": "ANSI/NEMA C29.7",
+       "family": "ANSI/NEMA C29.7",
+       "role": "หลัก",
+       "aliases": [
+        "NEMA C29.7"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ANSI/NEMA C29.7",
+     "family": "ANSI/NEMA C29.7",
+     "role": "หลัก",
+     "aliases": [
+      "NEMA C29.7"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6.ลูกถ้วยหลักก้านตรงรับสายไฟฟ้า :\nพอร์ซเลน\n(Wet - Process porcelain insulators\npin post type)\n- แบบ 56/57-2\n(Class 56/57-2)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− การตรวจพินิจ และมิติ\n(Visual and dimensional tests)\n− การทดสอบการชุบสังกะสี\n(Galvanizing test)\n− การทดสอบความพรุน\n(Porosity test)\n− การทดสอบความแข็งแรงทางยื่น\n(Cantilever-strength test)",
+     "method": "− มอก. 2623 เล่ม 7(2)-2564\n(TIS 2623 part 7(2)-2564)\n− มอก. 2623 เล่ม 1-2563\n(TIS 2623 part 1-2563)",
+     "standards": [
+      {
+       "raw": "มอก. 2623 เล่ม 7(2)-2564 | TIS 2623 part 7(2)-2564",
+       "key": "TIS 2623-7(2)",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2623 เล่ม 1-2563 | TIS 2623 part 1-2563",
+       "key": "TIS 2623-1",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2623-7(2)",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2623-1",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6.ลูกถ้วยหลักก้านตรงรับสายไฟฟ้า :\nพอร์ซเลน (Wet - Process porcelain insulators\npin post type) - แบบ 56/57-2\n(Class 56/57-2)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "− การทดสอบวาบไฟตามผิวแห้ง\nความถี่ต่ำ\n(Low-frequency dry flashover test)\n− การทดสอบความแข็งแรงทางยื่น\n(การทดสอบประจำ)\n(Routine cantilever test)\n− การทดสอบวาบไฟตามผิว\n(การทดสอบประจำ)\n(Routine flashover test)\n• การทดสอบด้วยความถี่สูงวิธีที่ 1\n(High-frequency test – Method 1)\n• การทดสอบด้วยความถี่ต่ำ\n(Low-frequency test)",
+     "method": "−\nมอก. 2623 เล่ม 7(2)-2564\n(TIS 2623 part 7(2)-2564)\n−\nมอก. 2623 เล่ม 1-2563\n(TIS 2623 part 1-2563)",
+     "standards": [
+      {
+       "raw": "มอก. 2623 เล่ม 7(2)-2564 | TIS 2623 part 7(2)-2564",
+       "key": "TIS 2623-7(2)",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2623 เล่ม 1-2563 | TIS 2623 part 1-2563",
+       "key": "TIS 2623-1",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "−",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2623-7(2)",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2623-1",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7. ลูกถ้วยล้อ : พอร์ซเลน\n(Spool type – Porcelain insulators)\n- แบบ 53-2\n(Class 53-2)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "− การตรวจมิติ\n(Dimensional test)\n− การตรวจพินิจ\n(Visual test)\n− การทดสอบความพรุน\n(Porosity test)\n− การทดสอบความแข็งแรงทางขวาง\n(Transverse-strength test)\n− การทดสอบวาบไฟตามผิวแห้ง\nความถี่ต่ำ\n(Low-frequency dry flashover test)",
+     "method": "−\nมอก. 2623 เล่ม 3-2563\n(TIS 2623 part 3-2563)\n−\nมอก.2623 เล่ม 1-2563\n(TIS 2623 part 1-2563)",
+     "standards": [
+      {
+       "raw": "มอก. 2623 เล่ม 3-2563 | TIS 2623 part 3-2563",
+       "key": "TIS 2623-3",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.2623 เล่ม 1-2563 | TIS 2623 part 1-2563",
+       "key": "TIS 2623-1",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "−",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2623-3",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2623-1",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8. Wet-Process porcelain\ninsulators – spool type\n- แบบ 53-2\n(ANSI Class 53-2)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "− Dimensional test\n− Visual test\n− Porosity test\n− Transverse-strength test\n− Low-frequency dry flashover\ntest",
+     "method": "− ANSI/NEMA C29.3-2015",
+     "standards": [
+      {
+       "raw": "ANSI/NEMA C29.3-2015",
+       "key": "ANSI/NEMA C29.3",
+       "family": "ANSI/NEMA C29.3",
+       "role": "หลัก",
+       "aliases": [
+        "NEMA C29.3"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ANSI/NEMA C29.3",
+     "family": "ANSI/NEMA C29.3",
+     "role": "หลัก",
+     "aliases": [
+      "NEMA C29.3"
+     ]
+    }
+   ]
+  }
+ ]
+}

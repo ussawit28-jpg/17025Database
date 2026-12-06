@@ -1,0 +1,682 @@
+{
+ "id": 406,
+ "type": "calibration",
+ "accreditation_no": "0161",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_116/W5Shz9HY5t-date_time20250715_010738.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_116/W5Shz9HY5t-date_time20250715_010738.pdf",
+  "sha256": "3057bfd5cfc70aa19285b4813dd14e3ed268e5c067abda1ce605189a81484dc1",
+  "bytes": 184529
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0004",
+  "accreditation_no": "0161",
+  "issue_no": "4",
+  "valid_from": "19 มิถุนายน พ.ศ. 2568",
+  "valid_to": "5 กันยายน พ.ศ. 2570",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "รังสีก่อไอออน (Ionizing Radiation)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Cs-137 Radiation Dosimetry\nAir kerma rate\n6.00 x 10-6 Gy/s to 8.00 x 10-6\nGy/s\nAir kerma\n1.00 x 10-6 Gy to 1.00 Gy\nAmbient dose equivalent\nH*(10) Rate\n7.26 x 10-6 Sv/s to 9.68 x 10-6\nSv/s\nPersonal dose equivalent Hp(10)\n1.22 x 10-6 Sv to 1.22 Sv\nPersonal dose equivalent,\nsuperficial Hp(0.07)\nCs-137\n6.00 x 10-6 Sv to 3.20 x 10-2 Sv",
+     "cmc": "1.1 %\n2.0 %\n5.5 %\n6.0 %\n6.0 %",
+     "method": "Calibration in known\nfields by the primary\nstandard ionization\nchamber\nISO 4037\nISO 4037\nIrradiation or calibration\non a PMMA rod phantom\nand water slab phantom",
+     "lines": [
+      [
+       "Cs-137 Radiation Dosimetry",
+       "",
+       ""
+      ],
+      [
+       "Air kerma rate",
+       "",
+       "Calibration in known"
+      ],
+      [
+       "6.00 x 10-6 Gy/s to 8.00 x 10-6",
+       "1.1 %",
+       "fields by the primary"
+      ],
+      [
+       "Gy/s",
+       "",
+       ""
+      ],
+      [
+       "Air kerma",
+       "",
+       "standard ionization"
+      ],
+      [
+       "1.00 x 10-6 Gy to 1.00 Gy",
+       "2.0 %",
+       "chamber"
+      ],
+      [
+       "Ambient dose equivalent",
+       "",
+       "ISO 4037"
+      ],
+      [
+       "H*(10) Rate",
+       "",
+       ""
+      ],
+      [
+       "7.26 x 10-6 Sv/s to 9.68 x 10-6",
+       "5.5 %",
+       ""
+      ],
+      [
+       "Sv/s",
+       "",
+       ""
+      ],
+      [
+       "Personal dose equivalent Hp(10)",
+       "",
+       "ISO 4037"
+      ],
+      [
+       "1.22 x 10-6 Sv to 1.22 Sv",
+       "6.0 %",
+       ""
+      ],
+      [
+       "Personal dose equivalent,",
+       "",
+       "Irradiation or calibration"
+      ],
+      [
+       "superficial Hp(0.07)",
+       "",
+       "on a PMMA rod phantom"
+      ],
+      [
+       "Cs-137",
+       "",
+       "and water slab phantom"
+      ],
+      [
+       "6.00 x 10-6 Sv to 3.20 x 10-2 Sv",
+       "6.0 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 4037",
+       "key": "ISO 4037",
+       "family": "ISO 4037",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Calibration in known\nfields by the primary\nstandard ionization\nchamber",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Cs-137 and Co-60 Radiation\nProtection monitoring instruments\nAir kerma, rate\n137Cs :\n1.00 x 10-6 Gy to 2.00 x 10-2 Gy,\n4.80 x 10-6 Gy/h to 2.60 x 10-2\nGy/h\n60Co :\n1.00 x 10-6 Gy to 1.00 x 10-3 Gy,\n8.00 x 10-6 Gy/h to 1.20 x 10-4\nGy/h\nExposure Dose, rate\n137Cs :\n1.00 x 10-4 R to 2.40 x 101 R,\n5.70 x 10-4 R/h to 2.93 R/h\n60Co :\n1.00 x 10-4 R to 1.00 x 10-1 R,\n1.10 x 10-3 R/h to 1.30 x 10-2\nR/h",
+     "cmc": "4.0 %\n4.0 %\n6.0 %\n6.0 %",
+     "method": "ISO 4037\nIAEA safety reports series\nNo.16",
+     "lines": [
+      [
+       "Cs-137 and Co-60 Radiation",
+       "",
+       ""
+      ],
+      [
+       "Protection monitoring instruments",
+       "",
+       ""
+      ],
+      [
+       "Air kerma, rate",
+       "",
+       "ISO 4037"
+      ],
+      [
+       "137Cs :",
+       "",
+       ""
+      ],
+      [
+       "1.00 x 10-6 Gy to 2.00 x 10-2 Gy,",
+       "4.0 %",
+       ""
+      ],
+      [
+       "4.80 x 10-6 Gy/h to 2.60 x 10-2",
+       "",
+       ""
+      ],
+      [
+       "Gy/h",
+       "",
+       ""
+      ],
+      [
+       "60Co :",
+       "",
+       ""
+      ],
+      [
+       "1.00 x 10-6 Gy to 1.00 x 10-3 Gy,",
+       "4.0 %",
+       ""
+      ],
+      [
+       "8.00 x 10-6 Gy/h to 1.20 x 10-4",
+       "",
+       ""
+      ],
+      [
+       "Gy/h",
+       "",
+       ""
+      ],
+      [
+       "Exposure Dose, rate",
+       "",
+       "IAEA safety reports series"
+      ],
+      [
+       "137Cs :",
+       "",
+       "No.16"
+      ],
+      [
+       "1.00 x 10-4 R to 2.40 x 101 R,",
+       "6.0 %",
+       ""
+      ],
+      [
+       "5.70 x 10-4 R/h to 2.93 R/h",
+       "",
+       ""
+      ],
+      [
+       "60Co :",
+       "",
+       ""
+      ],
+      [
+       "1.00 x 10-4 R to 1.00 x 10-1 R,",
+       "6.0 %",
+       ""
+      ],
+      [
+       "1.10 x 10-3 R/h to 1.30 x 10-2",
+       "",
+       ""
+      ],
+      [
+       "R/h",
+       "",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 4037",
+       "key": "ISO 4037",
+       "family": "ISO 4037",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Cs-137 and Co-60 Radiation\nprotection monitoring instruments\nAmbient dose equivalent\nH*(10) rate\n137Cs :\n1.00 x 10-6 Sv to 2.00 x 10-2 Sv,\n6.00 x 10-6 Sv/h to 3.20 x 10-2\nSv/h\n60Co :\n1.00 x 10-6 Sv to 2.00 x 10-2 Sv,\n1.00 x 10-6 Sv/h to 1.40 x 10-4\nSv/h\nPersonal dose equivalent\nHp(10) rate\n137Cs :\n1.00 x 10-6 Sv to 2.00 x 10-2 Sv,\n6.00 x 10-6 Sv/h to 3.20 x 10-2\nSv/h",
+     "cmc": "7.0 %\n7.0 %\n9.0 %",
+     "method": "ISO 4037\nISO 4037",
+     "lines": [
+      [
+       "Cs-137 and Co-60 Radiation",
+       "",
+       ""
+      ],
+      [
+       "protection monitoring instruments",
+       "",
+       ""
+      ],
+      [
+       "Ambient dose equivalent",
+       "",
+       "ISO 4037"
+      ],
+      [
+       "H*(10) rate",
+       "",
+       ""
+      ],
+      [
+       "137Cs :",
+       "",
+       ""
+      ],
+      [
+       "1.00 x 10-6 Sv to 2.00 x 10-2 Sv,",
+       "7.0 %",
+       ""
+      ],
+      [
+       "6.00 x 10-6 Sv/h to 3.20 x 10-2",
+       "",
+       ""
+      ],
+      [
+       "Sv/h",
+       "",
+       ""
+      ],
+      [
+       "60Co :",
+       "",
+       ""
+      ],
+      [
+       "1.00 x 10-6 Sv to 2.00 x 10-2 Sv,",
+       "7.0 %",
+       ""
+      ],
+      [
+       "1.00 x 10-6 Sv/h to 1.40 x 10-4",
+       "",
+       ""
+      ],
+      [
+       "Sv/h",
+       "",
+       ""
+      ],
+      [
+       "Personal dose equivalent",
+       "",
+       "ISO 4037"
+      ],
+      [
+       "Hp(10) rate",
+       "",
+       ""
+      ],
+      [
+       "137Cs :",
+       "",
+       ""
+      ],
+      [
+       "1.00 x 10-6 Sv to 2.00 x 10-2 Sv,",
+       "9.0 %",
+       ""
+      ],
+      [
+       "6.00 x 10-6 Sv/h to 3.20 x 10-2",
+       "",
+       ""
+      ],
+      [
+       "Sv/h",
+       "",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 4037",
+       "key": "ISO 4037",
+       "family": "ISO 4037",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Cs-137 and Co-60 Radiation\nPersonal dose equivalent\nHp(10) rate (cont.)\n60Co :\n1.00 x 10-6 Sv to 2.00 x 10-2 Sv,\n1.00 x 10-6 Sv/h to 1.40 x 10-4\nSv/h\nKerma rate of CCRI low energy\nx-ray\nx-ray 10-50 kV\n1.00 x 10-6 Gy/s to 1.00 x 10-1\nGy/s\nKerma rate of mammography\nx-ray (W/Mo)\nx-ray 23-50 kV, W anode\nFilter: Mo 0.06 mm\n1.00 x 10-6 Gy/s to 1.00 x 10-1\nGy/s\nKerma rate of RQR Diagnostic\nx-ray\nx-ray 40-150 kV, W anode\n1.00 x 10-6 Gy/s to 1.00 x 10-2\nGy/s",
+     "cmc": "9.0 %\n1.0 %\n1.0 %\n1.2 %",
+     "method": "ISO 4037\nCalibration free in air\nagainst a free air chamber\nCalibration free in air\nagainst a free air chamber\nCalibration free in air\nagainst a free air chamber",
+     "lines": [
+      [
+       "Cs-137 and Co-60 Radiation",
+       "",
+       ""
+      ],
+      [
+       "Personal dose equivalent",
+       "",
+       "ISO 4037"
+      ],
+      [
+       "Hp(10) rate (cont.)",
+       "",
+       ""
+      ],
+      [
+       "60Co :",
+       "",
+       ""
+      ],
+      [
+       "1.00 x 10-6 Sv to 2.00 x 10-2 Sv,",
+       "9.0 %",
+       ""
+      ],
+      [
+       "1.00 x 10-6 Sv/h to 1.40 x 10-4",
+       "",
+       ""
+      ],
+      [
+       "Sv/h",
+       "",
+       ""
+      ],
+      [
+       "Kerma rate of CCRI low energy",
+       "",
+       "Calibration free in air"
+      ],
+      [
+       "x-ray",
+       "",
+       "against a free air chamber"
+      ],
+      [
+       "x-ray 10-50 kV",
+       "",
+       ""
+      ],
+      [
+       "1.00 x 10-6 Gy/s to 1.00 x 10-1",
+       "1.0 %",
+       ""
+      ],
+      [
+       "Gy/s",
+       "",
+       ""
+      ],
+      [
+       "Kerma rate of mammography",
+       "",
+       "Calibration free in air"
+      ],
+      [
+       "x-ray (W/Mo)",
+       "",
+       "against a free air chamber"
+      ],
+      [
+       "x-ray 23-50 kV, W anode",
+       "",
+       ""
+      ],
+      [
+       "Filter: Mo 0.06 mm",
+       "",
+       ""
+      ],
+      [
+       "1.00 x 10-6 Gy/s to 1.00 x 10-1",
+       "1.0 %",
+       ""
+      ],
+      [
+       "Gy/s",
+       "",
+       ""
+      ],
+      [
+       "Kerma rate of RQR Diagnostic",
+       "",
+       "Calibration free in air"
+      ],
+      [
+       "x-ray",
+       "",
+       "against a free air chamber"
+      ],
+      [
+       "x-ray 40-150 kV, W anode",
+       "",
+       ""
+      ],
+      [
+       "1.00 x 10-6 Gy/s to 1.00 x 10-2",
+       "1.2 %",
+       ""
+      ],
+      [
+       "Gy/s",
+       "",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 4037",
+       "key": "ISO 4037",
+       "family": "ISO 4037",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Kerma rate of RQA Diagnostic\nx-ray\nx-ray 40-150 kV, W anode\n1.00 x 10-6 Gy/s to 1.00 x 10-3\nGy/s\nKerma rate of RQT Diagnostic\nx-ray\nx-ray 100-150 kV, W anode\n1.00 x 10-6 Gy/s to 1.00 x 10-2\nGy/s\nKerma rate of x-ray Radiation\nprotection level\nN-series (40 – 150 kV)\n1.00 x 10-6 Gy/s to 1.00 x 10-2\nGy/s",
+     "cmc": "1.2 %\n1.6 %\n1.3 %",
+     "method": "Calibration free in air\nagainst a free air chamber\nCalibration free in air\nagainst a free air chamber\nCalibration free in air\nagainst a free air chamber\n(ISO 4037 narrow\nspectrum)",
+     "lines": [
+      [
+       "Kerma rate of RQA Diagnostic",
+       "",
+       "Calibration free in air"
+      ],
+      [
+       "x-ray",
+       "",
+       "against a free air chamber"
+      ],
+      [
+       "x-ray 40-150 kV, W anode",
+       "",
+       ""
+      ],
+      [
+       "1.00 x 10-6 Gy/s to 1.00 x 10-3",
+       "1.2 %",
+       ""
+      ],
+      [
+       "Gy/s",
+       "",
+       ""
+      ],
+      [
+       "Kerma rate of RQT Diagnostic",
+       "",
+       "Calibration free in air"
+      ],
+      [
+       "x-ray",
+       "",
+       "against a free air chamber"
+      ],
+      [
+       "x-ray 100-150 kV, W anode",
+       "",
+       ""
+      ],
+      [
+       "1.00 x 10-6 Gy/s to 1.00 x 10-2",
+       "1.6 %",
+       ""
+      ],
+      [
+       "Gy/s",
+       "",
+       ""
+      ],
+      [
+       "Kerma rate of x-ray Radiation",
+       "",
+       "Calibration free in air"
+      ],
+      [
+       "protection level",
+       "",
+       "against a free air chamber"
+      ],
+      [
+       "N-series (40 – 150 kV)",
+       "",
+       "(ISO 4037 narrow"
+      ],
+      [
+       "1.00 x 10-6 Gy/s to 1.00 x 10-2",
+       "1.3 %",
+       "spectrum)"
+      ],
+      [
+       "Gy/s",
+       "",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 4037",
+       "key": "ISO 4037",
+       "family": "ISO 4037",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Calibration free in air\nagainst a free air chamber\nCalibration free in air\nagainst a free air chamber\nCalibration free in air\nagainst a free air chamber",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "Co-60 Radiation\nAbsorbed dose to water, rate\n60Co :\n0.1 kGy to 50 kGy, 0.29 Gy/s\nRadiation Contamination\nMeasuring Instrument\n241Am Alpha Radiation\n14C Beta Radiation\n36Cl Beta Radiation\n90Sr/90Y Beta Radiation",
+     "cmc": "2.9 %\n7.0 %\n7.0 %\n7.0 %\n7.0 %",
+     "method": "ASTM E1026-04\nIAEA safety report\nseries No.16",
+     "lines": [
+      [
+       "Co-60 Radiation",
+       "",
+       ""
+      ],
+      [
+       "Absorbed dose to water, rate",
+       "",
+       "ASTM E1026-04"
+      ],
+      [
+       "60Co :",
+       "",
+       ""
+      ],
+      [
+       "0.1 kGy to 50 kGy, 0.29 Gy/s",
+       "2.9 %",
+       ""
+      ],
+      [
+       "Radiation Contamination",
+       "",
+       "IAEA safety report"
+      ],
+      [
+       "Measuring Instrument",
+       "",
+       "series No.16"
+      ],
+      [
+       "241Am Alpha Radiation",
+       "7.0 %",
+       ""
+      ],
+      [
+       "14C Beta Radiation",
+       "7.0 %",
+       ""
+      ],
+      [
+       "36Cl Beta Radiation",
+       "7.0 %",
+       ""
+      ],
+      [
+       "90Sr/90Y Beta Radiation",
+       "7.0 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E1026-04",
+       "key": "ASTM E1026",
+       "family": "ASTM E1026",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 4037",
+     "family": "ISO 4037",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1026",
+     "family": "ASTM E1026",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

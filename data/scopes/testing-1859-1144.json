@@ -1,0 +1,336 @@
+{
+ "id": 1144,
+ "type": "testing",
+ "accreditation_no": "1859",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-021/d25sZxpEh8-date_time20260813_020820..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-021/d25sZxpEh8-date_time20260813_020820..pdf",
+  "sha256": "68b30fa3daa7da85d6a9a6332f1be133cf7dfaab114409fe8023f19098381fc0",
+  "bytes": 175663
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0053",
+  "accreditation_no": "1859",
+  "issue_no": "1",
+  "valid_from": "23 กรกฎาคม พ.ศ. 2569",
+  "valid_to": "22 กรกฎาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. วัสดุโลหะ\n(Metallic material)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- แรงสูงสุด\n(Maximum force)\n- ความต้านแรงดึง\n(Tensile)\n- ความเค้นพิสูจน์\n(Proof strength)\n- ความยืด\n(Elongation)\n- ความเค้นคราก\n(Yield strength)",
+     "method": "- มอก. 2172 เล่ม 1-2565\n(TIS 2172 Part 1-2565 (2022))\n- ISO 6892-1 : 2019\n- JIS Z 2241 : 2022\n- ASTM A370-23\n- ASTM E8/E8M-22",
+     "standards": [
+      {
+       "raw": "มอก. 2172 เล่ม 1-2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241 : 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M-22",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความดัดโค้ง\n(Bend test)",
+     "method": "- มอก. 2173-2564\n(TIS 2173-2564 (2021))\n- ISO 7438 : 2020\n- JIS Z 2248 : 2022\n- ASTM E290-22",
+     "standards": [
+      {
+       "raw": "มอก. 2173-2564 | TIS 2173-2564 (2021)",
+       "key": "TIS 2173",
+       "family": "TIS 2173",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 7438 : 2020",
+       "key": "ISO 7438",
+       "family": "ISO 7438",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2248 : 2022",
+       "key": "JIS Z2248",
+       "family": "JIS Z2248",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E290-22",
+       "key": "ASTM E290",
+       "family": "ASTM E290",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความแข็งรอกเวลล์\n(Rockwell hardness test)\n⚫ HRBW\n⚫ HR15TW\n⚫ HR30TW",
+     "method": "- มอก. 2171 เล่ม 1-2564\n(TIS 2171 Part 1-2564 (2021))\n- ISO 6508-1 : 2023\n- JIS Z 2245 : 2021\n- ASTM E18-22",
+     "standards": [
+      {
+       "raw": "มอก. 2171 เล่ม 1-2564 | TIS 2171 Part 1-2564 (2021)",
+       "key": "TIS 2171-1",
+       "family": "TIS 2171",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6508-1 : 2023",
+       "key": "ISO 6508-1",
+       "family": "ISO 6508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2245 : 2021",
+       "key": "JIS Z2245",
+       "family": "JIS Z2245",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E18-22",
+       "key": "ASTM E18",
+       "family": "ASTM E18",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2173",
+     "family": "TIS 2173",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7438",
+     "family": "ISO 7438",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2248",
+     "family": "JIS Z2248",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E290",
+     "family": "ASTM E290",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2171-1",
+     "family": "TIS 2171",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6508-1",
+     "family": "ISO 6508",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2245",
+     "family": "JIS Z2245",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E18",
+     "family": "ASTM E18",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กกล้าทรงแบนเคลือบสังกะสี\nโดยกรรมวิธีทางไฟฟ้า\n(Electrolytic zinc-coated flat steel)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 2223-2565 อ้างอิง\nมอก. 2172 เล่ม 1-2565\n(TIS 2223-2565 (2022) refer to\nTIS 2172 Part 1-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 2223-2565 | TIS 2223-2565 (2022)",
+       "key": "TIS 2223",
+       "family": "TIS 2223",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ความแข็งรอกเวลล์\n(Rockwell hardness test)\n⚫ HRBW\n⚫ HR15TW\n⚫ HR30TW",
+     "method": "- มอก. 2223-2565 อ้างอิง\nมอก. 2171 เล่ม 1-2564\n(TIS 2223-2565 (2022) refer to\nTIS 2171 Part 1-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 2223-2565 | TIS 2223-2565 (2022)",
+       "key": "TIS 2223",
+       "family": "TIS 2223",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2171 เล่ม 1-2564 | TIS 2171 Part 1-2564 (2021)",
+       "key": "TIS 2171-1",
+       "family": "TIS 2171",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ความดัดโค้ง\n(Bend test)",
+     "method": "- มอก. 2223-2565 อ้างอิง\nมอก. 2173-2564\n(TIS 2223-2565 (2022) refer to\nTIS 2173-2555 (2021)\n- มอก. 2173-2555\nTIS 2173-2555 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 2223-2565 | TIS 2223-2565 (2022)",
+       "key": "TIS 2223",
+       "family": "TIS 2223",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2173-2564 | TIS 2173-2555 (2021)",
+       "key": "TIS 2173",
+       "family": "TIS 2173",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- มวลสังกะสีที่เคลือบ\n(Coating mass)",
+     "method": "- มอก. 2223-2565 ภาคผนวก ค, ง\n(TIS 2223-2565 (2022) Annex C, D)",
+     "standards": [
+      {
+       "raw": "มอก. 2223-2565 | TIS 2223-2565 (2022)",
+       "key": "TIS 2223",
+       "family": "TIS 2223",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2223",
+     "family": "TIS 2223",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2171-1",
+     "family": "TIS 2171",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2173",
+     "family": "TIS 2173",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. Electrolytic zinc-coated\nsteel sheet and strip",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Coating mass",
+     "method": "- JIS G 3313 : 2021 Annex JD, JF\n- ASTM A90/A90M-21",
+     "standards": [
+      {
+       "raw": "JIS G 3313 : 2021",
+       "key": "JIS G3313",
+       "family": "JIS G3313",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A90/A90M-21",
+       "key": "ASTM A90",
+       "family": "ASTM A90",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS G3313",
+     "family": "JIS G3313",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A90",
+     "family": "ASTM A90",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

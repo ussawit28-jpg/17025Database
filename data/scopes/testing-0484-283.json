@@ -1,0 +1,325 @@
+{
+ "id": 283,
+ "type": "testing",
+ "accreditation_no": "0484",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_296/l1szV7rcQ3-date_time20250213_090246.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_296/l1szV7rcQ3-date_time20250213_090246.pdf",
+  "sha256": "378e2e79fc8ea21550fca4de03c5f2e3b852596ed2a7bfb3f624198ef95f3c77",
+  "bytes": 115124
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0203",
+  "accreditation_no": "0484",
+  "issue_no": "3",
+  "valid_from": "24 มกราคม พ.ศ. 2568",
+  "valid_to": "19 มกราคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "1. ยางล้อแบบสูบลม สำหรับรถยนต์และ\nส่วนพ่วง\n(Pneumatic tyres for motor vehicles and their\ntrailers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Markings\n- Dimension of tyres\n- Height of tread-wear indicators\n- Load/speed performance test\n(Except Run flat tire test)",
+     "method": "- มอก. 2718-2560\n(TIS 2718-2560 (2017))\n- UN Regulation No. 30\nRevision 3",
+     "standards": [
+      {
+       "raw": "มอก. 2718-2560 | TIS 2718-2560 (2017)",
+       "key": "TIS 2718",
+       "family": "TIS 2718",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 30\nRevision 3",
+       "key": "UN R30",
+       "family": "UN R30",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2718",
+     "family": "TIS 2718",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R30",
+     "family": "UN R30",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "2. ยางล้อแบบสูบลม สำหรับรถยนต์\nเชิงพาณิชย์และส่วนพ่วง\n(Pneumatic tyres for commercial vehicles and\ntheir trailers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Markings\n- Dimension of tyres\n- Load/speed endurance test",
+     "method": "- มอก. 2719-2560\n(TIS 2719-2560 (2017))\n- UN Regulation No. 54\nRevision 3",
+     "standards": [
+      {
+       "raw": "มอก. 2719-2560 | TIS 2719-2560 (2017)",
+       "key": "TIS 2719",
+       "family": "TIS 2719",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 54\nRevision 3",
+       "key": "UN R54",
+       "family": "UN R54",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2719",
+     "family": "TIS 2719",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R54",
+     "family": "UN R54",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "3. ยางล้อแบบสูบลม สำหรับรถจักรยานยนต์\nรถโมเปด และยานยนต์ประเภท L\n(Pneumatic tyres for motor cycles, mopeds and\nvehicles of category L)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Markings\n- Dimension of tyres\n- Load/speed performance test",
+     "method": "- มอก. 2720-2560\n(TIS 2720-2560 (2017))\n- UN Regulation No. 75\nRevision 2",
+     "standards": [
+      {
+       "raw": "มอก. 2720-2560 | TIS 2720-2560 (2017)",
+       "key": "TIS 2720",
+       "family": "TIS 2720",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 75\nRevision 2",
+       "key": "UN R75",
+       "family": "UN R75",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2720",
+     "family": "TIS 2720",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R75",
+     "family": "UN R75",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "4.ยางล้อแบบสูบลม สำหรับรถยนต์และ\nส่วนพ่วง\n(Pneumatic tyres for motor vehicles and their\ntrailers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Markings",
+     "method": "- มอก. 2721-2560\n(TIS 2721-2560 (2017))\n- UN Regulation No. 117\nRevision 6",
+     "standards": [
+      {
+       "raw": "มอก. 2721-2560 | TIS 2721-2560 (2017)",
+       "key": "TIS 2721",
+       "family": "TIS 2721",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 117\nRevision 6",
+       "key": "UN R117",
+       "family": "UN R117",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2721",
+     "family": "TIS 2721",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R117",
+     "family": "UN R117",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "5.ยางล้อแบบสูบลม สำหรับรถยนต์\nเชิงพาณิชย์และส่วนพ่วง (แบบ C3)\n(Pneumatic tyres for commercial vehicles\nand their trailers (Class C3))",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Rolling resistance\n- Rolling resistance alignment\n- Rolling resistance aligned\nmeasurement",
+     "method": "- มอก. 2721-2560\n(TIS 2721-2560 (2017))\n- UN Regulation No. 117\nRevision 6\n- ISO 28580 : 2018\n- ISO 28580 : 2018\n- Regulation (EU) 2020/740\n- Regulation (EU) 2020/740\n- Regulation (EU) 2017/2400",
+     "standards": [
+      {
+       "raw": "มอก. 2721-2560 | TIS 2721-2560 (2017)",
+       "key": "TIS 2721",
+       "family": "TIS 2721",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 117\nRevision 6",
+       "key": "UN R117",
+       "family": "UN R117",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 28580 : 2018",
+       "key": "ISO 28580",
+       "family": "ISO 28580",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation (EU) 2020/740",
+       "key": "EU Regulation 2020/740",
+       "family": "EU Regulation 2020/740",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation (EU) 2017/2400",
+       "key": "EU Regulation 2017/2400",
+       "family": "EU Regulation 2017/2400",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2721",
+     "family": "TIS 2721",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R117",
+     "family": "UN R117",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 28580",
+     "family": "ISO 28580",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 2020/740",
+     "family": "EU Regulation 2020/740",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 2017/2400",
+     "family": "EU Regulation 2017/2400",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "6.ยางล้อแบบสูบลม สำหรับรถยนต์\nเชิงพาณิชย์และส่วนพ่วง\n(Pneumatic tyres for commercial vehicles\nand their trailers)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Markings",
+     "method": "- มอก. 2721-2560\n(TIS 2721-2560 (2017))\n- UN Regulation No. 117\nRevision 6",
+     "standards": [
+      {
+       "raw": "มอก. 2721-2560 | TIS 2721-2560 (2017)",
+       "key": "TIS 2721",
+       "family": "TIS 2721",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 117\nRevision 6",
+       "key": "UN R117",
+       "family": "UN R117",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2721",
+     "family": "TIS 2721",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R117",
+     "family": "UN R117",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "7.ยางล้อแบบสูบลมหล่อดอกซ้ำ สำหรับ\nยานยนต์เชิงพาณิชย์และส่วนพ่วง\n(Retreaded pneumatic tyres for commercial\nvehicles and their trailers)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Markings\n- Dimension of tyres\n- Load/speed endurance test\n- Rubber thickness measurement\n(dimension A and B)",
+     "method": "- มอก. 2979-2562\n(TIS 2979-2562 (2019))\n- UN Regulation No. 109\nRevision 1",
+     "standards": [
+      {
+       "raw": "มอก. 2979-2562 | TIS 2979-2562 (2019)",
+       "key": "TIS 2979",
+       "family": "TIS 2979",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 109\nRevision 1",
+       "key": "UN R109",
+       "family": "UN R109",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2979",
+     "family": "TIS 2979",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R109",
+     "family": "UN R109",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

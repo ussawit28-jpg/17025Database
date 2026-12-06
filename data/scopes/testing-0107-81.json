@@ -1,0 +1,318 @@
+{
+ "id": 81,
+ "type": "testing",
+ "accreditation_no": "0107",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_199/5F3r1AeDr0-date_time20250127_110108.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_199/5F3r1AeDr0-date_time20250127_110108.pdf",
+  "sha256": "babeca1a2ac0102396fbea4048abc9bff8aca4f6b96e66f065cee5c1c23032f0",
+  "bytes": 186208
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0032",
+  "accreditation_no": "0107",
+  "issue_no": "4",
+  "valid_from": "23 ธันวาคม พ.ศ. 2567",
+  "valid_to": "5 มกราคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. กากตะกอน สลัดจ์ และดิน\n(Sediments, sludges and soils)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Heavy metal\n• Beryllium (Be)\n1.0 mg/kg to 1 000 mg/kg\n• Cadmium (Cd)\n1.0 mg/kg to 1 000 mg/kg\n• Chromium (Cr)\n1.0 mg/kg to 1 000 mg/kg\n• Cobalt (Co)\n1.0 mg/kg to 1 000 mg/kg\n• Copper (Cu)\n1.0 mg/kg to 1 000 mg/kg\n• Iron (Fe)\n3.0 mg/kg to 1 000 mg/kg\n• Lead (Pb)\n1.0 mg/kg to 1 000 mg/kg\n• Manganese (Mn)\n1.0 mg/kg to 1 000 mg/kg\n• Nickel (Ni)\n1.0 mg/kg to 1 000 mg/kg\n• Vanadium (V)\n1.0 mg/kg to 1 000 mg/kg\n• Zinc (Zn)\n1.0 mg/kg to 1 000 mg/kg",
+     "method": "- SPS. Soil 021 based on United\nStates Environmental Protection\nAgency (SW-846), revision 2, 1996,\nmethod 3050B and revision 3,\n2000, method 6010C by ICP-OES",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "SPS. Soil 021 based on United\nStates Environmental Protection\nAgency (SW-846), revision 2, 1996,\nmethod 3050B and revision 3,\n2000, method 6010C by ICP-OES",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "2. น้ำและน้ำเสีย\n(Water and wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Heavy metal\n• Cadmium (Cd)\n0.1 mg/L to 2.0 mg/L\n• Chromium (Cr)\n0.1 mg/L to 5.0 mg/L\n• Copper (Cu)\n0.1 mg/L to 5.0 mg/L\n• Lead (Pb)\n0.2 mg/L to 10.0 mg/L\n• Iron (Fe)\n0.1 mg/L to 5.0 mg/L\n• Nickel (Ni)\n0.1 mg/L to 2.0 mg/L\n• Zinc (Zn)\n0.1 mg/L to 1.0 mg/L\n- Heavy metal\n• Beryllium (Be)\n0.005 mg/L to 50.0 mg/L\n• Cadmium (Cd)\n0.005 mg/L to 50.0 mg/L\n• Chromium (Cr)\n0.01 mg/L to 50.0 mg/L\n• Cobalt (Co)\n0.01 mg/L to 50.0 mg/L\n• Copper (Cu)\n0.01 mg/L to 50.0 mg/L\n• Iron (Fe)\n0.01 mg/L to 50.0 mg/L\n• Manganese (Mn)\n0.01 mg/L to 50.0 mg/L",
+     "method": "- SPS. T01 based on Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 3030 E and\npart 3111 B\n- SPS. T67 based on Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 3030 F and\npart 3120 B",
+     "standards": [
+      {
+       "raw": "Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 3030 E a",
+       "key": "APHA 3030EA",
+       "family": "APHA 3030",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 3030 F a",
+       "key": "APHA 3030FA",
+       "family": "APHA 3030",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 3030EA",
+     "family": "APHA 3030",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "APHA 3030FA",
+     "family": "APHA 3030",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "2. น้ำและน้ำเสีย (Water and wastewater)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Heavy metal (cont.)\n• Nickel (Ni)\n0.01 mg/L to 50.0 mg/L\n• Lead (Pb)\n0.01 mg/L to 50.0 mg/L\n• Vanadium (V)\n0.01 mg/l to 50.0 mg/L\n• Zinc (Zn)\n0.02 mg/L to 50.0 mg/L\n- Total suspended solids (TSS)\n10 mg/L to 10 000 mg/L\n- Total dissolved solids (TDS)\n50 mg/L to 10 000 mg/L\n- Total dissolved solids (TDS)\n50 mg/L to 10 000 mg/L\n- pH\n4.0 to 10.0",
+     "method": "- SPS. T67 based on Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 3030 F and\npart 3120 B\n- SPS. T02 based on Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 D\n- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 C\n- SPS. T03 based on Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 C\ndried at 104 ± 2 oC\n- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 3030 F a",
+       "key": "APHA 3030FA",
+       "family": "APHA 3030",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 C\nd",
+       "key": "APHA 2540CD",
+       "family": "APHA 2540",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Biochemical oxygen demand (BOD)\n2.0 mg/L to 500 mg/L\n- Total hardness\n5.0 mg/L to 1 000 mg/L\n(expressed as CaCO3)\n- Cyanide\n0.04 mg/L to 5.0 mg/L\n- Total kjeldahl nitrogen (TKN)\n5.0 mg/L to 200 mg/L",
+     "method": "- SPS. T06 based on Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 5210 B\nand part 4500-O G\n- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2340 C\n- SPS. T35 based on Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-CN- C and E\n- SPS. T21 based on Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-NH3 B\nand part 4500-Norg B",
+     "standards": [
+      {
+       "raw": "Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 5210 B\na",
+       "key": "APHA 5210BA",
+       "family": "APHA 5210",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2340 C",
+       "key": "APHA 2340C",
+       "family": "APHA 2340",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-CN- C",
+       "key": "APHA 4500CNC",
+       "family": "APHA 4500",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-NH3 B",
+       "key": "APHA 4500NH3B",
+       "family": "APHA 4500",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 3030FA",
+     "family": "APHA 3030",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540CD",
+     "family": "APHA 2540",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5210BA",
+     "family": "APHA 5210",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "APHA 2340C",
+     "family": "APHA 2340",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500CNC",
+     "family": "APHA 4500",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "APHA 4500NH3B",
+     "family": "APHA 4500",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "3. น้ำ\n(Water)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Chloride (Cl-)\n5.0 mg/L to 1 000 mg/L\n- Oil and grease\n2.0 mg/L to 100 mg/L",
+     "method": "- SPS. T07 based on Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-Cl- B\n- SPS. T39 based on Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 5520 B",
+     "standards": [
+      {
+       "raw": "Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-Cl- B",
+       "key": "APHA 4500CLB",
+       "family": "APHA 4500",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 5520 B",
+       "key": "APHA 5520B",
+       "family": "APHA 5520",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500CLB",
+     "family": "APHA 4500",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "APHA 5520B",
+     "family": "APHA 5520",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "4. น้ำเสีย\n(Wastewater)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Chloride (Cl-)\n50 mg/L to 1 000 mg/L\n- Oil and grease\n2.0 mg/L to 100 mg/L",
+     "method": "- SPS. T07 based on Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-Cl- B\n- SPS. T39 based on Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 5520 B",
+     "standards": [
+      {
+       "raw": "Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 4500-Cl- B",
+       "key": "APHA 4500CLB",
+       "family": "APHA 4500",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "Standard Methods\nfor the Examination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 5520 B",
+       "key": "APHA 5520B",
+       "family": "APHA 5520",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500CLB",
+     "family": "APHA 4500",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "APHA 5520B",
+     "family": "APHA 5520",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "5. คุณภาพอากาศ\n(Air quality)\n• บรรยากาศ\n(Ambient air)\n• สถานที่ทำงาน\n(Workplace)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Total suspended particulate ≤ 100 micron\n0.10 mg/filter to 1 000 mg/filter\n- Particulate matter ≤ 10 micron\n0.10 mg/filter to 1 000 mg/filter\n- Total dust\n0.10 mg/filter to 50 mg/filter\n- Respirable dust\n0.10 mg/filter to 50 mg/filter",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR chapter I-part 50\nappendix B, revised as of July 1, 2019\n(excluded sampling)\n- US EPA, Code of Federal\nRegulations, 40 CFR chapter I-part 50\nappendix J, revised as of July 1, 2019\n(excluded sampling)\n- SPS. WK030 based on NIOSH manual\nof analytical method (NMAM),\nmethod 0500, fourth edition,\n15 August 1994 (excluded sampling)\n- SPS. WK030 based on NIOSH manual\nof analytical method (NMAM),\nmethod 0600, fourth edition,\n15 January 1998 (excluded sampling)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "US EPA, Code of Federal\nRegulations, 40 CFR chapter I-part 50\nappendix B, revised as of July 1, 2019\n(excluded sampling)",
+       "kind": "description"
+      },
+      {
+       "text": "US EPA, Code of Federal\nRegulations, 40 CFR chapter I-part 50\nappendix J, revised as of July 1, 2019\n(excluded sampling)",
+       "kind": "description"
+      },
+      {
+       "text": "SPS. WK030 based on NIOSH manual\nof analytical method (NMAM),\nmethod 0500, fourth edition,\n15 August 1994 (excluded sampling)",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "SPS. WK030 based on NIOSH manual\nof analytical method (NMAM),\nmethod 0600, fourth edition,\n15 January 1998 (excluded sampling)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

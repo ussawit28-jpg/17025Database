@@ -1,0 +1,126 @@
+{
+ "id": 473,
+ "type": "testing",
+ "accreditation_no": "0312",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_309/44wdYjCSE7-date_time20241209_111220.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_309/44wdYjCSE7-date_time20241209_111220.pdf",
+  "sha256": "d7844ac18bec61eababd23c5eb4778edbebf2cc706a747f2af863d87b0057c74",
+  "bytes": 123258
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0070",
+  "accreditation_no": "0312",
+  "issue_no": "3",
+  "valid_from": "27 พฤศจิกายน พ.ศ. 2567",
+  "valid_to": "23 กุมภาพันธ์ พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Aluminium and aluminium\nalloys",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tension test\n• Tensile strength\nLoad 5 kN to 100 kN",
+     "method": "- JIS Z 2241 : 2022",
+     "standards": [
+      {
+       "raw": "JIS Z 2241 : 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Hardness test\n• Rockwell hardness\nscale B (HRBW)",
+     "method": "- JIS Z 2245 : 2021",
+     "standards": [
+      {
+       "raw": "JIS Z 2245 : 2021",
+       "key": "JIS Z2245",
+       "family": "JIS Z2245",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Chemical test\n• Copper\n1.917 % to 3.44 % by mass\n• Silicon\n8.34 % to 12.5 % by mass\n• Magnesium\n0.031 % to 0.548 % by\nmass\n• Zinc\n0.295 % to 0.86 % by mass\n• Nickel\n0.049 % to 0.241 % by\nmass",
+     "method": "- JIS H 1305 : 2005",
+     "standards": [
+      {
+       "raw": "JIS H 1305 : 2005",
+       "key": "JIS H1305",
+       "family": "JIS H1305",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Chemical test\n• Titanium\n0.058 % to 0.150 % by\nmass\n• Lead\n0.069 5 % to 0.269 % by\nmass\n• Tin\n0.050 % to 0.206 % by\nmass",
+     "method": "- JIS H 1305 : 2005",
+     "standards": [
+      {
+       "raw": "JIS H 1305 : 2005",
+       "key": "JIS H1305",
+       "family": "JIS H1305",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Chemical test\n• Iron\n0.150 % to 0.82 % by mass\n• Lead\n0.099 % to 0.124 % by\nmass",
+     "method": "- WI-QLD-LAB-010 based\non JIS H 1305 : 2005",
+     "standards": [
+      {
+       "raw": "WI-QLD-LAB-010",
+       "key": "IN-HOUSE WI-QLD-LAB-010",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS H 1305 : 2005",
+       "key": "JIS H1305",
+       "family": "JIS H1305",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2245",
+     "family": "JIS Z2245",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS H1305",
+     "family": "JIS H1305",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QLD-LAB-010",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

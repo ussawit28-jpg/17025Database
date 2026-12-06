@@ -1,0 +1,600 @@
+{
+ "id": 608,
+ "type": "calibration",
+ "accreditation_no": "0306",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-482/jWviezwMDk-date_time20250617_070637.pdf/Calibration 0306 Issue No.2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-482/jWviezwMDk-date_time20250617_070637.pdf/Calibration 0306 Issue No.2.pdf",
+  "sha256": "5025104d6bf20c72cf033cd3949831fc074198446f279e20bf18ad43fb6709a7",
+  "bytes": 206153
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0183",
+  "accreditation_no": "0306",
+  "issue_no": "2",
+  "valid_from": "25 เมษายน พ.ศ. 2568",
+  "valid_to": "12 มีนาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.มวล (1. Mass)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Electronic Balance\n1 mg to 20 mg\n>20 mg to 50 mg\n>50 mg to 100 mg\n>100 mg to 200 mg\n>200 mg to 500 mg\n>500 mg to 1 g\n>1 g to 2 g\n>2 g to 5 g\n>5 g to 10 g\n>10 g to 20 g\n>20 g to 50 g\n>50 g to 100 g\n>100 g to 150 g\n>150 g to 200 g",
+     "cmc": "13 •g\n14 •g\n15 •g\n16 •g\n17 •g\n19 •g\n22 •g\n28 •g\n36 •g\n50 •g\n75 •g\n0.16 mg\n0.25 mg\n0.30 mg",
+     "method": "UKAS LAB 14",
+     "lines": [
+      [
+       "Electronic Balance",
+       "",
+       "UKAS LAB 14"
+      ],
+      [
+       "1 mg to 20 mg",
+       "13 •g",
+       ""
+      ],
+      [
+       ">20 mg to 50 mg",
+       "14 •g",
+       ""
+      ],
+      [
+       ">50 mg to 100 mg",
+       "15 •g",
+       ""
+      ],
+      [
+       ">100 mg to 200 mg",
+       "16 •g",
+       ""
+      ],
+      [
+       ">200 mg to 500 mg",
+       "17 •g",
+       ""
+      ],
+      [
+       ">500 mg to 1 g",
+       "19 •g",
+       ""
+      ],
+      [
+       ">1 g to 2 g",
+       "22 •g",
+       ""
+      ],
+      [
+       ">2 g to 5 g",
+       "28 •g",
+       ""
+      ],
+      [
+       ">5 g to 10 g",
+       "36 •g",
+       ""
+      ],
+      [
+       ">10 g to 20 g",
+       "50 •g",
+       ""
+      ],
+      [
+       ">20 g to 50 g",
+       "75 •g",
+       ""
+      ],
+      [
+       ">50 g to 100 g",
+       "0.16 mg",
+       ""
+      ],
+      [
+       ">100 g to 150 g",
+       "0.25 mg",
+       ""
+      ],
+      [
+       ">150 g to 200 g",
+       "0.30 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.มวล (1. Mass) 2.อุณหภูมิ (2. Temperature)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Electronic Balance (Cont.)\n>200 g to 400 g\n>400 g to 500 g\n>500 g to 1 kg\n>1 kg to 2 kg\n>2 kg to 3 kg\nTemperature indicator with\nsensor\nResistance thermometer\n-30 °C to 70 °C\n>70 °C to 250 °C\nThermocouple type T\n-30 °C to 70 °C\n>70 °C to 150 °C\n>150 °C to 200 °C\n>200 °C to 250 °C",
+     "cmc": "1.7 mg\n1.9 mg\n3.1 mg\n5.5 mg\n14 mg\n0.075 °C\n0.085 °C\n0.30 °C\n0.55 °C\n0.75 °C\n0.90 °C",
+     "method": "UKAS LAB 14\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Electronic Balance (Cont.)",
+       "",
+       "UKAS LAB 14"
+      ],
+      [
+       ">200 g to 400 g",
+       "1.7 mg",
+       ""
+      ],
+      [
+       ">400 g to 500 g",
+       "1.9 mg",
+       ""
+      ],
+      [
+       ">500 g to 1 kg",
+       "3.1 mg",
+       ""
+      ],
+      [
+       ">1 kg to 2 kg",
+       "5.5 mg",
+       ""
+      ],
+      [
+       ">2 kg to 3 kg",
+       "14 mg",
+       ""
+      ],
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-30 °C to 70 °C",
+       "0.075 °C",
+       ""
+      ],
+      [
+       ">70 °C to 250 °C",
+       "0.085 °C",
+       ""
+      ],
+      [
+       "Thermocouple type T",
+       "",
+       ""
+      ],
+      [
+       "-30 °C to 70 °C",
+       "0.30 °C",
+       ""
+      ],
+      [
+       ">70 °C to 150 °C",
+       "0.55 °C",
+       ""
+      ],
+      [
+       ">150 °C to 200 °C",
+       "0.75 °C",
+       ""
+      ],
+      [
+       ">200 °C to 250 °C",
+       "0.90 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2.อุณหภูมิ (2. Temperature) 3.ปริมาตร (3. Volume)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Temperature indicator with\nsensor (Cont.)\nThermocouple type K\n-30 °C to 150 °C\n>150 °C to 250 °C\nData logger with sensor\nResistance thermometer\n-30 °C to 50 °C\n>50 °C to 130 °C\nPiston pipette\n>10 •l to 100 •l\n>100 •l to 1 000 •l\n>1 000 •l to 5 000 •l\n>5 000 •l to 10 000 •l",
+     "cmc": "0.60 °C\n0.90 °C\n0.075 °C\n0.085 °C\n0.20 •l\n0.35 •l\n3.0 •l\n4.5 •l",
+     "method": "Comparison with\nstandard thermometer\nBased on ISO 8655 : 2002",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor (Cont.)",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Thermocouple type K",
+       "",
+       ""
+      ],
+      [
+       "-30 °C to 150 °C",
+       "0.60 °C",
+       ""
+      ],
+      [
+       ">150 °C to 250 °C",
+       "0.90 °C",
+       ""
+      ],
+      [
+       "Data logger with sensor",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-30 °C to 50 °C",
+       "0.075 °C",
+       ""
+      ],
+      [
+       ">50 °C to 130 °C",
+       "0.085 °C",
+       ""
+      ],
+      [
+       "Piston pipette",
+       "",
+       "Based on ISO 8655 : 2002"
+      ],
+      [
+       ">10 •l to 100 •l",
+       "0.20 •l",
+       ""
+      ],
+      [
+       ">100 •l to 1 000 •l",
+       "0.35 •l",
+       ""
+      ],
+      [
+       ">1 000 •l to 5 000 •l",
+       "3.0 •l",
+       ""
+      ],
+      [
+       ">5 000 •l to 10 000 •l",
+       "4.5 •l",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 8655 : 2002",
+       "key": "ISO 8655",
+       "family": "ISO 8655",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8655",
+     "family": "ISO 8655",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1.มวล (1. Mass)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Electronic Balance\n1 mg to 20 mg\n>20 mg to 50 mg\n>50 mg to 100 mg\n>100 mg to 200 mg\n>200 mg to 500 mg\n>500 mg to 1 g\n>1 g to 2 g\n>2 g to 5 g\n>5 g to 10 g\n>10 g to 20 g\n>20 g to 50 g\n>50 g to 100 g\n>100 g to 150 g\n>150 g to 200 g",
+     "cmc": "13 •g\n14 •g\n15 •g\n16 •g\n17 •g\n19 •g\n22 •g\n28 •g\n36 •g\n50 •g\n75 •g\n0.16 mg\n0.25 mg\n0.30 mg",
+     "method": "UKAS LAB 14",
+     "lines": [
+      [
+       "Electronic Balance",
+       "",
+       "UKAS LAB 14"
+      ],
+      [
+       "1 mg to 20 mg",
+       "13 •g",
+       ""
+      ],
+      [
+       ">20 mg to 50 mg",
+       "14 •g",
+       ""
+      ],
+      [
+       ">50 mg to 100 mg",
+       "15 •g",
+       ""
+      ],
+      [
+       ">100 mg to 200 mg",
+       "16 •g",
+       ""
+      ],
+      [
+       ">200 mg to 500 mg",
+       "17 •g",
+       ""
+      ],
+      [
+       ">500 mg to 1 g",
+       "19 •g",
+       ""
+      ],
+      [
+       ">1 g to 2 g",
+       "22 •g",
+       ""
+      ],
+      [
+       ">2 g to 5 g",
+       "28 •g",
+       ""
+      ],
+      [
+       ">5 g to 10 g",
+       "36 •g",
+       ""
+      ],
+      [
+       ">10 g to 20 g",
+       "50 •g",
+       ""
+      ],
+      [
+       ">20 g to 50 g",
+       "75 •g",
+       ""
+      ],
+      [
+       ">50 g to 100 g",
+       "0.16 mg",
+       ""
+      ],
+      [
+       ">100 g to 150 g",
+       "0.25 mg",
+       ""
+      ],
+      [
+       ">150 g to 200 g",
+       "0.30 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.มวล (1. Mass) 2.อุณหภูมิ (2. Temperature)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Electronic Balance (Cont.)\n>200 g to 400 g\n>400 g to 500 g\n>500 g to 1 kg\n>1 kg to 2 kg\n>2 kg to 3 kg\nTemperature Controlled\nEnclosures\n0 °C to 70 °C\n>70 °C to 200 °C\n>200 °C to 250 °C\nWater bath\n30 °C to 100 °C\nAutoclave\n110 °C to 130 °C",
+     "cmc": "1.7 mg\n1.9 mg\n3.1 mg\n5.5 mg\n14 mg\n0.26 °C\n0.65 °C\n1.4 °C\n0.15 °C\n0.75 °C",
+     "method": "UKAS LAB 14\nTLAS G-20\nBased on ASTM E715-80\n(reapproved 2022)\nBased on BS 2646-1 :\n2021",
+     "lines": [
+      [
+       "Electronic Balance (Cont.)",
+       "",
+       "UKAS LAB 14"
+      ],
+      [
+       ">200 g to 400 g",
+       "1.7 mg",
+       ""
+      ],
+      [
+       ">400 g to 500 g",
+       "1.9 mg",
+       ""
+      ],
+      [
+       ">500 g to 1 kg",
+       "3.1 mg",
+       ""
+      ],
+      [
+       ">1 kg to 2 kg",
+       "5.5 mg",
+       ""
+      ],
+      [
+       ">2 kg to 3 kg",
+       "14 mg",
+       ""
+      ],
+      [
+       "Temperature Controlled",
+       "",
+       "TLAS G-20"
+      ],
+      [
+       "Enclosures",
+       "",
+       ""
+      ],
+      [
+       "0 °C to 70 °C",
+       "0.26 °C",
+       ""
+      ],
+      [
+       ">70 °C to 200 °C",
+       "0.65 °C",
+       ""
+      ],
+      [
+       ">200 °C to 250 °C",
+       "1.4 °C",
+       ""
+      ],
+      [
+       "Water bath",
+       "",
+       "Based on ASTM E715-80"
+      ],
+      [
+       "30 °C to 100 °C",
+       "0.15 °C",
+       "(reapproved 2022)"
+      ],
+      [
+       "Autoclave",
+       "",
+       "Based on BS 2646-1 :"
+      ],
+      [
+       "110 °C to 130 °C",
+       "0.75 °C",
+       "2021"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E715-80\n(reapproved 2022)",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "BS 2646-1 :\n2021",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "หลัก"
+    },
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

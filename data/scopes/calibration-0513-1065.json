@@ -1,0 +1,80 @@
+{
+ "id": 1065,
+ "type": "calibration",
+ "accreditation_no": "0513",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-224/Z31ewZzaZg-date_time20250717_080716..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-224/Z31ewZzaZg-date_time20250717_080716..pdf",
+  "sha256": "bcd6108fb6a9e6fe58f6cc7c6dea8de0536d142a2486f674a296d6b7eb054196",
+  "bytes": 143367
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0080",
+  "accreditation_no": "0513",
+  "issue_no": "1",
+  "valid_from": "19 มิถุนายน พ.ศ. 2568",
+  "valid_to": "18 มิถุนายน พ.ศ. 2573",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "เคมี (Chemical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Gas analyzer\nOxygen in nitrogen\n80 µmol/mol\n40 µmol/mol\n8 µmol/mol",
+     "cmc": "4.2 µmol/mol\n3.6 µmol/mol\n2.2 µmol/mol",
+     "method": "comparison with\nstandard gas mixture\nbased on\n3 point calibration",
+     "lines": [
+      [
+       "Gas analyzer",
+       "",
+       "comparison with"
+      ],
+      [
+       "Oxygen in nitrogen",
+       "",
+       "standard gas mixture"
+      ],
+      [
+       "80 µmol/mol",
+       "4.2 µmol/mol",
+       "based on"
+      ],
+      [
+       "40 µmol/mol",
+       "3.6 µmol/mol",
+       "3 point calibration"
+      ],
+      [
+       "8 µmol/mol",
+       "2.2 µmol/mol",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "comparison with\nstandard gas mixture\nbased on\n3 point calibration",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

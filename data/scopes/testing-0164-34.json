@@ -1,0 +1,1683 @@
+{
+ "id": 34,
+ "type": "testing",
+ "accreditation_no": "0164",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_118/gush7TdkjB-date_time20261118_091127.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_118/gush7TdkjB-date_time20261118_091127.pdf",
+  "sha256": "02839b819362cd6abbd5104d759de52f99adac85ea8b3dcef8a8fa7079b840b9",
+  "bytes": 440769
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 23,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0034",
+  "accreditation_no": "0164",
+  "issue_no": "4",
+  "valid_from": "30 ตุลาคม พ.ศ. 2569",
+  "valid_to": "30 สิงหาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. สายไฟฟ้าหุ้มฉนวนพอลิไวนิล\nคลอไรด์ แรงดันไฟฟ้าที่กำหนด\nไม่เกิน 450/750 โวลต์\n(Polyvinyl chloride insulated cables\nof rated voltages up to and\nincluding 450/750 V)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความทนแรงดันไฟฟ้าของสายไฟฟ้า\n(Voltage test carried out on completed cable)\n- ความต้านทานของฉนวน\n(Insulation resistance)\n- การทดสอบความต้านทานการลุกไหม้\n(Flame retardance)",
+     "method": "- มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. ตัวนำลวดกลมตีเกลียวร่วม\nศูนย์กลาง สำหรับสายไฟฟ้า\nเหนือดิน\n(Round wire concentric lay\noverhead electrical stranded\nconductors)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงดึงของลวดตัวนำ\n(Breaking strength of wires)\n- ความต้านทานกระแสตรง\n(DC resistance)",
+     "method": "- มอก. 85-2548\n(TIS 85-2548 (2005))",
+     "standards": [
+      {
+       "raw": "มอก. 85-2548 | TIS 85-2548 (2005)",
+       "key": "TIS 85",
+       "family": "TIS 85",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 85",
+     "family": "TIS 85",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. สายไฟฟ้าอะลูมิเนียมหุ้มด้วย\nฉนวนโพลิไวนิลคลอไรด์\n(PVC-insulated aluminium cables)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านทานของตัวนำ\n(Conductor resistance)\n- ความทนทางไฟฟ้าของสายไฟฟ้า\n(Voltage test of cables)",
+     "method": "- มอก. 293-2541\n(TIS 293-2541 (1998))",
+     "standards": [
+      {
+       "raw": "มอก. 293-2541 | TIS 293-2541 (1998)",
+       "key": "TIS 293",
+       "family": "TIS 293",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 293",
+     "family": "TIS 293",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. สายไฟฟ้าอากาศตัวนำ\nอะลูมิเนียมหุ้มฉนวนและ\nเปลือกครอสลิงกด์พอลิเอทิลีน\nสำหรับแรงดันไฟฟ้าที่กำหนด\n25 kV และ 35 kV\n(Aluminium space aerial power\ncables with XLPE insulated and\nsheathed for rated voltage of 25 kV\nand 35 kV)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความต้านทานกระแสตรงของตัวนำ\n(Conductor resistance)\n- ความทนทานไฟฟ้าของสายไฟฟ้า\n(Voltage test of cables)\n- ความต้านทานของฉนวน\n(Insulation resistance)",
+     "method": "- มอก. 2341-2564\n(TIS 2341-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 2341-2564 | TIS 2341-2564 (2021)",
+       "key": "TIS 2341",
+       "family": "TIS 2341",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2341",
+     "family": "TIS 2341",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. สายไฟฟ้าสำหรับระบบเซลล์\nแสงอาทิตย์ที่มีแรงดันไฟฟ้าที่\nกำหนด 1.5 kV ไฟฟ้า\nกระแสตรง\n(Electric cables for photovoltaic\nsystems with a voltage rating of 1,5\nkV DC)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Tests for cables",
+     "method": "- มอก. 62930-2564\n(TIS 62930-2564 (2021))\n- IEC 62930 Edition 1.0\n2017-12",
+     "standards": [
+      {
+       "raw": "มอก. 62930-2564 | TIS 62930-2564 (2021)",
+       "key": "TIS 62930",
+       "family": "TIS 62930",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62930 Edition 1.0\n2017-12",
+       "key": "IEC 62930",
+       "family": "IEC 62930",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "method": "อ้างถึง\n(Refers to)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "อ้างถึง\n(Refers to)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Test for vertical flame\npropagation on complete cable",
+     "method": "• IEC 60332-1-2:2004\n• IEC 60332-1-2:2004/\nAMD1:2015\n• IEC 60332-1-2 Edition 2.0\n2025-06",
+     "standards": [
+      {
+       "raw": "IEC 60332-1-2:2004 | IEC 60332-1-2:2004/\nAMD1:2015 | IEC 60332-1-2 Edition 2.0\n2025-06",
+       "key": "IEC 60332-1-2",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Smoke emission of complete\ncable",
+     "method": "• IEC 61034-2 Edition 3.2\n2019-11",
+     "standards": [
+      {
+       "raw": "IEC 61034-2 Edition 3.2\n2019-11",
+       "key": "IEC 61034-2",
+       "family": "IEC 61034",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 62930",
+     "family": "TIS 62930",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62930",
+     "family": "IEC 62930",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-1-2",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61034-2",
+     "family": "IEC 61034",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. Electric cables — Low\nvoltage energy cables of\nrated voltages up to and\nincluding 450/750 V (U0/U)\n- Part 3-41: Cables with\nspecial fire\nperformance — Single\ncore non-sheathed\ncables with halogen-\nfree crosslinked\ninsulation, and low\nemission of smoke",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Tests under fire conditions",
+     "method": "- BS EN 50525-3-41:2011\nrefers to",
+     "standards": [
+      {
+       "raw": "BS EN 50525-3-41:2011",
+       "key": "BS EN 50525-3-41",
+       "family": "BS EN 50525",
+       "role": "หลัก",
+       "aliases": [
+        "EN 50525-3-41"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Test on single vertical cable",
+     "method": "• IEC 60332-1-2:2004\n• IEC 60332-1-2:2004/\nAMD1:2015\n• IEC 60332-1-2 Edition 2.0\n2025-06",
+     "standards": [
+      {
+       "raw": "IEC 60332-1-2:2004 | IEC 60332-1-2:2004/\nAMD1:2015 | IEC 60332-1-2 Edition 2.0\n2025-06",
+       "key": "IEC 60332-1-2",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Smoke emission",
+     "method": "• IEC 61034-2 Edition 3.2\n2019-11",
+     "standards": [
+      {
+       "raw": "IEC 61034-2 Edition 3.2\n2019-11",
+       "key": "IEC 61034-2",
+       "family": "IEC 61034",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 50525-3-41",
+     "family": "BS EN 50525",
+     "role": "หลัก",
+     "aliases": [
+      "EN 50525-3-41"
+     ]
+    },
+    {
+     "key": "IEC 60332-1-2",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61034-2",
+     "family": "IEC 61034",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7. สายไฟฟ้าแรงดันสูงหุ้มฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่\n1 kV ถึงไม่เกิน 30 kV\n(Power cables with extruded\ninsulation and their accessories for\nrated voltages from 1 kV (Um = 1,2\nkV) up to 30 kV (Um = 36 kV)\n- เล่ม 1 สายไฟฟ้าใช้กับ\nแรงดันไฟฟ้าที่กำหนด 1 kV\nและ 3 kV\n(Part 1: Cables for rated\nvoltages of 1 kV (Um = 1,2 kV)\nand 3 kV (Um = 3,6 kV))",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Insulation resistance measurement\nat ambient temperature",
+     "method": "- มอก. 2143 เล่ม 1-2567\n(TIS 2143 Part 1-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 1-2567 | TIS 2143 Part 1-2567 (2024)",
+       "key": "TIS 2143-1",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Insulation resistance measurement\nat maximum conductor temperature",
+     "method": "- IEC 60502-1 Edition 3.0\n2021-02",
+     "standards": [
+      {
+       "raw": "IEC 60502-1 Edition 3.0\n2021-02",
+       "key": "IEC 60502-1",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Voltage test for 4 h",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Impulse test for cables of rated\nvoltage 1,8/3 (3,6) kV",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2143-1",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60502-1",
+     "family": "IEC 60502",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7. สายไฟฟ้าแรงดันสูงหุ้มฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่\n1 kV ถึงไม่เกิน 30 kV (Power cables with extruded\ninsulation and their accessories for\nrated voltages from 1 kV (Um = 1,2\nkV) up to 30 kV (Um = 36 kV)\n- เล่ม 1 สายไฟฟ้าใช้กับ\nแรงดันไฟฟ้าที่กำหนด 1 kV\nและ 3 kV\n(Part 1: Cables for rated\nvoltages of 1 kV (Um = 1,2 kV)\nand 3 kV (Um = 3,6 kV))",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Fire tests",
+     "method": "- มอก. 2143 เล่ม 1-2567\n(TIS 2143 Part 1-2567 (2024))\n- IEC 60502-1 Edition 3.0\n2021-02",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 1-2567 | TIS 2143 Part 1-2567 (2024)",
+       "key": "TIS 2143-1",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-1 Edition 3.0\n2021-02",
+       "key": "IEC 60502-1",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "method": "อ้างถึง\n(Refers to)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "อ้างถึง\n(Refers to)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Flame spread test on single\ncables",
+     "method": "• IEC 60332-1-2:2004\n• IEC 60332-1-2:2004/\nAMD1:2015\n• IEC 60332-1-2 Edition 2.0\n2025-06",
+     "standards": [
+      {
+       "raw": "IEC 60332-1-2:2004 | IEC 60332-1-2:2004/\nAMD1:2015 | IEC 60332-1-2 Edition 2.0\n2025-06",
+       "key": "IEC 60332-1-2",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Flame spread test on bunched\ncables",
+     "method": "• IEC 60332-3-24 Edition 2.0\n2018-07",
+     "standards": [
+      {
+       "raw": "IEC 60332-3-24 Edition 2.0\n2018-07",
+       "key": "IEC 60332-3-24",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Smoke emission test",
+     "method": "• IEC 61034-2 Edition 3.2\n2019-11",
+     "standards": [
+      {
+       "raw": "IEC 61034-2 Edition 3.2\n2019-11",
+       "key": "IEC 61034-2",
+       "family": "IEC 61034",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Acid gas emission test",
+     "method": "• IEC 60754-1 Edition 3.1\n2019-11",
+     "standards": [
+      {
+       "raw": "IEC 60754-1 Edition 3.1\n2019-11",
+       "key": "IEC 60754-1",
+       "family": "IEC 60754",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• pH and conductivity test",
+     "method": "• IEC 60754-2 Edition 2.1\n2019-11",
+     "standards": [
+      {
+       "raw": "IEC 60754-2 Edition 2.1\n2019-11",
+       "key": "IEC 60754-2",
+       "family": "IEC 60754",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Measurement of carbon black\ncontent of black PE oversheaths",
+     "method": "• IEC 60811-605 Edition 1.0\n2012-03",
+     "standards": [
+      {
+       "raw": "IEC 60811-605 Edition 1.0\n2012-03",
+       "key": "IEC 60811-605",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2143-1",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60502-1",
+     "family": "IEC 60502",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-1-2",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-3-24",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61034-2",
+     "family": "IEC 61034",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60754-1",
+     "family": "IEC 60754",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60754-2",
+     "family": "IEC 60754",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-605",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8. สายไฟฟ้าแรงดันสูงหุ้มฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่\n1 kV ถึงไม่เกิน 30 kV\n(Power cables with extruded\ninsulation and their accessories for\nrated voltages from 1 kV (Um = 1,2\nkV) up to 30 kV (Um = 36 kV)\n- เล่ม 2 สายไฟฟ้าใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่\n6 kV ถึงไม่เกิน 30 kV\n(Part 2: Cables for rated\nvoltages from 6 kV (Um = 7,2\nkV) up to 30 kV (Um = 36 kV))",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Partial discharge test\n- Voltage test",
+     "method": "- มอก. 2143 เล่ม 2-2567\n(TIS 2143 Part 2-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 2-2567 | TIS 2143 Part 2-2567 (2024)",
+       "key": "TIS 2143-2",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Cables having conductor screens\nand insulation screens\n• Bending test\n• Partial discharge test\n• Tan δ measurement for cables\nof rated voltage 6/10 (12) kV and\nabove\n• Heating cycle test\n• Impulse test followed by a\nvoltage test\n• Voltage test for 4 h\n• Resistivity of semi-conducting\nscreens",
+     "method": "- IEC 60502-2 Edition 3.0\n2014-02\n- IEC 60502-2 Edition 3.1\n2024-05",
+     "standards": [
+      {
+       "raw": "IEC 60502-2 Edition 3.0\n2014-02 | IEC 60502-2 Edition 3.1\n2024-05",
+       "key": "IEC 60502-2",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2143-2",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60502-2",
+     "family": "IEC 60502",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8. สายไฟฟ้าแรงดันสูงหุ้มฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่\n1 kV ถึงไม่เกิน 30 kV (Power cables with extruded\ninsulation and their accessories for\nrated voltages from 1 kV (Um = 1,2\nkV) up to 30 kV (Um = 36 kV) - เล่ม 2 สายไฟฟ้าใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่\n6 kV ถึงไม่เกิน 30 kV\n(Part 2: Cables for rated\nvoltages from 6 kV (Um = 7,2\nkV) up to 30 kV (Um = 36 kV))",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Cables of rated voltage 3,6/6 (7,2)\nkV having unscreened insulation\n• Insulation resistance\nmeasurement at ambient\ntemperature\n• Insulation resistance\nmeasurement at maximum\nconductor temperature\n• Voltage test for 4 h\n• Impulse test",
+     "method": "- มอก. 2143 เล่ม 2-2567\n(TIS 2143 Part 2-2567 (2024))\n- IEC 60502-2 Edition 3.0\n2014-02\n- IEC 60502-2 Edition 3.1\n2024-05",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 2-2567 | TIS 2143 Part 2-2567 (2024)",
+       "key": "TIS 2143-2",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-2 Edition 3.0\n2014-02 | IEC 60502-2 Edition 3.1\n2024-05",
+       "key": "IEC 60502-2",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Water penetration test",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Test under fire conditions",
+     "method": "- มอก. 2143 เล่ม 2-2567\n(TIS 2143 Part 2-2567 (2024))\n- IEC 60502-2 Edition 3.0\n2014-02\n- IEC 60502-2 Edition 3.1\n2024-05",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 2-2567 | TIS 2143 Part 2-2567 (2024)",
+       "key": "TIS 2143-2",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-2 Edition 3.0\n2014-02 | IEC 60502-2 Edition 3.1\n2024-05",
+       "key": "IEC 60502-2",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "method": "อ้างถึง\n(Refer to)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "อ้างถึง\n(Refer to)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Flame spread test on single\ncables",
+     "method": "• IEC 60332-1-2:2004\n• IEC 60332-1-2:2004/\nAMD1:2015\n• IEC 60332-1-2 Edition 2.0\n2025-06",
+     "standards": [
+      {
+       "raw": "IEC 60332-1-2:2004 | IEC 60332-1-2:2004/\nAMD1:2015 | IEC 60332-1-2 Edition 2.0\n2025-06",
+       "key": "IEC 60332-1-2",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Flame spread test for bunched\ncables",
+     "method": "• IEC 60332-3-24 Edition 2.0\n2018-07",
+     "standards": [
+      {
+       "raw": "IEC 60332-3-24 Edition 2.0\n2018-07",
+       "key": "IEC 60332-3-24",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Measurement of smoke density\nof cables burning under defined\nconditions",
+     "method": "• IEC 61034-2 Edition 3.2\n2019-11",
+     "standards": [
+      {
+       "raw": "IEC 61034-2 Edition 3.2\n2019-11",
+       "key": "IEC 61034-2",
+       "family": "IEC 61034",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Determination of acidity (by pH\nmeasurement) and conductivity\nof gases evolved during\ncombustion of the non-metallic\nmaterials in the cable",
+     "method": "• IEC 60754-2 Edition 2.1\n2019-11",
+     "standards": [
+      {
+       "raw": "IEC 60754-2 Edition 2.1\n2019-11",
+       "key": "IEC 60754-2",
+       "family": "IEC 60754",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Test under fire conditions",
+     "method": "- มอก. 2143 เล่ม 2-2567\n(TIS 2143 Part 2-2567 (2024))\n- IEC 60502-2 Edition 3.0\n2014-02\n- IEC 60502-2 Edition 3.1\n2024-05",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 2-2567 | TIS 2143 Part 2-2567 (2024)",
+       "key": "TIS 2143-2",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-2 Edition 3.0\n2014-02 | IEC 60502-2 Edition 3.1\n2024-05",
+       "key": "IEC 60502-2",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "method": "อ้างถึง\n(Refer to)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "อ้างถึง\n(Refer to)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Acid gas emission test",
+     "method": "• IEC 60754-1 Edition 3.1\n2019-11",
+     "standards": [
+      {
+       "raw": "IEC 60754-1 Edition 3.1\n2019-11",
+       "key": "IEC 60754-1",
+       "family": "IEC 60754",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Determination of acidity (by pH\nmeasurement) and conductivity\nof gases evolved during\ncombustion of oversheath",
+     "method": "• IEC 60754-2 Edition 2.1\n2019-11",
+     "standards": [
+      {
+       "raw": "IEC 60754-2 Edition 2.1\n2019-11",
+       "key": "IEC 60754-2",
+       "family": "IEC 60754",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Measurement of halogen\ncontent of gases evolved during\ncombustion of the oversheath",
+     "method": "• IEC 60754-3 Edition 1.0\n2018-03",
+     "standards": [
+      {
+       "raw": "IEC 60754-3 Edition 1.0\n2018-03",
+       "key": "IEC 60754-3",
+       "family": "IEC 60754",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Measurement of carbon black\ncontent of black PE oversheaths",
+     "method": "• IEC 60811-605 Edition 1.0\n2012-03",
+     "standards": [
+      {
+       "raw": "IEC 60811-605 Edition 1.0\n2012-03",
+       "key": "IEC 60811-605",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2143-2",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60502-2",
+     "family": "IEC 60502",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-1-2",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-3-24",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61034-2",
+     "family": "IEC 61034",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60754-2",
+     "family": "IEC 60754",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60754-1",
+     "family": "IEC 60754",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60754-3",
+     "family": "IEC 60754",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-605",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "9. สายไฟฟ้าแรงดันสูงหุ้มด้วย\nฉนวนครอสลิงกด์พอลิเอทิลีน\nสำหรับแรงดันไฟฟ้าที่กำหนด\nตั้งแต่ 60 กิโลโวลต์ ถึง 115\nกิโลโวลต์\n(Power cables with XLPE insulated\nfor rated voltage from 60 kV up to\n115 kV)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- การปล่อยประจุบางส่วน\n(Partial discharge test)\n- ความทนทานไฟฟ้าของสายไฟฟ้า\n(Voltage test)\n- การปล่อยประจุบางส่วนที่ได้หลังจาก\nทดสอบความโค้งงอ\n(Bending test followed by partial discharge test)\n- ตัวประกอบพลังงานสูญเปล่า\n(Tan δ measurement)\n- ความทนทานไฟฟ้า ขณะเกิดวัฏจักร\nการให้ความร้อน\n(Heating cycle voltage test)\n- ความทนทานไฟฟ้าหลังการทดสอบ\nแรงดันไฟฟ้าอิมพัลส์\n(Lightning impulse voltage test followed by\na power frequency voltage test)\n- สภาพต้านทานของตัวกั้นที่เป็นสารกึ่งตัวนำ\n(Resistivity of semi-conducting screens)\n- การซึมของน้ำ\n(Water penetration test)",
+     "method": "- มอก. 2202-2547\n(TIS 2202-2547 (2004))",
+     "standards": [
+      {
+       "raw": "มอก. 2202-2547 | TIS 2202-2547 (2004)",
+       "key": "TIS 2202",
+       "family": "TIS 2202",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2202",
+     "family": "TIS 2202",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "10. สายไฟฟ้าแรงดันสูงหุ้มฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนด\nมากกว่า 30 kV ถึงไม่เกิน\n150 kV - วิธีทดสอบและ\nคุณลักษณะที่ต้องการ\n(Power cables with extruded\ninsulation and their accessories\nfor rated voltages above 30 kV\n(Um = 36 kV) up to 150 kV (Um =\n170 kV) – Test methods and\nrequirements)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- Voltage test\n- Bending test\n- Partial discharge tests\n- Tan δ measurement\n- Heating cycle voltage test\n- Lightning impulse voltage test\nfollowed by a power frequency\nvoltage test\n- Resistivity of semi-conducting\nscreens\n- Water penetration test",
+     "method": "- มอก. 2144-2567\n(TIS 2144-2567 (2024))\n- IEC 60840 Edition 5.1\n2023-06",
+     "standards": [
+      {
+       "raw": "มอก. 2144-2567 | TIS 2144-2567 (2024)",
+       "key": "TIS 2144",
+       "family": "TIS 2144",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60840 Edition 5.1\n2023-06",
+       "key": "IEC 60840",
+       "family": "IEC 60840",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2144",
+     "family": "TIS 2144",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60840",
+     "family": "IEC 60840",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "10. สายไฟฟ้าแรงดันสูงหุ้มฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนด\nมากกว่า 30 kV ถึงไม่เกิน\n150 kV - วิธีทดสอบและ\nคุณลักษณะที่ต้องการ (Power cables with extruded\ninsulation and their accessories\nfor rated voltages above 30 kV\n(Um = 36 kV) up to 150 kV (Um =\n170 kV) – Test methods and\nrequirements)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- Non-electrical tests",
+     "method": "- มอก. 2144-2567\n(TIS 2144-2567 (2024))\n- IEC 60840 Edition 5.1\n2023-06",
+     "standards": [
+      {
+       "raw": "มอก. 2144-2567 | TIS 2144-2567 (2024)",
+       "key": "TIS 2144",
+       "family": "TIS 2144",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60840 Edition 5.1\n2023-06",
+       "key": "IEC 60840",
+       "family": "IEC 60840",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "method": "อ้างถึง\n(Refers to)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "อ้างถึง\n(Refers to)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Measurement of carbon black\ncontent for black PE\noversheaths (ST3 and ST7)",
+     "method": "• IEC 60811-605 Edition 1.0\n2012-03",
+     "standards": [
+      {
+       "raw": "IEC 60811-605 Edition 1.0\n2012-03",
+       "key": "IEC 60811-605",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Test under fire conditions\n• Determination of acidity (by pH\nmeasurement) and conductivity\nof gases evolved during\ncombustion",
+     "method": "• IEC 60754-2 Edition 2.1\n2019-11",
+     "standards": [
+      {
+       "raw": "IEC 60754-2 Edition 2.1\n2019-11",
+       "key": "IEC 60754-2",
+       "family": "IEC 60754",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Measurement of halogen\ncontent of gases evolved during\ncombustion",
+     "method": "• IEC 60754-3 Edition 1.0\n2018-03",
+     "standards": [
+      {
+       "raw": "IEC 60754-3 Edition 1.0\n2018-03",
+       "key": "IEC 60754-3",
+       "family": "IEC 60754",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Test for vertical flame spread of\nvertically-mounted cables",
+     "method": "• IEC 60332-3-24 Edition\n2.0 2018-07",
+     "standards": [
+      {
+       "raw": "IEC 60332-3-24 Edition\n2.0 2018-07",
+       "key": "IEC 60332-3-24",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Test under fire conditions",
+     "method": "- มอก. 2144-2567\n(TIS 2144-2567 (2024))\n- IEC 60840 Edition 5.1\n2023-06",
+     "standards": [
+      {
+       "raw": "มอก. 2144-2567 | TIS 2144-2567 (2024)",
+       "key": "TIS 2144",
+       "family": "TIS 2144",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60840 Edition 5.1\n2023-06",
+       "key": "IEC 60840",
+       "family": "IEC 60840",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "method": "อ้างถึง\n(Refers to)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "อ้างถึง\n(Refers to)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• Vertical flame propagation test\nfor single cable",
+     "method": "• IEC 60332-1-2:2004\n• IEC 60332-1-2:2004/\nAMD1:2015\n• IEC 60332-1-2 Edition 2.0\n2025-06\n• IEC 60332-1-3 Edition 1.1\n2015-07",
+     "standards": [
+      {
+       "raw": "IEC 60332-1-2:2004 | IEC 60332-1-2:2004/\nAMD1:2015 | IEC 60332-1-2 Edition 2.0\n2025-06",
+       "key": "IEC 60332-1-2",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60332-1-3 Edition 1.1\n2015-07",
+       "key": "IEC 60332-1-3",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• Measurement of smoke density\nof cables burning under defined\nconditions",
+     "method": "• IEC 61034-2 Edition 3.2\n2019-11",
+     "standards": [
+      {
+       "raw": "IEC 61034-2 Edition 3.2\n2019-11",
+       "key": "IEC 61034-2",
+       "family": "IEC 61034",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• Determination of acidity (by pH\nmeasurement) and conductivity\nof gases evolved during\ncombustion of the non-metallic\nmaterials in the cable",
+     "method": "• IEC 60754-2 Edition 2.1\n2019-11",
+     "standards": [
+      {
+       "raw": "IEC 60754-2 Edition 2.1\n2019-11",
+       "key": "IEC 60754-2",
+       "family": "IEC 60754",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- Test under fire conditions",
+     "method": "- มอก. 2144-2567\n(TIS 2144-2567 (2024))\n- IEC 60840 Edition 5.1\n2023-06",
+     "standards": [
+      {
+       "raw": "มอก. 2144-2567 | TIS 2144-2567 (2024)",
+       "key": "TIS 2144",
+       "family": "TIS 2144",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60840 Edition 5.1\n2023-06",
+       "key": "IEC 60840",
+       "family": "IEC 60840",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "method": "อ้างถึง\n(Refers to)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "อ้างถึง\n(Refers to)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• Measurement of halogen\ncontent of gases evolved during\ncombustion of the non-metallic\nmaterials in the cable",
+     "method": "• IEC 60754-3 Edition 1.0\n2018-03",
+     "standards": [
+      {
+       "raw": "IEC 60754-3 Edition 1.0\n2018-03",
+       "key": "IEC 60754-3",
+       "family": "IEC 60754",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2144",
+     "family": "TIS 2144",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60840",
+     "family": "IEC 60840",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-605",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60754-2",
+     "family": "IEC 60754",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60754-3",
+     "family": "IEC 60754",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-3-24",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-1-2",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-1-3",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61034-2",
+     "family": "IEC 61034",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "11. Cables",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "วิธีทดสอบความทนต่อการไหม้ไฟของ\nสายไฟฟ้าโดยที่วงจรไฟฟ้ายังคงทำงาน\nสมบูรณ์ในภาวะที่เกิดการลุกไหม้\n(Test method for resistance to fire of cables\nrequired to maintain circuit integrity under fire\nconditions)",
+     "method": "- มอก. 3197-2564\n(TIS 3197-2564 (2021))\n- BS 6387 : 2013\n- BS 7846 : 2015 (Category F2)",
+     "standards": [
+      {
+       "raw": "มอก. 3197-2564 | TIS 3197-2564 (2021)",
+       "key": "TIS 3197",
+       "family": "TIS 3197",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS 6387 : 2013",
+       "key": "BS 6387",
+       "family": "BS 6387",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS 7846 : 2015",
+       "key": "BS 7846",
+       "family": "BS 7846",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- ความทนต่อการไหม้ไฟอย่างเดียว\n(ประเภท C)\n(Resistance to fire alone, Protocol C)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- ความทนต่อการไหม้ไฟกับน้ำ\n(ประเภท W)\n(Resistance to fire with water, Protocol W)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- ความทนต่อการไหม้ไฟกับแรง\nกระแทกทางกล (ประเภท Z)\n(Resistance to fire with mechanical shock,\nProtocol Z)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "วิธีทดสอบสายไฟฟ้าในภาวะที่เกิดการลุก\nไหม้ – ความสมบูรณ์ของวงจรไฟฟ้า\n(Tests for electric cables under fire conditions –\ncircuit integrity)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- เล่ม 1 วิธีทดสอบการไหม้ไฟกับแรง\nกระแทกที่อุณหภูมิอย่างน้อย 830 °C\nสำหรับสายไฟฟ้าที่มีแรงดันไฟฟ้าที่\nกำหนดไม่เกิน 0.6/1.0 kV และมีเส้น\nผ่านศูนย์กลางรวมเกิน 20 mm\n(Part 1: Test method for fire with shock at a\ntemperature of at least 830 °C for cables of\nrated voltage up to and including 0,6/1,0 kV and\nwith an overall diameter exceeding 20 mm)",
+     "method": "- มอก. 60331 เล่ม 1-2567\n(TIS 60331 Part 1-2567 (2024))\n- IEC 60331-1 Edition 2.0\n2018-03",
+     "standards": [
+      {
+       "raw": "มอก. 60331 เล่ม 1-2567 | TIS 60331 Part 1-2567 (2024)",
+       "key": "TIS 60331-1",
+       "family": "TIS 60331",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60331-1 Edition 2.0\n2018-03",
+       "key": "IEC 60331-1",
+       "family": "IEC 60331",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- เล่ม 2 วิธีทดสอบการไหม้ไฟกับแรง\nกระแทกที่อุณหภูมิอย่างน้อย 830 °C\nสำหรับสายไฟฟ้าที่มีแรงดันไฟฟ้าที่\nกำหนดไม่เกิน 0.6/1.0 kV และมีเส้น\nผ่านศูนย์กลางรวมไม่เกิน 20 mm\n(Part 2: Test method for fire with shock at a\ntemperature of at least 830 °C for cables of\nrated voltage up to and including 0,6/1,0 kV and\nwith an overall diameter not exceeding 20 mm)",
+     "method": "- มอก. 60331 เล่ม 2-2567\n(TIS 60331 Part 2-2567 (2024))\n- IEC 60331-2 Edition 2.0\n2018-03",
+     "standards": [
+      {
+       "raw": "มอก. 60331 เล่ม 2-2567 | TIS 60331 Part 2-2567 (2024)",
+       "key": "TIS 60331-2",
+       "family": "TIS 60331",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60331-2 Edition 2.0\n2018-03",
+       "key": "IEC 60331-2",
+       "family": "IEC 60331",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "วิธีทดสอบสายไฟฟ้าในภาวะที่เกิดการลุก\nไหม้ – ความสมบูรณ์ของวงจรไฟฟ้า\n(Tests for electric cables under fire conditions –\ncircuit integrity)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- เล่ม 3 วิธีทดสอบการไหม้ไฟกับแรง\nกระแทกที่อุณหภูมิอย่างน้อย 830 °C\nสำหรับสายไฟฟ้าที่มีแรงดันไฟฟ้าที่\nกำหนดไม่เกิน 0.6/1.0 kV ทดสอบใน\nเปลือกหุ้มโลหะ\n(Part 3: Test method for fire with shock at a\ntemperature of at least 830 °C for cables of\nrated voltage up to and including 0,6/1,0 kV\ntested in a metal enclosure)",
+     "method": "- มอก. 60331 เล่ม 3-2567\n(TIS 60331 Part 3-2567 (2024))\n- IEC 60331-3 Edition 2.0\n2018-03",
+     "standards": [
+      {
+       "raw": "มอก. 60331 เล่ม 3-2567 | TIS 60331 Part 3-2567 (2024)",
+       "key": "TIS 60331-3",
+       "family": "TIS 60331",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60331-3 Edition 2.0\n2018-03",
+       "key": "IEC 60331-3",
+       "family": "IEC 60331",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "วิธีทดสอบสายไฟฟ้าและเคเบิลเส้นใยนำแสง\nในภาวะที่เกิดการลุกไหม้\n(Test on electric and optical fibre cables under\nfire conditions)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- เล่ม 3(21) การทดสอบความต้านทานการ\nลุกลามของเปลวไฟในแนวดิ่ง สำหรับกลุ่ม\nสายไฟฟ้าหรือเคเบิลที่ติดตั้งในแนวดิ่ง -\nประเภท A F/R\n(Part 3-21: Test for vertical flame spread of\nvertically – mounted bunched wires or cables –\nCategory A F/R)",
+     "method": "- มอก. 60332 เล่ม 3(21)-2564\n(TIS 60332 Part 3(21)-2564 (2022))\n- IEC 60332-3-21 Edition 2.0\n2018-07",
+     "standards": [
+      {
+       "raw": "มอก. 60332 เล่ม 3(21)-2564 | TIS 60332 Part 3(21)-2564 (2022)",
+       "key": "TIS 60332-3(21)",
+       "family": "TIS 60332",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60332-3-21 Edition 2.0\n2018-07",
+       "key": "IEC 60332-3-21",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- เล่ม 3(22) การทดสอบความต้านทานการ\nลุกลามของเปลวไฟในแนวดิ่ง สำหรับกลุ่ม\nสายไฟฟ้าหรือเคเบิลที่ติดตั้งในแนวดิ่ง -\nประเภท A\n(Part 3-22: Test for vertical flame spread of\nvertically – mounted bunched wires or cables –\nCategory A)",
+     "method": "- มอก. 60332 เล่ม 3(22)-2564\n(TIS 60332 Part 3(22)-2564 (2022))\n- IEC 60332-3-22 Edition 2.0\n2018-07",
+     "standards": [
+      {
+       "raw": "มอก. 60332 เล่ม 3(22)-2564 | TIS 60332 Part 3(22)-2564 (2022)",
+       "key": "TIS 60332-3(22)",
+       "family": "TIS 60332",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60332-3-22 Edition 2.0\n2018-07",
+       "key": "IEC 60332-3-22",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "วิธีทดสอบสายไฟฟ้าและเคเบิลเส้นใยนำแสง\nในภาวะที่เกิดการลุกไหม้\n(Test on electric and optical fibre cables under\nfire conditions)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- เล่ม 3(23) การทดสอบความต้านทานการ\nลุกลามของเปลวไฟในแนวดิ่ง สำหรับกลุ่ม\nสายไฟฟ้าหรือเคเบิลที่ติดตั้งในแนวดิ่ง -\nประเภท B\n(Part 3-23: Test for vertical flame spread of\nvertically – mounted bunched wires or cables –\nCategory B)",
+     "method": "- มอก. 60332 เล่ม 3(23)-2564\n(TIS 60332 Part 3(23)-2564 (2022))\n- IEC 60332-3-23 Edition 2.0\n2018-07",
+     "standards": [
+      {
+       "raw": "มอก. 60332 เล่ม 3(23)-2564 | TIS 60332 Part 3(23)-2564 (2022)",
+       "key": "TIS 60332-3(23)",
+       "family": "TIS 60332",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60332-3-23 Edition 2.0\n2018-07",
+       "key": "IEC 60332-3-23",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- เล่ม 3(24) การทดสอบความต้านทานการ\nลุกลามของเปลวไฟในแนวดิ่ง สำหรับกลุ่ม\nสายไฟฟ้าหรือเคเบิลที่ติดตั้งในแนวดิ่ง -\nประเภท C\n(Part 3-24: Test for vertical flame spread of\nvertically – mounted bunched wires or cables –\nCategory C)",
+     "method": "- มอก. 60332 เล่ม 3(24)-2564\n(TIS 60332 Part 3(24)-2564 (2022))\n- IEC 60332-3-24 Edition 2.0\n2018-07",
+     "standards": [
+      {
+       "raw": "มอก. 60332 เล่ม 3(24)-2564 | TIS 60332 Part 3(24)-2564 (2022)",
+       "key": "TIS 60332-3(24)",
+       "family": "TIS 60332",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60332-3-24 Edition 2.0\n2018-07",
+       "key": "IEC 60332-3-24",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "วิธีทดสอบสายไฟฟ้าและเคเบิลเส้นใยนำแสง\nในภาวะที่เกิดการลุกไหม้\n(Test on electric and optical fibre cables under\nfire conditions)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- เล่ม 3(25) การทดสอบความต้านทานการ\nลุกลามของเปลวไฟในแนวดิ่ง สำหรับกลุ่ม\nสายไฟฟ้าหรือเคเบิลที่ติดตั้งในแนวดิ่ง -\nประเภท D\n(Part 3-25: Test for vertical flame spread of\nvertically – mounted bunched wires or cables –\nCategory D)",
+     "method": "- มอก. 60332 เล่ม 3(25)-2564\n(TIS 60332 Part 3(25)-2564 (2022))\n- IEC 60332-3-25 Edition 2.0\n2018-07",
+     "standards": [
+      {
+       "raw": "มอก. 60332 เล่ม 3(25)-2564 | TIS 60332 Part 3(25)-2564 (2022)",
+       "key": "TIS 60332-3(25)",
+       "family": "TIS 60332",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60332-3-25 Edition 2.0\n2018-07",
+       "key": "IEC 60332-3-25",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "การวัดความหนาแน่นควันของสายไฟฟ้า\nที่ไหม้ไฟภายใต้ภาวะที่ระบุ\n(Measurement of smoke density of cables burning\nunder defined conditions)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- เล่ม 2 วิธีดำเนินการทดสอบและ\nคุณลักษณะที่ต้องการ\n(Part 2: Test procedure and requirements)",
+     "method": "- มอก. 61034 เล่ม 2-2567\n(TIS 61034 Part 2-2567 (2024))\n- IEC 61034-2 Edition 3.2\n2019-11",
+     "standards": [
+      {
+       "raw": "มอก. 61034 เล่ม 2-2567 | TIS 61034 Part 2-2567 (2024)",
+       "key": "TIS 61034-2",
+       "family": "TIS 61034",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61034-2 Edition 3.2\n2019-11",
+       "key": "IEC 61034-2",
+       "family": "IEC 61034",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "วิธีทดสอบก๊าซที่เกิดขึ้นในระหว่างการไหม้\nไฟของวัสดุจากสายไฟฟ้า\n(Test on gases evolved during combustion of\nmaterials from cables)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- เล่ม 1 การหาปริมาณก๊าซกรดฮาโลเจน\n(Part 1: Determination of the halogen acid gas\ncontent)",
+     "method": "- มอก. 60754 เล่ม 1-2567\n(TIS 60754 Part 1-2567 (2024))\n- IEC 60754-1 Edition 3.1\n2019-11",
+     "standards": [
+      {
+       "raw": "มอก. 60754 เล่ม 1-2567 | TIS 60754 Part 1-2567 (2024)",
+       "key": "TIS 60754-1",
+       "family": "TIS 60754",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60754-1 Edition 3.1\n2019-11",
+       "key": "IEC 60754-1",
+       "family": "IEC 60754",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- เล่ม 2 การหาความเป็นกรด (โดยการวัด\npH) และความนำไฟฟ้า\n(Part 2: Determination of acidity (by pH\nmeasurement) and conductivity)",
+     "method": "- มอก. 60754 เล่ม 2-2567\n(TIS 60754 Part 2-2567 (2024))\n- IEC 60754-2 Edition 2.1\n2019-11",
+     "standards": [
+      {
+       "raw": "มอก. 60754 เล่ม 2-2567 | TIS 60754 Part 2-2567 (2024)",
+       "key": "TIS 60754-2",
+       "family": "TIS 60754",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60754-2 Edition 2.1\n2019-11",
+       "key": "IEC 60754-2",
+       "family": "IEC 60754",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- เล่ม 3 วิธีวัดปริมาณฮาโลเจนในระดับต่ำ\nด้วยเครื่องโครมาโทกราฟีแบบไอออน\n(Part 3: Measurement of low level of halogen\ncontent by ion chromatography)",
+     "method": "- มอก. 2757 เล่ม 3-2564\n(TIS 2757 Part 3-2564 (2021))\n- IEC 60754-3 Edition 1.0\n2018-03",
+     "standards": [
+      {
+       "raw": "มอก. 2757 เล่ม 3-2564 | TIS 2757 Part 3-2564 (2021)",
+       "key": "TIS 2757-3",
+       "family": "TIS 2757",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60754-3 Edition 1.0\n2018-03",
+       "key": "IEC 60754-3",
+       "family": "IEC 60754",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "วิธีทดสอบสายไฟฟ้าและเคเบิลเส้นใยนำแสง\nในภาวะที่เกิดการลุกไหม้\n(Tests on electric and optical fibre cables under\nfire conditions)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "- เล่ม 1(2) การทดสอบความต้านทานการ\nลุกลามของเปลวไฟในแนวดิ่ง สำหรับ\nสายไฟฟ้าหุ้มฉนวนหรือเคเบิล เส้นเดี่ยว -\nวิธีดำเนินการสำหรับเปลวไฟแบบพรีมิกซ์\n1 kW\n(Part 1-2: Test for vertical flame propagation for\na single insulated wire or cable – Procedure for\n1 kW pre-mixed flame)",
+     "method": "- มอก. 2756 เล่ม 1(2)-2559\n(TIS 2756 Part 1(2)-2559 (2017))\n- IEC 60332-1-2:2004/\nAMD1:2015\n- IEC 60332-1-2 Edition 2.0\n2025-06",
+     "standards": [
+      {
+       "raw": "มอก. 2756 เล่ม 1(2)-2559 | TIS 2756 Part 1(2)-2559 (2017)",
+       "key": "TIS 2756-1(2)",
+       "family": "TIS 2756",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60332-1-2:2004/\nAMD1:2015 | IEC 60332-1-2 Edition 2.0\n2025-06",
+       "key": "IEC 60332-1-2",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "- เล่ม 1(3) การทดสอบความต้านทานการ\nลุกลามของเปลวไฟในแนวดิ่ง สำหรับ\nสายไฟฟ้าหุ้มฉนวนหรือเคเบิล เส้นเดี่ยว -\nวิธีดำเนินการประเมินหยด/อนุภาคที่ติดไฟ\n(Part 1-3: Test for vertical flame propagation for\na single insulated wire or cable – Procedure for\ndetermination of flaming droplets/particles)",
+     "method": "- มอก. 2756 เล่ม 1(3)-2559\n(TIS 2756 Part 1(3)-2559 (2017))\n- IEC 60332-1-3 Edition 1.1\n2015-07",
+     "standards": [
+      {
+       "raw": "มอก. 2756 เล่ม 1(3)-2559 | TIS 2756 Part 1(3)-2559 (2017)",
+       "key": "TIS 2756-1(3)",
+       "family": "TIS 2756",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60332-1-3 Edition 1.1\n2015-07",
+       "key": "IEC 60332-1-3",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "Electric and optical fibre cables –\nTest methods for non-metallic\nmaterials – Part 605: Physical\ntests – Measurement of carbon\nblack and/or mineral filler in\npolyethylene compounds",
+     "method": "- IEC 60811-605 Edition 1.0\n2012-03",
+     "standards": [
+      {
+       "raw": "IEC 60811-605 Edition 1.0\n2012-03",
+       "key": "IEC 60811-605",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "• Method B – Thermogravimetric\nanalysis of the carbon black\ncontent in polyolefin\ncompounds",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3197",
+     "family": "TIS 3197",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS 6387",
+     "family": "BS 6387",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS 7846",
+     "family": "BS 7846",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60331-1",
+     "family": "TIS 60331",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60331-1",
+     "family": "IEC 60331",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60331-2",
+     "family": "TIS 60331",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60331-2",
+     "family": "IEC 60331",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60331-3",
+     "family": "TIS 60331",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60331-3",
+     "family": "IEC 60331",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60332-3(21)",
+     "family": "TIS 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-3-21",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60332-3(22)",
+     "family": "TIS 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-3-22",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60332-3(23)",
+     "family": "TIS 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-3-23",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60332-3(24)",
+     "family": "TIS 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-3-24",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60332-3(25)",
+     "family": "TIS 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-3-25",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61034-2",
+     "family": "TIS 61034",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61034-2",
+     "family": "IEC 61034",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60754-1",
+     "family": "TIS 60754",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60754-1",
+     "family": "IEC 60754",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60754-2",
+     "family": "TIS 60754",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60754-2",
+     "family": "IEC 60754",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2757-3",
+     "family": "TIS 2757",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60754-3",
+     "family": "IEC 60754",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2756-1(2)",
+     "family": "TIS 2756",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-1-2",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2756-1(3)",
+     "family": "TIS 2756",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-1-3",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-605",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

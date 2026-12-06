@@ -1,0 +1,64 @@
+{
+ "id": 564,
+ "type": "testing",
+ "accreditation_no": "1692",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-435/I9675mB0bF-date_time20230321_010345..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-435/I9675mB0bF-date_time20230321_010345..pdf",
+  "sha256": "ad924a45155b6534176a2b47e86bba96acefa890db69454a2612f918bf8d96d9",
+  "bytes": 73109
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0145",
+  "accreditation_no": "1692",
+  "issue_no": "1",
+  "valid_from": "20 กุมภาพันธ์ พ.ศ. 2566",
+  "valid_to": "19 กุมภาพันธ์ พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "สารกำจัดวัชพืช\n(Herbicide)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Glyphosate Isopropylammonium\n47.0%w/v – 49.5%w/v",
+     "method": "- LA-WI-60 based on\nAOAC Official Method\n(2019) 996.12",
+     "standards": [
+      {
+       "raw": "LA-WI-60",
+       "key": "IN-HOUSE LA-WI-60",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC Official Method\n(2019) 996.12",
+       "key": "AOAC 996.12",
+       "family": "AOAC 996.12",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE LA-WI-60",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 996.12",
+     "family": "AOAC 996.12",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

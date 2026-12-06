@@ -1,0 +1,218 @@
+{
+ "id": 99,
+ "type": "testing",
+ "accreditation_no": "0647",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_126/bg7EJC8sD0-date_time20250923_100906.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_126/bg7EJC8sD0-date_time20250923_100906.pdf",
+  "sha256": "7e49b55646fa3773b58b5715ba8abc89ee4bbd1da4748bf040c28d5e7b542402",
+  "bytes": 105140
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0036",
+  "accreditation_no": "0647",
+  "issue_no": "4",
+  "valid_from": "17 กันยายน พ.ศ. 2568",
+  "valid_to": "11 ตุลาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้ากำลัง ชนิดระบาย\nความร้อนด้วยน้ำมัน\n- ขนาด 1 kVA ขึ้นไปถึง 333 kVA\nสำหรับหม้อแปลงไฟฟ้า 1 เฟส\nที่มีแรงดันไฟฟ้าสูงสุดไม่เกิน 36 kV\n- ขนาด 1 kVA ขึ้นไปถึง 1 000 kVA\nสำหรับหม้อแปลงไฟฟ้า 3 เฟส\nที่มีแรงดันไฟฟ้าสูงสุดไม่เกิน 36 kV\n(Power transformers : oil – immersed type\ntransformers\n- 1 phase transformers with rated power\n1 kVA up to and including 333 kVA and\nrated voltage up to and including 36 kV\n- 3 phase transformers with rated power\n1 kVA up to and including 1 000 kVA and\nrated voltage up to and including 36 kV)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การวัดความต้านทานของขดลวด\n(Measurement of winding resistance)\n- การวัดอัตราส่วนแรงดันและการ\nตรวจสอบการกระจัดเฟส\n(Measurement of voltage ratio and check of\nphase displacement)\n- การวัดความสูญเสียไม่มีโหลดและกระแส\nไม่มีโหลด\n(Measurement of no-load loss and current)\n- การวัดอิมพิแดนซ์ลัดวงจร และการวัด\nความสูญเสียมีโหลด\n(Measurement of short-circuit impedance\nand load loss)",
+     "method": "- มอก. 384-2543\n(TIS 384-2543 (2000))\n- มอก. 384 เล่ม 1-2567\n(TIS 384 Part 1-2567 (2024))\n- IEC 60076-1 edition 3.0 :\n2011-04",
+     "standards": [
+      {
+       "raw": "มอก. 384-2543 | TIS 384-2543 (2000)",
+       "key": "TIS 384",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 384 เล่ม 1-2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-1 edition 3.0 :\n2011-04",
+       "key": "IEC 60076-1",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Leak testing with pressure for\nliquid immersed transformers\n(tightness test)\n- Check of core and frame\ninsulation",
+     "method": "- มอก. 384 เล่ม 1-2567\n(TIS 384 Part 1-2567 (2024))\n- IEC 60076-1 edition 3.0 :\n2011-04",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1-2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-1 edition 3.0 :\n2011-04",
+       "key": "IEC 60076-1",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-1",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-1",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้ากำลัง ชนิดระบาย\nความร้อนด้วยน้ำมัน\n- ขนาด 1 kVA ขึ้นไปถึง 333 kVA",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Insulation resistance test",
+     "method": "- IEE Std C57.12.90-2015\n- IEEE Std. C57.12.90-2021",
+     "standards": [
+      {
+       "raw": "IEEE Std. C57.12.90-2021",
+       "key": "IEEE C57.12.90",
+       "family": "IEEE C57",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "IEE Std C57.12.90-2015",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEEE C57.12.90",
+     "family": "IEEE C57",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "สำหรับหม้อแปลงไฟฟ้า 1 เฟส\nที่มีแรงดันไฟฟ้าสูงสุดไม่เกิน 36 kV\n- ขนาด 1 kVA ขึ้นไปถึง 1 000 kVA\nสำหรับหม้อแปลงไฟฟ้า 3 เฟส\nที่มีแรงดันไฟฟ้าสูงสุดไม่เกิน 36 kV (Power transformers : oil – immersed type\ntransformers\n- 1 phase transformers with rated power\n1 kVA up to and including 333 kVA and\nrated voltage up to and including 36 kV\n- 3 phase transformers with rated power\n1 kVA up to and including 1 000 kVA and\nrated voltage up to and including 36 kV)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบอุณหภูมิที่เพิ่มขึ้น\n(Temperature rise tests)",
+     "method": "- มอก. 384-2543\n(TIS 384-2543 (2000))\n- มอก. 384 เล่ม 2-2567\n(TIS 384 Part 2-2567 (2024))\n- IEC 60076-2 Edition 3.0 :\n2011-02",
+     "standards": [
+      {
+       "raw": "มอก. 384-2543 | TIS 384-2543 (2000)",
+       "key": "TIS 384",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 384 เล่ม 2-2567 | TIS 384 Part 2-2567 (2024)",
+       "key": "TIS 384-2",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-2 Edition 3.0 :\n2011-02",
+       "key": "IEC 60076-2",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การทดสอบความทนต่อแรงดันตาม\nความถี่กำลังไฟฟ้าของตัวจ่ายอื่น\n(Applied voltage test)\n- การทดสอบความทนต่อแรงดัน\nเหนี่ยวนำเกิน\n(Induced voltage withstand test)",
+     "method": "- มอก. 384-2543\n(TIS 384-2543 (2000))",
+     "standards": [
+      {
+       "raw": "มอก. 384-2543 | TIS 384-2543 (2000)",
+       "key": "TIS 384",
+       "family": "TIS 384",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การทดสอบป้อนแรงดันไฟฟ้า\n(Applied voltage test)\n- การทดสอบแรงดันไฟฟ้าเหนี่ยวนำ\n(Induced voltage withstand test)\n- Full wave lightning impulse test on\nHV or LV Winding (LI)\n- Chopped wave lightning impulse\ntest on HV or LV Winding (LIC)\n- Lightning impulse test on a neutral\nterminal (LIN)",
+     "method": "- มอก. 384 เล่ม 3-2567\n(TIS 384 Part 3-2567 (2024))\n- IEC 60076-3 Edition 3.0 :\n2013-07\n- IEC 60076-3 Edition 3.1 :\n2018-03",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 3-2567 | TIS 384 Part 3-2567 (2024)",
+       "key": "TIS 384-3",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-3 Edition 3.0 :\n2013-07 | IEC 60076-3 Edition 3.1 :\n2018-03",
+       "key": "IEC 60076-3",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-2",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-2",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-3",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-3",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

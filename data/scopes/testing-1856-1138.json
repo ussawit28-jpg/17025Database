@@ -1,0 +1,102 @@
+{
+ "id": 1138,
+ "type": "testing",
+ "accreditation_no": "1856",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-002/vTVhHrLvHR-date_time20260706_090728..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-002/vTVhHrLvHR-date_time20260706_090728..pdf",
+  "sha256": "fa7ff1aba178a417020d5693e26235c596bce3fc4f72974f23ac4fd3523c240c",
+  "bytes": 147032
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0050",
+  "accreditation_no": "1856",
+  "issue_no": "1",
+  "valid_from": "26 มิถุนายน พ.ศ. 2569",
+  "valid_to": "25 มิถุนายน พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. ลูกถ้วยล้อ : พอร์ซเลน\n(Spool type - Porcelain insulators)\n- แบบ 53-2\n(Class 53-2)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การตรวจมิติ\n(Dimensional tests)\n- การตรวจพินิจ\n(Visual tests)\n- การทดสอบความแข็งแรงตามขวาง\n(Transverse-strength test)\n- การทดสอบความพรุน\n(Porosity test)\n- การทดสอบวาบไฟตามผิวแห้งความถี่ต่ำ\n(Low-frequency dry flashover test)",
+     "method": "- มอก. 2623 เล่ม 1-2563\n(TIS 2623 part 1-2563 (2020))\n- มอก. 2623 เล่ม 3-2563\n(TIS 2623 part 3-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 2623 เล่ม 1-2563 | TIS 2623 part 1-2563 (2020)",
+       "key": "TIS 2623-1",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2623 เล่ม 3-2563 | TIS 2623 part 3-2563 (2020)",
+       "key": "TIS 2623-3",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2623-1",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2623-3",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. ลูกถ้วยหลักรับสายไฟฟ้า :\nพอร์ซเลน\n(Line post type - Porcelain insulators)\n- แบบ 57-2\n(Class 57-2)\n- แบบ 57-3\n(Class 57-3)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การตรวจพินิจและมิติ\n(Visual and dimensional tests)\n- การทดสอบความพรุน\n(Porosity test)\n- การทดสอบการชุบสังกะสี\n(Galvanizing test)\n- การทดสอบความแข็งแรงทางยื่น\n(Cantilever-strength test)\n- การทดสอบวาบไฟตามผิวแห้งความถี่ต่ำ\n(Low-frequency dry flashover test)\n- การทดสอบการเปลี่ยนอุณหภูมิโดย\nฉับพลัน\n(Thermal shock test)\nการทดสอบประจำ\n(Routine tests)\n- การทดสอบวาบไฟตามผิว\n(Flashover test)\n- การทดสอบความแข็งแรงทางยื่น\n(Cantilever-strength test)",
+     "method": "- มอก. 2623 เล่ม 1-2563\n(TIS 2623 part 1-2563 (2020))\n- มอก. 2623 เล่ม 7(1)-2564\n(TIS 2623 part 7(1)-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 2623 เล่ม 1-2563 | TIS 2623 part 1-2563 (2020)",
+       "key": "TIS 2623-1",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2623 เล่ม 7(1)-2564 | TIS 2623 part 7(1)-2564 (2021)",
+       "key": "TIS 2623-7(1)",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2623-1",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2623-7(1)",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": 511,
+ "type": "testing",
+ "accreditation_no": "1687",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-938/NCEUoeRIbv-date_time20261203_101214.pdf/ทดสอบ 1687.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-938/NCEUoeRIbv-date_time20261203_101214.pdf/ทดสอบ 1687.pdf",
+  "sha256": "8ffe01920ad4e4170f34e58ffcd8fbcc24b34899d651c8b57591b872f59837a6",
+  "bytes": 123585
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0101",
+  "accreditation_no": "1687",
+  "issue_no": "1",
+  "valid_from": "30 มกราคม พ.ศ. 2566",
+  "valid_to": "29 มกราคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Solid-stage lighting",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Total luminous flux\nmeasurement\n• Sphere-photometer\nmethod\n• Goniophotometer method",
+     "method": "- IES LM-79-08:2008",
+     "standards": [
+      {
+       "raw": "IES LM-79-08:2008",
+       "key": "IES LM-79",
+       "family": "IES LM-79",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Luminous intensity distribution",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Luminous efficacy",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Color characteristic of SSL\nProduct\n• Gonio-Spectroradiometer\nmethod",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IES LM-79",
+     "family": "IES LM-79",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

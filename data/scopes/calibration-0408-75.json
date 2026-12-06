@@ -1,0 +1,390 @@
+{
+ "id": 75,
+ "type": "calibration",
+ "accreditation_no": "0408",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_136/B0PHNuODrK-date_time20260127_080121.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_136/B0PHNuODrK-date_time20260127_080121.pdf",
+  "sha256": "d69457eb9fa46528b5a88393b2998fb220d62e6e297048f0a62b476b3254be51",
+  "bytes": 173547
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0045",
+  "accreditation_no": "0408",
+  "issue_no": "2",
+  "valid_from": "31 ตุลาคม พ.ศ. 2568",
+  "valid_to": "6 ตุลาคม พ.ศ. 2569",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, dial and digital caliper\n0 mm to 150 mm\n> 150 mm to 300 mm\n> 300 mm to 450 mm\n> 450 mm to 600 mm",
+     "cmc": "14 µm\n16 µm\n18 µm\n21 µm",
+     "method": "JIS B 7507\n(M-Type)",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "JIS B 7507"
+      ],
+      [
+       "0 mm to 150 mm",
+       "14 µm",
+       "(M-Type)"
+      ],
+      [
+       "> 150 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "> 300 mm to 450 mm",
+       "18 µm",
+       ""
+      ],
+      [
+       "> 450 mm to 600 mm",
+       "21 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Micrometer caliper for external\nmeasurement\n0 mm to 25 mm\n> 25 mm to 50 mm\n> 50 mm to 75 mm\n> 75 mm to 100 mm\n> 100 mm to 125 mm\n> 125 mm to 150 mm\n> 150 mm to 175 mm\n> 175 mm to 200 mm\n> 200 mm to 225 mm\n> 225 mm to 250 mm\n> 250 mm to 275 mm\n> 275 mm to 300 mm\nSteel ruler\n0 mm to 1 000 mm",
+     "cmc": "1.2 µm\n1.5 µm\n2.1 µm\n2.8 µm\n3.4 µm\n4.1 µm\n4.8 µm\n5.4 µm\n6.1 µm\n6.7 µm\n7.4 µm\n8.0 µm\n0.069 mm",
+     "method": "JIS B 7502\nJIS B 7516",
+     "lines": [
+      [
+       "Micrometer caliper for external",
+       "",
+       "JIS B 7502"
+      ],
+      [
+       "measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.2 µm",
+       ""
+      ],
+      [
+       "> 25 mm to 50 mm",
+       "1.5 µm",
+       ""
+      ],
+      [
+       "> 50 mm to 75 mm",
+       "2.1 µm",
+       ""
+      ],
+      [
+       "> 75 mm to 100 mm",
+       "2.8 µm",
+       ""
+      ],
+      [
+       "> 100 mm to 125 mm",
+       "3.4 µm",
+       ""
+      ],
+      [
+       "> 125 mm to 150 mm",
+       "4.1 µm",
+       ""
+      ],
+      [
+       "> 150 mm to 175 mm",
+       "4.8 µm",
+       ""
+      ],
+      [
+       "> 175 mm to 200 mm",
+       "5.4 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 225 mm",
+       "6.1 µm",
+       ""
+      ],
+      [
+       "> 225 mm to 250 mm",
+       "6.7 µm",
+       ""
+      ],
+      [
+       "> 250 mm to 275 mm",
+       "7.4 µm",
+       ""
+      ],
+      [
+       "> 275 mm to 300 mm",
+       "8.0 µm",
+       ""
+      ],
+      [
+       "Steel ruler",
+       "",
+       "JIS B 7516"
+      ],
+      [
+       "0 mm to 1 000 mm",
+       "0.069 mm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7502",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7516",
+       "key": "JIS B7516",
+       "family": "JIS B7516",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Steel tape\n0 mm to 3 500 mm\n> 3 500 mm to 5 000 mm\n> 5 000 mm to 10 000 mm\n> 10 000 mm to 30 000 mm\ntextile tape\n0 mm to 3 500 mm\n> 3 500 mm to 5 000 mm\n> 5 000 mm to 10 000 mm\n> 10 000 mm to 30 000 mm\nTaper gauge (Flat Type)\n1 mm to 15 mm\nLevel gauge\n-10 mm to 10 mm\nDial and digital thickness gauge\n0 mm to 12 mm\n> 12 mm to 30 mm",
+     "cmc": "0.19 mm\n0.22 mm\n0.39 mm\n1.2 mm\n0.17 mm\n0.20 mm\n0.38 mm\n1.2 mm\n21 µm\n14 µm\n0.67 µm\n5.9 µm",
+     "method": "JIS B 7512\nJIS B 7522\nDirect measurement with\nmeasuring scale calibrator\nDirect measurement with\ngauge block\nDirect measurement with\ngauge block",
+     "lines": [
+      [
+       "Steel tape",
+       "",
+       "JIS B 7512"
+      ],
+      [
+       "0 mm to 3 500 mm",
+       "0.19 mm",
+       ""
+      ],
+      [
+       "> 3 500 mm to 5 000 mm",
+       "0.22 mm",
+       ""
+      ],
+      [
+       "> 5 000 mm to 10 000 mm",
+       "0.39 mm",
+       ""
+      ],
+      [
+       "> 10 000 mm to 30 000 mm",
+       "1.2 mm",
+       ""
+      ],
+      [
+       "textile tape",
+       "",
+       "JIS B 7522"
+      ],
+      [
+       "0 mm to 3 500 mm",
+       "0.17 mm",
+       ""
+      ],
+      [
+       "> 3 500 mm to 5 000 mm",
+       "0.20 mm",
+       ""
+      ],
+      [
+       "> 5 000 mm to 10 000 mm",
+       "0.38 mm",
+       ""
+      ],
+      [
+       "> 10 000 mm to 30 000 mm",
+       "1.2 mm",
+       ""
+      ],
+      [
+       "Taper gauge (Flat Type)",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "1 mm to 15 mm",
+       "21 µm",
+       "measuring scale calibrator"
+      ],
+      [
+       "Level gauge",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "-10 mm to 10 mm",
+       "14 µm",
+       "gauge block"
+      ],
+      [
+       "Dial and digital thickness gauge",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "0 mm to 12 mm",
+       "0.67 µm",
+       "gauge block"
+      ],
+      [
+       "> 12 mm to 30 mm",
+       "5.9 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7512",
+       "key": "JIS B7512",
+       "family": "JIS B7512",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7522",
+       "key": "JIS B7522",
+       "family": "JIS B7522",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7516",
+     "family": "JIS B7516",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7512",
+     "family": "JIS B7512",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7522",
+     "family": "JIS B7522",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1. อุณหภูมิ (Temperature)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Temperature controlled\nenclosures\n-40°C to 0 °C\n> 0°C to 50 °C\n> 50°C to 100 °C\n> 100°C to 150°C\n> 150°C to 200°C",
+     "cmc": "0.33 °C\n0.22 °C\n0.41 °C\n0.68 °C\n1.1 °C",
+     "method": "TLAS G-20",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20"
+      ],
+      [
+       "enclosures",
+       "",
+       ""
+      ],
+      [
+       "-40°C to 0 °C",
+       "0.33 °C",
+       ""
+      ],
+      [
+       "> 0°C to 50 °C",
+       "0.22 °C",
+       ""
+      ],
+      [
+       "> 50°C to 100 °C",
+       "0.41 °C",
+       ""
+      ],
+      [
+       "> 100°C to 150°C",
+       "0.68 °C",
+       ""
+      ],
+      [
+       "> 150°C to 200°C",
+       "1.1 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

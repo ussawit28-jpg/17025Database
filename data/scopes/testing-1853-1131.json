@@ -1,0 +1,205 @@
+{
+ "id": 1131,
+ "type": "testing",
+ "accreditation_no": "1853",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-292/ayDJi9BjhU-date_time20260702_070727..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-292/ayDJi9BjhU-date_time20260702_070727..pdf",
+  "sha256": "51ad2feb1b7bcacfc9126c23231a2a090301736cac603defdc2977a0d94e12d9",
+  "bytes": 180878
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0045",
+  "accreditation_no": "1853",
+  "issue_no": "1",
+  "valid_from": "28 พฤษภาคม พ.ศ. 2569",
+  "valid_to": "27 พฤษภาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Gas cylinders-refillable\nwelded steel cylinder test\npressure 60 bar and\nbelow",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tension test (parrent material)\n• Proof strength 0.2%\n• Tensile strength\n• Elongation",
+     "method": "- ISO 4706-2023 refer to\nISO 6892-1-2009\n- EN 1442-2017 refer to\nISO 6892-1-2009",
+     "standards": [
+      {
+       "raw": "ISO 4706-2023",
+       "key": "ISO 4706",
+       "family": "ISO 4706",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1-2009",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "EN 1442-2017",
+       "key": "EN 1442",
+       "family": "EN 1442",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tension test (weldment)\n• Proof strength 0.2%\n• Tensile strength",
+     "method": "− ISO 4706-2023 refer to\nISO 4136-2023\n− ISO 22991-2004 refer to\nISO 4136-2023\n− EN 1442-2017 Refer to\nISO 4136-2023",
+     "standards": [
+      {
+       "raw": "ISO 4706-2023",
+       "key": "ISO 4706",
+       "family": "ISO 4706",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 4136-2023",
+       "key": "ISO 4136",
+       "family": "ISO 4136",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 22991-2004",
+       "key": "ISO 22991",
+       "family": "ISO 22991",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 1442-2017",
+       "key": "EN 1442",
+       "family": "EN 1442",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Bend test\n• Bending device with\nsupport and a former",
+     "method": "− ISO 4706-2023 refer to\nISO 7438-2020\n− ISO 22991-2004 refer\nto ISO 7438-2020\n− EN 1442-2017 refer to\nISO 7438-2020",
+     "standards": [
+      {
+       "raw": "ISO 4706-2023",
+       "key": "ISO 4706",
+       "family": "ISO 4706",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 7438-2020",
+       "key": "ISO 7438",
+       "family": "ISO 7438",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 22991-2004",
+       "key": "ISO 22991",
+       "family": "ISO 22991",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 1442-2017",
+       "key": "EN 1442",
+       "family": "EN 1442",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Burst test\nAt 900 – 2000 psi",
+     "method": "− ISO 4706-2023, para 9.2",
+     "standards": [
+      {
+       "raw": "ISO 4706-2023",
+       "key": "ISO 4706",
+       "family": "ISO 4706",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Radiographic",
+     "method": "− ISO 17636-1:2020",
+     "standards": [
+      {
+       "raw": "ISO 17636-1:2020",
+       "key": "ISO 17636-1",
+       "family": "ISO 17636",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 4706",
+     "family": "ISO 4706",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "EN 1442",
+     "family": "EN 1442",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 4136",
+     "family": "ISO 4136",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 22991",
+     "family": "ISO 22991",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7438",
+     "family": "ISO 7438",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 17636-1",
+     "family": "ISO 17636",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Specification 4E: welded\naluminum cylinders and\nsteel cylinders",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Expansion\nAt 400 – 600 psi",
+     "method": "− DOT4BW-2022 refer to\nCGA-C1-2009\n− DOT4E-2022 refer to\nCGA-C1-2009",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "− DOT4BW-2022 refer to\nCGA-C1-2009\n− DOT4E-2022 refer to\nCGA-C1-2009",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

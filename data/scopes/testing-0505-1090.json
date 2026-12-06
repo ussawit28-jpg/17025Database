@@ -1,0 +1,80 @@
+{
+ "id": 1090,
+ "type": "testing",
+ "accreditation_no": "0505",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-141/uA409wVUge-date_time20251201_091234..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-141/uA409wVUge-date_time20251201_091234..pdf",
+  "sha256": "d7fb825dd7a3c8b0ea7b7981209ae0ffe8efbb04022e04b27d33b4f56a7ea664",
+  "bytes": 109362
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0002",
+  "accreditation_no": "0505",
+  "issue_no": "3",
+  "valid_from": "24 ตุลาคม พ.ศ. 2568",
+  "valid_to": "14 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเทคโนโลยีสารสนเทศ (Information technology field)",
+   "product": "1. การตรวจพิสูจน์วัตถุพยานประเภทสื่อ\nบันทึกข้อมูลดิจิทัล\n(Computer and digital storage devices)\n− Internal and external storage\n(hard disks, RAM, memory\ncards, USB sticks, compact\ndiscs, digital versatile discs)\n− Data from digital media\nstorage",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Acquisition (Logical, Physical and\nVolatile data)\n− Extraction and analysis of data\nfrom digital media storage",
+     "method": "− Guild to integrating Forensic\nTechniques into incident\nResponse (NIST Special\nPublication 800-86)",
+     "standards": [
+      {
+       "raw": "NIST Special\nPublication 800-86",
+       "key": "NIST 800-86",
+       "family": "NIST 800",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "NIST 800-86",
+     "family": "NIST 800",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเทคโนโลยีสารสนเทศ (Information technology field)",
+   "product": "2. การตรวจพิสูจน์วัตถุพยานประเภท\nเครื่องมือสื่อสารเคลื่อนที่\n(Mobile device and tablets)\n− Mobile phones, SIM cards,\nmemory cards",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Logical extraction and analysis\n− Physical extraction and analysis",
+     "method": "− Guild on Mobile Device\nForensic (NIST Special\nPublication 800-101 REV.1)",
+     "standards": [
+      {
+       "raw": "NIST Special\nPublication 800-101 REV.1",
+       "key": "NIST 800-101",
+       "family": "NIST 800",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "NIST 800-101",
+     "family": "NIST 800",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

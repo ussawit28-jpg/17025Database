@@ -1,0 +1,97 @@
+{
+ "id": 707,
+ "type": "testing",
+ "accreditation_no": "1716",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-513/sF7QtfVnVT-date_time20261109_011102.pdf/ทดสอบ 1716.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-513/sF7QtfVnVT-date_time20261109_011102.pdf/ทดสอบ 1716.pdf",
+  "sha256": "7b7e072447602b0caaad4820493e9c1cf74a1597737048d053e9d31d88cb82e6",
+  "bytes": 76792
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0269",
+  "accreditation_no": "1716",
+  "issue_no": "1",
+  "valid_from": "21 สิงหาคม พ.ศ. 2566",
+  "valid_to": "20 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "สารประกอบพอลิโพรพิลีน\n(Polypropylene compound)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tensile stress at yield\n13.0 MPa to 80.0 MPa\n- Tensile strength at break\n10.0 MPa to 80.0 MPa\n- Tensile modulus\n270 MPa to 4800 MPa\n- Flexural strength\n9.00 MPa to 125 MPa\n- Flexural modulus\n360 MPa to 6300 MPa\n- Deflection temperature under load\n(flexural stress used at 0.45 MPa)\n76 oC to 160 oC\n- Deflection temperature under load\n(flexural stress used at 1.80 MPa)\n50 oC to 146 oC\n- Izod impact strength at 23 oC\n3.0 kJ/m2 to 130 kJ/m2\n- Charpy impact strength at 23 oC\n1.0 kJ/m2 to 74 kJ/m2",
+     "method": "- ISO-527-1 : 2019\n- ISO-527-1 : 2019\n- ISO-527-1 : 2019\n- ISO-178 : 2019 (Method A)\n- ISO-178 : 2019 (Method A)\n- ISO 75-1 : 2020\n- ISO 75-1 : 2020\n- ISO 180 : 2019\n- ISO 179-1 : 2010",
+     "standards": [
+      {
+       "raw": "ISO-527-1 : 2019",
+       "key": "ISO 527-1",
+       "family": "ISO 527",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO-178 : 2019",
+       "key": "ISO 178",
+       "family": "ISO 178",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 75-1 : 2020",
+       "key": "ISO 75-1",
+       "family": "ISO 75",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 180 : 2019",
+       "key": "ISO 180",
+       "family": "ISO 180",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 179-1 : 2010",
+       "key": "ISO 179-1",
+       "family": "ISO 179",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 527-1",
+     "family": "ISO 527",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 178",
+     "family": "ISO 178",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 75-1",
+     "family": "ISO 75",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 180",
+     "family": "ISO 180",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 179-1",
+     "family": "ISO 179",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

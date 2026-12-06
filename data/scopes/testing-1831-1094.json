@@ -1,0 +1,80 @@
+{
+ "id": 1094,
+ "type": "testing",
+ "accreditation_no": "1831",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-193/PF28n6N3r5-date_time20251203_031219..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-193/PF28n6N3r5-date_time20251203_031219..pdf",
+  "sha256": "cc3d556294a610b288c5e4450e757824f969affbe1b24d5875ebab0b2a9ec4e0",
+  "bytes": 103163
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0009",
+  "accreditation_no": "1831",
+  "issue_no": "1",
+  "valid_from": "28 พฤศจิกายน พ.ศ. 2568",
+  "valid_to": "27 พฤศจิกายน พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Metallic materials and\nwelded joints for pressure\nequipment",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "– Radiographic examination (RT)\n– Ultrasonic examination (UT)\n– Phased array ultrasonic\nexamination (PAUT)\n– Ultrasonic thickness measurement\n(UTM)\n– Liquid penetrant examination (PT)",
+     "method": "– ASME BPVC. V-2023, Article 2\n– ASME BPVC. V-2025, Article 2\n– ASME BPVC. V-2023, Article 4\nand 5\n– ASME BPVC. V-2025, Article 4\nand 5\n– ASME BPVC. V-2023, Article 4\nand 5\n– ASME BPVC. V-2025, Article 4\nand 5\n– ASME BPVC. V-2023, Article 23,\nSE797/SE-797M\n– ASME BPVC. V-2025, Article 23,\nSE797/SE-797M\n– ASME BPVC. V-2023, Article 6\n– ASME BPVC. V-2025, Article 6",
+     "standards": [
+      {
+       "raw": "ASME BPVC. V-2023 | ASME BPVC. V-2025",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASME BPVC V",
+     "family": "ASME BPVC V",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Ferromagnetic materials and\nwelded joints for pressure\nequipment",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "– Magnetic particle examination (MT)",
+     "method": "– ASME BPVC. V-2023, Article 7\n– ASME BPVC. V-2025, Article 7",
+     "standards": [
+      {
+       "raw": "ASME BPVC. V-2023 | ASME BPVC. V-2025",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASME BPVC V",
+     "family": "ASME BPVC V",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

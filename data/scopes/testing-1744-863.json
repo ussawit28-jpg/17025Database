@@ -1,0 +1,89 @@
+{
+ "id": 863,
+ "type": "testing",
+ "accreditation_no": "1744",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-383/4GGspSzvdw-date_time20240311_010358..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-383/4GGspSzvdw-date_time20240311_010358..pdf",
+  "sha256": "259bba9c2b2acec599b2e8e6d905cd38372dee01df28db4d3a630e1676f3c74e",
+  "bytes": 209373
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0102",
+  "accreditation_no": "1744",
+  "issue_no": "1",
+  "valid_from": "28 กุมภาพันธ์ พ.ศ. 2567",
+  "valid_to": "27 กุมภาพันธ์ พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ลวดเหล็ก และลวดเหล็กเคลือบผิว\n(Steel wire and Coated steel wire)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tension testing",
+     "method": "- ASTM E8/E8M-16a",
+     "standards": [
+      {
+       "raw": "ASTM E8/E8M-16a",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Weight (Mass) of coating",
+     "method": "- ASTM A90/A90M-13",
+     "standards": [
+      {
+       "raw": "ASTM A90/A90M-13",
+       "key": "ASTM A90",
+       "family": "ASTM A90",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- เส้นผ่านศูนย์กลาง\n(Dimensions)",
+     "method": "- มอก. 71-2532\n(TIS 71-2532 (1989))",
+     "standards": [
+      {
+       "raw": "มอก. 71-2532 | TIS 71-2532 (1989)",
+       "key": "TIS 71",
+       "family": "TIS 71",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A90",
+     "family": "ASTM A90",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 71",
+     "family": "TIS 71",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

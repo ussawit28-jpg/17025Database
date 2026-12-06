@@ -1,0 +1,832 @@
+{
+ "id": 217,
+ "type": "calibration",
+ "accreditation_no": "0100",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_65_368/ZClISl2VXI-date_time20260223_020249.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_65_368/ZClISl2VXI-date_time20260223_020249.pdf",
+  "sha256": "291c98b0b82848bc60e6b7ba1e5c5cfbf7edbb3fbefc55efa3f2fd60e5c99cb3",
+  "bytes": 209778
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 7,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0163",
+  "accreditation_no": "0100",
+  "issue_no": "9",
+  "valid_from": "22 มกราคม พ.ศ. 2569",
+  "valid_to": "20 เมษายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 7,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.ปริมาตร (1.Volume)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Volumetric pipette\n1 cm3\n2 cm3\n3 cm3\n4 cm3\n5 cm3\n6 cm3\n10 cm3\n15 cm3\n20 cm3\n25 cm3\n30 cm3\n50 cm3\n100 cm3",
+     "cmc": "0.003 0 cm3\n0.003 0 cm3\n0.003 0 cm3\n0.003 0 cm3\n0.003 0 cm3\n0.004 0 cm3\n0.004 0 cm3\n0.007 0 cm3\n0.007 0 cm3\n0.007 5 cm3\n0.009 5 cm3\n0.015 cm3\n0.020 cm3",
+     "method": "ASTM E 542-01\n(Reapproved 2021)",
+     "lines": [
+      [
+       "Volumetric pipette",
+       "",
+       "ASTM E 542-01"
+      ],
+      [
+       "1 cm3",
+       "0.003 0 cm3",
+       "(Reapproved 2021)"
+      ],
+      [
+       "2 cm3",
+       "0.003 0 cm3",
+       ""
+      ],
+      [
+       "3 cm3",
+       "0.003 0 cm3",
+       ""
+      ],
+      [
+       "4 cm3",
+       "0.003 0 cm3",
+       ""
+      ],
+      [
+       "5 cm3",
+       "0.003 0 cm3",
+       ""
+      ],
+      [
+       "6 cm3",
+       "0.004 0 cm3",
+       ""
+      ],
+      [
+       "10 cm3",
+       "0.004 0 cm3",
+       ""
+      ],
+      [
+       "15 cm3",
+       "0.007 0 cm3",
+       ""
+      ],
+      [
+       "20 cm3",
+       "0.007 0 cm3",
+       ""
+      ],
+      [
+       "25 cm3",
+       "0.007 5 cm3",
+       ""
+      ],
+      [
+       "30 cm3",
+       "0.009 5 cm3",
+       ""
+      ],
+      [
+       "50 cm3",
+       "0.015 cm3",
+       ""
+      ],
+      [
+       "100 cm3",
+       "0.020 cm3",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 542-01\n(Reapproved 2021)",
+       "key": "ASTM E542",
+       "family": "ASTM E542",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Volumetric flask\n1 cm3\n2 cm3\n5 cm3\n10 cm3\n20 cm3\n25 cm3\n50 cm3\n100 cm3\n200 cm3\n250 cm3\n500 cm3\n1 000 cm3\n2 000 cm3",
+     "cmc": "0.006 0 cm3\n0.006 0 cm3\n0.006 0 cm3\n0.007 5 cm3\n0.007 0 cm3\n0.015 cm3\n0.011 cm3\n0.018 cm3\n0.035 cm3\n0.050 cm3\n0.070 cm3\n0.13 cm3\n0.26 cm3",
+     "method": "ASTM E 542-01\n(Reapproved 2021)",
+     "lines": [
+      [
+       "Volumetric flask",
+       "",
+       "ASTM E 542-01"
+      ],
+      [
+       "1 cm3",
+       "0.006 0 cm3",
+       "(Reapproved 2021)"
+      ],
+      [
+       "2 cm3",
+       "0.006 0 cm3",
+       ""
+      ],
+      [
+       "5 cm3",
+       "0.006 0 cm3",
+       ""
+      ],
+      [
+       "10 cm3",
+       "0.007 5 cm3",
+       ""
+      ],
+      [
+       "20 cm3",
+       "0.007 0 cm3",
+       ""
+      ],
+      [
+       "25 cm3",
+       "0.015 cm3",
+       ""
+      ],
+      [
+       "50 cm3",
+       "0.011 cm3",
+       ""
+      ],
+      [
+       "100 cm3",
+       "0.018 cm3",
+       ""
+      ],
+      [
+       "200 cm3",
+       "0.035 cm3",
+       ""
+      ],
+      [
+       "250 cm3",
+       "0.050 cm3",
+       ""
+      ],
+      [
+       "500 cm3",
+       "0.070 cm3",
+       ""
+      ],
+      [
+       "1 000 cm3",
+       "0.13 cm3",
+       ""
+      ],
+      [
+       "2 000 cm3",
+       "0.26 cm3",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 542-01\n(Reapproved 2021)",
+       "key": "ASTM E542",
+       "family": "ASTM E542",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Graduated cylinder\n2 cm3 to 10 cm3\n> 10 cm3 to 25 cm3\n> 25 cm3 to 50 cm3\n> 50 cm3 to 100 cm3\n> 100 cm3 to 250 cm3\n> 250 cm3 to 500 cm3\n> 500 cm3 to 1 000 cm3\n> 1 000 cm3 to 2 000 cm3\nBurette\n1 cm3 to 10 cm3\n> 10 cm3 to 25 cm3\n> 25 cm3 to 50 cm3\nMeasuring pipette\n0.1 cm3 to 1 cm3\n> 1 cm3 to 2 cm3\n> 2 cm3 to 10 cm3\n> 10 cm3 to 20 cm3\n> 20 cm3 to 25 cm3\n> 25 cm3 to 50 cm3",
+     "cmc": "0.024 cm3\n0.050 cm3\n0.060 cm3\n0.12 cm3\n0.18 cm3\n0.30 cm3\n0.45 cm3\n0.65 cm3\n0.004 5 cm3\n0.007 0 cm3\n0.012 cm3\n0.002 6 cm3\n0.002 7 cm3\n0.004 1 cm3\n0.007 3 cm3\n0.007 6 cm3\n0.013 cm3",
+     "method": "ASTM E 542-01\n(Reapproved 2021)\nASTM E 542-01\n(Reapproved 2021)\nASTM E 542-01\n(Reapproved 2021)",
+     "lines": [
+      [
+       "Graduated cylinder",
+       "",
+       "ASTM E 542-01"
+      ],
+      [
+       "2 cm3 to 10 cm3",
+       "0.024 cm3",
+       "(Reapproved 2021)"
+      ],
+      [
+       "> 10 cm3 to 25 cm3",
+       "0.050 cm3",
+       ""
+      ],
+      [
+       "> 25 cm3 to 50 cm3",
+       "0.060 cm3",
+       ""
+      ],
+      [
+       "> 50 cm3 to 100 cm3",
+       "0.12 cm3",
+       ""
+      ],
+      [
+       "> 100 cm3 to 250 cm3",
+       "0.18 cm3",
+       ""
+      ],
+      [
+       "> 250 cm3 to 500 cm3",
+       "0.30 cm3",
+       ""
+      ],
+      [
+       "> 500 cm3 to 1 000 cm3",
+       "0.45 cm3",
+       ""
+      ],
+      [
+       "> 1 000 cm3 to 2 000 cm3",
+       "0.65 cm3",
+       ""
+      ],
+      [
+       "Burette",
+       "",
+       "ASTM E 542-01"
+      ],
+      [
+       "1 cm3 to 10 cm3",
+       "0.004 5 cm3",
+       "(Reapproved 2021)"
+      ],
+      [
+       "> 10 cm3 to 25 cm3",
+       "0.007 0 cm3",
+       ""
+      ],
+      [
+       "> 25 cm3 to 50 cm3",
+       "0.012 cm3",
+       ""
+      ],
+      [
+       "Measuring pipette",
+       "",
+       "ASTM E 542-01"
+      ],
+      [
+       "0.1 cm3 to 1 cm3",
+       "0.002 6 cm3",
+       "(Reapproved 2021)"
+      ],
+      [
+       "> 1 cm3 to 2 cm3",
+       "0.002 7 cm3",
+       ""
+      ],
+      [
+       "> 2 cm3 to 10 cm3",
+       "0.004 1 cm3",
+       ""
+      ],
+      [
+       "> 10 cm3 to 20 cm3",
+       "0.007 3 cm3",
+       ""
+      ],
+      [
+       "> 20 cm3 to 25 cm3",
+       "0.007 6 cm3",
+       ""
+      ],
+      [
+       "> 25 cm3 to 50 cm3",
+       "0.013 cm3",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 542-01\n(Reapproved 2021)",
+       "key": "ASTM E542",
+       "family": "ASTM E542",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Piston Pipette\n20 µl\n> 20 µl to 50 µl\n> 50 µl to 100 µl\n> 100 µl to 200 µl\n> 200 µl to 1 000 µl\n> 1 000 µl to 5 000 µl\n> 5 000 µl to 10 000 µl",
+     "cmc": "0.14 µl\n0.15 µl\n0.20 µl\n0.39 µl\n1.7 µl\n8.4 µl\n14 µl",
+     "method": "ISO 8655-6 : 2022",
+     "lines": [
+      [
+       "Piston Pipette",
+       "",
+       "ISO 8655-6 : 2022"
+      ],
+      [
+       "20 µl",
+       "0.14 µl",
+       ""
+      ],
+      [
+       "> 20 µl to 50 µl",
+       "0.15 µl",
+       ""
+      ],
+      [
+       "> 50 µl to 100 µl",
+       "0.20 µl",
+       ""
+      ],
+      [
+       "> 100 µl to 200 µl",
+       "0.39 µl",
+       ""
+      ],
+      [
+       "> 200 µl to 1 000 µl",
+       "1.7 µl",
+       ""
+      ],
+      [
+       "> 1 000 µl to 5 000 µl",
+       "8.4 µl",
+       ""
+      ],
+      [
+       "> 5 000 µl to 10 000 µl",
+       "14 µl",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 8655-6 : 2022",
+       "key": "ISO 8655-6",
+       "family": "ISO 8655",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E542",
+     "family": "ASTM E542",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 8655-6",
+     "family": "ISO 8655",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. อุณหภูมิ (2. Temperature)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Liquid in glass thermometer\nPartial and total immersion\n-20 oC to 0 oC\n> 0 oC to 120 oC\n> 120 oC to 150 oC\nTemperature indicator/logger\nwith sensor\nThermocouple type K and T\n-30 oC to < -20 oC\n-20 oC to 0 oC\n> 0 oC to 50 oC\n> 50 oC to 100 oC\n> 100 oC to 150 oC\n> 150 oC to 200 oC\nThermocouple type S\n400 ๐C to 600 ๐C\n> 600 ๐C to 800 ๐C\n> 800 ๐C to 1 000 ๐C\nResistance thermometer\n-30 oC to < 0 oC\n0 oC to 150 oC\n> 150 oC to 200 oC",
+     "cmc": "0.16 oC\n0.14 oC\n0.35 oC\n0.36 oC\n0.30 oC\n0.27 oC\n0.46 oC\n0.60 oC\n0.80 oC\n2.8 ºC\n3.2 ºC\n4.2 ºC\n0.090 ºC\n0.060 ºC\n0.080 ºC",
+     "method": "Based on ASTM E77-14\n(Reapproved 2021)\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Liquid in glass thermometer",
+       "",
+       "Based on ASTM E77-14"
+      ],
+      [
+       "Partial and total immersion",
+       "",
+       "(Reapproved 2021)"
+      ],
+      [
+       "-20 oC to 0 oC",
+       "0.16 oC",
+       ""
+      ],
+      [
+       "> 0 oC to 120 oC",
+       "0.14 oC",
+       ""
+      ],
+      [
+       "> 120 oC to 150 oC",
+       "0.35 oC",
+       ""
+      ],
+      [
+       "Temperature indicator/logger",
+       "",
+       "Comparison with"
+      ],
+      [
+       "with sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Thermocouple type K and T",
+       "",
+       ""
+      ],
+      [
+       "-30 oC to < -20 oC",
+       "0.36 oC",
+       ""
+      ],
+      [
+       "-20 oC to 0 oC",
+       "0.30 oC",
+       ""
+      ],
+      [
+       "> 0 oC to 50 oC",
+       "0.27 oC",
+       ""
+      ],
+      [
+       "> 50 oC to 100 oC",
+       "0.46 oC",
+       ""
+      ],
+      [
+       "> 100 oC to 150 oC",
+       "0.60 oC",
+       ""
+      ],
+      [
+       "> 150 oC to 200 oC",
+       "0.80 oC",
+       ""
+      ],
+      [
+       "Thermocouple type S",
+       "",
+       ""
+      ],
+      [
+       "400 ๐C to 600 ๐C",
+       "2.8 ºC",
+       ""
+      ],
+      [
+       "> 600 ๐C to 800 ๐C",
+       "3.2 ºC",
+       ""
+      ],
+      [
+       "> 800 ๐C to 1 000 ๐C",
+       "4.2 ºC",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-30 oC to < 0 oC",
+       "0.090 ºC",
+       ""
+      ],
+      [
+       "0 oC to 150 oC",
+       "0.060 ºC",
+       ""
+      ],
+      [
+       "> 150 oC to 200 oC",
+       "0.080 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E77-14\n(Reapproved 2021)",
+       "key": "ASTM E77",
+       "family": "ASTM E77",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E77",
+     "family": "ASTM E77",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1. อุณหภูมิ (1. Temperature)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Temperature controlled\nenclosure\n5 oC to < 30 oC\n30 oC to 70 oC\n> 70 oC to 120 oC\n> 120 oC to 200 oC\nAutoclave\n100 oC to < 105 oC\n105 oC to 121 oC\nLiquid bath\n20 oC to 50 oC\n> 50 oC to 100 oC\nFurnace\n400 ºC to 500 ºC\n> 500 ºC to 600 ºC\n> 600 ºC to 1 000 ºC",
+     "cmc": "0.32 oC\n0.30 oC\n0.43 oC\n1.2 oC\n0.97 oC\n0.70 oC\n0.13 oC\n0.21 oC\n2.7 ºC\n4.0 ºC\n4.8 ºC",
+     "method": "TLAS G-20\nBased on BS 2646-1\n: 2021\nBased on ASTM E715-80\n(Reapproved 2022)\nBased on BS 4309 : 1968",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20"
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "5 oC to < 30 oC",
+       "0.32 oC",
+       ""
+      ],
+      [
+       "30 oC to 70 oC",
+       "0.30 oC",
+       ""
+      ],
+      [
+       "> 70 oC to 120 oC",
+       "0.43 oC",
+       ""
+      ],
+      [
+       "> 120 oC to 200 oC",
+       "1.2 oC",
+       ""
+      ],
+      [
+       "Autoclave",
+       "",
+       "Based on BS 2646-1"
+      ],
+      [
+       "100 oC to < 105 oC",
+       "0.97 oC",
+       ": 2021"
+      ],
+      [
+       "105 oC to 121 oC",
+       "0.70 oC",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "Based on ASTM E715-80"
+      ],
+      [
+       "20 oC to 50 oC",
+       "0.13 oC",
+       "(Reapproved 2022)"
+      ],
+      [
+       "> 50 oC to 100 oC",
+       "0.21 oC",
+       ""
+      ],
+      [
+       "Furnace",
+       "",
+       "Based on BS 4309 : 1968"
+      ],
+      [
+       "400 ºC to 500 ºC",
+       "2.7 ºC",
+       ""
+      ],
+      [
+       "> 500 ºC to 600 ºC",
+       "4.0 ºC",
+       ""
+      ],
+      [
+       "> 600 ºC to 1 000 ºC",
+       "4.8 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS 2646-1\n: 2021",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM E715-80\n(Reapproved 2022)",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "BS 4309 : 1968",
+       "key": "BS 4309",
+       "family": "BS 4309",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "BS 4309",
+     "family": "BS 4309",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. มวล (2.Mass)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "Electronic balance\n1 mg to 20 mg\n> 20 mg to 50 mg\n> 50 mg to 100 mg\n> 100 mg to 200 mg\n> 200 mg to 500 mg\n> 0.5 g to 1 g\n> 1 g to 2 g\n> 2 g to 5 g\n> 5 g to 10 g\n> 10 g to 20 g\n> 20 g to 50 g\n> 50 g to 100 g\n> 100 g to 150 g\n> 150 g to 200 g\n> 200 g to 1 kg\n> 1 kg to 2 kg\n> 2 kg to 5 kg\n> 5 kg to 12 kg\n> 12 kg to 30 kg\n> 30 kg to 150 kg",
+     "cmc": "12 µg\n15 µg\n20 µg\n25 µg\n30 µg\n35 µg\n40 µg\n45 µg\n50 µg\n60 µg\n80 µg\n0.15 mg\n0.25 mg\n0.30 mg\n2.0 mg\n3.0 mg\n12 mg\n0.090 g\n4.4 g\n12 g",
+     "method": "Based on UKAS LAB 14 :\n2022",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "Based on UKAS LAB 14 :"
+      ],
+      [
+       "1 mg to 20 mg",
+       "12 µg",
+       "2022"
+      ],
+      [
+       "> 20 mg to 50 mg",
+       "15 µg",
+       ""
+      ],
+      [
+       "> 50 mg to 100 mg",
+       "20 µg",
+       ""
+      ],
+      [
+       "> 100 mg to 200 mg",
+       "25 µg",
+       ""
+      ],
+      [
+       "> 200 mg to 500 mg",
+       "30 µg",
+       ""
+      ],
+      [
+       "> 0.5 g to 1 g",
+       "35 µg",
+       ""
+      ],
+      [
+       "> 1 g to 2 g",
+       "40 µg",
+       ""
+      ],
+      [
+       "> 2 g to 5 g",
+       "45 µg",
+       ""
+      ],
+      [
+       "> 5 g to 10 g",
+       "50 µg",
+       ""
+      ],
+      [
+       "> 10 g to 20 g",
+       "60 µg",
+       ""
+      ],
+      [
+       "> 20 g to 50 g",
+       "80 µg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.15 mg",
+       ""
+      ],
+      [
+       "> 100 g to 150 g",
+       "0.25 mg",
+       ""
+      ],
+      [
+       "> 150 g to 200 g",
+       "0.30 mg",
+       ""
+      ],
+      [
+       "> 200 g to 1 kg",
+       "2.0 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "3.0 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 5 kg",
+       "12 mg",
+       ""
+      ],
+      [
+       "> 5 kg to 12 kg",
+       "0.090 g",
+       ""
+      ],
+      [
+       "> 12 kg to 30 kg",
+       "4.4 g",
+       ""
+      ],
+      [
+       "> 30 kg to 150 kg",
+       "12 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 :\n2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

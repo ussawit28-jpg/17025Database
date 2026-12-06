@@ -1,0 +1,210 @@
+{
+ "id": 982,
+ "type": "calibration",
+ "accreditation_no": "0262",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-925/uMZ6kgcI7N-date_time20260821_100851.pdf/Calibration 0262 Issued No.3.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-925/uMZ6kgcI7N-date_time20260821_100851.pdf/Calibration 0262 Issued No.3.pdf",
+  "sha256": "5b1b0055efad2b8c0b98a27e156899e5ac24532a17ca7cc5f928da84824ee94b",
+  "bytes": 154981
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0004",
+  "accreditation_no": "0262",
+  "issue_no": "3",
+  "valid_from": "17 กันยายน พ.ศ. 2567",
+  "valid_to": "30 พฤษภาคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มวล (Mass)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Electronic balance\n20 g to 100 g\n> 100 g to 160 g\n> 160 g to 200 g\n> 200 g to 400 g\n> 400 g to 4 kg\n> 4 kg to 15 kg\n> 15 kg to 30 kg\n> 30 kg to 70 kg\n> 70 kg to 100 kg\n> 100 kg to 150 kg\n> 150 kg to 300 kg",
+     "cmc": "0.25 mg\n0.30 mg\n0.35 mg\n1.0 mg\n10 mg\n0.50 g\n1.0 g\n2.0 g\n3.0 g\n10 g\n20 g",
+     "method": "UKAS LAB 14",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "UKAS LAB 14"
+      ],
+      [
+       "20 g to 100 g",
+       "0.25 mg",
+       ""
+      ],
+      [
+       "> 100 g to 160 g",
+       "0.30 mg",
+       ""
+      ],
+      [
+       "> 160 g to 200 g",
+       "0.35 mg",
+       ""
+      ],
+      [
+       "> 200 g to 400 g",
+       "1.0 mg",
+       ""
+      ],
+      [
+       "> 400 g to 4 kg",
+       "10 mg",
+       ""
+      ],
+      [
+       "> 4 kg to 15 kg",
+       "0.50 g",
+       ""
+      ],
+      [
+       "> 15 kg to 30 kg",
+       "1.0 g",
+       ""
+      ],
+      [
+       "> 30 kg to 70 kg",
+       "2.0 g",
+       ""
+      ],
+      [
+       "> 70 kg to 100 kg",
+       "3.0 g",
+       ""
+      ],
+      [
+       "> 100 kg to 150 kg",
+       "10 g",
+       ""
+      ],
+      [
+       "> 150 kg to 300 kg",
+       "20 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Electronic balance\n1 mg to 50 g\n> 50 g to 200 g\n> 200 g to 400 g\n> 400 g to 3 kg\n> 3 kg to 12 kg\n> 12 kg to 15 kg\n> 15 kg to 30 kg\n> 30 kg to 60 kg\n> 60 kg to 150 kg\n> 150 kg to 300 kg\n> 300 kg to 500 kg\n> 500 kg to 1 000 kg\n> 1 000 kg to 2 000 kg",
+     "cmc": "0.20 mg\n0.40 mg\n1.0 mg\n20 mg\n0.20 g\n0.50 g\n2.0 g\n5.0 g\n10 g\n20 g\n0.068 kg\n0.14 kg\n0.35 kg",
+     "method": "UKAS LAB 14",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "UKAS LAB 14"
+      ],
+      [
+       "1 mg to 50 g",
+       "0.20 mg",
+       ""
+      ],
+      [
+       "> 50 g to 200 g",
+       "0.40 mg",
+       ""
+      ],
+      [
+       "> 200 g to 400 g",
+       "1.0 mg",
+       ""
+      ],
+      [
+       "> 400 g to 3 kg",
+       "20 mg",
+       ""
+      ],
+      [
+       "> 3 kg to 12 kg",
+       "0.20 g",
+       ""
+      ],
+      [
+       "> 12 kg to 15 kg",
+       "0.50 g",
+       ""
+      ],
+      [
+       "> 15 kg to 30 kg",
+       "2.0 g",
+       ""
+      ],
+      [
+       "> 30 kg to 60 kg",
+       "5.0 g",
+       ""
+      ],
+      [
+       "> 60 kg to 150 kg",
+       "10 g",
+       ""
+      ],
+      [
+       "> 150 kg to 300 kg",
+       "20 g",
+       ""
+      ],
+      [
+       "> 300 kg to 500 kg",
+       "0.068 kg",
+       ""
+      ],
+      [
+       "> 500 kg to 1 000 kg",
+       "0.14 kg",
+       ""
+      ],
+      [
+       "> 1 000 kg to 2 000 kg",
+       "0.35 kg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

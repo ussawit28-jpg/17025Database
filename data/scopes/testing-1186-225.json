@@ -1,0 +1,53 @@
+{
+ "id": 225,
+ "type": "testing",
+ "accreditation_no": "1186",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-144/Tq1qqhbhyg-date_time20251117_091116.pdf/ทดสอบ 1186.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-144/Tq1qqhbhyg-date_time20251117_091116.pdf/ทดสอบ 1186.pdf",
+  "sha256": "113c9e0ff8460f1899a09899031ac2cd01427a5e40806560396fee767588f311",
+  "bytes": 72912
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0161",
+  "accreditation_no": "1186",
+  "issue_no": "1",
+  "valid_from": "18 เมษายน พ.ศ. 2565",
+  "valid_to": "17 เมษายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "วัสดุประเภทต่างๆ เช่น สารกึ่ง\nตัวนำ โลหะ และพอลิเมอร์\n(materials-semiconductor, metal,\nand polymer)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Particle size analysis – Image\nanalysis methods\n1 000 nm to 40 000 nm",
+     "method": "- ISO 13322-1 : 2014",
+     "standards": [
+      {
+       "raw": "ISO 13322-1 : 2014",
+       "key": "ISO 13322-1",
+       "family": "ISO 13322",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 13322-1",
+     "family": "ISO 13322",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

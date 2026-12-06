@@ -1,0 +1,60 @@
+{
+ "id": 771,
+ "type": "testing",
+ "accreditation_no": "0676",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/REQ-IMPORT-001/axI5kz9TF2-date_time20231108_021115..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/REQ-IMPORT-001/axI5kz9TF2-date_time20231108_021115..pdf",
+  "sha256": "48d9e2b51d5302b1370d3d14a64859c2c9b87808e3271d4f8174aa5e0ccce1ff",
+  "bytes": 55814
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "21T056/1269",
+  "accreditation_no": "0676"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า",
+   "product": "กับดักเสิร์จออกไซด์โลหะไม่มี\nช่องว่างสำหรับระบบไฟฟ้า\nกระแสสลับ : กับดักเสิร์จที่มี\nแรงดันไฟฟ้า 21 – 30 kV\n- กระแสปล่อยประจุ 5 kA\n- กระแสปล่อยประจุ 10 kA",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "– Measurements of reference\nvoltage (Uref) at the reference\ncurrent (Iref)\n– Residual voltage tests\n– Internal partial discharge tests",
+     "method": "– มอก. 2366-2551\n– IEC 60099-4 Edition 2.1\n(2006-07)",
+     "standards": [
+      {
+       "raw": "มอก. 2366-2551",
+       "key": "TIS 2366",
+       "family": "TIS 2366",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60099-4 Edition 2.1",
+       "key": "IEC 60099-4",
+       "family": "IEC 60099",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2366",
+     "family": "TIS 2366",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60099-4",
+     "family": "IEC 60099",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

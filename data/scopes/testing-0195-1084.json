@@ -1,0 +1,575 @@
+{
+ "id": 1084,
+ "type": "testing",
+ "accreditation_no": "0195",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-254/MJ4wtXcP9D-date_time20251024_081058..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-254/MJ4wtXcP9D-date_time20251024_081058..pdf",
+  "sha256": "e815218f90198d98efdff11e4fe871dec12b6c7c918b1bdf922258b641c05c7f",
+  "bytes": 210801
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0001",
+  "accreditation_no": "0195",
+  "issue_no": "8",
+  "valid_from": "21 กรกฎาคม พ.ศ. 2568",
+  "valid_to": "19 เมษายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ผลิตภัณฑ์เหล็กและเหล็กกล้า\n(Iron and steel product)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบแรงดึง\n(Tension Test)\n• ความต้านแรงดึงที่จุดครากบน\n(Upper yield strength)\n• ความต้านแรงดึงสูงสุด\n(Tensile strength)\n• ความยืด\n(Elongation)",
+     "method": "- มอก. 244 เล่ม 4 ถึง 7 - 2525\n(TIS 244 part 4 to 7 - 2525 (1982))\n- ASTM A370-17",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 4 | TIS 244 part 4",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-17",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การทดสอบแรงดัดโค้ง\nหัวกดขนาด 38, 48, 50, 60, 64, 75, 80,\n88 และ 100 มิลลิเมตร\n(Bending test Mandrel 38, 48, 50, 60, 64, 75, 80,\n88 and 100 mm)",
+     "method": "- มอก. 244 เล่ม 11 ถึง 12 - 2525\n(TIS 244 part 11 to 12 - 2525 (1982))\n- ASTM A370-17\n- ASTM E290-97a",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 11 | TIS 244 part 11",
+       "key": "TIS 244-11",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-17",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E290-97a",
+       "key": "ASTM E290",
+       "family": "ASTM E290",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การทดสอบความผ่อนคลาย\n(Relaxation test)",
+     "method": "- มอก. 95-2540\n(TIS 95-2540 (1997))\n- มอก. 420-2540\n(TIS 420-2540 (1997))",
+     "standards": [
+      {
+       "raw": "มอก. 95-2540 | TIS 95-2540 (1997)",
+       "key": "TIS 95",
+       "family": "TIS 95",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 420-2540 | TIS 420-2540 (1997)",
+       "key": "TIS 420",
+       "family": "TIS 420",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-11",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E290",
+     "family": "ASTM E290",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 95",
+     "family": "TIS 95",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 420",
+     "family": "TIS 420",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Metallic materials",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Tensile strength\n- Upper yield strength\n- Elongation",
+     "method": "- ASTM E8M-15a",
+     "standards": [
+      {
+       "raw": "ASTM E8M-15a",
+       "key": "ASTM E8M",
+       "family": "ASTM E8M",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E8M",
+     "family": "ASTM E8M",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. Plastics (Sheet and plate)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Tensile strength\n- Hardness Type D",
+     "method": "- ASTM D638-14\n- ASTM D2240-15•1",
+     "standards": [
+      {
+       "raw": "ASTM D638-14",
+       "key": "ASTM D638",
+       "family": "ASTM D638",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2240-15",
+       "key": "ASTM D2240",
+       "family": "ASTM D2240",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D638",
+     "family": "ASTM D638",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2240",
+     "family": "ASTM D2240",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. Vulcanized rubber and\nthermoplastic elastomers",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Tensile strength\n- Hardness Type A",
+     "method": "- ASTM D412-15a: method A\n- ISO 37: 2011(E)\n- ASTM D2240-15•1\n- ISO 48-4: 2018(E)",
+     "standards": [
+      {
+       "raw": "ASTM D412-15a",
+       "key": "ASTM D412",
+       "family": "ASTM D412",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 37: 2011",
+       "key": "ISO 37",
+       "family": "ISO 37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2240-15",
+       "key": "ASTM D2240",
+       "family": "ASTM D2240",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 48-4: 2018",
+       "key": "ISO 48-4",
+       "family": "ISO 48",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การทดสอบความต้านแรงฉีกขาด\n(Tear strength)",
+     "method": "- ASTM D 624-00\n(Reapproved 2012)",
+     "standards": [
+      {
+       "raw": "ASTM D 624-00\n(Reapproved 2012)",
+       "key": "ASTM D624",
+       "family": "ASTM D624",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ความทนต่อการขัดสี\n(Abrasion resistance)",
+     "method": "- ISO 4649: 2017(E)",
+     "standards": [
+      {
+       "raw": "ISO 4649: 2017",
+       "key": "ISO 4649",
+       "family": "ISO 4649",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การยุบตัวเนื่องจากแรงอัด\n(Compression set)",
+     "method": "- ISO 815-1: 2019",
+     "standards": [
+      {
+       "raw": "ISO 815-1: 2019",
+       "key": "ISO 815-1",
+       "family": "ISO 815",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D412",
+     "family": "ASTM D412",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 37",
+     "family": "ISO 37",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2240",
+     "family": "ASTM D2240",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 48-4",
+     "family": "ISO 48",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D624",
+     "family": "ASTM D624",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 4649",
+     "family": "ISO 4649",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 815-1",
+     "family": "ISO 815",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. แผ่นยางปูพื้น\n(Rubber flooring)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ลักษณะทั่วไป\n(General)",
+     "method": "- มอก. 2377-2559\n(TIS 2377-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 2377-2559 | TIS 2377-2559 (2016)",
+       "key": "TIS 2377",
+       "family": "TIS 2377",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ความกว้างและความยาว\n(Dimension)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ความหนา\n(Thickness)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ความแข็ง\n(Hardness)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- การเร่งการเสื่อมอายุ\n(Aging)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ความทนต่อการขัดสี\n(Abrasion resistance)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- การยุบตัวเนื่องจากแรงอัด\n(Compression set)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2377",
+     "family": "TIS 2377",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Medical materials and equipment field)",
+   "product": "1. หน้ากากอนามัยใช้ครั้งเดียว\n(Single-use hygienic face masks)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ความแตกต่างของความดัน\n(Differential pressure)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "2\n• 0-6 mmH2O/cm",
+     "method": "- มอก. 2424-2562\n(TIS 2424-2562 (2019))\n- ASTM F2100-21",
+     "standards": [
+      {
+       "raw": "มอก. 2424-2562 | TIS 2424-2562 (2019)",
+       "key": "TIS 2424",
+       "family": "TIS 2424",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-21",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "2\n• 0-100 Pa/cm\n- ความต้านของเหลวซึมผ่าน ความดัน\nต่ำสุด\n(Resistance of Medical Face Masks to\nPenetration by Synthetic Blood)",
+     "method": "- BS EN 14683:2019\n- มอก. 2424-2562\n(TIS 2424-2562 (2019))\n- ASTM F2100-21\n- ASTM F1862/F1862M-17",
+     "standards": [
+      {
+       "raw": "BS EN 14683:2019",
+       "key": "BS EN 14683",
+       "family": "BS EN 14683",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14683"
+       ]
+      },
+      {
+       "raw": "มอก. 2424-2562 | TIS 2424-2562 (2019)",
+       "key": "TIS 2424",
+       "family": "TIS 2424",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-21",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F1862/F1862M-17",
+       "key": "ASTM F1862",
+       "family": "ASTM F1862",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความทนแรงดึงและการยึดแน่น\n(Tensile and fixed in place)",
+     "method": "- มอก. 2424-2565\n(TIS 2424-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 2424-2565 | TIS 2424-2565 (2022)",
+       "key": "TIS 2424",
+       "family": "TIS 2424",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2424",
+     "family": "TIS 2424",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F2100",
+     "family": "ASTM F2100",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 14683",
+     "family": "BS EN 14683",
+     "role": "หลัก",
+     "aliases": [
+      "EN 14683"
+     ]
+    },
+    {
+     "key": "ASTM F1862",
+     "family": "ASTM F1862",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Medical materials and equipment field)",
+   "product": "2. หน้ากากใช้ครั้งเดียวชนิด N95\nลดความเสี่ยงการติดเชื้อทาง\nการแพทย์\n(Single-use N95 mask for\ndecreasing the risk of Air-borne\ntransmitted infection)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ความต้านของเหลวซึมผ่าน ความดัน\nต่ำสุด\n(Resistance of Medical Face Masks to\nPenetration by Synthetic Blood)",
+     "method": "- มอก.2480-2562\n(TIS 2480-2562 (2019))\n- ASTM F2100-21\n- ASTM F1862/F1862M-17",
+     "standards": [
+      {
+       "raw": "มอก.2480-2562 | TIS 2480-2562 (2019)",
+       "key": "TIS 2480",
+       "family": "TIS 2480",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-21",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F1862/F1862M-17",
+       "key": "ASTM F1862",
+       "family": "ASTM F1862",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2480",
+     "family": "TIS 2480",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F2100",
+     "family": "ASTM F2100",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F1862",
+     "family": "ASTM F1862",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโทรคมนาคม (Telecom field)",
+   "product": "1. เครื่องวิทยุคมนาคมที่ไม่ใช่\nประเภท Radio Frequency\nIdentification : RFID\nซึ่งใช้ความถี่ย่าน 920-925\nเมกะเฮิรตช์\n(Non-Radio Frequency Identification\n(RFID) in the frequency range 920-\n925 MHz)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- กำลังส่งออกอากาศสมมูลแบบไอโซทรอปิก\n(Equivalent Isotropically Radiated Power : e.i.r.p.)\n- การแพร่แปลกปลอม\n(Unwanted emission in the spurious)\n- การเข้าใช้สเปคตรัม\n(Spectrum access)\n• ค่าอัตราการครอบครองคลื่นความถี่ทาง\nเวลา\n(Duty Cycle)\n• การส่งข้อมูลผ่านคลื่นความถี่ด้วยการแผ่\nสเปกตรัม\n(Frequency Hopping Spread Spectrum : FHSS)",
+     "method": "- กสทช. มท. 1033-2560\n(NBTC. TS. 1033-2560 (2017))\n- ETSI EN 300 220-1\nV3.1.1 (2017-02)\n(Conducted measurement)",
+     "standards": [
+      {
+       "raw": "กสทช. มท. 1033-2560",
+       "key": "NBTC TS 1033",
+       "family": "NBTC TS 1033",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ETSI EN 300 220-1",
+       "key": "ETSI 300 220-1",
+       "family": "ETSI 300 220-1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "NBTC TS 1033",
+     "family": "NBTC TS 1033",
+     "role": "หลัก"
+    },
+    {
+     "key": "ETSI 300 220-1",
+     "family": "ETSI 300 220-1",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

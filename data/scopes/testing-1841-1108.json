@@ -1,0 +1,107 @@
+{
+ "id": 1108,
+ "type": "testing",
+ "accreditation_no": "1841",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-019/6gWDUzj6PE-date_time20260305_090318..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-019/6gWDUzj6PE-date_time20260305_090318..pdf",
+  "sha256": "8df77cd120533188c7821c9289737154d95474db084dbed5d15cd39384532648",
+  "bytes": 164588
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0023",
+  "accreditation_no": "1841",
+  "issue_no": "1",
+  "valid_from": "23 กุมภาพันธ์ พ.ศ. 2569",
+  "valid_to": "22 กุมภาพันธ์ พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายางและผลิตภัณฑ์ยาง (rubber and rubber products field)",
+   "product": "Vulcanized rubber",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tensile strength\n3.80 MPa to 20.0 MPa\n(Load 50 N to 200 N)\n- Tensile stress at 100%\n3.80 MPa to 5.00 MPa\n- Elongation at break\n100% to 1 000%",
+     "method": "- ISO 37:2017\n(Dumb-bells type 1, 2, 1A)",
+     "standards": [
+      {
+       "raw": "ISO 37:2017",
+       "key": "ISO 37",
+       "family": "ISO 37",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Resistance to ozone cracking\n25 pphm to 200 pphm",
+     "method": "- ISO 1431-1:2022",
+     "standards": [
+      {
+       "raw": "ISO 1431-1:2022",
+       "key": "ISO 1431-1",
+       "family": "ISO 1431",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tear strength\n22.72 kN/m to 100.00 kN/m\n(Load 50 N to 200 N)",
+     "method": "- ISO 34-1:2022\n(Method B, procedure a)",
+     "standards": [
+      {
+       "raw": "ISO 34-1:2022",
+       "key": "ISO 34-1",
+       "family": "ISO 34",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Density\n0.80 Mg/m3 to 1.99 Mg/m3",
+     "method": "- ISO 2781:2018 (Method A)",
+     "standards": [
+      {
+       "raw": "ISO 2781:2018",
+       "key": "ISO 2781",
+       "family": "ISO 2781",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 37",
+     "family": "ISO 37",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1431-1",
+     "family": "ISO 1431",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 34-1",
+     "family": "ISO 34",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 2781",
+     "family": "ISO 2781",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

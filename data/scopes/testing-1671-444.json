@@ -1,0 +1,461 @@
+{
+ "id": 444,
+ "type": "testing",
+ "accreditation_no": "1671",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_202/g2G1glF1JQ-date_time20240709_040704.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_202/g2G1glF1JQ-date_time20240709_040704.pdf",
+  "sha256": "23bed66c53bfec4c5b2ed00623ccc55a5af911f79b1e3372016438cbf7100b5e",
+  "bytes": 157297
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 8,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0037",
+  "accreditation_no": "1671",
+  "issue_no": "2",
+  "valid_from": "28 มิถุนายน พ.ศ. 2567",
+  "valid_to": "21 พฤศจิกายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Surge arrester: Metal-oxide surge\narresters without gaps for\na.c. systems\n- Rated voltage (Ur):\n3 kV r.m.s. - 36 kV r.m.s.\n- Rated frequency: 50 Hz\n- Nominal discharge current (In):\n5 kA peak\n- Nominal discharge current (In):\n10 kA peak line discharge class 1\n- Nominal discharge current (In):\n10 kA peak line discharge class 2\n- Nominal discharge current (In):\n10 kA peak line discharge class 3",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Measurements of power-\nfrequency voltage on the\ncomplete arresters at the\nreference current (Iref)\n- Lightning impulse residual\nvoltage tests on complete\narresters or arrester units\n- Internal partial discharge test",
+     "method": "- IEC 60099-4 edition 3.0\n(2014-06)\n- IEC 60099-4 edition 2.1\n(2006-07) +A2(2009)",
+     "standards": [
+      {
+       "raw": "IEC 60099-4 edition 3.0 | IEC 60099-4 edition 2.1",
+       "key": "IEC 60099-4",
+       "family": "IEC 60099",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60099-4",
+     "family": "IEC 60099",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. กับดักเสิร์จออกไซด์โลหะไม่มีช่องว่าง\nสำหรับระบบไฟฟ้ากระแสสลับ\n(Surge arrester Metal-oxide surge arresters\nwithout gaps for a.c. systems)\n- Rated voltage (Ur):\n3 kV r.m.s. - 36 kV r.m.s.\n- Rated frequency: 50 Hz\n- Nominal discharge current (In):\n5 kA peak\n- Nominal discharge current (In):\n10 kA peak line discharge class 1\n- Nominal discharge current (In):\n10 kA peak line discharge class 2\n- Nominal discharge current (In):\n10 kA peak line discharge class 3",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Measurements of power-\nfrequency voltage on the\ncomplete arresters at the\nreference current (Iref)\n- Lightning impulse residual\nvoltage tests on complete\narresters or arrester units\n- Internal partial discharge test",
+     "method": "- มอก. 2366-2551\n(TIS 2366-2551 (2008))",
+     "standards": [
+      {
+       "raw": "มอก. 2366-2551 | TIS 2366-2551 (2008)",
+       "key": "TIS 2366",
+       "family": "TIS 2366",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2366",
+     "family": "TIS 2366",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. Low-voltage surge protective\ndevices\n- Rated voltage (Ur): 480 kV r.m.s.\n- Reference voltage (Uref):\n500 V r.m.s. - 900 V r.m.s.\n- Reference current (Iref):\n1 mA peak\n- Rated frequency: 50 Hz\n- Nominal discharge current (In):\n5 kA peak\n- Maximum discharge current (Imax):\n10 kA peak\n- Continuous operating current (Ic):\n0-0.8 mA",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Measurement of reference\nvoltage (Uref) at reference\ncurrent (Iref)",
+     "method": "- IEC 60099-4 edition 2.1\n(2006-07) +A2(2009)\n- IEC 60099-4 edition 3.0\n(2014-06)\n- PEA Specification no.\nRPRO-035/2555 Rev.02",
+     "standards": [
+      {
+       "raw": "IEC 60099-4 edition 2.1 | IEC 60099-4 edition 3.0",
+       "key": "IEC 60099-4",
+       "family": "IEC 60099",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA Specification no.\nRPRO-035",
+       "key": "PEA RPRO-035",
+       "family": "PEA RPRO-035",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Measurement of continuous\noperating (Ic) at maximum\ncontinuous operating voltage\n(Uc)",
+     "method": "- IEC 61643-1 edition 1.1\n(2002-01)\n- IEC 61643-1 edition 2.0\n(2005-03)\n- PEA Specification no.\nRPRO-035/2555 Rev.02",
+     "standards": [
+      {
+       "raw": "IEC 61643-1 edition 1.1 | IEC 61643-1 edition 2.0",
+       "key": "IEC 61643-1",
+       "family": "IEC 61643",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA Specification no.\nRPRO-035",
+       "key": "PEA RPRO-035",
+       "family": "PEA RPRO-035",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60099-4",
+     "family": "IEC 60099",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RPRO-035",
+     "family": "PEA RPRO-035",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61643-1",
+     "family": "IEC 61643",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. High-Voltage distribution fuse\ncutouts\n- Rated maximum (design) voltage:\n27 kV r.m.s.\n- Rated continuous current:\n100 A r.m.s.\n- Rated interrupting current:\n12 kA r.m.s. asymmetrical\n- Rated frequency: 50 Hz",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Power frequency dry\nwithstand voltage tests",
+     "method": "- IEEE Std C37.42TM-2016\n- PEA Specification no.\nRPRO-012/2556 Rev.02\n- MEA’s Specification\nno 600: 02-2019",
+     "standards": [
+      {
+       "raw": "IEEE Std C37.42",
+       "key": "IEEE C37.42",
+       "family": "IEEE C37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA Specification no.\nRPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "MEA’s Specification\nno 600: 02-2019",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Pressure test for the fuse\nholder\n- Average of Zn coating\n- Dimensional test for the fuse\nholder\n- Mechanical strength (operation)\ntest for the fuse cutouts",
+     "method": "- PEA Specification no.\nRPRO-012/2556 Rev.02",
+     "standards": [
+      {
+       "raw": "PEA Specification no.\nRPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- การทดสอบแรงกดของลูกถ้วย\nประกอบ fuse cutout\n(Impact strength for fuse cutout)\n- Mechanical strength (operation)\ntest for the fuse cutouts",
+     "method": "- MEA Specification\nno 600: 02-2019",
+     "standards": [
+      {
+       "raw": "MEA Specification\nno 600: 02-2019",
+       "key": "MEA 600",
+       "family": "MEA 600",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEEE C37.42",
+     "family": "IEEE C37",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RPRO-012",
+     "family": "PEA RPRO-012",
+     "role": "หลัก"
+    },
+    {
+     "key": "MEA 600",
+     "family": "MEA 600",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. High-Voltage distribution fuse\ncutouts\n- Rated maximum (design) voltage:\n38 kV r.m.s.\n- Rated continuous current:\n100 A r.m.s.\n- Rated interrupting current:\n8 kA r.m.s. asymmetrical\n- Rated frequency: 50 Hz",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Power frequency dry\nwithstand voltage tests",
+     "method": "- IEEE Std C37.42TM-2016\n- PEA Specification no.\nRPRO-012/2556 Rev.02",
+     "standards": [
+      {
+       "raw": "IEEE Std C37.42",
+       "key": "IEEE C37.42",
+       "family": "IEEE C37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA Specification no.\nRPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Pressure test for the fuse\nholder\n- Average of Zn coating\n- Dimensional test for the fuse\nholder\n- Mechanical strength (operation)\ntest for the fuse cutouts",
+     "method": "- PEA Specification no.\nRPRO-012/2556 Rev.02",
+     "standards": [
+      {
+       "raw": "PEA Specification no.\nRPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEEE C37.42",
+     "family": "IEEE C37",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RPRO-012",
+     "family": "PEA RPRO-012",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. Low-Voltage fuse switch disconnectors\n500V, 400A, 50Hz",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Visual check\n- Dimension test\n- Zinc coating\n- Mechanical endurance test\n- Contact Resistance\n- Torque test\n- Assembly test\n- Temperature rise test\n- Indicator check",
+     "method": "- PEA Specification no.\nRPRO-052/2562",
+     "standards": [
+      {
+       "raw": "PEA Specification no.\nRPRO-052",
+       "key": "PEA RPRO-052",
+       "family": "PEA RPRO-052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Leakage current",
+     "method": "- IEC 60947-3 edition 4.0\n(2020-04)",
+     "standards": [
+      {
+       "raw": "IEC 60947-3 edition 4.0",
+       "key": "IEC 60947-3",
+       "family": "IEC 60947",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Power frequency withstand\nvoltage tests",
+     "method": "- PEA Specification no.\nRPRO-052/2562\n- IEC 60947-3 edition 4.0\n(2020-04)",
+     "standards": [
+      {
+       "raw": "PEA Specification no.\nRPRO-052",
+       "key": "PEA RPRO-052",
+       "family": "PEA RPRO-052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60947-3 edition 4.0",
+       "key": "IEC 60947-3",
+       "family": "IEC 60947",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RPRO-052",
+     "family": "PEA RPRO-052",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60947-3",
+     "family": "IEC 60947",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7. Low voltage fuse\n500V, 32A-400A, 50Hz",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Visual and dimensional tests",
+     "method": "- PEA Specification no.\nRPRO-037/2564 Rev.02",
+     "standards": [
+      {
+       "raw": "PEA Specification no.\nRPRO-037",
+       "key": "PEA RPRO-037",
+       "family": "PEA RPRO-037",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Temperature rise tests\n- Power dissipation\n- Convention non-fusing current\n- Convention Fusing Current",
+     "method": "- IEC60269-2 edition 5.0\n(2013-07)\n- PEA Specification no.\nRPRO-037/2564 Rev.02",
+     "standards": [
+      {
+       "raw": "IEC60269-2 edition 5.0",
+       "key": "IEC 60269-2",
+       "family": "IEC 60269",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA Specification no.\nRPRO-037",
+       "key": "PEA RPRO-037",
+       "family": "PEA RPRO-037",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RPRO-037",
+     "family": "PEA RPRO-037",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60269-2",
+     "family": "IEC 60269",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8. ฟิวส์แรงดันไฟฟ้าต่ำ\n(Low voltage fuses)\n500V, 32A-400A, 50Hz",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Visual and dimension tests",
+     "method": "- PEA Specification no.\nRPRO-037/2564 Rev.02",
+     "standards": [
+      {
+       "raw": "PEA Specification no.\nRPRO-037",
+       "key": "PEA RPRO-037",
+       "family": "PEA RPRO-037",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Temperature rise test\n- Power dissipation\n- Convention non-fusing current\n- Convention fusing current",
+     "method": "- มอก. 2109 เล่ม 2-2559\n(TIS 2109 Part 2-2559 (2016))\n- PEA Specification no.\nRPRO-037/2564 Rev.02",
+     "standards": [
+      {
+       "raw": "มอก. 2109 เล่ม 2-2559 | TIS 2109 Part 2-2559 (2016)",
+       "key": "TIS 2109-2",
+       "family": "TIS 2109",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA Specification no.\nRPRO-037",
+       "key": "PEA RPRO-037",
+       "family": "PEA RPRO-037",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RPRO-037",
+     "family": "PEA RPRO-037",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2109-2",
+     "family": "TIS 2109",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "9. แป้นรองมิเตอร์\n(Meter plate)\n• ขนาด 2 ซม. x 20 ซม. x 20 ซม.\n(Size 2x20x20 cm)\n• ขนาด 2 ซม. x 20 ซม. x 60 ซม.\n(Size 2x20x60 cm)\n• ขนาด 2 ซม. x 20 ซม. x 120 ซม.\n(Size 2x20x120 cm)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Visual and dimensional tests\n- การทดสอบตอกตะปู\n(Hammer nails test)",
+     "method": "- PEA Specification no.\nRMTR-012/2559 Rev.02",
+     "standards": [
+      {
+       "raw": "PEA Specification no.\nRMTR-012",
+       "key": "PEA RMTR-012",
+       "family": "PEA RMTR-012",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RMTR-012",
+     "family": "PEA RMTR-012",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

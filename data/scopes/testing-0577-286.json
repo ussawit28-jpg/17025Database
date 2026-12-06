@@ -1,0 +1,5770 @@
+{
+ "id": 286,
+ "type": "testing",
+ "accreditation_no": "0577",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_248/cTg1yIFCkA-date_time20260909_020954.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_248/cTg1yIFCkA-date_time20260909_020954.pdf",
+  "sha256": "f80749e0b1994a70b5534c2c0542ce1690d8b6afa36f02ee1dd63b0a2d7dd021",
+  "bytes": 931860
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 68,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0011",
+  "accreditation_no": "0250",
+  "issue_no": "6",
+  "valid_from": "26 สิงหาคม พ.ศ. 2569",
+  "valid_to": "12 สิงหาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Iron and steel",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n- ความเค้นคราก\n(Yield stress)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 244 เล่ม 4-2525\n(TIS 244 Part 4-2525 (1982))\n- มอก. 2172 เล่ม 1-2556\n(TIS 2172 Part 1-2556 (2013))\n- มอก. 2172 เล่ม 1-2565\n(TIS 2172 Part 1-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS 2172 Part 1-2556 (2013) | มอก. 2172 เล่ม 1-2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tensile strength",
+     "method": "- AS 1391:2007 (Reconfirmed\n2017)\n- AS 1391:2020\n- ASME SA-370-17, SECTION\nII, PART A\n- ASME SA-370-21, SECTION\nII, PART A\n- ASME SA-370-25, SECTION\nII, PART A",
+     "standards": [
+      {
+       "raw": "AS 1391:2007 (Reconfirmed\n2017) | AS 1391:2020",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME SA-370-17 | ASME SA-370-21 | ASME SA-370-25",
+       "key": "ASME SA-370",
+       "family": "ASME SA-370",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Tensile strength (Cont.)",
+     "method": "- ASTM A370-22\n- ASTM A370-24\n- ASTM A370-24a\n- ASTM E8/E8M-22\n- ASTM E8/E8M-24\n- ASTM E8/E8M-25\n- BS EN 10002-1:2001\n- EN 10002-1:2001\n- BS EN ISO 6892-1:2016\n- BS EN ISO 6892-1:2019\n- EN ISO 6892-1:2019\n- DNV-OS-B101:2021\n- DNV-OS-B101:2023\n- DNV-OS-B101:2025\n- DNV-OS-F101:2012\n- DNV-OS-F101:2013\n- DNVGL-ST-F101:2017\n(Amended 2017)\n- DNV-ST-F101:2021\n(Amended 2021)\n- JIS Z 2241:2011\n- JIS Z 2241:2022\n- JIS Z 2241:2023",
+     "standards": [
+      {
+       "raw": "ASTM A370-22 | ASTM A370-24 | ASTM A370-24a",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M-22 | ASTM E8/E8M-24 | ASTM E8/E8M-25",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10002-1:2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "EN 10002-1:2001",
+       "key": "EN 10002-1",
+       "family": "EN 10002",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 6892-1:2016 | BS EN ISO 6892-1:2019",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "EN ISO 6892-1:2019",
+       "key": "EN ISO 6892-1",
+       "family": "EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "DNV-OS-B101:2021 | DNV-OS-B101:2023 | DNV-OS-B101:2025",
+       "key": "DNV OS-B101",
+       "family": "DNV OS-B101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-F101:2012 | DNV-OS-F101:2013",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-ST-F101:2017\n(Amended 2017) | DNV-ST-F101:2021\n(Amended 2021)",
+       "key": "DNV ST-F101",
+       "family": "DNV ST-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241:2011 | JIS Z 2241:2022 | JIS Z 2241:2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Yield strength",
+     "method": "- ASME SA-370-17, SECTION\nII, PART A\n- ASME SA-370-21, SECTION\nII, PART A\n- ASME SA-370-25, SECTION\nII, PART A\n- ASTM A370-22\n- ASTM A370-24\n- ASTM A370-24a\n- ASTM E8/E8M-22\n- ASTM E8/E8M-24\n- ASTM E8/E8M-25\n- DNV-OS-B101:2021\n- DNV-OS-B101:2023\n- DNV-OS-B101:2025\n- DNV-OS-F101:2012\n- DNV-OS-F101:2013\n- DNVGL-ST-F101:2017\n(Amended 2017)\n- DNV-ST-F101:2021\n(Amended 2021)\n- JIS Z 2241:2011\n- JIS Z 2241:2022\n- JIS Z 2241:2023",
+     "standards": [
+      {
+       "raw": "ASME SA-370-17 | ASME SA-370-21 | ASME SA-370-25",
+       "key": "ASME SA-370",
+       "family": "ASME SA-370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-22 | ASTM A370-24 | ASTM A370-24a",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M-22 | ASTM E8/E8M-24 | ASTM E8/E8M-25",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-B101:2021 | DNV-OS-B101:2023 | DNV-OS-B101:2025",
+       "key": "DNV OS-B101",
+       "family": "DNV OS-B101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-F101:2012 | DNV-OS-F101:2013",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-ST-F101:2017\n(Amended 2017) | DNV-ST-F101:2021\n(Amended 2021)",
+       "key": "DNV ST-F101",
+       "family": "DNV ST-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241:2011 | JIS Z 2241:2022 | JIS Z 2241:2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Upper yield strength",
+     "method": "- AS 1391:2007 (Reconfirmed\n2017)\n- AS 1391:2020\n- BS EN ISO 6892-1:2016\n- BS EN ISO 6892-1:2019\n- EN ISO 6892-1:2019\n- BS EN 10002-1:2001\n- EN 10002-1:2001\n- JIS Z 2241:2011\n- JIS Z 2241:2022\n- JIS Z 2241:2023",
+     "standards": [
+      {
+       "raw": "AS 1391:2007 (Reconfirmed\n2017) | AS 1391:2020",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 6892-1:2016 | BS EN ISO 6892-1:2019",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "EN ISO 6892-1:2019",
+       "key": "EN ISO 6892-1",
+       "family": "EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "BS EN 10002-1:2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "EN 10002-1:2001",
+       "key": "EN 10002-1",
+       "family": "EN 10002",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241:2011 | JIS Z 2241:2022 | JIS Z 2241:2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Lower yield strength",
+     "method": "- AS 1391:2007 (Reconfirmed\n2017)\n- AS 1391:2020\n- BS EN ISO 6892-1:2016\n- BS EN ISO 6892-1:2019\n- EN ISO 6892-1:2019\n- BS EN 10002-1:2001\n- EN 10002-1:2001\n- JIS Z 2241:2011\n- JIS Z 2241:2022\n- JIS Z 2241:2023",
+     "standards": [
+      {
+       "raw": "AS 1391:2007 (Reconfirmed\n2017) | AS 1391:2020",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 6892-1:2016 | BS EN ISO 6892-1:2019",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "EN ISO 6892-1:2019",
+       "key": "EN ISO 6892-1",
+       "family": "EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "BS EN 10002-1:2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "EN 10002-1:2001",
+       "key": "EN 10002-1",
+       "family": "EN 10002",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241:2011 | JIS Z 2241:2022 | JIS Z 2241:2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Elongation after fracture",
+     "method": "- AS 1391:2007 (Reconfirmed\n2017)\n- AS 1391:2020\n- ASME SA-370-17, SECTION\nII, PART A\n- ASME SA-370-21, SECTION\nII, PART A\n- ASME SA-370-25, SECTION\nII, PART A\n- ASTM A370-22\n- ASTM A370-24\n- ASTM A370-24a\n- ASTM E8/E8M-22\n- ASTM E8/E8M-24\n- ASTM E8/E8M-25\n- DNV-OS-B101:2021\n- DNV-OS-B101:2023\n- DNV-OS-B101:2025\n- DNV-OS-F101:2012\n- DNV-OS-F101:2013\n- DNVGL-ST-F101:2017\n(Amended 2017)\n- DNV-ST-F101:2021\n(Amended 2021)",
+     "standards": [
+      {
+       "raw": "AS 1391:2007 (Reconfirmed\n2017) | AS 1391:2020",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME SA-370-17 | ASME SA-370-21 | ASME SA-370-25",
+       "key": "ASME SA-370",
+       "family": "ASME SA-370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-22 | ASTM A370-24 | ASTM A370-24a",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M-22 | ASTM E8/E8M-24 | ASTM E8/E8M-25",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-B101:2021 | DNV-OS-B101:2023 | DNV-OS-B101:2025",
+       "key": "DNV OS-B101",
+       "family": "DNV OS-B101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-F101:2012 | DNV-OS-F101:2013",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-ST-F101:2017\n(Amended 2017) | DNV-ST-F101:2021\n(Amended 2021)",
+       "key": "DNV ST-F101",
+       "family": "DNV ST-F101",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Elongation after fracture\n(Cont.)",
+     "method": "- BS EN ISO 6892-1:2016\n- BS EN ISO 6892-1:2019\n- EN ISO 6892-1:2019\n- BS EN 10002-1:2001\n- EN 10002-1:2001\n- JIS Z 2241:2011\n- JIS Z 2241:2022\n- JIS Z 2241:2023",
+     "standards": [
+      {
+       "raw": "BS EN ISO 6892-1:2016 | BS EN ISO 6892-1:2019",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "EN ISO 6892-1:2019",
+       "key": "EN ISO 6892-1",
+       "family": "EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "BS EN 10002-1:2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "EN 10002-1:2001",
+       "key": "EN 10002-1",
+       "family": "EN 10002",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241:2011 | JIS Z 2241:2022 | JIS Z 2241:2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Through-thickness tension test\n• Z-direction tension test",
+     "method": "- API SPECIFICATION 2H\nNINTH EDITION, JULY 2006\nEFFECTIVE DATE: FEBUARY\n1, 2007 REAFFIRMED,\nJANUARY 2012\n- API SPECIFICATION 2H\nNINTH EDITION, JULY 2006\nEFFECTIVE DATE: FEBUARY\n1, 2007 REAFFIRMED,\nSEPTEMBER 2020\n- API SPECIFICATION 2W\nFIFTH EDITION, DECEMBER\n2006 EFFECTIVE DATE:\nJUNE 1,2007 REAFFIRMED,\nJANUARY 2012",
+     "standards": [
+      {
+       "raw": "API SPECIFICATION 2H",
+       "key": "API 2H",
+       "family": "API 2H",
+       "role": "หลัก"
+      },
+      {
+       "raw": "API SPECIFICATION 2W",
+       "key": "API 2W",
+       "family": "API 2W",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Through-thickness tension test\n• Z-direction tension test\n(Cont.)",
+     "method": "- API SPECIFICATION 2W\nSIXTH EDITION, JANUARY\n2019 API MONOGRAM\nPROGRAM EFFECTIVE DATE:\nAUGUST 1, 2019\n- ASTM A770/A770M-03\n(Reapproved 2012)\n- ASTM A770/A770M-03\n(Reapproved 2018)\n- ASTM A770/A770M-03\n(Reapproved 2025)\n- BS EN 10164-18\n- JIS G3199-2021",
+     "standards": [
+      {
+       "raw": "API SPECIFICATION 2W",
+       "key": "API 2W",
+       "family": "API 2W",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A770/A770M-03\n(Reapproved 2012) | ASTM A770/A770M-03\n(Reapproved 2018) | ASTM A770/A770M-03\n(Reapproved 2025)",
+       "key": "ASTM A770",
+       "family": "ASTM A770",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10164-18",
+       "key": "BS EN 10164-18",
+       "family": "BS EN 10164",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10164-18"
+       ]
+      },
+      {
+       "raw": "JIS G3199-2021",
+       "key": "JIS G3199",
+       "family": "JIS G3199",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Bend test\n• Bending device with two\nsupports and a former",
+     "method": "- มอก. 244 เล่ม 11 ถึง 13-2525\n(TIS 244 Part 11 to 13-2525 (1982))\n- BS EN ISO 7438:2005\n- BS EN ISO 7438:2016\n- BS EN ISO 7438:2020\n- EN ISO 7438 : 2016\n- ISO 7438 : 2005",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 11 | TIS 244 Part 11",
+       "key": "TIS 244-11",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 7438:2005 | BS EN ISO 7438:2016 | BS EN ISO 7438:2020",
+       "key": "BS EN ISO 7438",
+       "family": "BS EN ISO 7438",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 7438",
+        "ISO 7438"
+       ]
+      },
+      {
+       "raw": "EN ISO 7438 : 2016",
+       "key": "EN ISO 7438",
+       "family": "EN ISO 7438",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 7438"
+       ]
+      },
+      {
+       "raw": "ISO 7438 : 2005",
+       "key": "ISO 7438",
+       "family": "ISO 7438",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Bend test (Cont.)\n• Guided-bend test jig",
+     "method": "- มอก. 244 เล่ม 11 ถึง 13-2525\n(TIS 244 Part 11 to 13-2525 (1982))\n- ASME SA-370-17, SECTION\nII, PART A\n- ASME SA-370-21, SECTION\nII, PART A\n- ASME SA-370-25, SECTION\nII, PART A\n- ASTM A370-22\n- ASTM A370-24\n- ASTM A370-24a\n- ASTM E290-14\n- ASTM E290-22",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 11 | TIS 244 Part 11",
+       "key": "TIS 244-11",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME SA-370-17 | ASME SA-370-21 | ASME SA-370-25",
+       "key": "ASME SA-370",
+       "family": "ASME SA-370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-22 | ASTM A370-24 | ASTM A370-24a",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E290-14 | ASTM E290-22",
+       "key": "ASTM E290",
+       "family": "ASTM E290",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Press bending method",
+     "method": "- มอก. 244 เล่ม 11 ถึง 13-2525\n(TIS 244 Part 11 to 13-2525 (1982))\n- JIS Z 2248:2014\n- JIS Z 2248:2018\n- JIS Z 2248:2022R",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 11 | TIS 244 Part 11",
+       "key": "TIS 244-11",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2248:2014 | JIS Z 2248:2018 | JIS Z 2248:2022R",
+       "key": "JIS Z2248",
+       "family": "JIS Z2248",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Impact test\n• Charpy V notch\nTemperature -196 °C to\n30 °C Energy 1 J to 324 J",
+     "method": "- AS 1544.2:2003\n- AS 1544.2:2003 (R2017)\n- ASME SA-370-17, SECTION\nII, PART A\n- ASME SA-370-21, SECTION\nII, PART A\n- ASME SA-370-25, SECTION\nII, PART A\n- ASTM A370-22\n- ASTM A370-24\n- ASTM A370-24a\n- ASTM E23-23a\n- ASTM E23-24\n- ASTM E23-25\n- BS EN 10045-1:1990\n- EN 10045-1:1990\n- BS EN ISO 148-1:2016\n- EN ISO 148-1:2016\n- JIS Z 2242:2018\n- JIS Z 2242:2020\n- JIS Z 2242:2023",
+     "standards": [
+      {
+       "raw": "AS 1544.2:2003 | AS 1544.2:2003 (R2017)",
+       "key": "AS 1544.2",
+       "family": "AS 1544.2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME SA-370-17 | ASME SA-370-21 | ASME SA-370-25",
+       "key": "ASME SA-370",
+       "family": "ASME SA-370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-22 | ASTM A370-24 | ASTM A370-24a",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E23-23a | ASTM E23-24 | ASTM E23-25",
+       "key": "ASTM E23",
+       "family": "ASTM E23",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10045-1:1990",
+       "key": "BS EN 10045-1",
+       "family": "BS EN 10045",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10045-1"
+       ]
+      },
+      {
+       "raw": "EN 10045-1:1990",
+       "key": "EN 10045-1",
+       "family": "EN 10045",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 148-1:2016",
+       "key": "BS EN ISO 148-1",
+       "family": "BS EN ISO 148",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 148-1",
+        "ISO 148-1"
+       ]
+      },
+      {
+       "raw": "EN ISO 148-1:2016",
+       "key": "EN ISO 148-1",
+       "family": "EN ISO 148",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 148-1"
+       ]
+      },
+      {
+       "raw": "JIS Z 2242:2018 | JIS Z 2242:2020 | JIS Z 2242:2023",
+       "key": "JIS Z2242",
+       "family": "JIS Z2242",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Vickers hardness test\n• HV5\n• HV10",
+     "method": "- AS 1817.1:2003\n- AS 1817.1:2003\n(Reconfirmed 2017)\n- ASTM E92-16\n- ASTM E92-17\n- ASTM E92-23\n- ASTM E384-11•1\n- ASTM E384-17\n- ASTM E384-22\n- BS EN ISO 6507-1:2005\n- BS EN ISO 6507-1:2018\n- BS EN ISO 6507-1:2023\n- EN ISO 6507-1: 2018\n- ISO 6507-1:2023",
+     "standards": [
+      {
+       "raw": "AS 1817.1:2003 | AS 1817.1:2003\n(Reconfirmed 2017)",
+       "key": "AS 1817.1",
+       "family": "AS 1817.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E92-16 | ASTM E92-17 | ASTM E92-23",
+       "key": "ASTM E92",
+       "family": "ASTM E92",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E384-11 | ASTM E384-17 | ASTM E384-22",
+       "key": "ASTM E384",
+       "family": "ASTM E384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 6507-1:2005 | BS EN ISO 6507-1:2018 | BS EN ISO 6507-1:2023",
+       "key": "BS EN ISO 6507-1",
+       "family": "BS EN ISO 6507",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6507-1",
+        "ISO 6507-1"
+       ]
+      },
+      {
+       "raw": "EN ISO 6507-1: 2018",
+       "key": "EN ISO 6507-1",
+       "family": "EN ISO 6507",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 6507-1"
+       ]
+      },
+      {
+       "raw": "ISO 6507-1:2023",
+       "key": "ISO 6507-1",
+       "family": "ISO 6507",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Brinell hardness test\n• HBW 5/750\n• HBW 10/3000",
+     "method": "- ASTM E10-17\n- ASTM E10-18\n- ASTM E10-23",
+     "standards": [
+      {
+       "raw": "ASTM E10-17 | ASTM E10-18 | ASTM E10-23",
+       "key": "ASTM E10",
+       "family": "ASTM E10",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Rockwell hardness test\n• HRBS\n• HRC",
+     "method": "- ASTM E18-20\n- ASTM E18-22\n- ASTM E18-24\n- ASTM E18-25",
+     "standards": [
+      {
+       "raw": "ASTM E18-20 | ASTM E18-22 | ASTM E18-24 | ASTM E18-25",
+       "key": "ASTM E18",
+       "family": "ASTM E18",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Microetching of metals and\nalloys",
+     "method": "- ASTM E407-07\n(Reapproved 2015)•1\n- ASTM E407-23",
+     "standards": [
+      {
+       "raw": "ASTM E407-07\n(Reapproved 2015) | ASTM E407-23",
+       "key": "ASTM E407",
+       "family": "ASTM E407",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Qualitative analysis of\nstructure by optical\nmicroscope\n• Microstructure analysis",
+     "method": "- ASM Handbook Volume 9\nMetallography and\nMicrostucture:2004",
+     "standards": [
+      {
+       "raw": "ASM Handbook Volume 9",
+       "key": "ASM Handbook 9",
+       "family": "ASM Handbook 9",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Determining volume fraction\nby systematic manual point\ncount",
+     "method": "- ASTM E562-2019\n- ASTM E562-19e1\n- BS EN ISO 17781:2017\n- EN ISO 17781:2017",
+     "standards": [
+      {
+       "raw": "ASTM E562-2019 | ASTM E562-19",
+       "key": "ASTM E562",
+       "family": "ASTM E562",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 17781:2017",
+       "key": "BS EN ISO 17781",
+       "family": "BS EN ISO 17781",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 17781",
+        "ISO 17781"
+       ]
+      },
+      {
+       "raw": "EN ISO 17781:2017",
+       "key": "EN ISO 17781",
+       "family": "EN ISO 17781",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 17781"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Determining average grain size",
+     "method": "- ASTM E112-13 by\nPlanimetric procedure\n- ASTM E112-13 (2021) by\nPlanimetric procedure\n- ASTM E112-24 by\nPlanimetric procedure\n- ASTM E112-25 by\nPlanimetric procedure\n- AS 1733-1976 by\nPlanimetric method and\ncomparison method\n(exclude at x75)\n- AS 1733-1976 (R2018) by\nPlanimetric method and\ncomparison method\n(exclude at x75)",
+     "standards": [
+      {
+       "raw": "ASTM E112-13 | ASTM E112-13 (2021) | ASTM E112-24 | ASTM E112-25",
+       "key": "ASTM E112",
+       "family": "ASTM E112",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1733-1976 | AS 1733-1976 (R2018)",
+       "key": "AS 1733",
+       "family": "AS 1733",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Field metallographic replicas",
+     "method": "- ASTM E1351-01\n(Reapproved 2012)\n- ASTM E1351-01\n(Reapproved 2020)",
+     "standards": [
+      {
+       "raw": "ASTM E1351-01\n(Reapproved 2012) | ASTM E1351-01\n(Reapproved 2020)",
+       "key": "ASTM E1351",
+       "family": "ASTM E1351",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Intergranular corrosion test",
+     "method": "- ASTM A262-15 Practice E\n- ASTM A262-17 Practice E\n- ASTM A262-15 (2021)\nPractice E\n- ASTM G28-02 (Reapproved\n2015)\n- ASTM G28-22\n- ASTM G28-24\n- BS EN ISO 3651-2:1998\nMethod A\n- EN ISO 3651-2:1998\nMethod A",
+     "standards": [
+      {
+       "raw": "ASTM A262-15 | ASTM A262-17 | ASTM A262-15 (2021)",
+       "key": "ASTM A262",
+       "family": "ASTM A262",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM G28-02 (Reapproved\n2015) | ASTM G28-22 | ASTM G28-24",
+       "key": "ASTM G28",
+       "family": "ASTM G28",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 3651-2:1998",
+       "key": "BS EN ISO 3651-2",
+       "family": "BS EN ISO 3651",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 3651-2",
+        "ISO 3651-2"
+       ]
+      },
+      {
+       "raw": "EN ISO 3651-2:1998",
+       "key": "EN ISO 3651-2",
+       "family": "EN ISO 3651",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 3651-2"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Pitting corrosion test\n(Ferric chloride corrosion test)",
+     "method": "- ASTM A923-22 method C\n- ASTM A923-23 method C\n- ASTM A923-25 method C\n- ASTM A923-22 method A\n- ASTM A923-23 method A\n- ASTM A923-25 method A\n- ASTM G48-11 (Reapproved\n2015) method A\n- ASTM G48-11 (Reapproved\n2020)•1 method A\n- ASTM G48-25 method A\n- BS EN ISO 17781:2017\n- EN ISO 17781:2017",
+     "standards": [
+      {
+       "raw": "ASTM A923-22 | ASTM A923-23 | ASTM A923-25",
+       "key": "ASTM A923",
+       "family": "ASTM A923",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM G48-11 (Reapproved\n2015) | ASTM G48-11 (Reapproved\n2020) | ASTM G48-25",
+       "key": "ASTM G48",
+       "family": "ASTM G48",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 17781:2017",
+       "key": "BS EN ISO 17781",
+       "family": "BS EN ISO 17781",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 17781",
+        "ISO 17781"
+       ]
+      },
+      {
+       "raw": "EN ISO 17781:2017",
+       "key": "EN ISO 17781",
+       "family": "EN ISO 17781",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 17781"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Ferrite content",
+     "method": "- W-18-05-01 By using\nFeritscope",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "W-18-05-01 By using\nFeritscope",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Chemical composition",
+     "method": "- ASTM E415-17",
+     "standards": [
+      {
+       "raw": "ASTM E415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• Aluminium\n0.014% to 0.093% by weight",
+     "method": "- ASTM E415-21",
+     "standards": [
+      {
+       "raw": "ASTM E415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• Carbon\n0.02% to 1.10% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• Chromium\n0.037% to 2.09% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• Cobalt\n0.006% to 0.20% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• Copper\n0.082% to 0.5% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- Chemical composition (Cont.)",
+     "method": "- ASTM E415-17",
+     "standards": [
+      {
+       "raw": "ASTM E415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• Manganese\n0.31% to 1.19% by weight",
+     "method": "- ASTM E415-21",
+     "standards": [
+      {
+       "raw": "ASTM E415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• Molybdenum\n0.007% to 0.788% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• Nickel\n0.064% to 4.13% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• Niobium\n0.003% to 0.12% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• Nitrogen\n0.01% to 0.0232% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• Phosphorous\n0.006% to 0.085% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• Silicon\n0.023% to 1.54% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• Sulfur\n0.01% to 0.055% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• Tin\n0.005% to 0.047% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• Titanium\n0.002% to 0.2% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• Vanadium\n0.008% to 0.3% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• Boron\n0.000 4% to 0.000 7% by\nweight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- Chemical composition",
+     "method": "- JIS G1253:2013",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Aluminium\n0.014% to 1.136% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Carbon\n0.007% to 1.17% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Chromium\n0.037% to 2.09% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Cobalt\n0.004% to 0.470% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Copper\n0.082% to 0.89% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Manganese\n0.31% to 1.19% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Molybdenum\n0.006% to 0.788% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Nickel\n0.064% to 4.13% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Niobium\n0.001% to 0.322% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Nitrogen\n0.007 6% to 0.023 2% by\nweight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Phosphorous\n0.004% to 0.090 0% by\nweight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "• Silicon\n0.023% to 2.27% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- Chemical composition (Cont.)",
+     "method": "- JIS G1253:2013",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "• Sulfur\n0.010% to 0.082 1% by\nweight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "• Tin\n0.002% to 0.047% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "• Titanium\n0.002% to 0.260% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "• Vanadium\n0.008% to 0.76% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "• Boron\n0.000 3% to 0.01% by\nweight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "• Tungsten\n0.016 % to 1.48% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "• Zirconium\n0.001% to 0.004% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1391",
+     "family": "AS 1391",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME SA-370",
+     "family": "ASME SA-370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 10002-1",
+     "family": "BS EN 10002",
+     "role": "หลัก",
+     "aliases": [
+      "EN 10002-1"
+     ]
+    },
+    {
+     "key": "EN 10002-1",
+     "family": "EN 10002",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 6892-1",
+     "family": "BS EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6892-1",
+      "ISO 6892-1"
+     ]
+    },
+    {
+     "key": "EN ISO 6892-1",
+     "family": "EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 6892-1"
+     ]
+    },
+    {
+     "key": "DNV OS-B101",
+     "family": "DNV OS-B101",
+     "role": "หลัก"
+    },
+    {
+     "key": "DNV OS-F101",
+     "family": "DNV OS-F101",
+     "role": "หลัก"
+    },
+    {
+     "key": "DNV ST-F101",
+     "family": "DNV ST-F101",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "API 2H",
+     "family": "API 2H",
+     "role": "หลัก"
+    },
+    {
+     "key": "API 2W",
+     "family": "API 2W",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A770",
+     "family": "ASTM A770",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 10164-18",
+     "family": "BS EN 10164",
+     "role": "หลัก",
+     "aliases": [
+      "EN 10164-18"
+     ]
+    },
+    {
+     "key": "JIS G3199",
+     "family": "JIS G3199",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-11",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 7438",
+     "family": "BS EN ISO 7438",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 7438",
+      "ISO 7438"
+     ]
+    },
+    {
+     "key": "EN ISO 7438",
+     "family": "EN ISO 7438",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 7438"
+     ]
+    },
+    {
+     "key": "ISO 7438",
+     "family": "ISO 7438",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E290",
+     "family": "ASTM E290",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2248",
+     "family": "JIS Z2248",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1544.2",
+     "family": "AS 1544.2",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E23",
+     "family": "ASTM E23",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 10045-1",
+     "family": "BS EN 10045",
+     "role": "หลัก",
+     "aliases": [
+      "EN 10045-1"
+     ]
+    },
+    {
+     "key": "EN 10045-1",
+     "family": "EN 10045",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 148-1",
+     "family": "BS EN ISO 148",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 148-1",
+      "ISO 148-1"
+     ]
+    },
+    {
+     "key": "EN ISO 148-1",
+     "family": "EN ISO 148",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 148-1"
+     ]
+    },
+    {
+     "key": "JIS Z2242",
+     "family": "JIS Z2242",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1817.1",
+     "family": "AS 1817.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E92",
+     "family": "ASTM E92",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E384",
+     "family": "ASTM E384",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 6507-1",
+     "family": "BS EN ISO 6507",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6507-1",
+      "ISO 6507-1"
+     ]
+    },
+    {
+     "key": "EN ISO 6507-1",
+     "family": "EN ISO 6507",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 6507-1"
+     ]
+    },
+    {
+     "key": "ISO 6507-1",
+     "family": "ISO 6507",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E10",
+     "family": "ASTM E10",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E18",
+     "family": "ASTM E18",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E407",
+     "family": "ASTM E407",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASM Handbook 9",
+     "family": "ASM Handbook 9",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E562",
+     "family": "ASTM E562",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 17781",
+     "family": "BS EN ISO 17781",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 17781",
+      "ISO 17781"
+     ]
+    },
+    {
+     "key": "EN ISO 17781",
+     "family": "EN ISO 17781",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 17781"
+     ]
+    },
+    {
+     "key": "ASTM E112",
+     "family": "ASTM E112",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1733",
+     "family": "AS 1733",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1351",
+     "family": "ASTM E1351",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A262",
+     "family": "ASTM A262",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM G28",
+     "family": "ASTM G28",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 3651-2",
+     "family": "BS EN ISO 3651",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 3651-2",
+      "ISO 3651-2"
+     ]
+    },
+    {
+     "key": "EN ISO 3651-2",
+     "family": "EN ISO 3651",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 3651-2"
+     ]
+    },
+    {
+     "key": "ASTM A923",
+     "family": "ASTM A923",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM G48",
+     "family": "ASTM G48",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Weld test coupon of metal",
+   "page": 17,
+   "rows": [
+    {
+     "page": 17,
+     "parameter": "- Tensile strength",
+     "method": "- ASTM A370-22\n- ASTM A370-24\n- ASTM A370-24a\n- ASTM E8/E8M-22\n- ASTM E8/E8M-24\n- ASTM E8/E8M-25\n- AASHTO/AWS D1.5:2015\n- AASHTO/AWS\nD1.5/D1.5M:2020\n- AASHTO/AWS\nD1.5/D1.5M:2025\n- API STANDARD 1104\nTWENTIETH FIRST EDITION,\nSEPTEMBER 2013 ERRTA 3,\nJULY 2014 Addendum 2,\nMay 2016\n- API STANDARD 1104\nTWENTY-SECOND EDITION\nJULY 2021\n- API STANDARD 1104\nTWENTY-SECOND EDITION,\nJULY 2021 ERRATA 1,\nSEPTEMBER 2023",
+     "standards": [
+      {
+       "raw": "ASTM A370-22 | ASTM A370-24 | ASTM A370-24a",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M-22 | ASTM E8/E8M-24 | ASTM E8/E8M-25",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AASHTO/AWS D1.5:2015 | AASHTO/AWS\nD1.5/D1.5M:2020 | AASHTO/AWS\nD1.5/D1.5M:2025",
+       "key": "AASHTO/AWS D1.5",
+       "family": "AASHTO/AWS D1.5",
+       "role": "หลัก",
+       "aliases": [
+        "AWS D1.5"
+       ]
+      },
+      {
+       "raw": "API STANDARD 1104",
+       "key": "API 1104",
+       "family": "API 1104",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Tensile strength (Cont.)",
+     "method": "- AS 2205.2.1-2003\n- AS 2205.2.1-2003 (R2018)\n- AS 2205.2.2-2003\n- AS 2205.2.2-2003 (R2018)\n- ASME BPVC Section IX,\n2021\n- ASME BPVC Section IX,\n2023\n- ASME BPVC Section IX,\n2025\n- AWS B4.0:2007\n- AWS B4.0:2016\n- AWS D1.1/D1.1M:2020\n- AWS D1.1/D1.1M:2025\n- AWS D1.6/D1.6M:2007\n- AWS D1.6/D1.6M:2017\n- BS EN 895:1995\n- EN 895:1995\n- BS EN ISO 4136:2011\n- BS EN ISO 4136:2012\n- BS EN ISO 4136:2022",
+     "standards": [
+      {
+       "raw": "AS 2205.2.1-2003 | AS 2205.2.1-2003 (R2018)",
+       "key": "AS 2205.2.1",
+       "family": "AS 2205.2.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 2205.2.2-2003 | AS 2205.2.2-2003 (R2018)",
+       "key": "AS 2205.2.2",
+       "family": "AS 2205.2.2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME BPVC Section IX",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS B4.0:2007 | AWS B4.0:2016",
+       "key": "AWS B4.0",
+       "family": "AWS B4.0",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.1/D1.1M:2020 | AWS D1.1/D1.1M:2025",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.6/D1.6M:2007 | AWS D1.6/D1.6M:2017",
+       "key": "AWS D1.6",
+       "family": "AWS D1.6",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 895:1995",
+       "key": "BS EN 895",
+       "family": "BS EN 895",
+       "role": "หลัก",
+       "aliases": [
+        "EN 895"
+       ]
+      },
+      {
+       "raw": "EN 895:1995",
+       "key": "EN 895",
+       "family": "EN 895",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 4136:2011 | BS EN ISO 4136:2012 | BS EN ISO 4136:2022",
+       "key": "BS EN ISO 4136",
+       "family": "BS EN ISO 4136",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 4136",
+        "ISO 4136"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Tensile strength (Cont.)",
+     "method": "- EN ISO 4136: 2012\n- EN ISO 4136:2022\n- BS EN ISO 15614-1:2004\n+A2 :2012\n- BS EN ISO 15614-1:2017\n- BS EN ISO 15614-1:2017\n+A1:2019",
+     "standards": [
+      {
+       "raw": "EN ISO 4136: 2012 | EN ISO 4136:2022",
+       "key": "EN ISO 4136",
+       "family": "EN ISO 4136",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 4136"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 15614-1:2004\n+A2 :2012 | BS EN ISO 15614-1:2017 | BS EN ISO 15614-1:2017\n+A1:2019",
+       "key": "BS EN ISO 15614-1",
+       "family": "BS EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 15614-1",
+        "ISO 15614-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "method": "- EN ISO 15614-1:2017\n+A1:2019\n- CSA W47.1:09 (reaffirmed\n2014)\n- CSA W47.1:2019\n- CSA W47.1:09 (reaffirmed\n2024)\n- CSA W47.1:2025\n- DNVGL-OS-C401:2020\n- DNV-OS-C401:2023\n- DNV-OS-C401:2025\n- DNV-OS-F101:2012\n- DNV-OS-F101:2013\n- DNVGL-ST-F101:2017\n(Amended 2017)\n- DNV-ST-F101:2021\n(Amended 2021)",
+     "standards": [
+      {
+       "raw": "EN ISO 15614-1:2017\n+A1:2019",
+       "key": "EN ISO 15614-1",
+       "family": "EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 15614-1"
+       ]
+      },
+      {
+       "raw": "CSA W47.1:09 (reaffirmed\n2014) | CSA W47.1:2019 | CSA W47.1:09 (reaffirmed\n2024) | CSA W47.1:2025",
+       "key": "CSA W47.1",
+       "family": "CSA W47.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-OS-C401:2020 | DNV-OS-C401:2023 | DNV-OS-C401:2025",
+       "key": "DNV OS-C401",
+       "family": "DNV OS-C401",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-F101:2012 | DNV-OS-F101:2013",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-ST-F101:2017\n(Amended 2017) | DNV-ST-F101:2021\n(Amended 2021)",
+       "key": "DNV ST-F101",
+       "family": "DNV ST-F101",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Bend test\n•Guided-bend test jig",
+     "method": "- API STANDARD 1104\nTWENTIETH FIRST EDITION,\nSEPTEMBER 2013 ERRTA 3,\nJULY 2014 Addendum 2,\nMay 2016\n- API STANDARD 1104\nTWENTY-SECOND EDITION,\nJULY 2021\n- API STANDARD 1104\nTWENTY-SECOND EDITION,\nJULY 2021 ERRATA 1,\nSEPTEMBER 2023\n- ASME BPVC Section IX,\n2021\n- ASME BPVC Section IX,\n2023\n- ASME BPVC Section IX,\n2025\n- ASTM A370-22\n- ASTM A370-24\n- ASTM A370-24a\n- ASTM E190-14\n- ASTM E190-21\n- CSA W47.1:09 (reaffirmed\n2014)\n- CSA W47.1:2019\n- CSA W47.1:09 (reaffirmed\n2024)\n- CSA W47.1:2025",
+     "standards": [
+      {
+       "raw": "API STANDARD 1104",
+       "key": "API 1104",
+       "family": "API 1104",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME BPVC Section IX",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-22 | ASTM A370-24 | ASTM A370-24a",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E190-14 | ASTM E190-21",
+       "key": "ASTM E190",
+       "family": "ASTM E190",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CSA W47.1:09 (reaffirmed\n2014) | CSA W47.1:2019 | CSA W47.1:09 (reaffirmed\n2024) | CSA W47.1:2025",
+       "key": "CSA W47.1",
+       "family": "CSA W47.1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- Bend test (Cont.)\n•Guided-bend test with a\nformer",
+     "method": "- BS EN ISO 5173:2010\n+A1:2011\n- BS EN ISO 5173:2023\n- EN ISO 5173: 2010+A1:\n2011\n- ISO 5173:2023\n- DNV-OS-F101:2012\n- DNV-OS-F101:2013\n- DNVGL-ST-F101:2017\n(Amended 2017)\n- DNV-ST-F101:2021\n(Amended 2021)\n- DNVGL-OS-C401:2020\n- DNV-OS-C401:2023\n- DNV-OS-C401:2025",
+     "standards": [
+      {
+       "raw": "BS EN ISO 5173:2010\n+A1:2011 | BS EN ISO 5173:2023",
+       "key": "BS EN ISO 5173",
+       "family": "BS EN ISO 5173",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 5173",
+        "ISO 5173"
+       ]
+      },
+      {
+       "raw": "EN ISO 5173: 2010+A1:\n2011",
+       "key": "EN ISO 5173",
+       "family": "EN ISO 5173",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 5173"
+       ]
+      },
+      {
+       "raw": "ISO 5173:2023",
+       "key": "ISO 5173",
+       "family": "ISO 5173",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-F101:2012 | DNV-OS-F101:2013",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-ST-F101:2017\n(Amended 2017) | DNV-ST-F101:2021\n(Amended 2021)",
+       "key": "DNV ST-F101",
+       "family": "DNV ST-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-OS-C401:2020 | DNV-OS-C401:2023 | DNV-OS-C401:2025",
+       "key": "DNV OS-C401",
+       "family": "DNV OS-C401",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "•Bottom ejecting guided bend\ntest fixture",
+     "method": "- AWS B4.0:2007\n- AWS B4.0:2016",
+     "standards": [
+      {
+       "raw": "AWS B4.0:2007 | AWS B4.0:2016",
+       "key": "AWS B4.0",
+       "family": "AWS B4.0",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "- Bend test (Cont.)\n•Bending device with two\nsupports and a former",
+     "method": "- DNV-OS-F101:2012\n- DNV-OS-F101:2013\n- DNVGL-ST-F101:2017\n(Amended 2017)\n- DNV-ST-F101:2021\n(Amended 2021)\n- DNVGL-OS-C401:2020\n- DNV-OS-C401:2023\n- DNV-OS-C401:2025",
+     "standards": [
+      {
+       "raw": "DNV-OS-F101:2012 | DNV-OS-F101:2013",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-ST-F101:2017\n(Amended 2017) | DNV-ST-F101:2021\n(Amended 2021)",
+       "key": "DNV ST-F101",
+       "family": "DNV ST-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-OS-C401:2020 | DNV-OS-C401:2023 | DNV-OS-C401:2025",
+       "key": "DNV OS-C401",
+       "family": "DNV OS-C401",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "•Roller equipped guided\nbend test jig for bottom\nejection test specimen",
+     "method": "- AASHTO/AWS D1.5:2015\n- AASHTO/AWS\nD1.5M/D1.5:2020\n- AASHTO/AWS\nD1.5M/D1.5:2025\n- AWS D1.1/D1.1M:2020\n- AWS D1.1/D1.1M:2025\n- AWS D1.6/D1.6M:2007\n- AWS D1.6/D1.6M:2017\n- CSA W47.1:09 (reaffirmed\n2014)\n- CSA W47.1: 2019\n- CSA W47.1:09 (reaffirmed\n2024)\n- CSA W47.1:2025",
+     "standards": [
+      {
+       "raw": "AASHTO/AWS D1.5:2015 | AASHTO/AWS\nD1.5M",
+       "key": "AASHTO/AWS D1.5",
+       "family": "AASHTO/AWS D1.5",
+       "role": "หลัก",
+       "aliases": [
+        "AWS D1.5"
+       ]
+      },
+      {
+       "raw": "AWS D1.1/D1.1M:2020 | AWS D1.1/D1.1M:2025",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.6/D1.6M:2007 | AWS D1.6/D1.6M:2017",
+       "key": "AWS D1.6",
+       "family": "AWS D1.6",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CSA W47.1:09 (reaffirmed\n2014) | CSA W47.1: 2019 | CSA W47.1:09 (reaffirmed\n2024) | CSA W47.1:2025",
+       "key": "CSA W47.1",
+       "family": "CSA W47.1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- Bend test (Cont.)\n•Testing with a former and\nroller supports",
+     "method": "- AS 2205.3.1:2003\n- AS 2205.3.1:2003 (R2018)\n- AS 2205.3.1:2020\n- AS/NZS 2205.3.1:2024\n- BS EN 910:1996\n- EN 910:1996\n- BS EN ISO 15614-1:2004\n+A2:2012\n- BS EN ISO 15614-1:2017\n- BS EN ISO 15614-1:2017\n+A1:2019\n- EN ISO 15614-1:2017\n+A1:2019",
+     "standards": [
+      {
+       "raw": "AS 2205.3.1:2003 | AS 2205.3.1:2003 (R2018) | AS 2205.3.1:2020",
+       "key": "AS 2205.3.1",
+       "family": "AS 2205.3.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 2205.3.1:2024",
+       "key": "AS/NZS 2205.3.1",
+       "family": "AS/NZS 2205",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 910:1996",
+       "key": "BS EN 910",
+       "family": "BS EN 910",
+       "role": "หลัก",
+       "aliases": [
+        "EN 910"
+       ]
+      },
+      {
+       "raw": "EN 910:1996",
+       "key": "EN 910",
+       "family": "EN 910",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 15614-1:2004\n+A2:2012 | BS EN ISO 15614-1:2017 | BS EN ISO 15614-1:2017\n+A1:2019",
+       "key": "BS EN ISO 15614-1",
+       "family": "BS EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 15614-1",
+        "ISO 15614-1"
+       ]
+      },
+      {
+       "raw": "EN ISO 15614-1:2017\n+A1:2019",
+       "key": "EN ISO 15614-1",
+       "family": "EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 15614-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- Vickers hardness test\n•HV5\n•HV10",
+     "method": "- AS 2205.6.1-2003\n- AS 2205.6.1-2003 (R2018)\n- ASTM E92-16\n- ASTM E92-17\n- ASTM E92-23\n- ASTM E384-11•1\n- ASTM E384-17\n- ASTM E384-22\n- BS EN 1043-1:1996\n- BS EN ISO 9015-1:2011\n- EN ISO 9015-1:2011\n- BS EN ISO 15614-1:2004\n+A2:2012",
+     "standards": [
+      {
+       "raw": "AS 2205.6.1-2003 | AS 2205.6.1-2003 (R2018)",
+       "key": "AS 2205.6.1",
+       "family": "AS 2205.6.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E92-16 | ASTM E92-17 | ASTM E92-23",
+       "key": "ASTM E92",
+       "family": "ASTM E92",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E384-11 | ASTM E384-17 | ASTM E384-22",
+       "key": "ASTM E384",
+       "family": "ASTM E384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 1043-1:1996",
+       "key": "BS EN 1043-1",
+       "family": "BS EN 1043",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1043-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 9015-1:2011",
+       "key": "BS EN ISO 9015-1",
+       "family": "BS EN ISO 9015",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 9015-1",
+        "ISO 9015-1"
+       ]
+      },
+      {
+       "raw": "EN ISO 9015-1:2011",
+       "key": "EN ISO 9015-1",
+       "family": "EN ISO 9015",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 9015-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 15614-1:2004\n+A2:2012",
+       "key": "BS EN ISO 15614-1",
+       "family": "BS EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 15614-1",
+        "ISO 15614-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "- Vickers hardness test (Cont.)\n•HV5\n•HV10",
+     "method": "- BS EN ISO 15614-1:2017\n- BS EN ISO 15614-1:2017\n+A1:2019\n- EN ISO 15614-1:2017\n+A1:2019\n- CSA W47.1:09 (reaffirmed\n2014)\n- CSA W47.1:2019\n- CSA W47.1:09 (reaffirmed\n2024)\n- CSA W47.1:2025\n- DNV-OS-F101:2012\n- DNV-OS-F101:2013\n- DNVGL-ST-F101:2017\n(Amended 2017)\n- DNV-ST-F101:2021\n(Amended 2021)\n- DNVGL-OS-C401:2020\n- DNV-OS-C401:2023\n- DNV-OS-C401:2025",
+     "standards": [
+      {
+       "raw": "BS EN ISO 15614-1:2017 | BS EN ISO 15614-1:2017\n+A1:2019",
+       "key": "BS EN ISO 15614-1",
+       "family": "BS EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 15614-1",
+        "ISO 15614-1"
+       ]
+      },
+      {
+       "raw": "EN ISO 15614-1:2017\n+A1:2019",
+       "key": "EN ISO 15614-1",
+       "family": "EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 15614-1"
+       ]
+      },
+      {
+       "raw": "CSA W47.1:09 (reaffirmed\n2014) | CSA W47.1:2019 | CSA W47.1:09 (reaffirmed\n2024) | CSA W47.1:2025",
+       "key": "CSA W47.1",
+       "family": "CSA W47.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-F101:2012 | DNV-OS-F101:2013",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-ST-F101:2017\n(Amended 2017) | DNV-ST-F101:2021\n(Amended 2021)",
+       "key": "DNV ST-F101",
+       "family": "DNV ST-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-OS-C401:2020 | DNV-OS-C401:2023 | DNV-OS-C401:2025",
+       "key": "DNV OS-C401",
+       "family": "DNV OS-C401",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "- Brinell hardness test\n•HBW 5/750\n•HBW 10/3000",
+     "method": "- ASTM E10-17\n- ASTM E10-18\n- ASTM E10-23",
+     "standards": [
+      {
+       "raw": "ASTM E10-17 | ASTM E10-18 | ASTM E10-23",
+       "key": "ASTM E10",
+       "family": "ASTM E10",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "- Rockwell hardness test\n•HRBS\n•HRC",
+     "method": "- ASTM E18-20\n- ASTM E18-22\n- ASTM E18-24\n- ASTM E18-25",
+     "standards": [
+      {
+       "raw": "ASTM E18-20 | ASTM E18-22 | ASTM E18-24 | ASTM E18-25",
+       "key": "ASTM E18",
+       "family": "ASTM E18",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "- Impact test\n•Charpy V notch\nTemperature -196 °C to 30 °C\nEnergy 1 J to 324 J",
+     "method": "- AASHTO/AWS D1.5:2015\n- AASHTO/AWS\nD1.5M/D1.5:2020\n- AASHTO/AWS\nD1.5M/D1.5:2025\n- AS 2205.7.1-2003\n- AS 2205.7.1-2003 (R2018)\n- ASME BPVC Section VIII,\n2021 Division 1\n- ASME BPVC Section VIII,\n2023 Division 1\n- ASME BPVC Section VIII,\n2025 Division 1",
+     "standards": [
+      {
+       "raw": "AASHTO/AWS D1.5:2015 | AASHTO/AWS\nD1.5M",
+       "key": "AASHTO/AWS D1.5",
+       "family": "AASHTO/AWS D1.5",
+       "role": "หลัก",
+       "aliases": [
+        "AWS D1.5"
+       ]
+      },
+      {
+       "raw": "AS 2205.7.1-2003 | AS 2205.7.1-2003 (R2018)",
+       "key": "AS 2205.7.1",
+       "family": "AS 2205.7.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME BPVC Section VIII",
+       "key": "ASME BPVC VIII",
+       "family": "ASME BPVC VIII",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- Impact test (Cont.)\n•Charpy V notch\nTemperature -196 °C to 30 °C\nEnergy 1 J to 324 J",
+     "method": "- ASME BPVC Section IX,\n2021\n- ASME BPVC Section IX,\n2023\n- ASME BPVC Section IX,\n2025\n- ASME B31.1-2020\n- ASME B31.1-2022\n- ASME B31.1-2024\n- ASME B31.3-2020\n- ASME B31.3-2022\n- ASME B31.3-2024\n- ASTM A370-22\n- ASTM A370-24\n- ASTM A370-24a",
+     "standards": [
+      {
+       "raw": "ASME BPVC Section IX",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME B31.1-2020 | ASME B31.1-2022 | ASME B31.1-2024",
+       "key": "ASME B31.1",
+       "family": "ASME B31.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME B31.3-2020 | ASME B31.3-2022 | ASME B31.3-2024",
+       "key": "ASME B31.3",
+       "family": "ASME B31.3",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-22 | ASTM A370-24 | ASTM A370-24a",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "- Impact test (Cont.)\n•Charpy V notch\nTemperature -196 °C to 30 °C\nEnergy 1 J to 324 J",
+     "method": "- ASTM E23-23a\n- ASTM E23-24\n- ASTM E23-25\n- AWS B4.0:2007\n- AWS B4.0:2016\n- AWS D1.1/D1.1M:2020\n- AWS D1.1/D1.1M:2025\n- AWS D1.6/D1.6M:2007\n- AWS D1.6/D1.6M:2017\n- BS EN ISO 148-1:2016\n- EN ISO 148-1:2016\n- BS EN ISO 9016:2011\n- BS EN ISO 9016:2012\n- BS EN ISO 9016:2022\n- EN ISO 9016:2012\n- EN ISO 9016:2022\n- BS EN ISO 15614-1:2004\n+A2:2012\n- BS EN ISO 15614-1:2017\n- BS EN ISO 15614-1:2017\n+A1:2019\n- EN ISO 15614-1:2017\n+A1:2019",
+     "standards": [
+      {
+       "raw": "ASTM E23-23a | ASTM E23-24 | ASTM E23-25",
+       "key": "ASTM E23",
+       "family": "ASTM E23",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS B4.0:2007 | AWS B4.0:2016",
+       "key": "AWS B4.0",
+       "family": "AWS B4.0",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.1/D1.1M:2020 | AWS D1.1/D1.1M:2025",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.6/D1.6M:2007 | AWS D1.6/D1.6M:2017",
+       "key": "AWS D1.6",
+       "family": "AWS D1.6",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 148-1:2016",
+       "key": "BS EN ISO 148-1",
+       "family": "BS EN ISO 148",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 148-1",
+        "ISO 148-1"
+       ]
+      },
+      {
+       "raw": "EN ISO 148-1:2016",
+       "key": "EN ISO 148-1",
+       "family": "EN ISO 148",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 148-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 9016:2011 | BS EN ISO 9016:2012 | BS EN ISO 9016:2022",
+       "key": "BS EN ISO 9016",
+       "family": "BS EN ISO 9016",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 9016",
+        "ISO 9016"
+       ]
+      },
+      {
+       "raw": "EN ISO 9016:2012 | EN ISO 9016:2022",
+       "key": "EN ISO 9016",
+       "family": "EN ISO 9016",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 9016"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 15614-1:2004\n+A2:2012 | BS EN ISO 15614-1:2017 | BS EN ISO 15614-1:2017\n+A1:2019",
+       "key": "BS EN ISO 15614-1",
+       "family": "BS EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 15614-1",
+        "ISO 15614-1"
+       ]
+      },
+      {
+       "raw": "EN ISO 15614-1:2017\n+A1:2019",
+       "key": "EN ISO 15614-1",
+       "family": "EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 15614-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 28,
+     "parameter": "- Impact test (Cont.)\n•Charpy V notch\nTemperature -196 °C to 30 °C\nEnergy 1 J to 324 J",
+     "method": "- BS EN 875:1995\n- EN 875:1995\n- CSA W47.1:09 (reaffirmed\n2014)\n- CSA W47.1:2019\n- CSA W47.1:09 (reaffirmed\n2024)\n- CSA W47.1:2025\n- DNV-OS-F101:2012\n- DNV-OS-F101:2013\n- DNVGL-ST-F101:2017\n(Amended 2017)\n- DNV-ST-F101:2021\n(Amended 2021)\n- DNVGL-OS-C401:2020\n- DNV-OS-C401:2023\n- DNV-OS-C401:2025",
+     "standards": [
+      {
+       "raw": "BS EN 875:1995",
+       "key": "BS EN 875",
+       "family": "BS EN 875",
+       "role": "หลัก",
+       "aliases": [
+        "EN 875"
+       ]
+      },
+      {
+       "raw": "EN 875:1995",
+       "key": "EN 875",
+       "family": "EN 875",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CSA W47.1:09 (reaffirmed\n2014) | CSA W47.1:2019 | CSA W47.1:09 (reaffirmed\n2024) | CSA W47.1:2025",
+       "key": "CSA W47.1",
+       "family": "CSA W47.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-F101:2012 | DNV-OS-F101:2013",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-ST-F101:2017\n(Amended 2017) | DNV-ST-F101:2021\n(Amended 2021)",
+       "key": "DNV ST-F101",
+       "family": "DNV ST-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-OS-C401:2020 | DNV-OS-C401:2023 | DNV-OS-C401:2025",
+       "key": "DNV OS-C401",
+       "family": "DNV OS-C401",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 28,
+     "parameter": "- Fracture test\n(Fillet weld break test)",
+     "method": "- AASHTO/AWS D1.5:2015\n- AASHTO/AWS\nD1.5M/D1.5:2020\n- AASHTO/AWS\nD1.5M/D1.5:2025\n- AS 2205.4.2:2003\n- AS 2205.4.2:2003 (R2018)",
+     "standards": [
+      {
+       "raw": "AASHTO/AWS D1.5:2015 | AASHTO/AWS\nD1.5M",
+       "key": "AASHTO/AWS D1.5",
+       "family": "AASHTO/AWS D1.5",
+       "role": "หลัก",
+       "aliases": [
+        "AWS D1.5"
+       ]
+      },
+      {
+       "raw": "AS 2205.4.2:2003 | AS 2205.4.2:2003 (R2018)",
+       "key": "AS 2205.4.2",
+       "family": "AS 2205.4.2",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 29,
+     "parameter": "- Fracture test (Cont.)\n(Fillet weld break test)",
+     "method": "- ASME BPVC Section IX,\n2021\n- ASME BPVC Section IX,\n2023\n- ASME BPVC Section IX,\n2025\n- AWS B4.0:2007\n- AWS B4.0:2016\n- AWS D1.1/D1.1M:2020\n- AWS D1.1/D1.1M:2025\n- AWS D1.6/D1.6M:2007\n- AWS D1.6/D1.6M:2017\n- BS EN 1320:1997\n- EN 1320:1997\n- BS EN ISO 9017:2018\n- EN ISO 9017:2018\n- CSA W47.1:09 (reaffirmed\n2014)\n- CSA W47.1:2019\n- CSA W47.1:09 (reaffirmed\n2024)\n- CSA W47.1:2025",
+     "standards": [
+      {
+       "raw": "ASME BPVC Section IX",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS B4.0:2007 | AWS B4.0:2016",
+       "key": "AWS B4.0",
+       "family": "AWS B4.0",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.1/D1.1M:2020 | AWS D1.1/D1.1M:2025",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.6/D1.6M:2007 | AWS D1.6/D1.6M:2017",
+       "key": "AWS D1.6",
+       "family": "AWS D1.6",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 1320:1997",
+       "key": "BS EN 1320",
+       "family": "BS EN 1320",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1320"
+       ]
+      },
+      {
+       "raw": "EN 1320:1997",
+       "key": "EN 1320",
+       "family": "EN 1320",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 9017:2018",
+       "key": "BS EN ISO 9017",
+       "family": "BS EN ISO 9017",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 9017",
+        "ISO 9017"
+       ]
+      },
+      {
+       "raw": "EN ISO 9017:2018",
+       "key": "EN ISO 9017",
+       "family": "EN ISO 9017",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 9017"
+       ]
+      },
+      {
+       "raw": "CSA W47.1:09 (reaffirmed\n2014) | CSA W47.1:2019 | CSA W47.1:09 (reaffirmed\n2024) | CSA W47.1:2025",
+       "key": "CSA W47.1",
+       "family": "CSA W47.1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 30,
+     "parameter": "- Nick break test",
+     "method": "- API STANDARD 1104\nTWENTIETH FIRST EDITION,\nSEPTEMBER 2013 ERRTA 3,\nJULY 2014 Addendum 2,\nMay 2016\n- API STANDARD 1104\nTWENTY-SECOND EDITION,\nJULY 2021\n- API STANDARD 1104\nTWENTY-SECOND EDITION,\nJULY 2021 ERRATA 1,\nSEPTEMBER 2023\n- AS 2205.4.1-2003\n- AS 2205.4.1-2003 (R2018)\n- AS/NZS 2205.4.1:2019\n- AWS B4.0:2007\n- AWS B4.0:2016",
+     "standards": [
+      {
+       "raw": "API STANDARD 1104",
+       "key": "API 1104",
+       "family": "API 1104",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 2205.4.1-2003 | AS 2205.4.1-2003 (R2018)",
+       "key": "AS 2205.4.1",
+       "family": "AS 2205.4.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 2205.4.1:2019",
+       "key": "AS/NZS 2205.4.1",
+       "family": "AS/NZS 2205",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS B4.0:2007 | AWS B4.0:2016",
+       "key": "AWS B4.0",
+       "family": "AWS B4.0",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 30,
+     "parameter": "- Microetching of metals and\nalloys",
+     "method": "- ASTM E407-07 (Reapproved\n2015) •1\n- ASTM E407-23",
+     "standards": [
+      {
+       "raw": "ASTM E407-07 (Reapproved\n2015) | ASTM E407-23",
+       "key": "ASTM E407",
+       "family": "ASTM E407",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 31,
+     "parameter": "- Qualitative analysis of\nstructure by optical\nmicroscope\n•Microstructure analysis",
+     "method": "- ASM Handbook Volume 9\nMetallography and\nMicrostucture:2004",
+     "standards": [
+      {
+       "raw": "ASM Handbook Volume 9",
+       "key": "ASM Handbook 9",
+       "family": "ASM Handbook 9",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 31,
+     "parameter": "- Determining volume fraction\nby systematic manual point\ncount",
+     "method": "- ASTM E562-2019\n- ASTM E562-19e1\n- BS EN ISO 17781:2017\n- EN ISO 17781:2017",
+     "standards": [
+      {
+       "raw": "ASTM E562-2019 | ASTM E562-19",
+       "key": "ASTM E562",
+       "family": "ASTM E562",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 17781:2017",
+       "key": "BS EN ISO 17781",
+       "family": "BS EN ISO 17781",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 17781",
+        "ISO 17781"
+       ]
+      },
+      {
+       "raw": "EN ISO 17781:2017",
+       "key": "EN ISO 17781",
+       "family": "EN ISO 17781",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 17781"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 31,
+     "parameter": "- Determining average grain size",
+     "method": "- ASTM E112-13 by\nPlanimetric procedure\n- ASTM E112-13 (2021) by\nPlanimetric procedure\n- ASTM E112-24 by\nPlanimetric procedure\n- ASTM E112-25 by\nPlanimetric procedure\n- AS 1733-1976 by\nPlanimetic method and\ncomparison method\n(exclude at x75)\n- AS 1733-1976 (R2018) by\nPlanimetic method and\ncomparison method\n(exclude at x75)",
+     "standards": [
+      {
+       "raw": "ASTM E112-13 | ASTM E112-13 (2021) | ASTM E112-24 | ASTM E112-25",
+       "key": "ASTM E112",
+       "family": "ASTM E112",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1733-1976 | AS 1733-1976 (R2018)",
+       "key": "AS 1733",
+       "family": "AS 1733",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 32,
+     "parameter": "- Field metallographic replicas",
+     "method": "- ASTM E1351-01\n(Reapproved 2012)\n- ASTM E1351-01\n(Reapproved 2020)",
+     "standards": [
+      {
+       "raw": "ASTM E1351-01\n(Reapproved 2012) | ASTM E1351-01\n(Reapproved 2020)",
+       "key": "ASTM E1351",
+       "family": "ASTM E1351",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 32,
+     "parameter": "- Intergranular corrosion test",
+     "method": "- ASTM A262-17 Practice E\n- ASTM A262-15 (2021)\nPractice E\n- ASTM G28-02 (Reapproved\n2015)\n- ASTM G28-22\n- ASTM G28-24\n- BS EN ISO 3651-2:1998\nMethod A\n- EN ISO 3651-2:1998\nMethod A",
+     "standards": [
+      {
+       "raw": "ASTM A262-17 | ASTM A262-15 (2021)",
+       "key": "ASTM A262",
+       "family": "ASTM A262",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM G28-02 (Reapproved\n2015) | ASTM G28-22 | ASTM G28-24",
+       "key": "ASTM G28",
+       "family": "ASTM G28",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 3651-2:1998",
+       "key": "BS EN ISO 3651-2",
+       "family": "BS EN ISO 3651",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 3651-2",
+        "ISO 3651-2"
+       ]
+      },
+      {
+       "raw": "EN ISO 3651-2:1998",
+       "key": "EN ISO 3651-2",
+       "family": "EN ISO 3651",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 3651-2"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 32,
+     "parameter": "- Pitting corrosion test\n(Ferric chloride corrosion test)",
+     "method": "- ASTM A923-22 Method C\n- ASTM A923-23 Method C\n- ASTM A923-25 Method C\n- ASTM A923-22 Method A\n- ASTM A923-23 Method A\n- ASTM A923-25 Method A\n- ASTM G48-11 Method A",
+     "standards": [
+      {
+       "raw": "ASTM A923-22 | ASTM A923-23 | ASTM A923-25",
+       "key": "ASTM A923",
+       "family": "ASTM A923",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM G48-11",
+       "key": "ASTM G48",
+       "family": "ASTM G48",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 33,
+     "parameter": "- Pitting corrosion test\n(Ferric chloride corrosion test)\n(Cont.)",
+     "method": "- ASTM G48-11 (Reapproved\n2015) Method A\n- ASTM G48-11 (Reapproved\n2020) •1 Method A\n- ASTM G48-25 Method A\n- BS EN ISO 17781:2017\n- EN ISO 17781:2017",
+     "standards": [
+      {
+       "raw": "ASTM G48-11 (Reapproved\n2015) | ASTM G48-11 (Reapproved\n2020) | ASTM G48-25",
+       "key": "ASTM G48",
+       "family": "ASTM G48",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 17781:2017",
+       "key": "BS EN ISO 17781",
+       "family": "BS EN ISO 17781",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 17781",
+        "ISO 17781"
+       ]
+      },
+      {
+       "raw": "EN ISO 17781:2017",
+       "key": "EN ISO 17781",
+       "family": "EN ISO 17781",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 17781"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 33,
+     "parameter": "- Macrostructure analysis",
+     "method": "- AS 2205.5.1:2003\n- AS 2205.5.1:2003 (R2018)\n- AS/NZS 2205.5.1:2019\n- AS/NZS 2205.5.1:2024\n- ASME BPVC Section IX,\n2021\n- ASME BPVC Section IX,\n2023\n- ASME BPVC Section IX,\n2025\n- ASTM E340-15\n- ASTM E340-23\n- ASTM E381:2017\n- ASTM E381:2020",
+     "standards": [
+      {
+       "raw": "AS 2205.5.1:2003 | AS 2205.5.1:2003 (R2018)",
+       "key": "AS 2205.5.1",
+       "family": "AS 2205.5.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 2205.5.1:2019 | AS/NZS 2205.5.1:2024",
+       "key": "AS/NZS 2205.5.1",
+       "family": "AS/NZS 2205",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME BPVC Section IX",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E340-15 | ASTM E340-23",
+       "key": "ASTM E340",
+       "family": "ASTM E340",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E381:2017 | ASTM E381:2020",
+       "key": "ASTM E381",
+       "family": "ASTM E381",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 34,
+     "parameter": "- Macrostructure analysis (Cont.)",
+     "method": "- ASTM E381-22\n- AWS D1.1/D1.1M:2020\n- AWS D1.1/D1.1M:2025\n- BS EN 1321:1997\n- EN 1321:1997\n- BS EN ISO 15614-1:2004\n+A2:2012\n- BS EN ISO 15614-1:2017\n- BS EN ISO 15614-1:2017\n+A1:2019\n- EN ISO 15614-1:2017\n+A1:2019\n- BS EN ISO 17639:2013\n- BS EN ISO 17639:2022\n- EN ISO 17639:2013\n- EN ISO 17639:2022\n- CSA W47.1:09 (reaffirmed\n2014)\n- CSA W47.1:2019\n- CSA W47.1:09 (reaffirmed\n2024)\n- CSA W47.1:2025\n- DNV-OS-F101:2012\n- DNV-OS-F101:2013\n- DNVGL-ST-F101:2017\n(Amended 2017)\n- DNV-ST-F101:2021\n(Amended 2021)",
+     "standards": [
+      {
+       "raw": "ASTM E381-22",
+       "key": "ASTM E381",
+       "family": "ASTM E381",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.1/D1.1M:2020 | AWS D1.1/D1.1M:2025",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 1321:1997",
+       "key": "BS EN 1321",
+       "family": "BS EN 1321",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1321"
+       ]
+      },
+      {
+       "raw": "EN 1321:1997",
+       "key": "EN 1321",
+       "family": "EN 1321",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 15614-1:2004\n+A2:2012 | BS EN ISO 15614-1:2017 | BS EN ISO 15614-1:2017\n+A1:2019",
+       "key": "BS EN ISO 15614-1",
+       "family": "BS EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 15614-1",
+        "ISO 15614-1"
+       ]
+      },
+      {
+       "raw": "EN ISO 15614-1:2017\n+A1:2019",
+       "key": "EN ISO 15614-1",
+       "family": "EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 15614-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 17639:2013 | BS EN ISO 17639:2022",
+       "key": "BS EN ISO 17639",
+       "family": "BS EN ISO 17639",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 17639",
+        "ISO 17639"
+       ]
+      },
+      {
+       "raw": "EN ISO 17639:2013 | EN ISO 17639:2022",
+       "key": "EN ISO 17639",
+       "family": "EN ISO 17639",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 17639"
+       ]
+      },
+      {
+       "raw": "CSA W47.1:09 (reaffirmed\n2014) | CSA W47.1:2019 | CSA W47.1:09 (reaffirmed\n2024) | CSA W47.1:2025",
+       "key": "CSA W47.1",
+       "family": "CSA W47.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-F101:2012 | DNV-OS-F101:2013",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-ST-F101:2017\n(Amended 2017) | DNV-ST-F101:2021\n(Amended 2021)",
+       "key": "DNV ST-F101",
+       "family": "DNV ST-F101",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "- Ferrite content",
+     "method": "- W-18-05-01 by using\nFeritscope",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "W-18-05-01 by using\nFeritscope",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "- Chemical composition",
+     "method": "- ASTM E415-17",
+     "standards": [
+      {
+       "raw": "ASTM E415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "•Aluminium\n0.014% to 0.093% by weight",
+     "method": "- ASTM E415-21",
+     "standards": [
+      {
+       "raw": "ASTM E415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "•Boron\n0.000 4% to 0.000 7% by\nweight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "•Carbon\n0.02% to 1.10% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "•Chromium\n0.037% to 2.09% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "•Cobalt\n0.006% to 0.20% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "•Copper\n0.082% to 0.50% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "•Manganese\n0.31% to 1.19% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "•Molybdenum\n0.007% to 0.788% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "•Nickel\n0.064% to 4.13% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "- Chemical composition (Cont.)",
+     "method": "- ASTM E415-17",
+     "standards": [
+      {
+       "raw": "ASTM E415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "•Niobium\n0.003% to 0.12% by weight",
+     "method": "- ASTM E415-21",
+     "standards": [
+      {
+       "raw": "ASTM E415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "•Nitrogen\n0.009 6% to 0.023 2% by\nweight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "•Phosphorous\n0.006% to 0.085% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "•Silicon\n0.023% to 1.54% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "•Sulfur\n0.01% to 0.055% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "•Tin\n0.005% to 0.047% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "•Titanium\n0.002% to 0.2% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "•Vanadium\n0.008% to 0.3% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "- Chemical composition (Cont.)",
+     "method": "- JIS G1253:2013",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "•Aluminium\n0.014% to 1.136% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "•Boron\n0.000 3% to 0.01% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "•Carbon\n0.007% to 1.17% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "•Chromium\n0.037% to 2.09% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "•Cobalt\n0.004% to 0.470% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "•Copper\n0.082% to 0.89% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "•Manganese\n0.31% to 1.19% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "•Molybdenum\n0.006% to 0.788% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "•Nickel\n0.064% to 4.13% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "•Niobium\n0.001% to 0.322% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "•Nitrogen\n0.007 6% to 0.023 2% by\nweight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "- Chemical composition (Cont.)",
+     "method": "- JIS G1253:2013",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "•Phosphorous\n0.004% to 0.090 0% by\nweight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "•Silicon\n0.023% to 2.27% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "•Sulfur\n0.010% to 0.082 1% by\nweight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "•Tin\n0.002% to 0.047% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "•Titanium\n0.002% to 0.260% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "•Vanadium\n0.008% to 0.76% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "•Tungsten\n0.016% to 1.48% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 38,
+     "parameter": "•Zirconium\n0.001% to 0.004% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "AASHTO/AWS D1.5",
+     "family": "AASHTO/AWS D1.5",
+     "role": "หลัก",
+     "aliases": [
+      "AWS D1.5"
+     ]
+    },
+    {
+     "key": "API 1104",
+     "family": "API 1104",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.2.1",
+     "family": "AS 2205.2.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.2.2",
+     "family": "AS 2205.2.2",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME BPVC IX",
+     "family": "ASME BPVC IX",
+     "role": "หลัก"
+    },
+    {
+     "key": "AWS B4.0",
+     "family": "AWS B4.0",
+     "role": "หลัก"
+    },
+    {
+     "key": "AWS D1.1",
+     "family": "AWS D1.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "AWS D1.6",
+     "family": "AWS D1.6",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 895",
+     "family": "BS EN 895",
+     "role": "หลัก",
+     "aliases": [
+      "EN 895"
+     ]
+    },
+    {
+     "key": "EN 895",
+     "family": "EN 895",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 4136",
+     "family": "BS EN ISO 4136",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 4136",
+      "ISO 4136"
+     ]
+    },
+    {
+     "key": "EN ISO 4136",
+     "family": "EN ISO 4136",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 4136"
+     ]
+    },
+    {
+     "key": "BS EN ISO 15614-1",
+     "family": "BS EN ISO 15614",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 15614-1",
+      "ISO 15614-1"
+     ]
+    },
+    {
+     "key": "EN ISO 15614-1",
+     "family": "EN ISO 15614",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 15614-1"
+     ]
+    },
+    {
+     "key": "CSA W47.1",
+     "family": "CSA W47.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "DNV OS-C401",
+     "family": "DNV OS-C401",
+     "role": "หลัก"
+    },
+    {
+     "key": "DNV OS-F101",
+     "family": "DNV OS-F101",
+     "role": "หลัก"
+    },
+    {
+     "key": "DNV ST-F101",
+     "family": "DNV ST-F101",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E190",
+     "family": "ASTM E190",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 5173",
+     "family": "BS EN ISO 5173",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 5173",
+      "ISO 5173"
+     ]
+    },
+    {
+     "key": "EN ISO 5173",
+     "family": "EN ISO 5173",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 5173"
+     ]
+    },
+    {
+     "key": "ISO 5173",
+     "family": "ISO 5173",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.3.1",
+     "family": "AS 2205.3.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 2205.3.1",
+     "family": "AS/NZS 2205",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 910",
+     "family": "BS EN 910",
+     "role": "หลัก",
+     "aliases": [
+      "EN 910"
+     ]
+    },
+    {
+     "key": "EN 910",
+     "family": "EN 910",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.6.1",
+     "family": "AS 2205.6.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E92",
+     "family": "ASTM E92",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E384",
+     "family": "ASTM E384",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 1043-1",
+     "family": "BS EN 1043",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1043-1"
+     ]
+    },
+    {
+     "key": "BS EN ISO 9015-1",
+     "family": "BS EN ISO 9015",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 9015-1",
+      "ISO 9015-1"
+     ]
+    },
+    {
+     "key": "EN ISO 9015-1",
+     "family": "EN ISO 9015",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 9015-1"
+     ]
+    },
+    {
+     "key": "ASTM E10",
+     "family": "ASTM E10",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E18",
+     "family": "ASTM E18",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.7.1",
+     "family": "AS 2205.7.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME BPVC VIII",
+     "family": "ASME BPVC VIII",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME B31.1",
+     "family": "ASME B31.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME B31.3",
+     "family": "ASME B31.3",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E23",
+     "family": "ASTM E23",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 148-1",
+     "family": "BS EN ISO 148",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 148-1",
+      "ISO 148-1"
+     ]
+    },
+    {
+     "key": "EN ISO 148-1",
+     "family": "EN ISO 148",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 148-1"
+     ]
+    },
+    {
+     "key": "BS EN ISO 9016",
+     "family": "BS EN ISO 9016",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 9016",
+      "ISO 9016"
+     ]
+    },
+    {
+     "key": "EN ISO 9016",
+     "family": "EN ISO 9016",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 9016"
+     ]
+    },
+    {
+     "key": "BS EN 875",
+     "family": "BS EN 875",
+     "role": "หลัก",
+     "aliases": [
+      "EN 875"
+     ]
+    },
+    {
+     "key": "EN 875",
+     "family": "EN 875",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.4.2",
+     "family": "AS 2205.4.2",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 1320",
+     "family": "BS EN 1320",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1320"
+     ]
+    },
+    {
+     "key": "EN 1320",
+     "family": "EN 1320",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 9017",
+     "family": "BS EN ISO 9017",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 9017",
+      "ISO 9017"
+     ]
+    },
+    {
+     "key": "EN ISO 9017",
+     "family": "EN ISO 9017",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 9017"
+     ]
+    },
+    {
+     "key": "AS 2205.4.1",
+     "family": "AS 2205.4.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 2205.4.1",
+     "family": "AS/NZS 2205",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E407",
+     "family": "ASTM E407",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASM Handbook 9",
+     "family": "ASM Handbook 9",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E562",
+     "family": "ASTM E562",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 17781",
+     "family": "BS EN ISO 17781",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 17781",
+      "ISO 17781"
+     ]
+    },
+    {
+     "key": "EN ISO 17781",
+     "family": "EN ISO 17781",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 17781"
+     ]
+    },
+    {
+     "key": "ASTM E112",
+     "family": "ASTM E112",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1733",
+     "family": "AS 1733",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1351",
+     "family": "ASTM E1351",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A262",
+     "family": "ASTM A262",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM G28",
+     "family": "ASTM G28",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 3651-2",
+     "family": "BS EN ISO 3651",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 3651-2",
+      "ISO 3651-2"
+     ]
+    },
+    {
+     "key": "EN ISO 3651-2",
+     "family": "EN ISO 3651",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 3651-2"
+     ]
+    },
+    {
+     "key": "ASTM A923",
+     "family": "ASTM A923",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM G48",
+     "family": "ASTM G48",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.5.1",
+     "family": "AS 2205.5.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 2205.5.1",
+     "family": "AS/NZS 2205",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E340",
+     "family": "ASTM E340",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E381",
+     "family": "ASTM E381",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 1321",
+     "family": "BS EN 1321",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1321"
+     ]
+    },
+    {
+     "key": "EN 1321",
+     "family": "EN 1321",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 17639",
+     "family": "BS EN ISO 17639",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 17639",
+      "ISO 17639"
+     ]
+    },
+    {
+     "key": "EN ISO 17639",
+     "family": "EN ISO 17639",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 17639"
+     ]
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. เหล็กเส้นกลม\n(Round bars)",
+   "page": 39,
+   "rows": [
+    {
+     "page": 39,
+     "parameter": "- มวลต่อเมตร\n(Unit mass)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "- ความยาว\n(Length)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "- สมบัติในการดึง\n(Tensile properties)\n•ความต้านแรงดึง\n(Tensile strength)\n•ความต้านแรงดึงที่จุดคราก\n(Yield strength)\n•ความยืด\n(Elongation)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "- การดัดโค้ง\n(Bend test)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "•คาร์บอน\n0.007% ถึง 1.17% โดยน้ำหนัก\n(Carbon\n0.007% to 1.17% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 39,
+     "parameter": "•อะลูมิเนียม\n0.014% ถึง 1.136% โดยน้ำหนัก\n(Aluminium\n0.014% to 1.136% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 20",
+     "family": "TIS 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. เหล็กเส้นกลม (Round bars)",
+   "page": 40,
+   "rows": [
+    {
+     "page": 40,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 40,
+     "parameter": "•โครเมียม\n0.037% ถึง 2.09% โดยน้ำหนัก\n(Chromium\n0.037% to 2.09% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 40,
+     "parameter": "•โคบอลต์\n0.004% ถึง 0.470% โดยน้ำหนัก\n(Cobalt\n0.004% to 0.470% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 40,
+     "parameter": "•ทองแดง\n0.082% ถึง 0.89% โดยน้ำหนัก\n(Copper\n0.082% to 0.89% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 40,
+     "parameter": "•แมงกานีส\n0.31% ถึง 1.19% โดยน้ำหนัก\n(Manganese\n0.31% to 1.19% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 40,
+     "parameter": "•โมลิบดีนัม\n0.006% ถึง 1.039% โดยน้ำหนัก\n(Molybdenum\n0.006% to 1.039% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 41,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 41,
+     "parameter": "•นิกเกิล\n0.064% ถึง 4.13% โดยน้ำหนัก\n(Nickel\n0.064% to 4.13% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 41,
+     "parameter": "•ไนโอเบียม\n0.001% ถึง 0.322% โดยน้ำหนัก\n(Niobium\n0.001% to 0.322% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 41,
+     "parameter": "•ฟอสฟอรัส\n0.004% ถึง 0.090 0% โดย\nน้ำหนัก\n(Phosphorous\n0.004% to 0.090 0% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 41,
+     "parameter": "•ซิลิคอน\n0.023% ถึง 2.27% โดยน้ำหนัก\n(Silicon\n0.023% to 2.27% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 41,
+     "parameter": "•กำมะถัน\n0.010% ถึง 0.082 1% โดย\nน้ำหนัก\n(Sulfur\n0.010% to 0.082 1% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 42,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 42,
+     "parameter": "•ไทเทเนียม\n0.002% ถึง 0.260% โดยน้ำหนัก\n(Titanium\n0.002% to 0.260% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 42,
+     "parameter": "•วาเนเดียม\n0.008% ถึง 0.76% โดยน้ำหนัก\n(Vanadium\n0.008% to 0.76% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 42,
+     "parameter": "•โบรอน\n0.000 3% ถึง 0.01% โดย\nน้ำหนัก\n(Boron\n0.000 3% to 0.01% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 42,
+     "parameter": "•ทังสเตน\n0.016% ถึง 1.48% โดยน้ำหนัก\n(Tungsten\n0.016% to 1.48% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 20",
+     "family": "TIS 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กข้ออ้อย\n(Deformed bars)",
+   "page": 43,
+   "rows": [
+    {
+     "page": 43,
+     "parameter": "- มวลต่อเมตร\n(Unit mass)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 43,
+     "parameter": "- ช่วงระหว่างบั้ง ส่วนสูงของบั้งและ\nความกว้างของครีบ หรือช่องว่าง\n(Interval between knots, Height of knot\nand Clearance between knots)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 43,
+     "parameter": "- ความยาวของเหล็กข้ออ้อย\n(Length)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 43,
+     "parameter": "- มุมระหว่างบั้งกับแกนของเหล็กข้อ\nอ้อย\n(Angle between knot and axial line)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 43,
+     "parameter": "- สมบัติการดึง\n(Tensile properties)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 43,
+     "parameter": "•ความต้านแรงดึง\n(Tensile strength)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 43,
+     "parameter": "•ความต้านแรงดึงที่จุดคราก\n(Yield strength)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 43,
+     "parameter": "•ความยืด\n(Elongation)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 43,
+     "parameter": "- การดัดโค้ง\n(Bend test)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 24",
+     "family": "TIS 24",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กข้ออ้อย (Deformed bars)",
+   "page": 44,
+   "rows": [
+    {
+     "page": 44,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 44,
+     "parameter": "•อะลูมิเนียม\n0.014% ถึง 1.136% โดยน้ำหนัก\n(Aluminium\n0.014% to 1.136% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 44,
+     "parameter": "•คาร์บอน\n0.007% ถึง 1.17% โดยน้ำหนัก\n(Carbon\n0.007% to 1.17% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 44,
+     "parameter": "•โครเมียม\n0.037% ถึง 2.09% โดยน้ำหนัก\n(Chromium\n0.037% to 2.09% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 44,
+     "parameter": "•โคบอลต์\n0.004% ถึง 0.470% โดยน้ำหนัก\n(Cobalt\n0.004% to 0.470% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 44,
+     "parameter": "•ทองแดง\n0.082% ถึง 0.89% โดยน้ำหนัก\n(copper\n0.082% to 0.89% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 44,
+     "parameter": "•แมงกานีส\n0.31% ถึง 1.19% โดยน้ำหนัก\n(Manganese\n0.31% to 1.19% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 45,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 45,
+     "parameter": "•โมลิบดีนัม\n0.006% ถึง 0.788% โดยน้ำหนัก\n(Molybdenum\n0.006% to 0.788% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 45,
+     "parameter": "•นิกเกิล\n0.064% ถึง 4.13% โดยน้ำหนัก\n(Nickel\n0.064% to 4.13% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 45,
+     "parameter": "•ไนโอเบียม\n0.001% ถึง 0.322% โดยน้ำหนัก\n(Niobium\n0.001% to 0.322% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 45,
+     "parameter": "•ฟอสฟอรัส\n0.004% ถึง 0.090 0% โดย\nน้ำหนัก\n(Phosphorous\n0.004% to 0.090 0% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 45,
+     "parameter": "•ซิลิคอน\n0.023% ถึง 2.27% โดยน้ำหนัก\n(Silicon\n0.023% to 2.27% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 45,
+     "parameter": "•กำมะถัน\n0.010% ถึง 0.082 1% โดย\nน้ำหนัก\n(Sulfur\n0.010% to 0.082 1% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 46,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 46,
+     "parameter": "•ไทเทเนียม\n0.002% ถึง 0.260% โดยน้ำหนัก\n(Titanium\n0.002% to 0.260% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 46,
+     "parameter": "•วาเนเดียม\n0.008% ถึง 0.76% โดยน้ำหนัก\n(Vanadium\n0.008% to 0.76% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 46,
+     "parameter": "•โบรอน\n0.0003% ถึง 0.01% โดยน้ำหนัก\n(Boron\n0.0003% to 0.01% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 46,
+     "parameter": "•ทังสเตน\n0.016% ถึง 1.48% โดยน้ำหนัก\n(Tungsten\n0.016% to 1.48% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 24",
+     "family": "TIS 24",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. เหล็กกล้าทรงแบนรีดร้อนสำหรับ\nงานโครงสร้างทั่วไป\n(Hot-rolled flat steel for general\nstructure)",
+   "page": 47,
+   "rows": [
+    {
+     "page": 47,
+     "parameter": "- รูปร่างและมิติ\n(Shape and dimensions)",
+     "method": "- มอก. 1479-2558\n(TIS 1479-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 1479-2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 47,
+     "parameter": "- สมบัติทางกล\n(Mechanical properties)",
+     "method": "- มอก. 1479-2566\n(TIS 1479-2566 (2023))",
+     "standards": [
+      {
+       "raw": "มอก. 1479-2566 | TIS 1479-2566 (2023)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 47,
+     "parameter": "•ความเค้นคราก\n(Yield strength)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 47,
+     "parameter": "•ความต้านแรงดึง\n(Tensile strength)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 47,
+     "parameter": "•ความยืด\n(Elongation)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 47,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)",
+     "method": "- มอก. 1479-2558\n(TIS 1479-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 1479-2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 47,
+     "parameter": "•คาร์บอน\n0.007% ถึง 1.17% โดยน้ำหนัก\n(Carbon\n0.007% to 1.17% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)\n- มอก. 1479-2566\n(TIS 1479-2566 (2023))\nอ้างอิงถึง JIS G1253:2013",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 1479-2566 | TIS 1479-2566 (2023)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 47,
+     "parameter": "•แมงกานีส\n0.31% ถึง 1.19% โดยน้ำหนัก\n(Manganese\n0.31% to 1.19% by weight)",
+     "method": "(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 47,
+     "parameter": "•ฟอสฟอรัส\n0.004% ถึง 0.090 0% โดย\nน้ำหนัก\n(Phosphorous\n0.004% to 0.090 0% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 48,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)",
+     "method": "- มอก. 1479-2558\n(TIS 1479-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 1479-2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 48,
+     "parameter": "•กำมะถัน\n0.010% ถึง 0.082 1% โดย\nน้ำหนัก\n(Sulfur\n0.010% to 0.082 1% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)\n- มอก. 1479-2566\n(TIS 1479-2566 (2023))\nอ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 1479-2566 | TIS 1479-2566 (2023)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 48,
+     "parameter": "•ทองแดง\n0.082% ถึง 0.89% โดยน้ำหนัก\n(Copper\n0.082% to 0.89% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 48,
+     "parameter": "•นิกเกิล\n0.064% ถึง 4.13% โดยน้ำหนัก\n(Nickel\n0.064% to 4.13% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 48,
+     "parameter": "•โมลิบดีนัม\n0.006% ถึง 0.788% โดยน้ำหนัก\n(Molybdenum\n0.006% to 0.788% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 48,
+     "parameter": "•โบรอน\n0.000 3% ถึง 0.01% โดย\nน้ำหนัก\n(Boron\n0.000 3% to 0.01% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 49,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1479",
+     "family": "TIS 1479",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. เหล็กกล้าทรงแบนรีดร้อนสำหรับงาน\nโครงสร้างเชื่อมประกอบ\n(Hot-rolled flat steel for welded structure)",
+   "page": 49,
+   "rows": [
+    {
+     "page": 49,
+     "parameter": "- รูปร่างและมิติ\n(Shape and dimensions)",
+     "method": "- มอก. 1499-2563\n(TIS 1499-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 1499-2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 49,
+     "parameter": "- สมบัติทางกล\n(Mechanical properties)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 49,
+     "parameter": "•ความเค้นครากบน\n(Yield strength)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 49,
+     "parameter": "•ความต้านแรงดึง\n(Tensile strength)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 49,
+     "parameter": "•ความยืด\n(Elongation)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 49,
+     "parameter": "•การกระแทกชาร์ปี้\n(Impact test)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 49,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)",
+     "method": "- มอก. 1499-2563\n(TIS 1499-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 1499-2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 49,
+     "parameter": "•คาร์บอน\n0.007% ถึง 1.17% โดยน้ำหนัก\n(Carbon\n0.007% to 1.17% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 49,
+     "parameter": "•ซิลิคอน\n0.023% ถึง 2.27% โดยน้ำหนัก\n(Silicon\n0.023% to 2.27% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 49,
+     "parameter": "•แมงกานีส\n0.31% ถึง 1.19% โดยน้ำหนัก\n(Manganese\n0.31% to 1.19% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 50,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 50,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition) (Cont.)",
+     "method": "- มอก. 1499-2563\n(TIS 1499-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 1499-2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 50,
+     "parameter": "•ฟอสฟอรัส\n0.004% ถึง 0.090 0% โดย\nน้ำหนัก\n(Phosphorous\n0.004% to 0.090 0% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 50,
+     "parameter": "•กำมะถัน\n0.010% ถึง 0.082 1% โดย\nน้ำหนัก\n(Sulfur\n0.010% to 0.082 1% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1499",
+     "family": "TIS 1499",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "7. Stainless steels",
+   "page": 50,
+   "rows": [
+    {
+     "page": 50,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)",
+     "method": "- ASTM E1086-22",
+     "standards": [
+      {
+       "raw": "ASTM E1086-22",
+       "key": "ASTM E1086",
+       "family": "ASTM E1086",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 50,
+     "parameter": "•Carbon\n0.01% to 0.24% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 50,
+     "parameter": "•Silicon\n0.02% to 0.90% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 50,
+     "parameter": "•Manganese\n0.018% to 2.017% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 50,
+     "parameter": "•Phosphorus\n0.005 3% to 0.074% by\nweight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 51,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 51,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)",
+     "method": "- ASTM E1086-22",
+     "standards": [
+      {
+       "raw": "ASTM E1086-22",
+       "key": "ASTM E1086",
+       "family": "ASTM E1086",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 51,
+     "parameter": "•Sulfur\n0.004% to 0.065% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 51,
+     "parameter": "•Chromium\n17.00% to 22.77% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 51,
+     "parameter": "•Molybdenum\n0.01% to 3.00% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 51,
+     "parameter": "•Copper\n0.01% to 0.30% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 51,
+     "parameter": "•Nickel\n7.5% to 13.00% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1086",
+     "family": "ASTM E1086",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Iron and steel and weld\ntest coupon of metal",
+   "page": 52,
+   "rows": [
+    {
+     "page": 52,
+     "parameter": "- Ferrite content",
+     "method": "- W-18-05-01 by using\nFeritscope",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "W-18-05-01 by using\nFeritscope",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 52,
+     "parameter": "- Field metallographic replicas",
+     "method": "- ASTM E1351-01\n(Reapproved 2012)\n- ASTM E1351-01\n(Reapproved 2020)",
+     "standards": [
+      {
+       "raw": "ASTM E1351-01\n(Reapproved 2012) | ASTM E1351-01\n(Reapproved 2020)",
+       "key": "ASTM E1351",
+       "family": "ASTM E1351",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 52,
+     "parameter": "- Chemical composition (PMI)",
+     "method": "- ASTM E415-17",
+     "standards": [
+      {
+       "raw": "ASTM E415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 52,
+     "parameter": "•Aluminium\n0.014% to 0.093% by weight",
+     "method": "- ASTM E415-21",
+     "standards": [
+      {
+       "raw": "ASTM E415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 52,
+     "parameter": "•Boron\n0.000 4% to 0.000 7% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 52,
+     "parameter": "•Carbon\n0.02% to 1.10% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 52,
+     "parameter": "•Chromium\n0.037% to 2.09% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 52,
+     "parameter": "•Cobalt\n0.006% to 0.20% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 52,
+     "parameter": "•Copper\n0.082% to 0.5% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 53,
+     "parameter": "- Chemical composition (PMI) (Cont.)",
+     "method": "- ASTM E415-17",
+     "standards": [
+      {
+       "raw": "ASTM E415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 53,
+     "parameter": "•Manganese\n0.31% to 1.19% by weight",
+     "method": "- ASTM E415-21",
+     "standards": [
+      {
+       "raw": "ASTM E415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 53,
+     "parameter": "•Molybdenum\n0.007% to 0.788% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 53,
+     "parameter": "•Nickel\n0.064% to 4.13% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 53,
+     "parameter": "•Niobium\n0.003% to 0.12% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 53,
+     "parameter": "•Nitrogen\n0.009 6% to 0.023 2% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 53,
+     "parameter": "•Phosphorous\n0.006% to 0.085% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 53,
+     "parameter": "•Silicon\n0.023% to 1.54% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 53,
+     "parameter": "•Sulfur\n0.01% to 0.055% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 53,
+     "parameter": "•Tin\n0.005% to 0.047% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 53,
+     "parameter": "•Titanium\n0.002% to 0.2% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 53,
+     "parameter": "•Vanadium\n0.008% to 0.3% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 54,
+     "parameter": "- Chemical composition (PMI)",
+     "method": "- JIS G1253:2013",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 54,
+     "parameter": "•Aluminium\n0.014% to 1.136% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 54,
+     "parameter": "•Carbon\n0.007% to 1.17% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 54,
+     "parameter": "•Chromium\n0.037% to 2.09% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 54,
+     "parameter": "•Cobalt\n0.004% to 0.470% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 54,
+     "parameter": "•Copper\n0.082% to 0.89% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 54,
+     "parameter": "•Manganese\n0.31% to 1.19% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 54,
+     "parameter": "•Molybdenum\n0.006% to 1.039% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 54,
+     "parameter": "•Nickel\n0.064% to 4.13% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 55,
+     "parameter": "- Chemical composition (PMI) (Cont.)",
+     "method": "- JIS G1253:2013",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 55,
+     "parameter": "•Niobium\n0.001% to 0.322% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 55,
+     "parameter": "•Nitrogen\n0.007 6% to 0.023 2% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 55,
+     "parameter": "•Phosphorous\n0.004% to 0.090 0% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 55,
+     "parameter": "•Silicon\n0.023% to 2.27% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 55,
+     "parameter": "•Sulfur\n0.010% to 0.082 1% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 55,
+     "parameter": "•Tin\n0.002% to 0.047% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 55,
+     "parameter": "•Titanium\n0.002% to 0.260% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 55,
+     "parameter": "•Vanadium\n0.008% to 0.76% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 55,
+     "parameter": "•Boron\n0.000 3% to 0.01% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 55,
+     "parameter": "•Tungsten\n0.016% to 1.48% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 55,
+     "parameter": "•Zirconium\n0.001% to 0.004% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1351",
+     "family": "ASTM E1351",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กเส้นกลม\n(Round bars)",
+   "page": 56,
+   "rows": [
+    {
+     "page": 56,
+     "parameter": "- มวลต่อเมตร\n(Unit mass)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 56,
+     "parameter": "- ความยาว\n(Length)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 56,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 56,
+     "parameter": "•อะลูมิเนียม\n0.014% ถึง 1.136% โดยน้ำหนัก\n(Aluminium\n0.014% to 1.136% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 56,
+     "parameter": "•คาร์บอน\n0.007% ถึง 1.17% โดยน้ำหนัก\n(Carbon\n0.007% to 1.17% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 56,
+     "parameter": "•โครเมียม\n0.037% ถึง 2.09% โดยน้ำหนัก\n(Chromium\n0.037% to 2.09% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 56,
+     "parameter": "•โคบอลต์\n0.004% ถึง 0.470% โดยน้ำหนัก\n(Cobalt\n0.004% to 0.470% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 56,
+     "parameter": "•ทองแดง\n0.082% ถึง 0.89% โดยน้ำหนัก\n(Copper\n0.082% to 0.89% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 20",
+     "family": "TIS 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กเส้นกลม (Round bars)",
+   "page": 57,
+   "rows": [
+    {
+     "page": 57,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 57,
+     "parameter": "•แมงกานีส\n0.31% ถึง 1.19% โดยน้ำหนัก\n(Manganese\n0.31% to 1.19% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 57,
+     "parameter": "•โมลีบดีนัม\n0.006% ถึง 0.788% โดยน้ำหนัก\n(Molybdenum\n0.006% to 0.788% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 57,
+     "parameter": "•นิกเกิล\n0.064% ถึง 4.13% โดยน้ำหนัก\n(Nickel\n0.064% to 4.13% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 57,
+     "parameter": "•ไนโอเบียม\n0.001% ถึง 0.322% โดยน้ำหนัก\n(Niobium\n0.001% to 0.322% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 57,
+     "parameter": "•ฟอสฟอรัส\n0.004% ถึง 0.090 0% โดยน้ำหนัก\n(Phosphorous\n0.004% to 0.090 0% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 58,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 58,
+     "parameter": "•ซิลิคอน\n0.023% ถึง 2.27% โดยน้ำหนัก\n(Silicon\n0.023% to 2.27% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 58,
+     "parameter": "•กำมะถัน\n0.010% ถึง 0.082 1% โดยน้ำหนัก\n(Sulfur\n0.010% to 0.082 1% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 58,
+     "parameter": "•ไทเทเนียม\n0.002% ถึง 0.260% โดยน้ำหนัก\n(Titanium\n0.002% to 0.260% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 58,
+     "parameter": "•วาเนเดียม\n0.008% ถึง 0.76% โดยน้ำหนัก\n(Vanadium\n0.008% to 0.76% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 58,
+     "parameter": "•โบรอน\n0.000 3% ถึง 0.01% โดยน้ำหนัก\n(Boron\n0.000 3% to 0.01% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 58,
+     "parameter": "•ทังสเตน\n0.016% ถึง 1.48% โดยน้ำหนัก\n(Tungsten\n0.016% to 1.48% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 20",
+     "family": "TIS 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. เหล็กข้ออ้อย\n(Deformed bars)",
+   "page": 59,
+   "rows": [
+    {
+     "page": 59,
+     "parameter": "- มวลต่อเมตร\n(Unit mass)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 59,
+     "parameter": "- ช่วงระหว่างบั้ง ส่วนสูงของบั้งและความ\nกว้างของครีบ หรือช่องว่าง\n(Interval between knots, Height of knot and\nclearance between knots)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 59,
+     "parameter": "- ความยาวของเหล็กข้ออ้อย\n(Length)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 59,
+     "parameter": "- มุมระหว่างบั้งกับแกนของเหล็กข้ออ้อย\n(Angle between knot and axial line)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 59,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 59,
+     "parameter": "•อะลูมิเนียม\n0.014% ถึง 1.136% โดยน้ำหนัก\n(Aluminium\n0.014% to 1.136% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 59,
+     "parameter": "•คาร์บอน\n0.007% ถึง 1.17% โดยน้ำหนัก\n(Carbon\n0.007% to 1.17% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 59,
+     "parameter": "•โครเมียม\n0.037% ถึง 2.09% โดยน้ำหนัก\n(Chromium\n0.037% to 2.09% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 24",
+     "family": "TIS 24",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. เหล็กข้ออ้อย (Deformed bars)",
+   "page": 60,
+   "rows": [
+    {
+     "page": 60,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 60,
+     "parameter": "•โคบอลต์\n0.004% ถึง 0.470% โดยน้ำหนัก\n(Cobalt\n0.004% to 0.470% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 60,
+     "parameter": "•ทองแดง\n0.082% ถึง 0.89% โดยน้ำหนัก\n(Copper\n0.082% to 0.89% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 60,
+     "parameter": "•แมงกานีส\n0.31% ถึง 1.19% โดยน้ำหนัก\n(Manganese\n0.31% to 1.19% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 60,
+     "parameter": "•โมลิบดีนัม\n0.006% ถึง 0.788% โดยน้ำหนัก\n(Molybdenum\n0.006% to 0.788% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 60,
+     "parameter": "•นิกเกิล\n0.064% ถึง 4.13% โดยน้ำหนัก\n(Nickel\n0.064% to 4.13% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 60,
+     "parameter": "•ไนโอเบียม\n0.001% ถึง 0.322% โดยน้ำหนัก\n(Niobium\n0.001% to 0.322% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 61,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 61,
+     "parameter": "•ฟอสฟอรัส\n0.004% ถึง 0.090 0% โดยน้ำหนัก\n(Phosphorous\n0.004% to 0.090 0% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 61,
+     "parameter": "•ซิลิคอน\n0.023% ถึง 2.27% โดยน้ำหนัก\n(Silicon\n0.023% to 2.27% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 61,
+     "parameter": "•กำมะถัน\n0.010% ถึง 0.082 1% โดยน้ำหนัก\n(Sulfur\n0.010% to 0.082 1% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 61,
+     "parameter": "•ไทเทเนียม\n0.002% ถึง 0.260% โดยน้ำหนัก\n(Titanium\n0.002% to 0.260% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 61,
+     "parameter": "•วาเนเดียม\n0.008% ถึง 0.76% โดยน้ำหนัก\n(Vanadium\n0.008% to 0.76% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 61,
+     "parameter": "•โบรอน\n0.000 3% ถึง 0.01% โดยน้ำหนัก\n(Boron\n0.000 3% to 0.01% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 61,
+     "parameter": "•ทังสเตน\n0.016% ถึง 1.48% โดยน้ำหนัก\n(Tungsten\n0.016% to 1.48% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 24",
+     "family": "TIS 24",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กกล้าทรงแบนรีดร้อน\nสำหรับงานโครงสร้างทั่วไป\n(Hot-rolled flat steel for general\nstructure)",
+   "page": 62,
+   "rows": [
+    {
+     "page": 62,
+     "parameter": "- รูปร่างและมิติ\n(Shape and dimensions)",
+     "method": "- มอก. 1479-2558\n(TIS 1479-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 1479-2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 62,
+     "method": "- มอก. 1479-2566\n(TIS 1479-2566 (2023))",
+     "standards": [
+      {
+       "raw": "มอก. 1479-2566 | TIS 1479-2566 (2023)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 62,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)",
+     "method": "- มอก. 1479-2558\n(TIS 1479-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 1479-2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 62,
+     "parameter": "•คาร์บอน\n0.007% ถึง 1.17% โดยน้ำหนัก\n(Carbon\n0.007% to 1.17% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)\n- มอก. 1479-2566\n(TIS 1479-2566 (2023))",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 1479-2566 | TIS 1479-2566 (2023)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 62,
+     "parameter": "•แมงกานีส\n0.31% ถึง 1.19% โดยน้ำหนัก\n(Manganese\n0.31% to 1.19% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 62,
+     "parameter": "•กำมะถัน\n0.010% ถึง 0.082 1% โดยน้ำหนัก\n(Sulfur\n0.010% to 0.082 1% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 62,
+     "parameter": "•ทองแดง\n0.082% ถึง 0.89% โดยน้ำหนัก\n(Copper\n0.082% to 0.89% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 63,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)",
+     "method": "- มอก. 1479-2558\n(TIS 1479-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 1479-2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 63,
+     "parameter": "•นิกเกิล\n0.064% ถึง 4.13% โดยน้ำหนัก\n(Nickel\n0.064% to 4.13% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)\n- มอก. 1479-2566\n(TIS 1479-2566 (2023))",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 1479-2566 | TIS 1479-2566 (2023)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 63,
+     "parameter": "•โมลิบดีนัม\n0.006% ถึง 0.788% โดยน้ำหนัก\n(Molybdenum\n0.006% to 0.788% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 63,
+     "parameter": "•โบรอน\n0.000 3 % ถึง 0.01% โดยน้ำหนัก\n(Boron\n0.000 3% to 0.01% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1479",
+     "family": "TIS 1479",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. เหล็กกล้าทรงแบนรีดร้อน\nสำหรับงานโครงสร้างเชื่อม\nประกอบ\n(Hot-rolled flat steel for weld\nstructure)",
+   "page": 64,
+   "rows": [
+    {
+     "page": 64,
+     "parameter": "- รูปร่างและมิติ\n(Shape and dimensions)",
+     "method": "- มอก. 1499-2563\n(TIS 1499-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 1499-2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 64,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)",
+     "method": "- มอก. 1499-2563\n(TIS 1499-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 1499-2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 64,
+     "parameter": "•คาร์บอน\n0.007% ถึง 1.17% โดยน้ำหนัก\n(Carbon\n0.007% to 1.17% by weight)",
+     "method": "อ้างอิงถึง JIS G1253:2013\n(Refer to JIS G1253:2013)",
+     "standards": [
+      {
+       "raw": "JIS G1253:2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 64,
+     "parameter": "•ซิลิคอน\n0.023% ถึง 2.27% โดยน้ำหนัก\n(Silicon\n0.023% to 2.27% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 64,
+     "parameter": "•แมงกานีส\n0.31% ถึง 1.19% โดยน้ำหนัก\n(Manganese\n0.31% to 1.19% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 64,
+     "parameter": "•ฟอสฟอรัส\n0.004% ถึง 0.090 0% โดยน้ำหนัก\n(Phosphorous\n0.004% to 0.090 0% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 64,
+     "parameter": "•กำมะถัน\n0.010% ถึง 0.082 1% โดยน้ำหนัก\n(Sulfur\n0.010% to 0.082 1% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1499",
+     "family": "TIS 1499",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. Stainless steels",
+   "page": 65,
+   "rows": [
+    {
+     "page": 65,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)",
+     "method": "- ASTM E1086-22",
+     "standards": [
+      {
+       "raw": "ASTM E1086-22",
+       "key": "ASTM E1086",
+       "family": "ASTM E1086",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 65,
+     "parameter": "•Carbon\n0.01% to 0.24% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 65,
+     "parameter": "•Silicon\n0.02% to 0.90% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 65,
+     "parameter": "•Manganese\n0.018% to 2.017% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 65,
+     "parameter": "•Phosphorus\n0.005 3% to 0.074% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 65,
+     "parameter": "•Sulfur\n0.004% to 0.065% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 65,
+     "parameter": "•Chromium\n17.00% to 22.77% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 65,
+     "parameter": "•Molybdenum\n0.01% to 3.00% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 65,
+     "parameter": "•Copper\n0.01% to 0.30% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 65,
+     "parameter": "•Nickel\n7.5% to 13.00% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 66,
+     "parameter": "- Ultrasonic Thickness measurement",
+     "method": "- ASME BPVC Section V –\n2021 Edition, Article 23,\nMethod SE-797\n- ASME BPVC Section V –\n2023 Edition, Article 23,\nMethod SE-797\n- ASME BPVC Section V –\n2025 Edition, Article 23,\nMethod SE-797\n- ASTM E797/E797M-15\n- ASTM E797/E797M-21",
+     "standards": [
+      {
+       "raw": "ASME BPVC Section V –\n2021 | ASME BPVC Section V –\n2023 | ASME BPVC Section V –\n2025",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E797/E797M-15 | ASTM E797/E797M-21",
+       "key": "ASTM E797",
+       "family": "ASTM E797",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 66,
+     "parameter": "- Liquid penetration examination\n•Solvent removable technique\nwith visible penetrant",
+     "method": "- ASME BPVC Section V –\n2021, Article 6\n- ASME BPVC Section V –\n2023, Article 6\n- ASME BPVC Section V –\n2025, Article 6",
+     "standards": [
+      {
+       "raw": "ASME BPVC Section V –\n2021 | ASME BPVC Section V –\n2023 | ASME BPVC Section V –\n2025",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 66,
+     "parameter": "- Visual examination",
+     "method": "- ASME BPVC Section V –\n2021, Article 9\n- ASME BPVC Section V –\n2023, Article 9\n- ASME BPVC Section V –\n2025, Article 9",
+     "standards": [
+      {
+       "raw": "ASME BPVC Section V –\n2021 | ASME BPVC Section V –\n2023 | ASME BPVC Section V –\n2025",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 67,
+     "parameter": "- Magnetic particle examination\n•Yoke technique with non-\nfluorescent wet particle",
+     "method": "- ASME BPVC Section V –\n2021, Article 7\n- ASME BPVC Section V –\n2023, Article 7\n- ASME BPVC Section V –\n2025, Article 7",
+     "standards": [
+      {
+       "raw": "ASME BPVC Section V –\n2021 | ASME BPVC Section V –\n2023 | ASME BPVC Section V –\n2025",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1086",
+     "family": "ASTM E1086",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME BPVC V",
+     "family": "ASME BPVC V",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E797",
+     "family": "ASTM E797",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "7. Carbon steels",
+   "page": 67,
+   "rows": [
+    {
+     "page": 67,
+     "parameter": "- Ultrasonic Thickness measurement",
+     "method": "- ASME BPVC Section V –\n2021 Edition, Article 23,\nMethod SE-797\n- ASME BPVC Section V –\n2023 Edition, Article 23,\nMethod SE-797\n- ASME BPVC Section V –\n2025 Edition, Article 23,\nMethod SE-797\n- ASTM E797/E797M-15\n- ASTM E797/E797M-21",
+     "standards": [
+      {
+       "raw": "ASME BPVC Section V –\n2021 | ASME BPVC Section V –\n2023 | ASME BPVC Section V –\n2025",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E797/E797M-15 | ASTM E797/E797M-21",
+       "key": "ASTM E797",
+       "family": "ASTM E797",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 67,
+     "parameter": "- Liquid penetration examination\n•Solvent removable technique\nwith visible penetrant",
+     "method": "- ASME BPVC Section V –\n2021, Article 6\n- ASME BPVC Section V –\n2023, Article 6\n- ASME BPVC Section V –\n2025, Article 6",
+     "standards": [
+      {
+       "raw": "ASME BPVC Section V –\n2021 | ASME BPVC Section V –\n2023 | ASME BPVC Section V –\n2025",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 68,
+     "parameter": "- Visual examination",
+     "method": "- ASME BPVC Section V –\n2021, Article 9\n- ASME BPVC Section V –\n2023, Article 9\n- ASME BPVC Section V –\n2025, Article 9",
+     "standards": [
+      {
+       "raw": "ASME BPVC Section V –\n2021 | ASME BPVC Section V –\n2023 | ASME BPVC Section V –\n2025",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 68,
+     "parameter": "- Magnetic particle examination\n•Yoke technique with non-\nfluorescent wet particle",
+     "method": "- ASME BPVC Section V –\n2021, Article 7\n- ASME BPVC Section V –\n2023, Article 7\n- ASME BPVC Section V –\n2025, Article 7",
+     "standards": [
+      {
+       "raw": "ASME BPVC Section V –\n2021 | ASME BPVC Section V –\n2023 | ASME BPVC Section V –\n2025",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASME BPVC V",
+     "family": "ASME BPVC V",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E797",
+     "family": "ASTM E797",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

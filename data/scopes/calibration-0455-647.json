@@ -1,0 +1,198 @@
+{
+ "id": 647,
+ "type": "calibration",
+ "accreditation_no": "0455",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-456/nlKPVzm79A-date_time20250427_070412.pdf/Calibration 0455 Issued no.1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-456/nlKPVzm79A-date_time20250427_070412.pdf/Calibration 0455 Issued no.1.pdf",
+  "sha256": "cf99a88aff184c1d8ac383d364801a6fe063eee556920f80196076e8766423c2",
+  "bytes": 164647
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0198",
+  "accreditation_no": "0455",
+  "issue_no": "1",
+  "valid_from": "25 พฤษภาคม พ.ศ. 2566",
+  "valid_to": "24 พฤษภาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. อุณหภูมิ (1. Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature controlled\nenclosure\n-25 °C to < 0 °C\n0 °C to 50 °C\n> 50 °C to 100 °C\n> 100 °C to 150 °C\n> 150 °C to 200 °C\n> 200 °C to 250 °C",
+     "cmc": "7.0 °C\n0.38 °C\n0.50 °C\n0.55 °C\n0.56 °C\n0.68 °C",
+     "method": "TLAS G-20",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20"
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "-25 °C to < 0 °C",
+       "7.0 °C",
+       ""
+      ],
+      [
+       "0 °C to 50 °C",
+       "0.38 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "0.50 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 150 °C",
+       "0.55 °C",
+       ""
+      ],
+      [
+       "> 150 °C to 200 °C",
+       "0.56 °C",
+       ""
+      ],
+      [
+       "> 200 °C to 250 °C",
+       "0.68 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. มวล (2. Mass)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Electronic balance\n1 mg to 500 mg\n> 500 mg to 50 g\n> 50 g to 220 g\n> 220 g to 420 g\n> 420 g to 820 g\n> 820 g to 4 200 g\n> 4 200 g to 6 200 g\n> 6 200 g to 16 200 g\n> 16 200 g to 30 kg\n> 30 kg to 60 kg\n> 60 kg to 150 kg\n> 150 kg to 300 kg",
+     "cmc": "0.017 mg\n0.075 mg\n0.35 mg\n1.5 mg\n8.5 mg\n0.016 g\n0.020 g\n0.10 g\n4.8 g\n5.3 g\n6.3 g\n9.1 g",
+     "method": "UKAS LAB 14 : 2019",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "UKAS LAB 14 : 2019"
+      ],
+      [
+       "1 mg to 500 mg",
+       "0.017 mg",
+       ""
+      ],
+      [
+       "> 500 mg to 50 g",
+       "0.075 mg",
+       ""
+      ],
+      [
+       "> 50 g to 220 g",
+       "0.35 mg",
+       ""
+      ],
+      [
+       "> 220 g to 420 g",
+       "1.5 mg",
+       ""
+      ],
+      [
+       "> 420 g to 820 g",
+       "8.5 mg",
+       ""
+      ],
+      [
+       "> 820 g to 4 200 g",
+       "0.016 g",
+       ""
+      ],
+      [
+       "> 4 200 g to 6 200 g",
+       "0.020 g",
+       ""
+      ],
+      [
+       "> 6 200 g to 16 200 g",
+       "0.10 g",
+       ""
+      ],
+      [
+       "> 16 200 g to 30 kg",
+       "4.8 g",
+       ""
+      ],
+      [
+       "> 30 kg to 60 kg",
+       "5.3 g",
+       ""
+      ],
+      [
+       "> 60 kg to 150 kg",
+       "6.3 g",
+       ""
+      ],
+      [
+       "> 150 kg to 300 kg",
+       "9.1 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 : 2019",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

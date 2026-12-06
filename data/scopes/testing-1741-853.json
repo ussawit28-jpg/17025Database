@@ -1,0 +1,233 @@
+{
+ "id": 853,
+ "type": "testing",
+ "accreditation_no": "1741",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-398/pYg0nmrvi6-date_time20240212_080225..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-398/pYg0nmrvi6-date_time20240212_080225..pdf",
+  "sha256": "cd34ab3977cf19bdccc40dd2cffa69376a39a138897ff96091ea2e269cfc2a3d",
+  "bytes": 179356
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0086",
+  "accreditation_no": "1741",
+  "issue_no": "1",
+  "valid_from": "24 มกราคม พ.ศ. 2567",
+  "valid_to": "23 มกราคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "1. รถจักรยานยนต์ เฉพาะด้านความ\nปลอดภัย : สารมลพิษจาก\nเครื่องยนต์ ระดับที่ 6\n(Safety requirements for motorcycle:\nemission from engine level 6)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ปริมาณคาร์บอนมอนอกไซด์\nไฮโดรคาร์บอน และออกไซด์ของ\nไนโตรเจน\n(Mass of carbon monoxide (CO), Mass\nof total hydrocarbons (THC) and mass\nof oxides of nitrogen (NOx))\n- ปริมาณสารมลพิษขณะเครื่องยนต์\nเดินเบา\n(Tailpipe emissions at (increased) idle\nand at free acceleration)",
+     "method": "- มอก. 2350-2551\n(TIS 2350-2551 (2008))\n- Commission Directive\n2003/77/EC, amending\nDirective 97/24/EC and\n2002/51/EC, (EURO III)",
+     "standards": [
+      {
+       "raw": "มอก. 2350-2551 | TIS 2350-2551 (2008)",
+       "key": "TIS 2350",
+       "family": "TIS 2350",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Directive\n2003/77/EC",
+       "key": "EU Directive 2003/77/EC",
+       "family": "EU Directive 2003/77/EC",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Directive 97/24/EC",
+       "key": "EU Directive 97/24/EC",
+       "family": "EU Directive 97/24/EC",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2350",
+     "family": "TIS 2350",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Directive 2003/77/EC",
+     "family": "EU Directive 2003/77/EC",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Directive 97/24/EC",
+     "family": "EU Directive 97/24/EC",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "2. รถจักรยานยนต์ เฉพาะด้านความ\nปลอดภัย : สารมลพิษจาก\nเครื่องยนต์ ระดับที่ 7\n(Safety requirements for motorcycle:\nemission from engine level 7)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ปริมาณคาร์บอนมอนอกไซด์\nไฮโดรคาร์บอน และออกไซด์ของ\nไนโตรเจน\n(Mass of carbon monoxide (CO), Mass\nof total hydrocarbons (THC) and mass\nof oxides of nitrogen (NOx))",
+     "method": "- มอก.2915-2561\n(TIS 2915-2561 (2018))\n- Regulation (EU)\nNo. 168/2013 (EURO IV)\n- Regulation (EU)\nNo. 134/2014 (EURO IV)",
+     "standards": [
+      {
+       "raw": "มอก.2915-2561 | TIS 2915-2561 (2018)",
+       "key": "TIS 2915",
+       "family": "TIS 2915",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation (EU)\nNo. 168/2013",
+       "key": "EU Regulation 168/2013",
+       "family": "EU Regulation 168/2013",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation (EU)\nNo. 134/2014",
+       "key": "EU Regulation 134/2014",
+       "family": "EU Regulation 134/2014",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2915",
+     "family": "TIS 2915",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 168/2013",
+     "family": "EU Regulation 168/2013",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 134/2014",
+     "family": "EU Regulation 134/2014",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "2. รถจักรยานยนต์ เฉพาะด้านความ\nปลอดภัย : สารมลพิษจาก\nเครื่องยนต์ ระดับที่ 7 (Safety requirements for motorcycle:\nemission from engine level 7)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ปริมาณสารมลพิษขณะเครื่องยนต์\nเดินเบา\n(Tailpipe emissions at (increased) idle\nand at free acceleration)\n- การรั่วซึมจากห้องข้อเหวี่ยง\n(Emissions of crankcase gases)\n- สารมลพิษคาร์บอนไดออกไซด์\n(CO2)\n(CO2 emissions)\n- อัตราการสิ้นเปลืองเชื้อเพลิง\n(Fuel consumption)",
+     "method": "- มอก.2915-2561\n(TIS 2915-2561 (2018))\n- Regulation (EU)\nNo. 168/2013 (EURO IV)\n- Regulation (EU)\nNo. 134/2014 (EURO IV)",
+     "standards": [
+      {
+       "raw": "มอก.2915-2561 | TIS 2915-2561 (2018)",
+       "key": "TIS 2915",
+       "family": "TIS 2915",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation (EU)\nNo. 168/2013",
+       "key": "EU Regulation 168/2013",
+       "family": "EU Regulation 168/2013",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Regulation (EU)\nNo. 134/2014",
+       "key": "EU Regulation 134/2014",
+       "family": "EU Regulation 134/2014",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2915",
+     "family": "TIS 2915",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 168/2013",
+     "family": "EU Regulation 168/2013",
+     "role": "หลัก"
+    },
+    {
+     "key": "EU Regulation 134/2014",
+     "family": "EU Regulation 134/2014",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "3. มาตรวัดความเร็วสำหรับยานยนต์\nและการติดตั้ง\n(Vehicles with regard to the\nspeedometer and odometer equipment\nincluding its installation)\n- รถจักรยานยนต์\n(Motorcycles)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Test of speedometer\naccuracy",
+     "method": "- มอก. 2308-2549\n(TIS 2308-2549 (2006))\n- UN Regulation No. 39\nRevision 1 (Annex 3)",
+     "standards": [
+      {
+       "raw": "มอก. 2308-2549 | TIS 2308-2549 (2006)",
+       "key": "TIS 2308",
+       "family": "TIS 2308",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 39\nRevision 1",
+       "key": "UN R39",
+       "family": "UN R39",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2308",
+     "family": "TIS 2308",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R39",
+     "family": "UN R39",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "3. มาตรวัดความเร็วสำหรับยานยนต์\nและการติดตั้ง (Vehicles with regard to the\nspeedometer and odometer equipment\nincluding its installation) - รถจักรยานยนต์ (Motorcycles)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Test of speedometer\naccuracy",
+     "method": "- ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และการติดตั้ง\nมาตรวัดความเร็ว และกำหนด\nหลักเกณฑ์ วิธีการและเงื่อนไข\nการรับรองแบบมาตรวัด\nความเร็วสำหรับรถยนต์ และ\nรถจักรยานยนต์ พ.ศ. 2557 ลง\nวันที่ 9 ธันวาคม พ.ศ. 2557\n(DLT Notification on Properties,\nCharacteristics, and Installation of\nSpeedometer for Motorcycle and\nMotor Vehicle in 2014, dated on 9\nDecember 2014)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และการติดตั้ง\nมาตรวัดความเร็ว และกำหนด\nหลักเกณฑ์ วิธีการและเงื่อนไข\nการรับรองแบบมาตรวัด\nความเร็วสำหรับรถยนต์ และ\nรถจักรยานยนต์ พ.ศ. 2557 ลง\nวันที่ 9 ธันวาคม พ.ศ. 2557\n(DLT Notification on Properties,\nCharacteristics, and Installation of\nSpeedometer for Motorcycle and\nMotor Vehicle in 2014, dated on 9\nDecember 2014)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

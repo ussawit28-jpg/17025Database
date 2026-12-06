@@ -1,0 +1,377 @@
+{
+ "id": 33,
+ "type": "testing",
+ "accreditation_no": "1644",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_040/BexcXQPJS2-date_time20260917_020913.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_040/BexcXQPJS2-date_time20260917_020913.pdf",
+  "sha256": "25b72cba42308a0c39273634e278a7a2d633d16c4a24dcea77427c5b3bfc8b44",
+  "bytes": 315830
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0005",
+  "accreditation_no": "1644",
+  "issue_no": "2",
+  "valid_from": "26 สิงหาคม พ.ศ. 2569",
+  "valid_to": "19 กรกฎาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "1. Plastic coated with copper\nnickel and chromium",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Thermal cycle test",
+     "method": "- Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.7 Oct.\n2007",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.7 Oct.\n2007",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "method": "- Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.9 Nov.\n2016",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.9 Nov.\n2016",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "method": "- Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.10 Aug.\n2019",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.10 Aug.\n2019",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "method": "- HES : General test methods for\nplating : D6001-04A Rev.3, Issue :\n27 September 2004",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "HES : General test methods for\nplating : D6001-04A Rev.3, Issue :\n27 September 2004",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "method": "- MMC&MFTBC Standard : Decorative\nchrome plating standard : MS82-3702\nRev.6 Effective : Dec. 13, 2010",
+     "standards": [
+      {
+       "raw": "MS82-3702\nRev.6",
+       "key": "MS 82-3702",
+       "family": "MS 82",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Thermal cycle test (cont.)",
+     "method": "- Mazda Engineering Standard : General\nstandard on parts (Plating) : MES CG\n310H Date effective September 25,\n2014",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Mazda Engineering Standard : General\nstandard on parts (Plating) : MES CG\n310H Date effective September 25,\n2014",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "method": "- Isuzu Engineering Standard : Nickel\nchromium plating on plastic parts :\nISC-B11-008B Revised on Oct. 22,\n2007",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Isuzu Engineering Standard : Nickel\nchromium plating on plastic parts :\nISC-B11-008B Revised on Oct. 22,\n2007",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "method": "- Engineering Material Specification :\nElectroplating, Bright or low gloss\ndecorative finish over ABS-Exterior,\nLow temperature applications : WSS-\nM1P83-D2 Rev.2, 29 October 2008",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Engineering Material Specification :\nElectroplating, Bright or low gloss\ndecorative finish over ABS-Exterior,\nLow temperature applications : WSS-\nM1P83-D2 Rev.2, 29 October 2008",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "method": "- Engineering Material Specification :\nDecorative chrome electroplated part\nperformance requirements, ABS or\nPC/ABS substrates, General exterior\nuse : WSS-M1P83-E2, 20 Dec 2016",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Engineering Material Specification :\nDecorative chrome electroplated part\nperformance requirements, ABS or\nPC/ABS substrates, General exterior\nuse : WSS-M1P83-E2, 20 Dec 2016",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Corrodkote test",
+     "method": "- JIS H 8502 : 1999\n- Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.7 Oct.\n2007 (Code TSH 6504G)",
+     "standards": [
+      {
+       "raw": "JIS H 8502 : 1999",
+       "key": "JIS H8502",
+       "family": "JIS H8502",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.7 Oct.\n2007 (Code TSH 6504G)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "method": "- Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.9 Nov.\n2016 (Code TSH 6504G-A)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.9 Nov.\n2016 (Code TSH 6504G-A)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "method": "- Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.10 Aug.\n2019 (Code TSH 6504G-A)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.10 Aug.\n2019 (Code TSH 6504G-A)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "method": "- MMC&MFTBC Standard : Decorative\nchrome plating standard : MS82-3702\nRev.6 Effective : Dec. 13, 2010",
+     "standards": [
+      {
+       "raw": "MS82-3702\nRev.6",
+       "key": "MS 82-3702",
+       "family": "MS 82",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- CASS test",
+     "method": "- JIS H 8502 : 1999\n- ASTM B368-09\n- Toyota Engineering Standard : Test\nmethod for coated film properties :\nTSH6102G (Established) Feb.2019",
+     "standards": [
+      {
+       "raw": "JIS H 8502 : 1999",
+       "key": "JIS H8502",
+       "family": "JIS H8502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM B368-09",
+       "key": "ASTM B368",
+       "family": "ASTM B368",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Toyota Engineering Standard : Test\nmethod for coated film properties :\nTSH6102G (Established) Feb.2019",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "method": "- Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.7 Oct.\n2007",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.7 Oct.\n2007",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "method": "- Toyota Engineering Standard :\nElectroplated chromium coating for\ndecoration : TSH 6504G Rev.9 Nov.\n2016",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Toyota Engineering Standard :\nElectroplated chromium coating for\ndecoration : TSH 6504G Rev.9 Nov.\n2016",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "method": "- Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.10 Aug.\n2019",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Toyota Engineering Standard :\nElectroplated chromium coatings for\ndecoration : TSH 6504G Rev.10 Aug.\n2019",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "method": "- HES : Electroplating (For corrosion\nprevention, Rust prevention and\ndecoration) : D 2003-05 Rev.6, Issue:\n05/10/04",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "HES : Electroplating (For corrosion\nprevention, Rust prevention and\ndecoration) : D 2003-05 Rev.6, Issue:\n05/10/04",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "method": "- MMC&MFTBC Standard : Decorative\nchrome plating standard : MS 82-3702\nRev.6 Effective : Dec. 13, 2010",
+     "standards": [
+      {
+       "raw": "MS 82-3702\nRev.6",
+       "key": "MS 82-3702",
+       "family": "MS 82",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- CASS test (cont.)",
+     "method": "- Isuzu Engineering Standard : Corrosion\nresistance test for plated parts :\nISC-E00-005A Revised on Nov. 28,\n2000\n- Mazda Engineering Standard: General\nstandard on parts (Plating) : MES CG\n310H Date effective September 25,\n2014",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Isuzu Engineering Standard : Corrosion\nresistance test for plated parts :\nISC-E00-005A Revised on Nov. 28,\n2000",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "Mazda Engineering Standard: General\nstandard on parts (Plating) : MES CG\n310H Date effective September 25,\n2014",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "method": "- Nissan Engineering Standard :\nMethods of CASS testing : NES M0138\n[2009-N]",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Nissan Engineering Standard :\nMethods of CASS testing : NES M0138\n[2009-N]",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "method": "- Engineering Material Specification :\nElectroplating, Bright or low gloss\ndecorative finish over ABS-Exterior,\nLow temperature applications : WSS-\nM1P83-D2 Rev.2, 29 October 2008",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Engineering Material Specification :\nElectroplating, Bright or low gloss\ndecorative finish over ABS-Exterior,\nLow temperature applications : WSS-\nM1P83-D2 Rev.2, 29 October 2008",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "method": "- Engineering Material Specification :\nDecorative chrome electroplated part\nperformance requirements, ABS or\nPC/ABS substrates, General exterior\nuse : WSS-M1P83-E2, 20 Dec 2016",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Engineering Material Specification :\nDecorative chrome electroplated part\nperformance requirements, ABS or\nPC/ABS substrates, General exterior\nuse : WSS-M1P83-E2, 20 Dec 2016",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "MS 82-3702",
+     "family": "MS 82",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS H8502",
+     "family": "JIS H8502",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM B368",
+     "family": "ASTM B368",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

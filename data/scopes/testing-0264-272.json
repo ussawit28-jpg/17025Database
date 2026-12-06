@@ -1,0 +1,434 @@
+{
+ "id": 272,
+ "type": "testing",
+ "accreditation_no": "0264",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_144/1dJiR2QfJH-date_time20240524_040533.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_144/1dJiR2QfJH-date_time20240524_040533.pdf",
+  "sha256": "f6536ba6a27a6fe5b2bffcb6c7f6234be1fa40f6eddeddc3b20bcc2a5fc9b65b",
+  "bytes": 234287
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0200",
+  "accreditation_no": "0264",
+  "issue_no": "2",
+  "valid_from": "16 พฤษภาคม พ.ศ. 2567",
+  "valid_to": "28 มิถุนายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Luminaires",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Full test",
+     "method": "- CIE 121-1996",
+     "standards": [
+      {
+       "raw": "CIE 121-1996",
+       "key": "CIE 121",
+       "family": "CIE 121",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CIE 121",
+     "family": "CIE 121",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Solid-state lighting products",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Full test",
+     "method": "- IES LM-79-08\n- IES LM-79-19",
+     "standards": [
+      {
+       "raw": "IES LM-79-08 | IES LM-79-19",
+       "key": "IES LM-79",
+       "family": "IES LM-79",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IES LM-79",
+     "family": "IES LM-79",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. LED lamps, LED luminaires\nand LED modules",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Full test",
+     "method": "- CIE S 025/E:2015",
+     "standards": [
+      {
+       "raw": "CIE S 025",
+       "key": "CIE S025",
+       "family": "CIE S025",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CIE S025",
+     "family": "CIE S025",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. Luminaires and electrical\nequipment",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ระดับชั้นการป้องกันของเปลือกหุ้ม\nบริภัณฑ์ไฟฟ้า (รหัส IP)\n(Degree of protection provided by enclosures\n(IP Code))\n• รหัส IP: IP2X IP4X IP5X และ IP6X\n(IP Code: IP2X, IP4X, IP5X and IP6X)\n• รหัส IP: IPX5 IPX6 IPX7 และ IPX8\n(IP Code: IPX5, IPX6, IPX7 and IPX8)\n• รหัส IP: IPXXB\n(IP Code: IPXXB)",
+     "method": "- มอก. 513-2553\n(TIS 513-2553 (2010))\n- มอก. 902 เล่ม 1-2563\n(TIS 902 Part 1-2563 (2020))\n- IEC 60529 : 2001-02\n- IEC 60598-1 Edition 8.1\n2017-09",
+     "standards": [
+      {
+       "raw": "มอก. 513-2553 | TIS 513-2553 (2010)",
+       "key": "TIS 513",
+       "family": "TIS 513",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 902 เล่ม 1-2563 | TIS 902 Part 1-2563 (2020)",
+       "key": "TIS 902-1",
+       "family": "TIS 902",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60529 : 2001-02",
+       "key": "IEC 60529",
+       "family": "IEC 60529",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60598-1 Edition 8.1\n2017-09",
+       "key": "IEC 60598-1",
+       "family": "IEC 60598",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 513",
+     "family": "TIS 513",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 902-1",
+     "family": "TIS 902",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60529",
+     "family": "IEC 60529",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60598-1",
+     "family": "IEC 60598",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. ดวงโคมไฟฟ้าติดประจำที่สำหรับ\nจุดประสงค์ทั่วไป\n(Fixed general purpose luminaires)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การป้องกันช็อกไฟฟ้า\n(Protection against electric shock test)\n- ความชื้น\n(Humidity test)\n- ความต้านทานฉนวน\n(Insulation resistance test)\n- ความทนทานไฟฟ้า\n(Electric strength test)\n- กระแสไฟฟ้าสัมผัส กระแสไฟฟ้า\nตัวนำป้องกัน\n(Measurement of touch current and Protective\nconductor current)\n- ความทนทาน\n(Endurance test)\n- ความร้อน (การทำงานปกติ)\n(Thermal test (normal operation))\n- ความร้อน (การทำงานผิดปกติ)\n(Thermal test (abnormal operation))",
+     "method": "- มอก. 902 เล่ม 1-2563\n(TIS 902 Part 1-2563 (2020))\n- มอก. 902 เล่ม 2(1)-2563\n(TIS 902 Part 2(1)-2563 (2020))\n- IEC 60598-1 Edition 8.1\n2017-09\n- IEC 60598-2-1 Edition 2.0\n2020-01",
+     "standards": [
+      {
+       "raw": "มอก. 902 เล่ม 1-2563 | TIS 902 Part 1-2563 (2020)",
+       "key": "TIS 902-1",
+       "family": "TIS 902",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 902 เล่ม 2(1)-2563 | TIS 902 Part 2(1)-2563 (2020)",
+       "key": "TIS 902-2(1)",
+       "family": "TIS 902",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60598-1 Edition 8.1\n2017-09",
+       "key": "IEC 60598-1",
+       "family": "IEC 60598",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60598-2-1 Edition 2.0\n2020-01",
+       "key": "IEC 60598-2-1",
+       "family": "IEC 60598",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 902-1",
+     "family": "TIS 902",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 902-2(1)",
+     "family": "TIS 902",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60598-1",
+     "family": "IEC 60598",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60598-2-1",
+     "family": "IEC 60598",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. ดวงโคมไฟฟ้าฝัง\n(Recessed luminaires)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- การป้องกันช็อกไฟฟ้า\n(Protection against electric shock test)\n- ความชื้น\n(Humidity test)\n- ความต้านทานฉนวน\n(Insulation resistance test)\n- ความทนทานไฟฟ้า\n(Electric strength test)\n- ความทนทาน\n(Endurance test)\n- ความร้อน (การทำงานปกติ)\n(Thermal test (normal operation))\n- ความร้อน (การทำงานผิดปกติ)\n(Thermal test (abnormal operation))",
+     "method": "- มอก. 902 เล่ม 1-2563\n(TIS 902 Part 1-2563 (2020))\n- มอก. 902 เล่ม 2(2)-2557\n(TIS 902 Part 2(2)-2557 (2014))\n- IEC 60598-1 Edition 8.1\n2017-09\n- IEC 60598-2-2 Edition 3.0\n2011-11",
+     "standards": [
+      {
+       "raw": "มอก. 902 เล่ม 1-2563 | TIS 902 Part 1-2563 (2020)",
+       "key": "TIS 902-1",
+       "family": "TIS 902",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 902 เล่ม 2(2)-2557 | TIS 902 Part 2(2)-2557 (2014)",
+       "key": "TIS 902-2(2)",
+       "family": "TIS 902",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60598-1 Edition 8.1\n2017-09",
+       "key": "IEC 60598-1",
+       "family": "IEC 60598",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60598-2-2 Edition 3.0\n2011-11",
+       "key": "IEC 60598-2-2",
+       "family": "IEC 60598",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 902-1",
+     "family": "TIS 902",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 902-2(2)",
+     "family": "TIS 902",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60598-1",
+     "family": "IEC 60598",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60598-2-2",
+     "family": "IEC 60598",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7. ดวงโคมไฟฟ้าสำหรับให้แสงสว่าง\nบนถนน\n(Luminaires for road and street lighting)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- การป้องกันช็อกไฟฟ้า\n(Protection against electric shock test)\n- ความชื้น\n(Humidity test)\n- ความต้านทานฉนวน\n(Insulation resistance test)\n- ความทนทานไฟฟ้า\n(Electric strength test)\n- ความทนทาน\n(Endurance test)\n- ความร้อน (การทำงานปกติ)\n(Thermal test (normal operation))\n- ความร้อน (การทำงานผิดปกติ)\n(Thermal test (abnormal operation))",
+     "method": "- มอก. 902 เล่ม 1-2563\n(TIS 902 Part 1-2563 (2020))\n- มอก. 902 เล่ม 2(3)-2557\n(TIS 902 Part 2(3)-2557 (2014))\n- IEC 60598-1 Edition 8.1\n2017-09\n- IEC 60598-2-3 Edition 3.0\n2002-12",
+     "standards": [
+      {
+       "raw": "มอก. 902 เล่ม 1-2563 | TIS 902 Part 1-2563 (2020)",
+       "key": "TIS 902-1",
+       "family": "TIS 902",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 902 เล่ม 2(3)-2557 | TIS 902 Part 2(3)-2557 (2014)",
+       "key": "TIS 902-2(3)",
+       "family": "TIS 902",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60598-1 Edition 8.1\n2017-09",
+       "key": "IEC 60598-1",
+       "family": "IEC 60598",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60598-2-3 Edition 3.0\n2002-12",
+       "key": "IEC 60598-2-3",
+       "family": "IEC 60598",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 902-1",
+     "family": "TIS 902",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 902-2(3)",
+     "family": "TIS 902",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60598-1",
+     "family": "IEC 60598",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60598-2-3",
+     "family": "IEC 60598",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8. ดวงโคมไฟฟ้าสาดแสง\n(Floodlights)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- การป้องกันช็อกไฟฟ้า\n(Protection against electric shock test)\n- ความชื้น\n(Humidity test)\n- ความต้านทานฉนวน\n(Insulation resistance test)\n- ความทนทานไฟฟ้า\n(Electric strength test)\n- ความทนทาน\n(Endurance test)\n- ความร้อน (การทำงานปกติ)\n(Thermal test (normal operation))\n- ความร้อน (การทำงานผิดปกติ)\n(Thermal test (abnormal operation))",
+     "method": "- มอก. 902 เล่ม 1-2563\n(TIS 902 Part 1-2563 (2020))\n- มอก. 902 เล่ม 2(5)-2563\n(TIS 902 Part 2(5)-2563 (2020))\n- IEC 60598-1 Edition 8.1\n2017-09\n- IEC 60598-2-5 Edition 3.0\n2015-08",
+     "standards": [
+      {
+       "raw": "มอก. 902 เล่ม 1-2563 | TIS 902 Part 1-2563 (2020)",
+       "key": "TIS 902-1",
+       "family": "TIS 902",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 902 เล่ม 2(5)-2563 | TIS 902 Part 2(5)-2563 (2020)",
+       "key": "TIS 902-2(5)",
+       "family": "TIS 902",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60598-1 Edition 8.1\n2017-09",
+       "key": "IEC 60598-1",
+       "family": "IEC 60598",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60598-2-5 Edition 3.0\n2015-08",
+       "key": "IEC 60598-2-5",
+       "family": "IEC 60598",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 902-1",
+     "family": "TIS 902",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 902-2(5)",
+     "family": "TIS 902",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60598-1",
+     "family": "IEC 60598",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60598-2-5",
+     "family": "IEC 60598",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "9. LED Luminaires",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- In situ temperature measurement test\n- Rain test",
+     "method": "- UL1598-2018 4th Edition",
+     "standards": [
+      {
+       "raw": "UL1598-2018",
+       "key": "UL 1598",
+       "family": "UL 1598",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UL 1598",
+     "family": "UL 1598",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

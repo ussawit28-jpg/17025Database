@@ -1,0 +1,67 @@
+{
+ "id": 484,
+ "type": "testing",
+ "accreditation_no": "0472",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-079/SZWY1fl3NA-date_time20260526_010531.pdf/0472.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-079/SZWY1fl3NA-date_time20260526_010531.pdf/0472.pdf",
+  "sha256": "418f7dc715de32e3fd413e9634aac5ebbdb47ea12687ad2a7ee4231350905eee",
+  "bytes": 61341
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0080",
+  "accreditation_no": "0472",
+  "issue_no": "2",
+  "valid_from": "21 พฤศจิกายน พ.ศ. 2565",
+  "valid_to": "10 ตุลาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "",
+   "product": "1. สาขาโภคภัณฑ์\n(Consumer products field)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "",
+   "product": "น้ำประปา\n(Tap water)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- คลอไรด์ (Cl-)\n5.0 mg/L ถึง 600 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, Part 4500-Cl- B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, Part 4500-Cl- B",
+       "key": "APHA 4500CLB",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500CLB",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": 1046,
+ "type": "testing",
+ "accreditation_no": "1815",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-366/Eg8xesgtyZ-date_time20250516_080545..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-366/Eg8xesgtyZ-date_time20250516_080545..pdf",
+  "sha256": "e3647e794c1866e0d6b63d28f465f1c2b3a0057c015a95a32afd1f7c6656c7ee",
+  "bytes": 110524
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0064",
+  "accreditation_no": "1815",
+  "issue_no": "1",
+  "valid_from": "24 มีนาคม พ.ศ. 2568",
+  "valid_to": "23 มีนาคม พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "ถ่านหิน\n(Coal)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Gross calorific value\n4 617 kcal/kg to 7 017 kcal/kg\n(8 310 Btu/lb to 12 630 Btu/lb)\n(19.33 MJ/kg to 29.38 MJ/kg)",
+     "method": "- ASTM D5865/D5865M-19",
+     "standards": [
+      {
+       "raw": "ASTM D5865/D5865M-19",
+       "key": "ASTM D5865",
+       "family": "ASTM D5865",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Sulfur\n0.22% by weight to\n4.43% by weight",
+     "method": "- ASTM D4239-18e1\n(Method A)",
+     "standards": [
+      {
+       "raw": "ASTM D4239-18",
+       "key": "ASTM D4239",
+       "family": "ASTM D4239",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Proximate analysis\n• Ash\n4.89% by weight to\n37.97% by weight\n• Moisture\n% by weight\n• Volatile matter\n5.11% by weight to\n38.00% by weight\n• Fixed carbon\n% by weight",
+     "method": "- ASTM D7582-24",
+     "standards": [
+      {
+       "raw": "ASTM D7582-24",
+       "key": "ASTM D7582",
+       "family": "ASTM D7582",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D5865",
+     "family": "ASTM D5865",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4239",
+     "family": "ASTM D4239",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D7582",
+     "family": "ASTM D7582",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

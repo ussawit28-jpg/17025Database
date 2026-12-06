@@ -1,0 +1,80 @@
+{
+ "id": 354,
+ "type": "testing",
+ "accreditation_no": "0448",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-840/diiIBWcURr-date_time20260714_010751.pdf/22-LB0210.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-840/diiIBWcURr-date_time20260714_010751.pdf/22-LB0210.pdf",
+  "sha256": "4ce3a397c772cf747e8276ef2ac6770bb21a87f3032030fb0fce3daa5e2768f5",
+  "bytes": 76390
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0210",
+  "accreditation_no": "0448",
+  "issue_no": "2",
+  "valid_from": "19 สิงหาคม พ.ศ. 2565",
+  "valid_to": "18 สิงหาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "น้ำประปา\n(tap water)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเป็นกรดด่าง (pH)\n4.0 – 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "น้ำ\n(water)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเป็นกรดด่าง (pH)\n4.0 – 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

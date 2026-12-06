@@ -1,0 +1,117 @@
+{
+ "id": 223,
+ "type": "testing",
+ "accreditation_no": "1187",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_296/UlnuNvd9eK-date_time20260911_110913.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_296/UlnuNvd9eK-date_time20260911_110913.pdf",
+  "sha256": "6e2510a4631002c63468852be88f9e334d936ea54d8f15d623cac41e6e187c49",
+  "bytes": 101714
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0165",
+  "accreditation_no": "1187",
+  "issue_no": "2",
+  "valid_from": "23 มีนาคม พ.ศ. 2569",
+  "valid_to": "17 เมษายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environment field)",
+   "product": "น้ำเสีย\n(Wastewater)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Biochemical Oxygen\nDemand (BOD)\n10 mg/L to 990 mg/L",
+     "method": "- Standard methods for the\nexamination of water and\nwastewater, APHA, AWWA and WEF,\n24th ed. 2023 part 5210B, 4500-O C",
+     "standards": [
+      {
+       "raw": "Standard methods for the\nexamination of water and\nwastewater, APHA, AWWA and WEF,\n24th ed. 2023 part 5210B",
+       "key": "APHA 5210B",
+       "family": "APHA 5210",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Biochemical Oxygen\nDemand (BOD)\n2 mg/L to 2 000 mg/L",
+     "method": "- Standard methods for the\nexamination of water and\nwastewater, APHA, AWWA and WEF,\n24th ed. 2023 part 5210B, 4500-O H",
+     "standards": [
+      {
+       "raw": "Standard methods for the\nexamination of water and\nwastewater, APHA, AWWA and WEF,\n24th ed. 2023 part 5210B",
+       "key": "APHA 5210B",
+       "family": "APHA 5210",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Total Suspended Solids (TSS)\n5 mg/L to 1 000 mg/L",
+     "method": "- Standard methods for the\nexamination of water and\nwastewater, APHA, AWWA and WEF,\n24th ed. 2023 part 2540 D",
+     "standards": [
+      {
+       "raw": "Standard methods for the\nexamination of water and\nwastewater, APHA, AWWA and WEF,\n24th ed. 2023 part 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 5210B",
+     "family": "APHA 5210",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environment field)",
+   "product": "น้ำเสีย (Wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Total Dissolved Solids (TDS)\n50 mg/L to 4 000 mg/L",
+     "method": "- Standard methods for the\nexamination of water and\nwastewater, APHA, AWWA and\nWEF, 24th ed. 2023 part 2540 C",
+     "standards": [
+      {
+       "raw": "Standard methods for the\nexamination of water and\nwastewater, APHA, AWWA and\nWEF, 24th ed. 2023 part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

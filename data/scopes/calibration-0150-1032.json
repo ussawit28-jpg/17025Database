@@ -1,0 +1,1097 @@
+{
+ "id": 1032,
+ "type": "calibration",
+ "accreditation_no": "0150",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-189/TRS3droFVx-date_time20250306_020335..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-189/TRS3droFVx-date_time20250306_020335..pdf",
+  "sha256": "403f54ccb3dfc4622d849cfaa8be2281dc93c781b25a126f349d5a6ff16351d9",
+  "bytes": 215365
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 8,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0053",
+  "accreditation_no": "0150",
+  "issue_no": "5",
+  "valid_from": "21 พฤศจิกายน พ.ศ. 2567",
+  "valid_to": "13 กุมภาพันธ์ พ.ศ. 2570",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 7,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 8,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. เสียง (1. Acoustics)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Pressure sensitivity level\nStandard microphone\nType LS1P\n20 Hz to < 25 Hz\n25 Hz to < 63 Hz\n63 Hz to 4 kHz\n> 4 kHz to 5 kHz\n> 5 kHz to 8 kHz\n> 8 kHz to 10 kHz\nType LS2P\n20 Hz to < 25 Hz\n25 Hz to < 31.6 Hz\n31.6 Hz to < 63 Hz\n63 Hz to < 125 kHz\n125 Hz to 8 kHz\n> 8 kHz to 16 kHz\n> 16 kHz to 20 kHz\n> 20 kHz to 25 kHz",
+     "cmc": "0.060 dB\n0.050 dB\n0.040 dB\n0.050 dB\n0.060 dB\n0.11 dB\n0.10 dB\n0.080 dB\n0.070 dB\n0.060 dB\n0.050 dB\n0.090 dB\n0.14 dB\n0.30 dB",
+     "method": "IEC 61094-2 : 2009",
+     "lines": [
+      [
+       "Pressure sensitivity level",
+       "",
+       "IEC 61094-2 : 2009"
+      ],
+      [
+       "Standard microphone",
+       "",
+       ""
+      ],
+      [
+       "Type LS1P",
+       "",
+       ""
+      ],
+      [
+       "20 Hz to < 25 Hz",
+       "0.060 dB",
+       ""
+      ],
+      [
+       "25 Hz to < 63 Hz",
+       "0.050 dB",
+       ""
+      ],
+      [
+       "63 Hz to 4 kHz",
+       "0.040 dB",
+       ""
+      ],
+      [
+       "> 4 kHz to 5 kHz",
+       "0.050 dB",
+       ""
+      ],
+      [
+       "> 5 kHz to 8 kHz",
+       "0.060 dB",
+       ""
+      ],
+      [
+       "> 8 kHz to 10 kHz",
+       "0.11 dB",
+       ""
+      ],
+      [
+       "Type LS2P",
+       "",
+       ""
+      ],
+      [
+       "20 Hz to < 25 Hz",
+       "0.10 dB",
+       ""
+      ],
+      [
+       "25 Hz to < 31.6 Hz",
+       "0.080 dB",
+       ""
+      ],
+      [
+       "31.6 Hz to < 63 Hz",
+       "0.070 dB",
+       ""
+      ],
+      [
+       "63 Hz to < 125 kHz",
+       "0.060 dB",
+       ""
+      ],
+      [
+       "125 Hz to 8 kHz",
+       "0.050 dB",
+       ""
+      ],
+      [
+       "> 8 kHz to 16 kHz",
+       "0.090 dB",
+       ""
+      ],
+      [
+       "> 16 kHz to 20 kHz",
+       "0.14 dB",
+       ""
+      ],
+      [
+       "> 20 kHz to 25 kHz",
+       "0.30 dB",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "IEC 61094-2 : 2009",
+       "key": "IEC 61094-2",
+       "family": "IEC 61094",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61094-2",
+     "family": "IEC 61094",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.เสียง (1. Acoustics)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Pressure sensitivity level\nMeasurement microphone\nType LS1, LS2, WS1\nand WS2\n250 Hz and 1 kHz\nType WS2\n250 Hz and 1 kHz\nFree-field sensitivity level\nMeasurement microphone\nType WS2\n31.5 Hz to < 80 Hz\n80 Hz to 2 kHz\n> 2 kHz to 10 kHz\n> 10 kHz to 16 kHz\nFree-field response level\nSound level meter\n31.5 Hz to < 80 Hz\n80 Hz to 1.6 kHz\n> 1.6 kHz to 10 kHz\n> 10 kHz to 16 kHz",
+     "cmc": "0.10 dB\n0.10 dB\n0.40 dB\n0.20 dB\n0.30 dB\n0.40 dB\n0.40 dB\n0.20 dB\n0.30 dB\n0.40 dB",
+     "method": "IEC 61094-2 : 2009 by\ninsert voltage method\nIEC 61094-5 : 2016 by\ninsert voltage method\nIEC 61094-8 : 2012 by\nsequential comparison\nIEC 61672-3 : 2013 by\nsequential comparison",
+     "lines": [
+      [
+       "Pressure sensitivity level",
+       "",
+       ""
+      ],
+      [
+       "Measurement microphone",
+       "",
+       "IEC 61094-2 : 2009 by"
+      ],
+      [
+       "Type LS1, LS2, WS1",
+       "",
+       "insert voltage method"
+      ],
+      [
+       "and WS2",
+       "",
+       ""
+      ],
+      [
+       "250 Hz and 1 kHz",
+       "0.10 dB",
+       ""
+      ],
+      [
+       "Type WS2",
+       "",
+       "IEC 61094-5 : 2016 by"
+      ],
+      [
+       "250 Hz and 1 kHz",
+       "0.10 dB",
+       "insert voltage method"
+      ],
+      [
+       "Free-field sensitivity level",
+       "",
+       "IEC 61094-8 : 2012 by"
+      ],
+      [
+       "Measurement microphone",
+       "",
+       "sequential comparison"
+      ],
+      [
+       "Type WS2",
+       "",
+       ""
+      ],
+      [
+       "31.5 Hz to < 80 Hz",
+       "0.40 dB",
+       ""
+      ],
+      [
+       "80 Hz to 2 kHz",
+       "0.20 dB",
+       ""
+      ],
+      [
+       "> 2 kHz to 10 kHz",
+       "0.30 dB",
+       ""
+      ],
+      [
+       "> 10 kHz to 16 kHz",
+       "0.40 dB",
+       ""
+      ],
+      [
+       "Free-field response level",
+       "",
+       "IEC 61672-3 : 2013 by"
+      ],
+      [
+       "Sound level meter",
+       "",
+       "sequential comparison"
+      ],
+      [
+       "31.5 Hz to < 80 Hz",
+       "0.40 dB",
+       ""
+      ],
+      [
+       "80 Hz to 1.6 kHz",
+       "0.20 dB",
+       ""
+      ],
+      [
+       "> 1.6 kHz to 10 kHz",
+       "0.30 dB",
+       ""
+      ],
+      [
+       "> 10 kHz to 16 kHz",
+       "0.40 dB",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "IEC 61094-2 : 2009",
+       "key": "IEC 61094-2",
+       "family": "IEC 61094",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61094-5 : 2016",
+       "key": "IEC 61094-5",
+       "family": "IEC 61094",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61094-8 : 2012",
+       "key": "IEC 61094-8",
+       "family": "IEC 61094",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61672-3 : 2013",
+       "key": "IEC 61672-3",
+       "family": "IEC 61672",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Sound pressure level\nSound calibrator and\npistonphone\n74 dB to 124 dB\n@ 250 Hz and 1 kHz\nMulti-function sound\ncalibrator\n94 dB\n31.5 Hz to < 63 Hz\n63 Hz to < 125 Hz\n125 Hz to < 250 Hz\n250 Hz to < 500 Hz\n500 Hz to 8 kHz\n> 8 kHz to 12.5 kHz\n> 12.5 kHz to 16 kHz\n104 dB\n31.5 Hz to < 63 Hz\n63 Hz to < 125 Hz\n125 Hz to < 250 Hz\n250 Hz to < 500 Hz\n500 Hz to 8 kHz\n> 8 kHz to 12.5 kHz\n> 12.5 kHz to 16 kHz",
+     "cmc": "0.070 dB\n0.12 dB\n0.10 dB\n0.090 dB\n0.080 dB\n0.070 dB\n0.10 dB\n0.14 dB\n0.12 dB\n0.10 dB\n0.090 dB\n0.080 dB\n0.070 dB\n0.10 dB\n0.13 dB",
+     "method": "IEC 60942 : 2017",
+     "lines": [
+      [
+       "Sound pressure level",
+       "",
+       ""
+      ],
+      [
+       "Sound calibrator and",
+       "",
+       "IEC 60942 : 2017"
+      ],
+      [
+       "pistonphone",
+       "",
+       ""
+      ],
+      [
+       "74 dB to 124 dB",
+       "",
+       ""
+      ],
+      [
+       "@ 250 Hz and 1 kHz",
+       "0.070 dB",
+       ""
+      ],
+      [
+       "Multi-function sound",
+       "",
+       ""
+      ],
+      [
+       "calibrator",
+       "",
+       ""
+      ],
+      [
+       "94 dB",
+       "",
+       ""
+      ],
+      [
+       "31.5 Hz to < 63 Hz",
+       "0.12 dB",
+       ""
+      ],
+      [
+       "63 Hz to < 125 Hz",
+       "0.10 dB",
+       ""
+      ],
+      [
+       "125 Hz to < 250 Hz",
+       "0.090 dB",
+       ""
+      ],
+      [
+       "250 Hz to < 500 Hz",
+       "0.080 dB",
+       ""
+      ],
+      [
+       "500 Hz to 8 kHz",
+       "0.070 dB",
+       ""
+      ],
+      [
+       "> 8 kHz to 12.5 kHz",
+       "0.10 dB",
+       ""
+      ],
+      [
+       "> 12.5 kHz to 16 kHz",
+       "0.14 dB",
+       ""
+      ],
+      [
+       "104 dB",
+       "",
+       ""
+      ],
+      [
+       "31.5 Hz to < 63 Hz",
+       "0.12 dB",
+       ""
+      ],
+      [
+       "63 Hz to < 125 Hz",
+       "0.10 dB",
+       ""
+      ],
+      [
+       "125 Hz to < 250 Hz",
+       "0.090 dB",
+       ""
+      ],
+      [
+       "250 Hz to < 500 Hz",
+       "0.080 dB",
+       ""
+      ],
+      [
+       "500 Hz to 8 kHz",
+       "0.070 dB",
+       ""
+      ],
+      [
+       "> 8 kHz to 12.5 kHz",
+       "0.10 dB",
+       ""
+      ],
+      [
+       "> 12.5 kHz to 16 kHz",
+       "0.13 dB",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "IEC 60942 : 2017",
+       "key": "IEC 60942",
+       "family": "IEC 60942",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Sound pressure level\nMulti-function sound\ncalibrator (cont.)\n114 dB\n31.5 Hz to < 63 Hz\n63 Hz to < 125 Hz\n125 Hz to < 250 Hz\n250 Hz to < 500 Hz\n500 Hz to 8 kHz\n> 8 kHz to 12.5 kHz\n> 12.5 kHz to 16 kHz\nPure-tone audiometer with\ncircumaural earphone\n125 Hz to 2 kHz\n> 2 kHz to 4 kHz\n> 4 kHz to 16 kHz\nPure-tone audiometer with\nSupra-aural earphone\n125 Hz to 2 kHz\n> 2 kHz to 4 kHz\n> 4 kHz to 8 kHz",
+     "cmc": "0.12 dB\n0.10 dB\n0.090 dB\n0.080 dB\n0.070 dB\n0.10 dB\n0.12 dB\n0.60 dB\n0.70 dB\n0.90 dB\n0.60 dB\n0.70 dB\n0.90 dB",
+     "method": "IEC 60942 : 2017\nIEC 60645-1 : 2017",
+     "lines": [
+      [
+       "Sound pressure level",
+       "",
+       ""
+      ],
+      [
+       "Multi-function sound",
+       "",
+       "IEC 60942 : 2017"
+      ],
+      [
+       "calibrator (cont.)",
+       "",
+       ""
+      ],
+      [
+       "114 dB",
+       "",
+       ""
+      ],
+      [
+       "31.5 Hz to < 63 Hz",
+       "0.12 dB",
+       ""
+      ],
+      [
+       "63 Hz to < 125 Hz",
+       "0.10 dB",
+       ""
+      ],
+      [
+       "125 Hz to < 250 Hz",
+       "0.090 dB",
+       ""
+      ],
+      [
+       "250 Hz to < 500 Hz",
+       "0.080 dB",
+       ""
+      ],
+      [
+       "500 Hz to 8 kHz",
+       "0.070 dB",
+       ""
+      ],
+      [
+       "> 8 kHz to 12.5 kHz",
+       "0.10 dB",
+       ""
+      ],
+      [
+       "> 12.5 kHz to 16 kHz",
+       "0.12 dB",
+       ""
+      ],
+      [
+       "Pure-tone audiometer with",
+       "",
+       "IEC 60645-1 : 2017"
+      ],
+      [
+       "circumaural earphone",
+       "",
+       ""
+      ],
+      [
+       "125 Hz to 2 kHz",
+       "0.60 dB",
+       ""
+      ],
+      [
+       "> 2 kHz to 4 kHz",
+       "0.70 dB",
+       ""
+      ],
+      [
+       "> 4 kHz to 16 kHz",
+       "0.90 dB",
+       ""
+      ],
+      [
+       "Pure-tone audiometer with",
+       "",
+       ""
+      ],
+      [
+       "Supra-aural earphone",
+       "",
+       ""
+      ],
+      [
+       "125 Hz to 2 kHz",
+       "0.60 dB",
+       ""
+      ],
+      [
+       "> 2 kHz to 4 kHz",
+       "0.70 dB",
+       ""
+      ],
+      [
+       "> 4 kHz to 8 kHz",
+       "0.90 dB",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "IEC 60942 : 2017",
+       "key": "IEC 60942",
+       "family": "IEC 60942",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60645-1 : 2017",
+       "key": "IEC 60645-1",
+       "family": "IEC 60645",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Ultrasound transducer\n@1 MHz\n0.5 W to 10 W\n@3 MHz\n0.5 W to 8 W\n@5 MHz\n0.5 W to 4 W\nUltrasound power meter\n@1 MHz\n0.5 W to 10 W\n@3 MHz\n0.5 W to 10 W\nUltrasound transducer with\ngenerator\nUltrasonic power\nUltrasound check source\n@3.5 MHz\n10 mW to 1 W",
+     "cmc": "6.0 %\n7.0 %\n7.0 %\n6.0 %\n7.0 %\n6.0 %",
+     "method": "IEC 61161",
+     "lines": [
+      [
+       "Ultrasound transducer",
+       "",
+       "IEC 61161"
+      ],
+      [
+       "@1 MHz",
+       "",
+       ""
+      ],
+      [
+       "0.5 W to 10 W",
+       "6.0 %",
+       ""
+      ],
+      [
+       "@3 MHz",
+       "",
+       ""
+      ],
+      [
+       "0.5 W to 8 W",
+       "7.0 %",
+       ""
+      ],
+      [
+       "@5 MHz",
+       "",
+       ""
+      ],
+      [
+       "0.5 W to 4 W",
+       "7.0 %",
+       ""
+      ],
+      [
+       "Ultrasound power meter",
+       "",
+       ""
+      ],
+      [
+       "@1 MHz",
+       "",
+       ""
+      ],
+      [
+       "0.5 W to 10 W",
+       "6.0 %",
+       ""
+      ],
+      [
+       "@3 MHz",
+       "",
+       ""
+      ],
+      [
+       "0.5 W to 10 W",
+       "7.0 %",
+       ""
+      ],
+      [
+       "Ultrasound transducer with",
+       "",
+       ""
+      ],
+      [
+       "generator",
+       "",
+       ""
+      ],
+      [
+       "Ultrasonic power",
+       "",
+       ""
+      ],
+      [
+       "Ultrasound check source",
+       "",
+       ""
+      ],
+      [
+       "@3.5 MHz",
+       "",
+       ""
+      ],
+      [
+       "10 mW to 1 W",
+       "6.0 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "IEC 61161",
+       "key": "IEC 61161",
+       "family": "IEC 61161",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61094-2",
+     "family": "IEC 61094",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61094-5",
+     "family": "IEC 61094",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61094-8",
+     "family": "IEC 61094",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61672-3",
+     "family": "IEC 61672",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60942",
+     "family": "IEC 60942",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60645-1",
+     "family": "IEC 60645",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61161",
+     "family": "IEC 61161",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. เครื่องมือแพทย์ (2. Medical device) 3. การสั่นสะเทือน (3. Vibration)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Ultrasound transducer with\ngenerator\nUltrasonic power\nTherapeutic ultrasound\n@1 MHz to 3 MHz\n0.5 W to 10 W\nCharge sensitivity (modulus)\nAccelerometer\n0.4 Hz to 0.8 Hz\n> 0.8 Hz to 8 Hz\n> 8 Hz to 160 Hz\n40 Hz to 800 Hz\n> 800 Hz to 5 kHz\nVoltage sensitivity (modulus)\nAccelerometer/Accelerometer\nmeasuring chain\n0.4 Hz to 0.8 Hz\n> 0.8 Hz to 8 Hz\n> 8 Hz to 160 Hz\n40 Hz to 800 Hz\n> 800 Hz to 5 kHz",
+     "cmc": "10 %\n0.60 %\n0.50 %\n0.40 %\n0.50 %\n0.80 %\n0.60 %\n0.50 %\n0.40 %\n0.50 %\n0.80 %",
+     "method": "IEC 61161\nISO 16063-11\nISO 16063-11",
+     "lines": [
+      [
+       "Ultrasound transducer with",
+       "",
+       "IEC 61161"
+      ],
+      [
+       "generator",
+       "",
+       ""
+      ],
+      [
+       "Ultrasonic power",
+       "",
+       ""
+      ],
+      [
+       "Therapeutic ultrasound",
+       "",
+       ""
+      ],
+      [
+       "@1 MHz to 3 MHz",
+       "",
+       ""
+      ],
+      [
+       "0.5 W to 10 W",
+       "10 %",
+       ""
+      ],
+      [
+       "Charge sensitivity (modulus)",
+       "",
+       "ISO 16063-11"
+      ],
+      [
+       "Accelerometer",
+       "",
+       ""
+      ],
+      [
+       "0.4 Hz to 0.8 Hz",
+       "0.60 %",
+       ""
+      ],
+      [
+       "> 0.8 Hz to 8 Hz",
+       "0.50 %",
+       ""
+      ],
+      [
+       "> 8 Hz to 160 Hz",
+       "0.40 %",
+       ""
+      ],
+      [
+       "40 Hz to 800 Hz",
+       "0.50 %",
+       ""
+      ],
+      [
+       "> 800 Hz to 5 kHz",
+       "0.80 %",
+       ""
+      ],
+      [
+       "Voltage sensitivity (modulus)",
+       "",
+       "ISO 16063-11"
+      ],
+      [
+       "Accelerometer/Accelerometer",
+       "",
+       ""
+      ],
+      [
+       "measuring chain",
+       "",
+       ""
+      ],
+      [
+       "0.4 Hz to 0.8 Hz",
+       "0.60 %",
+       ""
+      ],
+      [
+       "> 0.8 Hz to 8 Hz",
+       "0.50 %",
+       ""
+      ],
+      [
+       "> 8 Hz to 160 Hz",
+       "0.40 %",
+       ""
+      ],
+      [
+       "40 Hz to 800 Hz",
+       "0.50 %",
+       ""
+      ],
+      [
+       "> 800 Hz to 5 kHz",
+       "0.80 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "IEC 61161",
+       "key": "IEC 61161",
+       "family": "IEC 61161",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16063-11",
+       "key": "ISO 16063-11",
+       "family": "ISO 16063",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61161",
+     "family": "IEC 61161",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16063-11",
+     "family": "ISO 16063",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "3. การสั่นสะเทือน (3. Vibration)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "Charge sensitivity (phase shift)\nAccelerometer\n0.4 Hz to 0.8 Hz\n> 0.8 Hz to 8 Hz\n> 8 Hz to 160 Hz\nVoltage sensitivity (phase shift)\nAccelerometer\n0.4 Hz to 0.8 Hz\n> 0.8 Hz to 8 Hz\n> 8 Hz to 160 Hz\nCharge sensitivity (modulus)\nAccelerometer\n1 Hz to 40 Hz\n> 40 Hz to 5 kHz\nAccelerometer (modulus)\nVibration calibrator\n1 m/s2 to 100 m/s2\n40 Hz to 5 kHz\nAcceleration output (modulus)\nAcceleration calibrator\n@ 40 Hz to 5 kHz\n1 m/s2 to 100 m/s2",
+     "cmc": "1.0°\n0.60°\n0.50°\n1.0°\n0.60°\n0.50°\n0.70 %\n1.0 %\n1.0 %\n1.2 %",
+     "method": "ISO 16063-11\nISO 16063-11\nISO 16063-21\nISO 16063-21\nISO 16063-44",
+     "lines": [
+      [
+       "Charge sensitivity (phase shift)",
+       "",
+       "ISO 16063-11"
+      ],
+      [
+       "Accelerometer",
+       "",
+       ""
+      ],
+      [
+       "0.4 Hz to 0.8 Hz",
+       "1.0°",
+       ""
+      ],
+      [
+       "> 0.8 Hz to 8 Hz",
+       "0.60°",
+       ""
+      ],
+      [
+       "> 8 Hz to 160 Hz",
+       "0.50°",
+       ""
+      ],
+      [
+       "Voltage sensitivity (phase shift)",
+       "",
+       "ISO 16063-11"
+      ],
+      [
+       "Accelerometer",
+       "",
+       ""
+      ],
+      [
+       "0.4 Hz to 0.8 Hz",
+       "1.0°",
+       ""
+      ],
+      [
+       "> 0.8 Hz to 8 Hz",
+       "0.60°",
+       ""
+      ],
+      [
+       "> 8 Hz to 160 Hz",
+       "0.50°",
+       ""
+      ],
+      [
+       "Charge sensitivity (modulus)",
+       "",
+       "ISO 16063-21"
+      ],
+      [
+       "Accelerometer",
+       "",
+       ""
+      ],
+      [
+       "1 Hz to 40 Hz",
+       "0.70 %",
+       ""
+      ],
+      [
+       "> 40 Hz to 5 kHz",
+       "1.0 %",
+       ""
+      ],
+      [
+       "Accelerometer (modulus)",
+       "",
+       "ISO 16063-21"
+      ],
+      [
+       "Vibration calibrator",
+       "",
+       ""
+      ],
+      [
+       "1 m/s2 to 100 m/s2",
+       "",
+       ""
+      ],
+      [
+       "40 Hz to 5 kHz",
+       "1.0 %",
+       ""
+      ],
+      [
+       "Acceleration output (modulus)",
+       "",
+       "ISO 16063-44"
+      ],
+      [
+       "Acceleration calibrator",
+       "",
+       ""
+      ],
+      [
+       "@ 40 Hz to 5 kHz",
+       "",
+       ""
+      ],
+      [
+       "1 m/s2 to 100 m/s2",
+       "1.2 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 16063-11",
+       "key": "ISO 16063-11",
+       "family": "ISO 16063",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16063-21",
+       "key": "ISO 16063-21",
+       "family": "ISO 16063",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16063-44",
+       "key": "ISO 16063-44",
+       "family": "ISO 16063",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "Accelerometer (modulus)\nAcceleration measuring\nInstrument\n1 m/s2 to 100 m/s2\n40 Hz to 5 kHz\nCharge sensitivity (modulus)\nVibration signal conditioner\n10 Hz to 10 kHz\nVoltage sensitivity (modulus)\nVibration signal conditioner\n10 Hz to 10 Hz",
+     "cmc": "1.0 %\n0.030 %\n0.030 %",
+     "method": "Simulated charge input\nSimulated charge input",
+     "lines": [
+      [
+       "Accelerometer (modulus)",
+       "",
+       ""
+      ],
+      [
+       "Acceleration measuring",
+       "",
+       ""
+      ],
+      [
+       "Instrument",
+       "",
+       ""
+      ],
+      [
+       "1 m/s2 to 100 m/s2",
+       "",
+       ""
+      ],
+      [
+       "40 Hz to 5 kHz",
+       "1.0 %",
+       ""
+      ],
+      [
+       "Charge sensitivity (modulus)",
+       "",
+       "Simulated charge input"
+      ],
+      [
+       "Vibration signal conditioner",
+       "",
+       ""
+      ],
+      [
+       "10 Hz to 10 kHz",
+       "0.030 %",
+       ""
+      ],
+      [
+       "Voltage sensitivity (modulus)",
+       "",
+       "Simulated charge input"
+      ],
+      [
+       "Vibration signal conditioner",
+       "",
+       ""
+      ],
+      [
+       "10 Hz to 10 Hz",
+       "0.030 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Simulated charge input\nSimulated charge input",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 16063-11",
+     "family": "ISO 16063",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16063-21",
+     "family": "ISO 16063",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16063-44",
+     "family": "ISO 16063",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

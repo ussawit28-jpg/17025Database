@@ -1,0 +1,816 @@
+{
+ "id": 1157,
+ "type": "testing",
+ "accreditation_no": "1862",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-173/LElMypT3gz-date_time20261116_101105..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-173/LElMypT3gz-date_time20261116_101105..pdf",
+  "sha256": "d35cbb42ee06fb946ef57bbc30703006e2f4b0bc7854d7e7e45cf708b21ba403",
+  "bytes": 208175
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 10,
+ "flags": [],
+ "header": {
+  "certificate_no": "27-LB0006",
+  "accreditation_no": "1862",
+  "issue_no": "1",
+  "valid_from": "30 ตุลาคม พ.ศ. 2569",
+  "valid_to": "29 ตุลาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. หินและทราย\n(Rock and sand)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบขนาดคละของหิน #4 ถึง 1”\n(Sieve analysis of coarse aggregates size #4 to\n1”)",
+     "method": "- ASTM C136/C136M-19\n- มยผ. 1201-50\n(DPT 1201-50)",
+     "standards": [
+      {
+       "raw": "ASTM C136/C136M-19",
+       "key": "ASTM C136",
+       "family": "ASTM C136",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "มยผ. 1201-50\n(DPT 1201-50)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การทดสอบขนาดคละทราย\n(Sieve analysis of fine aggregates)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การทดสอบหาค่าความชื้นของหิน\n(Total evaporable moisture content of coarse\naggregate by drying)\n- การทดสอบหาค่าความชื้นของทราย\n(Total evaporable moisture content of fine\naggregate by drying)",
+     "method": "- ASTM C566-19\n- มยผ. 1206-50\n(DPT 1206-50)",
+     "standards": [
+      {
+       "raw": "ASTM C566-19",
+       "key": "ASTM C566",
+       "family": "ASTM C566",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "มยผ. 1206-50\n(DPT 1206-50)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM C136",
+     "family": "ASTM C136",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C566",
+     "family": "ASTM C566",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. คอนกรีต\n(Concrete)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "-การทดสอบกำลังอัดของตัวอย่างคอนกรีต\nทรงกระบอก ช่วง 300 kN ถึง 2700 kN\n(Compressive strength of cylindrical concrete\nspecimens in range 300 kN to 2700 kN)\n- ความหนาแน่นของแท่งทดสอบคอนกรีต\n(Specimen density)",
+     "method": "- มอก. 409-2562\n(TIS 409-2562)\n- ASTM C39/C39M-21\n- BS EN 12390-3 : 2019",
+     "standards": [
+      {
+       "raw": "มอก. 409-2562 | TIS 409-2562",
+       "key": "TIS 409",
+       "family": "TIS 409",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C39/C39M-21",
+       "key": "ASTM C39",
+       "family": "ASTM C39",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 12390-3 : 2019",
+       "key": "BS EN 12390-3",
+       "family": "BS EN 12390",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12390-3"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 409",
+     "family": "TIS 409",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C39",
+     "family": "ASTM C39",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 12390-3",
+     "family": "BS EN 12390",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12390-3"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. คอนกรีต (Concrete)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "-การทดสอบกำลังอัดของตัวอย่างคอนกรีต\nทรงลูกบาศก์ ช่วง 300 kN ถึง 2700 kN\n(Compressive strength of cube concrete\nspecimens Load 300 kN to 2700 kN)\n- ความหนาแน่นของแท่งทดสอบคอนกรีต\n(Specimen density)",
+     "method": "- มอก. 409-2562\n(TIS 409-2562)\n- BS EN 12390-3 : 2019",
+     "standards": [
+      {
+       "raw": "มอก. 409-2562 | TIS 409-2562",
+       "key": "TIS 409",
+       "family": "TIS 409",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 12390-3 : 2019",
+       "key": "BS EN 12390-3",
+       "family": "BS EN 12390",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12390-3"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การทดสอบหาค่าความข้นเหลวของ\nคอนกรีต\n(Slump of hydraulic-cement concrete)",
+     "method": "- ASTM C143/C143M-20\n- มยผ. 1209-50\n(DPT 1209-50)",
+     "standards": [
+      {
+       "raw": "ASTM C143/C143M-20",
+       "key": "ASTM C143",
+       "family": "ASTM C143",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "มยผ. 1209-50\n(DPT 1209-50)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การตรวจสอบโครงสร้างคอนกรีตเสริม\nเหล็กด้วยวิธีการทดสอบแบบไม่ทำลาย\n(Rebound number of hardened concrete)",
+     "method": "- ASTM C805/C805M-18\n- มยผ. 1502-51\n(DPT 1502-51)",
+     "standards": [
+      {
+       "raw": "ASTM C805/C805M-18",
+       "key": "ASTM C805",
+       "family": "ASTM C805",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "มยผ. 1502-51\n(DPT 1502-51)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 409",
+     "family": "TIS 409",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 12390-3",
+     "family": "BS EN 12390",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12390-3"
+     ]
+    },
+    {
+     "key": "ASTM C143",
+     "family": "ASTM C143",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C805",
+     "family": "ASTM C805",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. เสาไฟฟ้าคอนกรีตอัดแรง\n(Prestressed concrete pole)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบหาค่าความต้านทานโมเมนต์\n(Ultimate breaking moment)\n- การทดสอบค่าความต้านทานสายดิน\n(Ground resistance testing)",
+     "method": "- คู่มือการทดสอบผลิตภัณฑ์คอนกรีต\n(OPK610001) 31 กันยายน 2561\nการไฟฟ้าส่วนภูมิภาค\n(Manual for concrete test (OPK 610001),\n31 September 2561 (2018), Provincial\nElectricity Authority)",
+     "standards": [
+      {
+       "raw": "OPK610001 | OPK 610001",
+       "key": "OPK 610001",
+       "family": "OPK 610001",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "คู่มือการทดสอบผลิตภัณฑ์คอนกรีต",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OPK 610001",
+     "family": "OPK 610001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เสาตอม่อคอนกรีตอัดแรง\n(Prestressed concrete stub)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "-การทดสอบหาค่าความต้านทานโมเมนต์\n(Ultimate breaking moment)\n- การทดสอบค่าความต้านทานสายดิน\n(Ground resistance testing)",
+     "method": "- คู่มือการทดสอบผลิตภัณฑ์คอนกรีต\n(OPK610001) 31 กันยายน 2561\nการไฟฟ้าส่วนภูมิภาค\n(Manual for concrete test (OPK 610001),\n31 September 2561 (2018), Provincial\nElectricity Authority)",
+     "standards": [
+      {
+       "raw": "OPK610001 | OPK 610001",
+       "key": "OPK 610001",
+       "family": "OPK 610001",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "คู่มือการทดสอบผลิตภัณฑ์คอนกรีต",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OPK 610001",
+     "family": "OPK 610001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. เสาเข็มคอนกรีตอัดแรง\n(Prestressed concrete pile)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "-การทดสอบหาค่าความต้านทานโมเมนต์\n(Ultimate breaking moment)",
+     "method": "- คู่มือการทดสอบผลิตภัณฑ์คอนกรีต\n(OPK610001) 31 กันยายน 2561\nการไฟฟ้าส่วนภูมิภาค\n(Manual for concrete test (OPK 610001),\n31 September 2561 (2018), Provincial\nElectricity Authority)",
+     "standards": [
+      {
+       "raw": "OPK610001 | OPK 610001",
+       "key": "OPK 610001",
+       "family": "OPK 610001",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "คู่มือการทดสอบผลิตภัณฑ์คอนกรีต",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OPK 610001",
+     "family": "OPK 610001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. คอนสปัน คอนกรีตอัดแรง\n(Prestressed concrete cross-\narm spun)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "-การทดสอบหาค่าความต้านทานโมเมนต์\n(Ultimate breaking moment)",
+     "method": "- คู่มือการทดสอบผลิตภัณฑ์คอนกรีต\n(OPK610001) 31 กันยายน 2561\nการไฟฟ้าส่วนภูมิภาค\n(Manual for concrete test (OPK 610001),\n31 September 2561 (2018), Provincial\nElectricity Authority)",
+     "standards": [
+      {
+       "raw": "OPK610001 | OPK 610001",
+       "key": "OPK 610001",
+       "family": "OPK 610001",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "คู่มือการทดสอบผลิตภัณฑ์คอนกรีต",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OPK 610001",
+     "family": "OPK 610001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "7. คานนั่งร้านหม้อแปลง\nคอนกรีตอัดแรง\n(Prestressed concrete beam)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "-การทดสอบหาค่าความต้านทานโมเมนต์\n(Ultimate breaking moment)",
+     "method": "- คู่มือการทดสอบผลิตภัณฑ์คอนกรีต\n(OPK610001) 31 กันยายน 2561\nการไฟฟ้าส่วนภูมิภาค",
+     "standards": [
+      {
+       "raw": "OPK610001",
+       "key": "OPK 610001",
+       "family": "OPK 610001",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "คู่มือการทดสอบผลิตภัณฑ์คอนกรีต",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "method": "(Manual for concrete test (OPK 610001),\n31 September 2561 (2018), Provincial\nElectricity Authority)",
+     "standards": [
+      {
+       "raw": "OPK 610001",
+       "key": "OPK 610001",
+       "family": "OPK 610001",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OPK 610001",
+     "family": "OPK 610001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "8. ฐานรากเสา คอร. ขนาด\n22.00 เมตร\n(22.00 m pole foundation)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "-การทดสอบหาค่าแรงอัดประลัย\n(Compressive strength)",
+     "method": "- คู่มือการทดสอบผลิตภัณฑ์คอนกรีต\n(OPK610001) 31 กันยายน 2561\nการไฟฟ้าส่วนภูมิภาค\n(Manual for concrete test (OPK 610001),\n31 September 2561 (2018), Provincial\nElectricity Authority)",
+     "standards": [
+      {
+       "raw": "OPK610001 | OPK 610001",
+       "key": "OPK 610001",
+       "family": "OPK 610001",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "คู่มือการทดสอบผลิตภัณฑ์คอนกรีต",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OPK 610001",
+     "family": "OPK 610001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "9. สมอบกคอนกรีต\n(Concrete anchor)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- การทดสอบหาค่าแรงอัดประลัย\n(Compressive strength)",
+     "method": "- คู่มือการทดสอบผลิตภัณฑ์คอนกรีต\n(OPK610001) 31 กันยายน 2561\nการไฟฟ้าส่วนภูมิภาค\n(Manual for concrete test (OPK 610001),\n31 September 2561 (2018), Provincial\nElectricity Authority)",
+     "standards": [
+      {
+       "raw": "OPK610001 | OPK 610001",
+       "key": "OPK 610001",
+       "family": "OPK 610001",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "คู่มือการทดสอบผลิตภัณฑ์คอนกรีต",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OPK 610001",
+     "family": "OPK 610001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "10. แผ่นคอนกรีตหล่อสำเร็จ\n(Precast concrete plank)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "-รอยร้าว\n(Concrete crack)\n-ความแอ่นตัวสูงสุด\n(Maximum deflection)\n-การคืนตัว\n(Recovery)",
+     "method": "- มอก. 577-2531\n(TIS 577-2531)",
+     "standards": [
+      {
+       "raw": "มอก. 577-2531 | TIS 577-2531",
+       "key": "TIS 577",
+       "family": "TIS 577",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 577",
+     "family": "TIS 577",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "11. คอนกรีตบล็อกประสานปู\nพื้น\n(Interlocking concrete paving\nblocks)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "-ลักษณะทั่วไป\n(General characteristics)\n-ความต้านแรงอัด\n(Compressive strength)",
+     "method": "- มอก. 827-2565\n(TIS 827-2565)",
+     "standards": [
+      {
+       "raw": "มอก. 827-2565 | TIS 827-2565",
+       "key": "TIS 827",
+       "family": "TIS 827",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 827",
+     "family": "TIS 827",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "11. คอนกรีตบล็อกประสานปู\nพื้น (Interlocking concrete paving\nBlocks)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- การดูดซึมน้ำ\n(Water absorption)\n-ความกว้างและความยาว\n(Width and length)\n- ความหนา\n(Thickness)\n-ความหนาของชั้นผิวหน้า\n(Surface layer thickness)\n-การลบมุม\n(Chamfer)\n- ความได้ฉาก\n(Squaring)\n- เครื่องหมายและฉลาก\n(Marks and labels)",
+     "method": "- มอก. 827-2565\n(TIS 827-2565)",
+     "standards": [
+      {
+       "raw": "มอก. 827-2565 | TIS 827-2565",
+       "key": "TIS 827",
+       "family": "TIS 827",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 827",
+     "family": "TIS 827",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "12. เสาเข็มคอนกรีตเสริม\nเหล็กแบบแรงเหวี่ยง\n(Reinforced concrete spun\npile)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "-ลักษณะทั่วไป\n(General characteristics)\n-ปลายเสาเข็ม\n(Pile tip integrity)\n-ความหนาคอนกรีตหุ้ม\n(Concrete cover)\n-ความต้านแรงอัด\n(Compressive strength)\n-ความทนแรงยกและแรงกระแทก\n(Impact resistance)",
+     "method": "- มอก. 397-2562\n(TIS 397-2562)",
+     "standards": [
+      {
+       "raw": "มอก. 397-2562 | TIS 397-2562",
+       "key": "TIS 397",
+       "family": "TIS 397",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 397",
+     "family": "TIS 397",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "12. เสาเข็มคอนกรีตเสริม\nเหล็กแบบแรงเหวี่ยง (Reinforced concrete spun\nPile)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- หัวต่อ\n(Connector)\n-เส้นผ่านศูนย์กลางภายนอกและความ\nหนา\n(Outer diameter and thickness)\n- ความยาว\n(Length)\n-ระยะห่างระหว่างเหล็กปลอก\n(Stirrups)\n- ความหนาคอนกรีตหุ้มเหล็กเสริม\n(Thickness of concrete covered with reinforced\nsteel)\n- เครื่องหมายและฉลาก\n(Marks and labels)",
+     "method": "- มอก. 397-2562\n(TIS 397-2562)",
+     "standards": [
+      {
+       "raw": "มอก. 397-2562 | TIS 397-2562",
+       "key": "TIS 397",
+       "family": "TIS 397",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 397",
+     "family": "TIS 397",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "13. กระเบื้องคอนกรีตปูพื้น\n(Concrete paver)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "-ลักษณะทั่วไป\n(General characteristics)\n-มิติ\n(Dimension)\n- ความกว้างและความยาว\n(Width and length)\n-ความหนา\n(Thickness)\n-ความต้านแรงดัดตามขวาง\n(Bending strength)",
+     "method": "- มอก. 378-2531\n(TIS 378-2531)",
+     "standards": [
+      {
+       "raw": "มอก. 378-2531 | TIS 378-2531",
+       "key": "TIS 378",
+       "family": "TIS 378",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 378",
+     "family": "TIS 378",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "13. กระเบื้องคอนกรีตปูพื้น (Concrete paver)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "-การดูดซึมน้ำ\n(Water absorption)\n- เครื่องหมายและฉลาก\n(Marks and labels)",
+     "method": "- มอก. 378-2531\n(TIS 378-2531)",
+     "standards": [
+      {
+       "raw": "มอก. 378-2531 | TIS 378-2531",
+       "key": "TIS 378",
+       "family": "TIS 378",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 378",
+     "family": "TIS 378",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "14. ชิ้นส่วนคอนกรีตเสริม\nเหล็กอัดแรงหล่อสำเร็จ\nสำหรับระบบพื้นประกอบ\n(Precast prestressed concrete\nelements for composite floor\nsystems)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "-ลักษณะทั่วไป\n(General characteristics)\n-ขนาด\n(Dimension)\n-ความกว้าง\n(Width)\n-ความหนา\n(Thickness)\n-ความยาว\n(Length)\n-ความหนาของคอนกรีตหุ้ม\n(Concrete cover)\n-ความโก่ง\n(Bend)\n-ความต้านแรงอัดสูงสุด\n(Compressive strength)\n-เครื่องหมายและฉลาก\n(Marks and labels)",
+     "method": "- มอก. 828-2546\n(TIS 828-2546)",
+     "standards": [
+      {
+       "raw": "มอก. 828-2546 | TIS 828-2546",
+       "key": "TIS 828",
+       "family": "TIS 828",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 828",
+     "family": "TIS 828",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "15. เสาเข็มคอนกรีตเสริม\nเหล็กอัดแรงหล่อสำเร็จ\n(Precast Prestressed Concrete\nPiles)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "-ลักษณะทั่วไป\n(General characteristics)\n-เหล็กปลอก ลักษณะทั่วไป\n(Stirrup)\n-หัวต่อขอบ\n(Collar)\n- มิติของภาคตัดขวาง\n(Sectional dimension)\n-ความยาว\n(Length)\n-ปลายเสาเข็ม\n(Pile tip integrity)\n-ความหนาของคอนกรีตหุ้ม\n(Concrete cover)\n-ความตรง\n(Pile straightness)\n-ความต้านแรงอัดสูงสุด\n(Compressive strength)\n-ความทนแรงยกและแรงกระแทก\n(Impact resistance)\n- หัวต่อ\n(Connector)\n-เครื่องหมายและฉลาก\n(Marks and labels)",
+     "method": "- มอก. 396-2549\n(TIS 396-2549)",
+     "standards": [
+      {
+       "raw": "มอก. 396-2549 | TIS 396-2549",
+       "key": "TIS 396",
+       "family": "TIS 396",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 396",
+     "family": "TIS 396",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "16. คอนกรีตบล็อกประสานปู\nพื้นสำหรับงานหนัก\n(Interlocking concrete paving\nblocks for heavy duty)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- ลักษณะทั่วไป\n(General characteristics)\n-ความกว้างและความยาว\n(Width and length)\n- ความหนา\n(Thickness)\n- ความหนาของชั้นผิวหน้า\n(Surface layer thickness)\n-การลบมุม\n(Chamfer)\n-ความได้ฉาก\n(Squaring)\n-ความต้านแรงอัด\n(Compressive strength)\n- การดูดซึมน้ำ\n(Water absorption)\n-เครื่องหมายและฉลาก\n(Marks and labels)",
+     "method": "- มอก. 2035-2565\n(TIS 2035-2565)",
+     "standards": [
+      {
+       "raw": "มอก. 2035-2565 | TIS 2035-2565",
+       "key": "TIS 2035",
+       "family": "TIS 2035",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2035",
+     "family": "TIS 2035",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "17. เสาเข็มคอนกรีตเสริม\nเหล็กขนาดสั้น\n(Reinforced concrete short\npiles)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "-ลักษณะทั่วไป\n(General characteristics)\n-มิติภาคตัดขวาง\n(Sectional dimension)",
+     "method": "- มอก. 399-2565\n(TIS 399-2565)",
+     "standards": [
+      {
+       "raw": "มอก. 399-2565 | TIS 399-2565",
+       "key": "TIS 399",
+       "family": "TIS 399",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 399",
+     "family": "TIS 399",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "17. เสาเข็มคอนกรีตเสริม\nเหล็กขนาดสั้น (Reinforced concrete short\npiles)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "-ความยาว\n(Length)\n- หัวต่อ\n(Connector)\n-ความหนาคอนกรีตหุ้ม\n(Concrete cover)\n-ปลายเสาเข็ม\n(Pile tip integrity)\n- ความโก่ง\n(Bend)\n-ความต้านแรงอัด\n(Compressive strength)\n-ความทนแรงยกและแรงกระแทก\n(Impact resistance)\n-เครื่องหมายและฉลาก\n(Marks and labels)",
+     "method": "- มอก. 399-2565\n(TIS 399-2565)",
+     "standards": [
+      {
+       "raw": "มอก. 399-2565 | TIS 399-2565",
+       "key": "TIS 399",
+       "family": "TIS 399",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 399",
+     "family": "TIS 399",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

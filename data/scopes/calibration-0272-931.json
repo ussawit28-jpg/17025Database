@@ -1,0 +1,451 @@
+{
+ "id": 931,
+ "type": "calibration",
+ "accreditation_no": "0272",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-165/uk00mz416a-date_time20240612_070652..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-165/uk00mz416a-date_time20240612_070652..pdf",
+  "sha256": "a5d8a11ceae1d260a81f823c6a320037dff35947a04b42a2a1521c0ad1cf1ed7",
+  "bytes": 198463
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0162",
+  "accreditation_no": "0272",
+  "issue_no": "2",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.ไฟฟ้า (1.Electrical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Generating Instrument\nDC voltage\n0 mV to 100 mV\n> 100 mV to 1 V\n> 1 V to 10 V\n> 10 V to 100 V\n> 100 V to 1 000 V\nDC current\n0 mA to 10 mA\n> 10 mA to 100 mA\n> 100 mA to 1 A\n> 1 A to 3 A",
+     "cmc": "58 µV/V + 7.0 µV\n35 µV/V + 19 µV\n35 µV/V + 0.21 mV\n52 µV/V + 3.0 mV\n52 µV/V + 25 mV\n0.58 mA/A + 2.0 µA\n0.58 mA/A + 94 µA\n0.93 mA/A + 0.31 mA\n2.0 mA/A + 3.0 mA",
+     "method": "Direct measurement with\nDC voltage standard\nDirect measurement with\nDC current standard",
+     "lines": [
+      [
+       "Generating Instrument",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "DC voltage",
+       "",
+       "DC voltage standard"
+      ],
+      [
+       "0 mV to 100 mV",
+       "58 µV/V + 7.0 µV",
+       ""
+      ],
+      [
+       "> 100 mV to 1 V",
+       "35 µV/V + 19 µV",
+       ""
+      ],
+      [
+       "> 1 V to 10 V",
+       "35 µV/V + 0.21 mV",
+       ""
+      ],
+      [
+       "> 10 V to 100 V",
+       "52 µV/V + 3.0 mV",
+       ""
+      ],
+      [
+       "> 100 V to 1 000 V",
+       "52 µV/V + 25 mV",
+       ""
+      ],
+      [
+       "DC current",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "0 mA to 10 mA",
+       "0.58 mA/A + 2.0 µA",
+       "DC current standard"
+      ],
+      [
+       "> 10 mA to 100 mA",
+       "0.58 mA/A + 94 µA",
+       ""
+      ],
+      [
+       "> 100 mA to 1 A",
+       "0.93 mA/A + 0.31 mA",
+       ""
+      ],
+      [
+       "> 1 A to 3 A",
+       "2.0 mA/A + 3.0 mA",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nDC voltage standard\nDirect measurement with\nDC current standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "2.มิติ (2.Dimension)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Vernier caliper and digital caliper\nfor external measurement\n0 mm to 300 mm",
+     "cmc": "18 µm",
+     "method": "JIS B 7507 : 2016",
+     "lines": [
+      [
+       "Vernier caliper and digital caliper",
+       "",
+       "JIS B 7507 : 2016"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 300 mm",
+       "18 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "ไฟฟ้า (Electrical)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Generating Instrument\nDC voltage\n0 mV to 100 mV\n> 100 mV to 1 V\n> 1 V to 10 V\n> 10 V to 100 V\n> 100 V to 1 000 V\nDC current\n0 mA to 10 mA\n> 10 mA to 100 mA\n> 100 mA to 1 A\n> 1 A to 3 A",
+     "cmc": "58 µV/V + 7.0 µV\n35 µV/V + 19 µV\n35 µV/V + 0.21 mV\n52 µV/V + 3.0 mV\n52 µV/V + 25 mV\n0.58 mA/A + 2.0 µA\n0.58 mA/A + 94 µA\n0.93 mA/A + 0.31 mA\n2.0 mA/A + 3.0 mA",
+     "method": "Direct measurement with\nDC voltage standard\nDirect measurement with\nDC current standard",
+     "lines": [
+      [
+       "Generating Instrument",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "DC voltage",
+       "",
+       "DC voltage standard"
+      ],
+      [
+       "0 mV to 100 mV",
+       "58 µV/V + 7.0 µV",
+       ""
+      ],
+      [
+       "> 100 mV to 1 V",
+       "35 µV/V + 19 µV",
+       ""
+      ],
+      [
+       "> 1 V to 10 V",
+       "35 µV/V + 0.21 mV",
+       ""
+      ],
+      [
+       "> 10 V to 100 V",
+       "52 µV/V + 3.0 mV",
+       ""
+      ],
+      [
+       "> 100 V to 1 000 V",
+       "52 µV/V + 25 mV",
+       ""
+      ],
+      [
+       "DC current",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "0 mA to 10 mA",
+       "0.58 mA/A + 2.0 µA",
+       "DC current standard"
+      ],
+      [
+       "> 10 mA to 100 mA",
+       "0.58 mA/A + 94 µA",
+       ""
+      ],
+      [
+       "> 100 mA to 1 A",
+       "0.93 mA/A + 0.31 mA",
+       ""
+      ],
+      [
+       "> 1 A to 3 A",
+       "2.0 mA/A + 3.0 mA",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nDC voltage standard\nDirect measurement with\nDC current standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1.ไฟฟ้า (1.Electrical) 2.มิติ (2.Dimension)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Generating Instrument\nDC voltage\n0 mV to 100 mV\n> 100 mV to 1 V\n> 1 V to 10 V\n> 10 V to 100 V\n> 100 V to 1 000 V\nDC current\n0 mA to 10 mA\n> 10 mA to 100 mA\n> 100 mA to 1 A\n> 1 A to 3 A\nVernier caliper and digital caliper\nfor external measurement\n0 mm to 300 mm",
+     "cmc": "58 µV/V + 6.2 µV\n35 µV/V + 8.3 µV\n35 µV/V + 0.59 mV\n52 µV/V + 0.7 mV\n52 µV/V + 7.0 mV\n0.58 mA/A + 1.8 µA\n0.58 mA/A + 94 µA\n0.93 mA/A + 1.1 mA\n2.0 mA/A + 2.8 mA\n18 µm",
+     "method": "Direct measurement with\nDC voltage standard\nDirect measurement with\nDC current standard\nJIS B 7507 : 2016",
+     "lines": [
+      [
+       "Generating Instrument",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "DC voltage",
+       "",
+       "DC voltage standard"
+      ],
+      [
+       "0 mV to 100 mV",
+       "58 µV/V + 6.2 µV",
+       ""
+      ],
+      [
+       "> 100 mV to 1 V",
+       "35 µV/V + 8.3 µV",
+       ""
+      ],
+      [
+       "> 1 V to 10 V",
+       "35 µV/V + 0.59 mV",
+       ""
+      ],
+      [
+       "> 10 V to 100 V",
+       "52 µV/V + 0.7 mV",
+       ""
+      ],
+      [
+       "> 100 V to 1 000 V",
+       "52 µV/V + 7.0 mV",
+       ""
+      ],
+      [
+       "DC current",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "0 mA to 10 mA",
+       "0.58 mA/A + 1.8 µA",
+       "DC current standard"
+      ],
+      [
+       "> 10 mA to 100 mA",
+       "0.58 mA/A + 94 µA",
+       ""
+      ],
+      [
+       "> 100 mA to 1 A",
+       "0.93 mA/A + 1.1 mA",
+       ""
+      ],
+      [
+       "> 1 A to 3 A",
+       "2.0 mA/A + 2.8 mA",
+       ""
+      ],
+      [
+       "Vernier caliper and digital caliper",
+       "",
+       "JIS B 7507 : 2016"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 300 mm",
+       "18 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nDC voltage standard\nDirect measurement with\nDC current standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "ไฟฟ้า (Electrical)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Generating Instrument\nDC voltage\n0 mV to 100 mV\n> 100 mV to 1 V\n> 1 V to 10 V\n> 10 V to 100 V\n> 100 V to 1 000 V\nDC current\n0 mA to 10 mA\n> 10 mA to 100 mA\n> 100 mA to 1 A\n> 1 A to 3 A",
+     "cmc": "58 µV/V + 6.2 µV\n35 µV/V + 8.3 µV\n35 µV/V + 0.59 mV\n52 µV/V + 0.7 mV\n52 µV/V + 7.0 mV\n0.58 mA/A + 1.8 µA\n0.58 mA/A + 94 µA\n0.93 mA/A + 1.1 mA\n2.0 mA/A + 2.8 mA",
+     "method": "Direct measurement with\nDC voltage standard\nDirect measurement with\nDC current standard",
+     "lines": [
+      [
+       "Generating Instrument",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "DC voltage",
+       "",
+       "DC voltage standard"
+      ],
+      [
+       "0 mV to 100 mV",
+       "58 µV/V + 6.2 µV",
+       ""
+      ],
+      [
+       "> 100 mV to 1 V",
+       "35 µV/V + 8.3 µV",
+       ""
+      ],
+      [
+       "> 1 V to 10 V",
+       "35 µV/V + 0.59 mV",
+       ""
+      ],
+      [
+       "> 10 V to 100 V",
+       "52 µV/V + 0.7 mV",
+       ""
+      ],
+      [
+       "> 100 V to 1 000 V",
+       "52 µV/V + 7.0 mV",
+       ""
+      ],
+      [
+       "DC current",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "0 mA to 10 mA",
+       "0.58 mA/A + 1.8 µA",
+       "DC current standard"
+      ],
+      [
+       "> 10 mA to 100 mA",
+       "0.58 mA/A + 94 µA",
+       ""
+      ],
+      [
+       "> 100 mA to 1 A",
+       "0.93 mA/A + 1.1 mA",
+       ""
+      ],
+      [
+       "> 1 A to 3 A",
+       "2.0 mA/A + 2.8 mA",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nDC voltage standard\nDirect measurement with\nDC current standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

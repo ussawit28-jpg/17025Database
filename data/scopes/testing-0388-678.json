@@ -1,0 +1,379 @@
+{
+ "id": 678,
+ "type": "testing",
+ "accreditation_no": "0388",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-129/of4d8i93UX-date_time20230808_080803..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-129/of4d8i93UX-date_time20230808_080803..pdf",
+  "sha256": "b67147e5725e1824c74c9e33af5862a286013ed02c5b78cb28a7139bfd0a97f1",
+  "bytes": 112888
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0242",
+  "accreditation_no": "0388",
+  "issue_no": "3",
+  "valid_from": "17 สิงหาคม พ.ศ. 2566",
+  "valid_to": "16 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1.Metals, alloys and metal\nproducts",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "– Impact test\n•\nCharpy V notch\nTemperature (-30)˚C to\nambient temperature\nEnergy 12.5 J to 240 J\n– Vickers hardness test\n•\nHV 5\n•\nHV 10\n– Brinell hardness test\n•\nHBW 2.5/187.5",
+     "method": "− ASME SA-370-2021\n− ASTM A370-22\n− ASTM E23-18\n− ASTM E92-17\n− ASME SA-370-2021\n− ASTM E10-18\n− ASTM A370-22",
+     "standards": [
+      {
+       "raw": "ASME SA-370-2021",
+       "key": "ASME SA-370",
+       "family": "ASME SA-370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-22",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E23-18",
+       "key": "ASTM E23",
+       "family": "ASTM E23",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E92-17",
+       "key": "ASTM E92",
+       "family": "ASTM E92",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E10-18",
+       "key": "ASTM E10",
+       "family": "ASTM E10",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "– Tensile test\n•\nTensile strength\n•\nYield strength\n•\nElongation\n•\nReduction of area\nLoad 30 kN to 360 kN",
+     "method": "− ASTM A370-22",
+     "standards": [
+      {
+       "raw": "ASTM A370-22",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASME SA-370",
+     "family": "ASME SA-370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E23",
+     "family": "ASTM E23",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E92",
+     "family": "ASTM E92",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E10",
+     "family": "ASTM E10",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2.Weld specimens of metals\nand metal alloys",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "– Tension test\n•\nTensile strength\nLoad 30 kN to 360 kN\n– Bend test\n•\nGuide bend roller jig\n– Impact test\n•\nCharpy V notch\nTemperature (-30)˚C to\nambient temperature\nEnergy 12.5 J to 240 J",
+     "method": "– AWS D1.1/D1.1M:2020\n– ASME section IX-2021\n– AWS D1.1/D1.1M:2020\n– ASME section IX-2021\n– AWS D1.1/D1.1M:2020\n– ASME section IX-2021\n– ASME section VIII, Division 1-\n2021\n– ASME section VIII, Division 2-\n2021",
+     "standards": [
+      {
+       "raw": "AWS D1.1/D1.1M:2020",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME section IX-2021",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME section VIII, Division 1-\n2021",
+       "key": "ASME BPVC VIII Div 1",
+       "family": "ASME BPVC VIII",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME section VIII, Division 2-\n2021",
+       "key": "ASME BPVC VIII Div 2",
+       "family": "ASME BPVC VIII",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "– Vickers hardness test\n•\nHV 10\n– Macrostructure examination\n– Fracture test",
+     "method": "– ASME section IX-2021\n– AWS D1.1/D1.1M:2020\n– ASME section IX-2021\n– AWS D1.1/D1.1M:2020\n– ASME section IX-2021",
+     "standards": [
+      {
+       "raw": "ASME section IX-2021",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.1/D1.1M:2020",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AWS D1.1",
+     "family": "AWS D1.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME BPVC IX",
+     "family": "ASME BPVC IX",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME BPVC VIII Div 1",
+     "family": "ASME BPVC VIII",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME BPVC VIII Div 2",
+     "family": "ASME BPVC VIII",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3.Carbon and low alloy\nsteels",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "– Carbon\n0.089% by weight to\n0.740% by weight\n– Silicon\n0.114% by weight to\n0.589% by weight\n– Manganese\n0.148% by weight to\n2.02% by weight\n– Phosphorus\n0.011 5% by weight to\n0.050% by weight\n– Sulfur\n0.009 7% by weight to\n0.099% by weight",
+     "method": "– WI-TM03-008 based on ASTM\nE415-21",
+     "standards": [
+      {
+       "raw": "WI-TM03-008",
+       "key": "IN-HOUSE WI-TM03-008",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM\nE415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "– Chromium\n0.037 7% by weight to\n3.12% by weight\n– Nickel\n0.044% by weight to\n4.01% by weight\n– Copper\n0.023 1% by weight to\n0.432% by weight\n– Molybdenum\n0.024% by weight to\n0.875% by weight",
+     "method": "– WI-TM03-008 based on ASTM\nE415-21",
+     "standards": [
+      {
+       "raw": "WI-TM03-008",
+       "key": "IN-HOUSE WI-TM03-008",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM\nE415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-TM03-008",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4.Metals, alloys and metal\nproducts/weldments\n– Ferrous metals\n– Non-ferrous metals\n•\nWrought heat-\nresistance alloys\n•\nHeat-resistance casting\nalloys\n•\nNickel and nickel-\ncopper alloys",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "– Production and evaluation of field\nmetallographic replicas",
+     "method": "– ASTM E1351-01 (Reapproved\n2020)\n– ASM Handbook Volume 9\nMetallography and\nMicrostructures 2004",
+     "standards": [
+      {
+       "raw": "ASTM E1351-01 (Reapproved\n2020)",
+       "key": "ASTM E1351",
+       "family": "ASTM E1351",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASM Handbook Volume 9",
+       "key": "ASM Handbook 9",
+       "family": "ASM Handbook 9",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1351",
+     "family": "ASTM E1351",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASM Handbook 9",
+     "family": "ASM Handbook 9",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1.Carbon and low alloy\nsteels",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "– Carbon\n0.089% by weight to\n0.740% by weight\n– Silicon\n0.114% by weight to\n0.589% by weight\n– Manganese\n0.148% by weight to\n2.02% by weight\n– Phosphorus\n0.011 5% by weight to\n0.050% by weight\n– Sulfur\n0.009 7% by weight to\n0.099% by weight\n– Chromium\n0.037 7% by weight to\n3.12% by weight\n– Nickel\n0.044% by weight to\n4.01% by weight",
+     "method": "– WI-TM03-008 based on ASTM\nE415-21",
+     "standards": [
+      {
+       "raw": "WI-TM03-008",
+       "key": "IN-HOUSE WI-TM03-008",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM\nE415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "– Copper\n0.023 1% by weight to\n0.432% by weight\n– Molybdenum\n0.024% by weight to\n0.875% by weight",
+     "method": "– WI-TM03-008 based on ASTM\nE415-21",
+     "standards": [
+      {
+       "raw": "WI-TM03-008",
+       "key": "IN-HOUSE WI-TM03-008",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM\nE415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-TM03-008",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2.Metals, alloys and metal\nproducts/weldments\n– Ferrous metals\n– Non-ferrous metals\n•\nWrought heat-\nresistance alloys\n•\nHeat-resistance casting\nalloys\n•\nNickel and nickel-\ncopper alloys",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "– Production and evaluation of field\nmetallographic replicas",
+     "method": "– ASTM E1351-01 (Reapproved\n2020)\n– ASM Handbook Volume 9\nMetallography and\nMicrostructures 2004",
+     "standards": [
+      {
+       "raw": "ASTM E1351-01 (Reapproved\n2020)",
+       "key": "ASTM E1351",
+       "family": "ASTM E1351",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASM Handbook Volume 9",
+       "key": "ASM Handbook 9",
+       "family": "ASM Handbook 9",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1351",
+     "family": "ASTM E1351",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASM Handbook 9",
+     "family": "ASM Handbook 9",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

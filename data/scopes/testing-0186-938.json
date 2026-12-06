@@ -1,0 +1,306 @@
+{
+ "id": 938,
+ "type": "testing",
+ "accreditation_no": "0186",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-425/K9JcQGAbKx-date_time20250521_090544.pdf/วาระ 54-3 กรอ.ตอน.-signed.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-425/K9JcQGAbKx-date_time20250521_090544.pdf/วาระ 54-3 กรอ.ตอน.-signed.pdf",
+  "sha256": "e9523196e9c197c22d6b9c5029b90e8dc2fd302b3f4b6169894e42768a931bbe",
+  "bytes": 159682
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 7,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0174",
+  "accreditation_no": "0186",
+  "issue_no": "4",
+  "valid_from": "21 เมษายน พ.ศ. 2568",
+  "valid_to": "17 ตุลาคม พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำและน้ำเสีย\n(Water and Wastewater)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- บีโอดี (BOD)\n(Biochemical oxygen demand (BOD))\n2.0 มิลลิกรัมต่อลิตร ถึง\n100 มิลลิกรัมต่อลิตร\n(2.0 mg/L to 100 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 5210 B and part 4500-O G",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 5210 B a",
+       "key": "APHA 5210BA",
+       "family": "APHA 5210",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ซีโอดี (COD)\n(Chemical oxygen demand (COD))\n5 มิลลิกรัมต่อลิตร ถึง\n900 มิลลิกรัมต่อลิตร\n(5 mg/L to 900 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5220 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5220 B",
+       "key": "APHA 5220B",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ซีโอดี (COD)\n(Chemical oxygen demand (COD))\n50 มิลลิกรัมต่อลิตร ถึง\n400 มิลลิกรัมต่อลิตร\n(50 mg/L to 400 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 5220 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 5220 C",
+       "key": "APHA 5220C",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ซีโอดี (COD)\n(Chemical oxygen demand (COD))\n40 มิลลิกรัมต่อลิตร ถึง\n900 มิลลิกรัมต่อลิตร\n(40 mg/L to 900 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 5220 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 5220 D",
+       "key": "APHA 5220D",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 5210BA",
+     "family": "APHA 5210",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5220B",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5220C",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5220D",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำและน้ำเสีย (Water and Wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ของแข็งละลายน้ำทั้งหมด (TDS)\n(Total dissolved solids (TDS))\n50 มิลลิกรัมต่อลิตร ถึง\n10 000 มิลลิกรัมต่อลิตร\n(50 mg/L to 10 000 mg/L)",
+     "method": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition 2023,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition 2023,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ของแข็งแขวนลอยทั้งหมด (TSS)\n(Total suspended solids (TSS))\n10 มิลลิกรัมต่อลิตร ถึง\n10 000 มิลลิกรัมต่อลิตร\n(10 mg/L to 10 000 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ความเป็นกรดและด่าง\n(pH)\n4.0 ถึง 10.0\n(4.0 to 10.0)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ทีเคเอ็น (TKN)\n(Total kjeldahl nitrogen (TKN))\n5 มิลลิกรัมต่อลิตร ถึง\n500 มิลลิกรัมต่อลิตร\n(5 mg/L to 500 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-Norg B and\npart 4500-NH3 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-Norg B",
+       "key": "APHA 4500NORGB",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- สี\n(Color)\n30 เอดีเอ็มไอ ถึง 900 เอดีเอ็มไอ\n(30 ADMI to 900 ADMI)\n- ซัลไฟด์\n(Sulfide)\n1 มิลลิกรัมต่อลิตร ถึง\n10 มิลลิกรัมต่อลิตร\n(1 mg/L to 10 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 2120 F\n- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-S2- F",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 2120 F",
+       "key": "APHA 2120F",
+       "family": "APHA 2120",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-S2- F",
+       "key": "APHA 4500S2F",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500NORGB",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2120F",
+     "family": "APHA 2120",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500S2F",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "2. บรรยากาศ",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ระดับเสียง",
+     "method": "- ISO 1996-1 : 2016",
+     "standards": [
+      {
+       "raw": "ISO 1996-1 : 2016",
+       "key": "ISO 1996-1",
+       "family": "ISO 1996",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- ค่าระดับการรบกวน (ต่อ)",
+     "method": "- ISO 1996-1 : 2016",
+     "standards": [
+      {
+       "raw": "ISO 1996-1 : 2016",
+       "key": "ISO 1996-1",
+       "family": "ISO 1996",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1996-1",
+     "family": "ISO 1996",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "3. บริเวณทำงาน",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- ระดับเสียง",
+     "method": "- ISO 11202 : 2010",
+     "standards": [
+      {
+       "raw": "ISO 11202 : 2010",
+       "key": "ISO 11202",
+       "family": "ISO 11202",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 11202",
+     "family": "ISO 11202",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "3. บริเวณทำงาน (Workplace)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- ความเข้มของการส่องสว่าง\n(Luminous Intensity)",
+     "method": "- IES Lighting Handbook\n(1981 Reference Volume)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "IES Lighting Handbook\n(1981 Reference Volume)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

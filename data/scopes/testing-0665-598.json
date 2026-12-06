@@ -1,0 +1,107 @@
+{
+ "id": 598,
+ "type": "testing",
+ "accreditation_no": "0665",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_368/IKdw20Nc6b-date_time20240206_020214.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_368/IKdw20Nc6b-date_time20240206_020214.pdf",
+  "sha256": "95f2d803ff71586043b81713a7b2bc86b4ec7c3fa6a3017bc89ea677ed926c0e",
+  "bytes": 179248
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0152",
+  "accreditation_no": "0665",
+  "issue_no": "3",
+  "valid_from": "24 เดือนมกราคม 2567",
+  "valid_to": "19 เดือนมกราคม 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. มาตรพลังงานไฟฟ้ากระแสสลับ\n: ข้อกำหนดเฉพาะ มาตร\nอิเล็กทรอนิกส์ สำหรับพลังงาน\nไฟฟ้าใช้งาน(ชั้น 1 และ ชั้น 2)\nแบบต่อตรง\n(Static meters for active energy\n(Classes 1 and 2) Direct connection)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบแรงดันไฟฟ้ากระแสสลับ\n(AC voltage test)\n- ขีดจำกัดของค่าผิดพลาดที่เกิดจากความ\nแปรผันของกระแสไฟฟ้า\n(Limit of error due to variation of the current)\n- การเริ่มต้นทำงานของมาตร\n(Initial start-up of the meter)\n- การทดสอบภาวะไม่มีโหลด\n(Test of no-load condition)\n- การเริ่มต้นทำงาน\n(Starting)\n- ค่าคงตัวมาตร\n(Meter constant)\n- การตีความผลการทดสอบ\n(Interpretation of test result)",
+     "method": "- มอก. 2543-2555\n(TIS 2543-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 2543-2555 | TIS 2543-2555 (2012)",
+       "key": "TIS 2543",
+       "family": "TIS 2543",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2543",
+     "family": "TIS 2543",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Static meters for reactive\nenergy\n(Classes 2 and 3)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- AC voltage test\n- Limits of error due to variation of\nthe current\n- Test of starting and no-load\ncondition\n- Meter constant\n- Interpretation of test result",
+     "method": "- IEC 62053-23 First\nedition 2003-01",
+     "standards": [
+      {
+       "raw": "IEC 62053-23",
+       "key": "IEC 62053-23",
+       "family": "IEC 62053",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62053-23",
+     "family": "IEC 62053",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. มาตรพลังงานไฟฟ้ากระแสสลับ :\nข้อกำหนดเฉพาะมาตร\nอิเล็กทรอนิกส์ สำหรับพลังงาน\nไฟฟ้าใช้งาน (ชั้น 0.2S และ\nชั้น 0.5S) แบบต่อผ่านหม้อแปลง\n(Static meters for active energy\n(Classes 0.2S and 0.5S) Connection\nthrough current transformers)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบแรงดันไฟฟ้ากระแสสลับ\n(AC voltage test)\n- ขีดจำกัดของค่าผิดพลาดที่เกิดจาก\nความแปรผันของกระแสไฟฟ้า\n(Limit of error due to variation of the current)\n- การเริ่มต้นทำงานของมาตร\n(Initial start-up of the meter)\n- การทดสอบภาวะไม่มีโหลด\n(Test of no-load condition)\n- การเริ่มต้นทำงาน\n(Starting)\n- ค่าคงตัวมาตร\n(Meter constant)\n- การตีความผลการทดสอบ\n(Interpretation of test result)",
+     "method": "- มอก. 2544-2555\n(TIS 2544-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 2544-2555 | TIS 2544-2555 (2012)",
+       "key": "TIS 2544",
+       "family": "TIS 2544",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2544",
+     "family": "TIS 2544",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

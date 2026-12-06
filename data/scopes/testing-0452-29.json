@@ -1,0 +1,4234 @@
+{
+ "id": 29,
+ "type": "testing",
+ "accreditation_no": "0452",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_280/nXyBPiy4Zf-date_time20260508_020530.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_280/nXyBPiy4Zf-date_time20260508_020530.pdf",
+  "sha256": "7a3886aa0cdf7e5d80ba0607dabd92a3e952d24df536fec593592efd4b5eb87b",
+  "bytes": 1765188
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 37,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0026",
+  "accreditation_no": "0452",
+  "issue_no": "11",
+  "valid_from": "31 มีนาคม พ.ศ. 2569",
+  "valid_to": "24 มีนาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เตารีดไฟฟ้า\n(Electric irons)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 366-2547\n(TIS 366-2547 (2004))\n− มอก. 60335 เล่ม 2(3)-2567\n(TIS 60335 part 2(3)-2567 (2024))\n− IEC 60335-2-3\n• Edition 5.0:2002-03\nAmendment 2:2008-04\n• Edition 5.1:2005-01\n• Edition 5.2:2008-07\n• Edition 6.0:2012-03\n− IEC 60335-2-3:2012/\nAMD1: 2015\n− EN 60335-2-3:2016",
+     "standards": [
+      {
+       "raw": "มอก. 366-2547 | TIS 366-2547 (2004)",
+       "key": "TIS 366",
+       "family": "TIS 366",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 60335 เล่ม 2(3)-2567 | TIS 60335 part 2(3)-2567 (2024)",
+       "key": "TIS 60335-2(3)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-2-3 | IEC 60335-2-3:2012/\nAMD1: 2015",
+       "key": "IEC 60335-2-3",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-2-3:2016",
+       "key": "EN 60335-2-3",
+       "family": "EN 60335",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Edition 5.0:2002-03\nAmendment 2:2008-04",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 5.1:2005-01",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 5.2:2008-07",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 6.0:2012-03",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− IEC 60335-2-3:2022",
+     "standards": [
+      {
+       "raw": "IEC 60335-2-3:2022",
+       "key": "IEC 60335-2-3",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 366",
+     "family": "TIS 366",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60335-2(3)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-2-3",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-2-3",
+     "family": "EN 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. ระดับชั้นการป้องกันของ\nเปลือกหุ้มบริภัณฑ์ไฟฟ้า (รหัส\nIP) (Degrees of protection\nprovided by enclosures (IP Code))",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− ทุกรายการทดสอบ ยกเว้นข้อ\nIP5X IP6X IPX1 IPX2 IPX5\nIPX6 IPX7 และ IPX8\n(Full test except IP5X, IP6X, IPX1,\nIPX2, IPX5, IPX6, IPX7 and IPX8)",
+     "method": "− มอก. 513-2553\n(TIS 513-2553 (2010))\n− IEC 60529 Edition\n2.1:2001-02",
+     "standards": [
+      {
+       "raw": "มอก. 513-2553 | TIS 513-2553 (2010)",
+       "key": "TIS 513",
+       "family": "TIS 513",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60529 Edition\n2.1:2001-02",
+       "key": "IEC 60529",
+       "family": "IEC 60529",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 513",
+     "family": "TIS 513",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60529",
+     "family": "IEC 60529",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. พัดลมไฟฟ้ากระแสสลับ\n(A.C. Electric fans)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 934-2558\n(TIS 934-2558 (2015))\n− IEC 60335-2-80\n• Second edition 2002-09\nAmendment 1:2004-01\n• Edition 2.2:2008-09\n• Edition 3.0:2015-04\n− EN 60335-2-80:2003+\nA1:2004+A2:2009",
+     "standards": [
+      {
+       "raw": "มอก. 934-2558 | TIS 934-2558 (2015)",
+       "key": "TIS 934",
+       "family": "TIS 934",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-2-80",
+       "key": "IEC 60335-2-80",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-2-80:2003+\nA1:2004+A2:2009",
+       "key": "EN 60335-2-80",
+       "family": "EN 60335",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Second edition 2002-09\nAmendment 1:2004-01",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 2.2:2008-09",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 3.0:2015-04",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 934",
+     "family": "TIS 934",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-2-80",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-2-80",
+     "family": "EN 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. หม้อหุงข้าวไฟฟ้า\nเฉพาะด้านความปลอดภัย\n(Electric rice-cooker: safety\nrequirement)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1039-2547\n(TIS 1039-2547 (2004))\n− มอก. 60335 เล่ม 2(15)-2567\n(TIS 60335 part 2(15)-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 1039-2547 | TIS 1039-2547 (2004)",
+       "key": "TIS 1039",
+       "family": "TIS 1039",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 60335 เล่ม 2(15)-2567 | TIS 60335 part 2(15)-2567 (2024)",
+       "key": "TIS 60335-2(15)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1039",
+     "family": "TIS 1039",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60335-2(15)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. เครื่องอบผ้า\n(Tumble dryers)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1389-2559\n(TIS 1389-2559 (2016))\n− IEC 60335-2-11\n• Edition 7.0:2008-07\n• Edition 7.1:2012-10\n− IEC 60335-2-11:2008/\nAMD2:2015\n− EN 60335-2-11:2010+\nA11:2012+A1:2015\n− IEC 60335-2-11:2019",
+     "standards": [
+      {
+       "raw": "มอก. 1389-2559 | TIS 1389-2559 (2016)",
+       "key": "TIS 1389",
+       "family": "TIS 1389",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-2-11 | IEC 60335-2-11:2008/\nAMD2:2015 | IEC 60335-2-11:2019",
+       "key": "IEC 60335-2-11",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-2-11:2010+\nA11:2012+A1:2015",
+       "key": "EN 60335-2-11",
+       "family": "EN 60335",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Edition 7.0:2008-07",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 7.1:2012-10",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1389",
+     "family": "TIS 1389",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-2-11",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-2-11",
+     "family": "EN 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. เครื่องซักผ้าใช้ในที่อยู่อาศัย\n(Washing machines)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− ทุกรายการทดสอบ\nยกเว้นข้อ 22.46\n(Full test except clause 22.46)",
+     "method": "− มอก. 1463-2556\n(TIS 1463-2556 (2013))\n− มอก. 60335 เล่ม 2(7)-2567\n(TIS 60335 part 2(7)-2567 (2024))\n− IEC 60335-2-7\n• Edition 7.0:2008-06\n• Amendment 1:2011-12\n• Edition 7.1:2012-03\n− IEC 60335-2-7:2008/AMD2:2016\n− IEC 60335-2-7:2024\n− EN 60335-2-7:2010\n+A1:2013+A11:2013\n− IEC 60335-2-7:2019",
+     "standards": [
+      {
+       "raw": "มอก. 1463-2556 | TIS 1463-2556 (2013)",
+       "key": "TIS 1463",
+       "family": "TIS 1463",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 60335 เล่ม 2(7)-2567 | TIS 60335 part 2(7)-2567 (2024)",
+       "key": "TIS 60335-2(7)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-2-7 | IEC 60335-2-7:2008/AMD2:2016 | IEC 60335-2-7:2024 | IEC 60335-2-7:2019",
+       "key": "IEC 60335-2-7",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-2-7:2010\n+A1:2013+A11:2013",
+       "key": "EN 60335-2-7",
+       "family": "EN 60335",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Edition 7.0:2008-06",
+       "kind": "description"
+      },
+      {
+       "text": "Amendment 1:2011-12",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 7.1:2012-03",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1463",
+     "family": "TIS 1463",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60335-2(7)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-2-7",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-2-7",
+     "family": "EN 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7. กระทะไฟฟ้า\n(Electric fryers)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1509-2547\n(TIS 1509-2547 (2004))\n− มอก. 60335 เล่ม 2(13)-2564\n(TIS 60335 เล่ม 2(13)-2564 (2021))\n− IEC 60335-2-13\n• Edition 5.1:2004-07\n• Edition 5.0:2008-01\nAmendment 2\n• Edition 6.0:2009-1\n− IEC 60335-2-13:2009/\nAMD1:2016\n− EN 60335-2-13:2010 +A11:2012\n− IEC 60335-2-13:2021",
+     "standards": [
+      {
+       "raw": "มอก. 1509-2547 | TIS 1509-2547 (2004)",
+       "key": "TIS 1509",
+       "family": "TIS 1509",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 60335 เล่ม 2(13)-2564 | TIS 60335 เล่ม 2(13)-2564 (2021)",
+       "key": "TIS 60335-2(13)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-2-13 | IEC 60335-2-13:2009/\nAMD1:2016 | IEC 60335-2-13:2021",
+       "key": "IEC 60335-2-13",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-2-13:2010 +A11:2012",
+       "key": "EN 60335-2-13",
+       "family": "EN 60335",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Edition 5.1:2004-07",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 5.0:2008-01\nAmendment 2",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 6.0:2009-1",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1509",
+     "family": "TIS 1509",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60335-2(13)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-2-13",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-2-13",
+     "family": "EN 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8. เครื่องปั่นสลัดน้ำ\n(Spin extractor)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "− ทุกรายการทดสอบ\nยกเว้นข้อ 22.46\n(Full test except clause 22.46)",
+     "method": "− มอก. 1542-2553\n(TIS 1542-2553 (2010))\n− มอก. 60335 เล่ม 2(4)-2566\n(TIS 60335 part 2(4)-2566 (2023))\n− IEC 60335-2-4\n• Edition 6.0:2008-09\n• Amendment 1:2012-11\n− IEC 60335-2-4:2008/ AMD2:2017\n− EN 60335-2-4:2010+A1:2015\n− IEC 60335-2-4:2021",
+     "standards": [
+      {
+       "raw": "มอก. 1542-2553 | TIS 1542-2553 (2010)",
+       "key": "TIS 1542",
+       "family": "TIS 1542",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 60335 เล่ม 2(4)-2566 | TIS 60335 part 2(4)-2566 (2023)",
+       "key": "TIS 60335-2(4)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-2-4 | IEC 60335-2-4:2008/ AMD2:2017 | IEC 60335-2-4:2021",
+       "key": "IEC 60335-2-4",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-2-4:2010+A1:2015",
+       "key": "EN 60335-2-4",
+       "family": "EN 60335",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Edition 6.0:2008-09",
+       "kind": "description"
+      },
+      {
+       "text": "Amendment 1:2012-11",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1542",
+     "family": "TIS 1542",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60335-2(4)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-2-4",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-2-4",
+     "family": "EN 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "9. กระติกน้ำร้อนไฟฟ้า\n(Electric thermo pots)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2062-2558\n(TIS 2062-2558 (2015))\n− มอก. 60335 เล่ม 2(15)-2567\n− (TIS 60335 part 2(15)-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 2062-2558 | TIS 2062-2558 (2015)",
+       "key": "TIS 2062",
+       "family": "TIS 2062",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 60335 เล่ม 2(15)-2567 | TIS 60335 part 2(15)-2567 (2024)",
+       "key": "TIS 60335-2(15)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2062",
+     "family": "TIS 2062",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60335-2(15)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "10. เครื่องใช้ไฟฟ้าสำหรับให้\nความร้อนของเหลว\n(Appliances for heating liquids)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2439-2552\n(TIS 2439-2552 (2009))\n− มอก. 2439-2559\n(TIS 2439-2559 (2016))\n− มอก. 60335 เล่ม 2(15)-2567\n(TIS 60335 part 2(15)-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 2439-2552 | TIS 2439-2552 (2009) | มอก. 2439-2559 | TIS 2439-2559 (2016)",
+       "key": "TIS 2439",
+       "family": "TIS 2439",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 60335 เล่ม 2(15)-2567 | TIS 60335 part 2(15)-2567 (2024)",
+       "key": "TIS 60335-2(15)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2439",
+     "family": "TIS 2439",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60335-2(15)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "11. Appliances for heating\nliquids",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "− Full test",
+     "method": "− IEC 60335-2-15\n• Edition 5.1:2005-10\n• Edition 5.2:2008-09\n• Edition 6.0:2012-11\n• Amendment 1:2016-04\n− IEC 60335-2-15:2012/\nAMD1:2016\n− EN 60335-2-15:2016\n− IEC 60335-2-15:2012/\nAMD2:2018",
+     "standards": [
+      {
+       "raw": "IEC 60335-2-15 | IEC 60335-2-15:2012/\nAMD1:2016 | IEC 60335-2-15:2012/\nAMD2:2018",
+       "key": "IEC 60335-2-15",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-2-15:2016",
+       "key": "EN 60335-2-15",
+       "family": "EN 60335",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Edition 5.1:2005-10",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 5.2:2008-09",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 6.0:2012-11",
+       "kind": "description"
+      },
+      {
+       "text": "Amendment 1:2016-04",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60335-2-15",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-2-15",
+     "family": "EN 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "12. ตู้เย็นสำหรับใช้ในที่อยู่อาศัย\nเครื่องทำไอศกรีม\nและเครื่องทำน้ำแข็ง\n(Refrigerating appliances,\nice-cream appliances and ice-\nmakers)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2214-2548\n(TIS 2214-2548 (2005))\n− มอก. 2214-2561\n(TIS 2214-2561 (2018))\n− IEC 60335-2-24\n• Edition 6.1:2005-04\n• Edition 6.2:2007-03\n• Edition 7.0:2010-02\n• Edition 7.1:2012-05\n− IEC 60335-2-24:2010/\nAMD2:2017\n− EN 60335-2-24:2010\n− IEC 60335-2-24:2020",
+     "standards": [
+      {
+       "raw": "มอก. 2214-2548 | TIS 2214-2548 (2005) | มอก. 2214-2561 | TIS 2214-2561 (2018)",
+       "key": "TIS 2214",
+       "family": "TIS 2214",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-2-24 | IEC 60335-2-24:2010/\nAMD2:2017 | IEC 60335-2-24:2020",
+       "key": "IEC 60335-2-24",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-2-24:2010",
+       "key": "EN 60335-2-24",
+       "family": "EN 60335",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Edition 6.1:2005-04",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 6.2:2007-03",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 7.0:2010-02",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 7.1:2012-05",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2214",
+     "family": "TIS 2214",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-2-24",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-2-24",
+     "family": "EN 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "13. Battery chargers",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Full test",
+     "method": "− IEC 60335-2-29\n• Fourth edition:2002-09\n• Amendment 1:2004-01\n• Edition 4.0:2009-12\nAmendment 2\n− IEC 60335-2-29:2016\n− EN 60335-2-29:2004\n+AMD2:2010\n− IEC 60335-2-29:2016/AMD1:2019",
+     "standards": [
+      {
+       "raw": "IEC 60335-2-29 | IEC 60335-2-29:2016 | IEC 60335-2-29:2016/AMD1:2019",
+       "key": "IEC 60335-2-29",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-2-29:2004\n+AMD2:2010",
+       "key": "EN 60335-2-29",
+       "family": "EN 60335",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Fourth edition:2002-09",
+       "kind": "description"
+      },
+      {
+       "text": "Amendment 1:2004-01",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 4.0:2009-12\nAmendment 2",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60335-2-29",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-2-29",
+     "family": "EN 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "14. Commercial refrigerating\nappliances",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "− Full test",
+     "method": "− IEC 60335-2-89\n• Edition 1.2:2007-03\n• Edition 2.0:2010-02\n• Edition 2.1:2012-07\n− IEC 60335-2-89:2010/\nAMD2:2015\n− EN 60335-2-89:2010+ A1:2016\n− EN 60335-2-89:2010+ A2:2017",
+     "standards": [
+      {
+       "raw": "IEC 60335-2-89 | IEC 60335-2-89:2010/\nAMD2:2015",
+       "key": "IEC 60335-2-89",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-2-89:2010+ A1:2016 | EN 60335-2-89:2010+ A2:2017",
+       "key": "EN 60335-2-89",
+       "family": "EN 60335",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Edition 1.2:2007-03",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 2.0:2010-02",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 2.1:2012-07",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "− Full test\nexcept clause 21.103",
+     "method": "− IEC 60335-2-89:2019",
+     "standards": [
+      {
+       "raw": "IEC 60335-2-89:2019",
+       "key": "IEC 60335-2-89",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60335-2-89",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-2-89",
+     "family": "EN 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "15. เตาย่าง เตาปิ้ง และเครื่อง\nทำอาหารเคลื่อนย้ายได้ที่\nคล้ายกัน เฉพาะด้านความ\nปลอดภัย\n(Grills, toasters and similar\nportable cooking appliances :\nsafety requirement)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1641-2552\n(TIS 1641-2552 (2009))\n− IEC 60335-2-9:2008\n− IEC 60335-2-9:2008+ A1:2012\n− IEC 60335-2-9:2008/ AMD2:2016\n− EN 60335-2-9:2003/ A13:2010\n− IEC 60335-2-9:2019",
+     "standards": [
+      {
+       "raw": "มอก. 1641-2552 | TIS 1641-2552 (2009)",
+       "key": "TIS 1641",
+       "family": "TIS 1641",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-2-9:2008 | IEC 60335-2-9:2008+ A1:2012 | IEC 60335-2-9:2008/ AMD2:2016 | IEC 60335-2-9:2019",
+       "key": "IEC 60335-2-9",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-2-9:2003/ A13:2010",
+       "key": "EN 60335-2-9",
+       "family": "EN 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1641",
+     "family": "TIS 1641",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-2-9",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-2-9",
+     "family": "EN 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "16. เครื่องใช้ไฟฟ้าสำหรับใช้ในที่\nอยู่อาศัย และเครื่องใช้ไฟฟ้า\nอื่นที่คล้ายกัน\n(Household and similar electrical\nappliances)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "− ทุกรายการทดสอบ\nยกเว้นข้อ 22.46\n(Full test except clause 22.46)",
+     "method": "− มอก. 1375-2547\n(TIS 1375-2547 (2004))\n− มอก. 1375-2563\n(TIS 1375-2563 (2020))\n− IEC 60335-1\n• Edition 4.0:2001-05\n• Amendment 1:2004\n• Amendment 2:2006\n• Edition 5.0:2010-05\n• Amendment 1:2013-12\n− IEC 60335-1:2010-05\nAmendment 2:2016-05\n− IEC 60335-1:2020\n− EN 60335-1:2012\n− EN 60335-1:2012+ A11:2014\n− EN 60335-1:2012+ A13:2017\n− EN 60335-1:2012+ A14:2019",
+     "standards": [
+      {
+       "raw": "มอก. 1375-2547 | TIS 1375-2547 (2004) | มอก. 1375-2563 | TIS 1375-2563 (2020)",
+       "key": "TIS 1375",
+       "family": "TIS 1375",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-1 | IEC 60335-1:2010-05 | IEC 60335-1:2020",
+       "key": "IEC 60335-1",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-1:2012 | EN 60335-1:2012+ A11:2014 | EN 60335-1:2012+ A13:2017 | EN 60335-1:2012+ A14:2019",
+       "key": "EN 60335-1",
+       "family": "EN 60335",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Edition 4.0:2001-05",
+       "kind": "description"
+      },
+      {
+       "text": "Amendment 1:2004",
+       "kind": "description"
+      },
+      {
+       "text": "Amendment 2:2006",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 5.0:2010-05",
+       "kind": "description"
+      },
+      {
+       "text": "Amendment 1:2013-12",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1375",
+     "family": "TIS 1375",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-1",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-1",
+     "family": "EN 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "17. ของเล่นไฟฟ้า เฉพาะด้าน\nความปลอดภัย\n(Electric toys-Safety)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "− Full test Except laser\nmeasurement",
+     "method": "− IEC 62115\n• Edition 1.0:2003-01\n• Edition 1.1:2004-11\n• Edition 1.2:2011-02\n• Edition 2.0:2017-04\n− มอก. 62115-2566\n(TIS 62115-2566 (2023))\n− EN 62115:2005+A11:2012\n− EN 62115:2005+A12:2015\n− EN 50088:1996, Incorporating\nAmendments No. 1, 2, 3 and\nCorrigendum No.1\n− EN IEC 62115:2020+A11:2020",
+     "standards": [
+      {
+       "raw": "IEC 62115",
+       "key": "IEC 62115",
+       "family": "IEC 62115",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 62115-2566 | TIS 62115-2566 (2023)",
+       "key": "TIS 62115",
+       "family": "TIS 62115",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 62115:2005+A11:2012 | EN 62115:2005+A12:2015",
+       "key": "EN 62115",
+       "family": "EN 62115",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 50088:1996",
+       "key": "EN 50088",
+       "family": "EN 50088",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN IEC 62115:2020+A11:2020",
+       "key": "EN IEC 62115",
+       "family": "EN IEC 62115",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 62115"
+       ]
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Edition 1.0:2003-01",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 1.1:2004-11",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 1.2:2011-02",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 2.0:2017-04",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62115",
+     "family": "IEC 62115",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 62115",
+     "family": "TIS 62115",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 62115",
+     "family": "EN 62115",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 50088",
+     "family": "EN 50088",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN IEC 62115",
+     "family": "EN IEC 62115",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 62115"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "18. เครื่องใช้ไฟฟ้าสำหรับการดูแล\nผิวหรือผม\n(Appliances for skin or hair care)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1985-2549\n(TIS 1985-2549 (2006))\n− มอก. 60335 เล่ม 2(23)-2564\n(TIS 60335 part 2(23)-2564 (2021))\n− IEC 60335-2-23\n• Edition 5.0:2003-01\n• Edition 5.1:2008-03\n• Edition 5.2:2012-01\n• Edition 6.0:2016-06\n− EN 60335-2-23:2003+\nA1:2008+A11:2010+ A2:2015\n− IEC 60335-2-23:2016/\nAMD1:2019",
+     "standards": [
+      {
+       "raw": "มอก. 1985-2549 | TIS 1985-2549 (2006)",
+       "key": "TIS 1985",
+       "family": "TIS 1985",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 60335 เล่ม 2(23)-2564 | TIS 60335 part 2(23)-2564 (2021)",
+       "key": "TIS 60335-2(23)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-2-23 | IEC 60335-2-23:2016/\nAMD1:2019",
+       "key": "IEC 60335-2-23",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-2-23:2003+\nA1:2008+A11:2010+ A2:2015",
+       "key": "EN 60335-2-23",
+       "family": "EN 60335",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Edition 5.0:2003-01",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 5.1:2008-03",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 5.2:2012-01",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 6.0:2016-06",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1985",
+     "family": "TIS 1985",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60335-2(23)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-2-23",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-2-23",
+     "family": "EN 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "19. เครื่องครัว\n(Kitchen machines)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1515-2550\n(TIS 1515-2550 (2007))\n− มอก. 60335 เล่ม 2(14)-2565\n(TIS 60335 เล่ม 2(14)-2565 (2022))\n− IEC 60335-2-14\n• Third edition:1994-06\n• Amendment 1:1999-02\n• Amendment 2:1999-11\n• Fourth edition:2002-10\n• Fifth edition:2006-04\nAmendment 1:2008\n• Edition 5.2:2012-11\n− EN 60335-2-14:2006+ A1:2008\n− EN 60335-2-14:2006+ A11:2012\n− EN 60335-2-14:2006+ A12:2016\n− IEC 60335-2-14: 2016+AMD1:2019",
+     "standards": [
+      {
+       "raw": "มอก. 1515-2550 | TIS 1515-2550 (2007)",
+       "key": "TIS 1515",
+       "family": "TIS 1515",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 60335 เล่ม 2(14)-2565 | TIS 60335 เล่ม 2(14)-2565 (2022)",
+       "key": "TIS 60335-2(14)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-2-14 | IEC 60335-2-14: 2016+AMD1:2019",
+       "key": "IEC 60335-2-14",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-2-14:2006+ A1:2008 | EN 60335-2-14:2006+ A11:2012 | EN 60335-2-14:2006+ A12:2016",
+       "key": "EN 60335-2-14",
+       "family": "EN 60335",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Third edition:1994-06",
+       "kind": "description"
+      },
+      {
+       "text": "Amendment 1:1999-02",
+       "kind": "description"
+      },
+      {
+       "text": "Amendment 2:1999-11",
+       "kind": "description"
+      },
+      {
+       "text": "Fourth edition:2002-10",
+       "kind": "description"
+      },
+      {
+       "text": "Fifth edition:2006-04\nAmendment 1:2008",
+       "kind": "description"
+      },
+      {
+       "text": "Edition 5.2:2012-11",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1515",
+     "family": "TIS 1515",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60335-2(14)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-2-14",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-2-14",
+     "family": "EN 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "20. Household appliances\nand similar apparatus\nwith regard to human\nexposure",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "− Full test",
+     "method": "− IEC 62233 First edition 2005-10\n− EN 62233:2008",
+     "standards": [
+      {
+       "raw": "IEC 62233",
+       "key": "IEC 62233",
+       "family": "IEC 62233",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 62233:2008",
+       "key": "EN 62233",
+       "family": "EN 62233",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62233",
+     "family": "IEC 62233",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 62233",
+     "family": "EN 62233",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "21. เครื่องใช้ไฟฟ้าภายในที่อยู่\nอาศัย เครื่องมือไฟฟ้า\nและเครื่องสำเร็จที่คล้ายกัน\n(Household appliances, electric\ntools and similar apparatus)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "− ขีดจำกัดสัญญาณรบกวนวิทยุ\nทุกรายการทดสอบ\n(Radio Disturbance\nFull test)",
+     "method": "− มอก. 2238-2548\n(TIS 2238-2548 (2005))\n− มอก. 2238 เล่ม 1-2565\n(TIS 2238 part 1-2565 (2022))\n− CISPR 14-1:2009\n− CISPR 14-1 Ed.6.0:2016-08\n− CISPR 14-1:2020\n− AS/NZS CISPR 14.1:2013\n− AS CISPR 14.1:2018\n− EN 55014-1:2017\n− EN 55014-1:2017+ A11:2020\n− BS EN IEC 55014-1:2021\n− TCVN7492-1-2010\n− TCVN 7492-1:2018\n− EN IEC 55014-1:2021\n− J55014-1(H27)\n− SANS 214-1:2020",
+     "standards": [
+      {
+       "raw": "มอก. 2238-2548 | TIS 2238-2548 (2005)",
+       "key": "TIS 2238",
+       "family": "TIS 2238",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2238 เล่ม 1-2565 | TIS 2238 part 1-2565 (2022)",
+       "key": "TIS 2238-1",
+       "family": "TIS 2238",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CISPR 14-1:2009 | CISPR 14-1 Ed.6.0:2016-08 | CISPR 14-1:2020",
+       "key": "CISPR 14-1",
+       "family": "CISPR 14",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS CISPR 14.1:2013",
+       "key": "AS/NZS CISPR 14.1",
+       "family": "CISPR 14",
+       "role": "หลัก",
+       "aliases": [
+        "CISPR 14.1"
+       ]
+      },
+      {
+       "raw": "AS CISPR 14.1:2018",
+       "key": "AS CISPR 14.1",
+       "family": "CISPR 14",
+       "role": "หลัก",
+       "aliases": [
+        "CISPR 14.1"
+       ]
+      },
+      {
+       "raw": "EN 55014-1:2017 | EN 55014-1:2017+ A11:2020",
+       "key": "EN 55014-1",
+       "family": "EN 55014",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN IEC 55014-1:2021",
+       "key": "BS EN IEC 55014-1",
+       "family": "BS EN IEC 55014",
+       "role": "หลัก",
+       "aliases": [
+        "EN IEC 55014-1",
+        "IEC 55014-1"
+       ]
+      },
+      {
+       "raw": "TCVN7492-1-2010 | TCVN 7492-1:2018",
+       "key": "TCVN 7492-1",
+       "family": "TCVN 7492-1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN IEC 55014-1:2021",
+       "key": "EN IEC 55014-1",
+       "family": "EN IEC 55014",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 55014-1"
+       ]
+      },
+      {
+       "raw": "SANS 214-1:2020",
+       "key": "SANS 214-1",
+       "family": "SANS 214",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2238",
+     "family": "TIS 2238",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2238-1",
+     "family": "TIS 2238",
+     "role": "หลัก"
+    },
+    {
+     "key": "CISPR 14-1",
+     "family": "CISPR 14",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS CISPR 14.1",
+     "family": "CISPR 14",
+     "role": "หลัก",
+     "aliases": [
+      "CISPR 14.1"
+     ]
+    },
+    {
+     "key": "AS CISPR 14.1",
+     "family": "CISPR 14",
+     "role": "หลัก",
+     "aliases": [
+      "CISPR 14.1"
+     ]
+    },
+    {
+     "key": "EN 55014-1",
+     "family": "EN 55014",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN IEC 55014-1",
+     "family": "BS EN IEC 55014",
+     "role": "หลัก",
+     "aliases": [
+      "EN IEC 55014-1",
+      "IEC 55014-1"
+     ]
+    },
+    {
+     "key": "TCVN 7492-1",
+     "family": "TCVN 7492-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN IEC 55014-1",
+     "family": "EN IEC 55014",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 55014-1"
+     ]
+    },
+    {
+     "key": "SANS 214-1",
+     "family": "SANS 214",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "21. เครื่องใช้ไฟฟ้าภายในที่อยู่\nอาศัย เครื่องมือไฟฟ้า\nและเครื่องสำเร็จที่คล้ายกัน (Household appliances, electric\ntools and similar apparatus)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "− Immunity Full test",
+     "method": "− มอก. 2238 เล่ม 2-2565\n(TIS 2238 part 2-2565 (2022))\n− CISPR 14-2 Edition 1.2:2008\n− CISPR 14-2 Edition 2.0:2015\n− CISPR 14-2:2020\n− EN 55014-2:2015\n− BS EN IEC 55014-2:2021\n− EN IEC 55014-2:2021\n− SANS 214-2 Edition 1.2:2009",
+     "standards": [
+      {
+       "raw": "มอก. 2238 เล่ม 2-2565 | TIS 2238 part 2-2565 (2022)",
+       "key": "TIS 2238-2",
+       "family": "TIS 2238",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CISPR 14-2 Edition 1.2:2008 | CISPR 14-2 Edition 2.0:2015 | CISPR 14-2:2020",
+       "key": "CISPR 14-2",
+       "family": "CISPR 14",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 55014-2:2015",
+       "key": "EN 55014-2",
+       "family": "EN 55014",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN IEC 55014-2:2021",
+       "key": "BS EN IEC 55014-2",
+       "family": "BS EN IEC 55014",
+       "role": "หลัก",
+       "aliases": [
+        "EN IEC 55014-2",
+        "IEC 55014-2"
+       ]
+      },
+      {
+       "raw": "EN IEC 55014-2:2021",
+       "key": "EN IEC 55014-2",
+       "family": "EN IEC 55014",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 55014-2"
+       ]
+      },
+      {
+       "raw": "SANS 214-2 Edition 1.2:2009",
+       "key": "SANS 214-2",
+       "family": "SANS 214",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2238-2",
+     "family": "TIS 2238",
+     "role": "หลัก"
+    },
+    {
+     "key": "CISPR 14-2",
+     "family": "CISPR 14",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 55014-2",
+     "family": "EN 55014",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN IEC 55014-2",
+     "family": "BS EN IEC 55014",
+     "role": "หลัก",
+     "aliases": [
+      "EN IEC 55014-2",
+      "IEC 55014-2"
+     ]
+    },
+    {
+     "key": "EN IEC 55014-2",
+     "family": "EN IEC 55014",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 55014-2"
+     ]
+    },
+    {
+     "key": "SANS 214-2",
+     "family": "SANS 214",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "22. บริภัณฑ์ไฟฟ้า\nและอิเล็กทรอนิกส์\n(Electrical and electronic apparatus)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1452-2552\n(TIS 1452-2552 (2009))\n− IEC 61000-4-2 Edition 2.0:\n2008-12\n− EN 61000-4-2:2009\n− SANS 61000-4-2 Edition 2:2009",
+     "standards": [
+      {
+       "raw": "มอก. 1452-2552 | TIS 1452-2552 (2009)",
+       "key": "TIS 1452",
+       "family": "TIS 1452",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61000-4-2 Edition 2.0:\n2008-12",
+       "key": "IEC 61000-4-2",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 61000-4-2:2009",
+       "key": "EN 61000-4-2",
+       "family": "EN 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SANS 61000-4-2 Edition 2:2009",
+       "key": "SANS 61000-4-2",
+       "family": "SANS 61000",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1454-2552\n(TIS 1454-2552 (2009))\n− มอก. 1454-2562\n(TIS 1454-2562 (2019))\n− IEC 61000-4-4 Edition 2.1:2011\n− IEC 61000-4-4 Edition 3:\n2012-04\n− EN 61000-4-4:2012\n− SANS 61000-4-4 Edition 2.1:2011",
+     "standards": [
+      {
+       "raw": "มอก. 1454-2552 | TIS 1454-2552 (2009) | มอก. 1454-2562 | TIS 1454-2562 (2019)",
+       "key": "TIS 1454",
+       "family": "TIS 1454",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61000-4-4 Edition 2.1:2011 | IEC 61000-4-4 Edition 3:\n2012-04",
+       "key": "IEC 61000-4-4",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 61000-4-4:2012",
+       "key": "EN 61000-4-4",
+       "family": "EN 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SANS 61000-4-4 Edition 2.1:2011",
+       "key": "SANS 61000-4-4",
+       "family": "SANS 61000",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1452",
+     "family": "TIS 1452",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-4-2",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 61000-4-2",
+     "family": "EN 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "SANS 61000-4-2",
+     "family": "SANS 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1454",
+     "family": "TIS 1454",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-4-4",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 61000-4-4",
+     "family": "EN 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "SANS 61000-4-4",
+     "family": "SANS 61000",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "22. บริภัณฑ์ไฟฟ้า\nและอิเล็กทรอนิกส์ (Electrical and electronic\napparatus)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "− ทุกรายการทดสอบ ยกเว้น\nSignal lines\n(Full test except signal lines)",
+     "method": "− มอก. 1455-2540\n(TIS 1455-2540 (1997))\n− มอก. 1455-2562\n(TIS 1455-2562 (2019))\n− IEC 61000-4-5 Edition 2.0:2005\n− IEC 61000-4-5 Edition 3.0:\n2017-08 Amendment 1\n− EN 61000-4-5:2014\n− SANS 61000-4-5 Edition 2:2006",
+     "standards": [
+      {
+       "raw": "มอก. 1455-2540 | TIS 1455-2540 (1997) | มอก. 1455-2562 | TIS 1455-2562 (2019)",
+       "key": "TIS 1455",
+       "family": "TIS 1455",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61000-4-5 Edition 2.0:2005 | IEC 61000-4-5 Edition 3.0:\n2017-08",
+       "key": "IEC 61000-4-5",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 61000-4-5:2014",
+       "key": "EN 61000-4-5",
+       "family": "EN 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SANS 61000-4-5 Edition 2:2006",
+       "key": "SANS 61000-4-5",
+       "family": "SANS 61000",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2394-2551\n(TIS 2394-2551 (2008))\n− IEC 61000-4-6 Edition 3.0:2008\n− มอก. 61000 เล่ม 4(6)-2563\n(TIS 61000 part 4(6)-2563 (2020))\n− IEC 61000-4-6 Edition 4.0:\n2013-10\n− EN 61000-4-6:2014\n− SANS 61000-4-6 Edition 4:2017",
+     "standards": [
+      {
+       "raw": "มอก. 2394-2551 | TIS 2394-2551 (2008)",
+       "key": "TIS 2394",
+       "family": "TIS 2394",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61000-4-6 Edition 3.0:2008 | IEC 61000-4-6 Edition 4.0:\n2013-10",
+       "key": "IEC 61000-4-6",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 61000 เล่ม 4(6)-2563 | TIS 61000 part 4(6)-2563 (2020)",
+       "key": "TIS 61000-4(6)",
+       "family": "TIS 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 61000-4-6:2014",
+       "key": "EN 61000-4-6",
+       "family": "EN 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SANS 61000-4-6 Edition 4:2017",
+       "key": "SANS 61000-4-6",
+       "family": "SANS 61000",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1460-2552\n(TIS 1460-2552 (2009))\n− IEC 61000-4-11 Edition 2.0:2004\n− IEC 61000-4-11 Edition\n2.0:2017-05 Amendment 1\n− IEC 61000-4-11:2020\n− EN 61000-4-11:2004/ A1:2017\n− BS EN IEC 61000-4-11:2020\n− EN IEC 61000-4-11:2020\n− SANS 61000-4-11 Edition 1:2005",
+     "standards": [
+      {
+       "raw": "มอก. 1460-2552 | TIS 1460-2552 (2009)",
+       "key": "TIS 1460",
+       "family": "TIS 1460",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61000-4-11 Edition 2.0:2004 | IEC 61000-4-11 Edition\n2.0:2017-05 | IEC 61000-4-11:2020",
+       "key": "IEC 61000-4-11",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 61000-4-11:2004/ A1:2017",
+       "key": "EN 61000-4-11",
+       "family": "EN 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN IEC 61000-4-11:2020",
+       "key": "BS EN IEC 61000-4-11",
+       "family": "BS EN IEC 61000",
+       "role": "หลัก",
+       "aliases": [
+        "EN IEC 61000-4-11",
+        "IEC 61000-4-11"
+       ]
+      },
+      {
+       "raw": "EN IEC 61000-4-11:2020",
+       "key": "EN IEC 61000-4-11",
+       "family": "EN IEC 61000",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 61000-4-11"
+       ]
+      },
+      {
+       "raw": "SANS 61000-4-11 Edition 1:2005",
+       "key": "SANS 61000-4-11",
+       "family": "SANS 61000",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1448-2553\n(TIS 1448-2553 (2010))\n− มอก. 61000 เล่ม 3(2)-2565\n(TIS 61000 part 3(2)-2565 (2022))\n− IEC 61000-3-2 Edition 3.2 :2005\n+AMD1:2008+AMD2:2009\n− IEC 61000-3-2 Edition 5.0:\n2018-01\n− IEC 61000-3-2:2018+AMD1:2020\n− IEC 61000-3-2:2018+AMD2:2024\n− EN 61000-3-2:2014\n− EN 61000-3-2:2019\n− EN IEC 61000-3-2:2019\n− EN IEC 61000-3-2:2019+A1:2021\n− BS EN IEC 61000-3-2:2019\n+A1:2021\n− SANS 61000-3-2 Edition 3.2:2009",
+     "standards": [
+      {
+       "raw": "มอก. 1448-2553 | TIS 1448-2553 (2010)",
+       "key": "TIS 1448",
+       "family": "TIS 1448",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 61000 เล่ม 3(2)-2565 | TIS 61000 part 3(2)-2565 (2022)",
+       "key": "TIS 61000-3(2)",
+       "family": "TIS 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61000-3-2 Edition 3.2 :2005\n+AMD1:2008+AMD2:2009 | IEC 61000-3-2 Edition 5.0:\n2018-01 | IEC 61000-3-2:2018+AMD1:2020 | IEC 61000-3-2:2018+AMD2:2024",
+       "key": "IEC 61000-3-2",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 61000-3-2:2014 | EN 61000-3-2:2019",
+       "key": "EN 61000-3-2",
+       "family": "EN 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN IEC 61000-3-2:2019 | EN IEC 61000-3-2:2019+A1:2021",
+       "key": "EN IEC 61000-3-2",
+       "family": "EN IEC 61000",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 61000-3-2"
+       ]
+      },
+      {
+       "raw": "BS EN IEC 61000-3-2:2019\n+A1:2021",
+       "key": "BS EN IEC 61000-3-2",
+       "family": "BS EN IEC 61000",
+       "role": "หลัก",
+       "aliases": [
+        "EN IEC 61000-3-2",
+        "IEC 61000-3-2"
+       ]
+      },
+      {
+       "raw": "SANS 61000-3-2 Edition 3.2:2009",
+       "key": "SANS 61000-3-2",
+       "family": "SANS 61000",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1449-2553\n(TIS 1449-2553 (2010))\n− มอก. 61000 เล่ม 3(3)-2566\n(TIS 61000 part 3(3)-2566 (2023))\n− IEC 61000-3-3 Edition 2.0:2008\n− IEC 61000-3-3 Edition 3.0:\n2017-05 Amendment 1\n− EN 61000-3-3:2013\n− IEC 61000-3-3:2013\n+AMD1:2017+AMD2:2021\n− BS EN 61000-3-3:2013 +A2:2021\n− SANS 61000-3-3 Edition 2:2009",
+     "standards": [
+      {
+       "raw": "มอก. 1449-2553 | TIS 1449-2553 (2010)",
+       "key": "TIS 1449",
+       "family": "TIS 1449",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 61000 เล่ม 3(3)-2566 | TIS 61000 part 3(3)-2566 (2023)",
+       "key": "TIS 61000-3(3)",
+       "family": "TIS 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61000-3-3 Edition 2.0:2008 | IEC 61000-3-3 Edition 3.0:\n2017-05 | IEC 61000-3-3:2013\n+AMD1:2017+AMD2:2021",
+       "key": "IEC 61000-3-3",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 61000-3-3:2013",
+       "key": "EN 61000-3-3",
+       "family": "EN 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 61000-3-3:2013 +A2:2021",
+       "key": "BS EN 61000-3-3",
+       "family": "BS EN 61000",
+       "role": "หลัก",
+       "aliases": [
+        "EN 61000-3-3"
+       ]
+      },
+      {
+       "raw": "SANS 61000-3-3 Edition 2:2009",
+       "key": "SANS 61000-3-3",
+       "family": "SANS 61000",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− IEC 61000-4-13 Edition\n1.0:2015-12 Amendment 2\n− EN 61000-4-13:2002+ A2:2016",
+     "standards": [
+      {
+       "raw": "IEC 61000-4-13 Edition\n1.0:2015-12",
+       "key": "IEC 61000-4-13",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 61000-4-13:2002+ A2:2016",
+       "key": "EN 61000-4-13",
+       "family": "EN 61000",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1455",
+     "family": "TIS 1455",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-4-5",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 61000-4-5",
+     "family": "EN 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "SANS 61000-4-5",
+     "family": "SANS 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2394",
+     "family": "TIS 2394",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-4-6",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61000-4(6)",
+     "family": "TIS 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 61000-4-6",
+     "family": "EN 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "SANS 61000-4-6",
+     "family": "SANS 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1460",
+     "family": "TIS 1460",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-4-11",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 61000-4-11",
+     "family": "EN 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN IEC 61000-4-11",
+     "family": "BS EN IEC 61000",
+     "role": "หลัก",
+     "aliases": [
+      "EN IEC 61000-4-11",
+      "IEC 61000-4-11"
+     ]
+    },
+    {
+     "key": "EN IEC 61000-4-11",
+     "family": "EN IEC 61000",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 61000-4-11"
+     ]
+    },
+    {
+     "key": "SANS 61000-4-11",
+     "family": "SANS 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1448",
+     "family": "TIS 1448",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61000-3(2)",
+     "family": "TIS 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-3-2",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 61000-3-2",
+     "family": "EN 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN IEC 61000-3-2",
+     "family": "EN IEC 61000",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 61000-3-2"
+     ]
+    },
+    {
+     "key": "BS EN IEC 61000-3-2",
+     "family": "BS EN IEC 61000",
+     "role": "หลัก",
+     "aliases": [
+      "EN IEC 61000-3-2",
+      "IEC 61000-3-2"
+     ]
+    },
+    {
+     "key": "SANS 61000-3-2",
+     "family": "SANS 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1449",
+     "family": "TIS 1449",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61000-3(3)",
+     "family": "TIS 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-3-3",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 61000-3-3",
+     "family": "EN 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 61000-3-3",
+     "family": "BS EN 61000",
+     "role": "หลัก",
+     "aliases": [
+      "EN 61000-3-3"
+     ]
+    },
+    {
+     "key": "SANS 61000-3-3",
+     "family": "SANS 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-4-13",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 61000-4-13",
+     "family": "EN 61000",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "23. เครื่องปั๊มความร้อนไฟฟ้า\nเครื่องปรับอากาศ\nและเครื่องลดความชื้น\n(Electrical heat pumps,\nair-conditioners and dehumidifiers)",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก 1529-2541\n(TIS 1529-2541 (1998))\n− มอก 1529-2561\n(TIS 1529-2561 (2018))\n− IEC60335-2-40:2013+ A1:2016\n− IEC60335-2-40:2018\n− EN 60335-2-40:2003+\nA1:2006+A2:2009+\nA11:2004+A12:2006+ A13:2012\n− AS/NZS 60335.2.40:2019\n− AS/NZS 60335.2.40:2015",
+     "standards": [
+      {
+       "raw": "มอก 1529-2541 | TIS 1529-2541 (1998) | มอก 1529-2561 | TIS 1529-2561 (2018)",
+       "key": "TIS 1529",
+       "family": "TIS 1529",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC60335-2-40:2013+ A1:2016 | IEC60335-2-40:2018",
+       "key": "IEC 60335-2-40",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-2-40:2003+\nA1:2006+A2:2009+\nA11:2004+A12:2006+ A13:2012",
+       "key": "EN 60335-2-40",
+       "family": "EN 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 60335.2.40:2019 | AS/NZS 60335.2.40:2015",
+       "key": "AS/NZS 60335.2.40",
+       "family": "AS/NZS 60335",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "− Full test except clause\n21.101, 22.116.6, 22.125",
+     "method": "− IEC 60335-2-40:2022",
+     "standards": [
+      {
+       "raw": "IEC 60335-2-40:2022",
+       "key": "IEC 60335-2-40",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1529",
+     "family": "TIS 1529",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-2-40",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-2-40",
+     "family": "EN 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 60335.2.40",
+     "family": "AS/NZS 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "24. ตู้เย็นสำหรับใช้ในที่อยู่อาศัย\n(Household refrigerating appliances)",
+   "page": 17,
+   "rows": [
+    {
+     "page": 17,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2186-2547\n(TIS 2186-2547 (2004))\n− มอก. 2186-2561\n(TIS 2186-2561 (2018))\n− IEC 62552:2007\n− IEC 62552-1:2015\n− IEC 62552-2:2015\n− IEC 62552-3:2015\n− IEC 62552-1:2015/AMD1:2020\n− IEC 62552-2:2015/AMD1:2020\n− IEC 62552-3:2015/AMD1:2020\n− EN 62552:2013\n− EN 62552-1:2020\n− EN 62552-2:2020\n− EN 62552-3:2020",
+     "standards": [
+      {
+       "raw": "มอก. 2186-2547 | TIS 2186-2547 (2004) | มอก. 2186-2561 | TIS 2186-2561 (2018)",
+       "key": "TIS 2186",
+       "family": "TIS 2186",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62552:2007",
+       "key": "IEC 62552",
+       "family": "IEC 62552",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62552-1:2015 | IEC 62552-1:2015/AMD1:2020",
+       "key": "IEC 62552-1",
+       "family": "IEC 62552",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62552-2:2015 | IEC 62552-2:2015/AMD1:2020",
+       "key": "IEC 62552-2",
+       "family": "IEC 62552",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62552-3:2015 | IEC 62552-3:2015/AMD1:2020",
+       "key": "IEC 62552-3",
+       "family": "IEC 62552",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 62552:2013",
+       "key": "EN 62552",
+       "family": "EN 62552",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 62552-1:2020",
+       "key": "EN 62552-1",
+       "family": "EN 62552",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 62552-2:2020",
+       "key": "EN 62552-2",
+       "family": "EN 62552",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 62552-3:2020",
+       "key": "EN 62552-3",
+       "family": "EN 62552",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2186",
+     "family": "TIS 2186",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62552",
+     "family": "IEC 62552",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62552-1",
+     "family": "IEC 62552",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62552-2",
+     "family": "IEC 62552",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62552-3",
+     "family": "IEC 62552",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 62552",
+     "family": "EN 62552",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 62552-1",
+     "family": "EN 62552",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 62552-2",
+     "family": "EN 62552",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 62552-3",
+     "family": "EN 62552",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "24. ตู้เย็นสำหรับใช้ในที่อยู่อาศัย (Household refrigerating appliances)",
+   "page": 18,
+   "rows": [
+    {
+     "page": 18,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− AS/NZS IEC 62552.1:2018\n− AS/NZS IEC 62552.2:2018\n− AS/NZS IEC 62552.3:2018\n− AS/NZS 4474:2018+ A1:2019\n− MS IEC 62552-1:2016\n− MS IEC 62552-2:2016\n− MS IEC 62552-3:2016",
+     "standards": [
+      {
+       "raw": "AS/NZS IEC 62552.1:2018",
+       "key": "AS/NZS IEC 62552.1",
+       "family": "IEC 62552",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 62552.1"
+       ]
+      },
+      {
+       "raw": "AS/NZS IEC 62552.2:2018",
+       "key": "AS/NZS IEC 62552.2",
+       "family": "IEC 62552",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 62552.2"
+       ]
+      },
+      {
+       "raw": "AS/NZS IEC 62552.3:2018",
+       "key": "AS/NZS IEC 62552.3",
+       "family": "IEC 62552",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 62552.3"
+       ]
+      },
+      {
+       "raw": "AS/NZS 4474:2018+ A1:2019",
+       "key": "AS/NZS 4474",
+       "family": "AS/NZS 4474",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS IEC 62552-1:2016",
+       "key": "MS IEC 62552-1",
+       "family": "IEC 62552",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 62552-1"
+       ]
+      },
+      {
+       "raw": "MS IEC 62552-2:2016",
+       "key": "MS IEC 62552-2",
+       "family": "IEC 62552",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 62552-2"
+       ]
+      },
+      {
+       "raw": "MS IEC 62552-3:2016",
+       "key": "MS IEC 62552-3",
+       "family": "IEC 62552",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 62552-3"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้า เบอร์ 5 ตู้เย็น EGAT REF\ned.2/07-2020\n(EGAT's Energy efficiency label No.5\nprogram regulations: Refrigerator, EGAT\nREF ed.2/07-2020)\n− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้า เบอร์ 5 ตู้เย็น EGAT REF\ned.3/01-2022\n(EGAT's Energy efficiency label No.5\nprogram regulations: Refrigerator, EGAT\nREF ed.3/01-2022)\n− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้า เบอร์ 5 ตู้เย็น EGAT\nREFed.4/11-2023\n(EGAT's Energy efficiency label No.5\nprogram regulations: Refrigerator, EGAT\nREF ed.4/11-2023)",
+     "standards": [
+      {
+       "raw": "EGAT REF\ned.2 | EGAT\nREF ed.2 | EGAT REF\ned.3 | EGAT\nREF ed.3 | EGAT\nREFed.4 | EGAT\nREF ed.4",
+       "key": "EGAT REF",
+       "family": "EGAT REF",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AS/NZS IEC 62552.1",
+     "family": "IEC 62552",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 62552.1"
+     ]
+    },
+    {
+     "key": "AS/NZS IEC 62552.2",
+     "family": "IEC 62552",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 62552.2"
+     ]
+    },
+    {
+     "key": "AS/NZS IEC 62552.3",
+     "family": "IEC 62552",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 62552.3"
+     ]
+    },
+    {
+     "key": "AS/NZS 4474",
+     "family": "AS/NZS 4474",
+     "role": "หลัก"
+    },
+    {
+     "key": "MS IEC 62552-1",
+     "family": "IEC 62552",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 62552-1"
+     ]
+    },
+    {
+     "key": "MS IEC 62552-2",
+     "family": "IEC 62552",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 62552-2"
+     ]
+    },
+    {
+     "key": "MS IEC 62552-3",
+     "family": "IEC 62552",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 62552-3"
+     ]
+    },
+    {
+     "key": "EGAT REF",
+     "family": "EGAT REF",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "25. เครื่องใช้ทำความเย็นสำหรับ\nใช้ในที่อยู่อาศัย\n(Household Refrigerating appliance)",
+   "page": 19,
+   "rows": [
+    {
+     "page": 19,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก.455 เล่ม 1-2560\n(TIS 455 part 1-2560 (2017))\n− มอก.455 เล่ม 2-2560\n(TIS 455 part 2-2560 (2017))\n− มอก.455 เล่ม 3-2560\n(TIS 455 part 3-2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก.455 เล่ม 1-2560 | TIS 455 part 1-2560 (2017)",
+       "key": "TIS 455-1",
+       "family": "TIS 455",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.455 เล่ม 2-2560 | TIS 455 part 2-2560 (2017)",
+       "key": "TIS 455-2",
+       "family": "TIS 455",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.455 เล่ม 3-2560 | TIS 455 part 3-2560 (2017)",
+       "key": "TIS 455-3",
+       "family": "TIS 455",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 455-1",
+     "family": "TIS 455",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 455-2",
+     "family": "TIS 455",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 455-3",
+     "family": "TIS 455",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "26. บริภัณฑ์ส่องสว่าง\nและบริภัณฑ์ที่คล้ายกัน\n(Electrical lighting and similar\nequipment)",
+   "page": 19,
+   "rows": [
+    {
+     "page": 19,
+     "parameter": "− ทุกรายการทดสอบ ยกเว้นข้อ\nความสูญเสียเนื่องจากการใส่แทรก\n(Full test except Insertion loss)",
+     "method": "− มอก. 1955-2551\n(TIS 1955-2551 (2008))\n− BS EN IEC 55015:2019\n− CISPR 15 Edition 8.1:\n2013+AMD1:2015\n− CISPR 15:2018\n− SANS 215 Edition 5:2019",
+     "standards": [
+      {
+       "raw": "มอก. 1955-2551 | TIS 1955-2551 (2008)",
+       "key": "TIS 1955",
+       "family": "TIS 1955",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN IEC 55015:2019",
+       "key": "BS EN IEC 55015",
+       "family": "BS EN IEC 55015",
+       "role": "หลัก",
+       "aliases": [
+        "EN IEC 55015",
+        "IEC 55015"
+       ]
+      },
+      {
+       "raw": "CISPR 15 Edition 8.1:\n2013+AMD1:2015 | CISPR 15:2018",
+       "key": "CISPR 15",
+       "family": "CISPR 15",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SANS 215 Edition 5:2019",
+       "key": "SANS 215",
+       "family": "SANS 215",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1955",
+     "family": "TIS 1955",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN IEC 55015",
+     "family": "BS EN IEC 55015",
+     "role": "หลัก",
+     "aliases": [
+      "EN IEC 55015",
+      "IEC 55015"
+     ]
+    },
+    {
+     "key": "CISPR 15",
+     "family": "CISPR 15",
+     "role": "หลัก"
+    },
+    {
+     "key": "SANS 215",
+     "family": "SANS 215",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "27. Equipment for general\nlighting purposes - EMC\nimmunity requirements",
+   "page": 19,
+   "rows": [
+    {
+     "page": 19,
+     "parameter": "− Full test",
+     "method": "− EN 61547:2009\n− IEC 61547:2009\n− IEC 61547:2020\n− SANS 61547 Edition 3:2021",
+     "standards": [
+      {
+       "raw": "EN 61547:2009",
+       "key": "EN 61547",
+       "family": "EN 61547",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61547:2009 | IEC 61547:2020",
+       "key": "IEC 61547",
+       "family": "IEC 61547",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SANS 61547 Edition 3:2021",
+       "key": "SANS 61547",
+       "family": "SANS 61547",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EN 61547",
+     "family": "EN 61547",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61547",
+     "family": "IEC 61547",
+     "role": "หลัก"
+    },
+    {
+     "key": "SANS 61547",
+     "family": "SANS 61547",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "28. Electrical and electronic\nappliances Electromagnetic\ncompatibility (EMC) -\nPart 3-11: Limits -\nLimitation of voltage\nchanges, voltage\nfluctuations and flicker in\npublic low-voltage supply\nsystems – Equipment with\nrated current ≤75 A and\nsubject to conditional\nconnection",
+   "page": 20,
+   "rows": [
+    {
+     "page": 20,
+     "parameter": "− Full test",
+     "method": "− EN 61000-3-11:2000\n− BS EN IEC 61000-3-11:2019\n− IEC 61000-3-11:2017\n− IEC 61000-3-11 Edition 2.0:2000\n− SANS 61000-3-11 Edition 1:2003",
+     "standards": [
+      {
+       "raw": "EN 61000-3-11:2000",
+       "key": "EN 61000-3-11",
+       "family": "EN 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN IEC 61000-3-11:2019",
+       "key": "BS EN IEC 61000-3-11",
+       "family": "BS EN IEC 61000",
+       "role": "หลัก",
+       "aliases": [
+        "EN IEC 61000-3-11",
+        "IEC 61000-3-11"
+       ]
+      },
+      {
+       "raw": "IEC 61000-3-11:2017 | IEC 61000-3-11 Edition 2.0:2000",
+       "key": "IEC 61000-3-11",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SANS 61000-3-11 Edition 1:2003",
+       "key": "SANS 61000-3-11",
+       "family": "SANS 61000",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EN 61000-3-11",
+     "family": "EN 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN IEC 61000-3-11",
+     "family": "BS EN IEC 61000",
+     "role": "หลัก",
+     "aliases": [
+      "EN IEC 61000-3-11",
+      "IEC 61000-3-11"
+     ]
+    },
+    {
+     "key": "IEC 61000-3-11",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "SANS 61000-3-11",
+     "family": "SANS 61000",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "29. Electrical and electronic\nappliances Electromagnetic\ncompatibility (EMC) -\nPart 3-12: Limits - Limits for\nharmonic currents\nproduced by equipment\nconnected to public low-\nvoltage systems with input\ncurrent >16 A and ≤ 75 A\nper phase",
+   "page": 21,
+   "rows": [
+    {
+     "page": 21,
+     "parameter": "− Full test",
+     "method": "− EN 61000-3-12:2011\n− BS EN 61000-3-12:2011\n− IEC 61000-3-12:2011\n− IEC 61000-3-12 Edition 2.0:\n2011\n− IEC 61000-3-12:2011 +A1:2021\n− SANS 61000-3-12 Edition\n2:2012",
+     "standards": [
+      {
+       "raw": "EN 61000-3-12:2011",
+       "key": "EN 61000-3-12",
+       "family": "EN 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 61000-3-12:2011",
+       "key": "BS EN 61000-3-12",
+       "family": "BS EN 61000",
+       "role": "หลัก",
+       "aliases": [
+        "EN 61000-3-12"
+       ]
+      },
+      {
+       "raw": "IEC 61000-3-12:2011 | IEC 61000-3-12 Edition 2.0:\n2011 | IEC 61000-3-12:2011 +A1:2021",
+       "key": "IEC 61000-3-12",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SANS 61000-3-12 Edition\n2:2012",
+       "key": "SANS 61000-3-12",
+       "family": "SANS 61000",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EN 61000-3-12",
+     "family": "EN 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 61000-3-12",
+     "family": "BS EN 61000",
+     "role": "หลัก",
+     "aliases": [
+      "EN 61000-3-12"
+     ]
+    },
+    {
+     "key": "IEC 61000-3-12",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "SANS 61000-3-12",
+     "family": "SANS 61000",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "30. เครื่องปรับอากาศและปั๊มความ\nร้อนแบบไม่มีท่อส่งลม\n(Non-ducted air conditioners and\nheat pumps)",
+   "page": 21,
+   "rows": [
+    {
+     "page": 21,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก 2710-2558\n(TIS 2710-2558 (2015))\n− ISO 5151:2010\n− ISO 5151:2017\n− ISO 5151:2017+A1:2020\n− AS/NZS 3823.1.1:2012",
+     "standards": [
+      {
+       "raw": "มอก 2710-2558 | TIS 2710-2558 (2015)",
+       "key": "TIS 2710",
+       "family": "TIS 2710",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 5151:2010 | ISO 5151:2017 | ISO 5151:2017+A1:2020",
+       "key": "ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 3823.1.1:2012",
+       "key": "AS/NZS 3823.1.1",
+       "family": "AS/NZS 3823",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2710",
+     "family": "TIS 2710",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 3823.1.1",
+     "family": "AS/NZS 3823",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "31. เครื่องปรับอากาศและปั๊มความ\nร้อนแบบมีท่อส่งลม\n(Ducted air-conditioners and air-to-\nair heat pumps)",
+   "page": 22,
+   "rows": [
+    {
+     "page": 22,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก 2711-2558\n(TIS 2711-2558 (2015))\n− ISO 13253:2011\n− ISO 13253:2017\n− AS/NZS 3823.1.2:2012",
+     "standards": [
+      {
+       "raw": "มอก 2711-2558 | TIS 2711-2558 (2015)",
+       "key": "TIS 2711",
+       "family": "TIS 2711",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 13253:2011 | ISO 13253:2017",
+       "key": "ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 3823.1.2:2012",
+       "key": "AS/NZS 3823.1.2",
+       "family": "AS/NZS 3823",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2711",
+     "family": "TIS 2711",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 3823.1.2",
+     "family": "AS/NZS 3823",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "32. เครื่องปรับอากาศแบบระบาย\nความร้อนด้วยอากาศ และ\nปั๊มความร้อนแบบอากาศสู่\nอากาศ\n(Air-cooled air conditioners and air-\nto-air heat pumps)",
+   "page": 22,
+   "rows": [
+    {
+     "page": 22,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก 2714 เล่ม 1–2558\n(TIS 2714 Part 1-2558 (2015))\n− มอก 2714 เล่ม 2–2558\n(TIS 2714 Part 2-2558 (2015))\n− มอก 2714 เล่ม 3–2558\n(TIS 2714 Part 3-2558 (2015))\n− AS/NZS 3823.4.1:2014+ A1:2017\n− AS/NZS 3823.4.2:2014+ A1:2017\n− ISO 16358-1:2013\n− ISO 16358-2:2013\n− ISO 16358-3:2013",
+     "standards": [
+      {
+       "raw": "มอก 2714 เล่ม 1–2558 | TIS 2714 Part 1-2558 (2015)",
+       "key": "TIS 2714-1",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก 2714 เล่ม 2–2558 | TIS 2714 Part 2-2558 (2015)",
+       "key": "TIS 2714-2",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก 2714 เล่ม 3–2558 | TIS 2714 Part 3-2558 (2015)",
+       "key": "TIS 2714-3",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 3823.4.1:2014+ A1:2017",
+       "key": "AS/NZS 3823.4.1",
+       "family": "AS/NZS 3823",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 3823.4.2:2014+ A1:2017",
+       "key": "AS/NZS 3823.4.2",
+       "family": "AS/NZS 3823",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16358-1:2013",
+       "key": "ISO 16358-1",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16358-2:2013",
+       "key": "ISO 16358-2",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16358-3:2013",
+       "key": "ISO 16358-3",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2714-1",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2714-2",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2714-3",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 3823.4.1",
+     "family": "AS/NZS 3823",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 3823.4.2",
+     "family": "AS/NZS 3823",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16358-1",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16358-2",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16358-3",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "33. เครื่องปรับอากาศ\n(Air conditioners)",
+   "page": 23,
+   "rows": [
+    {
+     "page": 23,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้าเบอร์ 5 เครื่องปรับอากาศ\nEGAT AC ed.2/07-2020\n(EGAT's Energy efficiency label No.5\nprogram regulations: Air Conditioners,\nEGAT AC ed.2/07-2020)\n− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้าเบอร์ 5 เครื่องปรับอากาศ\nEGAT AC ed.3/08-2022\n(EGAT's Energy efficiency label No.5\nprogram regulations: Air Conditioners,\nEGAT AC ed.3/08-2022",
+     "standards": [
+      {
+       "raw": "EGAT AC ed.2 | EGAT AC ed.3",
+       "key": "EGAT AC",
+       "family": "EGAT AC",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้าเบอร์ 5 เครื่องปรับอากาศ",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "− ทุกรายการทดสอบ ยกเว้น\nข้อ 5.1.2\n(Full test except clause 5.1.2)",
+     "method": "− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้าเบอร์ 5 เครื่องปรับอากาศ\nEGAT AC ed.4/11-2023\n(EGAT's Energy efficiency label No.5\nprogram regulations: Air Conditioners,\nEGAT AC ed.4/11-2023)",
+     "standards": [
+      {
+       "raw": "EGAT AC ed.4",
+       "key": "EGAT AC",
+       "family": "EGAT AC",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้าเบอร์ 5 เครื่องปรับอากาศ",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "− Full test",
+     "method": "− EN 14511-1:2018\n− EN 14511-2:2018\n− EN 14511-3:2018\n− EN 14511-4:2018\n− EN 14825:2018\n− AS/NZS 3823.2:2013",
+     "standards": [
+      {
+       "raw": "EN 14511-1:2018",
+       "key": "EN 14511-1",
+       "family": "EN 14511",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 14511-2:2018",
+       "key": "EN 14511-2",
+       "family": "EN 14511",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 14511-3:2018",
+       "key": "EN 14511-3",
+       "family": "EN 14511",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 14511-4:2018",
+       "key": "EN 14511-4",
+       "family": "EN 14511",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 14825:2018",
+       "key": "EN 14825",
+       "family": "EN 14825",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 3823.2:2013",
+       "key": "AS/NZS 3823.2",
+       "family": "AS/NZS 3823",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EGAT AC",
+     "family": "EGAT AC",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 14511-1",
+     "family": "EN 14511",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 14511-2",
+     "family": "EN 14511",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 14511-3",
+     "family": "EN 14511",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 14511-4",
+     "family": "EN 14511",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 14825",
+     "family": "EN 14825",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 3823.2",
+     "family": "AS/NZS 3823",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "34. เครื่องซักผ้าใช้ในที่อยู่อาศัย-\nคุณลักษณะที่ต้องการด้าน\nประสิทธิภาพพลังงาน\n(Clothes washing machines for\nhousehold use- Energy efficiency\nrequirement)",
+   "page": 24,
+   "rows": [
+    {
+     "page": 24,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1462-2562\n(TIS 1462-2562 (2019))",
+     "standards": [
+      {
+       "raw": "มอก. 1462-2562 | TIS 1462-2562 (2019)",
+       "key": "TIS 1462",
+       "family": "TIS 1462",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1462",
+     "family": "TIS 1462",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "35. Electric clothes washer-\ndryers for household use-\nMethod for measuring the\nperformance",
+   "page": 24,
+   "rows": [
+    {
+     "page": 24,
+     "parameter": "− Full test",
+     "method": "− IEC 62512:2012",
+     "standards": [
+      {
+       "raw": "IEC 62512:2012",
+       "key": "IEC 62512",
+       "family": "IEC 62512",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62512",
+     "family": "IEC 62512",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "36. Clothes washing machines\nfor household use-\nMethods for measuring the\nperformance",
+   "page": 24,
+   "rows": [
+    {
+     "page": 24,
+     "parameter": "− Full test",
+     "method": "− IEC 60456:2010",
+     "standards": [
+      {
+       "raw": "IEC 60456:2010",
+       "key": "IEC 60456",
+       "family": "IEC 60456",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60456",
+     "family": "IEC 60456",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "37. Tumble dryers: performance",
+   "page": 24,
+   "rows": [
+    {
+     "page": 24,
+     "parameter": "− Full test",
+     "method": "− IEC 61121:2012",
+     "standards": [
+      {
+       "raw": "IEC 61121:2012",
+       "key": "IEC 61121",
+       "family": "IEC 61121",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61121",
+     "family": "IEC 61121",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "38. เครื่องซักผ้าใช้ในที่อยู่อาศัย\n(Clothes washing machines for\nhousehold use)",
+   "page": 25,
+   "rows": [
+    {
+     "page": 25,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้า เบอร์ 5 เครื่องซักผ้า\nEGAT WM ed.3/01-2021\n(EGAT’s Energy efficiency label No.5\nprogram regulations: Washing Machine,\nEGAT WM ed.3/01-2021)\n− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้า เบอร์ 5 เครื่องซักผ้า\nEGAT WM ed.4/01-2022\n(EGAT’s Energy efficiency label No.5\nprogram regulations: Washing Machine,\nEGAT WM ed.4/01-2022)\n− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้า เบอร์ 5 เครื่องซักผ้า\nEGAT WM ed.5/11-2023\n(EGAT’s Energy efficiency label No.5\nprogram regulations: Washing Machine,\nEGAT WM ed.5/11-2023)",
+     "standards": [
+      {
+       "raw": "EGAT WM ed.3 | EGAT WM ed.4 | EGAT WM ed.5",
+       "key": "EGAT WM",
+       "family": "EGAT WM",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้า เบอร์ 5 เครื่องซักผ้า",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EGAT WM",
+     "family": "EGAT WM",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "39. เครื่องซักผ้าใช้ในที่อยู่อาศัย -\nวิธีวัดสมรรถนะ\n(Clothes washing machine for\nhousehold use – Method for\nmeasuring the performance)",
+   "page": 26,
+   "rows": [
+    {
+     "page": 26,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2537-2562\n(TIS 2537-2562 (2019))",
+     "standards": [
+      {
+       "raw": "มอก. 2537-2562 | TIS 2537-2562 (2019)",
+       "key": "TIS 2537",
+       "family": "TIS 2537",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2537",
+     "family": "TIS 2537",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "40. ระบบกำลังไฟฟ้าต่อเนื่องเล่ม 2\nคุณลักษณะที่ต้องการด้านความ\nเข้ากันได้ทางแม่เหล็กไฟฟ้า\n(Uninterruptible power systems\nPart 2: Electromagnetic\ncompatibility requirements)",
+   "page": 26,
+   "rows": [
+    {
+     "page": 26,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1291 เล่ม 2-2553\n(TIS 1291 Part 2-2553 (2010))\n− IEC 62040-2 Edition 3.0:2016\n− EN IEC 62040-2:2018\n− BS EN IEC 62040-2:2018",
+     "standards": [
+      {
+       "raw": "มอก. 1291 เล่ม 2-2553 | TIS 1291 Part 2-2553 (2010)",
+       "key": "TIS 1291-2",
+       "family": "TIS 1291",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62040-2 Edition 3.0:2016",
+       "key": "IEC 62040-2",
+       "family": "IEC 62040",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN IEC 62040-2:2018",
+       "key": "EN IEC 62040-2",
+       "family": "EN IEC 62040",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 62040-2"
+       ]
+      },
+      {
+       "raw": "BS EN IEC 62040-2:2018",
+       "key": "BS EN IEC 62040-2",
+       "family": "BS EN IEC 62040",
+       "role": "หลัก",
+       "aliases": [
+        "EN IEC 62040-2",
+        "IEC 62040-2"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1291-2",
+     "family": "TIS 1291",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62040-2",
+     "family": "IEC 62040",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN IEC 62040-2",
+     "family": "EN IEC 62040",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 62040-2"
+     ]
+    },
+    {
+     "key": "BS EN IEC 62040-2",
+     "family": "BS EN IEC 62040",
+     "role": "หลัก",
+     "aliases": [
+      "EN IEC 62040-2",
+      "IEC 62040-2"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "41. ความเข้ากันได้ทาง\nแม่เหล็กไฟฟ้า เล่ม 4 เทคนิค\nการทดสอบและการวัด ส่วนที่ 8\nการทดสอบภูมิคุ้มกัน\nสนามแม่เหล็กที่ความถี่ไฟฟ้า\nกำลัง\n(Electromagnetic compatibility\n(EMC) – Part 4: Testing and\nmeasurement techniques section 8:\npower frequenzy magnetic field\nimmunity test)",
+   "page": 26,
+   "rows": [
+    {
+     "page": 26,
+     "parameter": "− กำลังสนามแม่เหล็กไฟฟ้าทดสอบ\nสูงสุด 30 A/m\n(Power frequency magnetic field\nimmunity test Max 30 A/m)",
+     "method": "− มอก. 1457-2552\n(TIS 1457-2552 (2009))\n− IEC 61000-4-8:2001\n− IEC 61000-4-8 Edition 2.0:2009\n− BS EN IEC 61000-4-8:2010\n− EN 61000-4-8:2010\n− SANS 61000-4-8 Edition 2:2009",
+     "standards": [
+      {
+       "raw": "มอก. 1457-2552 | TIS 1457-2552 (2009)",
+       "key": "TIS 1457",
+       "family": "TIS 1457",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61000-4-8:2001 | IEC 61000-4-8 Edition 2.0:2009",
+       "key": "IEC 61000-4-8",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN IEC 61000-4-8:2010",
+       "key": "BS EN IEC 61000-4-8",
+       "family": "BS EN IEC 61000",
+       "role": "หลัก",
+       "aliases": [
+        "EN IEC 61000-4-8",
+        "IEC 61000-4-8"
+       ]
+      },
+      {
+       "raw": "EN 61000-4-8:2010",
+       "key": "EN 61000-4-8",
+       "family": "EN 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SANS 61000-4-8 Edition 2:2009",
+       "key": "SANS 61000-4-8",
+       "family": "SANS 61000",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1457",
+     "family": "TIS 1457",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-4-8",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN IEC 61000-4-8",
+     "family": "BS EN IEC 61000",
+     "role": "หลัก",
+     "aliases": [
+      "EN IEC 61000-4-8",
+      "IEC 61000-4-8"
+     ]
+    },
+    {
+     "key": "EN 61000-4-8",
+     "family": "EN 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "SANS 61000-4-8",
+     "family": "SANS 61000",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "42. ความเข้ากันได้ทาง\nแม่เหล็กไฟฟ้า เล่ม 4 เทคนิค\nการทดสอบและการวัด ส่วนที่ 3\nการทดสอบภูมิคุ้มกัน\nสนามแม่เหล็กไฟฟ้าความถี่วิทยุ\nที่แผ่กระจาย\n(Electromagnetic compatibility (EMC)\nPart 4: testing and measurement\ntechniques Section 3: radiated, radio-\nfrequency, electromagnetic field\nimmunity tests)",
+   "page": 27,
+   "rows": [
+    {
+     "page": 27,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1453-2552\n(TIS 1453-2552 (2009))\n− IEC 61000-4-3:2020\n− EN IEC 61000-4-3:2020\n− BS EN IEC 61000-4-3:2020",
+     "standards": [
+      {
+       "raw": "มอก. 1453-2552 | TIS 1453-2552 (2009)",
+       "key": "TIS 1453",
+       "family": "TIS 1453",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61000-4-3:2020",
+       "key": "IEC 61000-4-3",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN IEC 61000-4-3:2020",
+       "key": "EN IEC 61000-4-3",
+       "family": "EN IEC 61000",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 61000-4-3"
+       ]
+      },
+      {
+       "raw": "BS EN IEC 61000-4-3:2020",
+       "key": "BS EN IEC 61000-4-3",
+       "family": "BS EN IEC 61000",
+       "role": "หลัก",
+       "aliases": [
+        "EN IEC 61000-4-3",
+        "IEC 61000-4-3"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1453",
+     "family": "TIS 1453",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-4-3",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN IEC 61000-4-3",
+     "family": "EN IEC 61000",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 61000-4-3"
+     ]
+    },
+    {
+     "key": "BS EN IEC 61000-4-3",
+     "family": "BS EN IEC 61000",
+     "role": "หลัก",
+     "aliases": [
+      "EN IEC 61000-4-3",
+      "IEC 61000-4-3"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "43. เครื่องปรับอากาศสำหรับห้อง\nแบบแยกส่วน\n(Split type room air conditioners)",
+   "page": 27,
+   "rows": [
+    {
+     "page": 27,
+     "parameter": "− ข้อ 5.1 ความปลอดภัยใน\nการใช้งาน\n(Clause 5.1 safety requirement)",
+     "method": "− มอก. 1155-2557 อ้างถึง\nมอก.1529-2561\n(TIS 1155-2557 (2014)) Refer to\nTIS 1529-2561 (2018))",
+     "standards": [
+      {
+       "raw": "มอก. 1155-2557 | TIS 1155-2557 (2014)",
+       "key": "TIS 1155",
+       "family": "TIS 1155",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.1529-2561 | TIS 1529-2561 (2018)",
+       "key": "TIS 1529",
+       "family": "TIS 1529",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1155",
+     "family": "TIS 1155",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1529",
+     "family": "TIS 1529",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "44. เครื่องปรับอากาศสำหรับห้อง\nด้านประสิทธิภาพพลังงาน\n(ROOM AIR CONDITIONER:\nENERGY EFFICIENCY)",
+   "page": 27,
+   "rows": [
+    {
+     "page": 27,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2134-2565\n(TIS 2134-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 2134-2565 | TIS 2134-2565 (2022)",
+       "key": "TIS 2134",
+       "family": "TIS 2134",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2134",
+     "family": "TIS 2134",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "45. Industrial scientific and\nmedical equipment -\nRadio-frequency\ndisturbance characteristics\n- Limits and methods of\nmeasurement",
+   "page": 28,
+   "rows": [
+    {
+     "page": 28,
+     "parameter": "− Full test",
+     "method": "− CISPR 11:2015/AMD2:2019\n− EN 55011:2016+A2:2021\n− BS EN 55011:2016+A2:2021\n− CISPR 11:2024",
+     "standards": [
+      {
+       "raw": "CISPR 11:2015/AMD2:2019 | CISPR 11:2024",
+       "key": "CISPR 11",
+       "family": "CISPR 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 55011:2016+A2:2021",
+       "key": "EN 55011",
+       "family": "EN 55011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 55011:2016+A2:2021",
+       "key": "BS EN 55011",
+       "family": "BS EN 55011",
+       "role": "หลัก",
+       "aliases": [
+        "EN 55011"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CISPR 11",
+     "family": "CISPR 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 55011",
+     "family": "EN 55011",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 55011",
+     "family": "BS EN 55011",
+     "role": "หลัก",
+     "aliases": [
+      "EN 55011"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "46. Electromagnetic\ncompatibility (EMC) - Part\n6-1: Generic standards -\nImmunity standard for\nresidential, commercial\nand light-industrial\nenvironments",
+   "page": 28,
+   "rows": [
+    {
+     "page": 28,
+     "parameter": "− Full test",
+     "method": "− มอก.61000 เล่ม 6(1)-2566\n(TIS 61000 part 6(1)-2566 (2023))\n− IEC 61000-6-1:2016\n− EN IEC 61000-6-1:2019",
+     "standards": [
+      {
+       "raw": "มอก.61000 เล่ม 6(1)-2566 | TIS 61000 part 6(1)-2566 (2023)",
+       "key": "TIS 61000-6(1)",
+       "family": "TIS 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61000-6-1:2016",
+       "key": "IEC 61000-6-1",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN IEC 61000-6-1:2019",
+       "key": "EN IEC 61000-6-1",
+       "family": "EN IEC 61000",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 61000-6-1"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 61000-6(1)",
+     "family": "TIS 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-6-1",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN IEC 61000-6-1",
+     "family": "EN IEC 61000",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 61000-6-1"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "47. Electromagnetic\ncompatibility (EMC) - Part\n6-3: Generic standards -\nEmission standard for\nequipment in residential\nenvironments",
+   "page": 28,
+   "rows": [
+    {
+     "page": 28,
+     "parameter": "− Full test",
+     "method": "− IEC 61000-6-3:2020\n− EN IEC 61000-6-3:2021\n− BS EN IEC 61000-6-3:2021",
+     "standards": [
+      {
+       "raw": "IEC 61000-6-3:2020",
+       "key": "IEC 61000-6-3",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN IEC 61000-6-3:2021",
+       "key": "EN IEC 61000-6-3",
+       "family": "EN IEC 61000",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 61000-6-3"
+       ]
+      },
+      {
+       "raw": "BS EN IEC 61000-6-3:2021",
+       "key": "BS EN IEC 61000-6-3",
+       "family": "BS EN IEC 61000",
+       "role": "หลัก",
+       "aliases": [
+        "EN IEC 61000-6-3",
+        "IEC 61000-6-3"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61000-6-3",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN IEC 61000-6-3",
+     "family": "EN IEC 61000",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 61000-6-3"
+     ]
+    },
+    {
+     "key": "BS EN IEC 61000-6-3",
+     "family": "BS EN IEC 61000",
+     "role": "หลัก",
+     "aliases": [
+      "EN IEC 61000-6-3",
+      "IEC 61000-6-3"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "48. ตู้น้ำร้อนน้ำเย็นบริโภคและตู้น้ำ\nเย็นบริโภค เฉพาะด้านความ-\nปลอดภัย\n(Hot and cool water dispenser\nsafety requirements)",
+   "page": 29,
+   "rows": [
+    {
+     "page": 29,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2461-2565\n(TIS 2461-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 2461-2565 | TIS 2461-2565 (2022)",
+       "key": "TIS 2461",
+       "family": "TIS 2461",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2461",
+     "family": "TIS 2461",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "49. ความปลอดภัยของ\nเครื่องใช้ไฟฟ้าสำหรับใช้ในที่อยู่\nอาศัยและเครื่องใช้ไฟฟ้าอื่นที่\nคล้ายกัน เล่ม 2(35) ข้อกำหนด\nเฉพาะสำหรับเครื่องทำน้ำร้อน\nน้ำผ่านร้อนทันที\n(Household and similar electrical\nappliances-Safety-Part 2-35\nParticular requirements for\ninstantaneous water heaters)",
+   "page": 29,
+   "rows": [
+    {
+     "page": 29,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 60335 เล่ม 2(35)-2567\n(TIS 60335 part 2(35)-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 60335 เล่ม 2(35)-2567 | TIS 60335 part 2(35)-2567 (2024)",
+       "key": "TIS 60335-2(35)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 60335-2(35)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "1. Plastic and electronic\nincluding automotive,\nelectrical and electronic\nparts",
+   "page": 30,
+   "rows": [
+    {
+     "page": 30,
+     "parameter": "− Polybrominated biphenyls\n(PBBs) (mono to deca)\nExcept hepta and nona\n− Polybrominated diphenyl\nethers (PBDEs) (mono to deca)\nLimit of quantitation (LOQ)\n15.0 mg/kg",
+     "method": "− IEC 62321-6 edition 1.0:\n2015-06",
+     "standards": [
+      {
+       "raw": "IEC 62321-6 edition 1.0:\n2015-06",
+       "key": "IEC 62321-6",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 30,
+     "parameter": "− Phthalates\n• Di-n-buthyl phthalate (DBP)\n• Benzylbuthyl phthalate (BBP)\n• Di-(2-ethylhexyl) phthalate\n(DEHP)\n• Di-n-octhyl phthalate (DNOP)\n• Di-isononyl phthalate (DINP)\n• Di-iso-decyl phthalate (DIDP)\n• Di-isobuthyl phthalate (DIBP)\nLimit of quantitation (LOQ)\n50.0 mg/kg",
+     "method": "− IEC 62321-8 edition 1.0:\n2017-03",
+     "standards": [
+      {
+       "raw": "IEC 62321-8 edition 1.0:\n2017-03",
+       "key": "IEC 62321-8",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 31,
+     "parameter": "− Determination of\n• Lead (Pb)\n• Cadmium (Cd)\n• Chromium (Cr)\nLimit of quantitation (LOQ)\n5.0 mg/kg",
+     "method": "− IEC 62321-5 edition 1.0:\n2013-06",
+     "standards": [
+      {
+       "raw": "IEC 62321-5 edition 1.0:\n2013-06",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 31,
+     "parameter": "− Hexavalent Chromium (Cr VI)\n• Soluble polymer (PVC, PC,\nABS)\n• Insoluble polymer\nLimit of quantitation (LOQ)\n10 mg/kg",
+     "method": "− IEC 62321-7-2 edition 1.0:\n2017-03",
+     "standards": [
+      {
+       "raw": "IEC 62321-7-2 edition 1.0:\n2017-03",
+       "key": "IEC 62321-7-2",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 31,
+     "parameter": "− Determination of\n• Mercury (Hg)\nLimit of quantitation (LOQ)\n5.0 mg/kg",
+     "method": "− IEC 62321-4 edition 1.1:\n2017-07",
+     "standards": [
+      {
+       "raw": "IEC 62321-4 edition 1.1:\n2017-07",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62321-6",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-8",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-5",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-7-2",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "2. Metal including automotive,\nelectrical and electronic\nparts",
+   "page": 32,
+   "rows": [
+    {
+     "page": 32,
+     "parameter": "− Determination of\n• Lead (Pb)\n• Cadmium (Cd)\nLimit of quantitation (LOQ)\n5.0 mg/kg",
+     "method": "− IEC 62321-5 edition 1.0:\n2013-06",
+     "standards": [
+      {
+       "raw": "IEC 62321-5 edition 1.0:\n2013-06",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 32,
+     "parameter": "− Hexavalent Chromium (Cr VI)\nLimit of quantitation (LOQ)\n0.13 μg/cm2",
+     "method": "− IEC 62321-7-1 edition 1.0:\n2015-09",
+     "standards": [
+      {
+       "raw": "IEC 62321-7-1 edition 1.0:\n2015-09",
+       "key": "IEC 62321-7-1",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 32,
+     "parameter": "− Determination of\n• Mercury (Hg)\nLimit of quantitation (LOQ)\n5.0 mg/kg",
+     "method": "− IEC 62321-4 edition 1.1:\n2017-07",
+     "standards": [
+      {
+       "raw": "IEC 62321-4 edition 1.1:\n2017-07",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62321-5",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-7-1",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "3. Paper and Paint",
+   "page": 33,
+   "rows": [
+    {
+     "page": 33,
+     "parameter": "− Polybrominated biphenyls\n(PBBs) (mono to deca)\nExcept hepta and nona\n− Polybrominated diphenyl\nethers (PBDEs) (mono to deca)\nLimit of quantitation (LOQ)\n15.0 mg/kg",
+     "method": "− LBCC-19021 based on\nIEC 62321-6 edition 1.0:\n2015-06",
+     "standards": [
+      {
+       "raw": "LBCC-19021",
+       "key": "IN-HOUSE LBCC-19021",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-6 edition 1.0:\n2015-06",
+       "key": "IEC 62321-6",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 33,
+     "parameter": "− Phthalates\n• Di-n-buthyl phthalate (DBP)\n• Benzylbuthyl phthalate (BBP)\n• Bis-(2-ethylhexyl) phthalate\n(DEHP)\n• Di-n-octhyl phthalate (DNOP)\n• Di-isononyl phthalate (DINP)\n• Di-iso-decyl phthalate (DIDP)\n• Bis –iso-buthyl ester\nphthalate (DIBP)\nLimit of quantitation (LOQ)\n100.0 mg/kg",
+     "method": "− LBCC-19022 based on\nIEC 62321-8 edition 1.0:\n2017-03",
+     "standards": [
+      {
+       "raw": "LBCC-19022",
+       "key": "IN-HOUSE LBCC-19022",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-8 edition 1.0:\n2017-03",
+       "key": "IEC 62321-8",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 34,
+     "parameter": "− Determination of\n• Lead (Pb)\n• Cadmium (Cd)\n• Chromium (Cr)\nLimit of quantitation (LOQ)\n5.0 mg/kg",
+     "method": "− LBCC-19015 based on\nIEC-62321 -5 edition 1.0:\n2013-06",
+     "standards": [
+      {
+       "raw": "LBCC-19015",
+       "key": "IN-HOUSE LBCC-19015",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC-62321",
+       "key": "IEC 62321",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 34,
+     "parameter": "− Hexavalent Chromium (Cr VI)\nLimit of quantitation (LOQ)\n10 mg/kg",
+     "method": "− LBCC-19018 based on\nIEC-62321-7-2 edition 1.0:\n2017-03",
+     "standards": [
+      {
+       "raw": "LBCC-19018",
+       "key": "IN-HOUSE LBCC-19018",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC-62321-7-2 edition 1.0:\n2017-03",
+       "key": "IEC 62321-7-2",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 34,
+     "parameter": "− Determination of\n• Mercury (Hg) Limit of\nquantitation (LOQ)\n5.0 mg/kg",
+     "method": "− LBCC-19015 based on\nIEC 62321-4 edition 1.1:\n2017-07",
+     "standards": [
+      {
+       "raw": "LBCC-19015",
+       "key": "IN-HOUSE LBCC-19015",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-4 edition 1.1:\n2017-07",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE LBCC-19021",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-6",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE LBCC-19022",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-8",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE LBCC-19015",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE LBCC-19018",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-7-2",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. Automobiles materials\n− Metal",
+   "page": 35,
+   "rows": [
+    {
+     "page": 35,
+     "parameter": "− Determination of\n• Lead (Pb)\n• Cadmium (Cd)\nLimit of quantitation (LOQ)\n10.0 mg/kg",
+     "method": "− QC/T 943-2013 Clause: 5.5.4.1",
+     "standards": [
+      {
+       "raw": "QC/T 943-2013",
+       "key": "QC/T 943",
+       "family": "QC/T 943",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "− Determination of\n• Mercury (Hg)\nLimit of quantitation (LOQ)\n10.0 mg/kg",
+     "method": "− QC/T 941-2013 Clause: 4.4.2.1",
+     "standards": [
+      {
+       "raw": "QC/T 941-2013",
+       "key": "QC/T 941",
+       "family": "QC/T 941",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 35,
+     "parameter": "− Determination of\n• Hexavalent Chromium\n(Cr(VI))\nLimit of quantitation (LOQ)\n0.20 ug/cm2",
+     "method": "− QC/T 942-2013 Clause: 5",
+     "standards": [
+      {
+       "raw": "QC/T 942-2013",
+       "key": "QC/T 942",
+       "family": "QC/T 942",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "QC/T 943",
+     "family": "QC/T 943",
+     "role": "หลัก"
+    },
+    {
+     "key": "QC/T 941",
+     "family": "QC/T 941",
+     "role": "หลัก"
+    },
+    {
+     "key": "QC/T 942",
+     "family": "QC/T 942",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. Automobiles materials − Paint & Coating",
+   "page": 36,
+   "rows": [
+    {
+     "page": 36,
+     "parameter": "− Determination of\n• Lead (Pb)\n• Cadmium (Cd)\nLimit of quantitation (LOQ)\n10.0 mg/kg",
+     "method": "− QC/T 943-2013 Clause: 5.5.4.3",
+     "standards": [
+      {
+       "raw": "QC/T 943-2013",
+       "key": "QC/T 943",
+       "family": "QC/T 943",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "− Determination of\n• Mercury (Hg)\nLimit of quantitation (LOQ)\n10.0 mg/kg",
+     "method": "− QC/T 941-2013 Clause: 4.4.2.2",
+     "standards": [
+      {
+       "raw": "QC/T 941-2013",
+       "key": "QC/T 941",
+       "family": "QC/T 941",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "QC/T 943",
+     "family": "QC/T 943",
+     "role": "หลัก"
+    },
+    {
+     "key": "QC/T 941",
+     "family": "QC/T 941",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "− Rubber",
+   "page": 36,
+   "rows": [
+    {
+     "page": 36,
+     "parameter": "− Determination of\n• Lead (Pb)\n• Cadmium (Cd)\nLimit of quantitation (LOQ)\n10.0 mg/kg",
+     "method": "− QC/T 943-2013 Clause: 5.5.4.4",
+     "standards": [
+      {
+       "raw": "QC/T 943-2013",
+       "key": "QC/T 943",
+       "family": "QC/T 943",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 36,
+     "parameter": "− Determination of\n• Mercury (Hg)\nLimit of quantitation (LOQ)\n10.0 mg/kg",
+     "method": "− QC/T 941-2013 Clause: 4.4.2.3",
+     "standards": [
+      {
+       "raw": "QC/T 941-2013",
+       "key": "QC/T 941",
+       "family": "QC/T 941",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "QC/T 943",
+     "family": "QC/T 943",
+     "role": "หลัก"
+    },
+    {
+     "key": "QC/T 941",
+     "family": "QC/T 941",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. Automobiles materials − Polymer",
+   "page": 37,
+   "rows": [
+    {
+     "page": 37,
+     "parameter": "− Determination of\n• Lead (Pb)\n• Cadmium (Cd)\nLimit of quantitation (LOQ)\n10.0 mg/kg",
+     "method": "− QC/T 943-2013 Clause: 5.5.4.2",
+     "standards": [
+      {
+       "raw": "QC/T 943-2013",
+       "key": "QC/T 943",
+       "family": "QC/T 943",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "− Determination of\n• Mercury (Hg)\nLimit of quantitation (LOQ)\n10.0 mg/kg",
+     "method": "− QC/T 941-2013 Clause: 4.4.2.3",
+     "standards": [
+      {
+       "raw": "QC/T 941-2013",
+       "key": "QC/T 941",
+       "family": "QC/T 941",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "− Determination of\n• Hexavalent Chromium (Cr(VI))\nLimit of quantitation (LOQ)\n8.0 mg/kg",
+     "method": "− QC/T 942-2013 Clause: 6",
+     "standards": [
+      {
+       "raw": "QC/T 942-2013",
+       "key": "QC/T 942",
+       "family": "QC/T 942",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 37,
+     "parameter": "− Determination of\n• Polybrominated biphenyls\n• (PBBs) (mono to deca)\n• Polybrominated diphenyl\n• ethers (PBDEs) (mono to\ndeca)\nLimit of quantitation (LOQ)\n15.0 mg/kg",
+     "method": "− QC/T 944-2013 Clause: 4.5.1",
+     "standards": [
+      {
+       "raw": "QC/T 944-2013",
+       "key": "QC/T 944",
+       "family": "QC/T 944",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "QC/T 943",
+     "family": "QC/T 943",
+     "role": "หลัก"
+    },
+    {
+     "key": "QC/T 941",
+     "family": "QC/T 941",
+     "role": "หลัก"
+    },
+    {
+     "key": "QC/T 942",
+     "family": "QC/T 942",
+     "role": "หลัก"
+    },
+    {
+     "key": "QC/T 944",
+     "family": "QC/T 944",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

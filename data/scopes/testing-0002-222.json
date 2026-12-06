@@ -1,0 +1,354 @@
+{
+ "id": 222,
+ "type": "testing",
+ "accreditation_no": "0002",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_096/9bmGBpIJNn-date_time20241111_021158.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_096/9bmGBpIJNn-date_time20241111_021158.pdf",
+  "sha256": "d1243f581363acee53c0feab17caf6d9f073a74ff595d9e56f873f0e96d92398",
+  "bytes": 141880
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0127",
+  "accreditation_no": "0352",
+  "issue_no": "5",
+  "valid_from": "28 ตุลาคม พ.ศ. 2567",
+  "valid_to": "8 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer field)",
+   "product": "1. สีอิมัลชันใช้งานทั่วไป\n(Emulsion paints for general\npurposes)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความทนทานต่อเชื้อรา\n(Fungal Resistance Testing)\nพบ/ไม่พบ",
+     "method": "- มอก. 272-2564 ข้อ 9.13\n(TIS 272-2564 (2021) Clause 9.13)",
+     "standards": [
+      {
+       "raw": "มอก. 272-2564 | TIS 272-2564 (2021)",
+       "key": "TIS 272",
+       "family": "TIS 272",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 272",
+     "family": "TIS 272",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer field)",
+   "product": "2. สีอิมัลชันทนสภาวะอากาศ\n(Weather resistant emulsion paints)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความทนทานต่อเชื้อรา\n(Fungal Resistance Testing)\nพบ/ไม่พบ",
+     "method": "- มอก. 2321-2564 ข้อ 9.13\n(TIS 2321-2564 (2021) Clause 9.13)",
+     "standards": [
+      {
+       "raw": "มอก. 2321-2564 | TIS 2321-2564 (2021)",
+       "key": "TIS 2321",
+       "family": "TIS 2321",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความทนทานต่อตะไคร่\n(Algal Resistance Testing)\nพบ/ไม่พบ",
+     "method": "มอก. 2321-2564 ข้อ 9.14\n(TIS 2321-2564 (2021) Clause 9.14)",
+     "standards": [
+      {
+       "raw": "มอก. 2321-2564 | TIS 2321-2564 (2021)",
+       "key": "TIS 2321",
+       "family": "TIS 2321",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2321",
+     "family": "TIS 2321",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer field)",
+   "product": "3. สีรองพื้นสำหรับงานปูน\n(Primer paints)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความทนทานต่อเชื้อรา\n(Fungal Resistance Testing)\nพบ/ไม่พบ",
+     "method": "- มอก. 1123-2555 ข้อ 8.5\n(TIS 1123-2555 (2012) Clause 8.5)",
+     "standards": [
+      {
+       "raw": "มอก. 1123-2555 | TIS 1123-2555 (2012)",
+       "key": "TIS 1123",
+       "family": "TIS 1123",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1123",
+     "family": "TIS 1123",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer field)",
+   "product": "4. สีอิมัลชันลดความร้อนจาก\nแสงอาทิตย์\n(Solar heat reductive emulsion paints)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความทนทานต่อเชื้อรา\n(Fungal Resistance Testing)\nพบ/ไม่พบ",
+     "method": "- มอก. 2514-2564 ข้อ 8.13\n(TIS 2514-2564 (2021) Clause 8.13)",
+     "standards": [
+      {
+       "raw": "มอก. 2514-2564 | TIS 2514-2564 (2021)",
+       "key": "TIS 2514",
+       "family": "TIS 2514",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความทนทานต่อตะไคร่\n(Algal Resistance Testing)\nพบ/ไม่พบ",
+     "method": "- มอก. 2514-2564 ข้อ 8.14\n(TIS 2514-2564 (2021) Clause 8.14)",
+     "standards": [
+      {
+       "raw": "มอก. 2514-2564 | TIS 2514-2564 (2021)",
+       "key": "TIS 2514",
+       "family": "TIS 2514",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2514",
+     "family": "TIS 2514",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (Agriculture and agricultural products field)",
+   "product": "1. สารสกัดกัญชา\nและสารสกัดกัญชง\n(Cannabis extract and hemp extract)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Cannabinoids\n• Delta-9-Tetrahydrocannabinol\n(d9-THC)\n1 000 mg/kg sample to\n10 000 mg/kg sample\n(0.10 g/100 g sample to\n1.00 g/100 g sample)",
+     "method": "- TM-601-33 based on A reliable\nand validated LC-MS/MS\nmethod for the simultaneous\nquantification of 4 cannabinoids\nin 40 consumer products,\nPLOS One, May 2018\nby LC-MS/MS",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TM-601-33 based on A reliable\nand validated LC-MS/MS\nmethod for the simultaneous\nquantification of 4 cannabinoids\nin 40 consumer products,\nPLOS One, May 2018\nby LC-MS/MS",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Cannabidiol (CBD)\n1 000 mg/kg sample to\n10 000 mg/kg sample\n(0.10 g/100 g sample to\n1.00 g/100 g sample)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (Agriculture and agricultural products field)",
+   "product": "2. กัญชา\n(Cannabis)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Heavy metal\n• Cadmium (Cd)\n0.15 mg/kg to 25.0 mg/kg\n• lead (Pb)\n0.50 mg/kg to 50.0 mg/kg\n• Arsenic (As)\n0.10 mg/kg to 1.25 mg/kg",
+     "method": "- TM-601-32 based on\nUSP 43 – NF38: 2020 <233>\nby ICP-OES",
+     "standards": [
+      {
+       "raw": "TM-601-32",
+       "key": "IN-HOUSE TM-601-32",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "USP 43 – NF38: 2020 <233>",
+       "key": "USP <233>",
+       "family": "USP <233>",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total Aerobic Microbial Count\n(TAMC)",
+     "method": "- USP 43 – NF38: 2020 <61>",
+     "standards": [
+      {
+       "raw": "USP 43 – NF38: 2020 <61>",
+       "key": "USP <61>",
+       "family": "USP <61>",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-601-32",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "USP <233>",
+     "family": "USP <233>",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "USP <61>",
+     "family": "USP <61>",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "1. ผลิตภัณฑ์ซอสพริก และ\nผลิตภัณฑ์นมผง\n(Chili sauce and dried milk products)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Cannabinoids\n• Delta-8-Tetrahydrocannabinol\n(d8-THC)\n0.05 mg/kg to\n5.00 mg/kg\n• Delta-9-Tetrahydrocannabinol\n(d9-THC)",
+     "method": "- TM-601-34 based on A reliable\nand validated LC-MS/MS\nmethod for the simultaneous\nquantification of 4 cannabinoids\nin 40 consumer products,\nPLOS One, May 2018\nby LC-MS/MS",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TM-601-34 based on A reliable\nand validated LC-MS/MS\nmethod for the simultaneous\nquantification of 4 cannabinoids\nin 40 consumer products,\nPLOS One, May 2018\nby LC-MS/MS",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "0.05 mg/kg to\n5.00 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Total-Tetrahydrocannabinol\n(Total-THC)\n0.10 mg/kg to\n10.00 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Cannabidiol (CBD)\n0.05 mg/kg to\n5.00 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "2. ข้าว\n(Rice)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- สารพิษตกค้าง\n(Pesticide residues)\n• Chlorpyrifos\n0.075 mg/kg to 1 mg/kg",
+     "method": "- BS EN 15662: 2018",
+     "standards": [
+      {
+       "raw": "BS EN 15662: 2018",
+       "key": "BS EN 15662",
+       "family": "BS EN 15662",
+       "role": "หลัก",
+       "aliases": [
+        "EN 15662"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 15662",
+     "family": "BS EN 15662",
+     "role": "หลัก",
+     "aliases": [
+      "EN 15662"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "2. ข้าว (Rice)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- สารพิษตกค้าง (ต่อ)\n(Pesticide residues) (Cont.)\n• Fenitrothion\n0.5 mg/kg to 5.0 mg/kg\n• Pirimiphos-methyl\n0.5 mg/kg to 5.0 mg/kg\n• Carbaryl\n0.02 mg/kg to 0.4 mg/kg\n• Carbosulfan\n0.02 mg/kg to 0.4 mg/kg",
+     "method": "- BS EN 15662: 2018",
+     "standards": [
+      {
+       "raw": "BS EN 15662: 2018",
+       "key": "BS EN 15662",
+       "family": "BS EN 15662",
+       "role": "หลัก",
+       "aliases": [
+        "EN 15662"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 15662",
+     "family": "BS EN 15662",
+     "role": "หลัก",
+     "aliases": [
+      "EN 15662"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ค้นหาขอบข่ายห้องปฏิบัติการที่ได้รับการรับรอง ISO/IEC 17025 (สมอ.)</title>
+<meta name="description" content="ค้นหาห้องปฏิบัติการทดสอบและสอบเทียบที่ได้รับการรับรองจาก สมอ. ตามมาตรฐานวิธีทดสอบ ผลิตภัณฑ์ หรือชื่อห้องปฏิบัติการ">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <h1>ค้นหาขอบข่ายห้องปฏิบัติการ ISO/IEC 17025</h1>
+  <p class="sub">ห้องปฏิบัติการทดสอบและสอบเทียบที่ได้รับการรับรองจากสำนักงานมาตรฐานผลิตภัณฑ์อุตสาหกรรม (สมอ.)</p>
+</header>
+
+<main>
+  <form id="search" class="search" autocomplete="off">
+    <div class="modes" role="radiogroup" aria-label="ค้นจาก">
+      <label><input type="radio" name="mode" value="std" checked> มาตรฐาน / วิธีทดสอบ</label>
+      <label><input type="radio" name="mode" value="text"> ผลิตภัณฑ์ / รายการทดสอบ</label>
+      <label><input type="radio" name="mode" value="lab"> ชื่อ / หมายเลขการรับรอง</label>
+    </div>
+    <div class="row">
+      <input id="q" type="search" placeholder="เช่น ISO 6892-1, มอก. 11, ASTM D638" aria-label="คำค้น">
+      <button type="submit">ค้นหา</button>
+    </div>
+    <div class="filters">
+      <label>ประเภท
+        <select id="type">
+          <option value="">ทั้งหมด</option>
+          <option value="testing">ทดสอบ</option>
+          <option value="calibration">สอบเทียบ</option>
+        </select>
+      </label>
+      <label>จังหวัด <select id="province"><option value="">ทุกจังหวัด</option></select></label>
+      <label class="chk" id="refwrap"><input type="checkbox" id="withref" checked> รวมรายการที่อ้างถึงมาตรฐานนี้ในวิธีภายในของห้องปฏิบัติการ</label>
+    </div>
+    <p class="hint" id="hint"></p>
+  </form>
+
+  <div id="status" class="status">กำลังโหลดข้อมูล…</div>
+  <div id="results"></div>
+  <div id="more"></div>
+</main>
+
+<footer class="foot">
+  <p><strong>ข้อควรทราบ:</strong> ข้อมูลอ่านอัตโนมัติจากไฟล์ขอบข่าย (PDF) บนเว็บไซต์ สมอ. รายการที่อ่านไม่แน่ใจจะติดป้ายเตือนไว้
+  ก่อนนำไปใช้อ้างอิง โปรดตรวจกับไฟล์ต้นฉบับทุกครั้ง (มีลิงก์ในแต่ละผลลัพธ์)</p>
+  <p id="meta"></p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

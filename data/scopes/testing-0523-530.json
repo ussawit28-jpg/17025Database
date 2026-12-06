@@ -1,0 +1,75 @@
+{
+ "id": 530,
+ "type": "testing",
+ "accreditation_no": "0523",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-432/Yczc7xhTJn-date_time20230221_090249..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-432/Yczc7xhTJn-date_time20230221_090249..pdf",
+  "sha256": "548ef46df685cf1c9651364d8d36ad31dde67ac0115221c4a92a1178edbc3499",
+  "bytes": 62534
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0107",
+  "accreditation_no": "0523",
+  "issue_no": "1",
+  "valid_from": "30 มกราคม พ.ศ. 2566",
+  "valid_to": "29 มกราคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. ยางล้อแบบสูบลมใหม่สำหรับ\nรถยนต์ รถยนต์เชิงพาณิชย์\nและส่วนพ่วง แบบ C1 C2\nและ C3\n(Passenger car, truck and\nbus type C1, C2 and C3)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านทานการหมุน\n(Rolling resistance)",
+     "method": "- มอก. 2721 – 2560\n(TIS 2721-2560 (2017))\n- UN Regulation No.117 Revision 4\n- ISO 28580 : 2018",
+     "standards": [
+      {
+       "raw": "มอก. 2721 – 2560 | TIS 2721-2560 (2017)",
+       "key": "TIS 2721",
+       "family": "TIS 2721",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.117 Revision 4",
+       "key": "UN R117",
+       "family": "UN R117",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 28580 : 2018",
+       "key": "ISO 28580",
+       "family": "ISO 28580",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2721",
+     "family": "TIS 2721",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R117",
+     "family": "UN R117",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 28580",
+     "family": "ISO 28580",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

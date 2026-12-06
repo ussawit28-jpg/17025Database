@@ -1,0 +1,98 @@
+{
+ "id": 871,
+ "type": "testing",
+ "accreditation_no": "1747",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_059/3PmxgZ2pNO-date_time20251020_081054.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_059/3PmxgZ2pNO-date_time20251020_081054.pdf",
+  "sha256": "ac3375aac30e867a075066697deec36a38dc5f49016e3f5165ca03e826404523",
+  "bytes": 84606
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0109",
+  "accreditation_no": "1747",
+  "issue_no": "2",
+  "valid_from": "21 กรกฎาคม พ.ศ. 2568",
+  "valid_to": "18 กุมภาพันธ์ พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "เมล็ดพันธุ์ พืชวงศ์แตง : แตงโม\nแตงกวา บวบ มะระ\n(Cucurbitaceae seed , Cucurbitaceae\nfamily : watermelon, cucumber, luffa,\nbitter melon)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบความบริสุทธิ์ทางพันธุกรรม\nของเมล็ดพันธุ์ ( Seed genetic purity test )",
+     "method": "- I-NS-NOC-T001 based on\nSNP genotyping (United States\nPatent, Patent No.: US 9,689,030\nB2, Patent No.: US 10,155,975\nB2)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "I-NS-NOC-T001 based on\nSNP genotyping (United States\nPatent, Patent No.: US 9,689,030\nB2, Patent No.: US 10,155,975\nB2)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Detection of Acidovorax citrulli",
+     "method": "- I-NS-NOC-T027 based on Seed\nExtract qPCR (SE-qPCR)\nby International Seed Federation\n(ISF) Version 2.0 (May 2021)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "I-NS-NOC-T027 based on Seed\nExtract qPCR (SE-qPCR)\nby International Seed Federation\n(ISF) Version 2.0 (May 2021)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "เมล็ดพันธุ์ พืชวงศ์มะเขือ : พริก\nมะเขือเทศ (Solanaceae : seed\nSolanaceae family (pepper, tomato)\nเมล็ดพันธุ์ มะเขือเทศ\n(tomato seed)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบความบริสุทธิ์ทางพันธุกรรม\nของเมล็ดพันธุ์ (seed genetic purity test )",
+     "method": "- I-NS-NOC-T001 based on\nSNP genotyping (United States\nPatent, Patent No.: US 9,689,030\nB2, Patent No.: US 10,155,975 B2)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "I-NS-NOC-T001 based on\nSNP genotyping (United States\nPatent, Patent No.: US 9,689,030\nB2, Patent No.: US 10,155,975 B2)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Detection of Infectious Tomato\nbrown rugose fruit virus (ToBRFV)",
+     "method": "- I-NS-NOC-T030 based on Seed\nExtract qPCR (SE-qPCR)\nby International Seed Federation\n(ISF) Version 1.5 (November 2020)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "I-NS-NOC-T030 based on Seed\nExtract qPCR (SE-qPCR)\nby International Seed Federation\n(ISF) Version 1.5 (November 2020)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

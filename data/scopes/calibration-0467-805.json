@@ -1,0 +1,119 @@
+{
+ "id": 805,
+ "type": "calibration",
+ "accreditation_no": "0467",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-739/JycruxzqQk-date_time20260528_050537.pdf/Calibration 0467 Issued no.1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-739/JycruxzqQk-date_time20260528_050537.pdf/Calibration 0467 Issued no.1.pdf",
+  "sha256": "c5bd3e8bbea222ac130d3fb6ae37f0c8f19373163b38aa3637d40e82acd839d0",
+  "bytes": 145541
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0052",
+  "accreditation_no": "0467",
+  "issue_no": "1",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ปริมาตร (Volume)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Piston pipette\n20 µl\n> 20 µl to 50 µl\n> 50 µl to 100 µl\n> 100 µl to 200 µl\n> 200 µl to 500 µl\n> 500 µl to 1 000 µl\n> 1 000 µl to 2 500 µl\n> 2 500 µl to 5 000 µl\n> 5 000 µl to 10 000 µl",
+     "cmc": "0.072 µl\n0.081 µl\n0.098 µl\n0.20 µl\n0.22 µl\n0.33 µl\n1.8 µl\n3.0 µl\n3.8 µl",
+     "method": "ISO 8655-2 : 2002 and\nISO 8655-6 : 2002",
+     "lines": [
+      [
+       "Piston pipette",
+       "",
+       "ISO 8655-2 : 2002 and"
+      ],
+      [
+       "20 µl",
+       "0.072 µl",
+       "ISO 8655-6 : 2002"
+      ],
+      [
+       "> 20 µl to 50 µl",
+       "0.081 µl",
+       ""
+      ],
+      [
+       "> 50 µl to 100 µl",
+       "0.098 µl",
+       ""
+      ],
+      [
+       "> 100 µl to 200 µl",
+       "0.20 µl",
+       ""
+      ],
+      [
+       "> 200 µl to 500 µl",
+       "0.22 µl",
+       ""
+      ],
+      [
+       "> 500 µl to 1 000 µl",
+       "0.33 µl",
+       ""
+      ],
+      [
+       "> 1 000 µl to 2 500 µl",
+       "1.8 µl",
+       ""
+      ],
+      [
+       "> 2 500 µl to 5 000 µl",
+       "3.0 µl",
+       ""
+      ],
+      [
+       "> 5 000 µl to 10 000 µl",
+       "3.8 µl",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 8655-2 : 2002",
+       "key": "ISO 8655-2",
+       "family": "ISO 8655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8655-6 : 2002",
+       "key": "ISO 8655-6",
+       "family": "ISO 8655",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8655-2",
+     "family": "ISO 8655",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 8655-6",
+     "family": "ISO 8655",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

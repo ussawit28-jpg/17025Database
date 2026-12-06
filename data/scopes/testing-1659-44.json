@@ -1,0 +1,742 @@
+{
+ "id": 44,
+ "type": "testing",
+ "accreditation_no": "1659",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-64-034/yKdKkW1HHq-date_time20260511_100518..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-64-034/yKdKkW1HHq-date_time20260511_100518..pdf",
+  "sha256": "3ffbfa0b22586b5fb578232d3d7650f64bf6828a3f4a6710c7b873e048d1a81f",
+  "bytes": 427669
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0043",
+  "accreditation_no": "1659",
+  "issue_no": "3",
+  "valid_from": "27 ตุลาคม พ.ศ. 2568",
+  "valid_to": "8 กันยายน พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "",
+   "product": "(rubber and rubber products)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "",
+   "product": "1. Concentrated latex",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "• Total solids content : TSC\n10.00 % by weight to\n70.00 % by weight",
+     "method": "• ISO 124 : 2014",
+     "standards": [
+      {
+       "raw": "ISO 124 : 2014",
+       "key": "ISO 124",
+       "family": "ISO 124",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Dry rubber content : DRC\n10.00 % by weight to\n70.00 % by weight",
+     "method": "• ISO 126 : 2005",
+     "standards": [
+      {
+       "raw": "ISO 126 : 2005",
+       "key": "ISO 126",
+       "family": "ISO 126",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Alkalinity as ammonia\n(on total weight : NH3)\n0.10 % to 1.00 % by weight",
+     "method": "• ISO 125 : 2020",
+     "standards": [
+      {
+       "raw": "ISO 125 : 2020",
+       "key": "ISO 125",
+       "family": "ISO 125",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Volatile fatty acid number :\nVFA number\n0.000 to 1.000",
+     "method": "• ISO 506 : 2020",
+     "standards": [
+      {
+       "raw": "ISO 506 : 2020",
+       "key": "ISO 506",
+       "family": "ISO 506",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• pH of latex\n4.0 to 12.0",
+     "method": "• ISO 976 : 2013",
+     "standards": [
+      {
+       "raw": "ISO 976 : 2013",
+       "key": "ISO 976",
+       "family": "ISO 976",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Potassium hydroxide number :\nKOH number\n0.00 to 2.00",
+     "method": "• ISO 127 : 2018",
+     "standards": [
+      {
+       "raw": "ISO 127 : 2018",
+       "key": "ISO 127",
+       "family": "ISO 127",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 124",
+     "family": "ISO 124",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 126",
+     "family": "ISO 126",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 125",
+     "family": "ISO 125",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 506",
+     "family": "ISO 506",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 976",
+     "family": "ISO 976",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 127",
+     "family": "ISO 127",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "",
+   "product": "(rubber and rubber products)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "",
+   "product": "2. Vulcanized rubber",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "• Hardness: Shore A\n43 to 88",
+     "method": "• ASTM D2240 – 15\n• ISO 48 – 4 : 2018 and\nISO 23529 : 2016 clause 5,\nclause 7.5.1 and clause 7.5.2",
+     "standards": [
+      {
+       "raw": "ASTM D2240",
+       "key": "ASTM D2240",
+       "family": "ASTM D2240",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 48",
+       "key": "ISO 48",
+       "family": "ISO 48",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 23529 : 2016",
+       "key": "ISO 23529",
+       "family": "ISO 23529",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Tensile properties\n• Tensile strength\n1.0 MPa to 40.0 MPa\n• Stress at 100 % elongation\n0.1 MPa to 5.0 MPa\n• Stress at 300 % elongation\n0.1 MPa to 15.0 MPa\n• Stress at 500 % elongation\n0.1 MPa to 25.0 MPa\n• Elongation at break\n100 % to 1 000 %",
+     "method": "– ASTM D412-16 (method A) Die C\n– ISO 37 : 2024 (Type 1) and\nISO 23529 : 2016 clause 5,\nclause 6 and clause 9.1",
+     "standards": [
+      {
+       "raw": "ASTM D412-16",
+       "key": "ASTM D412",
+       "family": "ASTM D412",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 37 : 2024",
+       "key": "ISO 37",
+       "family": "ISO 37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 23529 : 2016",
+       "key": "ISO 23529",
+       "family": "ISO 23529",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D2240",
+     "family": "ASTM D2240",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 48",
+     "family": "ISO 48",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 23529",
+     "family": "ISO 23529",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D412",
+     "family": "ASTM D412",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 37",
+     "family": "ISO 37",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "",
+   "product": "(rubber and rubber products)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "",
+   "product": "2. Vulcanized rubber",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "– Tensile properties\n• Tear strength\n35.00 kN/m to 100.00 kN/m",
+     "method": "– ISO 34-1 : 2022 (method B,\nprocedure (a)) and\nISO 23529:2016 clause 5,\nclause 6 and clause 9.1",
+     "standards": [
+      {
+       "raw": "ISO 34-1 : 2022",
+       "key": "ISO 34-1",
+       "family": "ISO 34",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 23529:2016",
+       "key": "ISO 23529",
+       "family": "ISO 23529",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "– Accelerated ageing",
+     "method": "– ISO 188 : 2023\n(method C)",
+     "standards": [
+      {
+       "raw": "ISO 188 : 2023",
+       "key": "ISO 188",
+       "family": "ISO 188",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "– Composition content\n• Rubber\n40.0 % by weight to\n98.0 % by weight",
+     "method": "– ISO 9924-1 : 2023",
+     "standards": [
+      {
+       "raw": "ISO 9924-1 : 2023",
+       "key": "ISO 9924-1",
+       "family": "ISO 9924",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 34-1",
+     "family": "ISO 34",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 23529",
+     "family": "ISO 23529",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 188",
+     "family": "ISO 188",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 9924-1",
+     "family": "ISO 9924",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "",
+   "product": "3. Compound rubber",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "– Compositioncontent\n• Rubber\n40.0 % by weight to\n98.0 % by weight",
+     "method": "– ISO 9924-1 : 2023",
+     "standards": [
+      {
+       "raw": "ISO 9924-1 : 2023",
+       "key": "ISO 9924-1",
+       "family": "ISO 9924",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 9924-1",
+     "family": "ISO 9924",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "",
+   "product": "และอุปกรณ์ทางการแพทย์\n(medical materials\nand medical devices field)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "",
+   "product": "1. ถุงมือสำหรับการตรวจวินิจฉัย\nทางการแพทย์ชนิดใช้ครั้งเดียว\n(single - use medical examination\ngloves)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "• มิติทางกายภาพ (dimension)\n•ความกว้าง (width)\n70 มิลลิเมตร ถึง 120 มิลลิเมตร\n(70 mm to 120 mm)\nความยาว (length)\n•\n210 มิลลิเมตร ถึง 270 มิลลิเมตร\n(210 mm to 270 mm)",
+     "method": "- มอก. 1056 เล่ม 1-2556 ข้อ 6.1\n(TIS 1056 : Part 1-2556 (2013) clause 6.1)\n- ISO 11193 - 1 : 2020 clause 7.1",
+     "standards": [
+      {
+       "raw": "มอก. 1056 เล่ม 1-2556",
+       "key": "TIS 1056-1",
+       "family": "TIS 1056",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TIS 1056",
+       "key": "TIS 1056",
+       "family": "TIS 1056",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 11193",
+       "key": "ISO 11193",
+       "family": "ISO 11193",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "ความหนา (thickness)\n•\n0.05 มิลลิเมตร ถึง 2.10 มิลลิเมตร\n(0.05 mm to 2.10 mm)",
+     "method": "- มอก. 1056 เล่ม 1-2556 ข้อ 6.1\n(TIS 1056 : Part 1-2556 (2013) clause 6.1)\n- ISO 11193 - 1 : 2020 clause 7.1\nand ISO 23529 : 2016 clause 5,\nclause 6 and clause 9.1",
+     "standards": [
+      {
+       "raw": "มอก. 1056 เล่ม 1-2556",
+       "key": "TIS 1056-1",
+       "family": "TIS 1056",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TIS 1056",
+       "key": "TIS 1056",
+       "family": "TIS 1056",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 11193",
+       "key": "ISO 11193",
+       "family": "ISO 11193",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 23529 : 2016",
+       "key": "ISO 23529",
+       "family": "ISO 23529",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• สมบัติด้านการดึง (tensile properties)\nแรงดึงเมื่อขาด (force at break)\n•\n1 นิวตัน ถึง 40 นิวตัน\n(1 N to 40 N)\n• ความยืดเมื่อขาด\n(elongation at break)\n200% ถึง 1 000%\n(200 % to 1 000 %)",
+     "method": "– มอก. 1056 เล่ม 1-2556 ข้อ 6.3\n(TIS 1056 : Part 1-2556 (2013) clause 6.3)\n– ISO 37 : 2024 (Type 2) and\nISO 23529 : 2016 clause 5 and\nclause 6 with reference to\nclause 7.3 ISO 11193 - 1 : 2020",
+     "standards": [
+      {
+       "raw": "มอก. 1056 เล่ม 1-2556",
+       "key": "TIS 1056-1",
+       "family": "TIS 1056",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TIS 1056",
+       "key": "TIS 1056",
+       "family": "TIS 1056",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 37 : 2024",
+       "key": "ISO 37",
+       "family": "ISO 37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 23529 : 2016",
+       "key": "ISO 23529",
+       "family": "ISO 23529",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 11193",
+       "key": "ISO 11193",
+       "family": "ISO 11193",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1056-1",
+     "family": "TIS 1056",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1056",
+     "family": "TIS 1056",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 11193",
+     "family": "ISO 11193",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 23529",
+     "family": "ISO 23529",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 37",
+     "family": "ISO 37",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุ และอุปกรณ์ทางการแพทย์ (medical materials and medical devices field)",
+   "product": "1. Single - use medical\nexamination gloves",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "• Tensile properties\n• Tensile strength\n1.0 MPa to 35.0 MPa\n• Stress at 500 % elongation\n1.0 MPa to 20.0 MPa\n• Elongation at break\n200 % to 1 000 %",
+     "method": "- ASTM D412-16 (method A) Die D\nwith reference to clause 8.5\nASTM D3578-19",
+     "standards": [
+      {
+       "raw": "ASTM D412-16",
+       "key": "ASTM D412",
+       "family": "ASTM D412",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D3578-19",
+       "key": "ASTM D3578",
+       "family": "ASTM D3578",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Accelerated ageing",
+     "method": "- ISO 188 : 2023\n(method C)",
+     "standards": [
+      {
+       "raw": "ISO 188 : 2023",
+       "key": "ISO 188",
+       "family": "ISO 188",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D412",
+     "family": "ASTM D412",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3578",
+     "family": "ASTM D3578",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 188",
+     "family": "ISO 188",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุ และอุปกรณ์ทางการแพทย์ (medical materials and medical devices field)",
+   "product": "2.ถุงมือยางปราศจากเชื้อสำหรับ\nการศัลยกรรมชนิดใช้ครั้งเดียว\n(single - use sterile rubber surgical\ngloves)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "• มิติทางกายภาพ (dimension)\nความกว้าง (width)\n•\n60 มิลลิเมตร ถึง 130 มิลลิเมตร\n(60 mm to 130 mm)\nความยาว (length)\n•\n240 มิลลิเมตร ถึง 290 มิลลิเมตร\n(240 mm to 290 mm)",
+     "method": "- มอก. 538-2560 ข้อ 6.1\n(TIS 538-2560 (2017) clause 6.1)\n- ISO 10282 : 2023 clause 7.1",
+     "standards": [
+      {
+       "raw": "มอก. 538-2560 | TIS 538-2560 (2017)",
+       "key": "TIS 538",
+       "family": "TIS 538",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10282 : 2023",
+       "key": "ISO 10282",
+       "family": "ISO 10282",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "•ความหนา (thickness)\n0.07 มิลลิเมตร ถึง 2.0 มิลลิเมตร\n(0.07 mm to 2.0 mm)",
+     "method": "- มอก. 538-2560 ข้อ 6.1\n(TIS 538-2560 (2017) clause 6.1)\n- ISO 10282 : 2023 clause 7.1\nand ISO 23529 : 2016 clause 5,\nclause 6 and clause 9.1",
+     "standards": [
+      {
+       "raw": "มอก. 538-2560 | TIS 538-2560 (2017)",
+       "key": "TIS 538",
+       "family": "TIS 538",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10282 : 2023",
+       "key": "ISO 10282",
+       "family": "ISO 10282",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 23529 : 2016",
+       "key": "ISO 23529",
+       "family": "ISO 23529",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 538",
+     "family": "TIS 538",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 10282",
+     "family": "ISO 10282",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 23529",
+     "family": "ISO 23529",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุ และอุปกรณ์ทางการแพทย์ (medical materials and medical devices field)",
+   "product": "2. ถุงมือยางปราศจากเชื้อสำหรับ\nการศัลยกรรมชนิดใช้ครั้งเดียว (single - use sterile rubber surgical\ngloves)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "• สมบัติด้านการดึง (tensile properties)\n• แรงดึงเมื่อขาด (force at break)\nแรงดึง 1 นิวตัน ถึง 40 นิวตัน\n(1 N to 40 N)\n• แรงดึงเมื่อขาดที่ 300%\n(force at 300 %)\n1 นิวตัน ถึง 3 นิวตัน\n(1 N to 3 N)\n• ความยืดเมื่อขาด\n(elongation at break 200 %)\n200% ถึง 1 000%\n(200 % to 1 000 %)",
+     "method": "- มอก. 538-2560 ข้อ 6.3\n(TIS 538-2560 (2017) clause 6.3)\n- ISO 37 : 2024 (Type 2) and\nISO 23529 : 2016 clause 5 and\nclause 6 with reference to\nclause 7.3 ISO 10282 : 2023",
+     "standards": [
+      {
+       "raw": "มอก. 538-2560 | TIS 538-2560 (2017)",
+       "key": "TIS 538",
+       "family": "TIS 538",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 37 : 2024",
+       "key": "ISO 37",
+       "family": "ISO 37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 23529 : 2016",
+       "key": "ISO 23529",
+       "family": "ISO 23529",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10282 : 2023",
+       "key": "ISO 10282",
+       "family": "ISO 10282",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Tensile Strength\n1.0 MPa to 35.0 MPa\n• Stress at 500% elongation\n1.0 MPa to 20.0 MPa\n• Elongation at break\n200% ถึง 1 000%",
+     "method": "- ASTM D412-16 (method A) Die D\nwith reference to clause 8.5\nASTM D3577-19",
+     "standards": [
+      {
+       "raw": "ASTM D412-16",
+       "key": "ASTM D412",
+       "family": "ASTM D412",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D3577-19",
+       "key": "ASTM D3577",
+       "family": "ASTM D3577",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Accelerated ageing",
+     "method": "- ISO 188 : 2023\n(method C)",
+     "standards": [
+      {
+       "raw": "ISO 188 : 2023",
+       "key": "ISO 188",
+       "family": "ISO 188",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 538",
+     "family": "TIS 538",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 37",
+     "family": "ISO 37",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 23529",
+     "family": "ISO 23529",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 10282",
+     "family": "ISO 10282",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM D412",
+     "family": "ASTM D412",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3577",
+     "family": "ASTM D3577",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 188",
+     "family": "ISO 188",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

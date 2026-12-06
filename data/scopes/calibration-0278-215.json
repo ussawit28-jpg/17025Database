@@ -1,0 +1,260 @@
+{
+ "id": 215,
+ "type": "calibration",
+ "accreditation_no": "0278",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-705/QQC2furpxz-date_time20260724_030712.pdf/C0278.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-705/QQC2furpxz-date_time20260724_030712.pdf/C0278.pdf",
+  "sha256": "a0510bde7e622dafe5ce02f5604165796c1b2d57ba9e5e5152f2c9524eb0b30d",
+  "bytes": 171918
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0159",
+  "accreditation_no": "0278",
+  "issue_no": "2",
+  "valid_from": "21 เมษายน พ.ศ. 2565",
+  "valid_to": "29 เมษายน พ.ศ. 2570",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "รังสีก่อไอออน (Ionizing radiation)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Radiation protection monitoring\nInstrument at radiation quality\nGamma ray Cs-137\nAir kerma rates (Gy/h)\n5 µGy/h to 4 355 µGy/h\nPersonal dose equivalent rates (Sv/h)\n2 061 µSv/h to 5 262 µSv/h\nAmbient dose equivalent rates (Sv/h)\n10 µSv/h to 5 266 µSv/h\nExposure dose rates (R/h)\n0.5 mR/h to 495 mR/h",
+     "cmc": "5.0 %\n8.0 %\n8.0 %\n7.0 %",
+     "method": "ISO 4037\nISO 4037\nISO 4037\nICRU Report 47",
+     "lines": [
+      [
+       "Radiation protection monitoring",
+       "",
+       ""
+      ],
+      [
+       "Instrument at radiation quality",
+       "",
+       ""
+      ],
+      [
+       "Gamma ray Cs-137",
+       "",
+       ""
+      ],
+      [
+       "Air kerma rates (Gy/h)",
+       "",
+       "ISO 4037"
+      ],
+      [
+       "5 µGy/h to 4 355 µGy/h",
+       "5.0 %",
+       ""
+      ],
+      [
+       "Personal dose equivalent rates (Sv/h)",
+       "",
+       "ISO 4037"
+      ],
+      [
+       "2 061 µSv/h to 5 262 µSv/h",
+       "8.0 %",
+       ""
+      ],
+      [
+       "Ambient dose equivalent rates (Sv/h)",
+       "",
+       "ISO 4037"
+      ],
+      [
+       "10 µSv/h to 5 266 µSv/h",
+       "8.0 %",
+       ""
+      ],
+      [
+       "Exposure dose rates (R/h)",
+       "",
+       "ICRU Report 47"
+      ],
+      [
+       "0.5 mR/h to 495 mR/h",
+       "7.0 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 4037",
+       "key": "ISO 4037",
+       "family": "ISO 4037",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Radiation protection monitoring\ninstrument at radiation quality\nX-Ray Narrow spectrum series\n(N-40 to N-150)\nAir Kerma rates (Gy/h)\n24 •Gy/h to 61 000 •Gy/h\nPersonal dose equivalent rates (Sv/h)\n404 •Sv/h to 49 418 •Sv/h\nAmbient dose equivalent rates (Sv/h)\n39 •Sv/h to 97 530 •Sv/h",
+     "cmc": "5.0 %\n9.0 %\n9.0 %",
+     "method": "ISO 4037",
+     "lines": [
+      [
+       "Radiation protection monitoring",
+       "",
+       ""
+      ],
+      [
+       "instrument at radiation quality",
+       "",
+       ""
+      ],
+      [
+       "X-Ray Narrow spectrum series",
+       "",
+       "ISO 4037"
+      ],
+      [
+       "(N-40 to N-150)",
+       "",
+       ""
+      ],
+      [
+       "Air Kerma rates (Gy/h)",
+       "",
+       ""
+      ],
+      [
+       "24 •Gy/h to 61 000 •Gy/h",
+       "5.0 %",
+       ""
+      ],
+      [
+       "Personal dose equivalent rates (Sv/h)",
+       "",
+       ""
+      ],
+      [
+       "404 •Sv/h to 49 418 •Sv/h",
+       "9.0 %",
+       ""
+      ],
+      [
+       "Ambient dose equivalent rates (Sv/h)",
+       "",
+       ""
+      ],
+      [
+       "39 •Sv/h to 97 530 •Sv/h",
+       "9.0 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 4037",
+       "key": "ISO 4037",
+       "family": "ISO 4037",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Radiation contamination measuring\ninstrument\nCl-36 Beta radiation\n≤ 6.747 Bq/cm2\n> 6.747 Bq/cm2 ≤ 26.600 Bq/cm2\nSr-90/Y-90 Beta radiation\n≤ 5.902 Bq/cm2\n> 5.902 Bq/cm2 ≤ 22.391 Bq/cm2\nAm-241 Alpha radiation\n≤ 23.708 Bq/cm2",
+     "cmc": "7.0 %\n9.0 %\n7.0 %\n9.0 %\n7.0 %",
+     "method": "ISO 7503",
+     "lines": [
+      [
+       "Radiation contamination measuring",
+       "",
+       "ISO 7503"
+      ],
+      [
+       "instrument",
+       "",
+       ""
+      ],
+      [
+       "Cl-36 Beta radiation",
+       "",
+       ""
+      ],
+      [
+       "≤ 6.747 Bq/cm2",
+       "7.0 %",
+       ""
+      ],
+      [
+       "> 6.747 Bq/cm2 ≤ 26.600 Bq/cm2",
+       "9.0 %",
+       ""
+      ],
+      [
+       "Sr-90/Y-90 Beta radiation",
+       "",
+       ""
+      ],
+      [
+       "≤ 5.902 Bq/cm2",
+       "7.0 %",
+       ""
+      ],
+      [
+       "> 5.902 Bq/cm2 ≤ 22.391 Bq/cm2",
+       "9.0 %",
+       ""
+      ],
+      [
+       "Am-241 Alpha radiation",
+       "",
+       ""
+      ],
+      [
+       "≤ 23.708 Bq/cm2",
+       "7.0 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 7503",
+       "key": "ISO 7503",
+       "family": "ISO 7503",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 4037",
+     "family": "ISO 4037",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7503",
+     "family": "ISO 7503",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": 396,
+ "type": "testing",
+ "accreditation_no": "0466",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-912/G0nFUGI3JU-date_time20260618_030647.pdf/ขอบข่าย กปภข.3 งคน.3 ทดสอบ 0466.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-912/G0nFUGI3JU-date_time20260618_030647.pdf/ขอบข่าย กปภข.3 งคน.3 ทดสอบ 0466.pdf",
+  "sha256": "d9c479198cd2ea89f09f85196d4684da4f9a31b8917ee7f607269432e06d902f",
+  "bytes": 73302
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0271",
+  "accreditation_no": "0466",
+  "issue_no": "2",
+  "valid_from": "19 สิงหาคม 2565",
+  "valid_to": "18 สิงหาคม 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "",
+   "product": "1. สาขาโภคภัณฑ์\n(Consumer products field)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "",
+   "product": "น้ำประปา\n(Tap water)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- เหล็ก (Fe)\n0.05 mg/L ถึง 1.00 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 3500-Fe B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 3500-Fe B",
+       "key": "APHA 3500FEB",
+       "family": "APHA 3500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 3500FEB",
+     "family": "APHA 3500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

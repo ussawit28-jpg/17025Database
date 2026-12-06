@@ -1,0 +1,64 @@
+{
+ "id": 1114,
+ "type": "testing",
+ "accreditation_no": "1843",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-241/9hELzIOFFR-date_time20260420_090445..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-241/9hELzIOFFR-date_time20260420_090445..pdf",
+  "sha256": "f5336688fc2513dfb411e4022049b95e547a07516b64e614af29d546a08c693e",
+  "bytes": 114277
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0027",
+  "accreditation_no": "1843",
+  "issue_no": "1",
+  "valid_from": "31 มีนาคม พ.ศ. 2569",
+  "valid_to": "30 มีนาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil Field)",
+   "product": "1. โลหะทองคำผสม\n(Gold alloys)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทองคำ (Au)\n5.00 - 20.00 %\n(Gold (Au)\n5.00 - 20.00 %)\n- เงิน (Ag)\n80.00 - 95.00 %\n(Silver (Ag)\n80.00 - 95.00 %)",
+     "method": "- DPIM-TM-ME-01 based on\nASTM E 1335-24 Method B",
+     "standards": [
+      {
+       "raw": "DPIM-TM-ME-01",
+       "key": "IN-HOUSE DPIM-TM-ME-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 1335-24",
+       "key": "ASTM E1335",
+       "family": "ASTM E1335",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE DPIM-TM-ME-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1335",
+     "family": "ASTM E1335",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

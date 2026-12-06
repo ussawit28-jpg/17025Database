@@ -1,0 +1,338 @@
+{
+ "id": 1162,
+ "type": "calibration",
+ "accreditation_no": "0536",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-69-159/AK7QG8ijdR-date_time20261120_091143..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-69-159/AK7QG8ijdR-date_time20261120_091143..pdf",
+  "sha256": "8bb1126364a1cb5dc9c3c0867dfa3a4249b7a87c91578bfbbaa804e9b91665c2",
+  "bytes": 174851
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "27-LB0004",
+  "accreditation_no": "0536",
+  "issue_no": "1",
+  "valid_from": "22 ตุลาคม พ.ศ. 2569",
+  "valid_to": "21 ตุลาคม พ.ศ. 2574",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "อุณหภูมิ (Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature indicator\nwith sensor\nThermocouple\nType J\n50 °C to 400 °C\n> 400 °C to 750 °C\nType K\n50 °C to 400 °C\n> 400 °C to 1 195 °C\nType N\n50 °C to 400 °C\n> 400 °C to 1 195 °C\nType R\n50 °C to 400 °C\n> 400 °C to 1 195 °C\nType S\n50 °C to 400 °C\n> 400 °C to 1 195 °C",
+     "cmc": "2.6 °C\n5.3 °C\n2.2 °C\n5.3 °C\n2.4 °C\n5.2 °C\n2.7 °C\n5.4 °C\n2.7 °C\n5.4 °C",
+     "method": "Comparison with standard\nthermometer",
+     "lines": [
+      [
+       "Temperature indicator",
+       "",
+       ""
+      ],
+      [
+       "with sensor",
+       "",
+       ""
+      ],
+      [
+       "Thermocouple",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "Type J",
+       "",
+       "thermometer"
+      ],
+      [
+       "50 °C to 400 °C",
+       "2.6 °C",
+       ""
+      ],
+      [
+       "> 400 °C to 750 °C",
+       "5.3 °C",
+       ""
+      ],
+      [
+       "Type K",
+       "",
+       ""
+      ],
+      [
+       "50 °C to 400 °C",
+       "2.2 °C",
+       ""
+      ],
+      [
+       "> 400 °C to 1 195 °C",
+       "5.3 °C",
+       ""
+      ],
+      [
+       "Type N",
+       "",
+       ""
+      ],
+      [
+       "50 °C to 400 °C",
+       "2.4 °C",
+       ""
+      ],
+      [
+       "> 400 °C to 1 195 °C",
+       "5.2 °C",
+       ""
+      ],
+      [
+       "Type R",
+       "",
+       ""
+      ],
+      [
+       "50 °C to 400 °C",
+       "2.7 °C",
+       ""
+      ],
+      [
+       "> 400 °C to 1 195 °C",
+       "5.4 °C",
+       ""
+      ],
+      [
+       "Type S",
+       "",
+       ""
+      ],
+      [
+       "50 °C to 400 °C",
+       "2.7 °C",
+       ""
+      ],
+      [
+       "> 400 °C to 1 195 °C",
+       "5.4 °C",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with standard\nthermometer",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Temperature indicator\nwith sensor (cont.)\nResistance thermometer\n50 °C to 400 °C",
+     "cmc": "1.4 °C",
+     "method": "Comparison with standard\nthermometer",
+     "lines": [
+      [
+       "Temperature indicator",
+       "",
+       ""
+      ],
+      [
+       "with sensor (cont.)",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "50 °C to 400 °C",
+       "1.4 °C",
+       "thermometer"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with standard\nthermometer",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Temperature indicator\nwith sensor\nThermocouple\nType J\n50 °C to 400 °C\n> 400 °C to 750 °C\nType K\n50 °C to 400 °C\n> 400 °C to 1 195 °C\nType N\n50 °C to 400 °C\n> 400 °C to 1 195 °C\nType R\n50 °C to 400 °C\n> 400 °C to 1 195 °C\nType S\n50 °C to 400 °C\n> 400 °C to 1 195 °C",
+     "cmc": "2.7 °C\n5.4 °C\n2.3 °C\n5.4 °C\n2.6 °C\n5.3 °C\n2.8 °C\n5.5 °C\n2.8 °C\n5.5 °C",
+     "method": "Comparison with standard\nthermometer",
+     "lines": [
+      [
+       "Temperature indicator",
+       "",
+       ""
+      ],
+      [
+       "with sensor",
+       "",
+       ""
+      ],
+      [
+       "Thermocouple",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "Type J",
+       "",
+       "thermometer"
+      ],
+      [
+       "50 °C to 400 °C",
+       "2.7 °C",
+       ""
+      ],
+      [
+       "> 400 °C to 750 °C",
+       "5.4 °C",
+       ""
+      ],
+      [
+       "Type K",
+       "",
+       ""
+      ],
+      [
+       "50 °C to 400 °C",
+       "2.3 °C",
+       ""
+      ],
+      [
+       "> 400 °C to 1 195 °C",
+       "5.4 °C",
+       ""
+      ],
+      [
+       "Type N",
+       "",
+       ""
+      ],
+      [
+       "50 °C to 400 °C",
+       "2.6 °C",
+       ""
+      ],
+      [
+       "> 400 °C to 1 195 °C",
+       "5.3 °C",
+       ""
+      ],
+      [
+       "Type R",
+       "",
+       ""
+      ],
+      [
+       "50 °C to 400 °C",
+       "2.8 °C",
+       ""
+      ],
+      [
+       "> 400 °C to 1 195 °C",
+       "5.5 °C",
+       ""
+      ],
+      [
+       "Type S",
+       "",
+       ""
+      ],
+      [
+       "50 °C to 400 °C",
+       "2.8 °C",
+       ""
+      ],
+      [
+       "> 400 °C to 1 195 °C",
+       "5.5 °C",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with standard\nthermometer",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Temperature indicator\nwith sensor (cont.)\nResistance thermometer\n50 °C to 400 °C",
+     "cmc": "1.4 °C",
+     "method": "Comparison with standard\nthermometer",
+     "lines": [
+      [
+       "Temperature indicator",
+       "",
+       ""
+      ],
+      [
+       "with sensor (cont.)",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "50 °C to 400 °C",
+       "1.4 °C",
+       "thermometer"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with standard\nthermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

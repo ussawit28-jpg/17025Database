@@ -1,0 +1,85 @@
+{
+ "id": 538,
+ "type": "calibration",
+ "accreditation_no": "0444",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_266/rHkFzp8fA7-date_time20250211_120234.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_266/rHkFzp8fA7-date_time20250211_120234.pdf",
+  "sha256": "41e1b2c91d0985544d3144c6a242fb63d6e64e0ca2de03ab762410102df96e82",
+  "bytes": 145548
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0116",
+  "accreditation_no": "0444",
+  "issue_no": "2",
+  "valid_from": "5 กุมภาพันธ์ พ.ศ. 2568",
+  "valid_to": "29 มกราคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "เครื่องมือแพทย์ (Medical device)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Breath alcohol evidential\nbreath analyzers\n44 mg/100 mL\n70 mg/100 mL\n30 mg/100 mL\n50 mg/100 mL",
+     "cmc": "1.0 mg/100 mL\n1.6 mg/100 mL\n2.0 mg/100 mL\n3.0 mg/100 mL",
+     "method": "By dry gas technique\nBy wet bath simulator",
+     "lines": [
+      [
+       "Breath alcohol evidential",
+       "",
+       "By dry gas technique"
+      ],
+      [
+       "breath analyzers",
+       "",
+       ""
+      ],
+      [
+       "44 mg/100 mL",
+       "1.0 mg/100 mL",
+       ""
+      ],
+      [
+       "70 mg/100 mL",
+       "1.6 mg/100 mL",
+       ""
+      ],
+      [
+       "30 mg/100 mL",
+       "2.0 mg/100 mL",
+       "By wet bath simulator"
+      ],
+      [
+       "50 mg/100 mL",
+       "3.0 mg/100 mL",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "By dry gas technique\nBy wet bath simulator",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

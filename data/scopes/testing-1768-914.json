@@ -1,0 +1,988 @@
+{
+ "id": 914,
+ "type": "testing",
+ "accreditation_no": "1768",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_285/Nsp1ADuNig-date_time20250103_120121.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_285/Nsp1ADuNig-date_time20250103_120121.pdf",
+  "sha256": "381630239d8a5aff2705bc30c91157fe703127ac6ec6dfff3e8147307086a3fd",
+  "bytes": 148984
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0155",
+  "accreditation_no": "1768",
+  "issue_no": "3",
+  "valid_from": "27 ธันวาคม พ.ศ. 2567",
+  "valid_to": "15 พฤษภาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Electric Connectors",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Clause 4.2.5 Bolt tightening\n− Clause 4.3.1 Current cycle\nresistance stability\n− Clause 4.3.2 Current cycle\ntemperature stability\n− Clause 6.2.3 Bolt tightening\ntest\n− Clause 6.3.1 Current cycle\ntest",
+     "method": "− ANSI C119.4-2016",
+     "standards": [
+      {
+       "raw": "ANSI C119.4-2016",
+       "key": "ANSI C119.4",
+       "family": "ANSI C119",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Clause 5.1 Current cycle test\n− Clause 5.3.6 Bolt torque test\n− Clause 5.3.7 Run conductor\ndamage test",
+     "method": "− ANSI C119.0-2015",
+     "standards": [
+      {
+       "raw": "ANSI C119.0-2015",
+       "key": "ANSI C119.0",
+       "family": "ANSI C119",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Section 2.6 Temperature\nrise\n− Section 3.1 Temperature\nrise tests",
+     "method": "− ANSI/NEMA CC 1-2018",
+     "standards": [
+      {
+       "raw": "ANSI/NEMA CC 1-2018",
+       "key": "ANSI/NEMA CC1",
+       "family": "ANSI/NEMA CC1",
+       "role": "หลัก",
+       "aliases": [
+        "NEMA CC1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Dimension",
+     "method": "− WI7.2-02 based on\nIEC 61284-1997",
+     "standards": [
+      {
+       "raw": "WI7.2-02",
+       "key": "IN-HOUSE WI7.2-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61284-1997",
+       "key": "IEC 61284",
+       "family": "IEC 61284",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ANSI C119.4",
+     "family": "ANSI C119",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI C119.0",
+     "family": "ANSI C119",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI/NEMA CC1",
+     "family": "ANSI/NEMA CC1",
+     "role": "หลัก",
+     "aliases": [
+      "NEMA CC1"
+     ]
+    },
+    {
+     "key": "IN-HOUSE WI7.2-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61284",
+     "family": "IEC 61284",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2.Low-Voltage Fuse\nSwitch Disconnectors",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− AC dry withstand voltage\n− Leakage current\n− Contact resistance\n− Status check\n− Torque test\n− Temperature rise test\n− Mechanical endurance test\n− Assembly test\n− Visual test",
+     "method": "− IEC 60947-1 edition 5.2\n(2014-09)\n− IEC 60947-3 edition 4.0\n(2020-04)\n− PEA spec no. RPRO-052/2562",
+     "standards": [
+      {
+       "raw": "IEC 60947-1 edition 5.2",
+       "key": "IEC 60947-1",
+       "family": "IEC 60947",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60947-3 edition 4.0",
+       "key": "IEC 60947-3",
+       "family": "IEC 60947",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RPRO-052",
+       "key": "PEA RPRO-052",
+       "family": "PEA RPRO-052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Dimension",
+     "method": "− WI7.2-02 based on\nIEC 61284-1997",
+     "standards": [
+      {
+       "raw": "WI7.2-02",
+       "key": "IN-HOUSE WI7.2-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61284-1997",
+       "key": "IEC 61284",
+       "family": "IEC 61284",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Zinc coating",
+     "method": "− ASTM E376 – 19",
+     "standards": [
+      {
+       "raw": "ASTM E376",
+       "key": "ASTM E376",
+       "family": "ASTM E376",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60947-1",
+     "family": "IEC 60947",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60947-3",
+     "family": "IEC 60947",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RPRO-052",
+     "family": "PEA RPRO-052",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI7.2-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61284",
+     "family": "IEC 61284",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E376",
+     "family": "ASTM E376",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3.High Voltage Surge\nArresters",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− Measurements of power-\nfrequency voltage on the\narresters at the reference\ncurrent\n− Internal partial discharge\ntest\n− Insulation resistance",
+     "method": "− มอก.2366-2551\n(TIS 2366-2551 (2008))\n− IEC 60099-4 edition 3.0\n(2014-06)\n− IEC 60099-4 edition 2.2\n(2009-05)\n− IEC 60099-4 edition 2.1\n(2006-07)\n− PEA spec no. RPRO-006/2561",
+     "standards": [
+      {
+       "raw": "มอก.2366-2551 | TIS 2366-2551 (2008)",
+       "key": "TIS 2366",
+       "family": "TIS 2366",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60099-4 edition 3.0 | IEC 60099-4 edition 2.2 | IEC 60099-4 edition 2.1",
+       "key": "IEC 60099-4",
+       "family": "IEC 60099",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RPRO-006",
+       "key": "PEA RPRO-006",
+       "family": "PEA RPRO-006",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2366",
+     "family": "TIS 2366",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60099-4",
+     "family": "IEC 60099",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RPRO-006",
+     "family": "PEA RPRO-006",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4.Low Voltage Surge\nArresters",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− Measurement of\nreference voltage (Uref) at\nreference current (Iref)\n− Measurement of continuous\noperating (Ic) at maximum\ncontinuous operating\nvoltage (Uc)",
+     "method": "− IEC 61643-1 edition 2.0\n(2005-03)\n− IEC 60099-4 edition 3.0\n(2014-06)\n− IEC 60099-4 edition 2.2\n(2009-05)\n− IEC 60099-4 edition 2.1\n(2006-07)\n− PEA spec no. RPRO-035/2555",
+     "standards": [
+      {
+       "raw": "IEC 61643-1 edition 2.0",
+       "key": "IEC 61643-1",
+       "family": "IEC 61643",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60099-4 edition 3.0 | IEC 60099-4 edition 2.2 | IEC 60099-4 edition 2.1",
+       "key": "IEC 60099-4",
+       "family": "IEC 60099",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RPRO-035",
+       "key": "PEA RPRO-035",
+       "family": "PEA RPRO-035",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− Dimension",
+     "method": "− WI7.2-02 based on\nIEC 61284-1997",
+     "standards": [
+      {
+       "raw": "WI7.2-02",
+       "key": "IN-HOUSE WI7.2-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61284-1997",
+       "key": "IEC 61284",
+       "family": "IEC 61284",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61643-1",
+     "family": "IEC 61643",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60099-4",
+     "family": "IEC 60099",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RPRO-035",
+     "family": "PEA RPRO-035",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI7.2-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61284",
+     "family": "IEC 61284",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5.High-Voltage Distribution\nFuse Cutouts",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− Power frequency dry\nwithstand voltage tests",
+     "method": "− IEEE Std C37.42TM-2016\n− PEA spec no. RPRO-012/2556\n− MEA spec no. 600: 02-2019",
+     "standards": [
+      {
+       "raw": "IEEE Std C37.42",
+       "key": "IEEE C37.42",
+       "family": "IEEE C37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MEA spec no. 600: 02-2019",
+       "key": "MEA 600",
+       "family": "MEA 600",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− Pressure test for the fuse\nholder\n− Average of Zn coating\n− Dimensional test for the\nfuse holder",
+     "method": "− PEA spec no. RPRO-012/2556",
+     "standards": [
+      {
+       "raw": "PEA spec no. RPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEEE C37.42",
+     "family": "IEEE C37",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RPRO-012",
+     "family": "PEA RPRO-012",
+     "role": "หลัก"
+    },
+    {
+     "key": "MEA 600",
+     "family": "MEA 600",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6.Single-pole High-Voltage\nDisconnecting Switches\nfor Installation on\nDistribution Circuits",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "− Dimension",
+     "method": "− WI7.2-02 based on\nIEC 61284-1997",
+     "standards": [
+      {
+       "raw": "WI7.2-02",
+       "key": "IN-HOUSE WI7.2-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61284-1997",
+       "key": "IEC 61284",
+       "family": "IEC 61284",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Zinc coating\n− Power frequency dry\nwithstand voltage tests",
+     "method": "− ASTM E376 – 19\n− ANSI C 37.32 (2002)",
+     "standards": [
+      {
+       "raw": "ASTM E376",
+       "key": "ASTM E376",
+       "family": "ASTM E376",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ANSI C 37.32 (2002)",
+       "key": "ANSI C37.32",
+       "family": "ANSI C37",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Temperature rise\n− Contact resistance",
+     "method": "− IEC 62271-102: 2001",
+     "standards": [
+      {
+       "raw": "IEC 62271-102: 2001",
+       "key": "IEC 62271-102",
+       "family": "IEC 62271",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Mechanical proof test",
+     "method": "− มอก. 2623 เล่ม 9-2564\n(TIS 2623 Part 9-2564 (2021))\n− ANSI/NEMA C29.2A-2020",
+     "standards": [
+      {
+       "raw": "มอก. 2623 เล่ม 9-2564 | TIS 2623 Part 9-2564 (2021)",
+       "key": "TIS 2623-9",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ANSI/NEMA C29.2A-2020",
+       "key": "ANSI/NEMA C29.2A",
+       "family": "ANSI/NEMA C29.2A",
+       "role": "หลัก",
+       "aliases": [
+        "NEMA C29.2A"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Manual operation test",
+     "method": "− PEA spec R-902/2542",
+     "standards": [
+      {
+       "raw": "PEA spec R-902",
+       "key": "PEA R-902",
+       "family": "PEA R-902",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI7.2-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61284",
+     "family": "IEC 61284",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E376",
+     "family": "ASTM E376",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI C37.32",
+     "family": "ANSI C37",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62271-102",
+     "family": "IEC 62271",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2623-9",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI/NEMA C29.2A",
+     "family": "ANSI/NEMA C29.2A",
+     "role": "หลัก",
+     "aliases": [
+      "NEMA C29.2A"
+     ]
+    },
+    {
+     "key": "PEA R-902",
+     "family": "PEA R-902",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7.Connectors",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "− Temperature rise\n− Current cycle\n− Run conductor damage\n− Tensile test",
+     "method": "− PEA spec no. RCBL-026/2560\n− PEA spec no. RCBL-026/2564\n− PEA spec no. RCBL-073/2564\n− PEA spec no. RCBL-018/2564\n− MEA spec no. 800:03-2014\n− MEA spec no. 8003:02-2014\n− ANSI C119.4-2016\n− BS 3288-01: 2014",
+     "standards": [
+      {
+       "raw": "PEA spec no. RCBL-026",
+       "key": "PEA RCBL-026",
+       "family": "PEA RCBL-026",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RCBL-073",
+       "key": "PEA RCBL-073",
+       "family": "PEA RCBL-073",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RCBL-018",
+       "key": "PEA RCBL-018",
+       "family": "PEA RCBL-018",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MEA spec no. 800:03-2014",
+       "key": "MEA 800",
+       "family": "MEA 800",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MEA spec no. 8003:02-2014",
+       "key": "MEA 8003",
+       "family": "MEA 8003",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ANSI C119.4-2016",
+       "key": "ANSI C119.4",
+       "family": "ANSI C119",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS 3288-01: 2014",
+       "key": "BS 3288-01",
+       "family": "BS 3288",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RCBL-026",
+     "family": "PEA RCBL-026",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RCBL-073",
+     "family": "PEA RCBL-073",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RCBL-018",
+     "family": "PEA RCBL-018",
+     "role": "หลัก"
+    },
+    {
+     "key": "MEA 800",
+     "family": "MEA 800",
+     "role": "หลัก"
+    },
+    {
+     "key": "MEA 8003",
+     "family": "MEA 8003",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI C119.4",
+     "family": "ANSI C119",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS 3288-01",
+     "family": "BS 3288",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8.Hotline clamps",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "− Clause 1e.1 Design tests",
+     "method": "− PEA spec no. RHOT-081/2561",
+     "standards": [
+      {
+       "raw": "PEA spec no. RHOT-081",
+       "key": "PEA RHOT-081",
+       "family": "PEA RHOT-081",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RHOT-081",
+     "family": "PEA RHOT-081",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "9.Aluminium tube",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "− Dimension",
+     "method": "− PEA spec no. RCBL-051/2551",
+     "standards": [
+      {
+       "raw": "PEA spec no. RCBL-051",
+       "key": "PEA RCBL-051",
+       "family": "PEA RCBL-051",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− DC resistance test",
+     "method": "− ANSI/NEMA CC 1-2018\n− ANSI C119.0-2015\n− ANSI C119.4-2016",
+     "standards": [
+      {
+       "raw": "ANSI/NEMA CC 1-2018",
+       "key": "ANSI/NEMA CC1",
+       "family": "ANSI/NEMA CC1",
+       "role": "หลัก",
+       "aliases": [
+        "NEMA CC1"
+       ]
+      },
+      {
+       "raw": "ANSI C119.0-2015",
+       "key": "ANSI C119.0",
+       "family": "ANSI C119",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ANSI C119.4-2016",
+       "key": "ANSI C119.4",
+       "family": "ANSI C119",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RCBL-051",
+     "family": "PEA RCBL-051",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI/NEMA CC1",
+     "family": "ANSI/NEMA CC1",
+     "role": "หลัก",
+     "aliases": [
+      "NEMA CC1"
+     ]
+    },
+    {
+     "key": "ANSI C119.0",
+     "family": "ANSI C119",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI C119.4",
+     "family": "ANSI C119",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "10.Fittings for overhead\nlines of nominal\nvoltage above 45 kV,\nlower nominal voltage\nand to similar fittings\nfor substations\n- Set fittings and earth wire\nfittings\n- Suspension clamps\n- Tension clamps, dead-\nend tension joints and\nmid-span tension joints\n- Partial tension fittings",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "−Slip test\n−Tensile test\n−Vertical damage load and\nfailure load test\n− Mechanical damage and\nfailure load test",
+     "method": "−IEC 61284-1997",
+     "standards": [
+      {
+       "raw": "IEC 61284-1997",
+       "key": "IEC 61284",
+       "family": "IEC 61284",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Dimension",
+     "method": "−WI7.2-02 based on\nIEC 61284-1997",
+     "standards": [
+      {
+       "raw": "WI7.2-02",
+       "key": "IN-HOUSE WI7.2-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61284-1997",
+       "key": "IEC 61284",
+       "family": "IEC 61284",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Zinc coating",
+     "method": "− ASTM E376-19",
+     "standards": [
+      {
+       "raw": "ASTM E376-19",
+       "key": "ASTM E376",
+       "family": "ASTM E376",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61284",
+     "family": "IEC 61284",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI7.2-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E376",
+     "family": "ASTM E376",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "11.Threaded fasteners and\nwashers for electrical\npurposes",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "− Tensile strength",
+     "method": "− ASTM F606/F606M - 19",
+     "standards": [
+      {
+       "raw": "ASTM F606/F606M",
+       "key": "ASTM F606",
+       "family": "ASTM F606",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "− Dimension",
+     "method": "− WI7.2-02 based on\nIEC 61284-1997",
+     "standards": [
+      {
+       "raw": "WI7.2-02",
+       "key": "IN-HOUSE WI7.2-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61284-1997",
+       "key": "IEC 61284",
+       "family": "IEC 61284",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "− Zinc coating",
+     "method": "− ASTM E376-19",
+     "standards": [
+      {
+       "raw": "ASTM E376-19",
+       "key": "ASTM E376",
+       "family": "ASTM E376",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM F606",
+     "family": "ASTM F606",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI7.2-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61284",
+     "family": "IEC 61284",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E376",
+     "family": "ASTM E376",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "12.ลวดเหล็กกล้าเคลือบ\nสังกะสีตีเกลียวสำหรับ\nจุดประสงค์ทางไฟฟ้า\n(Galvanized steel wire strands\nfor electrical purposes)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "−เส้นผ่านศูนย์กลางของลวด\n(Dimension)\n−แรงดึงขาดต่ำสุด\n(Minimum breaking strength)\n−ความยืดของลวดตีเกลียว\n(Elongation)",
+     "method": "−มอก. 404-2540\n(TIS 404-2540 (1997))",
+     "standards": [
+      {
+       "raw": "มอก. 404-2540 | TIS 404-2540 (1997)",
+       "key": "TIS 404",
+       "family": "TIS 404",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "−แรงดึงขาดต่ำสุด\n(Minimum breaking strength)",
+     "method": "−PEA spec no. R-167/2542",
+     "standards": [
+      {
+       "raw": "PEA spec no. R-167",
+       "key": "PEA R-167",
+       "family": "PEA R-167",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 404",
+     "family": "TIS 404",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-167",
+     "family": "PEA R-167",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "13.High voltage insulating\ntape, self-fusing EPR\nbased",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "−Dimension\n−Tensile strength\n−Elongation at break\n−Dielectric strength\n−Fusion-flag 2 mm.",
+     "method": "−PEA spec no. RMIS-105/2564\n−ASTM D4325:2020\n−ASTM D4388:2020\n−ASTM-D149-20",
+     "standards": [
+      {
+       "raw": "PEA spec no. RMIS-105",
+       "key": "PEA RMIS-105",
+       "family": "PEA RMIS-105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4325:2020",
+       "key": "ASTM D4325",
+       "family": "ASTM D4325",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4388:2020",
+       "key": "ASTM D4388",
+       "family": "ASTM D4388",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM-D149-20",
+       "key": "ASTM D149",
+       "family": "ASTM D149",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RMIS-105",
+     "family": "PEA RMIS-105",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4325",
+     "family": "ASTM D4325",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4388",
+     "family": "ASTM D4388",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D149",
+     "family": "ASTM D149",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

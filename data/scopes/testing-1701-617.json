@@ -1,0 +1,140 @@
+{
+ "id": 617,
+ "type": "testing",
+ "accreditation_no": "1701",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_089/xvftLx1O3o-date_time20240909_100944.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_089/xvftLx1O3o-date_time20240909_100944.pdf",
+  "sha256": "690b6b0842e4b39c1e292b56a7ac6ec5414a7daf19c7d043fca81f0d5dc08718",
+  "bytes": 111129
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0181",
+  "accreditation_no": "1701",
+  "issue_no": "2",
+  "valid_from": "27 สิงหาคม พ.ศ. 2567",
+  "valid_to": "26 เมษายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กกล้าทรงแบนรีดเย็น\nสำหรับงานทั่วไปและงานดึง\nขึ้นรูป\n(Cold reduced flat steel of\ncommercial and drawing qualities)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความแข็งวิกเกอร์ส Scale HV 0.3\n(Vickers hardness scale HV 0.3)",
+     "method": "- มอก. 2012-2558 อ้างอิง\nมอก. 2169 เล่ม 1-2555\n(TIS 2012-2558 (2015) refer to\nTIS 2169 Part 1-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 2012-2558 | TIS 2012-2558 (2015)",
+       "key": "TIS 2012",
+       "family": "TIS 2012",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2169 เล่ม 1-2555 | TIS 2169 Part 1-2555 (2012)",
+       "key": "TIS 2169-1",
+       "family": "TIS 2169",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2012",
+     "family": "TIS 2012",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2169-1",
+     "family": "TIS 2169",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กกล้าทรงแบนเคลือบ\nสังกะสี โดยกรรมวิธีจุ่มร้อน\nแบบกัลวาไนซ์และแบบกัลวานีล\nสำหรับงานรถยนต์\n(Hot-Dip galvanize and galvannealed\nflat steel for automobile uses)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n- ความเค้นคราก\n(Yield strength)\n- ความเค้นพิสูจน์\n(Proof strength)\n- ความยืด\n(Elongation)\nช่วงแรง 1 kN ถึง 50 kN\n(Load 1 kN to 50 kN)",
+     "method": "- มอก. 2985-2562 อ้างอิง\nมอก. 2172 เล่ม 1-2565\n(TIS 2985-2562 (2019) refer to\nTIS 2172 Part 1-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 2985-2562 | TIS 2985-2562 (2019)",
+       "key": "TIS 2985",
+       "family": "TIS 2985",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2985",
+     "family": "TIS 2985",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. Metallic materials-\nTensile testing",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n- ความเค้นคราก\n(Yield strength)\n- ความเค้นพิสูจน์\n(Proof strength)\n- ความยืด\n(Elongation)\nช่วงแรง 1 kN ถึง 50 kN\n(Load 1 kN to 50 kN)",
+     "method": "- JIS Z 2241 : 2022\n- ISO 6892-1 : 2019",
+     "standards": [
+      {
+       "raw": "JIS Z 2241 : 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "id": 933,
+ "type": "calibration",
+ "accreditation_no": "0486",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-831/35bpF8FLu9-date_time20261111_111138.pdf/Scope_C0486_issue1_PML_CAL-66-487.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-831/35bpF8FLu9-date_time20261111_111138.pdf/Scope_C0486_issue1_PML_CAL-66-487.pdf",
+  "sha256": "cc846dc2634b2927cf6e48768ee5d9b97feb216c89328a1c1f526c4ce56dc979",
+  "bytes": 159753
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0169",
+  "accreditation_no": "0486",
+  "issue_no": "1",
+  "valid_from": "23 พฤษภาคม พ.ศ. 2567",
+  "valid_to": "22 พฤษภาคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.อุณหภูมิ (1. Temperature) 2.ไฟฟ้า (2. Electrical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature controlled\nenclosure\n-40 ºC to 0 ºC\n> 0 ºC to 75 ºC\n> 75 ºC to 100 ºC\n> 100 ºC to 180 ºC\n> 180 ºC to 250 ºC\nLiquid bath\n0 ºC to 37 ºC\n> 37 ºC to 65 ºC\n> 65 ºC to 100 ºC\nCentrifuge\nRotator and shaker\n10 r/min to 15 000 r/min",
+     "cmc": "0.79 ºC\n0.39 ºC\n0.42 ºC\n0.49 ºC\n0.55 ºC\n0.15 ºC\n0.18 ºC\n0.23 ºC\n4.2 r/min",
+     "method": "TLAS G-20\nASTM E715-80 (2022)\nDirect measurement with\nstandard tachometer",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20"
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "-40 ºC to 0 ºC",
+       "0.79 ºC",
+       ""
+      ],
+      [
+       "> 0 ºC to 75 ºC",
+       "0.39 ºC",
+       ""
+      ],
+      [
+       "> 75 ºC to 100 ºC",
+       "0.42 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 180 ºC",
+       "0.49 ºC",
+       ""
+      ],
+      [
+       "> 180 ºC to 250 ºC",
+       "0.55 ºC",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "ASTM E715-80 (2022)"
+      ],
+      [
+       "0 ºC to 37 ºC",
+       "0.15 ºC",
+       ""
+      ],
+      [
+       "> 37 ºC to 65 ºC",
+       "0.18 ºC",
+       ""
+      ],
+      [
+       "> 65 ºC to 100 ºC",
+       "0.23 ºC",
+       ""
+      ],
+      [
+       "Centrifuge",
+       "",
+       ""
+      ],
+      [
+       "Rotator and shaker",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "10 r/min to 15 000 r/min",
+       "4.2 r/min",
+       "standard tachometer"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E715-80 (2022)",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "3.มวล (3. Mass)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Non Automatic Weighing\nInstrument\n50 mg to 100 g\n> 100 g to 200 g\n> 200 g to 500 g\n> 500 g to 1 000 g\n> 1 kg to 2 kg\n> 2 kg to 3 kg\n> 3 kg to 5 kg\n> 5 kg to 30 kg\n> 30 kg to 150 kg\n> 150 kg to 300 kg\n> 300 kg to 500 kg",
+     "cmc": "0.26 mg\n0.47 mg\n8.6 mg\n8.9 mg\n0.014 g\n0.016 g\n0.020 g\n0.83 g\n0.017 kg\n0.042 kg\n0.083 kg",
+     "method": "Based on UKAS LAB 14 :\n2022",
+     "lines": [
+      [
+       "Non Automatic Weighing",
+       "",
+       "Based on UKAS LAB 14 :"
+      ],
+      [
+       "Instrument",
+       "",
+       "2022"
+      ],
+      [
+       "50 mg to 100 g",
+       "0.26 mg",
+       ""
+      ],
+      [
+       "> 100 g to 200 g",
+       "0.47 mg",
+       ""
+      ],
+      [
+       "> 200 g to 500 g",
+       "8.6 mg",
+       ""
+      ],
+      [
+       "> 500 g to 1 000 g",
+       "8.9 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "0.014 g",
+       ""
+      ],
+      [
+       "> 2 kg to 3 kg",
+       "0.016 g",
+       ""
+      ],
+      [
+       "> 3 kg to 5 kg",
+       "0.020 g",
+       ""
+      ],
+      [
+       "> 5 kg to 30 kg",
+       "0.83 g",
+       ""
+      ],
+      [
+       "> 30 kg to 150 kg",
+       "0.017 kg",
+       ""
+      ],
+      [
+       "> 150 kg to 300 kg",
+       "0.042 kg",
+       ""
+      ],
+      [
+       "> 300 kg to 500 kg",
+       "0.083 kg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 :\n2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

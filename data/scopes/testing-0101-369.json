@@ -1,0 +1,93 @@
+{
+ "id": 369,
+ "type": "testing",
+ "accreditation_no": "0101",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_290/Ng0TSUboGF-date_time20261202_011231.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_290/Ng0TSUboGF-date_time20261202_011231.pdf",
+  "sha256": "ee5bdec0d39ff9548b91e81ca07af82cb76a9778305cf8ab5dc3eab421e11bb7",
+  "bytes": 95970
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0254",
+  "accreditation_no": "0101",
+  "issue_no": "2",
+  "valid_from": "23 พฤศจิกายน พ.ศ. 2569",
+  "valid_to": "17 กันยายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาพอลิเมอร์ (polymer field)",
+   "product": "PVC resin: suspension and\nemulsion",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Residual vinyl chloride\nmonomer content\n0.003 mg/kg to 1.000 mg/kg\n(0.003 ppm to 1.000 ppm)\n3 µg/kg to 1 000 µg/kg\n(3 ppb to 1 000 ppb)",
+     "method": "- M1-WI-QC1-ANAP-0128 based on\nASTM D3749-19",
+     "standards": [
+      {
+       "raw": "M1-WI-QC1-ANAP-0128",
+       "key": "IN-HOUSE M1-WI-QC1-ANAP-0128",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D3749-19",
+       "key": "ASTM D3749",
+       "family": "ASTM D3749",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Viscosity Index\n74.0 ml/g to 184.0 ml/g\n(K-value 55.06 to 82.77)",
+     "method": "- M1-WI-QC1-PVCC-0029 based on\nISO 1628-2: 2020",
+     "standards": [
+      {
+       "raw": "M1-WI-QC1-PVCC-0029",
+       "key": "IN-HOUSE M1-WI-QC1-PVCC-0029",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1628-2: 2020",
+       "key": "ISO 1628-2",
+       "family": "ISO 1628",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE M1-WI-QC1-ANAP-0128",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3749",
+     "family": "ASTM D3749",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE M1-WI-QC1-PVCC-0029",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1628-2",
+     "family": "ISO 1628",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

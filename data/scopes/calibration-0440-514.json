@@ -1,0 +1,131 @@
+{
+ "id": 514,
+ "type": "calibration",
+ "accreditation_no": "0440",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-406/ZurlaGEgLt-date_time20260121_110109.pdf/zWzuWR5IXG-date_time20230206_070228. (1).pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-406/ZurlaGEgLt-date_time20260121_110109.pdf/zWzuWR5IXG-date_time20230206_070228. (1).pdf",
+  "sha256": "75e417f2bf6d12097e27b4fb8ddcd22bafa2f48947a65c8a26f57b9b07621116",
+  "bytes": 144374
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0097",
+  "accreditation_no": "0440",
+  "issue_no": "1",
+  "valid_to": "29 มกราคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, dial and digital caliper\n(for external measurement)\n0 mm to 300 mm\n(for Internal measurement)\n7.7 mm to 300 mm\nDial gauge\n0 mm to 10 mm\nMicrometer caliper\nfor external measurement\n0 mm to 25 mm",
+     "cmc": "15 µm\n15 µm\n7.0 µm\n1.6 µm",
+     "method": "JIS B 7507 : 2016\nBased on JIS B 7503 : 2017\nJIS B 7502",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "JIS B 7507 : 2016"
+      ],
+      [
+       "(for external measurement)",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 300 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "(for Internal measurement)",
+       "",
+       ""
+      ],
+      [
+       "7.7 mm to 300 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "Dial gauge",
+       "",
+       "Based on JIS B 7503 : 2017"
+      ],
+      [
+       "0 mm to 10 mm",
+       "7.0 µm",
+       ""
+      ],
+      [
+       "Micrometer caliper",
+       "",
+       "JIS B 7502"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.6 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7503 : 2017",
+       "key": "JIS B7503",
+       "family": "JIS B7503",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7502",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7503",
+     "family": "JIS B7503",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

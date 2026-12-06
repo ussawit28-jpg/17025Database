@@ -1,0 +1,561 @@
+{
+ "id": 3,
+ "type": "testing",
+ "accreditation_no": "0589",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_101/lkJOhQ7zVs-date_time20221110_081112.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_101/lkJOhQ7zVs-date_time20221110_081112.pdf",
+  "sha256": "88c68a331243ef71285d2c7d245153c1c2971ad77178c5afbc259ae1a215e313",
+  "bytes": 96015
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0001",
+  "accreditation_no": "0589",
+  "issue_no": "5",
+  "valid_from": "11 พฤศจิกายน พ.ศ. 2565",
+  "valid_to": "10 พฤศจิกายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "1. ยางล้อแบบสูบลมสำหรับรถยนต์\nและส่วนพ่วง\n(Pneumatic tyres for motor vehicles and\ntheir trailers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Marking\n- Dimensions of tyres\n- Load/speed performance\ntest\n- Tread pattern of a tyre",
+     "method": "- มอก.2718-2560\n(TIS 2718-2560 (2017))\n- UN Regulation No.30\nRevision 3\n- INMETRO REGULATION\n#379, 2021\n- IS 15363 : 2012\n- GB/T 2978-2008\n- GB/T 4502-2016\n- MS 1394 : 2017",
+     "standards": [
+      {
+       "raw": "มอก.2718-2560 | TIS 2718-2560 (2017)",
+       "key": "TIS 2718",
+       "family": "TIS 2718",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.30\nRevision 3",
+       "key": "UN R30",
+       "family": "UN R30",
+       "role": "หลัก"
+      },
+      {
+       "raw": "INMETRO REGULATION\n#379",
+       "key": "INMETRO 379",
+       "family": "INMETRO 379",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IS 15363 : 2012",
+       "key": "IS 15363",
+       "family": "IS 15363",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB/T 2978-2008",
+       "key": "GB/T 2978",
+       "family": "GB/T 2978",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB/T 4502-2016",
+       "key": "GB/T 4502",
+       "family": "GB/T 4502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS 1394 : 2017",
+       "key": "MS 1394",
+       "family": "MS 1394",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2718",
+     "family": "TIS 2718",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R30",
+     "family": "UN R30",
+     "role": "หลัก"
+    },
+    {
+     "key": "INMETRO 379",
+     "family": "INMETRO 379",
+     "role": "หลัก"
+    },
+    {
+     "key": "IS 15363",
+     "family": "IS 15363",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB/T 2978",
+     "family": "GB/T 2978",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB/T 4502",
+     "family": "GB/T 4502",
+     "role": "หลัก"
+    },
+    {
+     "key": "MS 1394",
+     "family": "MS 1394",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "2. ยางล้อแบบสูบลมสำหรับรถยนต์เชิง\nพาณิชย์และส่วนพ่วง\n(Pneumatic tyres for commercial vehicles\nand their trailers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Marking\n- Dimensions of tyres\n- Load/speed performance\ntest\n- Tread pattern of a tyre",
+     "method": "- มอก.2719-2560\n(TIS 2719-2560 (2017))\n- UN Regulation No.54\nRevision 3\n- INMETRO REGULATION\n#379, 2021\n- SNI 0099 : 2012\n- SNI 0100:2012\n- IS 15636 : 2012\n- GB/T 2977-2008\n- GB/T 4502-2016\n- MS 1394 : 2017",
+     "standards": [
+      {
+       "raw": "มอก.2719-2560 | TIS 2719-2560 (2017)",
+       "key": "TIS 2719",
+       "family": "TIS 2719",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.54\nRevision 3",
+       "key": "UN R54",
+       "family": "UN R54",
+       "role": "หลัก"
+      },
+      {
+       "raw": "INMETRO REGULATION\n#379",
+       "key": "INMETRO 379",
+       "family": "INMETRO 379",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SNI 0099 : 2012",
+       "key": "SNI 0099",
+       "family": "SNI 0099",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SNI 0100:2012",
+       "key": "SNI 0100",
+       "family": "SNI 0100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IS 15636 : 2012",
+       "key": "IS 15636",
+       "family": "IS 15636",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB/T 2977-2008",
+       "key": "GB/T 2977",
+       "family": "GB/T 2977",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB/T 4502-2016",
+       "key": "GB/T 4502",
+       "family": "GB/T 4502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS 1394 : 2017",
+       "key": "MS 1394",
+       "family": "MS 1394",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2719",
+     "family": "TIS 2719",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R54",
+     "family": "UN R54",
+     "role": "หลัก"
+    },
+    {
+     "key": "INMETRO 379",
+     "family": "INMETRO 379",
+     "role": "หลัก"
+    },
+    {
+     "key": "SNI 0099",
+     "family": "SNI 0099",
+     "role": "หลัก"
+    },
+    {
+     "key": "SNI 0100",
+     "family": "SNI 0100",
+     "role": "หลัก"
+    },
+    {
+     "key": "IS 15636",
+     "family": "IS 15636",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB/T 2977",
+     "family": "GB/T 2977",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB/T 4502",
+     "family": "GB/T 4502",
+     "role": "หลัก"
+    },
+    {
+     "key": "MS 1394",
+     "family": "MS 1394",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "3. New pneumatic tires",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Dimensions of tires\n- Strength test\n- High speed performance test\n- Endurance test\n- Marking",
+     "method": "- FMVSS No.109, October\n1, 2019",
+     "standards": [
+      {
+       "raw": "FMVSS No.109",
+       "key": "FMVSS 109",
+       "family": "FMVSS 109",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FMVSS 109",
+     "family": "FMVSS 109",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "4. New pneumatic tires for\nvehicles other than passenger\ncars",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Dimensions of tires\n- Strength test\n- Endurance/high speed\nperformance test\n- Marking",
+     "method": "- FMVSS No.119, October\n1, 2019",
+     "standards": [
+      {
+       "raw": "FMVSS No.119",
+       "key": "FMVSS 119",
+       "family": "FMVSS 119",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FMVSS 119",
+     "family": "FMVSS 119",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "5. New pneumatic radial tires for\nlight vehicles",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Endurance/high speed\nperformance test\n- Low inflation pressure\n- Marking",
+     "method": "- U.S. Department of\nTransportation, National\nHighway Traffic Safety\nAdministration, Consumer\ninformation regulation\npart 575.104 (1979)\n- FMVSS No.139, October\n1, 2019",
+     "standards": [
+      {
+       "raw": "FMVSS No.139",
+       "key": "FMVSS 139",
+       "family": "FMVSS 139",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "U.S. Department of\nTransportation, National\nHighway Traffic Safety\nAdministration, Consumer\ninformation regulation\npart 575.104 (1979)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FMVSS 139",
+     "family": "FMVSS 139",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "6. Passenger car tyres",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Dimensions of tyres\n- Bead unseating resistance\n- Strength Test\n- Endurance test\n- High speed performance test\n- Low pressure test\n- Marking",
+     "method": "- GSO-51-2007\n- GSO-52-2007\n- GSO-53-2007\n- GB/T 4502-2016",
+     "standards": [
+      {
+       "raw": "GSO-51-2007",
+       "key": "GSO 51",
+       "family": "GSO 51",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO-52-2007",
+       "key": "GSO 52",
+       "family": "GSO 52",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO-53-2007",
+       "key": "GSO 53",
+       "family": "GSO 53",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB/T 4502-2016",
+       "key": "GB/T 4502",
+       "family": "GB/T 4502",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GSO 51",
+     "family": "GSO 51",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 52",
+     "family": "GSO 52",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 53",
+     "family": "GSO 53",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB/T 4502",
+     "family": "GB/T 4502",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "7. New tyres for multi-purpose\nvehicles, trucks, buses and\ntrailers",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Dimensions of tyres\n- Strength Test\n- Endurance test\n- Marking",
+     "method": "- GSO-645-2005\n- GSO-646-1966\n- GSO-647-1996\n- GB/T 4502-2016",
+     "standards": [
+      {
+       "raw": "GSO-645-2005",
+       "key": "GSO 645",
+       "family": "GSO 645",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO-646-1966",
+       "key": "GSO 646",
+       "family": "GSO 646",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO-647-1996",
+       "key": "GSO 647",
+       "family": "GSO 647",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB/T 4502-2016",
+       "key": "GB/T 4502",
+       "family": "GB/T 4502",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GSO 645",
+     "family": "GSO 645",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 646",
+     "family": "GSO 646",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 647",
+     "family": "GSO 647",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB/T 4502",
+     "family": "GB/T 4502",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "8. ยางล้อแบบสูบลมสำหรับรถยนต์\nและส่วนพ่วง และ รถยนต์เชิง\nพาณิชย์และส่วนพ่วง\n(Pneumatic tyres for motor vehicles and\ntheir trailers and commercial vehicles\nand their trailers)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Marking\n- Rolling resistance",
+     "method": "- มอก.2721-2560\n(TIS 2721-2560 (2017))\n- UN Regulation No.117\nRevision 4\n- ISO 28580 : 2018\n- GSO ECE 117:2016\n- SASO 2857 : 2016\n- INMETRO REGULATION\n#379, 2021",
+     "standards": [
+      {
+       "raw": "มอก.2721-2560 | TIS 2721-2560 (2017)",
+       "key": "TIS 2721",
+       "family": "TIS 2721",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.117\nRevision 4",
+       "key": "UN R117",
+       "family": "UN R117",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 28580 : 2018",
+       "key": "ISO 28580",
+       "family": "ISO 28580",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO ECE 117:2016",
+       "key": "GSO ECE 117",
+       "family": "GSO ECE 117",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SASO 2857 : 2016",
+       "key": "SASO 2857",
+       "family": "SASO 2857",
+       "role": "หลัก"
+      },
+      {
+       "raw": "INMETRO REGULATION\n#379",
+       "key": "INMETRO 379",
+       "family": "INMETRO 379",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2721",
+     "family": "TIS 2721",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R117",
+     "family": "UN R117",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 28580",
+     "family": "ISO 28580",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO ECE 117",
+     "family": "GSO ECE 117",
+     "role": "หลัก"
+    },
+    {
+     "key": "SASO 2857",
+     "family": "SASO 2857",
+     "role": "หลัก"
+    },
+    {
+     "key": "INMETRO 379",
+     "family": "INMETRO 379",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "9. ยางล้อแบบสูบลมหล่อดอกซ้ำ\nสำหรับยานยนต์เชิงพาณิชย์และ\nส่วนพ่วง\n(Retreaded pneumatic tyres for\ncommercial vehicles and their trailers)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Dimensions of tyres\n- Load/speed endurance test\n- Marking",
+     "method": "- มอก.2979-2562\n(TIS 2979-2562 (2019))\n- UN Regulation No.109\nRevision 1",
+     "standards": [
+      {
+       "raw": "มอก.2979-2562 | TIS 2979-2562 (2019)",
+       "key": "TIS 2979",
+       "family": "TIS 2979",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.109\nRevision 1",
+       "key": "UN R109",
+       "family": "UN R109",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2979",
+     "family": "TIS 2979",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R109",
+     "family": "UN R109",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

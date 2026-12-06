@@ -1,0 +1,191 @@
+{
+ "id": 593,
+ "type": "testing",
+ "accreditation_no": "0227",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-497/IGFUx2UukT-date_time20261127_101116.pdf/ขอบข่าย SV1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-497/IGFUx2UukT-date_time20261127_101116.pdf/ขอบข่าย SV1.pdf",
+  "sha256": "f15f9ddcccf1d192c91267be02e52bca44eff4a9954b9948fc235e5de36cfb3d",
+  "bytes": 132724
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0153",
+  "accreditation_no": "0227",
+  "issue_no": "3",
+  "valid_from": "31 มีนาคม พ.ศ. 2566",
+  "valid_to": "8 ธันวาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Carbon steels and\nstainless steels",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Thickness",
+     "method": "- ASME Section V.2021 Edition,\nmethod SE-797",
+     "standards": [
+      {
+       "raw": "ASME Section V",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Liquid penetration examination\n• Solvent removable\ntechnique with visible\npenetrant",
+     "method": "- ASME Section V. 2021, Article 6",
+     "standards": [
+      {
+       "raw": "ASME Section V",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Radiographic examination by\nIridium 192 (Ir 192) “",
+     "method": "- ASME Section V.2021, Article 2",
+     "standards": [
+      {
+       "raw": "ASME Section V",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Radiographic examination by\nx-ray",
+     "method": "- ASME Section V.2021, Article 2",
+     "standards": [
+      {
+       "raw": "ASME Section V",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASME BPVC V",
+     "family": "ASME BPVC V",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Carbon steels",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Magnetic particle examination\n• Yoke technique with non-\nfluorescent wet particle",
+     "method": "- ASME Section V.2021, Article 7",
+     "standards": [
+      {
+       "raw": "ASME Section V",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASME BPVC V",
+     "family": "ASME BPVC V",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. Carbon steel and\nmaterials (P No.1)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Hardness testing by the\nultrasonic contact impedance\nMethod",
+     "method": "- ASTM A 1038 - 2019",
+     "standards": [
+      {
+       "raw": "ASTM A 1038 - 2019",
+       "key": "ASTM A1038",
+       "family": "ASTM A1038",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Ultrasonic examination",
+     "method": "- ASME Section V.2021, Article 4",
+     "standards": [
+      {
+       "raw": "ASME Section V",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM A1038",
+     "family": "ASTM A1038",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME BPVC V",
+     "family": "ASME BPVC V",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. Alloy steels",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Material Identification by X-ray\nfluorescence",
+     "method": "- API RP 578 : 3rd Edition,\nFebruary 2018",
+     "standards": [
+      {
+       "raw": "API RP 578",
+       "key": "API 578",
+       "family": "API 578",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "API 578",
+     "family": "API 578",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

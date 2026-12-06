@@ -1,0 +1,464 @@
+{
+ "id": 91,
+ "type": "calibration",
+ "accreditation_no": "0328",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-812/yPzRb3OiCD-date_time20260915_100923.pdf/Calibration_0328_Issue No 2_2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-812/yPzRb3OiCD-date_time20260915_100923.pdf/Calibration_0328_Issue No 2_2.pdf",
+  "sha256": "446974edcc8deb9193fb08659fbad53de7a0fcb87c30b53b43009d816badea39",
+  "bytes": 185691
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0050",
+  "accreditation_no": "0328",
+  "issue_no": "2",
+  "valid_from": "30 สิงหาคม 2566",
+  "valid_to": "13 กันยายน พ.ศ. 2569",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.การไหล (Flow)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Flow meter\nMass flow rate\n100 kg/h to 60 000 kg/h\nVolumetric flow rate\n100 l/h to 60 000 l/h\nQuantity of fluid passed\n(at flow rate 3.3 l/min to\n1 000 l/min)\n3.3 l to 1 000 l\nMass of fluid passed\n(at flow rate 3.3 kg/min to\n1 500 kg/min)\n3.3 kg to 1 500 kg",
+     "cmc": "0.075 %\n0.14 %\n0.14 %\n0.075 %",
+     "method": "Comparison\nwith master meter\nmedium : water",
+     "lines": [
+      [
+       "Flow meter",
+       "",
+       "Comparison"
+      ],
+      [
+       "Mass flow rate",
+       "",
+       "with master meter"
+      ],
+      [
+       "100 kg/h to 60 000 kg/h",
+       "0.075 %",
+       "medium : water"
+      ],
+      [
+       "Volumetric flow rate",
+       "",
+       ""
+      ],
+      [
+       "100 l/h to 60 000 l/h",
+       "0.14 %",
+       ""
+      ],
+      [
+       "Quantity of fluid passed",
+       "",
+       ""
+      ],
+      [
+       "(at flow rate 3.3 l/min to",
+       "",
+       ""
+      ],
+      [
+       "1 000 l/min)",
+       "",
+       ""
+      ],
+      [
+       "3.3 l to 1 000 l",
+       "0.14 %",
+       ""
+      ],
+      [
+       "Mass of fluid passed",
+       "",
+       ""
+      ],
+      [
+       "(at flow rate 3.3 kg/min to",
+       "",
+       ""
+      ],
+      [
+       "1 500 kg/min)",
+       "",
+       ""
+      ],
+      [
+       "3.3 kg to 1 500 kg",
+       "0.075 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison\nwith master meter\nmedium : water",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "2.ความดัน (Pressure) 3.อุณหภูมิ (Temperature)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Pressure measuring instrument\nPressure gauge, Pressure\ntransmitter with electrical\noutput\nGauge pressure (Pe)\n-90 kPa to < -20 kPa\n-20 kPa to 0 kPa\n> 0 kPa to 20 kPa\n> 20 kPa to 1MPa\nTemperature transmitter with sensor\nResistance thermometer\n-20 oC to 150 oC\n> 150 oC to 600 oC\nTemperature sensor\nResistance thermometer\nPt 100 3 wires and 4 wires\n-20 oC to 150 oC\n> 150 oC to 600 oC",
+     "cmc": "0.15 kPa\n22 Pa\n26 Pa\n0.35 kPa\n0.090 oC\n0.62 oC\n0.096 °c\n0.60 oC",
+     "method": "Based on\nDKD R6-1 edition 03/2014\npressure medium :\nnitrogen gas and clean air\nComparison with\nstandard thermometer\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "Based on"
+      ],
+      [
+       "Pressure gauge, Pressure",
+       "",
+       "DKD R6-1 edition 03/2014"
+      ],
+      [
+       "transmitter with electrical",
+       "",
+       "pressure medium :"
+      ],
+      [
+       "output",
+       "",
+       "nitrogen gas and clean air"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "-90 kPa to < -20 kPa",
+       "0.15 kPa",
+       ""
+      ],
+      [
+       "-20 kPa to 0 kPa",
+       "22 Pa",
+       ""
+      ],
+      [
+       "> 0 kPa to 20 kPa",
+       "26 Pa",
+       ""
+      ],
+      [
+       "> 20 kPa to 1MPa",
+       "0.35 kPa",
+       ""
+      ],
+      [
+       "Temperature transmitter with sensor",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "-20 oC to 150 oC",
+       "0.090 oC",
+       ""
+      ],
+      [
+       "> 150 oC to 600 oC",
+       "0.62 oC",
+       ""
+      ],
+      [
+       "Temperature sensor",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Pt 100 3 wires and 4 wires",
+       "",
+       ""
+      ],
+      [
+       "-20 oC to 150 oC",
+       "0.096 °c",
+       ""
+      ],
+      [
+       "> 150 oC to 600 oC",
+       "0.60 oC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R6-1 edition 03",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1. ความดัน (Pressure) 2. อุณหภูมิ (Temperature)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Pressure measuring instrument\nPressure gauge, Pressure\ntransmitter with electrical\noutput\nGauge pressure (Pe)\n-89 kPa to 0 kPa\n> 0 kPa to 4 MPa\nTemperature transmitter with sensor\nResistance thermometer\n-20 oC to 150 oC\n> 150 oC to 600 oC\nTemperature sensor\nResistance thermometer\nPt 100 3 wires and 4 wires\n-20 oC to 150 oC\n> 150 oC to 600 oC",
+     "cmc": "0.59 kPa\n2.72 kPa\n0.090 oC\n0.62 oC\n0.096 °c\n0.60 oC",
+     "method": "Based on\nDKD R6-1 edition 03/2014\npressure medium :\nnitrogen gas and clean air\nComparison with\nstandard thermometer\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "Based on"
+      ],
+      [
+       "Pressure gauge, Pressure",
+       "",
+       "DKD R6-1 edition 03/2014"
+      ],
+      [
+       "transmitter with electrical",
+       "",
+       "pressure medium :"
+      ],
+      [
+       "output",
+       "",
+       "nitrogen gas and clean air"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "-89 kPa to 0 kPa",
+       "0.59 kPa",
+       ""
+      ],
+      [
+       "> 0 kPa to 4 MPa",
+       "2.72 kPa",
+       ""
+      ],
+      [
+       "Temperature transmitter with sensor",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "-20 oC to 150 oC",
+       "0.090 oC",
+       ""
+      ],
+      [
+       "> 150 oC to 600 oC",
+       "0.62 oC",
+       ""
+      ],
+      [
+       "Temperature sensor",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Pt 100 3 wires and 4 wires",
+       "",
+       ""
+      ],
+      [
+       "-20 oC to 150 oC",
+       "0.096 °c",
+       ""
+      ],
+      [
+       "> 150 oC to 600 oC",
+       "0.60 oC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R6-1 edition 03",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "(Flow)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Mass flow rate\n100 kg/h to 100 000 kg/h\n100 001 kg/h to 170 000 kg/h\nVolumetric flow rate\n100 l/h to 100 000 l/h\n100 001 l/h to 170 000 l/h\nQuantity of fluid passed\n(at flow rate 3.3 l/min to\n2 833 l/min)\n3.3 l to 1 666 l\n1 667 to 2 833 l\nMass of fluid passed\n(at flow rate 3.3 kg/min to\n2 833 kg/min)\n3.3 kg to 1 666 kg\n1 667 kg to 2 833 kg",
+     "cmc": "0.15%\n0.21%\n0.16%\n0.27 %\n0.16 %\n0.27%\n0.14%\n0.21%",
+     "method": "Flow standard",
+     "lines": [
+      [
+       "Mass flow rate",
+       "",
+       "Flow standard"
+      ],
+      [
+       "100 kg/h to 100 000 kg/h",
+       "0.15%",
+       ""
+      ],
+      [
+       "100 001 kg/h to 170 000 kg/h",
+       "0.21%",
+       ""
+      ],
+      [
+       "Volumetric flow rate",
+       "",
+       ""
+      ],
+      [
+       "100 l/h to 100 000 l/h",
+       "0.16%",
+       ""
+      ],
+      [
+       "100 001 l/h to 170 000 l/h",
+       "0.27 %",
+       ""
+      ],
+      [
+       "Quantity of fluid passed",
+       "",
+       ""
+      ],
+      [
+       "(at flow rate 3.3 l/min to",
+       "",
+       ""
+      ],
+      [
+       "2 833 l/min)",
+       "",
+       ""
+      ],
+      [
+       "3.3 l to 1 666 l",
+       "0.16 %",
+       ""
+      ],
+      [
+       "1 667 to 2 833 l",
+       "0.27%",
+       ""
+      ],
+      [
+       "Mass of fluid passed",
+       "",
+       ""
+      ],
+      [
+       "(at flow rate 3.3 kg/min to",
+       "",
+       ""
+      ],
+      [
+       "2 833 kg/min)",
+       "",
+       ""
+      ],
+      [
+       "3.3 kg to 1 666 kg",
+       "0.14%",
+       ""
+      ],
+      [
+       "1 667 kg to 2 833 kg",
+       "0.21%",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Flow standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

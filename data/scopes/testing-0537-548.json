@@ -1,0 +1,53 @@
+{
+ "id": 548,
+ "type": "testing",
+ "accreditation_no": "0537",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-320/w5lxlYhwYC-date_time20230405_030427..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-320/w5lxlYhwYC-date_time20230405_030427..pdf",
+  "sha256": "e136f9dc3ef648f093ec86e1d3cb04c5b39650d034078086a9a17dcd8bf6f813",
+  "bytes": 70870
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0140",
+  "accreditation_no": "0537",
+  "issue_no": "2",
+  "valid_from": "19 ธันวาคม พ.ศ. 2565",
+  "valid_to": "12 ธันวาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "น้ำประปา\n(Tap water)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- เหล็ก (Fe)\n0.05 mg/L ถึง 1.00 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 3500-Fe B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 3500-Fe B",
+       "key": "APHA 3500FEB",
+       "family": "APHA 3500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 3500FEB",
+     "family": "APHA 3500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

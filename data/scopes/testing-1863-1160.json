@@ -1,0 +1,189 @@
+{
+ "id": 1160,
+ "type": "testing",
+ "accreditation_no": "1863",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-182/eR8oxvF8tS-date_time20261117_111110..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-182/eR8oxvF8tS-date_time20261117_111110..pdf",
+  "sha256": "842f52e1da90e337df313163860545d4ea7a3a3d2bc8d0654c0532c148ee9395",
+  "bytes": 128839
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "27-LB0008",
+  "accreditation_no": "1863",
+  "issue_no": "1",
+  "valid_from": "30 ตุลาคม พ.ศ. 2569",
+  "valid_to": "29 ตุลาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เซลล์และแบตเตอรี่ทุติยภูมิที่\nมีอิเล็กโทรไลต์แอลคาไลน์\nหรืออิเล็กโทรไลต์อื่นที่ไม่ใช่\nกรด-ข้อกำหนดความปลอดภัย",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2217-2548\n(TIS 2217-2548 (2005))\n− IEC 62133:2002",
+     "standards": [
+      {
+       "raw": "มอก. 2217-2548 | TIS 2217-2548 (2005)",
+       "key": "TIS 2217",
+       "family": "TIS 2217",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62133:2002",
+       "key": "IEC 62133",
+       "family": "IEC 62133",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2217",
+     "family": "TIS 2217",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62133",
+     "family": "IEC 62133",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "สำหรับเซลล์ทุติยภูมิผนึกกันรั่ว\nแบบพกพาและสำหรับ\nแบตเตอรี่ทำจากเซลล์ทุติยภูมิ\nผนึกกันรั่วแบบพกพาสำหรับ\nการใช้งานแบบพกพา-เล่ม 2\nระบบลิเทียม\n(Secondary cells and batteries\ncontaining alkaline or other non-acid\nelectrolytes-Safety requirements for\nportable sealed secondary cells,\nand for batteries made from them,\nfor use in portable applications-\nPart 2: Lithium systems)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 7.3.9\n(Full test\nexcept clause 7.3.9)",
+     "method": "− มอก. 62133 เล่ม 2-2565\n(TIS 62133 Part 2-2565 (2022))\n− IEC 62133-2: 2017+AMD1:2021",
+     "standards": [
+      {
+       "raw": "มอก. 62133 เล่ม 2-2565 | TIS 62133 Part 2-2565 (2022)",
+       "key": "TIS 62133-2",
+       "family": "TIS 62133",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62133-2: 2017+AMD1:2021",
+       "key": "IEC 62133-2",
+       "family": "IEC 62133",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 62133-2",
+     "family": "TIS 62133",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62133-2",
+     "family": "IEC 62133",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. บริภัณฑ์เสียง วีดิทัศน์\nบริภัณฑ์เทคโนโลยีสารสนเทศ\nและ\nการสื่อสาร เล่ม 1 ข้อกำหนด\nด้านความปลอดภัย\n(Audio/Video, Information and\ncommunication technology\nequipment-\nPart 1: Safety requirements)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 8.6.4, 8.6.5, 8.8,\n8.10\n(Full test\nexcept clause 8.6.4, 8.6.5, 8.8, 8.10)",
+     "method": "− มอก. 62368 เล่ม 1-2563\n(TIS 62368 Part 1-2563 (2020))\n− IEC 62368-1: 2018 (Ed.3.0)",
+     "standards": [
+      {
+       "raw": "มอก. 62368 เล่ม 1-2563 | TIS 62368 Part 1-2563 (2020)",
+       "key": "TIS 62368-1",
+       "family": "TIS 62368",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62368-1: 2018",
+       "key": "IEC 62368-1",
+       "family": "IEC 62368",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 62368-1",
+     "family": "TIS 62368",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62368-1",
+     "family": "IEC 62368",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. แบตเตอรี่สำรองไฟฟ้าสำหรับ\nการใช้งานแบบพกพา-\nคุณลักษณะที่ต้องการ\nความปลอดภัย\n(Portable power bank-\nSafety requirements)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2879-2560\n(TIS 2879-2560 (2017))\n− มอก. 2879-2567\n(TIS 2879-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 2879-2560 | TIS 2879-2560 (2017) | มอก. 2879-2567 | TIS 2879-2567 (2024)",
+       "key": "TIS 2879",
+       "family": "TIS 2879",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2879",
+     "family": "TIS 2879",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. Lithium metal and\nlithium ion batteries",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Section 38.3\n• T1: Altitude simulation\n• T2: Thermal test\n• T3: Vibration\n• T4: Shock\n• T5: External short circuit\n• T6: Impact/Crush\n• T7: Overcharge\n• T8: Forced discharge",
+     "method": "− ST/SG/AC.10/11/Rev.7;\n2019 Manual of Tests\nand Criteria",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "− ST/SG/AC.10/11/Rev.7;\n2019 Manual of Tests\nand Criteria",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

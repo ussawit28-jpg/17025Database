@@ -1,0 +1,177 @@
+{
+ "id": 1027,
+ "type": "calibration",
+ "accreditation_no": "0504",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-291/5pjI0hb78t-date_time20250221_030247..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-291/5pjI0hb78t-date_time20250221_030247..pdf",
+  "sha256": "cf5ab4b833b0def52b655d5f4b4a334bd3fbb5b4ef171bea06c8952de320f4e0",
+  "bytes": 164790
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0046",
+  "accreditation_no": "0504",
+  "issue_no": "1",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ความหนาแน่น (Density)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Density meter\n0.690 g/cm3 to 1.620 g/cm3\nDensity of liquid\n0.690 g/cm3 to 1.620 g/cm3",
+     "cmc": "0.000 020 g/cm3\n0.000 040 g/cm3",
+     "method": "Based on\nISO 15212-1:1998,\nASTM D 4052-22 and\nASTM D 7777-13\n(Reapproved 2018)\nBased on\nISO 15212-1:1998 and\nASTM D 4052-22",
+     "lines": [
+      [
+       "Density meter",
+       "",
+       "Based on"
+      ],
+      [
+       "0.690 g/cm3 to 1.620 g/cm3",
+       "0.000 020 g/cm3",
+       "ISO 15212-1:1998,"
+      ],
+      [
+       "",
+       "",
+       "ASTM D 4052-22 and"
+      ],
+      [
+       "",
+       "",
+       "ASTM D 7777-13"
+      ],
+      [
+       "",
+       "",
+       "(Reapproved 2018)"
+      ],
+      [
+       "Density of liquid",
+       "",
+       "Based on"
+      ],
+      [
+       "0.690 g/cm3 to 1.620 g/cm3",
+       "0.000 040 g/cm3",
+       "ISO 15212-1:1998 and"
+      ],
+      [
+       "",
+       "",
+       "ASTM D 4052-22"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 15212-1:1998",
+       "key": "ISO 15212-1",
+       "family": "ISO 15212",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM D 4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM D 7777-13\n(Reapproved 2018)",
+       "key": "ASTM D7777",
+       "family": "ASTM D7777",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Density meter\n0.690 g/cm3 to 1.620 g/cm3",
+     "cmc": "3\n0.000 020 g/cm",
+     "method": "Based on\nISO 15212-1:1998,\nASTM D 4052-22 and\nASTM D 7777-13\n(Reapproved 2018)",
+     "lines": [
+      [
+       "Density meter",
+       "",
+       "Based on"
+      ],
+      [
+       "0.690 g/cm3 to 1.620 g/cm3",
+       "3 0.000 020 g/cm",
+       "ISO 15212-1:1998,"
+      ],
+      [
+       "",
+       "",
+       "ASTM D 4052-22 and"
+      ],
+      [
+       "",
+       "",
+       "ASTM D 7777-13"
+      ],
+      [
+       "",
+       "",
+       "(Reapproved 2018)"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 15212-1:1998",
+       "key": "ISO 15212-1",
+       "family": "ISO 15212",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM D 4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM D 7777-13\n(Reapproved 2018)",
+       "key": "ASTM D7777",
+       "family": "ASTM D7777",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 15212-1",
+     "family": "ISO 15212",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM D7777",
+     "family": "ASTM D7777",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

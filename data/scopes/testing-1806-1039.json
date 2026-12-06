@@ -1,0 +1,66 @@
+{
+ "id": 1039,
+ "type": "testing",
+ "accreditation_no": "1806",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-211/Rqhlc6YH6y-date_time20250331_090324..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-211/Rqhlc6YH6y-date_time20250331_090324..pdf",
+  "sha256": "0515317e7e8c67e6c04d5704c7142a1b69673fbe6941632083951ecb805443bb",
+  "bytes": 267186
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0050",
+  "accreditation_no": "1806",
+  "issue_no": "1",
+  "valid_from": "28 กุมภาพันธ์ พ.ศ. 2568",
+  "valid_to": "27 กุมภาพันธ์ พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. Carbon and low alloy steel",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Carbon\n• 0.358 0% to 0.818 1% by\nweight\n- Silicon\n• 0.200 6% to 1.121 0% by\nweight\n- Manganese\n• 0.507 3% to 1.156 0% by\nweight\n- Phosphorus\n• 0.010 3% to 0.047 9% by\nweight\n- Sulfur\n• 0.009 3% to 0.022 8% by\nweight\n- Chromium\n• 0.014 6% to 0.774 0% by\nweight",
+     "method": "- ASTM E415-21",
+     "standards": [
+      {
+       "raw": "ASTM E415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Nickel\n• 0.021 8% to 0.393 0% by\nweight\n- Aluminium\n• 0.017 0% to 0.027 0% by\nweight\n- Vanadium\n• 0.096 0% to 0.107 0% by\nweight",
+     "method": "- ASTM E415-21",
+     "standards": [
+      {
+       "raw": "ASTM E415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

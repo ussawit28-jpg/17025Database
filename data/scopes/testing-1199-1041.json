@@ -1,0 +1,157 @@
+{
+ "id": 1041,
+ "type": "testing",
+ "accreditation_no": "1199",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_323/RITWgOi3q9-date_time20260702_100743.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_323/RITWgOi3q9-date_time20260702_100743.pdf",
+  "sha256": "d2406f7df9292559e7d175b8a994d027090127c63e349d8539949d145af1d437",
+  "bytes": 181296
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0058",
+  "accreditation_no": "1199",
+  "issue_no": "4",
+  "valid_from": "26 มิถุนายน พ.ศ. 2569",
+  "valid_to": "28 มิถุนายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้ากำลัง ชนิด\nระบายความร้อนด้วยน้ำมัน\n(Oil-immersed type of power\ntransformer ONAN cooling)\n- 1 เฟส ขนาด 10 kVA\nขึ้นไปถึง 100 kVA ที่มี\nแรงดันไฟฟ้าสูงสุดไม่เกิน\n36 kV\n(1 Phase rated power 10 kVA\nup to and including 100 kVA\nwith rated voltage up to and\nincluding 36 kV)\n- 3 เฟส ขนาด 25 kVA\nขึ้นไปถึง 2 500 kVA ที่มี\nแรงดันไฟฟ้าสูงสุดไม่เกิน\n36 kV\n(3 Phase rated power 25 kVA\nup to and including 2 500 kVA\nwith rated voltage up to and\nincluding 36 kV)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การวัดอัตราส่วนแรงดันและการตรวจสอบ\nการกระจัดเฟส\n(Measurement of voltage ratio and check of\nphase displacement)\n- การวัดความต้านทานของขดลวด\n(Measurement of winding resistance)\n- การวัดความสูญเสียไม่มีโหลดและกระแส\nไม่มีโหลด\n(Measurement of no-load loss and current)\n- การวัดอิมพีแดนซ์ลัดวงจรและการวัด\nความสูญเสียมีโหลด\n(Measurement of short-circuit impedance and\nload loss)\n- การทดสอบการรั่วด้วยความดัน\n(Leak testing with pressure)\n- การทดสอบความต้านทานฉนวนไฟฟ้า\n(Insulation resistance test)\n- การตรวจสอบฉนวนของแกนเหล็ก\nและโครง\n(Check of core and frame insulation)",
+     "method": "- มอก. 384 เล่ม 1-2567\n(TIS 384 Part 1-2567 (2024))\n- IEC 60076-1 Edition 3.0\n2011-04\n- มอก. 384 เล่ม 1-2567\n(TIS 384 Part 1-2567 (2024))\n- IEC 60076-1 Edition 3.0\n2011-04 refer to IEEE Std.\nC57.12.90-2015",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1-2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-1 Edition 3.0\n2011-04",
+       "key": "IEC 60076-1",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEEE Std.\nC57.12.90-2015",
+       "key": "IEEE C57.12.90",
+       "family": "IEEE C57",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-1",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-1",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE C57.12.90",
+     "family": "IEEE C57",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1.หม้อแปลงไฟฟ้ากำลัง ชนิด\nระบายความร้อนด้วยน้ำมัน (Oil-immersed type of power\ntransformer ONAN cooling)\n- 1 เฟส ขนาด 10 kVA\nขึ้นไปถึง 100 kVA ที่มี\nแรงดันไฟฟ้าสูงสุดไม่เกิน\n36 kV\n(1 Phase rated power 10 kVA\nup to and including 100 kVA\nwith rated voltage up to and\nincluding 36 kV)\n- 3 เฟส ขนาด 25 kVA\nขึ้นไปถึง 2 500 kVA ที่มี\nแรงดันไฟฟ้าสูงสุดไม่เกิน\n36 kV\n(3 Phase rated power 25 kVA\nup to and including 2 500 kVA\nwith rated voltage up to and\nincluding 36 kV)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบการทนต่อแรงดันตามความถี่\nกำลังไฟฟ้าของตัวจ่ายอื่น\n(Applied voltage test)\n- ความทนต่อแรงดันเหนี่ยวนำเกิน\n(Induced voltage test)\n- การทดสอบอุณหภูมิที่เพิ่มขึ้น\n(Temperature rise test)\n- การทดสอบแรงดันอิมพัลส์ฟ้าผ่า\n(Lightning impulse test)\n- การหาระดับเสียง\n(Determination of sound levels)",
+     "method": "- มอก. 384 เล่ม 3-2567\n(TIS 384 Part 3-2567 (2024))\n- IEC 60076-3 Edition 3.1\n2018-03\n- มอก. 384 เล่ม 2-2567\n(TIS 384 Part 2-2567 (2024))\n- IEC 60076-2 Edition 3.0\n2011-02\n- มอก. 384 เล่ม 3-2567\n(TIS 384 Part 3-2567 (2024))\n- IEC 60076-3 Edition 3.1\n2018-03\n- มอก. 384 เล่ม 10-2567\n(TIS 384 Part 10-2567 (2024))\n- IEC 60076-10 Edition 2.0\n2016-03",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 3-2567 | TIS 384 Part 3-2567 (2024)",
+       "key": "TIS 384-3",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-3 Edition 3.1\n2018-03",
+       "key": "IEC 60076-3",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 384 เล่ม 2-2567 | TIS 384 Part 2-2567 (2024)",
+       "key": "TIS 384-2",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-2 Edition 3.0\n2011-02",
+       "key": "IEC 60076-2",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 384 เล่ม 10-2567 | TIS 384 Part 10-2567 (2024)",
+       "key": "TIS 384-10",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-10 Edition 2.0\n2016-03",
+       "key": "IEC 60076-10",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-3",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-3",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-2",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-2",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-10",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-10",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

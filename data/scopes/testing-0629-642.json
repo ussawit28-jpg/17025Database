@@ -1,0 +1,424 @@
+{
+ "id": 642,
+ "type": "testing",
+ "accreditation_no": "0629",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_098/pjWl3Q8wz1-date_time20251031_101055.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_098/pjWl3Q8wz1-date_time20251031_101055.pdf",
+  "sha256": "d0605c2919fecf8c8479b851866f1b2841d402d4fae3ca6eb678613f41376237",
+  "bytes": 123488
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0217",
+  "accreditation_no": "0629",
+  "issue_no": "4",
+  "valid_from": "24 ตุลาคม พ.ศ. 2568",
+  "valid_to": "14 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เครื่องซักผ้าใช้ในที่อยู่อาศัย\n(Clothes washing machines for\nhousehold use)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)\n- ทุกรายการทดสอบ\nยกเว้นข้อ 14, 19.11.4, 22.32, 22.46,\nภาคผนวก ต และ ภาคผนวก คค\n(Full test\nExcept clause 14, 19.11.4, 22.32, 22.46, Annex R\nand Annex CC)\n- ทุกรายการทดสอบ\nยกเว้นข้อ 14, 19.11.4, 22.32, 22.46,\nภาคผนวก ต และ ภาคผนวก คค\n(Full test\nExcept clause 14, 19.11.4, 22.32, 22.46, Annex R\nand Annex CC)",
+     "method": "- มอก. 1462-2562 อ้างถึง\nมอก. 2537-2562\n(TIS 1462-2562 (2019) refer to\nTIS 2537-2562 (2019))\n- มอก. 1463-2556 อ้างถึง\nมอก. 1375-2563\n(TIS 1463-2556 (2013) refer to\nTIS 1375-2563 (2020))\n- มอก. 60335 เล่ม 2(7)-2567\nอ้างถึง มอก. 1375–2563\n(TIS 60335 Part 2(7)-2567 (2024) refer\nto TIS 1375-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 1462-2562 | TIS 1462-2562 (2019)",
+       "key": "TIS 1462",
+       "family": "TIS 1462",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2537-2562 | TIS 2537-2562 (2019)",
+       "key": "TIS 2537",
+       "family": "TIS 2537",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 1463-2556 | TIS 1463-2556 (2013)",
+       "key": "TIS 1463",
+       "family": "TIS 1463",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1375-2563 | TIS 1375-2563 (2020) | มอก. 1375–2563",
+       "key": "TIS 1375",
+       "family": "TIS 1375",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 60335 เล่ม 2(7)-2567 | TIS 60335 Part 2(7)-2567 (2024)",
+       "key": "TIS 60335-2(7)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1462",
+     "family": "TIS 1462",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2537",
+     "family": "TIS 2537",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 1463",
+     "family": "TIS 1463",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1375",
+     "family": "TIS 1375",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 60335-2(7)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1.เครื่องซักผ้าใช้ในที่อยู่อาศัย (Clothes washing machines for\nhousehold use)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Full test\nExcept clause 14, 19.11.4, 22.32,\n22.46, Annex R and Annex CC\n- Full test\nExcept clause 14, 19.11.4, 22.32,\n22.46, Annex R and Annex CC\n- Full test\nExcept clause 12\n- Full test\nExcept clause 10\n- Full test\nExcept clause 4.7, 4.9 and\nAppendix H",
+     "method": "- IEC 60335-2-7 Edition 7.0:2008\n- IEC 60335-2-7 Edition 7.1:2012\n- IEC 60336-2-7 Edition 7.2:2016\n- IEC 60335-2-7 Edition 8.0:2019\nRefer to IEC 60335-1 Edition\n5.2:2016\n- IEC 60335-2-7 Edition 9.0:2024\nRefer to IEC 60335-1 Edition\n6.0:2020\n- IEC 60456 Edition 4.0:2003\n- IEC 60456 Edition 5.0:2010\n- IEC 60456 Edition 5.0:2010/\nAMD1:2022\n- PNS IEC 60456:2013\n- EN 60456:2016\n- AS/NZS 2040.1:2005,\nAmendment 1:2007\nAmendment 2:2009 and\nAmendment 3:2010",
+     "standards": [
+      {
+       "raw": "IEC 60335-2-7 Edition 7.0:2008 | IEC 60335-2-7 Edition 7.1:2012 | IEC 60335-2-7 Edition 8.0:2019 | IEC 60335-2-7 Edition 9.0:2024",
+       "key": "IEC 60335-2-7",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60336-2-7 Edition 7.2:2016",
+       "key": "IEC 60336-2-7",
+       "family": "IEC 60336",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-1 Edition\n5.2:2016 | IEC 60335-1 Edition\n6.0:2020",
+       "key": "IEC 60335-1",
+       "family": "IEC 60335",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC 60456 Edition 4.0:2003 | IEC 60456 Edition 5.0:2010 | IEC 60456 Edition 5.0:2010/\nAMD1:2022",
+       "key": "IEC 60456",
+       "family": "IEC 60456",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PNS IEC 60456:2013",
+       "key": "PNS IEC 60456",
+       "family": "IEC 60456",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 60456"
+       ]
+      },
+      {
+       "raw": "EN 60456:2016",
+       "key": "EN 60456",
+       "family": "EN 60456",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 2040.1:2005",
+       "key": "AS/NZS 2040.1",
+       "family": "AS/NZS 2040",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Full test\nExcept clause 4.8, 4.10 and\nAppendix H\n- Energy label and minimum energy\nperformance standard (MEPS)\n- Water efficient products–Rating and\nlabelling\n- Full test\n- Full test\nExcept clause 9.2",
+     "method": "- AS/NZS 2040.1:2021\n- AS/NZS 2040.2:2005 and\nAmendment 1:2012\n- AS/NZS 2040.2:2021\n- AS/NZS 6400:2016,\nAmendment 1:2022,\nAmendment 2:2022\n- UAE.S 5010-2.2019\n- IEC 62512:2012",
+     "standards": [
+      {
+       "raw": "AS/NZS 2040.1:2021",
+       "key": "AS/NZS 2040.1",
+       "family": "AS/NZS 2040",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 2040.2:2005 | AS/NZS 2040.2:2021",
+       "key": "AS/NZS 2040.2",
+       "family": "AS/NZS 2040",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 6400:2016",
+       "key": "AS/NZS 6400",
+       "family": "AS/NZS 6400",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UAE.S 5010-2",
+       "key": "UAE.S 5010-2",
+       "family": "UAE.S 5010",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62512:2012",
+       "key": "IEC 62512",
+       "family": "IEC 62512",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Power consumption\n- Water–extracting performance test\n- Rinsing performance test\n- Washing performance test\n- Marking\n- Full test",
+     "method": "- JIS C 9606:1993\n- SASO 2885:2018",
+     "standards": [
+      {
+       "raw": "JIS C 9606:1993",
+       "key": "JIS C9606",
+       "family": "JIS C9606",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SASO 2885:2018",
+       "key": "SASO 2885",
+       "family": "SASO 2885",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60335-2-7",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60336-2-7",
+     "family": "IEC 60336",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-1",
+     "family": "IEC 60335",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 60456",
+     "family": "IEC 60456",
+     "role": "หลัก"
+    },
+    {
+     "key": "PNS IEC 60456",
+     "family": "IEC 60456",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 60456"
+     ]
+    },
+    {
+     "key": "EN 60456",
+     "family": "EN 60456",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 2040.1",
+     "family": "AS/NZS 2040",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 2040.2",
+     "family": "AS/NZS 2040",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 6400",
+     "family": "AS/NZS 6400",
+     "role": "หลัก"
+    },
+    {
+     "key": "UAE.S 5010-2",
+     "family": "UAE.S 5010",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62512",
+     "family": "IEC 62512",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS C9606",
+     "family": "JIS C9606",
+     "role": "หลัก"
+    },
+    {
+     "key": "SASO 2885",
+     "family": "SASO 2885",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2.เครื่องอบผ้า\n(Tumble dryers)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 14, 19.11.4, 22.32, 22.46,\nและภาคผนวก ต\n(Full test\nExcept clause 14, 19.11.4, 22.32, 22.46 and\nAnnex R)\n- Full test\nExcept clause 14, 19.11.4, 22.32,\n22.46 and Annex R\n- Full test\nExcept clause 14, 19.11.4, 22.32,\n22.46, and Annex R\n- Full test\nExcept clause 14, 19.11.4, 22.32,\n22.46, Annex AA (Clause 22) and\nAnnex R",
+     "method": "- มอก. 1389–2559 อ้างถึง\nมอก. 1375–2563\n(TIS 1389-2559 (2016) refer to\nTIS 1375-2563 (2020))\n- IEC 60335-2-11 Edition 7.0:2008\nRefer to IEC 60335-1 Edition\n5.1:2013\n- IEC 60335-2-11 Edition 7.1:2012\n- IEC 60335-2-11 Edition 7.2:2015\nIEC 60335-2-11 Edition 8.0:2019\nRefer to IEC 60335-1 Edition\n5.2:2016\n- IEC 60335-2-11 Edition\n9.0:2024 Refer to IEC 60335-1\nEdition 6.0:2020",
+     "standards": [
+      {
+       "raw": "มอก. 1389–2559 | TIS 1389-2559 (2016)",
+       "key": "TIS 1389",
+       "family": "TIS 1389",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1375–2563 | TIS 1375-2563 (2020)",
+       "key": "TIS 1375",
+       "family": "TIS 1375",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC 60335-2-11 Edition 7.0:2008 | IEC 60335-2-11 Edition 7.1:2012 | IEC 60335-2-11 Edition 7.2:2015 | IEC 60335-2-11 Edition 8.0:2019 | IEC 60335-2-11 Edition\n9.0:2024",
+       "key": "IEC 60335-2-11",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-1 Edition\n5.1:2013 | IEC 60335-1 Edition\n5.2:2016 | IEC 60335-1\nEdition 6.0:2020",
+       "key": "IEC 60335-1",
+       "family": "IEC 60335",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1389",
+     "family": "TIS 1389",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1375",
+     "family": "TIS 1375",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 60335-2-11",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-1",
+     "family": "IEC 60335",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2.เครื่องอบผ้า (Tumble dryers)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Full test\n- Full test\n- Energy label and minimum energy\nperformance standard (MEPS)\n- Full test\n- Full test",
+     "method": "- IEC 61121 Edition 3.1:2005\n- IEC 61121 Edition 4.0:2012\n- EN 61121:2013\n- EN 61121:2013+A11:2019\n- AS/NZS 2442.1:1996,\nAmendment 1:1998,\nAmendment 2:1999,\nAmendment 3:2003,\nAmendment 4:2006,\n- AS/NZS 2442.1: 2021,\nAmendment 1:2021\n- AS/NZS 2442.2:2000\nAmendment 1:2006,\nAmendment 2:2007\n- AS/NZS 2442.2:2021\nAmendment 1:2021,\nAmendment 2:2021,\nAmendment 3:2022\n- SASO 2883:2017\n- UAE.S 5010-2.2019",
+     "standards": [
+      {
+       "raw": "IEC 61121 Edition 3.1:2005 | IEC 61121 Edition 4.0:2012",
+       "key": "IEC 61121",
+       "family": "IEC 61121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 61121:2013 | EN 61121:2013+A11:2019",
+       "key": "EN 61121",
+       "family": "EN 61121",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 2442.1:1996 | AS/NZS 2442.1: 2021",
+       "key": "AS/NZS 2442.1",
+       "family": "AS/NZS 2442",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 2442.2:2000 | AS/NZS 2442.2:2021",
+       "key": "AS/NZS 2442.2",
+       "family": "AS/NZS 2442",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SASO 2883:2017",
+       "key": "SASO 2883",
+       "family": "SASO 2883",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UAE.S 5010-2",
+       "key": "UAE.S 5010-2",
+       "family": "UAE.S 5010",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61121",
+     "family": "IEC 61121",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 61121",
+     "family": "EN 61121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 2442.1",
+     "family": "AS/NZS 2442",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 2442.2",
+     "family": "AS/NZS 2442",
+     "role": "หลัก"
+    },
+    {
+     "key": "SASO 2883",
+     "family": "SASO 2883",
+     "role": "หลัก"
+    },
+    {
+     "key": "UAE.S 5010-2",
+     "family": "UAE.S 5010",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

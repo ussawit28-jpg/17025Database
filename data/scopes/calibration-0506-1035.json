@@ -1,0 +1,129 @@
+{
+ "id": 1035,
+ "type": "calibration",
+ "accreditation_no": "0506",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-317/wQUfXT9Smj-date_time20250311_070307..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-317/wQUfXT9Smj-date_time20250311_070307..pdf",
+  "sha256": "ba768fcfe9a99566c2034ab8a2a238f0c07945ca9873158be60fd5f2d0206015",
+  "bytes": 159299
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0049",
+  "accreditation_no": "0506",
+  "issue_no": "1",
+  "valid_from": "5tกุhมภาพันธ์ พ.ศ. 2568",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. ความดัน (1. Pressure)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Pressure measuring instrument\nDifferential pressure gauge\nGauge pressure (Pe)\n0 Pa to -500 Pa\n0 Pa to 497.67 Pa",
+     "cmc": "1.5 Pa\n1.5 Pa",
+     "method": "DKD R6-1\nSequence C\nPressure medium : air",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD R6-1"
+      ],
+      [
+       "Differential pressure gauge",
+       "",
+       "Sequence C"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       "Pressure medium : air"
+      ],
+      [
+       "0 Pa to -500 Pa",
+       "1.5 Pa",
+       ""
+      ],
+      [
+       "0 Pa to 497.67 Pa",
+       "1.5 Pa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Pressure measuring instrument\nDifferential pressure gauge\nGauge pressure (Pe)\n0 Pa to -500 Pa\n0 Pa to 497.67 Pa",
+     "cmc": "1.5 Pa\n1.5 Pa",
+     "method": "DKD R6-1\nSequence C\nPressure medium : air",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD R6-1"
+      ],
+      [
+       "Differential pressure gauge",
+       "",
+       "Sequence C"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       "Pressure medium : air"
+      ],
+      [
+       "0 Pa to -500 Pa",
+       "1.5 Pa",
+       ""
+      ],
+      [
+       "0 Pa to 497.67 Pa",
+       "1.5 Pa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

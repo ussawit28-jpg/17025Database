@@ -1,0 +1,185 @@
+{
+ "id": 366,
+ "type": "calibration",
+ "accreditation_no": "0345",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_319/YALaYGPU9z-date_time20240418_060427.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_319/YALaYGPU9z-date_time20240418_060427.pdf",
+  "sha256": "a1b99df0d0613ebf938bd535439fc7937729578c084df98873098def565900c1",
+  "bytes": 175927
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0248",
+  "accreditation_no": "0345",
+  "issue_no": "2",
+  "valid_from": "4tเhมษายน พ.ศ. 2567",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.ความดัน (1. Pressure)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Pressure measuring instrument\nPressure transmitter with\nelectrical output\nGauge pressure (Pe)\n0 kPa to 200 kPa\n> 200 kPa to 4 000 kPa",
+     "cmc": "0.80 kPa\n1.2 kPa",
+     "method": "DKD-R 6-1 : 2014\nPressure medium : dry air",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD-R 6-1 : 2014"
+      ],
+      [
+       "Pressure transmitter with",
+       "",
+       "Pressure medium : dry air"
+      ],
+      [
+       "electrical output",
+       "",
+       ""
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "0 kPa to 200 kPa",
+       "0.80 kPa",
+       ""
+      ],
+      [
+       "> 200 kPa to 4 000 kPa",
+       "1.2 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1 : 2014",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2.อุณหภูมิ (2. Temperature)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Temperature indicator with\nsensor\nResistance thermometer\n0 ºC to 100 ºC",
+     "cmc": "0.24 ºC",
+     "method": "Comparison with\nStandard thermometer",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "0 ºC to 100 ºC",
+       "0.24 ºC",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nStandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "3.การไหล (3. Flow)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Flow meter\nMass mode\n50 kg/h to 3 000 kg/h\n> 3 000 kg/h to 100 000 kg/h",
+     "cmc": "0.15 %\n0.17 %",
+     "method": "Comparison with\nMaster meter\nMedium : Water",
+     "lines": [
+      [
+       "Flow meter",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Mass mode",
+       "",
+       "Master meter"
+      ],
+      [
+       "50 kg/h to 3 000 kg/h",
+       "0.15 %",
+       "Medium : Water"
+      ],
+      [
+       "> 3 000 kg/h to 100 000 kg/h",
+       "0.17 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nMaster meter\nMedium : Water",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

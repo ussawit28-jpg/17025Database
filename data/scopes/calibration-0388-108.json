@@ -1,0 +1,474 @@
+{
+ "id": 108,
+ "type": "calibration",
+ "accreditation_no": "0388",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-428/5LllLPsYAb-date_time20241224_101218.pdf/Calibration 0388 Issue no 3.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-428/5LllLPsYAb-date_time20241224_101218.pdf/Calibration 0388 Issue no 3.pdf",
+  "sha256": "d4ed739ce5804c227c0100b598deb0152f7a889f884627c040482efef21b3493",
+  "bytes": 190732
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0061",
+  "accreditation_no": "0388",
+  "issue_no": "3",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.มวล (1.Mass)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Conventional mass\nClass F2\n500 kg\nConventional mass\n500 kg",
+     "cmc": "2.5 g\n8.0 g",
+     "method": "In-house method :\nSOP-MASS-01\nbased on OIML R 111-1\nIn-house method :\nSOP-MASS-01\nbased on OIML R 111-1",
+     "lines": [
+      [
+       "Conventional mass",
+       "",
+       "In-house method :"
+      ],
+      [
+       "Class F2",
+       "",
+       "SOP-MASS-01"
+      ],
+      [
+       "500 kg",
+       "2.5 g",
+       "based on OIML R 111-1"
+      ],
+      [
+       "Conventional mass",
+       "",
+       "In-house method :"
+      ],
+      [
+       "500 kg",
+       "8.0 g",
+       "SOP-MASS-01"
+      ],
+      [
+       "",
+       "",
+       "based on OIML R 111-1"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In-house method :\nSOP-MASS-01",
+       "key": "IN-HOUSE SOP-MASS-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "OIML R 111-1",
+       "key": "OIML R111-1",
+       "family": "OIML R111",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE SOP-MASS-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "OIML R111-1",
+     "family": "OIML R111",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2.การไหล (2.Flow)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Flow meter\nQuantity of fluid passed\nat flow rate 2 100 l/h to\n300 000 l/h\n90 l to 100 l\n> 100 l to 200 l\n400 l to 500 l\n900 l to 1 000 l\n1 400 l to 1 500 l\n2 900 l to 3 000 l\n4 900 l to 5 000 l\n9 900 l to 10 000 l\n14 500 l to 15 000 l\n19 500 l to 20 000 l",
+     "cmc": "0.23 %\n0.11 %\n0.051 %\n0.11 %\n0.073 %\n0.039 %\n0.088 %\n0.044 %\n0.076 %\n0.058 %",
+     "method": "In house method :\nSOP-FLOW-02\nbased on ISO 4185\nmedium : water",
+     "lines": [
+      [
+       "Flow meter",
+       "",
+       "In house method :"
+      ],
+      [
+       "Quantity of fluid passed",
+       "",
+       "SOP-FLOW-02"
+      ],
+      [
+       "at flow rate 2 100 l/h to",
+       "",
+       "based on ISO 4185"
+      ],
+      [
+       "300 000 l/h",
+       "",
+       "medium : water"
+      ],
+      [
+       "90 l to 100 l",
+       "0.23 %",
+       ""
+      ],
+      [
+       "> 100 l to 200 l",
+       "0.11 %",
+       ""
+      ],
+      [
+       "400 l to 500 l",
+       "0.051 %",
+       ""
+      ],
+      [
+       "900 l to 1 000 l",
+       "0.11 %",
+       ""
+      ],
+      [
+       "1 400 l to 1 500 l",
+       "0.073 %",
+       ""
+      ],
+      [
+       "2 900 l to 3 000 l",
+       "0.039 %",
+       ""
+      ],
+      [
+       "4 900 l to 5 000 l",
+       "0.088 %",
+       ""
+      ],
+      [
+       "9 900 l to 10 000 l",
+       "0.044 %",
+       ""
+      ],
+      [
+       "14 500 l to 15 000 l",
+       "0.076 %",
+       ""
+      ],
+      [
+       "19 500 l to 20 000 l",
+       "0.058 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In house method :\nSOP-FLOW-02",
+       "key": "IN-HOUSE SOP-FLOW-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 4185",
+       "key": "ISO 4185",
+       "family": "ISO 4185",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Flow meter\nMass of fluid passed\nat flow rate 2 100 kg/h to\n300 000 kg/h\n90 kg to 100 kg\n> 100 kg to 200 kg\n400 kg to 500 kg\n900 kg to 1 000 kg\n1 400 kg to 1 500 kg\n2 900 kg to 3 000 kg\n4 900 kg to 5 000 kg\n9 900 kg to 20 000 kg",
+     "cmc": "0.19 %\n0.094 %\n0.042 %\n0.080 %\n0.053 %\n0.035 %\n0.056 %\n0.035 %",
+     "method": "In house method :\nSOP-FLOW-02\nbased on ISO 4185\nmedium : water",
+     "lines": [
+      [
+       "Flow meter",
+       "",
+       "In house method :"
+      ],
+      [
+       "Mass of fluid passed",
+       "",
+       "SOP-FLOW-02"
+      ],
+      [
+       "at flow rate 2 100 kg/h to",
+       "",
+       "based on ISO 4185"
+      ],
+      [
+       "300 000 kg/h",
+       "",
+       "medium : water"
+      ],
+      [
+       "90 kg to 100 kg",
+       "0.19 %",
+       ""
+      ],
+      [
+       "> 100 kg to 200 kg",
+       "0.094 %",
+       ""
+      ],
+      [
+       "400 kg to 500 kg",
+       "0.042 %",
+       ""
+      ],
+      [
+       "900 kg to 1 000 kg",
+       "0.080 %",
+       ""
+      ],
+      [
+       "1 400 kg to 1 500 kg",
+       "0.053 %",
+       ""
+      ],
+      [
+       "2 900 kg to 3 000 kg",
+       "0.035 %",
+       ""
+      ],
+      [
+       "4 900 kg to 5 000 kg",
+       "0.056 %",
+       ""
+      ],
+      [
+       "9 900 kg to 20 000 kg",
+       "0.035 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In house method :\nSOP-FLOW-02",
+       "key": "IN-HOUSE SOP-FLOW-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 4185",
+       "key": "ISO 4185",
+       "family": "ISO 4185",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Flow meter\nQuantity of fluid passed\nat flow rate 50 l/min to\n10 000 l/min\n90 l to 3 000 l\n> 3 000 l to 5 000 l\n> 5 000 l to 20 000 l\nMass of fluid passed\nat flow rate 50 kg/min to\n10 000 kg/min\n90 kg to 3 000 kg\n> 3 000 kg to 5 000 kg\n> 5 000 kg to 20 000 kg",
+     "cmc": "0.18 %\n0.20 %\n0.18 %\n0.18 %\n0.20 %\n0.18 %",
+     "method": "In house method :\nSOP-FLOW-03\nbased on API 4.5\nmedium : water",
+     "lines": [
+      [
+       "Flow meter",
+       "",
+       "In house method :"
+      ],
+      [
+       "Quantity of fluid passed",
+       "",
+       "SOP-FLOW-03"
+      ],
+      [
+       "at flow rate 50 l/min to",
+       "",
+       "based on API 4.5"
+      ],
+      [
+       "10 000 l/min",
+       "",
+       "medium : water"
+      ],
+      [
+       "90 l to 3 000 l",
+       "0.18 %",
+       ""
+      ],
+      [
+       "> 3 000 l to 5 000 l",
+       "0.20 %",
+       ""
+      ],
+      [
+       "> 5 000 l to 20 000 l",
+       "0.18 %",
+       ""
+      ],
+      [
+       "Mass of fluid passed",
+       "",
+       ""
+      ],
+      [
+       "at flow rate 50 kg/min to",
+       "",
+       ""
+      ],
+      [
+       "10 000 kg/min",
+       "",
+       ""
+      ],
+      [
+       "90 kg to 3 000 kg",
+       "0.18 %",
+       ""
+      ],
+      [
+       "> 3 000 kg to 5 000 kg",
+       "0.20 %",
+       ""
+      ],
+      [
+       "> 5 000 kg to 20 000 kg",
+       "0.18 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In house method :\nSOP-FLOW-03",
+       "key": "IN-HOUSE SOP-FLOW-03",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "API 4.5",
+       "key": "API 4.5",
+       "family": "API 4.5",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE SOP-FLOW-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 4185",
+     "family": "ISO 4185",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE SOP-FLOW-03",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "API 4.5",
+     "family": "API 4.5",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "3.ปริมาตร (3.Volume)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Proving Tank\nNeck scale type\n1 l\n5 l\n10 l\n20 l",
+     "cmc": "0.33 ml\n1.3 ml\n3.0 ml\n3.1 ml",
+     "method": "In-house method :\nSOP-VOL-01\nbased on OIML R 120",
+     "lines": [
+      [
+       "Proving Tank",
+       "",
+       "In-house method :"
+      ],
+      [
+       "Neck scale type",
+       "",
+       "SOP-VOL-01"
+      ],
+      [
+       "1 l",
+       "0.33 ml",
+       "based on OIML R 120"
+      ],
+      [
+       "5 l",
+       "1.3 ml",
+       ""
+      ],
+      [
+       "10 l",
+       "3.0 ml",
+       ""
+      ],
+      [
+       "20 l",
+       "3.1 ml",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In-house method :\nSOP-VOL-01",
+       "key": "IN-HOUSE SOP-VOL-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "OIML R 120",
+       "key": "OIML R120",
+       "family": "OIML R120",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE SOP-VOL-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "OIML R120",
+     "family": "OIML R120",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

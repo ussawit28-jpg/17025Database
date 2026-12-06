@@ -1,0 +1,152 @@
+{
+ "id": 464,
+ "type": "testing",
+ "accreditation_no": "1678",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-895/ezTsVnaa1T-date_time20260907_010940.pdf/ขอบข่าย โปรดักส์.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-895/ezTsVnaa1T-date_time20260907_010940.pdf/ขอบข่าย โปรดักส์.pdf",
+  "sha256": "65f6ece44c299c3886a6b4b6a21540a7bc52a23d9cc2409ea0479e00af8ca556",
+  "bytes": 122930
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0054",
+  "accreditation_no": "1678",
+  "issue_no": "2",
+  "valid_from": "28 ตุลาคม พ.ศ. 2567",
+  "valid_to": "18 ธันวาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. น้ำมันหล่อลื่นเครื่องยนต์และ\nน้ำมันหล่อลื่นอุตสาหกรรม\n(engine lubricating oil and industrial\nlubricating oil)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Kinematic Viscosity\n• at 40 ºC\n25.00 mm2/s to 428.0 mm2/s\n• at 100 ºC\n5.000 mm2/s to 35.00 mm2/s",
+     "method": "- ASTM D445-21Ɛ1",
+     "standards": [
+      {
+       "raw": "ASTM D445-21",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Viscosity Index (Calculated\nfrom kinematic viscosity at\n40 ºC and 100 ºC",
+     "method": "- ASTM D2270-10 (reapproved\n2016)",
+     "standards": [
+      {
+       "raw": "ASTM D2270-10 (reapproved\n2016)",
+       "key": "ASTM D2270",
+       "family": "ASTM D2270",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Flash Point\n70.0 ºC to 250.0 ºCh Point\n70. ๐",
+     "method": "- ASTM D93–20: procedure A\nD93–20: procedure A",
+     "standards": [
+      {
+       "raw": "ASTM D93",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Flash Point\n160 ºC to 320 ºC",
+     "method": "- ASTM D92-18",
+     "standards": [
+      {
+       "raw": "ASTM D92-18",
+       "key": "ASTM D92",
+       "family": "ASTM D92",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2270",
+     "family": "ASTM D2270",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D92",
+     "family": "ASTM D92",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "2. จาระบี\n(lubricating grease)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "º\n-Worked Penetration at 25 C\n265 to 295",
+     "method": "- ASTM D217-21a",
+     "standards": [
+      {
+       "raw": "ASTM D217-21a",
+       "key": "ASTM D217",
+       "family": "ASTM D217",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Dropping Point\n160 ºC to 260 ºC",
+     "method": "- ASTM D2265-22",
+     "standards": [
+      {
+       "raw": "ASTM D2265-22",
+       "key": "ASTM D2265",
+       "family": "ASTM D2265",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D217",
+     "family": "ASTM D217",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2265",
+     "family": "ASTM D2265",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

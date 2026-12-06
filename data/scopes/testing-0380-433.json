@@ -1,0 +1,224 @@
+{
+ "id": 433,
+ "type": "testing",
+ "accreditation_no": "0380",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-080/AsjEn5Poqt-date_time20241024_031040.pdf/0380.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-080/AsjEn5Poqt-date_time20241024_031040.pdf/0380.pdf",
+  "sha256": "85c48435bffc8e70eb302b6696a708091e8fc3a05518984a38172273e5af827e",
+  "bytes": 96370
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0039",
+  "accreditation_no": "0380",
+  "issue_no": "1",
+  "valid_from": "วันที่ 25 ตุลาคม พ.ศ. 2565",
+  "valid_to": "24 ตุลาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "1. โซเดียมไฮดรอกไซด์\n(Sodium hydroxide)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− ความเข้มข้น\n(Concentration)\nร้อยละโดยน้ำหนัก 31.50 ถึง 32.50\n(31.50% to 32.50% w/w)\nร้อยละโดยน้ำหนัก 49.50 ถึง 50.50\n(49.50% to 50.50% w/w)",
+     "method": "− JIS K 1200-2: 2000",
+     "standards": [
+      {
+       "raw": "JIS K 1200-2: 2000",
+       "key": "JIS K1200-2",
+       "family": "JIS K1200",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS K1200-2",
+     "family": "JIS K1200",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "2. โพแทสเซียมไฮดรอกไซด์\n(Potassium hydroxide)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− ความเข้มข้น\n(Concentration)\nร้อยละโดยน้ำหนัก 45.00 ถึง 50.00\n(45.00% to 50.00% w/w)",
+     "method": "− JIS K 1431: 1970\n(reaffirmed 1978)",
+     "standards": [
+      {
+       "raw": "JIS K 1431: 1970\n(reaffirmed 1978)",
+       "key": "JIS K1431",
+       "family": "JIS K1431",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS K1431",
+     "family": "JIS K1431",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "3. กรดไฮโดรคลอริก\n(Hydrochloric acid)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− ความเข้มข้น\n(Concentration)\nร้อยละโดยน้าหนัก 34.50 ถึง 37.00\n(34.50% to 37.00 % w/w)",
+     "method": "− มอก. 217-2556 (ภาคผนวก ค)\n(TIS 217-2556 (2013) (Annex C))",
+     "standards": [
+      {
+       "raw": "มอก. 217-2556 | TIS 217-2556 (2013)",
+       "key": "TIS 217",
+       "family": "TIS 217",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 217",
+     "family": "TIS 217",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "4. โซเดียมไฮโปคลอไรต์\n(Sodium hypochlorite)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− อะเวละเบิลคลอรีน\n(Available chlorine)\nร้อยละโดยน้ำหนัก ไม่น้อยกว่า 10.00\n(Minimum 10.00% w/w)",
+     "method": "− มอก. 225-2562\n(TIS 225-2562 (2019))",
+     "standards": [
+      {
+       "raw": "มอก. 225-2562 | TIS 225-2562 (2019)",
+       "key": "TIS 225",
+       "family": "TIS 225",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 225",
+     "family": "TIS 225",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (ต่อ) (Chemical field) (Cont.)",
+   "product": "4. คลอรีนเหลว\n(Liquid Chlorine)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความบริสุทธิ์\n(Purity)\nร้อยละโดยปริมาตรไม่น้อยกว่า 99.5\n(Minimum 99.5% v/v)",
+     "method": "− มอก. 207-2562\n(TIS 207-2562 (2019))",
+     "standards": [
+      {
+       "raw": "มอก. 207-2562 | TIS 207-2562 (2019)",
+       "key": "TIS 207",
+       "family": "TIS 207",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 207",
+     "family": "TIS 207",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "น้ำเสีย\n(Waste water)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− ค่าความเป็นกรด-ด่าง\n(pH)\n4.0 ถึง 10.0\n(4.0 to 10.0)",
+     "method": "− Standard Method for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF\n23rd Edition 2017, part 4500 – H+ B",
+     "standards": [
+      {
+       "raw": "APHA, AWWA, WEF\n23rd Edition 2017, part 4500",
+       "key": "APHA 4500",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− ของแข็งแขวนลอยทั้งหมด\n(Total suspended solids)\n5 mg/l ถึง 1 000 mg/l\n(5 mg/l to 1 000 mg/l)",
+     "method": "− Standard Method for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF\n23rd Edition 2017, part 2540 D",
+     "standards": [
+      {
+       "raw": "APHA, AWWA, WEF\n23rd Edition 2017, part 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− ของแข็งที่ละลายได้ทั้งหมด\n(Total Dissolved solids)\n100 mg/l ถึง 50 000 mg/l\n(100 mg/l to 50 000 mg/l)",
+     "method": "− Standard Method for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF\n23rd Edition 2017, part 2540 C",
+     "standards": [
+      {
+       "raw": "APHA, AWWA, WEF\n23rd Edition 2017, part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

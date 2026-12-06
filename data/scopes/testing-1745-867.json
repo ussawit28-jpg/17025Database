@@ -1,0 +1,77 @@
+{
+ "id": 867,
+ "type": "testing",
+ "accreditation_no": "1745",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-392/YBnKCg7UAc-date_time20240319_040353..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-392/YBnKCg7UAc-date_time20240319_040353..pdf",
+  "sha256": "0c6abf6dc6e8c79210adce8ab9bb9ff15151313b93396d772f4f1808899eb77c",
+  "bytes": 198234
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0104",
+  "accreditation_no": "1745",
+  "issue_no": "1",
+  "valid_from": "28 กุมภาพันธ์ พ.ศ. 2567",
+  "valid_to": "27 กุมภาพันธ์ พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กเส้นเสริมคอนกรีต :\nเหล็กข้ออ้อย\n(Steel bars for reinforced concrete:\ndeformed bars)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ลักษณะทั่วไป\n(General characteristics)\n- เครื่องหมายและฉลาก\n(Marking and Labeling)\n- ช่วงระหว่างบั้ง ส่วนสูงของบั้ง ความ\nกว้างของครีบหรือช่องว่าง และมุม\nระหว่างบั้งกับแกน\n(Spacing of transverse rib, height of\ntransverse rib, gap or rib width and angle\nbetween transverse rib and bar axis)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- มวลต่อเมตร\n(Mass per meter)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความต้านแรงดึงที่จุดคราก\n(Yield strength)\n- ความยืด\n(Elongation)\n- การดัดโค้ง\n(Bend test)",
+     "method": "- มอก. 24-2559 อ้างถึง มอก. 244\nเล่ม 4-2525\n(TIS 24-2559 (2016) refer to\nTIS 244 Part 4-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244\nเล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 24",
+     "family": "TIS 24",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

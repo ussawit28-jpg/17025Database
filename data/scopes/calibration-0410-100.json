@@ -1,0 +1,271 @@
+{
+ "id": 100,
+ "type": "calibration",
+ "accreditation_no": "0410",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-781/LzDgbSHgPn-date_time20260707_020716.pdf/Calibration 0410 Issue no 1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-781/LzDgbSHgPn-date_time20260707_020716.pdf/Calibration 0410 Issue no 1.pdf",
+  "sha256": "4b7c905facb4d6938eae88d762e371b14e2dc22caca118e2275cfe8e2d8d026b",
+  "bytes": 188806
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0049",
+  "accreditation_no": "0410",
+  "issue_no": "1",
+  "valid_from": "7 ตุลาคม พ.ศ. 2564",
+  "valid_to": "6 ตุลาคม พ.ศ. 2569",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.เคมี (Chemical) 2.อุณหภูมิ (Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Piston pipette\n1 µl to 50 µl\n> 50 µl to 100 µl\n> 100 µl to 500 µl\n> 500 µl to 1 000 µl\n> 1 000 µl to 2 500 µl\n> 2 500 µl to 5 000 µl\n> 5 000 µl to 10 000 µl\nBreath alcohol evidential\nbreath analyzers\n44 mg/100 ml\n70 mg/100 ml\nLiquid in glass thermometer\nTotal immersion\n-20˚C to 100 ˚C\nTemperature Indicator with sensor\nResistance thermometer (RTD)\n-20˚C to 50˚C",
+     "cmc": "0.03 µl\n0.03 µl\n0.17 µl\n0.26 µl\n0.40 µl\n1.68 µl\n2.57 µl\n0.6 mg/100 ml\n1.5 mg/100 ml\n0.61˚C\n0.19˚C",
+     "method": "ISO 8655: 2002 (E)\npart 2,6\nIn house method :\nSOP 17 03 197 based on\ndry gas technique. (OIML\nR126-2012)\nIn house method :\nSOP 17 02 200 by\ncomparison with standard\nthermometer",
+     "lines": [
+      [
+       "Piston pipette",
+       "",
+       "ISO 8655: 2002 (E)"
+      ],
+      [
+       "1 µl to 50 µl",
+       "0.03 µl",
+       "part 2,6"
+      ],
+      [
+       "> 50 µl to 100 µl",
+       "0.03 µl",
+       ""
+      ],
+      [
+       "> 100 µl to 500 µl",
+       "0.17 µl",
+       ""
+      ],
+      [
+       "> 500 µl to 1 000 µl",
+       "0.26 µl",
+       ""
+      ],
+      [
+       "> 1 000 µl to 2 500 µl",
+       "0.40 µl",
+       ""
+      ],
+      [
+       "> 2 500 µl to 5 000 µl",
+       "1.68 µl",
+       ""
+      ],
+      [
+       "> 5 000 µl to 10 000 µl",
+       "2.57 µl",
+       ""
+      ],
+      [
+       "Breath alcohol evidential",
+       "",
+       "In house method :"
+      ],
+      [
+       "breath analyzers",
+       "",
+       "SOP 17 03 197 based on"
+      ],
+      [
+       "44 mg/100 ml",
+       "0.6 mg/100 ml",
+       "dry gas technique. (OIML"
+      ],
+      [
+       "70 mg/100 ml",
+       "1.5 mg/100 ml",
+       "R126-2012)"
+      ],
+      [
+       "Liquid in glass thermometer",
+       "",
+       "In house method :"
+      ],
+      [
+       "Total immersion",
+       "",
+       "SOP 17 02 200 by"
+      ],
+      [
+       "-20˚C to 100 ˚C",
+       "0.61˚C",
+       "comparison with standard"
+      ],
+      [
+       "Temperature Indicator with sensor",
+       "",
+       "thermometer"
+      ],
+      [
+       "Resistance thermometer (RTD)",
+       "",
+       ""
+      ],
+      [
+       "-20˚C to 50˚C",
+       "0.19˚C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 8655: 2002",
+       "key": "ISO 8655",
+       "family": "ISO 8655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "In house method",
+       "key": "IN-HOUSE",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "OIML\nR126-2012",
+       "key": "OIML R126",
+       "family": "OIML R126",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8655",
+     "family": "ISO 8655",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "OIML R126",
+     "family": "OIML R126",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1.อุณหภูมิ (Temperature) 2.ไฟฟ้า (Electrical)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Temperature controlled enclosure\n-20 ˚C to 25 ˚C\n>25 ˚C to 50 ˚C\n>50˚C to 100 ˚C\n>100 ˚C to 200 ˚C\nLiquid bath\n30 ˚C to 100 ˚C\nCentrifuge\n500 r/min to 12 000 r/min",
+     "cmc": "0.55˚C\n0.48˚C\n0.82˚C\n0.97˚C\n0.24˚C\n2.9 r/min",
+     "method": "TLAS G20\nASTM E715-80\nIn house method :\nSOP 17 02 199 by direct\nmeasurement with digital\ntachometer",
+     "lines": [
+      [
+       "Temperature controlled enclosure",
+       "",
+       "TLAS G20"
+      ],
+      [
+       "-20 ˚C to 25 ˚C",
+       "0.55˚C",
+       ""
+      ],
+      [
+       ">25 ˚C to 50 ˚C",
+       "0.48˚C",
+       ""
+      ],
+      [
+       ">50˚C to 100 ˚C",
+       "0.82˚C",
+       ""
+      ],
+      [
+       ">100 ˚C to 200 ˚C",
+       "0.97˚C",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "ASTM E715-80"
+      ],
+      [
+       "30 ˚C to 100 ˚C",
+       "0.24˚C",
+       ""
+      ],
+      [
+       "Centrifuge",
+       "",
+       "In house method :"
+      ],
+      [
+       "500 r/min to 12 000 r/min",
+       "2.9 r/min",
+       "SOP 17 02 199 by direct"
+      ],
+      [
+       "",
+       "",
+       "measurement with digital"
+      ],
+      [
+       "",
+       "",
+       "tachometer"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E715-80",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "id": 509,
+ "type": "testing",
+ "accreditation_no": "0594",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-372/dAw2TgFW2E-date_time20260924_100950.pdf/scope_Mitsubishi motors Issue.03.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-372/dAw2TgFW2E-date_time20260924_100950.pdf/scope_Mitsubishi motors Issue.03.pdf",
+  "sha256": "874a6b4bcd9a877b8118f3cde382345d5bd73a2bc316b59a04bfc26ae736ca3e",
+  "bytes": 75534
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0069",
+  "accreditation_no": "0594",
+  "issue_no": "3",
+  "valid_from": "28 ธันวาคม พ.ศ. 2565",
+  "valid_to": "8 ธันวาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "1.รถยนต์ที่ใช้เครื่องยนต์แบบจุด\nระเบิดด้วยประกายไฟ\n(Positive ignition engine vehicles)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบลักษณะที่ 1 (Type I test)\n•\nปริมาณสารมลพิษไอเสียเฉลี่ยภายหลัง\nติดเครื่องขณะเย็น (Verifying the average\nexhaust emissions after a cold start)\n- การทดสอบลักษณะที่ 2 (Type II test)\n•\nปริมาณคาร์บอนมอนอกไซด์\nในขณะเครื่องยนต์เดินเบา (Carbon\nmonoxide emission test at idling speed)\n- การทดสอบลักษณะที่ 3 (Type III test)\n•\nปริมาณสารมลพิษจากห้องข้อเหวี่ยง\n(Emission of crankcase gases)\n- ระบบวินิจฉัยอุปกรณ์ควบคุมสารมลพิษ\n(On board diagnostics (OBD))",
+     "method": "- มอก. 2540-2554 อ้างถึง\nมอก. 2560-2554\n(TIS 2540-2554 (2011) refer to\nTIS 2560-2554 (2011))\n- UN Regulation No.83, Rev.03\nthe 05 series of amendments\n(Euro 4)\n- มอก. 3016-2563\n(TIS 3016-2563 (2020))\n- UN Regulation No.83, Rev.04\nthe 06 series of amendments\n(Euro 5)\n- มอก. 3017-2563\n(TIS 3017-2563 (2020))\n- UN Regulation No.83, Rev.05\nthe 07 series of amendments\n(Euro 6B)",
+     "standards": [
+      {
+       "raw": "มอก. 2540-2554 | TIS 2540-2554 (2011)",
+       "key": "TIS 2540",
+       "family": "TIS 2540",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2560-2554 | TIS 2560-2554 (2011)",
+       "key": "TIS 2560",
+       "family": "TIS 2560",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "UN Regulation No.83",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3016-2563 | TIS 3016-2563 (2020)",
+       "key": "TIS 3016",
+       "family": "TIS 3016",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3017-2563 | TIS 3017-2563 (2020)",
+       "key": "TIS 3017",
+       "family": "TIS 3017",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2540",
+     "family": "TIS 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2560",
+     "family": "TIS 2560",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3016",
+     "family": "TIS 3016",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3017",
+     "family": "TIS 3017",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "2.รถยนต์ขนาดเล็กที่ใช้เครื่องยนต์\nแบบจุดระเบิดด้วยการอัด\n(Light duty compress ignition engine\nvehicles)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบลักษณะที่ 1 (Type I test)\n•\nปริมาณสารมลพิษไอเสียเฉลี่ยภายหลัง\nติดเครื่องขณะเย็น (Verifying the average\nexhaust emissions after a cold start)\n- ระบบวินิจฉัยอุปกรณ์ควบคุมสารมลพิษ\n(On board diagnostics (OBD))",
+     "method": "- มอก. 2550-2554 อ้างถึง มอก.\n2560-2554\n(TIS 2550-2554 (2011) refer to TIS 2560-\n2554 (2011))\n- UN Regulation No.83, Rev.03\nthe 05 series of amendments\n(Euro 4)\n- มอก. 3018-2563\n(TIS 3018-2563 (2020))\n- UN Regulation No.83, Rev.04\nthe 06 series of amendments\n(Euro 5)\n- มอก. 3019-2563\n(TIS 3019-2563 (2020))\n- UN Regulation No.83, Rev.05\nthe 07 series of amendments\n(Euro 6B)",
+     "standards": [
+      {
+       "raw": "มอก. 2550-2554 | TIS 2550-2554 (2011)",
+       "key": "TIS 2550",
+       "family": "TIS 2550",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.\n2560-2554 | TIS 2560-\n2554 (2011)",
+       "key": "TIS 2560",
+       "family": "TIS 2560",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "UN Regulation No.83",
+       "key": "UN R83",
+       "family": "UN R83",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3018-2563 | TIS 3018-2563 (2020)",
+       "key": "TIS 3018",
+       "family": "TIS 3018",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3019-2563 | TIS 3019-2563 (2020)",
+       "key": "TIS 3019",
+       "family": "TIS 3019",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2550",
+     "family": "TIS 2550",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2560",
+     "family": "TIS 2560",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "UN R83",
+     "family": "UN R83",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3018",
+     "family": "TIS 3018",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3019",
+     "family": "TIS 3019",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "3.รถยนต์ที่ใช้เครื่องยนต์สันดาป\nภายใน\n(Vehicles powered by an internal\ncombustion engine)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- สารมลพิษคาร์บอนไดออกไซด์\nและความสิ้นเปลืองเชื้อเพลิง\n(Emission of carbon dioxide and fuel\nconsumption)",
+     "method": "- มอก. 2335-2558 อ้างถึง UN\nRegulation No.101, the 01\nseries of amendments",
+     "standards": [
+      {
+       "raw": "มอก. 2335-2558",
+       "key": "TIS 2335",
+       "family": "TIS 2335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN\nRegulation No.101",
+       "key": "UN R101",
+       "family": "UN R101",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2335",
+     "family": "TIS 2335",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R101",
+     "family": "UN R101",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

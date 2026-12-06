@@ -1,0 +1,959 @@
+{
+ "id": 1005,
+ "type": "testing",
+ "accreditation_no": "1729",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_161/ecoBgmU2pG-date_time20260911_080953.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_161/ecoBgmU2pG-date_time20260911_080953.pdf",
+  "sha256": "6f65dfa427fe3a2cb5eb64ebf68f933dd7440f8950f8158f6e713909a698ab9c",
+  "bytes": 1077955
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 21,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0024",
+  "accreditation_no": "1729",
+  "issue_no": "5",
+  "valid_from": "26 สิงหาคม พ.ศ. 2569",
+  "valid_to": "23 ตุลาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. ยางล้อสูบลม: ความต้านทาน\nการหมุน\n(Pneumatic tyres: rolling resistance)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "– Rolling resistance",
+     "method": "– มอก. 2721-2560\n(TIS 2721 -2560 (2017))\n– UN Regulation No. 117\nRevision 4",
+     "standards": [
+      {
+       "raw": "มอก. 2721-2560 | TIS 2721 -2560 (2017)",
+       "key": "TIS 2721",
+       "family": "TIS 2721",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 117\nRevision 4",
+       "key": "UN R117",
+       "family": "UN R117",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2721",
+     "family": "TIS 2721",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R117",
+     "family": "UN R117",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "2. เข็มขัดนิรภัยสำหรับรถยนต์\n(Safety belt)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "ชุดเข็มขัดนิรภัยสำหรับรถยนต์\n(Safety belt)\n– ความทนการผุกร่อน\n(Corrosion)\n– ไมโครสลิป\n(Micro-slip test)\n– การปรับภาวะของสายคาด\n(Conditioning of Strap test)\n• การปรับภาวะด้วยอุณหภูมิปกติ\n(Temperature conditioning)\n• การปรับภาวะด้วยแสง\n(Light conditioning)\n• การปรับภาวะด้วยอุณหภูมิต่ำ\n(Cold conditioning)\n• การปรับภาวะด้วยความร้อน\n(Heat conditioning)",
+     "method": "– มอก. 721- 2551\n(TIS 721 -2551 (2008))\n– UN Regulation No. 16\nRevision 5\n– ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและการติดตั้งเข็มขัดนิรภัย และ\nกำหนดหลักเกณฑ์ วิธีการ\nเงื่อนไข การรับรองแบบการ\nติดตั้งเข็มขัดนิรภัยของรถยนต์\nพ.ศ. 2560\n(Department of Land Transport\nregarding specifications,\ncharacteristics, and installation of\nseat belts. and determines the\ncriteria, methods, conditions for\ncertification of vehicle seat belt\ninstallation models, B.E. 2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก. 721- 2551 | TIS 721 -2551 (2008)",
+       "key": "TIS 721",
+       "family": "TIS 721",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 16\nRevision 5",
+       "key": "UN R16",
+       "family": "UN R16",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและการติดตั้งเข็มขัดนิรภัย และ\nกำหนดหลักเกณฑ์ วิธีการ\nเงื่อนไข การรับรองแบบการ\nติดตั้งเข็มขัดนิรภัยของรถยนต์\nพ.ศ. 2560\n(Department of Land Transport\nregarding specifications,\ncharacteristics, and installation of\nseat belts. and determines the\ncriteria, methods, conditions for\ncertification of vehicle seat belt\ninstallation models, B.E. 2560 (2017))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 721",
+     "family": "TIS 721",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R16",
+     "family": "UN R16",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "2. เข็มขัดนิรภัยสำหรับรถยนต์ (Safety belt)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "ชุดเข็มขัดนิรภัยสำหรับรถยนต์ (ต่อ)\n(Safety belt) (Cont.)\n– การปรับภาวะของสายคาด (ต่อ)\n(Conditioning of Strap test) (Cont.)\n• การปรับภาวะด้วยน้ำ\n(Exposure to water)\n• การปรับภาวะด้วยการขัดถู\n(Abrasion conditioning)\n– ความทนแรงดึงขาด (ภาวะสถิต)\n(Test of breaking strength of strap (static\ntest))\n– ทดสอบชุดเข็มขัดนิรภัยร่วมกับส่วนที่\nแข็งคงรูป\n(Test of belt assembly components\nincorporating rigid parts)\n– ความทนของกลไกอุปกรณ์ดึงกลับ\n(Durability of retractor mechanism)\n– การล็อกอุปกรณ์ดึงกลับแบบฉุกเฉิน\n(Locking of emergency locking retractors)\n– ความทนฝุ่น\n(Dust resistance)\n– แรงดึงกลับ\n(Retracting force)\n– พลวัตของชุดเข็มขัดนิรภัย\n(Dynamic test of belt assembly or of the\nrestraint system)\n– การปลดหัวเข็มขัด\n(Buckle-opening test)",
+     "method": "– มอก. 721- 2551\n(TIS 721 -2551 (2008))\n– UN Regulation No. 16\nRevision 5\n– ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและการติดตั้งเข็มขัดนิรภัย และ\nกำหนดหลักเกณฑ์ วิธีการ\nเงื่อนไข การรับรองแบบการ\nติดตั้งเข็มขัดนิรภัยของรถยนต์\nพ.ศ. 2560\n(Department of Land Transport\nregarding specifications,\ncharacteristics, and installation of\nseat belts. and determines the\ncriteria, methods, conditions for\ncertification of vehicle seat belt\ninstallation models, B.E. 2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก. 721- 2551 | TIS 721 -2551 (2008)",
+       "key": "TIS 721",
+       "family": "TIS 721",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 16\nRevision 5",
+       "key": "UN R16",
+       "family": "UN R16",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและการติดตั้งเข็มขัดนิรภัย และ\nกำหนดหลักเกณฑ์ วิธีการ\nเงื่อนไข การรับรองแบบการ\nติดตั้งเข็มขัดนิรภัยของรถยนต์\nพ.ศ. 2560\n(Department of Land Transport\nregarding specifications,\ncharacteristics, and installation of\nseat belts. and determines the\ncriteria, methods, conditions for\ncertification of vehicle seat belt\ninstallation models, B.E. 2560 (2017))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "ชุดเข็มขัดนิรภัยสำหรับรถยนต์ (ต่อ)\n(Safety belt) (Cont.)\n– ทดสอบความแข็งแรงอุปกรณ์ปรับ\nความยาว (และอุปกรณ์ดึงกลับ)\n(Strength test on adjusting device (and\nwhere necessary retractors))\n– ทดสอบความแข็งแรงอุปกรณ์ยึดและ\nอุปกรณ์ปรับความสูง (และอุปกรณ์ดึง\nกลับ)\n(Strength test on attachments (and where\nnecessary on retractors))\n– ทดสอบหัวเข็มขัดนิรภัยอุณหภูมิต่ำ\n(Low-temperature test on buckle)\n– ทดสอบการกระแทกกับชิ้นส่วนที่แข็ง\nคงรูปที่อุณหภูมิต่ำ\n(Low-temperature impact test on rigid\nparts)\n– ทดสอบการปรับความยาว\n(Ease of adjustment)",
+     "method": "– มอก. 721- 2551\n(TIS 721 -2551 (2008))\n– UN Regulation No. 16\nRevision 5\n– ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและการติดตั้งเข็มขัดนิรภัย และ\nกำหนดหลักเกณฑ์ วิธีการ\nเงื่อนไข การรับรองแบบการ\nติดตั้งเข็มขัดนิรภัยของรถยนต์\nพ.ศ. 2560\n(Department of Land Transport\nregarding specifications,\ncharacteristics, and installation of\nseat belts. and determines the\ncriteria, methods, conditions for\ncertification of vehicle seat belt\ninstallation models, B.E. 2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก. 721- 2551 | TIS 721 -2551 (2008)",
+       "key": "TIS 721",
+       "family": "TIS 721",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 16\nRevision 5",
+       "key": "UN R16",
+       "family": "UN R16",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและการติดตั้งเข็มขัดนิรภัย และ\nกำหนดหลักเกณฑ์ วิธีการ\nเงื่อนไข การรับรองแบบการ\nติดตั้งเข็มขัดนิรภัยของรถยนต์\nพ.ศ. 2560\n(Department of Land Transport\nregarding specifications,\ncharacteristics, and installation of\nseat belts. and determines the\ncriteria, methods, conditions for\ncertification of vehicle seat belt\ninstallation models, B.E. 2560 (2017))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "การทดสอบชุดอุปกรณ์ดึงกลับ\n(Safety belt)\n– ทดสอบกลไกการล็อค\n(Locking threshold)\n– ทดสอบแรงดึงกลับ\n(Retracting force)\n– ทดสอบความทนทาน\n(Durability)\n– ทดสอบความทนการผุกร่อน\n(Corrosion)\n– ทดสอบความทนฝุ่น\n(Dust)\n– ทดสอบไมโครสลิป\n(Micro-slip test)\n– ทดสอบการขัดถู\n(Abrasion test)\n– ทดสอบพลวัต\n(Dynamic test)\n– ทดสอบการปลดหัวเข็มขัดนิรภัย\n(Buckle-opening test)",
+     "method": "– มอก. 721- 2551\n(TIS 721 -2551 (2008))\n– UN Regulation No. 16\nRevision 5\n– ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและการติดตั้งเข็มขัดนิรภัย และ\nกำหนดหลักเกณฑ์ วิธีการ\nเงื่อนไข การรับรองแบบการ\nติดตั้งเข็มขัดนิรภัยของรถยนต์\nพ.ศ. 2560\n(Department of Land Transport\nregarding specifications,\ncharacteristics, and installation of\nseat belts. and determines the\ncriteria, methods, conditions for\ncertification of vehicle seat belt\ninstallation models, B.E. 2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก. 721- 2551 | TIS 721 -2551 (2008)",
+       "key": "TIS 721",
+       "family": "TIS 721",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 16\nRevision 5",
+       "key": "UN R16",
+       "family": "UN R16",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและการติดตั้งเข็มขัดนิรภัย และ\nกำหนดหลักเกณฑ์ วิธีการ\nเงื่อนไข การรับรองแบบการ\nติดตั้งเข็มขัดนิรภัยของรถยนต์\nพ.ศ. 2560\n(Department of Land Transport\nregarding specifications,\ncharacteristics, and installation of\nseat belts. and determines the\ncriteria, methods, conditions for\ncertification of vehicle seat belt\ninstallation models, B.E. 2560 (2017))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "การทดสอบสายคาด\n(Safety belt)\n– ทดสอบความกว้างของสายคาด\n(Testing of strap width)\n– ทดสอบความทนแรงดึงของสายคาด\nภายหลังจากการปรับสภาวะ, สภาวะ\nอุณหภูมิปกติ\n(Strap strength test after, Room Condition)\n– ทดสอบความทนแรงดึงของสายคาด\nภายหลังจากการปรับสภาวะ, สภาวะ\nแสง\n(Strap strength test after, Light\nconditioning)",
+     "method": "– มอก. 721- 2551\n(TIS 721 -2551 (2008))\n– UN Regulation No. 16\nRevision 5\n– ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและการติดตั้งเข็มขัดนิรภัย และ\nกำหนดหลักเกณฑ์ วิธีการ\nเงื่อนไข การรับรองแบบการ\nติดตั้งเข็มขัดนิรภัยของรถยนต์\nพ.ศ. 2560\n(Department of Land Transport\nregarding specifications,\ncharacteristics, and installation of",
+     "standards": [
+      {
+       "raw": "มอก. 721- 2551 | TIS 721 -2551 (2008)",
+       "key": "TIS 721",
+       "family": "TIS 721",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 16\nRevision 5",
+       "key": "UN R16",
+       "family": "UN R16",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและการติดตั้งเข็มขัดนิรภัย และ\nกำหนดหลักเกณฑ์ วิธีการ\nเงื่อนไข การรับรองแบบการ\nติดตั้งเข็มขัดนิรภัยของรถยนต์\nพ.ศ. 2560\n(Department of Land Transport\nregarding specifications,\ncharacteristics, and installation of",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "method": "seat belts. and determines the\ncriteria, methods, conditions for\ncertification of vehicle seat belt\ninstallation models, B.E. 2560 (2017))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "seat belts. and determines the\ncriteria, methods, conditions for\ncertification of vehicle seat belt\ninstallation models, B.E. 2560 (2017))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "การติดตั้งเข็มขัดนิรภัย\n(Requirements concerning the installation in\nthe vehicle)\n– อุปกรณ์ชุดเข็มขัดนิรภัย\n(Safety-belt and restraint systems\nequipment)\n– ข้อกำหนดทั่วไป\n(General requirements)\n– ข้อกำหนดพิเศษสำหรับชิ้นส่วนแข็ง\nคงรูปซึ่งประกอบอยู่ในเข็มขัดนิรภัย\nหรือระบบกำกัด\n(Special requirements for rigid parts\nincorporated in safety-belts or restraint\nsystems)\n– การแจ้งเตือนคาดเข็มขัดนิรภัย\n(Safety-belt reminder equipment)",
+     "method": "– มอก. 721- 2551\n(TIS 721 -2551 (2008))\n– UN Regulation No. 16\nRevision 5",
+     "standards": [
+      {
+       "raw": "มอก. 721- 2551 | TIS 721 -2551 (2008)",
+       "key": "TIS 721",
+       "family": "TIS 721",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 16\nRevision 5",
+       "key": "UN R16",
+       "family": "UN R16",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "Requirements concerning the\ninstallation in the vehicle\n– Requirements concerning the\ninstallation in the vehicle\n– General requirements\n– Special requirements for rigid\nparts incorporated in safety-\nbelts or restraint system\n– Safety-belt reminder\nequipment\n– Annex 17 – Appendix 1\n• Prevision concerning the\ninstallation of “universal”\ncategory child restraint\nsystem installed with the\nsafety-belt equipment of the\nvehicle\n– Annex 17 – Appendix 2\n• Prevision concerning the\ninstallation of forward-facing\nand rearward-facing ISOFIC\nchild restraint system of\nuniversal and semi-universal\ncategory installed on ISOFIC\nor i-Size position",
+     "method": "– UN Regulation No. 16\nRevision 5\n– ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและการติดตั้งเข็มขัดนิรภัย และ\nกำหนดหลักเกณฑ์ วิธีการ\nเงื่อนไข การรับรองแบบการ\nติดตั้งเข็มขัดนิรภัยของรถยนต์\nพ.ศ. 2560\n(Department of Land Transport\nregarding specifications,\ncharacteristics, and installation of\nseat belts. and determines the\ncriteria, methods, conditions for\ncertification of vehicle seat belt\ninstallation models, B.E. 2560 (2017))",
+     "standards": [
+      {
+       "raw": "UN Regulation No. 16\nRevision 5",
+       "key": "UN R16",
+       "family": "UN R16",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและการติดตั้งเข็มขัดนิรภัย และ\nกำหนดหลักเกณฑ์ วิธีการ\nเงื่อนไข การรับรองแบบการ\nติดตั้งเข็มขัดนิรภัยของรถยนต์\nพ.ศ. 2560\n(Department of Land Transport\nregarding specifications,\ncharacteristics, and installation of\nseat belts. and determines the\ncriteria, methods, conditions for\ncertification of vehicle seat belt\ninstallation models, B.E. 2560 (2017))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 721",
+     "family": "TIS 721",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R16",
+     "family": "UN R16",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "3. จุดยึดเข็มขัดนิรภัย ระบบยึดแบบ\nไอโซฟิก และจุดยึดไอโซฟิก-\nทอปเทเทอร์\n(seat-belt anchorages and ISOFIX top\ntether anchorages)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "– การทดสอบจุดยึดของเข็มขัดนิรภัย\nและระบบยึดแบบไอโซฟิก\nและจุดยึดไอโซฟิกทอปเทเทอร์\n(การทดสอบแบบสถิต)\n(Test for seat-belt anchorages (Static tests)\nand ISOFIX top tether anchorages)",
+     "method": "– มอก. 1467-2560\n(TIS 1467-2560 (2017))\n– UN Regulation No. 14\nRevision 6\n– ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบจุดยึดเข็มขัด\nนิรภัยของรถยนต์ พ.ศ. 2560\n(Department of Land Transport on\nspecifying qualifications,\ncharacteristics, and specifying\ncriteria, methods, and conditions for\ncertification of vehicle seat belt\nanchor points, B.E. 2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก. 1467-2560 | TIS 1467-2560 (2017)",
+       "key": "TIS 1467",
+       "family": "TIS 1467",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 14\nRevision 6",
+       "key": "UN R14",
+       "family": "UN R14",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบจุดยึดเข็มขัด\nนิรภัยของรถยนต์ พ.ศ. 2560\n(Department of Land Transport on\nspecifying qualifications,\ncharacteristics, and specifying\ncriteria, methods, and conditions for\ncertification of vehicle seat belt\nanchor points, B.E. 2560 (2017))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1467",
+     "family": "TIS 1467",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R14",
+     "family": "UN R14",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "4. ที่นั่ง จุดยึดที่นั่ง และพนักพิงศีรษะ\nของยานยนต์\n(Vehicles with regard to the seats, their\nanchorages and any head restraints)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "– ทดสอบประสิทธิภาพของพนักพิงหลัง\nและพนักพิงศีรษะ\n(การทดสอบแบบสถิต)\n(Test of the performance s/back, h/rest\n(Static tests))\n– ทดสอบการกระจายพลังงานบน\nพนักพิงหลังและพนักพิงศีรษะ\n((Pendulum head form)\nTest for energy dissipation on s/back,\nh/rest (PH))\n– การทดสอบพลวัต\n(Dynamic test)",
+     "method": "– มอก. 896-2567\n(TIS 896-2567 (2024))\n– UN Regulation No. 17\nRevision 7\n– ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและกำหนดหลักเกณฑ์ วิธีการ\nและเงื่อนไข การรับรองแบบที่\nนั่ง จุดยึดที่นั่ง และพนักพิง\nศีรษะของรถยนต์ พ.ศ. 2560\n(Department of Land Transport\nAnnouncement Subject: Determining\nqualifications and specifying\nmethods and conditions in detail for\nfastening of seat posts and\nheadrests of automobiles, B.E. 2560\n(2017))",
+     "standards": [
+      {
+       "raw": "มอก. 896-2567 | TIS 896-2567 (2024)",
+       "key": "TIS 896",
+       "family": "TIS 896",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 17\nRevision 7",
+       "key": "UN R17",
+       "family": "UN R17",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและกำหนดหลักเกณฑ์ วิธีการ\nและเงื่อนไข การรับรองแบบที่\nนั่ง จุดยึดที่นั่ง และพนักพิง\nศีรษะของรถยนต์ พ.ศ. 2560\n(Department of Land Transport\nAnnouncement Subject: Determining\nqualifications and specifying\nmethods and conditions in detail for\nfastening of seat posts and\nheadrests of automobiles, B.E. 2560\n(2017))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 896",
+     "family": "TIS 896",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R17",
+     "family": "UN R17",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "5. พนักพิงศีรษะสำหรับใช้ใน\nยานยนต์\n(HEAD RESTRAINTS (HEADRESTS)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "– ทดสอบประสิทธิภาพของพนักพิงหลัง\nและพนักพิงศีรษะ (การทดสอบแบบ\nสถิต)\n(Test of the performance s/back, h/rest\n(Static tests))\n– ทดสอบการกระจายพลังงานบนพนัก\nพิงหลังและพนักพิงศีรษะ ((Pendulum\nhead form)\nTest of the performance s/back, h/rest\n(Static tests))",
+     "method": "– มอก. 714-2560\n(TIS 714-2560 (2017))\n– UN Regulation No. 25\nRevision 1\n– ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและกำหนดหลักเกณฑ์ วิธีการ\nและเงื่อนไข การรับรองแบบที่\nนั่ง จุดยึดที่นั่ง และพนักพิง\nศีรษะของรถยนต์ พ.ศ. 2560\n(Department of Land Transport\nAnnouncement Subject: Determining\nqualifications and specifying\nmethods and conditions in detail for\nfastening of seat posts and\nheadrests of automobiles, B.E. 2560\n(2017))",
+     "standards": [
+      {
+       "raw": "มอก. 714-2560 | TIS 714-2560 (2017)",
+       "key": "TIS 714",
+       "family": "TIS 714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 25\nRevision 1",
+       "key": "UN R25",
+       "family": "UN R25",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมขนส่งทางบก เรื่อง\nกำหนดคุณสมบัติ คุณลักษณะ\nและกำหนดหลักเกณฑ์ วิธีการ\nและเงื่อนไข การรับรองแบบที่\nนั่ง จุดยึดที่นั่ง และพนักพิง\nศีรษะของรถยนต์ พ.ศ. 2560\n(Department of Land Transport\nAnnouncement Subject: Determining\nqualifications and specifying\nmethods and conditions in detail for\nfastening of seat posts and\nheadrests of automobiles, B.E. 2560\n(2017))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 714",
+     "family": "TIS 714",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R25",
+     "family": "UN R25",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "6. อุปกรณ์ส่องสว่าง และอุปกรณ์\nแสงสัญญาณ สำหรับ\nรถจักรยานยนต์\nและรถจักรยานยนต์ไฟฟ้า\n(Lighting and light-signaling devices\nfor motorcycles and electric\nmotorcycles)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "– การทดสอบคุณสมบัติ คุณลักษณะ\nและการติดตั้งอุปกรณ์ส่องสว่าง\nและอุปกรณ์แสงสัญญาณ\n(Testing of properties, characteristics and\ninstallation of lighting and light-signaling\ndevices)",
+     "method": "– UN Regulation No. 53\nRev. 04\n– ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการติดตั้งและการรับรองแบบ\nการติดตั้งอุปกรณ์ส่องสว่าง\nและอุปกรณ์แสงสัญญาณของ\nรถจักรยานยนต์ พ.ศ. 2565\n(Notification of the Department of\nLand Transport Re: Prescribing the\nproperties, characteristics and\nprescribing the criteria, procedures\nand conditions for installation and\ntype approval of the installation of\nlighting and light-signaling devices\nmotorcycles, B.E. 2565 (2022))",
+     "standards": [
+      {
+       "raw": "UN Regulation No. 53\nRev. 04",
+       "key": "UN R53",
+       "family": "UN R53",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการติดตั้งและการรับรองแบบ\nการติดตั้งอุปกรณ์ส่องสว่าง\nและอุปกรณ์แสงสัญญาณของ\nรถจักรยานยนต์ พ.ศ. 2565\n(Notification of the Department of\nLand Transport Re: Prescribing the\nproperties, characteristics and\nprescribing the criteria, procedures\nand conditions for installation and\ntype approval of the installation of\nlighting and light-signaling devices\nmotorcycles, B.E. 2565 (2022))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UN R53",
+     "family": "UN R53",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "7. เครื่องหมายหรือสัญญาณแสดง\nการทำงานของส่วนควบคุม\nเครื่องอุปกรณ์ หรือระบบการ\nทำงานของรถจักรยานยนต์\n(Two-wheeled motorcycles and\nmopeds with regard to driver-\noperated controls including the\nidentification of controls, tell-tales\nand indicators)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "– การตรวจสอบเครื่องหมายและ\nสัญลักษณ์ของส่วนควบคุม\nรถจักรยานยนต์ การทำงาน\nและการแสดงผลของไฟเตือนและ\nสัญญาณแสดงสถานะบน\nรถจักรยานยนต์\n(Inspection of two-wheeled motorcycles\nand mopeds with regard to driver-\noperated controls including the\nidentification of controls, tell-tales and\nindicators)",
+     "method": "– UN Regulation No. 60\nRev. 01\n– ประกาศกรมการขนส่งทางบก\nเรื่อง การรับรองแบบ\nเครื่องหมายหรือสัญญาณแสดง\nการทำงานของส่วนควบ\nเครื่องอุปกรณ์ หรือระบบการ\nทำงานของรถจักรยานยนต์\nพ.ศ. 2567\n(Notification of the Department of\nLand Transport Re: Uniform\nprovisions concerning the approval\nof two-wheeled motor cycles and\nmopeds with regard to driver\noperated controls including the\nidentification of controls, tell-tales\nand indicators, B.E. 2567 (2024))",
+     "standards": [
+      {
+       "raw": "UN Regulation No. 60\nRev. 01",
+       "key": "UN R60",
+       "family": "UN R60",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง การรับรองแบบ\nเครื่องหมายหรือสัญญาณแสดง\nการทำงานของส่วนควบ\nเครื่องอุปกรณ์ หรือระบบการ\nทำงานของรถจักรยานยนต์\nพ.ศ. 2567\n(Notification of the Department of\nLand Transport Re: Uniform\nprovisions concerning the approval\nof two-wheeled motor cycles and\nmopeds with regard to driver\noperated controls including the\nidentification of controls, tell-tales\nand indicators, B.E. 2567 (2024))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UN R60",
+     "family": "UN R60",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาระบบและชิ้นส่วนยานยนต์ไฟฟ้า (Electric vehicle system and parts field)",
+   "product": "1.ยานยนต์ประเภท L: คุณลักษณะ\nเฉพาะสำหรับระบบส่งกำลังด้วย\nไฟฟ้า\n(Vehicles of Category L with Regard to\nSpecific Requirements for the Electric\nPower Train)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "– ทุกรายการทดสอบ\nยกเว้นข้อ 5.4 และ 6.10\n(Full test\nExcept clause 5.4 and 6.10)",
+     "method": "– มอก. 2952−2561\n(TIS 2952-2561 (2018))",
+     "standards": [
+      {
+       "raw": "มอก. 2952 | TIS 2952-2561 (2018)",
+       "key": "TIS 2952",
+       "family": "TIS 2952",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "– Clause 5 and 6\nexcept clause 5.4 and 6.1",
+     "method": "– UN Regulation No. 136\nRev. 02",
+     "standards": [
+      {
+       "raw": "UN Regulation No. 136\nRev. 02",
+       "key": "UN R136",
+       "family": "UN R136",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "– หมวดที่ 1\nยกเว้นข้อ 7 และ 18\n(Chapter 1\nExcept clause 7 and 18)",
+     "method": "– ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบเครื่องกำเนิด\nพลังงานที่ขับเคลื่อนด้วย\nพลังงานไฟฟ้าของ\nรถจักรยานยนต์ พ.ศ. 2564\n(Department of Land Transport\nNotification on Properties,\nCharacteristics of Uniform provisions\nconcerning the approval of vehicles\nof category L with regard to specific\nrequirement for the electrical power\ntrain, B.E. 2564 (2021))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบเครื่องกำเนิด\nพลังงานที่ขับเคลื่อนด้วย\nพลังงานไฟฟ้าของ\nรถจักรยานยนต์ พ.ศ. 2564\n(Department of Land Transport\nNotification on Properties,\nCharacteristics of Uniform provisions\nconcerning the approval of vehicles\nof category L with regard to specific\nrequirement for the electrical power\ntrain, B.E. 2564 (2021))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2952",
+     "family": "TIS 2952",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R136",
+     "family": "UN R136",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาระบบและชิ้นส่วนยานยนต์ไฟฟ้า (Electric vehicle system and parts field)",
+   "product": "2. ยานยนต์ประเภท M และ N:\nคุณลักษณะเฉพาะสำหรับระบบ\nส่งกำลังด้วยไฟฟ้า\n(Vehicles of Category M and N with\nRegard to Specific Requirements for the\nElectric Power Train)",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "– ทุกรายการทดสอบ\nยกเว้นข้อ 5.4 และ 6.10\n(Full test\nExcept clause 5.4 and 6.10)",
+     "method": "– มอก. 3026-2563\n(TIS 3026-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 3026-2563 | TIS 3026-2563 (2020)",
+       "key": "TIS 3026",
+       "family": "TIS 3026",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "– Clause 5 and 6\nexcept clause 5.4 and 6.10",
+     "method": "– UN Regulation No. 100\nRev.02",
+     "standards": [
+      {
+       "raw": "UN Regulation No. 100\nRev.02",
+       "key": "UN R100",
+       "family": "UN R100",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "– หมวดที่ 1\nยกเว้นข้อ 7 และ 18\n(Chapter 1\nExcept clause 7 and 18)",
+     "method": "– ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบเครื่องกำเนิด\nพลังงานที่ขับเคลื่อนด้วย\nพลังงานไฟฟ้าของรถยนต์\nพ.ศ. 2565\n(Department of Land Transport\nNotification on Properties,\nCharacteristics of Uniform provisions\nconcerning the approval of vehicles\nof category M and N with regard to\nspecific requirement for the\nelectrical power train, B.E. 2565\n(2022))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบเครื่องกำเนิด\nพลังงานที่ขับเคลื่อนด้วย\nพลังงานไฟฟ้าของรถยนต์\nพ.ศ. 2565\n(Department of Land Transport\nNotification on Properties,\nCharacteristics of Uniform provisions\nconcerning the approval of vehicles\nof category M and N with regard to\nspecific requirement for the\nelectrical power train, B.E. 2565\n(2022))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3026",
+     "family": "TIS 3026",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R100",
+     "family": "UN R100",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาระบบและชิ้นส่วนยานยนต์ไฟฟ้า (Electric vehicle system and parts field)",
+   "product": "3. Lithium metal and lithium\nion batteries",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "– Section 38.3\n• T1: Altitude Simulation\n• T2: Thermal test\n• T3: Vibration\n• T4: Shock\n• T5: External short circuit\n• T6: Impact/Crush\n• T7: Overcharge\n• T8: Forced Discharge",
+     "method": "– ST/SG/AC.10/11/Rev.7;\n2019 Manual of Tests and\nCriteria",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ST/SG/AC.10/11/Rev.7;\n2019 Manual of Tests and\nCriteria",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "1. มลพิษทางเสียงที่เกิดจาก\nยานยนต์ ตั้งแต่ 4 ล้อ ขึ้นไป\n(Sound emissions of motor vehicles\nhaving at least four wheels)",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "– ระดับเสียงขณะเคลื่อนที่\n(Pass by noise)\n– ระดับเสียงขณะอยู่กับที่\n(Stationary noise)",
+     "method": "– มอก. 2264-2560\n(TIS 2264-2560 (2017))\n– UN Regulation No. 51\nRevision 2\n– UN Regulation No. 51\nRevision 3\n– ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณลักษณะ\nสมรรถนะ และระบบการทำงาน\nร่วมกัน และกำหนดหลักเกณฑ์\nวิธีการ และเงื่อนไขการรับรอง\nแบบของเครื่องกำเนิดพลังงาน\nระบบส่งกำลัง และระบบไอเสีย\nสำหรับรถยนต์ พ.ศ. 2559\n(Department of Land Transport’s\nAnnouncement: Uniform Provisions\nConcerning Specification,\nPerformance, and Incorporating\nSystems with Rules, Procedures, and\nConditions for Certification of Engine,\nTransmission, and Exhaust Systems\nfor Motor Vehicles, B.E. 2559 (2016)))",
+     "standards": [
+      {
+       "raw": "มอก. 2264-2560 | TIS 2264-2560 (2017)",
+       "key": "TIS 2264",
+       "family": "TIS 2264",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 51\nRevision 2 | UN Regulation No. 51\nRevision 3",
+       "key": "UN R51",
+       "family": "UN R51",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณลักษณะ\nสมรรถนะ และระบบการทำงาน\nร่วมกัน และกำหนดหลักเกณฑ์\nวิธีการ และเงื่อนไขการรับรอง\nแบบของเครื่องกำเนิดพลังงาน\nระบบส่งกำลัง และระบบไอเสีย\nสำหรับรถยนต์ พ.ศ. 2559\n(Department of Land Transport’s\nAnnouncement: Uniform Provisions\nConcerning Specification,\nPerformance, and Incorporating\nSystems with Rules, Procedures, and\nConditions for Certification of Engine,\nTransmission, and Exhaust Systems\nfor Motor Vehicles, B.E. 2559 (2016)))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2264",
+     "family": "TIS 2264",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R51",
+     "family": "UN R51",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "2. มลพิษทางเสียงที่เกิดจาก\nรถจักรยานยนต์\n(Noise emissions of motorcycles)",
+   "page": 17,
+   "rows": [
+    {
+     "page": 17,
+     "parameter": "– ระดับเสียงขณะเคลื่อนที่\n(Pass by noise)\n– ระดับเสียงขณะอยู่กับที่\n(Stationary noise)",
+     "method": "– UN Regulation No. 41\nRevision 4\n– ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบเครื่องกำเนิด\nพลังงาน ระบบส่งกำลัง และ\nระบบไอเสียของรถจักรยานยนต์\nพ.ศ. 2563\n(Department of Land Transport\nAnnouncement: Uniform Provisions\nConcerning Specification,\nPerformance, and Incorporating\nSystems with Rules, Procedures, and\nConditions for Certification of Engine,\nTransmission, and Exhaust Systems\nfor Motorcycles, B.E. 2563 (2020))",
+     "standards": [
+      {
+       "raw": "UN Regulation No. 41\nRevision 4",
+       "key": "UN R41",
+       "family": "UN R41",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบเครื่องกำเนิด\nพลังงาน ระบบส่งกำลัง และ\nระบบไอเสียของรถจักรยานยนต์\nพ.ศ. 2563\n(Department of Land Transport\nAnnouncement: Uniform Provisions\nConcerning Specification,\nPerformance, and Incorporating\nSystems with Rules, Procedures, and\nConditions for Certification of Engine,\nTransmission, and Exhaust Systems\nfor Motorcycles, B.E. 2563 (2020))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UN R41",
+     "family": "UN R41",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "3. ระบบห้ามล้อสำหรับ\nรถจักรยานยนต์\n(Vehicles of categories L1, L2, L3, L4\nand L5 with regard to braking)",
+   "page": 18,
+   "rows": [
+    {
+     "page": 18,
+     "parameter": "– คุณสมบัติและคุณลักษณะของ\nระบบห้ามล้อ\n(Specification)\n– การทดสอบ\n(Tests)",
+     "method": "– UN Regulation No. 78\nRevision 2\n– ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ สมรรถนะ\nและกำหนดหลักเกณฑ์ วิธีการ\nและเงื่อนไขการรับรองแบบ\nระบบห้ามล้อสำหรับ\nรถจักรยานยนต์พ.ศ. 2564\n(Department of Land Transport’s\nAnnouncement: Uniform Provisions\nConcerning Specification,\nPerformance, and Incorporating\nSystems with Rules, Procedures, and\nConditions for Certification of Wheel\nBrake Systems for Motorcycles, B.E.\n2564 (2021))",
+     "standards": [
+      {
+       "raw": "UN Regulation No. 78\nRevision 2",
+       "key": "UN R78",
+       "family": "UN R78",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ สมรรถนะ\nและกำหนดหลักเกณฑ์ วิธีการ\nและเงื่อนไขการรับรองแบบ\nระบบห้ามล้อสำหรับ\nรถจักรยานยนต์พ.ศ. 2564\n(Department of Land Transport’s\nAnnouncement: Uniform Provisions\nConcerning Specification,\nPerformance, and Incorporating\nSystems with Rules, Procedures, and\nConditions for Certification of Wheel\nBrake Systems for Motorcycles, B.E.\n2564 (2021))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UN R78",
+     "family": "UN R78",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "4. เสียงจากยางล้อที่สัมผัสผิวถนน\nการยึดเกาะถนนบนพื้นเปียก\nและความต้านทานการหมุน\n(Rolling sound emission adhesion on\nwet surface and rolling resistance)",
+   "page": 18,
+   "rows": [
+    {
+     "page": 18,
+     "parameter": "– เสียงจากยางล้อที่สัมผัสผิวถนน\n(Rolling sound emission)\n– การยึดเกาะถนนบนพื้นเปียก\n– (Wet grip performance)",
+     "method": "– มอก. 2721-2560\n(TIS 2721-2560 (2017))\n– UN Regulation No. 117\nRevision 4",
+     "standards": [
+      {
+       "raw": "มอก. 2721-2560 | TIS 2721-2560 (2017)",
+       "key": "TIS 2721",
+       "family": "TIS 2721",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 117\nRevision 4",
+       "key": "UN R117",
+       "family": "UN R117",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2721",
+     "family": "TIS 2721",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R117",
+     "family": "UN R117",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "5. ระบบห้ามล้อรถยนต์\n(Brake test vehicle)",
+   "page": 19,
+   "rows": [
+    {
+     "page": 19,
+     "parameter": "– การทดสอบสมรรถนะ\nระบบห้ามล้อหลัก\n(Result of the tests and vehicle\ncharacteristics)\n• แบบไม่มีการต่อกำลังจาก\nเครื่องยนต์\n(Type 0 Engine disconnected\n(unladen/laden))\n• Service braking\n• Secondary braking\n(Circuit 1 failure)\n• Secondary braking\n(Circuit 2 failure)\n• Booster failure\n• Secondary braking\n(ABS failure)\n• Engine off\n• With unbracing\n(ABS failure)",
+     "method": "– มอก. 1466-2551\n(TIS 1466-2551 (2008))\n– มอก. 2305-2549\n(TIS 2305-2549 (2006))\n– UN Regulation No. 13\nRevision 5 (Commercial\nvehicle)\n– UN Regulation No. 13-H\nRevision 00 (Passenger\nvehicle)\n– ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ ระบบการทำงาน\nและสมรรถนะและกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบระบบห้ามล้อ\nของรถยนต์ พ.ศ. 2565\n(Department of Land Transport’s\nAnnouncement: Uniform Provisions\nConcerning Specification,\nPerformance, and Incorporating\nSystems with Rules, Procedures, and\nConditions for Certification of Brake\nTest Vehicle, B.E. 2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 1466-2551 | TIS 1466-2551 (2008)",
+       "key": "TIS 1466",
+       "family": "TIS 1466",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2305-2549 | TIS 2305-2549 (2006)",
+       "key": "TIS 2305",
+       "family": "TIS 2305",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 13\nRevision 5",
+       "key": "UN R13",
+       "family": "UN R13",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 13-H\nRevision 00",
+       "key": "UN R13-H",
+       "family": "UN R13",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ ระบบการทำงาน\nและสมรรถนะและกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบระบบห้ามล้อ\nของรถยนต์ พ.ศ. 2565\n(Department of Land Transport’s\nAnnouncement: Uniform Provisions\nConcerning Specification,\nPerformance, and Incorporating\nSystems with Rules, Procedures, and\nConditions for Certification of Brake\nTest Vehicle, B.E. 2564 (2021))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1466",
+     "family": "TIS 1466",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2305",
+     "family": "TIS 2305",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R13",
+     "family": "UN R13",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R13-H",
+     "family": "UN R13",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "5. ระบบห้ามล้อรถยนต์ (Brake test vehicle)",
+   "page": 20,
+   "rows": [
+    {
+     "page": 20,
+     "parameter": "– การทดสอบสมรรถนะ\nระบบห้ามล้อหลัก (ต่อ)\n(Result of the tests and vehicle\ncharacteristics) (Cont.)\n• แบบมีการต่อกำลังจากเครื่องยนต์\n(Type 0 Engine Connected\n(Unladen/laden))\n• 80%Vmax (<160 km/h)\n• Type I (Laden)\n• Heating procedure\n(Preliminary snubs)\n• Hot performance\n• Cooling test\n• Recovery performance",
+     "method": "– มอก. 1466-2551\n(TIS 1466-2551 (2008))\n– มอก. 2305-2549\n(TIS 2305-2549 (2006))\n– UN Regulation No. 13\nRevision 5 (Commercial\nvehicle)\n– UN Regulation No. 13-H\nRevision 00 (Passenger\nvehicle)\n– ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ ระบบการทำงาน\nและสมรรถนะและกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบระบบห้ามล้อ\nของรถยนต์ พ.ศ. 2565\n(Department of Land Transport’s\nAnnouncement: Uniform Provisions\nConcerning Specification,\nPerformance, and Incorporating\nSystems with Rules, Procedures, and\nConditions for Certification of Brake\nTest Vehicle, B.E. 2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 1466-2551 | TIS 1466-2551 (2008)",
+       "key": "TIS 1466",
+       "family": "TIS 1466",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2305-2549 | TIS 2305-2549 (2006)",
+       "key": "TIS 2305",
+       "family": "TIS 2305",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 13\nRevision 5",
+       "key": "UN R13",
+       "family": "UN R13",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 13-H\nRevision 00",
+       "key": "UN R13-H",
+       "family": "UN R13",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ ระบบการทำงาน\nและสมรรถนะและกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบระบบห้ามล้อ\nของรถยนต์ พ.ศ. 2565\n(Department of Land Transport’s\nAnnouncement: Uniform Provisions\nConcerning Specification,\nPerformance, and Incorporating\nSystems with Rules, Procedures, and\nConditions for Certification of Brake\nTest Vehicle, B.E. 2564 (2021))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "– การทดสอบสมรรถนะระบบห้ามล้อ\nขณะจอด\n(Parking brake)\n• Dynamic\n• Stationary on up and down\ngradient",
+     "method": "– มอก. 1466-2551\n(TIS 1466-2551 (2008))\n– มอก. 2305-2549\n(TIS 2305-2549 (2006))\n– UN Regulation No. 13\nRevision 5 (Commercial\nvehicle)\n– UN Regulation No. 13-H",
+     "standards": [
+      {
+       "raw": "มอก. 1466-2551 | TIS 1466-2551 (2008)",
+       "key": "TIS 1466",
+       "family": "TIS 1466",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2305-2549 | TIS 2305-2549 (2006)",
+       "key": "TIS 2305",
+       "family": "TIS 2305",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 13\nRevision 5",
+       "key": "UN R13",
+       "family": "UN R13",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 13-H",
+       "key": "UN R13-H",
+       "family": "UN R13",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "– ระบบป้องกันล้อล็อก\n(Anti-lock brake system (ABS)\n(unladen/laden))\n• at high μ\n• at low μ",
+     "method": "Revision 00 (Passenger\nvehicle)\n– ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ ระบบการทำงาน",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Revision 00 (Passenger\nvehicle)",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะ ระบบการทำงาน",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "– การตรวจสอบเพิ่มเติม\n(Additional checks)\n• According to para 5.3\nincluding the case with the\nelectric motor engaged\n• According to para 5.3.1\n• According to para 5.3.2\n• According to para 5.3.3\n• According to para 5.3.4\n• According to para 5.3.5\n• According to para 5.3.7",
+     "method": "และสมรรถนะและกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบระบบห้ามล้อ\nของรถยนต์ พ.ศ. 2565\n(Department of Land Transport’s\nAnnouncement: Uniform Provisions\nConcerning Specification,\nPerformance, and Incorporating\nSystems with Rules, Procedures, and\nConditions for Approval of Brake test\nvehicle, B.E. 2564 (2021))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "และสมรรถนะและกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบระบบห้ามล้อ\nของรถยนต์ พ.ศ. 2565\n(Department of Land Transport’s\nAnnouncement: Uniform Provisions\nConcerning Specification,\nPerformance, and Incorporating\nSystems with Rules, Procedures, and\nConditions for Approval of Brake test\nvehicle, B.E. 2564 (2021))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1466",
+     "family": "TIS 1466",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2305",
+     "family": "TIS 2305",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R13",
+     "family": "UN R13",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R13-H",
+     "family": "UN R13",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

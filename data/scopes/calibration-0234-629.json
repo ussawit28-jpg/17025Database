@@ -1,0 +1,375 @@
+{
+ "id": 629,
+ "type": "calibration",
+ "accreditation_no": "0234",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-66-025/GiCU2SYhQJ-date_time20230623_080623..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-66-025/GiCU2SYhQJ-date_time20230623_080623..pdf",
+  "sha256": "ebaf311d64c34389de0448e59f114fddc8d905880327b93519e29c304f32bccd",
+  "bytes": 172271
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0187",
+  "accreditation_no": "0234",
+  "issue_no": "2",
+  "valid_from": "21 พฤษภาคม พ.ศ 2566",
+  "valid_to": "20 พฤษภาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, Dial and Digital caliper\nExternal measurement\n0 mm to 200 mm\n> 200 mm to 300 mm\nInternal Measurement\n10 mm to 200 mm\n> 200 mm to 300 mm\nTaper gauge\n1 mm to 30 mm\nSteel ruler\n0 mm to 150 mm\n> 150 mm to 300 mm\n> 300 mm to 600 mm",
+     "cmc": "15 µm\n16 µm\n15 µm\n16 µm\n30 µm\n33 µm\n44 µm\n48 µm",
+     "method": "Based on JIS B 7507 : 1993\nBased on JIS B 7516 : 1987\nBased on JIS B 7516 : 1987",
+     "lines": [
+      [
+       "Vernier, Dial and Digital caliper",
+       "",
+       "Based on JIS B 7507 : 1993"
+      ],
+      [
+       "External measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 200 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "Internal Measurement",
+       "",
+       ""
+      ],
+      [
+       "10 mm to 200 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "Taper gauge",
+       "",
+       "Based on JIS B 7516 : 1987"
+      ],
+      [
+       "1 mm to 30 mm",
+       "30 µm",
+       ""
+      ],
+      [
+       "Steel ruler",
+       "",
+       "Based on JIS B 7516 : 1987"
+      ],
+      [
+       "0 mm to 150 mm",
+       "33 µm",
+       ""
+      ],
+      [
+       "> 150 mm to 300 mm",
+       "44 µm",
+       ""
+      ],
+      [
+       "> 300 mm to 600 mm",
+       "48 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 1993",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7516 : 1987",
+       "key": "JIS B7516",
+       "family": "JIS B7516",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Height gauge\n0 mm to 100 mm\n> 100 mm to 200 mm\n> 200 mm to 300 mm\n> 300 mm to 400 mm\n> 400 mm to 500 mm\n> 500 mm to 600 mm\nMicrometer for external\nmeasurement\n0 mm to 25 mm\n> 25 mm to 50 mm\n> 50 mm to 75 mm\n> 75 mm to 100 mm\n> 100 mm to 125 mm\n> 125 mm to 150 mm\nFeeler gauge\n0.01 mm to 3 mm",
+     "cmc": "14 µm\n15 µm\n17 µm\n18 µm\n20 µm\n22 µm\n0.90 µm\n1.5 µm\n2.1 µm\n2.8 µm\n3.5 µm\n4.2 µm\n1.7 µm",
+     "method": "Based on JIS B 7517 : 1993\nBased on JIS B 7502 : 1994\nBased on JIS B 7524 : 1992",
+     "lines": [
+      [
+       "Height gauge",
+       "",
+       "Based on JIS B 7517 : 1993"
+      ],
+      [
+       "0 mm to 100 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "> 100 mm to 200 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 300 mm",
+       "17 µm",
+       ""
+      ],
+      [
+       "> 300 mm to 400 mm",
+       "18 µm",
+       ""
+      ],
+      [
+       "> 400 mm to 500 mm",
+       "20 µm",
+       ""
+      ],
+      [
+       "> 500 mm to 600 mm",
+       "22 µm",
+       ""
+      ],
+      [
+       "Micrometer for external",
+       "",
+       "Based on JIS B 7502 : 1994"
+      ],
+      [
+       "measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "0.90 µm",
+       ""
+      ],
+      [
+       "> 25 mm to 50 mm",
+       "1.5 µm",
+       ""
+      ],
+      [
+       "> 50 mm to 75 mm",
+       "2.1 µm",
+       ""
+      ],
+      [
+       "> 75 mm to 100 mm",
+       "2.8 µm",
+       ""
+      ],
+      [
+       "> 100 mm to 125 mm",
+       "3.5 µm",
+       ""
+      ],
+      [
+       "> 125 mm to 150 mm",
+       "4.2 µm",
+       ""
+      ],
+      [
+       "Feeler gauge",
+       "",
+       "Based on JIS B 7524 : 1992"
+      ],
+      [
+       "0.01 mm to 3 mm",
+       "1.7 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7517 : 1993",
+       "key": "JIS B7517",
+       "family": "JIS B7517",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7502 : 1994",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7524 : 1992",
+       "key": "JIS B7524",
+       "family": "JIS B7524",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Dial gauge\n0 mm to 25 mm\nRadius gauge\n1.0 mm to 15 mm\nDial test indicator\n0 mm to 1.0 mm\nDepth gauge\n0 mm to 100 mm\n> 100 mm to 200 mm\n> 200 mm to 300 mm\nLevel gauge\n0 mm to 20 mm",
+     "cmc": "6.6 µm\n31 µm\n6.2 µm\n15 µm\n16 µm\n17 µm\n15 µm",
+     "method": "Based on JIS B 7503 : 1997\nBy direct measurement with\nprofile projector\nBased on JIS B 7533 : 1990\nBased on JIS B 7518 : 1993\nBy comparison with\ngauge block",
+     "lines": [
+      [
+       "Dial gauge",
+       "",
+       "Based on JIS B 7503 : 1997"
+      ],
+      [
+       "0 mm to 25 mm",
+       "6.6 µm",
+       ""
+      ],
+      [
+       "Radius gauge",
+       "",
+       "By direct measurement with"
+      ],
+      [
+       "1.0 mm to 15 mm",
+       "31 µm",
+       "profile projector"
+      ],
+      [
+       "Dial test indicator",
+       "",
+       "Based on JIS B 7533 : 1990"
+      ],
+      [
+       "0 mm to 1.0 mm",
+       "6.2 µm",
+       ""
+      ],
+      [
+       "Depth gauge",
+       "",
+       "Based on JIS B 7518 : 1993"
+      ],
+      [
+       "0 mm to 100 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "> 100 mm to 200 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 300 mm",
+       "17 µm",
+       ""
+      ],
+      [
+       "Level gauge",
+       "",
+       "By comparison with"
+      ],
+      [
+       "0 mm to 20 mm",
+       "15 µm",
+       "gauge block"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7503 : 1997",
+       "key": "JIS B7503",
+       "family": "JIS B7503",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7533 : 1990",
+       "key": "JIS B7533",
+       "family": "JIS B7533",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7518 : 1993",
+       "key": "JIS B7518",
+       "family": "JIS B7518",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7516",
+     "family": "JIS B7516",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7517",
+     "family": "JIS B7517",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7524",
+     "family": "JIS B7524",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7503",
+     "family": "JIS B7503",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7533",
+     "family": "JIS B7533",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7518",
+     "family": "JIS B7518",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

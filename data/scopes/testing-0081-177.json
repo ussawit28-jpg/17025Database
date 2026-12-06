@@ -1,0 +1,1482 @@
+{
+ "id": 177,
+ "type": "testing",
+ "accreditation_no": "0081",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_189/gOr9UyETUu-date_time20260427_010435.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_189/gOr9UyETUu-date_time20260427_010435.pdf",
+  "sha256": "d6df3b92f6ea6755e949ce2eb61343a68ef8bc50af5b92d4554ea4094561f239",
+  "bytes": 795973
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 14,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0116",
+  "accreditation_no": "0081",
+  "issue_no": "7",
+  "valid_from": "31 มีนาคม พ.ศ. 2569",
+  "valid_to": "23 กุมภาพันธ์ พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Metals, alloys and metal\nproducts",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Vickers hardness test\n• HV0.3\n• HV1\n• HV5\n• HV10",
+     "method": "− ASTM E384-11•1\n− JIS Z 2244 : 2009\n− ISO 6507-1 : 2005",
+     "standards": [
+      {
+       "raw": "ASTM E384-11",
+       "key": "ASTM E384",
+       "family": "ASTM E384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2244 : 2009",
+       "key": "JIS Z2244",
+       "family": "JIS Z2244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6507-1 : 2005",
+       "key": "ISO 6507-1",
+       "family": "ISO 6507",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E384",
+     "family": "ASTM E384",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2244",
+     "family": "JIS Z2244",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6507-1",
+     "family": "ISO 6507",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Weld specimen of steels and\nalloys",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Vickers hardness test\n• HV1\n• HV5\n• HV10",
+     "method": "− ASTM E384-11•1\n− JIS Z 2244 : 2009\n− ISO 6507-1 : 2005",
+     "standards": [
+      {
+       "raw": "ASTM E384-11",
+       "key": "ASTM E384",
+       "family": "ASTM E384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2244 : 2009",
+       "key": "JIS Z2244",
+       "family": "JIS Z2244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6507-1 : 2005",
+       "key": "ISO 6507-1",
+       "family": "ISO 6507",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E384",
+     "family": "ASTM E384",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2244",
+     "family": "JIS Z2244",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6507-1",
+     "family": "ISO 6507",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. Steel and steel products",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Salt spray test",
+     "method": "− ASTM B 117 : 2019",
+     "standards": [
+      {
+       "raw": "ASTM B 117 : 2019",
+       "key": "ASTM B117",
+       "family": "ASTM B117",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM B117",
+     "family": "ASTM B117",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. Metallic coated and organic\ncoated steel",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Salt spray test",
+     "method": "− ASTM B 117 : 2019",
+     "standards": [
+      {
+       "raw": "ASTM B 117 : 2019",
+       "key": "ASTM B117",
+       "family": "ASTM B117",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM B117",
+     "family": "ASTM B117",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. Low alloy steels",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− Chemical analysis testing\n• Carbon\n0.02% to 0.95% by mass\n• Silicon\n0.035% to 1.26% by mass\n• Manganese\n0.081% to 1.71% by mass\n• Phosphorus\n0.01% to 0.066% by mass\n• Sulfur\n0.006% to 0.05% by mass\n• Chromium\n0.05% to 1.58% by mass\n• Nickel\n0.127% to 3.29% by mass\n• Aluminium\n0.014% to 0.024% by mass",
+     "method": "− ASTM E 415-17",
+     "standards": [
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− Chemical analysis testing\n(cont.)\n• Titanium\n0.001% to 0.055% by mass\n• Vanadium\n0.003% to 0.3% by mass",
+     "method": "− ASTM E 415-17",
+     "standards": [
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. Stainless steels",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− Chemical analysis testing\n• Carbon\n0.026 2% to 0.24% by mass\n• Silicon\n0.44% to 0.90% by mass\n• Manganese\n0.446% to 2.00% by mass\n• Phosphorus\n0.011 4% to 0.04% by mass\n• Sulfur\n0.003% to 0.065% by mass",
+     "method": "− ASTM E 1086-14",
+     "standards": [
+      {
+       "raw": "ASTM E 1086-14",
+       "key": "ASTM E1086",
+       "family": "ASTM E1086",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Chemical analysis testing\n(Cont.)\n• Chromium\n17.00% to 23.00% by mass\n• Molybdenum\n0.23% to 3.00% by mass\n• Copper\n0.13% to 0.30% by mass\n• Nickel\n8.32% to 13.00% by mass",
+     "method": "− ASTM E 1086-14",
+     "standards": [
+      {
+       "raw": "ASTM E 1086-14",
+       "key": "ASTM E1086",
+       "family": "ASTM E1086",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1086",
+     "family": "ASTM E1086",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "7. Metals, alloys and metal\nproducts\n- Ferrous metals\n- Aluminium",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "− Determining grain size by\n• comparison procedure\nplate I at a magnification\nof 100X\n• Lineal intercept\nprocedures",
+     "method": "− ASTM E112-13\n(Reapproved 2021)",
+     "standards": [
+      {
+       "raw": "ASTM E112-13\n(Reapproved 2021)",
+       "key": "ASTM E112",
+       "family": "ASTM E112",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Determining grain average\ngrain size using\nsemiautomatic and\nautomatic image analysis",
+     "method": "− ASTM E1382-97\n(Reapproved 2010)",
+     "standards": [
+      {
+       "raw": "ASTM E1382-97\n(Reapproved 2010)",
+       "key": "ASTM E1382",
+       "family": "ASTM E1382",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E112",
+     "family": "ASTM E112",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1382",
+     "family": "ASTM E1382",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "7. Metals, alloys, and metal\nproducts",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "− Qualitative analysis of\nstructure by optical\nmicroscope\n• Microstructure analysis\n• Macrostructure analysis",
+     "method": "− ASM Handbook Volume\n9 Metallography and\nMicrostructures: 1992\nand 2004",
+     "standards": [
+      {
+       "raw": "ASM Handbook Volume\n9",
+       "key": "ASM Handbook 9",
+       "family": "ASM Handbook 9",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Production and Evaluation of\nField Metallographic Replicas",
+     "method": "− ASTM E1351-01\n(Reapproved 2020)\n− ASM Handbook Volume\n9 Metallography and\nMicrostructures: 1992\nand 2004",
+     "standards": [
+      {
+       "raw": "ASTM E1351-01\n(Reapproved 2020)",
+       "key": "ASTM E1351",
+       "family": "ASTM E1351",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASM Handbook Volume\n9",
+       "key": "ASM Handbook 9",
+       "family": "ASM Handbook 9",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASM Handbook 9",
+     "family": "ASM Handbook 9",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1351",
+     "family": "ASTM E1351",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "8. Weld specimen of steels and\nalloys\n− Ferrous metals\n− Non-ferrous metals\n• Aluminum and\naluminum alloys\n• Copper and copper\nalloys\n• Titanium and titanium\nalloys\n− Weldments",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "− Colour Metallography\n− Microstructure analysis\n− Macrostructure analysis",
+     "method": "− Metallographic\ninstructions for colour\netching by immersion\n− Part I : Klemm colour\netching : 1982\n− Part II : Beraha colour\netchants and their\ndifferent variants : 1983\n− Part III : Non ferrous\nmetals, cemented\ncarbides and ferrous\nmetals, nickel-base and\ncobalt-base alloys:1986\n− ASM Handbook Volume\n9 Metallography and\nMicrostructures : 1992\nand 2004\n− ASME section IX : 2010\n− ASME section IX : 2023",
+     "standards": [
+      {
+       "raw": "ASM Handbook Volume\n9",
+       "key": "ASM Handbook 9",
+       "family": "ASM Handbook 9",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME section IX : 2010 | ASME section IX : 2023",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASM Handbook 9",
+     "family": "ASM Handbook 9",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME BPVC IX",
+     "family": "ASME BPVC IX",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "9. Pipe and containers",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "− Hydrostatic test\n• 0-750 bar (10880 psi)",
+     "method": "− WI-MPAD-PSI-041\nBased on ASTM E1003-13\n(Reapproved 2018)",
+     "standards": [
+      {
+       "raw": "WI-MPAD-PSI-041",
+       "key": "IN-HOUSE WI-MPAD-PSI-041",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E1003-13\n(Reapproved 2018)",
+       "key": "ASTM E1003",
+       "family": "ASTM E1003",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-MPAD-PSI-041",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1003",
+     "family": "ASTM E1003",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "10.Ferrous metals",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "− Residue stress measurement\nby X-ray diffraction (XRD)\ntechnique",
+     "method": "− WI-MPAD-PSI-040\nby Portable X-Ray Stress\nAnalyze",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "− WI-MPAD-PSI-040\nby Portable X-Ray Stress\nAnalyze",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "11.Metals, alloys and metal\nproducts",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "− Production and evaluation of\nfield metallographic replicas",
+     "method": "− ASTM E1351-01\n(Reapproved 2020)\n− ASM Handbook Volume\n9 Metallography and\nMicrostructures : 1992\nand 2004",
+     "standards": [
+      {
+       "raw": "ASTM E1351-01\n(Reapproved 2020)",
+       "key": "ASTM E1351",
+       "family": "ASTM E1351",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASM Handbook Volume\n9",
+       "key": "ASM Handbook 9",
+       "family": "ASM Handbook 9",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1351",
+     "family": "ASTM E1351",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASM Handbook 9",
+     "family": "ASM Handbook 9",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "12.Stainless steels",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "− Wall thickness measurement\n• 2.5 mm to 20 mm",
+     "method": "− WI-MPAD-PSI-017\nby ultrasonic thickness\ngage",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "− WI-MPAD-PSI-017\nby ultrasonic thickness\ngage",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "− Detecting Susceptibility to\nIntergranular Attack in\nAustenitic Stainless steels",
+     "method": "− ASTM A262-15 Practice A",
+     "standards": [
+      {
+       "raw": "ASTM A262-15",
+       "key": "ASTM A262",
+       "family": "ASTM A262",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "− Determining volume fraction\nby systematic manual point\ncount",
+     "method": "− ASTM E562-19e1",
+     "standards": [
+      {
+       "raw": "ASTM E562-19",
+       "key": "ASTM E562",
+       "family": "ASTM E562",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM A262",
+     "family": "ASTM A262",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E562",
+     "family": "ASTM E562",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "13.Carbon steels and carbon\nsteel products",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "− Comparative hardness test\n• 237.0 HV to 928.9 HV\n• 20.2 HRC to 64.9 HRC\n• 107.4 HB to 624.8 HB",
+     "method": "− WI-MPAD-PSI-011\nby ultrasonic hardness\ntester",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "− WI-MPAD-PSI-011\nby ultrasonic hardness\ntester",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "14.Non-colour coating on carbon\nsteels and non-colour coating\non carbon steel products",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "− Wall thickness measurement\n• 1 mm to 100 mm",
+     "method": "− WI-MPAD-PSI-017\nby ultrasonic thickness\ngage",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "− WI-MPAD-PSI-017\nby ultrasonic thickness\ngage",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "15.Steels structure, pressure\nvessels and boiler",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "− Static and dynamic strain,\nstress, torque, moment,\nweight, force and\ndisplacement",
+     "method": "− WI-MPAD-PSI-028 based on\nVd TUV regulation : 1993\nand code of practice for\ninstallation of electrical\nresistance strain gauges :\n1990",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "− WI-MPAD-PSI-028 based on\nVd TUV regulation : 1993\nand code of practice for\ninstallation of electrical\nresistance strain gauges :\n1990",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "16.Metals and nonmetals",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "− Pin-on disk wear testing\n• Pin volume loss\n• Disk volume loss\n• Volume loss",
+     "method": "− ASTM G99-17",
+     "standards": [
+      {
+       "raw": "ASTM G99-17",
+       "key": "ASTM G99",
+       "family": "ASTM G99",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM G99",
+     "family": "ASTM G99",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "17.Metallic materials",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "− Knoop hardness test\n• 284.5 HK to 940.5 HK\n0.001\n• 501.3 HK to 872.2 HK\n0.025",
+     "method": "− มอก. 2179-2547\n(TIS 2179-2547 (2004))\n− ISO 4545-1 : 2017\n− ASTM E384-11•1",
+     "standards": [
+      {
+       "raw": "มอก. 2179-2547 | TIS 2179-2547 (2004)",
+       "key": "TIS 2179",
+       "family": "TIS 2179",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 4545-1 : 2017",
+       "key": "ISO 4545-1",
+       "family": "ISO 4545",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E384-11",
+       "key": "ASTM E384",
+       "family": "ASTM E384",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "− Brinell hardness test\n• HBW1\n• HBW2.5",
+     "method": "− ISO 6506-1 : 2014",
+     "standards": [
+      {
+       "raw": "ISO 6506-1 : 2014",
+       "key": "ISO 6506-1",
+       "family": "ISO 6506",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "− Tensile test",
+     "method": "− ISO 6892-1:2019(E)",
+     "standards": [
+      {
+       "raw": "ISO 6892-1:2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "− Tension Testing",
+     "method": "− ASTM E8/E8M-24",
+     "standards": [
+      {
+       "raw": "ASTM E8/E8M-24",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "− Fracture toughness test\n(clause 5.6.3 Annex E and\nclause 7.2.3 Annex H)",
+     "method": "− ISO 12135: 2021",
+     "standards": [
+      {
+       "raw": "ISO 12135: 2021",
+       "key": "ISO 12135",
+       "family": "ISO 12135",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2179",
+     "family": "TIS 2179",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 4545-1",
+     "family": "ISO 4545",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E384",
+     "family": "ASTM E384",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6506-1",
+     "family": "ISO 6506",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 12135",
+     "family": "ISO 12135",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "18.Ceramic and composite\nmaterials",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "− Knoop hardness test\n• 284.5 HK to 940.5 HK\n0.001\n• 501.3 HK to 872.2 HK\n0.025",
+     "method": "− ASTM E384-11•1",
+     "standards": [
+      {
+       "raw": "ASTM E384-11",
+       "key": "ASTM E384",
+       "family": "ASTM E384",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E384",
+     "family": "ASTM E384",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "19.Coating materials and film",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "− Knoop hardness test\n• 284.5 HK to 940.5 HK\n0.001\n• 501.3 HK to 872.2 HK\n0.025",
+     "method": "− ASTM E384-11•1",
+     "standards": [
+      {
+       "raw": "ASTM E384-11",
+       "key": "ASTM E384",
+       "family": "ASTM E384",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E384",
+     "family": "ASTM E384",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "20.Polymer Matrix Composite\nMaterials",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "− Tensile test",
+     "method": "− ASTM D3039/D3039M-17",
+     "standards": [
+      {
+       "raw": "ASTM D3039/D3039M-17",
+       "key": "ASTM D3039",
+       "family": "ASTM D3039",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "− In-plane shear by tensile test\nof a+45• laminate",
+     "method": "− ASTM D3518/D3518M-18",
+     "standards": [
+      {
+       "raw": "ASTM D3518/D3518M-18",
+       "key": "ASTM D3518",
+       "family": "ASTM D3518",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D3039",
+     "family": "ASTM D3039",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3518",
+     "family": "ASTM D3518",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "21.Unreinforced and Reinforced\nPlastics and Electrical\nInsulating Materials",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "− Flexural test",
+     "method": "− ASTM D790-17",
+     "standards": [
+      {
+       "raw": "ASTM D790-17",
+       "key": "ASTM D790",
+       "family": "ASTM D790",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D790",
+     "family": "ASTM D790",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "22.Reinforced and\nnonreinforced rigid plastics",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "− Barcol Hardness Test",
+     "method": "− ASTM D2583-24\n− EN 59:2016\n− BS EN 59:2016\n− JIS K 7060:1987 (EN)",
+     "standards": [
+      {
+       "raw": "ASTM D2583-24",
+       "key": "ASTM D2583",
+       "family": "ASTM D2583",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 59:2016",
+       "key": "EN 59",
+       "family": "EN 59",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 59:2016",
+       "key": "BS EN 59",
+       "family": "BS EN 59",
+       "role": "หลัก",
+       "aliases": [
+        "EN 59"
+       ]
+      },
+      {
+       "raw": "JIS K 7060:1987",
+       "key": "JIS K7060",
+       "family": "JIS K7060",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D2583",
+     "family": "ASTM D2583",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 59",
+     "family": "EN 59",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 59",
+     "family": "BS EN 59",
+     "role": "หลัก",
+     "aliases": [
+      "EN 59"
+     ]
+    },
+    {
+     "key": "JIS K7060",
+     "family": "JIS K7060",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "23.Rigid Plastics (unreinforced and\nreinforced rigid plastics,\nincluding high-modulus\ncomposites)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "− Compressive Testing",
+     "method": "− ASTM D695-23",
+     "standards": [
+      {
+       "raw": "ASTM D695-23",
+       "key": "ASTM D695",
+       "family": "ASTM D695",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D695",
+     "family": "ASTM D695",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "24.Metallic materials, Nonmetallic\nmaterials, Shafts, Fasteners",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "− Static and dynamic, torque\nstatic and dynamic, angle",
+     "method": "− WI-MPAD-MPF-062 based\non ISO 18338 : 2021",
+     "standards": [
+      {
+       "raw": "WI-MPAD-MPF-062",
+       "key": "IN-HOUSE WI-MPAD-MPF-062",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 18338 : 2021",
+       "key": "ISO 18338",
+       "family": "ISO 18338",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-MPAD-MPF-062",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 18338",
+     "family": "ISO 18338",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "25.Rigid Plastics",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "− Puncture impact test\n650J/15kN\n• Maximum force\n• Deflection at maximum\nforce\n• Energy to maximum force\n• Puncture energy\n• Puncture deflection\n• Type of failure\n• Fore-defection or force-\ntime curve",
+     "method": "− ISO 6603-2:2023",
+     "standards": [
+      {
+       "raw": "ISO 6603-2:2023",
+       "key": "ISO 6603-2",
+       "family": "ISO 6603",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 6603-2",
+     "family": "ISO 6603",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "26.Metallic coating",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "− Measurement of coating\nthickness -Scanning electron\nmicroscope method",
+     "method": "− ISO 9220: 2022",
+     "standards": [
+      {
+       "raw": "ISO 9220: 2022",
+       "key": "ISO 9220",
+       "family": "ISO 9220",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 9220",
+     "family": "ISO 9220",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Medical materials and medical devices field)",
+   "product": "1. เหล็กดามกระดูก\n(Metallic Bone plate)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "− การดัดโค้งแบบรอบเดี่ยว\n(Single Cycle Bend Testing)",
+     "method": "− ASTM F382-2017 Annex A1",
+     "standards": [
+      {
+       "raw": "ASTM F382-2017",
+       "key": "ASTM F382",
+       "family": "ASTM F382",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "− การทดสอบความล้าแบบการดัดโค้ง\n(Bending Fatigue Testing)",
+     "method": "− ASTM F382-2017 Annex A2",
+     "standards": [
+      {
+       "raw": "ASTM F382-2017",
+       "key": "ASTM F382",
+       "family": "ASTM F382",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM F382",
+     "family": "ASTM F382",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Medical materials and medical devices field)",
+   "product": "2. หน้ากากใช้ครั้งเดียว\n(Single-use mask)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "− การทดสอบการลามไฟ\n(Flammability test)",
+     "method": "− มอก 2480-2562\n(TIS 2480-2562 (2019))",
+     "standards": [
+      {
+       "raw": "มอก 2480-2562 | TIS 2480-2562 (2019)",
+       "key": "TIS 2480",
+       "family": "TIS 2480",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2480",
+     "family": "TIS 2480",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Medical materials and medical devices field)",
+   "product": "3. หมุดเกลียวโลหะยึดกระดูกในทาง\nการแพทย์\n(Medical bone screws)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "− การทดสอบแรงบิด\n(Driving torque)",
+     "method": "− ASTM F543-17 Annex 2",
+     "standards": [
+      {
+       "raw": "ASTM F543-17",
+       "key": "ASTM F543",
+       "family": "ASTM F543",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "− การทดสอบความแข็งแรงดึงตาม\nแนวของหมุดเกลียวโลหะยึด\nกระดูกในทางการแพทย์\n(Test method for determining the axial\npullout strength of medical Bone\nscrews)",
+     "method": "− ASTM F543-17 Annex 3",
+     "standards": [
+      {
+       "raw": "ASTM F543-17",
+       "key": "ASTM F543",
+       "family": "ASTM F543",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM F543",
+     "family": "ASTM F543",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Medical materials and medical devices field)",
+   "product": "4. Flexible Cellular Materials",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "− Test B1-Indentation force\ndeflection test – Specified\nDeflection (IFD)",
+     "method": "− ASTM D3574-17",
+     "standards": [
+      {
+       "raw": "ASTM D3574-17",
+       "key": "ASTM D3574",
+       "family": "ASTM D3574",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D3574",
+     "family": "ASTM D3574",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Medical materials and medical devices field)",
+   "product": "5. Metallic Materials",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "− Tension Testing",
+     "method": "− ASTM E8/E8M-24",
+     "standards": [
+      {
+       "raw": "ASTM E8/E8M-24",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "1. พลาสติกสลายตัวได้\n(Specifications for compostable\nplastics)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "− ข้อกำหนดพลาสติกสลายตัวได้\n(Compostable plastics)",
+     "method": "− มอก. 17088 - 2562\n(TIS 17088 - 2562 (2019))\n− ISO 17088 : 2012",
+     "standards": [
+      {
+       "raw": "มอก. 17088 - 2562 | TIS 17088 - 2562 (2019)",
+       "key": "TIS 17088",
+       "family": "TIS 17088",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 17088 : 2012",
+       "key": "ISO 17088",
+       "family": "ISO 17088",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "− การแตกสลายทางชีวภาพแบบใช้\nออกซิเจนในขั้นสุดท้าย\n(Ultimate aerobic biodegradation)",
+     "method": "− ISO 17088 : 2012\nclause 6.3 refer to\nISO 14855 - 1 : 2012",
+     "standards": [
+      {
+       "raw": "ISO 17088 : 2012",
+       "key": "ISO 17088",
+       "family": "ISO 17088",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 14855",
+       "key": "ISO 14855",
+       "family": "ISO 14855",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "− การแตกเป็นส่วนระหว่างการหมัก\n(Disintegration during composting)",
+     "method": "− ISO 17088 : 2012\nclause 6.2 refer to\nISO 16929 : 2021",
+     "standards": [
+      {
+       "raw": "ISO 17088 : 2012",
+       "key": "ISO 17088",
+       "family": "ISO 17088",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16929 : 2021",
+       "key": "ISO 16929",
+       "family": "ISO 16929",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "− การไม่เกิดผลเสียต่อความสามารถ\nของปุ๋ยหมักที่ได้ในการช่วยให้พืช\nเติบโต\n(No adverse effect on ability of compost\nto support plant growth)",
+     "method": "− ISO 17088 : 2012\nclause 6.4.4 refer to\nEN 13432: 2000 Annex E\nand OECD guideline 208:\n2006",
+     "standards": [
+      {
+       "raw": "ISO 17088 : 2012",
+       "key": "ISO 17088",
+       "family": "ISO 17088",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 13432: 2000",
+       "key": "EN 13432",
+       "family": "EN 13432",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 17088",
+     "family": "TIS 17088",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 17088",
+     "family": "ISO 17088",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 14855",
+     "family": "ISO 14855",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 16929",
+     "family": "ISO 16929",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "EN 13432",
+     "family": "EN 13432",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "2. วัสดุพลาสติก\n(Plastic materials)",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "− การแตกสลายทางชีวภาพแบบใช้\nอากาศในน้ำทะเล\n(Aerobic biodegradation in marine)",
+     "method": "− WI-MPAD-MBT-048 based\non ASTM D6691:2017 and\nISO 9408 : 1999",
+     "standards": [
+      {
+       "raw": "WI-MPAD-MBT-048",
+       "key": "IN-HOUSE WI-MPAD-MBT-048",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D6691:2017",
+       "key": "ASTM D6691",
+       "family": "ASTM D6691",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 9408 : 1999",
+       "key": "ISO 9408",
+       "family": "ISO 9408",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-MPAD-MBT-048",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6691",
+     "family": "ASTM D6691",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 9408",
+     "family": "ISO 9408",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "− Polypropylene",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "− การแตกสลายทางชีวภาพขั้น\nสุดท้ายแบบใช้ออกซิเจนในดิน\n(Ultimate aerobic biodegradation in soil)",
+     "method": "− WI-MPAD-MBT-051 based\non ISO 17556: 2019",
+     "standards": [
+      {
+       "raw": "WI-MPAD-MBT-051",
+       "key": "IN-HOUSE WI-MPAD-MBT-051",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 17556: 2019",
+       "key": "ISO 17556",
+       "family": "ISO 17556",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-MPAD-MBT-051",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 17556",
+     "family": "ISO 17556",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "3. ผลิตภัณฑ์ดูแลร่างกาย และ\nผลิตภัณฑ์ทำความสะอาด\n(Personal care products and Cleaning\nproducts)",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "− การแตกสลายทางชีวภาพของ\nสารเคมีในตัวกลางที่เป็นน้ำแบบมี\nอากาศ\n(Ready biodegradability of chemical\nsubstance in an aerobic aqueous\nmedium)",
+     "method": "− OECD 301 A (DOC Die -\naway test): Adopted by the\nCouncil on 17th July 1992",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "− OECD 301 A (DOC Die -\naway test): Adopted by the\nCouncil on 17th July 1992",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "− การแตกสลายทางชีวภาพของ\nสารเคมีในตัวกลางที่เป็นน้ำแบบมี\nอากาศ\n(Ready biodegradability of chemical\nsubstance in an aerobic aqueous\nmedium)",
+     "method": "− OECD 301 F (Manometric\nRespirometry) : Adopted\nby the Council on\n17th July 1992",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "− OECD 301 F (Manometric\nRespirometry) : Adopted\nby the Council on\n17th July 1992",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "− การแตกสลายทางชีวภาพของ\nสารเคมีในน้ำทะเลแบบมีอากาศ\n(Biodegradability of chemical substance\nin an aerobic seawater)",
+     "method": "− OECD 306 (Closed bottle\nmethod): Adopted by the\nCouncil on 17th July 1992",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "− OECD 306 (Closed bottle\nmethod): Adopted by the\nCouncil on 17th July 1992",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

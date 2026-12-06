@@ -1,0 +1,398 @@
+{
+ "id": 1106,
+ "type": "testing",
+ "accreditation_no": "1840",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-256/xvaQZX3kNv-date_time20260302_020350..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-256/xvaQZX3kNv-date_time20260302_020350..pdf",
+  "sha256": "c0cdec62f2a1397e8f86141f756352ec9d96efbecb42a374d47c8d6eacfcae62",
+  "bytes": 309512
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0022",
+  "accreditation_no": "1840",
+  "issue_no": "1",
+  "valid_from": "24 กุมภาพันธ์ พ.ศ. 2569",
+  "valid_to": "23 กุมภาพันธ์ พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Cooler",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Cooler master specification",
+     "method": "- Standard Method:\nIC-SP-115\n(Rev. 17-Aug-2015)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method:\nIC-SP-115\n(Rev. 17-Aug-2015)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Condenser blockage – Cooler",
+     "method": "- Standard Method:\nSM-PR-5010\n(Rev. 21-Nov-2014)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method:\nSM-PR-5010\n(Rev. 21-Nov-2014)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Door opening – Cooler",
+     "method": "- Standard Method:\nSM-PR-5020\n(Rev. 21-Nov-2014)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method:\nSM-PR-5020\n(Rev. 21-Nov-2014)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Shelf deflection test",
+     "method": "- Standard Method:\nIC-SP-115\n(Rev. 17-Aug-2015)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method:\nIC-SP-115\n(Rev. 17-Aug-2015)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Energy utilization",
+     "method": "- Standard Method:\nSM-PR-5040\n(Rev. 21-Nov-2014)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method:\nSM-PR-5040\n(Rev. 21-Nov-2014)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Evaporator freeze-up – Cooler",
+     "method": "- Standard Method:\nSM-PR-5050\n(Rev. 21-Nov-2014)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method:\nSM-PR-5050\n(Rev. 21-Nov-2014)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Loading and thermocouple\nplacement",
+     "method": "- Standard Method:\nSM-PR-5060\n(Rev. 21-Nov-2014)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method:\nSM-PR-5060\n(Rev. 21-Nov-2014)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Half reload recovery – Cooler",
+     "method": "- Standard Method:\nSM-PR-5070\n(Rev. 21-Nov-2014)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method:\nSM-PR-5070\n(Rev. 21-Nov-2014)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Initial pull-down – Cooler",
+     "method": "- Standard Method:\nSM-PR-5080\n(Rev. 21-Nov-2014)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method:\nSM-PR-5080\n(Rev. 21-Nov-2014)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Equipment setup",
+     "method": "- Standard Method:\nSM-PR-5090\n(Rev. 21-Nov-2014)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method:\nSM-PR-5090\n(Rev. 21-Nov-2014)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Equipment inspection and\nfunction",
+     "method": "- Standard Method:\nSM-PR-5095\n(Rev. 14-Jun-2013)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method:\nSM-PR-5095\n(Rev. 14-Jun-2013)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Voltage – Cooler",
+     "method": "- Standard Method:\nSM-PR-5100\n(Rev. 15-Jun-2015)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method:\nSM-PR-5100\n(Rev. 15-Jun-2015)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Lighting intensity – Cooler",
+     "method": "- Standard Method:\nSM-PR-5130\n(Rev. 17-Aug-2015)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method:\nSM-PR-5130\n(Rev. 17-Aug-2015)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Energy consumption for cooler\nequipped with emd",
+     "method": "- Standard Method:\nSM-PR-6000\n(Rev. 28-Jun-2024)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method:\nSM-PR-6000\n(Rev. 28-Jun-2024)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Setup and function checks",
+     "method": "- Standard Method: TM-C-01\n(Rev. 2.0 Jan-2025)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method: TM-C-01\n(Rev. 2.0 Jan-2025)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Full-load pull down test",
+     "method": "- Standard Method: TM-C-02\n(Rev. 2.0 Jan-2025)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method: TM-C-02\n(Rev. 2.0 Jan-2025)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Half-reload pull down test",
+     "method": "- Standard Method: TM-C-03\n(Rev. 2.0 Jan-2025)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method: TM-C-03\n(Rev. 2.0 Jan-2025)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Energy consumption test",
+     "method": "- Standard Method: TM-C-04A\n(Rev. 2.0 Jan-2025)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method: TM-C-04A\n(Rev. 2.0 Jan-2025)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Shelf strength test",
+     "method": "- Standard Method: TM-C-05\n(Rev. 2.0 Jan-2025)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method: TM-C-05\n(Rev. 2.0 Jan-2025)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Product illumination test",
+     "method": "- Standard Method: TM-C-06\n(Rev. 2.0 Jan-2025)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method: TM-C-06\n(Rev. 2.0 Jan-2025)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Door-opening test",
+     "method": "- Standard Method: TM-C-07\n(Rev. 2.0 Jan-2025)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method: TM-C-07\n(Rev. 2.0 Jan-2025)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Condenser blockage test",
+     "method": "- Standard Method: TM-C-08\n(Rev. 2.0 Jan-2025)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method: TM-C-08\n(Rev. 2.0 Jan-2025)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Evaporator freeze-up test",
+     "method": "- Standard Method: TM-C-09\n(Rev. 2.0 Jan-2025)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method: TM-C-09\n(Rev. 2.0 Jan-2025)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Noise level test",
+     "method": "- Standard Method: TM-C-10\n(Rev. 2.0 Jan-2025)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method: TM-C-10\n(Rev. 2.0 Jan-2025)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Voltage variation test",
+     "method": "- Standard Method: TM-C-11\n(Rev. 2.0 Jan-2025)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method: TM-C-11\n(Rev. 2.0 Jan-2025)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Door reliability test",
+     "method": "- Standard Method: TM-C-13\n(Rev. 2.0 Jan-2025)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method: TM-C-13\n(Rev. 2.0 Jan-2025)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

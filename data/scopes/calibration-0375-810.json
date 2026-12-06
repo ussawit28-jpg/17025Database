@@ -1,0 +1,187 @@
+{
+ "id": 810,
+ "type": "calibration",
+ "accreditation_no": "0375",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-682/hj0p6FpDAP-date_time20260302_030334.pdf/Calibration 0375 Issued no.2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-682/hj0p6FpDAP-date_time20260302_030334.pdf/Calibration 0375 Issued no.2.pdf",
+  "sha256": "6911d37d5dc49f2ee48f10c57bd347d9d1d634587b525a4625fef7f32d6b0efa",
+  "bytes": 168077
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0057",
+  "accreditation_no": "0375",
+  "issue_no": "2",
+  "valid_from": "30 พฤศจิกายน พ.ศ. 2566",
+  "valid_to": "8 กันยายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "แรงบิด (Torque)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Hand torque tools\nTorque screw driver\nType I, Type II\n0.6 N·m to 1 N·m\n> 1 N·m to 10 N·m\nTorque Wrench\nType I, Type II\n1 N·m to 100 N·m\n> 100 N·m to 1 000 N·m",
+     "cmc": "5.5 %\n3.5 %\n2.0 %\n1.3 %",
+     "method": "ISO 6789 : 2017\nISO 6789 : 2003,\nISO 6789 : 2017",
+     "lines": [
+      [
+       "Hand torque tools",
+       "",
+       ""
+      ],
+      [
+       "Torque screw driver",
+       "",
+       "ISO 6789 : 2017"
+      ],
+      [
+       "Type I, Type II",
+       "",
+       ""
+      ],
+      [
+       "0.6 N·m to 1 N·m",
+       "5.5 %",
+       ""
+      ],
+      [
+       "> 1 N·m to 10 N·m",
+       "3.5 %",
+       ""
+      ],
+      [
+       "Torque Wrench",
+       "",
+       "ISO 6789 : 2003,"
+      ],
+      [
+       "Type I, Type II",
+       "",
+       "ISO 6789 : 2017"
+      ],
+      [
+       "1 N·m to 100 N·m",
+       "2.0 %",
+       ""
+      ],
+      [
+       "> 100 N·m to 1 000 N·m",
+       "1.3 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 6789 : 2017 | ISO 6789 : 2003",
+       "key": "ISO 6789",
+       "family": "ISO 6789",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Hand torque tools\nElectric Tool\n0.5 N·m to 50 N·m\n> 50 N·m to 1 250 N·m",
+     "cmc": "1.8 %\n1.0 %",
+     "method": "Comparison measurement\nwith standard torque\ntransducers",
+     "lines": [
+      [
+       "Hand torque tools",
+       "",
+       ""
+      ],
+      [
+       "Electric Tool",
+       "",
+       "Comparison measurement"
+      ],
+      [
+       "0.5 N·m to 50 N·m",
+       "1.8 %",
+       "with standard torque"
+      ],
+      [
+       "> 50 N·m to 1 250 N·m",
+       "1.0 %",
+       "transducers"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison measurement\nwith standard torque\ntransducers",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Hand torque tools\nElectric Tool\n0.5 N·m to 50 N·m\n> 50 N·m to 1 250 N·m",
+     "cmc": "1.8 %\n1.0 %",
+     "method": "Comparison measurement\nwith standard torque\ntransducers",
+     "lines": [
+      [
+       "Hand torque tools",
+       "",
+       ""
+      ],
+      [
+       "Electric Tool",
+       "",
+       "Comparison measurement"
+      ],
+      [
+       "0.5 N·m to 50 N·m",
+       "1.8 %",
+       "with standard torque"
+      ],
+      [
+       "> 50 N·m to 1 250 N·m",
+       "1.0 %",
+       "transducers"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison measurement\nwith standard torque\ntransducers",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 6789",
+     "family": "ISO 6789",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

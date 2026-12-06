@@ -1,0 +1,158 @@
+{
+ "id": 745,
+ "type": "testing",
+ "accreditation_no": "1722",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-182/DCNWQtc1xV-date_time20230926_100917..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-182/DCNWQtc1xV-date_time20230926_100917..pdf",
+  "sha256": "f64be5d23c73697507f06a5c3982d6af5fe7c261b985b4e6d9f1d69610453fee",
+  "bytes": 129217
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0284",
+  "accreditation_no": "1722",
+  "issue_no": "1",
+  "valid_from": "19 กันยายน พ.ศ. 2566",
+  "valid_to": "18 กันยายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เครื่องปรับอากาศสำหรับห้อง\n(Room air conditioners)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ประสิทธิภาพพลังงาน\n(Energy efficiency)",
+     "method": "- มอก. 2134-2553\n(TIS 2134-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 2134-2553 | TIS 2134-2553 (2010)",
+       "key": "TIS 2134",
+       "family": "TIS 2134",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "method": "- ข้อกำหนดโครงการฉลากประหยัดไฟฟ้า\nเบอร์ 5 เครื่องปรับอากาศ EGAT AC\ned.2/07-2020\n(EGAT’s Energy efficiency label No.5 program\nregulations: Air conditioners, EGAT AC\ned.2/07-2020)",
+     "standards": [
+      {
+       "raw": "EGAT AC\ned.2",
+       "key": "EGAT AC",
+       "family": "EGAT AC",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "method": "- ข้อกำหนดโครงการฉลากประหยัดไฟฟ้า\nเบอร์ 5 เครื่องปรับอากาศ EGAT AC\ned.3/08-2022\n(EGAT’s Energy efficiency label No.5 program\nregulations: Air conditioners, EGAT AC\ned.3/08-2022)",
+     "standards": [
+      {
+       "raw": "EGAT AC\ned.3",
+       "key": "EGAT AC",
+       "family": "EGAT AC",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2134",
+     "family": "TIS 2134",
+     "role": "หลัก"
+    },
+    {
+     "key": "EGAT AC",
+     "family": "EGAT AC",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. เครื่องปรับอากาศแบบระบาย\nความร้อนด้วยอากาศและปั๊ม\nความร้อนแบบอากาศสู่อากาศ\n(Air-cooled air conditioners and\nair-to-air heat pumps)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(full test)",
+     "method": "- มอก. 2714 เล่ม 1-2558\n(TIS 2714 Part 1-2558 (2015))\n- ISO 16358-1 Edition 1.0: 2013",
+     "standards": [
+      {
+       "raw": "มอก. 2714 เล่ม 1-2558 | TIS 2714 Part 1-2558 (2015)",
+       "key": "TIS 2714-1",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16358-1 Edition 1.0: 2013",
+       "key": "ISO 16358-1",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2714-1",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16358-1",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. เครื่องปรับอากาศและปั๊มความ\nร้อน-แบบไม่มีท่อส่งลม\n(Non-ducted air conditioners and heat\npumps)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Cooling capacity test",
+     "method": "- มอก. 2710-2558\n(TIS 2710-2558 (2015))\n- ISO 5151: 2010\n- ISO 5151: 2017",
+     "standards": [
+      {
+       "raw": "มอก. 2710-2558 | TIS 2710-2558 (2015)",
+       "key": "TIS 2710",
+       "family": "TIS 2710",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 5151: 2010 | ISO 5151: 2017",
+       "key": "ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2710",
+     "family": "TIS 2710",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

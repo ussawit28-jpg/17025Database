@@ -1,0 +1,143 @@
+{
+ "id": 1104,
+ "type": "testing",
+ "accreditation_no": "1838",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-097/uGM9J5BySx-date_time20260226_110249..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-097/uGM9J5BySx-date_time20260226_110249..pdf",
+  "sha256": "600cd771cca0c4febdbd3f3f10b654d8765311856f22f22f3afff94215eaa340",
+  "bytes": 167470
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0020",
+  "accreditation_no": "1838",
+  "issue_no": "1",
+  "valid_from": "26 มกราคม พ.ศ. 2569",
+  "valid_to": "25 มกราคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายางและผลิตภัณฑ์ยาง (rubber and rubber products field)",
+   "product": "น้ำยางข้น\n(concentrated rubber latex)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Total solids content at 70 °C\n58.00 % by mass fraction to\n64.00 % by mass fraction",
+     "method": "- ISO 124:2014 clause 6.2",
+     "standards": [
+      {
+       "raw": "ISO 124:2014",
+       "key": "ISO 124",
+       "family": "ISO 124",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Dry rubber content\n57.00 % by mass to\n63.00 % by mass",
+     "method": "- ISO 126:2005",
+     "standards": [
+      {
+       "raw": "ISO 126:2005",
+       "key": "ISO 126",
+       "family": "ISO 126",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ของแข็งที่ไม่ใช่ยาง\n(Non-rubber solids)\nร้อยละโดยน้ำหนัก ไม่เกิน 1.7\n(% by weight not exceeding 1.7)",
+     "method": "- มอก. 980–2552\n(TIS 980–2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 980–2552 | TIS 980–2552 (2009)",
+       "key": "TIS 980",
+       "family": "TIS 980",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Alkalinity (NH3)\n0.20 % by mass to\n0.70 % by mass",
+     "method": "- ISO 125:2020",
+     "standards": [
+      {
+       "raw": "ISO 125:2020",
+       "key": "ISO 125",
+       "family": "ISO 125",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Potassium hydroxide\n(KOH number)\n0.50 to 0.80",
+     "method": "- ISO 127:2018",
+     "standards": [
+      {
+       "raw": "ISO 127:2018",
+       "key": "ISO 127",
+       "family": "ISO 127",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- pH\n8.0 to 11.0",
+     "method": "- ISO 976:2013",
+     "standards": [
+      {
+       "raw": "ISO 976:2013",
+       "key": "ISO 976",
+       "family": "ISO 976",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 124",
+     "family": "ISO 124",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 126",
+     "family": "ISO 126",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 980",
+     "family": "TIS 980",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 125",
+     "family": "ISO 125",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 127",
+     "family": "ISO 127",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 976",
+     "family": "ISO 976",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

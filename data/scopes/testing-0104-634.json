@@ -1,0 +1,400 @@
+{
+ "id": 634,
+ "type": "testing",
+ "accreditation_no": "0104",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-431/z9HVu6lDHU-date_time20250617_100605.pdf/วาระที่ 55-9 การไฟฟ้าฝ่ายผลิตแห่งประเทศไทย ฝ่ายวางแผนและบริหารเหมืองแม่เมาะ-signed.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-431/z9HVu6lDHU-date_time20250617_100605.pdf/วาระที่ 55-9 การไฟฟ้าฝ่ายผลิตแห่งประเทศไทย ฝ่ายวางแผนและบริหารเหมืองแม่เมาะ-signed.pdf",
+  "sha256": "787cf5d44f71950d91629ced83c861b384a2c088da904f7da3c0080f4fa23fd5",
+  "bytes": 173439
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0208",
+  "accreditation_no": "0104",
+  "issue_no": "4",
+  "valid_from": "26 พฤษภาคม พ.ศ. 2568",
+  "valid_to": "22 มีนาคม 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. น้ำมันหล่อลื่น\n(Lubrication Oils)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Kinematic viscosity\n• at 40 ºC\n6 mm2/s to 310 mm2/s",
+     "method": "- ASTM D445-21•1",
+     "standards": [
+      {
+       "raw": "ASTM D445-21",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• at 100 ºC\n2 mm2/s to 33 mm2/s",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Viscosity Index\n(calculated from kinematic\nviscosity at 40 ºC and 100 ºC)",
+     "method": "- ASTM D2270-10\n(reapproved 2016)",
+     "standards": [
+      {
+       "raw": "ASTM D2270-10\n(reapproved 2016)",
+       "key": "ASTM D2270",
+       "family": "ASTM D2270",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Flash Point\n100 ºC to 250 ºC",
+     "method": "- ASTM D93-20\n(procedure A)",
+     "standards": [
+      {
+       "raw": "ASTM D93-20",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2270",
+     "family": "ASTM D2270",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "2. ถ่านหิน\n(Coal)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Sulfur\n0.23 % by weight to\n5.79 % by weight",
+     "method": "- ASTM D4239-18 •1\n(method A)",
+     "standards": [
+      {
+       "raw": "ASTM D4239-18",
+       "key": "ASTM D4239",
+       "family": "ASTM D4239",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Gross calorific value\n19.48 MJ/Kg to 30.65 MJ/Kg\n( 4654 cal/g to 7321 cal/g)",
+     "method": "- ASTM D5865/D5865M-19",
+     "standards": [
+      {
+       "raw": "ASTM D5865/D5865M-19",
+       "key": "ASTM D5865",
+       "family": "ASTM D5865",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Moisture\n% by weight",
+     "method": "- ASTM D7582-15",
+     "standards": [
+      {
+       "raw": "ASTM D7582-15",
+       "key": "ASTM D7582",
+       "family": "ASTM D7582",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Ash\n4.89 % by weight to\n9.16 % by weight",
+     "method": "- ASTM D7582-15",
+     "standards": [
+      {
+       "raw": "ASTM D7582-15",
+       "key": "ASTM D7582",
+       "family": "ASTM D7582",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4239",
+     "family": "ASTM D4239",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5865",
+     "family": "ASTM D5865",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D7582",
+     "family": "ASTM D7582",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "2. ถ่านหิน (Coal)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Volatile matter\n19.31 % by weight to\n39.19 % by weight",
+     "method": "- ASTM D7582-15",
+     "standards": [
+      {
+       "raw": "ASTM D7582-15",
+       "key": "ASTM D7582",
+       "family": "ASTM D7582",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Fixed carbon\n% by weight",
+     "method": "- ASTM D7582-15",
+     "standards": [
+      {
+       "raw": "ASTM D7582-15",
+       "key": "ASTM D7582",
+       "family": "ASTM D7582",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total moisture\n% by weight",
+     "method": "- ASTM D3302/D3302 M-19",
+     "standards": [
+      {
+       "raw": "ASTM D3302/D3302",
+       "key": "ASTM D3302",
+       "family": "ASTM D3302",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Carbon\n66.39 % by weight to\n81.99 % by weight",
+     "method": "- ASTM D5373-21 (method A)",
+     "standards": [
+      {
+       "raw": "ASTM D5373-21",
+       "key": "ASTM D5373",
+       "family": "ASTM D5373",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Hydrogen\n4.21 % by weight to\n4.95 % by weight",
+     "method": "- ASTM D5373-21 (method A)",
+     "standards": [
+      {
+       "raw": "ASTM D5373-21",
+       "key": "ASTM D5373",
+       "family": "ASTM D5373",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Nitrogen\n0.99 % by weight to\n1.55 % by weight",
+     "method": "- ASTM D5373-21 (method A)",
+     "standards": [
+      {
+       "raw": "ASTM D5373-21",
+       "key": "ASTM D5373",
+       "family": "ASTM D5373",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Oxygen\n% by weight",
+     "method": "- ASTM D3176-15",
+     "standards": [
+      {
+       "raw": "ASTM D3176-15",
+       "key": "ASTM D3176",
+       "family": "ASTM D3176",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D7582",
+     "family": "ASTM D7582",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3302",
+     "family": "ASTM D3302",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5373",
+     "family": "ASTM D5373",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3176",
+     "family": "ASTM D3176",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำและน้ำเสีย\n(Water and Wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Conductivity\n84 µS/cm to 12880 µS/cm",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2510 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2510 B",
+       "key": "APHA 2510B",
+       "family": "APHA 2510",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2510B",
+     "family": "APHA 2510",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำและน้ำเสีย (Water and Wastewater)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- pH\n4.0 to 9.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500 H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500 H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Total Dissolved Solids (TDS)\n200 mg/l to 2000 mg/l",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Total Suspended Solid (TSS)\n20 mg/l to 100 mg/l",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Arsenic\n5 ppb to 100 ppb",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 3030 K\nand part 3125 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 3030 K\na",
+       "key": "APHA 3030KA",
+       "family": "APHA 3030",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 3030KA",
+     "family": "APHA 3030",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

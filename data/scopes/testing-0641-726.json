@@ -1,0 +1,517 @@
+{
+ "id": 726,
+ "type": "testing",
+ "accreditation_no": "0641",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-187/KgFC45tpzm-date_time20230918_020915..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-187/KgFC45tpzm-date_time20230918_020915..pdf",
+  "sha256": "8a5a731cd8fbbd47eb11cd12ab33b7caef8da1a15a4b13977440d2853885f3c5",
+  "bytes": 118201
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0263",
+  "accreditation_no": "0641",
+  "issue_no": "3",
+  "valid_from": "29 สิงหาคม พ.ศ. 2566",
+  "valid_to": "16 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กกล้าทรงแบนรีดเย็นเคลือบ\nสังกะสีโดยกรรมวิธีจุ่มร้อน\n(Hot-Dip Zinc-Coated Cold Reduced\nFlat Steel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเค้นคราก\n(Yield strength)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 50-2565 อ้างถึง\nมอก. 2172 เล่ม 1-2565\n(TIS 50-2565 (2022) refer to\nTIS 2172 Part 1-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 50-2565 | TIS 50-2565 (2022)",
+       "key": "TIS 50",
+       "family": "TIS 50",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- มวลสังกะสีที่เคลือบ\n(Coating mass)",
+     "method": "- มอก. 50-2565\nภาคผนวก จ. การหาค่ามวลเคลือบ\nของเหล็กแผ่นเคลือบสังกะสีโดย\nวิธีกราวิเมตริก\n(TIS 50-2565 (2022)\nAppendix E Coating mass test of zinc-coated\nsteel by gravimetric method)",
+     "standards": [
+      {
+       "raw": "มอก. 50-2565 | TIS 50-2565 (2022)",
+       "key": "TIS 50",
+       "family": "TIS 50",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 50",
+     "family": "TIS 50",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กกล้าทรงแบนรีดเย็น\nสำหรับงานทั่วไปและงานดึงขึ้นรูป\n(Cold Reduced Flat Steel of\nCommercial and Drawing Qualities)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 2012-2558 อ้างถึง\nมอก. 2172 เล่ม 1-2565\n(TIS 2012-2558 (2015) refer to\nTIS 2172 Part 1-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 2012-2558 | TIS 2012-2558 (2015)",
+       "key": "TIS 2012",
+       "family": "TIS 2012",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2012",
+     "family": "TIS 2012",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. วัสดุโลหะ\n(Metallic Materials)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความเค้นครากบน\n(Upper yield stress)\n- ความเค้นครากล่าง\n(Lower yield stress)\n- ความเค้นพิสูจน์\n(Proof stress)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความยืดรวมขณะขาดเป็นร้อยละ\n(Percentage total extension at fracture)\n- ความยืดหลังจากขาดเป็นร้อยละ\n(Percentage extension after fracture)",
+     "method": "- มอก. 2172 เล่ม 1-2565\nการทดสอบที่อุณหภูมิห้อง\n(TIS 2172 Part 1-2565 (2022)\nMethod of test at room temperature)\n- AS 1391-2007\n- ISO 6892-1: 2019\n- JIS Z 2241: 2022",
+     "standards": [
+      {
+       "raw": "มอก. 2172 เล่ม 1-2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1391-2007",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1: 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241: 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1391",
+     "family": "AS 1391",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กกล้าทรงแบนเคลือบ\nอะลูมิเนียม 55% ผสมสังกะสี\nโดยกรรมวิธีจุ่มร้อน\n(Hot-Dip 55% Aluminium/Zinc-Coated\nFlat Steel)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความเค้นคราก\n(Yield Strength)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 2228-2565 อ้างถึง\nมอก. 2172 เล่ม 1-2565\n(TIS 2228-2565 (2022) refer to\nTIS 2172 Part 1-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 2228-2565 | TIS 2228-2565 (2022)",
+       "key": "TIS 2228",
+       "family": "TIS 2228",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- มวลสารที่เคลือบ\n(Coating mass)",
+     "method": "- มอก. 2228-2565\nข้อ 10.2.2.1 การหามวลเคลือบด้วย\nสารละลาย\n(TIS 2228-2565 (2022)\nClause 10.2.2.1 Determination of\ncoating mass with solution)",
+     "standards": [
+      {
+       "raw": "มอก. 2228-2565 | TIS 2228-2565 (2022)",
+       "key": "TIS 2228",
+       "family": "TIS 2228",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2228",
+     "family": "TIS 2228",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. เหล็กกล้าทรงแบนเคลือบสังกะสี\nผสมอะลูมิเนียม 5% ถึง 13%\nและแมกนีเซียม 2% ถึง 4%\nโดยกรรมวิธีจุ่มร้อน\n(Hot-Dip Zinc-5% to 13% Aluminium-\n2% to 4% Magnesium Alloy-Coated\nFlat Steel)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ความเค้นคราก\n(Yield strength)\n- ความเค้นพิสูจน์\n(Proof stress)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 2981-2562 อ้างถึง\nมอก. 2172 เล่ม 1-2565\n(TIS 2981-2562 (2019) refer to\nTIS 2172 Part 1-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 2981-2562 | TIS 2981-2562 (2019)",
+       "key": "TIS 2981",
+       "family": "TIS 2981",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- มวลสารเคลือบ\n(Coating mass)",
+     "method": "- มอก. 2981-2562\nภาคผนวก จ. การทดสอบหา\nมวลเคลือบโดยวิธีวัดด้วยการชั่งมวล\n(TIS 2981-2562 (2019)\nAppendix E Determination of coating mass\nby mass determination method)",
+     "standards": [
+      {
+       "raw": "มอก. 2981-2562 | TIS 2981-2562 (2019)",
+       "key": "TIS 2981",
+       "family": "TIS 2981",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2981",
+     "family": "TIS 2981",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. Cold-reduced carbon steel\nsheet and strip of commercial\nand drawing qualities",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Yield point\n- Proof stress\n- Tensile strength\n- Elongation",
+     "method": "- MS 2651: 2015 referred to\nISO 6892-1: 2019",
+     "standards": [
+      {
+       "raw": "MS 2651: 2015",
+       "key": "MS 2651",
+       "family": "MS 2651",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1: 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "MS 2651",
+     "family": "MS 2651",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "7. Continuous hot-dip metallic\ncoated steel sheet and strip -\nCoating of zinc alloyed with\naluminium and magnesium",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Yield stress\n- Lower yield stress\n- 0.2% offset proof stress\n- Tensile strength\n- Percentage elongation after\nfracture",
+     "method": "- MS 2657: 2016 referred to\nISO 6892-1: 2019",
+     "standards": [
+      {
+       "raw": "MS 2657: 2016",
+       "key": "MS 2657",
+       "family": "MS 2657",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1: 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "MS 2657",
+     "family": "MS 2657",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "8. แผ่นเหล็กมุงหลังคา\n(Roofing steel sheet)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ความทนละอองน้ำเกลือ\n(Salt spray resistance)\n- การรับแรง\n(Test load)\n• ระยะแอ่นตัว\n(deflection)\n• การรับแรงสูงสุด\n(Maximum test load)",
+     "method": "- มอก. 1128-2562\n(TIS 1128-2562 (2019))",
+     "standards": [
+      {
+       "raw": "มอก. 1128-2562 | TIS 1128-2562 (2019)",
+       "key": "TIS 1128",
+       "family": "TIS 1128",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1128",
+     "family": "TIS 1128",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "9. เหล็กกล้าทรงแบนรีดเย็นเคลือบ\nสังกะสี โดยกรรมวิธีจุ่มร้อนและ\nเคลือบสี\n(Prepainted Hot-Dip Zinc-Coated\nCold-Reduced Flat Steel)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ความทนละอองน้ำเกลือ\n(Salt spray resistance)",
+     "method": "- มอก. 2131-2559\n(TIS 2131-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 2131-2559 | TIS 2131-2559 (2016)",
+       "key": "TIS 2131",
+       "family": "TIS 2131",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "\\",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2131",
+     "family": "TIS 2131",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "10. เหล็กกล้าทรงแบนรีดเย็น\nเคลือบอะลูมิเนียม 55% ผสม\nสังกะสี โดยกรรมวิธีจุ่มร้อนและ\nเคลือบสี\n(Prepainted Hot-Dip 55% Aluminium/\nZinc-Coated Cold-Reduced Flat steel)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ความทนละอองน้ำเกลือ\n(Salt spray resistance)",
+     "method": "- มอก. 2753-2559\n(TIS 2753-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 2753-2559 | TIS 2753-2559 (2016)",
+       "key": "TIS 2753",
+       "family": "TIS 2753",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2753",
+     "family": "TIS 2753",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "11. Metals and coated metals",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Salt spray",
+     "method": "- ASTM B117-19\n- JIS Z 2371: 2015",
+     "standards": [
+      {
+       "raw": "ASTM B117-19",
+       "key": "ASTM B117",
+       "family": "ASTM B117",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2371: 2015",
+       "key": "JIS Z2371",
+       "family": "JIS Z2371",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM B117",
+     "family": "ASTM B117",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2371",
+     "family": "JIS Z2371",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "12. Painted and coated metals",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- QUV",
+     "method": "- ASTM G 154-23\n- ASTM D 2244-22",
+     "standards": [
+      {
+       "raw": "ASTM G 154-23",
+       "key": "ASTM G154",
+       "family": "ASTM G154",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D 2244-22",
+       "key": "ASTM D2244",
+       "family": "ASTM D2244",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM G154",
+     "family": "ASTM G154",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2244",
+     "family": "ASTM D2244",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

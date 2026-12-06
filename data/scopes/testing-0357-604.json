@@ -1,0 +1,260 @@
+{
+ "id": 604,
+ "type": "testing",
+ "accreditation_no": "0357",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_234/6HiifXnKPy-date_time20260320_020323.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_234/6HiifXnKPy-date_time20260320_020323.pdf",
+  "sha256": "152a25a2b49f565c02d257f5da0991663193fb50d570581ecfaa4875e54a2163",
+  "bytes": 234391
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0041",
+  "accreditation_no": "0649",
+  "issue_no": "4",
+  "valid_from": "24 กุมภาพันธ์ พ.ศ. 2569",
+  "valid_to": "11 ตุลาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. สายไฟฟ้าแรงดันสูงหุ้มด้วยฉนวน\nครอสลิงกด์พอลิเอทิลีน สำหรับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่\n60 กิโลโวลต์ ถึง 115 กิโลโวลต์\n(Power cables with XLPE insulated for\nrated voltage from 60 kV up to 115 kV)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การปล่อยประจุบางส่วน\n(Partial discharge test)\n- ความทนไฟฟ้าของสายไฟฟ้า\n(Voltage test of cables)\n- ความทนไฟฟ้าของเปลือก\n(Voltage test of sheath)",
+     "method": "- มอก. 2202-2547\n(TIS 2202-2547 (2004))",
+     "standards": [
+      {
+       "raw": "มอก. 2202-2547 | TIS 2202-2547 (2004)",
+       "key": "TIS 2202",
+       "family": "TIS 2202",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2202",
+     "family": "TIS 2202",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. สายไฟฟ้าแรงดันสูงหุ้มด้วยฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่\n1 กิโลโวลต์ ถึงไม่เกิน 30 กิโลโวลต์\n(Power cables with extruded insulation\nand their accessories for rated voltages\nfrom 1 kV (Um = 1.2 kV) up to 30 kV\n(Um = 36 kV))\n- เล่ม 2 สายไฟฟ้าใช้กับแรงดันไฟฟ้า\nที่กำหนดตั้งแต่ 6 kV ถึงไม่เกิน\n30 kV\n(Part 2 : Cables for rated voltages from 6 kV\n(Um = 7.2 kV) Up to 30 kV (Um = 36 kV))",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Electrical resistance of conductors\n- Partial discharge test\n- Voltage test\n- Insulation resistance measurement\nat ambient temperature\n- Insulation resistance measurement\nat maximum conductor temperature",
+     "method": "- มอก. 2143 เล่ม 2 -2567\n(TIS 2143- Part 2-2567 (2024))\n- IEC 60502-2 Edition 3.0:\n2014-02",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 2 -2567",
+       "key": "TIS 2143-2",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TIS 2143",
+       "key": "TIS 2143",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-2 Edition 3.0:\n2014-02",
+       "key": "IEC 60502-2",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2143-2",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2143",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60502-2",
+     "family": "IEC 60502",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. สายไฟฟ้าอากาศตัวนำอะลูมิเนียม\nหุ้มฉนวนและเปลือกครอสลิงกด์\nพอลิเอทิลีนสำหรับแรงดันไฟฟ้า\nที่กำหนด 25 กิโลโวลต์ และ\n35 กิโลโวลต์\n(Aluminium space aerial power cables\nwith XLPE insulated and sheathed for\nrated voltage 25 kV and 35 kV)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความต้านทานของตัวนำ\n(Conductor resistance)\n- ความทนไฟฟ้าของสายไฟ\n(Voltage test of cables)\n- ความต้านทานของฉนวน\n(Insulation resistance)",
+     "method": "- มอก. 2341-2564\n(TIS 2341-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 2341-2564 | TIS 2341-2564 (2021)",
+       "key": "TIS 2341",
+       "family": "TIS 2341",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2341",
+     "family": "TIS 2341",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. Self–supporting aerial cables\n(Twisted aerial cable) of rated\nvoltages 22 kV and 33 kV",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Measurement of electrical resistance\nof conductor\n- Partial discharge test\n- High-voltage test : A.C. voltage test\n- Insulation resistance test",
+     "method": "- PEA Specification No. :\nRCBL - 028/2548",
+     "standards": [
+      {
+       "raw": "PEA Specification No. :\nRCBL - 028",
+       "key": "PEA RCBL-028",
+       "family": "PEA RCBL-028",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RCBL-028",
+     "family": "PEA RCBL-028",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. ตัวนำลวดกลมตีเกลียวร่วมศูนย์กลาง\nสำหรับสายไฟฟ้าเหนือดิน\n(Round wire concentric lay overhead\nelectrical stranded conductors)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความต้านทานกระแสตรงของตัวนำ\n(Conductor DC resistance of wires)\n- แรงดึงขาดของลวด\n(Breaking strength of wires)",
+     "method": "- มอก. 85-2548\n(TIS 85-2548 (2005))",
+     "standards": [
+      {
+       "raw": "มอก. 85-2548 | TIS 85-2548 (2005)",
+       "key": "TIS 85",
+       "family": "TIS 85",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 85",
+     "family": "TIS 85",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. สายทองแดงตีเกลียวหุ้มฉนวน XLPE\nและเปลือกนอก PVC (Service drop)\n(LV cables with copper conductor, XLPE\ninsulation and PVC jacket (Service drop))",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Conductor DC resistance per unit\nlength\n- AC voltage tests\n- Insulation resistance",
+     "method": "- ANSI/ NEMA WC 70-2009/\nICEA S-95-658-2009",
+     "standards": [
+      {
+       "raw": "ANSI/ NEMA WC 70-2009",
+       "key": "ANSI/NEMA WC70",
+       "family": "ANSI/NEMA WC70",
+       "role": "หลัก",
+       "aliases": [
+        "NEMA WC70"
+       ]
+      },
+      {
+       "raw": "ICEA S-95-658-2009",
+       "key": "ICEA S-95-658",
+       "family": "ICEA S-95-658",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ANSI/NEMA WC70",
+     "family": "ANSI/NEMA WC70",
+     "role": "หลัก",
+     "aliases": [
+      "NEMA WC70"
+     ]
+    },
+    {
+     "key": "ICEA S-95-658",
+     "family": "ICEA S-95-658",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7. สายไฟฟ้าอะลูมิเนียมหุ้มด้วยฉนวน\nโพลิไวนิลคลอไรด์\n(PVC - insulated aluminium cables)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ความต้านทานกระแสตรงของตัวนำ\n(Conductor DC resistance)\n- ความทนไฟฟ้าของสายไฟ\n(Voltage test of cables)",
+     "method": "- มอก. 293-2541\n(TIS 293-2541 (1998))",
+     "standards": [
+      {
+       "raw": "มอก. 293-2541 | TIS 293-2541 (1998)",
+       "key": "TIS 293",
+       "family": "TIS 293",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 293",
+     "family": "TIS 293",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

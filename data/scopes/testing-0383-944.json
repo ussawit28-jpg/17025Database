@@ -1,0 +1,85 @@
+{
+ "id": 944,
+ "type": "testing",
+ "accreditation_no": "0383",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-760/s8HqFQpEhX-date_time20260804_090822.pdf/0383.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-760/s8HqFQpEhX-date_time20260804_090822.pdf/0383.pdf",
+  "sha256": "01b1a71bc96577803f242a352b8ff38b9966e40ba17b66cf38e672c07ce65412",
+  "bytes": 95623
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0181",
+  "accreditation_no": "0383",
+  "issue_no": "2",
+  "valid_from": "27 พฤษภาคม พ.ศ. 2567",
+  "valid_to": "14 มีนาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "",
+   "product": "1. สาขาอาหารและผลิตภัณฑ์อาหาร\n(Food and food products field)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "",
+   "product": "น้ำตาลทรายขาวบริสุทธิ์\n(Refined sugars)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- โพลาไรเซชัน\n(Polarisation)\no o\n99.50 Z ถึง 99.99 Z\n(99.50 °Z to 99.99 °Z)",
+     "method": "- ICUMSA GS 2/3-1 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 2/3-1 (2011)",
+       "key": "ICUMSA GS-2/3-1",
+       "family": "ICUMSA GS-2/3-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- สี\n(Colour)\nไม่เกิน 50 IU\n(not exceeding 50 IU)",
+     "method": "- ICUMSA GS 2/3-10 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS 2/3-10 (2011)",
+       "key": "ICUMSA GS-2/3-10",
+       "family": "ICUMSA GS-2/3-10",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2/3-1",
+     "family": "ICUMSA GS-2/3-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-10",
+     "family": "ICUMSA GS-2/3-10",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

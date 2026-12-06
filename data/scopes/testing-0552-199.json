@@ -1,0 +1,434 @@
+{
+ "id": 199,
+ "type": "testing",
+ "accreditation_no": "0552",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_236/b0EWiFzVPm-date_time20220407_010403.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_236/b0EWiFzVPm-date_time20220407_010403.pdf",
+  "sha256": "3122c5e553cda6ea32c6e6537d23c77eae6e03a33d6c03b77c7a73a40683f5ac",
+  "bytes": 81089
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0131",
+  "accreditation_no": "0552",
+  "issue_no": "1",
+  "valid_from": "25 มีนาคม พ.ศ. 2565",
+  "valid_to": "24 มีนาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เครื่องปรับอากาศและ\nปั๊มความร้อนแบบไม่มีท่อส่งลม\n(Non-ducted air conditioners and\nheat pumps)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2710-2558\n(TIS 2710-2558 (2015))\n- ISO 5151 : 2010\n- ISO 5151 : 2017\n- TCVN 6576 : 2013\n- MS ISO 5151 : 2012\n- GSO ISO 5151 : 2014\n- SASO 2681 : 2013",
+     "standards": [
+      {
+       "raw": "มอก. 2710-2558 | TIS 2710-2558 (2015)",
+       "key": "TIS 2710",
+       "family": "TIS 2710",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 5151 : 2010 | ISO 5151 : 2017",
+       "key": "ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TCVN 6576 : 2013",
+       "key": "TCVN 6576",
+       "family": "TCVN 6576",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS ISO 5151 : 2012",
+       "key": "MS ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 5151"
+       ]
+      },
+      {
+       "raw": "GSO ISO 5151 : 2014",
+       "key": "GSO ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 5151"
+       ]
+      },
+      {
+       "raw": "SASO 2681 : 2013",
+       "key": "SASO 2681",
+       "family": "SASO 2681",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2710",
+     "family": "TIS 2710",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก"
+    },
+    {
+     "key": "TCVN 6576",
+     "family": "TCVN 6576",
+     "role": "หลัก"
+    },
+    {
+     "key": "MS ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 5151"
+     ]
+    },
+    {
+     "key": "GSO ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 5151"
+     ]
+    },
+    {
+     "key": "SASO 2681",
+     "family": "SASO 2681",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. เครื่องปรับอากาศและ\nปั๊มความร้อนแบบมีท่อส่งลม\n(Ducted air-conditioners and air-to-\nair heat pumps)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2711-2558\n(TIS 2711-2558 (2015))\n- ISO 13253 : 1995\n- ISO 13253 : 2011\n- ISO 13253 : 2017\n- GSO ISO 13253 : 2009\n- SASO 2682 : 2013",
+     "standards": [
+      {
+       "raw": "มอก. 2711-2558 | TIS 2711-2558 (2015)",
+       "key": "TIS 2711",
+       "family": "TIS 2711",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 13253 : 1995 | ISO 13253 : 2011 | ISO 13253 : 2017",
+       "key": "ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO ISO 13253 : 2009",
+       "key": "GSO ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 13253"
+       ]
+      },
+      {
+       "raw": "SASO 2682 : 2013",
+       "key": "SASO 2682",
+       "family": "SASO 2682",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2711",
+     "family": "TIS 2711",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 13253"
+     ]
+    },
+    {
+     "key": "SASO 2682",
+     "family": "SASO 2682",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. เครื่องปรับอากาศระบบแบบ\nแยกส่วนหลายชุดและปั๊มความ\nร้อนแบบอากาศสู่อากาสระบบ\nแบบแยกส่วนหลายชุด\n(Multiple split-system air-\nconditioners and air-to-air heat\npumps)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2712-2558\n(TIS 2712-2558 (2015))\n- ISO 15042 : 2011\n- ISO 15042 : 2017",
+     "standards": [
+      {
+       "raw": "มอก. 2712-2558 | TIS 2712-2558 (2015)",
+       "key": "TIS 2712",
+       "family": "TIS 2712",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15042 : 2011 | ISO 15042 : 2017",
+       "key": "ISO 15042",
+       "family": "ISO 15042",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2712",
+     "family": "TIS 2712",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 15042",
+     "family": "ISO 15042",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. เครื่องปรับอากาศแบบระบาย\nความร้อนด้วยอากาศ และปั๊ม\nความร้อนแบบอากาศสู่อากาศ\n(Air-cooled air conditioners and air-\nto-air heat pumps)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2714 เล่ม 1-2558\n(TIS 2714 Part 1-2558 (2015))\n- มอก. 2714 เล่ม 2-2558\n(TIS 2714 Part 2-2558 (2015))\n- มอก. 2714 เล่ม 3-2558\n(TIS 2714 Part 3-2558 (2015))\n- ISO 16358-1 : 2013\n- ISO 16358-2 : 2013\n- ISO 16358-3 : 2013\n- TCVN 10273-1 : 2013\n- TCVN 10273-2 : 2013\n- TCVN 10273-3 : 2013\n- GSO ISO 16358-1 : 2016",
+     "standards": [
+      {
+       "raw": "มอก. 2714 เล่ม 1-2558 | TIS 2714 Part 1-2558 (2015)",
+       "key": "TIS 2714-1",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2714 เล่ม 2-2558 | TIS 2714 Part 2-2558 (2015)",
+       "key": "TIS 2714-2",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2714 เล่ม 3-2558 | TIS 2714 Part 3-2558 (2015)",
+       "key": "TIS 2714-3",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16358-1 : 2013",
+       "key": "ISO 16358-1",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16358-2 : 2013",
+       "key": "ISO 16358-2",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16358-3 : 2013",
+       "key": "ISO 16358-3",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TCVN 10273-1 : 2013",
+       "key": "TCVN 10273-1",
+       "family": "TCVN 10273-1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TCVN 10273-2 : 2013",
+       "key": "TCVN 10273-2",
+       "family": "TCVN 10273-2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TCVN 10273-3 : 2013",
+       "key": "TCVN 10273-3",
+       "family": "TCVN 10273-3",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO ISO 16358-1 : 2016",
+       "key": "GSO ISO 16358-1",
+       "family": "ISO 16358",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 16358-1"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2714-1",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2714-2",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2714-3",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16358-1",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16358-2",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16358-3",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    },
+    {
+     "key": "TCVN 10273-1",
+     "family": "TCVN 10273-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "TCVN 10273-2",
+     "family": "TCVN 10273-2",
+     "role": "หลัก"
+    },
+    {
+     "key": "TCVN 10273-3",
+     "family": "TCVN 10273-3",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO ISO 16358-1",
+     "family": "ISO 16358",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 16358-1"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. Air conditioners",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Energy labelling and minimum\nenergy performance requirement",
+     "method": "- ข้อกำหนดโครงการฉลาก\nประหยัดไฟฟ้าเบอร์ 5\nเครื่องปรับอากาศ พ.ศ. 2560,\nกฟผ.\n(EGAT’s label No.5 program\nAir conditioners, B.E. 2560 (2017))\n- TCVN 7830 : 2015\n- GUIDE ON MINIMUM\nENERGY PERFORMANCE\nSTANDARD REQUIREMENTS\nFOR AIR CONDITIONER WITH\nCOOLING CAPACITY ≤ 7.1 kW,\n2018, Energy Commission\n- Regulation of Minister of\nEnergy and Mineral\nResources of the republics\nof Indonesia No.57, 2017\n- DOE DC 2016-04-0005 PPR\n01 : AC : 2016 Annex B.1\n- QS SASO 2663 : 2015\n- SASO BAHRAIN 2663 : 2015\n- UAE.S 5010-1 : 2016\n- SASO 2663 : 2018\n- Code of Products 2018,\nEMSD",
+     "standards": [
+      {
+       "raw": "TCVN 7830 : 2015",
+       "key": "TCVN 7830",
+       "family": "TCVN 7830",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SASO 2663 : 2015 | SASO 2663 : 2018",
+       "key": "SASO 2663",
+       "family": "SASO 2663",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UAE.S 5010-1 : 2016",
+       "key": "UAE.S 5010-1",
+       "family": "UAE.S 5010",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ข้อกำหนดโครงการฉลาก\nประหยัดไฟฟ้าเบอร์ 5\nเครื่องปรับอากาศ พ.ศ. 2560,\nกฟผ.\n(EGAT’s label No.5 program\nAir conditioners, B.E. 2560 (2017))",
+       "kind": "description"
+      },
+      {
+       "text": "GUIDE ON MINIMUM\nENERGY PERFORMANCE\nSTANDARD REQUIREMENTS\nFOR AIR CONDITIONER WITH\nCOOLING CAPACITY ≤ 7.1 kW,\n2018, Energy Commission",
+       "kind": "description"
+      },
+      {
+       "text": "Regulation of Minister of\nEnergy and Mineral\nResources of the republics\nof Indonesia No.57, 2017",
+       "kind": "description"
+      },
+      {
+       "text": "DOE DC 2016-04-0005 PPR\n01 : AC : 2016 Annex B.1",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "SASO BAHRAIN 2663 : 2015",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "Code of Products 2018,\nEMSD",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TCVN 7830",
+     "family": "TCVN 7830",
+     "role": "หลัก"
+    },
+    {
+     "key": "SASO 2663",
+     "family": "SASO 2663",
+     "role": "หลัก"
+    },
+    {
+     "key": "UAE.S 5010-1",
+     "family": "UAE.S 5010",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

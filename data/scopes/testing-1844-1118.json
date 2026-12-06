@@ -1,0 +1,199 @@
+{
+ "id": 1118,
+ "type": "testing",
+ "accreditation_no": "1844",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-265/lv8HFQfa7w-date_time20260507_040530..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-265/lv8HFQfa7w-date_time20260507_040530..pdf",
+  "sha256": "c3e2f0a61f9c0476a63ae5d4efa1a7eee63b43d30dd5437a77988260bdd3c211",
+  "bytes": 192921
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0033",
+  "accreditation_no": "1844",
+  "issue_no": "1",
+  "valid_from": "31 มีนาคม พ.ศ. 2569",
+  "valid_to": "30 มีนาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. High-voltage distribution\nfuse cutouts\n− Rate maximum (design)\nvoltage: 27 kV r.m.s\n− Rate continuous current:\n100 A r.m.s\n− Rate interrupting current:\n12 kA r.m.s asymmetrical\n− Rate frequency: 50 Hz",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Power frequency dry\nwithstand voltage tests",
+     "method": "− IEEE Std C37.41-2000\n− IEEE Std C37.41™-2008\n− IEEE Std C37.41™-2016\n− IEEE Std C37.42™-2009\n− IEEE Std C37.42™-2016\n− PEA Specification no.:\nRPRO-012/2556 Rev.2\n− MEA SPEC.NO. 600: 02-2019",
+     "standards": [
+      {
+       "raw": "IEEE Std C37.41-2000",
+       "key": "IEEE C37.41",
+       "family": "IEEE C37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEEE Std C37.42",
+       "key": "IEEE C37.42",
+       "family": "IEEE C37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA Specification no.:\nRPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MEA SPEC.NO. 600: 02-2019",
+       "key": "MEA 600",
+       "family": "MEA 600",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Pressure tests for the fuse\nholder\n- Average of Zn coating\n- Dimensional test for the\nfuse holder\n- Mechanical strength\n(operation) test for the fuse\ncutouts",
+     "method": "− PEA Specification no.:\nRPRO-012/2556 Rev.2",
+     "standards": [
+      {
+       "raw": "PEA Specification no.:\nRPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEEE C37.41",
+     "family": "IEEE C37",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE C37.42",
+     "family": "IEEE C37",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RPRO-012",
+     "family": "PEA RPRO-012",
+     "role": "หลัก"
+    },
+    {
+     "key": "MEA 600",
+     "family": "MEA 600",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. High-voltage distribution\nfuse cutouts − Rate maximum (design)\nvoltage: 27 kV r.m.s\n− Rate continuous current:\n100 A r.m.s\n− Rate interrupting current:\n12 kA r.m.s asymmetrical\n− Rate frequency: 50 Hz",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบแรงกดของลูกถ้วย\nประกอบฟิวส์คัทเอาท์\n(Impact strength for fuse cutout)\n- การทดสอบปลด-สับ ฟิวส์คัทเอาท์\n(Manual operation test)",
+     "method": "− MEA SPEC.NO. 600: 02-\n2019",
+     "standards": [
+      {
+       "raw": "MEA SPEC.NO. 600: 02-\n2019",
+       "key": "MEA 600",
+       "family": "MEA 600",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "MEA 600",
+     "family": "MEA 600",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. High-voltage distribution\nfuse cutouts\n− Rate maximum (design)\nvoltage 38 kV r.m.s\n− Rate continuous current\n100 A r.m.s\n− Rate interrupting current\n9 kA r.m.s asymmetrical\n− Rate frequency 50 Hz",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Power frequency dry\nwithstand voltage tests",
+     "method": "− IEEE Std C37.41-2000\n− IEEE Std C37.41™-2008\n− IEEE Std C37.41™-2016\n− IEEE Std C37.42™-2009\n− IEEE Std C37.42™-2016\n− PEA Specification no.:\nRPRO-012/2556 Rev.2\n− MEA SPEC.NO. 600: 02-\n2019",
+     "standards": [
+      {
+       "raw": "IEEE Std C37.41-2000",
+       "key": "IEEE C37.41",
+       "family": "IEEE C37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEEE Std C37.42",
+       "key": "IEEE C37.42",
+       "family": "IEEE C37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA Specification no.:\nRPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MEA SPEC.NO. 600: 02-\n2019",
+       "key": "MEA 600",
+       "family": "MEA 600",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Pressure tests for the fuse\nholder\n- Average of Zn coating\n- Dimensional for the fuse holder\n- Mechanical strength\n(operation) test for the fuse\ncutouts",
+     "method": "− PEA Specification no.:\nRPRO-012/2556 Rev.2",
+     "standards": [
+      {
+       "raw": "PEA Specification no.:\nRPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEEE C37.41",
+     "family": "IEEE C37",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE C37.42",
+     "family": "IEEE C37",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RPRO-012",
+     "family": "PEA RPRO-012",
+     "role": "หลัก"
+    },
+    {
+     "key": "MEA 600",
+     "family": "MEA 600",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

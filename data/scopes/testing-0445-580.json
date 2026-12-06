@@ -1,0 +1,250 @@
+{
+ "id": 580,
+ "type": "testing",
+ "accreditation_no": "0445",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-033/YlMjh1pBMh-date_time20230405_020450..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-033/YlMjh1pBMh-date_time20230405_020450..pdf",
+  "sha256": "a090d8a22c7b40005f5e1e33eecad7facf88f04b4e277b771331fc9e8aa42643",
+  "bytes": 99967
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0167",
+  "accreditation_no": "0445",
+  "issue_no": "2",
+  "valid_from": "12 กันยายน พ.ศ. 2565",
+  "valid_to": "25 กรกฎาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายางและผลิตภัณฑ์ยาง (rubber and rubber products)",
+   "product": "1. ยางธรรมชาติ\n(natural rubber)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Mooney Viscosity\nat ML (1+4) 100 °C\n40 to 100",
+     "method": "- SMR bulletin No. 7 part B.9\n(1992)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "SMR bulletin No. 7 part B.9\n(1992)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขายางและผลิตภัณฑ์ยาง (rubber and rubber products)",
+   "product": "2. ยางสังเคราะห์\n(synthetic rubber : BR, CR, IR, NBR,\nSBR)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Mooney Viscosity\nat ML (1+4) 100 °C\n25 to 100",
+     "method": "- ASTM D1646-19a",
+     "standards": [
+      {
+       "raw": "ASTM D1646-19a",
+       "key": "ASTM D1646",
+       "family": "ASTM D1646",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1646",
+     "family": "ASTM D1646",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายางและผลิตภัณฑ์ยาง (rubber and rubber products)",
+   "product": "3. ยางสังเคราะห์\n(synthetic rubber : BIIR, CIIR, IIR)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Mooney Viscosity\nat ML (1+8) 100 °C\n25 to 100\nat ML (1+4) 100 °C\n20 to 100",
+     "method": "- ASTM D1646-19a",
+     "standards": [
+      {
+       "raw": "ASTM D1646-19a",
+       "key": "ASTM D1646",
+       "family": "ASTM D1646",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1646",
+     "family": "ASTM D1646",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายางและผลิตภัณฑ์ยาง (rubber and rubber products)",
+   "product": "4. ยางสังเคราะห์\n(synthetic rubber : EPDM, EPM)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Mooney Viscosity\nat ML (1+4) 125 °C\n20 to 100",
+     "method": "- ASTM D1646-19a",
+     "standards": [
+      {
+       "raw": "ASTM D1646-19a",
+       "key": "ASTM D1646",
+       "family": "ASTM D1646",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1646",
+     "family": "ASTM D1646",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายางและผลิตภัณฑ์ยาง (rubber and rubber products)",
+   "product": "5. ยางรีเคลม\n(reclaimed rubber)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Mooney Viscosity\nat ML (1+4) 100 °C\n25 to 100",
+     "method": "- W-LAB-016 based on\nASTM D1646-19a",
+     "standards": [
+      {
+       "raw": "W-LAB-016",
+       "key": "IN-HOUSE W-LAB-016",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1646-19a",
+       "key": "ASTM D1646",
+       "family": "ASTM D1646",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE W-LAB-016",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1646",
+     "family": "ASTM D1646",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขายางและผลิตภัณฑ์ยาง (rubber and rubber products)",
+   "product": "6. ยางคอมปาวด์\n(rubber compound)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Mooney Viscosity\nat ML (1+4) 100 °C\n25 to 100",
+     "method": "- W-LAB-016 based on\nASTM D1646-19a",
+     "standards": [
+      {
+       "raw": "W-LAB-016",
+       "key": "IN-HOUSE W-LAB-016",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1646-19a",
+       "key": "ASTM D1646",
+       "family": "ASTM D1646",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE W-LAB-016",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1646",
+     "family": "ASTM D1646",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขายางและผลิตภัณฑ์ยาง (rubber and rubber products)",
+   "product": "7. ยางคงรูป\n(vulcanized rubber)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Tensile strength\n5 MPa to 27.45 MPa",
+     "method": "- ASTM D412-16",
+     "standards": [
+      {
+       "raw": "ASTM D412-16",
+       "key": "ASTM D412",
+       "family": "ASTM D412",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Hardness : shore A\n40 to 90",
+     "method": "- ISO 48-4 : 2018",
+     "standards": [
+      {
+       "raw": "ISO 48-4 : 2018",
+       "key": "ISO 48-4",
+       "family": "ISO 48",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D412",
+     "family": "ASTM D412",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 48-4",
+     "family": "ISO 48",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

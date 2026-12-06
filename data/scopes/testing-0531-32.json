@@ -1,0 +1,125 @@
+{
+ "id": 32,
+ "type": "testing",
+ "accreditation_no": "0531",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_160/8t3J2XKt4z-date_time20211101_081119.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_160/8t3J2XKt4z-date_time20211101_081119.pdf",
+  "sha256": "40b6dc1160ebc10b067dfa5bd94db73f3f31072a90992cb3dab832604f7563e2",
+  "bytes": 71016
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0033",
+  "accreditation_no": "0531",
+  "issue_no": "2",
+  "valid_from": "25 ตุลาคม พ.ศ. 2564",
+  "valid_to": "30 สิงหาคม พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "1. มลพิษทางเสียงที่เกิดจากยานยนต์\nตั้งแต่ 4 ล้อขึ้นไป\n(Motor vehicles having at least four\nwheels with regard to their noise\nemissions)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ระดับเสียงรถขณะวิ่ง\n(Acceleration noise)\n- ระดับเสียงรถขณะอยู่กับที่\n(Stationary noise)",
+     "method": "- มอก. 2264-2549\n(TIS 2246-2549 (2006))\n- UN Regulation No.51 the 02\nseries of amendments\n- ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณลักษณะ\nสมรรถนะ และระบบการทำงาน\nร่วมกัน และกำหนด หลักเกณฑ์\nวิธีการและเงื่อนไขการรับรอง\nแบบเครื่องกำเนิดพลังงาน ระบบ\nส่งกำลังและระบบไอเสียสำหรับ\nรถยนต์ พ.ศ. 2559\n(Notification of Department of Land\nTransport on characteristics,\nperformance and interoperability and\ntype approval of generator, power\ntrain and exhaust system of motor\nvehicles B.E. 2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 2264-2549",
+       "key": "TIS 2264",
+       "family": "TIS 2264",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TIS 2246-2549 (2006)",
+       "key": "TIS 2246",
+       "family": "TIS 2246",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.51",
+       "key": "UN R51",
+       "family": "UN R51",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณลักษณะ\nสมรรถนะ และระบบการทำงาน\nร่วมกัน และกำหนด หลักเกณฑ์\nวิธีการและเงื่อนไขการรับรอง\nแบบเครื่องกำเนิดพลังงาน ระบบ\nส่งกำลังและระบบไอเสียสำหรับ\nรถยนต์ พ.ศ. 2559\n(Notification of Department of Land\nTransport on characteristics,\nperformance and interoperability and\ntype approval of generator, power\ntrain and exhaust system of motor\nvehicles B.E. 2559 (2016))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2264",
+     "family": "TIS 2264",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2246",
+     "family": "TIS 2246",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R51",
+     "family": "UN R51",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "2. อุปกรณ์สัญญาณเสียงเตือนสำหรับ\nยานยนต์\n(Audible warning devices and of motor\nvehicles with regard to their audible\nsignals)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ระดับเสียงแตรสัญญาณ\n(Audible warning devices sound level)",
+     "method": "- มอก. 771-2550\n(TIS 771-2550 (2007))\n- UN Regulation No. 28 the\n00 series of amendments\n- ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะและการติดตั้งแตร\nสัญญาณ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบแตรสัญญาณและ\nแบบการติดตั้งแตรสัญญาณ\nสำหรับรถยนต์และ\nรถจักรยานยนต์ พ.ศ. 2559\n(Notification of Department of Land\nTransport on Specification,\ncharacteristics, installation and type\napproval of audible warning device of\nmotor vehicles and motorcycles B.E.\n2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 771-2550 | TIS 771-2550 (2007)",
+       "key": "TIS 771",
+       "family": "TIS 771",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 28",
+       "key": "UN R28",
+       "family": "UN R28",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะและการติดตั้งแตร\nสัญญาณ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบแตรสัญญาณและ\nแบบการติดตั้งแตรสัญญาณ\nสำหรับรถยนต์และ\nรถจักรยานยนต์ พ.ศ. 2559\n(Notification of Department of Land\nTransport on Specification,\ncharacteristics, installation and type\napproval of audible warning device of\nmotor vehicles and motorcycles B.E.\n2559 (2016))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 771",
+     "family": "TIS 771",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R28",
+     "family": "UN R28",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "id": 282,
+ "type": "testing",
+ "accreditation_no": "1196",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-873/30uOHkVsWL-date_time20260612_010637.pdf/scope_พรชัยคอนกรีต Issue.01.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-873/30uOHkVsWL-date_time20260612_010637.pdf/scope_พรชัยคอนกรีต Issue.01.pdf",
+  "sha256": "998fd23a3fde3504ed07fcb2a690569bae7173b962c54474de01756156fcaf86",
+  "bytes": 80698
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0198",
+  "accreditation_no": "1196",
+  "issue_no": "1",
+  "valid_from": "29 เดือนมิถุนายน พ.ศ. 2565",
+  "valid_to": "28 เดือนมิถุนายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Aggregate",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบหาขนาดคละของหิน 3/8” ถึง 1”\n(Sieve analysis of coarse aggregates size 3/8” to 1”)\n- การทดสอบหาขนาดคละของทราย\n(Sieve analysis of fine aggregates)",
+     "method": "- ASTM C136/C136M-19",
+     "standards": [
+      {
+       "raw": "ASTM C136/C136M-19",
+       "key": "ASTM C136",
+       "family": "ASTM C136",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การทดสอบหาค่าความชื้นของหิน\n(Total evaporable moisture content of coarse\naggregate by drying)\n- การทดสอบหาค่าความชื้นของทราย\n(Total evaporable moisture content of fine\naggregate by drying)",
+     "method": "- ASTM C566-19",
+     "standards": [
+      {
+       "raw": "ASTM C566-19",
+       "key": "ASTM C566",
+       "family": "ASTM C566",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM C136",
+     "family": "ASTM C136",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C566",
+     "family": "ASTM C566",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. คอนกรีต\n(Concrete)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบกำลังอัดของตัวอย่างคอนกรีต\nทรงลูกบาศก์\nช่วง 400 kN ถึง 1 400 kN\n(Compressive strength of cube concrete\nspecimens\nLoad 400 kN to 1 400 kN)",
+     "method": "- BS EN 12390-3 : 2019",
+     "standards": [
+      {
+       "raw": "BS EN 12390-3 : 2019",
+       "key": "BS EN 12390-3",
+       "family": "BS EN 12390",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12390-3"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การทดสอบกำลังอัดของตัวอย่างคอนกรีต\nทรงกระบอก\nช่วง 400 kN ถึง 1 400 kN\n(Compressive strength of cylindrical concrete\nspecimens",
+     "method": "- BS EN 12390-3 : 2019\n- ASTM C39-21",
+     "standards": [
+      {
+       "raw": "BS EN 12390-3 : 2019",
+       "key": "BS EN 12390-3",
+       "family": "BS EN 12390",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12390-3"
+       ]
+      },
+      {
+       "raw": "ASTM C39-21",
+       "key": "ASTM C39",
+       "family": "ASTM C39",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 12390-3",
+     "family": "BS EN 12390",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12390-3"
+     ]
+    },
+    {
+     "key": "ASTM C39",
+     "family": "ASTM C39",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2.คอนกรีต (Concrete)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบความข้นเหลวของคอนกรีต\n(Slump of hydraulic-cement concrete)",
+     "method": "- ASTM C143/C143M-20",
+     "standards": [
+      {
+       "raw": "ASTM C143/C143M-20",
+       "key": "ASTM C143",
+       "family": "ASTM C143",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การทดสอบกำลังอัดของตัวอย่างคอนกรีต\nแบบไม่ทำลาย\n(Rebound number of hardened concrete)",
+     "method": "- ASTM C805-02",
+     "standards": [
+      {
+       "raw": "ASTM C805-02",
+       "key": "ASTM C805",
+       "family": "ASTM C805",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM C143",
+     "family": "ASTM C143",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C805",
+     "family": "ASTM C805",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. เสาไฟฟ้าคอนกรีตอัดแรง\n(Prestressed concrete pole)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบหาค่าความต้านทานโมเมนต์\n(Ultimate breaking moment)",
+     "method": "- คู่มือการทดสอบผลิตภัณฑ์คอนกรีต\n(OPK 610001), 31 กันยายน 2561,\nการไฟฟ้าส่วนภูมิภาค\n(Manual for concrete test (OPK 610001),\n31 September 2561 (2019), Provincial\nElectricity Authority)",
+     "standards": [
+      {
+       "raw": "OPK 610001",
+       "key": "OPK 610001",
+       "family": "OPK 610001",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "คู่มือการทดสอบผลิตภัณฑ์คอนกรีต",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OPK 610001",
+     "family": "OPK 610001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เสาตอม่อคอนกรีตอัดแรง\n(Prestressed concrete stub)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบหาค่าความต้านทานโมเมนต์\n(Ultimate breaking moment)",
+     "method": "- คู่มือการทดสอบผลิตภัณฑ์คอนกรีต\n(OPK 610001), 31 กันยายน 2561,\nการไฟฟ้าส่วนภูมิภาค\n(Manual for concrete test (OPK 610001),\n31 September 2561 (2019), Provincial\nElectricity Authority)",
+     "standards": [
+      {
+       "raw": "OPK 610001",
+       "key": "OPK 610001",
+       "family": "OPK 610001",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "คู่มือการทดสอบผลิตภัณฑ์คอนกรีต",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OPK 610001",
+     "family": "OPK 610001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. คอนสปัน คอนกรีตอัดแรง\n(Prestressed concrete cross-arm\nspun)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- การทดสอบหาค่าความต้านทานโมเมนต์\n(Ultimate breaking moment)",
+     "method": "- คู่มือการทดสอบผลิตภัณฑ์คอนกรีต\n(OPK 610001), 31 กันยายน 2561,\nการไฟฟ้าส่วนภูมิภาค\n(Manual for concrete test (OPK 610001),\n31 September 2561 (2019), Provincial\nElectricity Authority)",
+     "standards": [
+      {
+       "raw": "OPK 610001",
+       "key": "OPK 610001",
+       "family": "OPK 610001",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "คู่มือการทดสอบผลิตภัณฑ์คอนกรีต",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OPK 610001",
+     "family": "OPK 610001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. คานนั่งร้านหม้อแปลง คอนกรีต\nอัดแรง\n(Prestressed concrete beam)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- การทดสอบหาค่าความต้านทานโมเมนต์\n(Ultimate breaking moment)",
+     "method": "- คู่มือการทดสอบผลิตภัณฑ์คอนกรีต\n(OPK 610001), 31 กันยายน 2561,\nการไฟฟ้าส่วนภูมิภาค\n(Manual for concrete test (OPK 610001),\n31 September 2561 (2019), Provincial\nElectricity Authority)",
+     "standards": [
+      {
+       "raw": "OPK 610001",
+       "key": "OPK 610001",
+       "family": "OPK 610001",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "คู่มือการทดสอบผลิตภัณฑ์คอนกรีต",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OPK 610001",
+     "family": "OPK 610001",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

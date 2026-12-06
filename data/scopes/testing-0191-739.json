@@ -1,0 +1,1494 @@
+{
+ "id": 739,
+ "type": "testing",
+ "accreditation_no": "0191",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-576/WgiduePGGf-date_time20231009_091008..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-576/WgiduePGGf-date_time20231009_091008..pdf",
+  "sha256": "8a013ce8015eadf8f01ea1482b03d95712d0743bf064c8add35f408c4e53a5a9",
+  "bytes": 465576
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 14,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0260",
+  "accreditation_no": "0191",
+  "issue_no": "1",
+  "valid_from": "29 สิงหาคม พ.ศ. 2566",
+  "valid_to": "28 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ฝักบัวอาบน้ำ\nเฉพาะด้านสิ่งแวดล้อม: การประหยัดน้ำ\n(Showers units\nEnvironment requirements: water-savings)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ขนาดระบุเกลียวและความยาวเกลียว\n(Threads and thread length)",
+     "method": "- มอก. 2066-2552\n(TIS 2066-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 2066-2552 | TIS 2066-2552 (2009)",
+       "key": "TIS 2066",
+       "family": "TIS 2066",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความยาวสายฝักบัว\n(Shower hose length)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การรั่วซึม\n(Leakage)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ปริมาตรน้ำ\n(Water discharging rate)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความทนการหมุนของหัวฝักบัวแบบ\nก้านแข็งเฉพาะหัวฝักบัวปรับมุมได้ (swivel)\n(Durability test for swivel joints)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2066",
+     "family": "TIS 2066",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. ก๊อกน้ำสำหรับเครื่องสุขภัณฑ์\nเฉพาะด้านสิ่งแวดล้อม: การประหยัดน้ำ\n(Faucets for sanitary wares\nEnvironment requirements: water-savings)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- มิติ\n(Dimensions)\n- ความทนความดัน\n(Pressure resistance)\n- ปริมาตรน้ำ\n(Water discharging rate)\n- สมรรถนะ\n(Efficiency)\n• ปริมาตรน้ำ\n(Water discharging rate)\n• เวลาที่น้ำไหลออก\n(Water discharging time)",
+     "method": "- มอก. 2067-2552\n(TIS 2067-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 2067-2552 | TIS 2067-2552 (2009)",
+       "key": "TIS 2067",
+       "family": "TIS 2067",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ผลที่เกิดขึ้นกับน้ำ\n(Effect to water quality)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• แคดเมียม\n0.000 05 mg/L ถึง 0.005 mg/L\n(Cadmium\n0.000 05 mg/L to 0.005 mg/L)",
+     "method": "- มอก. 2067-2552\n(TIS 2067-2552 (2009))\nโดยวิธี GFAAS\n(By using GFAAS technique)",
+     "standards": [
+      {
+       "raw": "มอก. 2067-2552 | TIS 2067-2552 (2009)",
+       "key": "TIS 2067",
+       "family": "TIS 2067",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• ตะกั่ว\n0.000 5 mg/L ถึง 0.01 mg/L\n(Lead\n0.000 5 mg/L to 0.01 mg/L)",
+     "method": "- มอก. 2067-2552\n(TIS 2067-2552 (2009))\nโดยวิธี GFAAS\n(By using GFAAS technique)",
+     "standards": [
+      {
+       "raw": "มอก. 2067-2552 | TIS 2067-2552 (2009)",
+       "key": "TIS 2067",
+       "family": "TIS 2067",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ผลที่เกิดขึ้นกับน้ำ\n(Effect to water quality)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• สังกะสี\n0.03 mg/L ถึง 2.00 mg/L\n(Zinc\n0.03 mg/L to 2.00 mg/L)",
+     "method": "- มอก. 2067-2552\n(TIS 2067-2552 (2009))\nโดยวิธี FAAS\n(By using FAAS technique)",
+     "standards": [
+      {
+       "raw": "มอก. 2067-2552 | TIS 2067-2552 (2009)",
+       "key": "TIS 2067",
+       "family": "TIS 2067",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• สภาพสารละลายตัวอย่าง\n(Appearance of solution)",
+     "method": "- มอก. 2067-2552\n(TIS 2067-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 2067-2552 | TIS 2067-2552 (2009)",
+       "key": "TIS 2067",
+       "family": "TIS 2067",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 2067-2552\n(TIS 2067-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 2067-2552 | TIS 2067-2552 (2009)",
+       "key": "TIS 2067",
+       "family": "TIS 2067",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2067",
+     "family": "TIS 2067",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. วาล์วขับล้างสำหรับโถส้วม\n(Flush valves for water closets)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ความทนความดัน\n(Pressure resistance)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• ที่ความดัน 1.75 MPa\n(At pressure 1.75 MPa)",
+     "method": "- มอก. 1093-2542\n(TIS 1093-2542 (1999))",
+     "standards": [
+      {
+       "raw": "มอก. 1093-2542 | TIS 1093-2542 (1999)",
+       "key": "TIS 1093",
+       "family": "TIS 1093",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• ที่ความดัน 0.5 MPa ถึง 5.0 MPa\n(At pressure 0.5 MPa to 5.0 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7241\nbased on มอก. 1093-2542\n(WI: 1-WI-QC-TE-7241\nbased on TIS 1093-2542 (1999))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7241",
+       "key": "IN-HOUSE WI-QC-TE-7241",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1093-2542 | TIS 1093-2542 (1999)",
+       "key": "TIS 1093",
+       "family": "TIS 1093",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- สมรรถนะ\n(Efficiency)\n• ปริมาตรน้ำต่อครั้ง 0.5 L ถึง 6.0 L\n(Discharged water volume 0.5 L to 6.0 L)",
+     "method": "- มอก. 1093-2542\n(TIS 1093-2542 (1999))",
+     "standards": [
+      {
+       "raw": "มอก. 1093-2542 | TIS 1093-2542 (1999)",
+       "key": "TIS 1093",
+       "family": "TIS 1093",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 1093-2542\n(TIS 1093-2542 (1999))",
+     "standards": [
+      {
+       "raw": "มอก. 1093-2542 | TIS 1093-2542 (1999)",
+       "key": "TIS 1093",
+       "family": "TIS 1093",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1093",
+     "family": "TIS 1093",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC-TE-7241",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. วาล์วขับล้างสำหรับโถปัสสาวะชาย\n(Flush valves for urinals)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ความทนความดัน\n(Pressure resistance)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• ที่ความดัน 1.75 MPa\n(At pressure 1.75 MPa)",
+     "method": "- มอก. 1094-2542\n(TIS 1094-2542 (1999))",
+     "standards": [
+      {
+       "raw": "มอก. 1094-2542 | TIS 1094-2542 (1999)",
+       "key": "TIS 1094",
+       "family": "TIS 1094",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• ที่ความดัน 0.5 MPa ถึง 5.0 MPa\n(At pressure 0.5 MPa to 5.0 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7241\nbased on มอก. 1094-2542\n(WI: 1-WI-QC-TE-7241\nbased on TIS 1094-2542 (1999))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7241",
+       "key": "IN-HOUSE WI-QC-TE-7241",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1094-2542 | TIS 1094-2542 (1999)",
+       "key": "TIS 1094",
+       "family": "TIS 1094",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- สมรรถนะ\n(Efficiency)\n• ปริมาตรน้ำต่อครั้ง 0.5 L ถึง 6.0 L\n(Discharged water volume 0.5 L to 6.0 L)",
+     "method": "- มอก. 1094-2542\n(TIS 1094-2542 (1999))",
+     "standards": [
+      {
+       "raw": "มอก. 1094-2542 | TIS 1094-2542 (1999)",
+       "key": "TIS 1094",
+       "family": "TIS 1094",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 1094-2542\n(TIS 1094-2542 (1999))",
+     "standards": [
+      {
+       "raw": "มอก. 1094-2542 | TIS 1094-2542 (1999)",
+       "key": "TIS 1094",
+       "family": "TIS 1094",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1094",
+     "family": "TIS 1094",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC-TE-7241",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. หัวฝักบัวอาบน้ำ\n(Shower units)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ขนาดระบุเกลียวและความยาวเกลียว\nของข้อต่อหัวฝักบัว\n(Threads)",
+     "method": "- มอก. 1187-2564\n(TIS 1187-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 1187-2564 | TIS 1187-2564 (2021)",
+       "key": "TIS 1187",
+       "family": "TIS 1187",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- การรั่วซึม\n(Leakage)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• ที่ความดัน 0.3 MPa\n(At pressure 0.3 MPa)",
+     "method": "- มอก. 1187-2564\n(TIS 1187-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 1187-2564 | TIS 1187-2564 (2021)",
+       "key": "TIS 1187",
+       "family": "TIS 1187",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• ที่ความดัน 0.07 MPa ถึง 0.45 MPa\n(At pressure 0.07 MPa to 0.45 MPa)",
+     "method": "- WI: 1-WI-QC- TE-7241\nbased on มอก. 1187-2564\n(WI: 1-WI-QC-TE-7241\nbased on TIS 1187-2564 (2021))",
+     "standards": [
+      {
+       "raw": "WI-QC",
+       "key": "IN-HOUSE WI-QC",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1187-2564 | TIS 1187-2564 (2021)",
+       "key": "TIS 1187",
+       "family": "TIS 1187",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- อัตราการไหลของน้ำผ่านหัวฝักบัว\n(Water discharging rate)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• 1.0 L/min ถึง 9.0 L/min\nที่ความดัน 0.1 MPa\n(1.0 L/min to 9.0 L/min\nAt pressure 0.1 MPa)",
+     "method": "- มอก. 1187-2564\n(TIS 1187-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 1187-2564 | TIS 1187-2564 (2021)",
+       "key": "TIS 1187",
+       "family": "TIS 1187",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• 1.0 L/min ถึง 25.0 L/min\nที่ความดัน 0.07 MPa ถึง 0.45 MPa\n(1.0 L/min to 25.0 L/min\nAt pressure 0.07 MPa to 0.45 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7240\nbased on มอก. 1187-2564\n(WI: 1-WI-QC-TE-7240\nbased on TIS 1187-2564 (2021))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7240",
+       "key": "IN-HOUSE WI-QC-TE-7240",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1187-2564 | TIS 1187-2564 (2021)",
+       "key": "TIS 1187",
+       "family": "TIS 1187",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- ความทนการหมุนหัวฝักบัว\n(Durability test for swivel joints)",
+     "method": "- มอก. 1187-2564\n(TIS 1187-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 1187-2564 | TIS 1187-2564 (2021)",
+       "key": "TIS 1187",
+       "family": "TIS 1187",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1187",
+     "family": "TIS 1187",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC-TE-7240",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. ก๊อกน้ำสำหรับอ่างอาบน้ำ\n(Faucets for bathtubs)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ความทนความดัน\n(Pressure resistance)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• ที่ความดัน 1.75 MPa\n(At pressure 1.75 MPa)",
+     "method": "- มอก. 1188-2536\n(TIS 1188-2536 (1993))",
+     "standards": [
+      {
+       "raw": "มอก. 1188-2536 | TIS 1188-2536 (1993)",
+       "key": "TIS 1188",
+       "family": "TIS 1188",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• ที่ความดัน 0.5 MPa ถึง 5.0 MPa\n(At pressure 0.5 MPa to 5.0 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7241\nbased on มอก. 1188-2536\n(WI: 1-WI-QC-TE-7241\nbased on TIS 1188-2536 (1993))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7241",
+       "key": "IN-HOUSE WI-QC-TE-7241",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1188-2536 | TIS 1188-2536 (1993)",
+       "key": "TIS 1188",
+       "family": "TIS 1188",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- ปริมาตรน้ำ\n(Water discharging rate)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• ต่ำสุด 6.0 L/min\n(Minimum 6.0 L/min)",
+     "method": "- มอก. 1188-2536\n(TIS 1188-2536 (1993))",
+     "standards": [
+      {
+       "raw": "มอก. 1188-2536 | TIS 1188-2536 (1993)",
+       "key": "TIS 1188",
+       "family": "TIS 1188",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• 1.0 L/min ถึง 25.0 L/min\n(1.0 L/min to 25.0 L/min)\nที่ความดัน 0.07 MPa ถึง 0.45 MPa\n(At pressure 0.07 MPa to 0.45 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7240\nbased on มอก. 1188-2536\n(WI: 1-WI-QC-TE-7240\nbased on TIS 1188-2536 (1993))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7240",
+       "key": "IN-HOUSE WI-QC-TE-7240",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1188-2536 | TIS 1188-2536 (1993)",
+       "key": "TIS 1188",
+       "family": "TIS 1188",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 1188-2536\n(TIS 1188-2536 (1993))",
+     "standards": [
+      {
+       "raw": "มอก. 1188-2536 | TIS 1188-2536 (1993)",
+       "key": "TIS 1188",
+       "family": "TIS 1188",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1188",
+     "family": "TIS 1188",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC-TE-7241",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC-TE-7240",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "7. ก๊อกน้ำสำหรับฝักบัวอาบน้ำ\n(Faucets for showers)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- ความทนความดัน\n(Pressure resistance)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• ที่ความดัน 1.75 MPa\n(At pressure 1.75 MPa)",
+     "method": "- มอก. 1189-2536\n(TIS 1189-2536 (1993))",
+     "standards": [
+      {
+       "raw": "มอก. 1189-2536 | TIS 1189-2536 (1993)",
+       "key": "TIS 1189",
+       "family": "TIS 1189",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• ที่ความดัน 0.5 MPa ถึง 5.0 MPa\n(At pressure 0.5 MPa to 5.0 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7241\nbased on มอก. 1189-2536\n(WI: 1-WI-QC-TE-7241\nbased on TIS 1189-2536 (1993))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7241",
+       "key": "IN-HOUSE WI-QC-TE-7241",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1189-2536 | TIS 1189-2536 (1993)",
+       "key": "TIS 1189",
+       "family": "TIS 1189",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- ปริมาตรน้ำ\n(Water discharging rate)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• ต่ำสุด 6.0 L/min\n(Minimum 6.0 L/min)",
+     "method": "- มอก. 1189-2536\n(TIS 1189-2536 (1993))",
+     "standards": [
+      {
+       "raw": "มอก. 1189-2536 | TIS 1189-2536 (1993)",
+       "key": "TIS 1189",
+       "family": "TIS 1189",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• 1.0 L/min ถึง 25.0 L/min\n(1.0 L/min to 25.0 L/min)\nที่ความดัน 0.07 MPa ถึง 0.45 MPa\n(At pressure 0.07 MPa to 0.45 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7240\nbased on มอก. 1189-2536\n(WI: 1-WI-QC-TE-7240\nbased on TIS 1189-2536 (1993))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7240",
+       "key": "IN-HOUSE WI-QC-TE-7240",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1189-2536 | TIS 1189-2536 (1993)",
+       "key": "TIS 1189",
+       "family": "TIS 1189",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 1189-2536\n(TIS 1189-2536 (1993))",
+     "standards": [
+      {
+       "raw": "มอก. 1189-2536 | TIS 1189-2536 (1993)",
+       "key": "TIS 1189",
+       "family": "TIS 1189",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1189",
+     "family": "TIS 1189",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC-TE-7241",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC-TE-7240",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "8. ก๊อกน้ำสำหรับอ่างล้างชาม\n(Faucets for sinks)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- มิติ\n(Dimensions)",
+     "method": "- มอก. 1277-2555\n(TIS 1277-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1277-2555 | TIS 1277-2555 (2012)",
+       "key": "TIS 1277",
+       "family": "TIS 1277",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ความทนความดัน\n(Pressure resistance)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• ที่ความดัน 1.75 MPa\n(At pressure 1.75 MPa)",
+     "method": "- มอก. 1277-2555\n(TIS 1277-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1277-2555 | TIS 1277-2555 (2012)",
+       "key": "TIS 1277",
+       "family": "TIS 1277",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• ที่ความดัน 0.5 MPa ถึง 5.0 MPa\n(At pressure 0.5 MPa to 5.0 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7241\nbased on มอก. 1277-2555\n(WI: 1-WI-QC-TE-7241\nbased on TIS 1277-2555 (2012))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7241",
+       "key": "IN-HOUSE WI-QC-TE-7241",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1277-2555 | TIS 1277-2555 (2012)",
+       "key": "TIS 1277",
+       "family": "TIS 1277",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- อัตราการไหลของน้ำผ่านหัวฝักบัว\n(Water discharging rate)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• 1.0 L/min ถึง 6.0 L/min\nที่ความดัน 0.1 MPa\n(1.0 L/min to 6.0 L/min\nAt pressure 0.1 MPa)",
+     "method": "- มอก. 1277-2555\n(TIS 1277-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1277-2555 | TIS 1277-2555 (2012)",
+       "key": "TIS 1277",
+       "family": "TIS 1277",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• 1.0 L/min ถึง 25.0 L/min\nที่ความดัน 0.07 MPa ถึง 0.45 MPa\n(1.0 L/min to 25.0 L/min\nAt pressure 0.07 MPa to 0.45 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7240\nbased on มอก. 1277-2555\n(WI: 1-WI-QC-TE-7240\nbased on TIS 1277-2555 (2012))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7240",
+       "key": "IN-HOUSE WI-QC-TE-7240",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1277-2555 | TIS 1277-2555 (2012)",
+       "key": "TIS 1277",
+       "family": "TIS 1277",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 1277-2555\n(TIS 1277-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1277-2555 | TIS 1277-2555 (2012)",
+       "key": "TIS 1277",
+       "family": "TIS 1277",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- ผลที่เกิดขึ้นกับน้ำ\n(Effect to water quality)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• แคดเมียม\n0.000 05 mg/L ถึง 0.005 mg/L\n(Cadmium\n0.000 05 mg/L to 0.005 mg/L)",
+     "method": "- มอก. 1277-2555\n(TIS 1277-2555 (2012))\nโดยวิธี GFAAS\n(By using GFAAS technique)",
+     "standards": [
+      {
+       "raw": "มอก. 1277-2555 | TIS 1277-2555 (2012)",
+       "key": "TIS 1277",
+       "family": "TIS 1277",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• ตะกั่ว\n0.000 5 mg/L ถึง 0.01 mg/L\n(Lead\n0.000 5 mg/L to 0.01 mg/L)",
+     "method": "- มอก. 1277-2555\n(TIS 1277-2555 (2012))\nโดยวิธี GFAAS\n(By using GFAAS technique)",
+     "standards": [
+      {
+       "raw": "มอก. 1277-2555 | TIS 1277-2555 (2012)",
+       "key": "TIS 1277",
+       "family": "TIS 1277",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• สังกะสี\n0.03 mg/L ถึง 2.00 mg/L\n(Zinc\n0.03 mg/L to 2.00 mg/L)",
+     "method": "- มอก. 1277-2555\n(TIS 1277-2555 (2012))\nโดยวิธี FAAS\n(By using FAAS technique)",
+     "standards": [
+      {
+       "raw": "มอก. 1277-2555 | TIS 1277-2555 (2012)",
+       "key": "TIS 1277",
+       "family": "TIS 1277",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• สภาพสารละลายตัวอย่าง\n(Appearance of solution)",
+     "method": "- มอก. 1277-2555\n(TIS 1277-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1277-2555 | TIS 1277-2555 (2012)",
+       "key": "TIS 1277",
+       "family": "TIS 1277",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1277",
+     "family": "TIS 1277",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC-TE-7241",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC-TE-7240",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "9. ก๊อกน้ำสำหรับอ่างล้างหน้า-ล้างมือ\n(Faucets for wash basins)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- มิติ\n(Dimensions)",
+     "method": "- มอก.1278-2555\n(TIS 1278-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก.1278-2555 | TIS 1278-2555 (2012)",
+       "key": "TIS 1278",
+       "family": "TIS 1278",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- ความทนความดัน\n(Pressure resistance)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• ที่ความดัน 1.75 MPa\n(At pressure 1.75 MPa)",
+     "method": "- มอก.1278-2555\n(TIS 1278-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก.1278-2555 | TIS 1278-2555 (2012)",
+       "key": "TIS 1278",
+       "family": "TIS 1278",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• ที่ความดัน 0.5 MPa ถึง 5.0 MPa\n(At pressure 0.5 MPa to 5.0 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7241\nbased on มอก. 1278-2555\n(WI: 1-WI-QC-TE-7241\nbased on TIS 1278-2555 (2012))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7241",
+       "key": "IN-HOUSE WI-QC-TE-7241",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1278-2555 | TIS 1278-2555 (2012)",
+       "key": "TIS 1278",
+       "family": "TIS 1278",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- อัตราการไหลของน้ำ\n(Water discharging rate)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• 1.0 L/min ถึง 6.0 L/min\nที่ความดัน 0.1 MPa\n(1.0 L/min to 6.0 L/min\nAt pressure 0.1 MPa)",
+     "method": "- มอก. 1278-2555\n(TIS 1278-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1278-2555 | TIS 1278-2555 (2012)",
+       "key": "TIS 1278",
+       "family": "TIS 1278",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• 1.0 L/min ถึง 25.0 L/min\nที่ความดัน 0.07 MPa ถึง 0.45 MPa\n(1.0 L/min to 25.0 L/min\nAt pressure 0.07 MPa to 0.45 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7240\nbased on มอก. 1278-2555\n(WI: 1-WI-QC-TE-7240\nbased on TIS 1278-2555 (2012))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7240",
+       "key": "IN-HOUSE WI-QC-TE-7240",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1278-2555 | TIS 1278-2555 (2012)",
+       "key": "TIS 1278",
+       "family": "TIS 1278",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 1278-2555\n(TIS 1278-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1278-2555 | TIS 1278-2555 (2012)",
+       "key": "TIS 1278",
+       "family": "TIS 1278",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- ผลที่เกิดขึ้นกับน้ำ\n(Effect to water quality)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• แคดเมียม\n0.000 05 mg/L ถึง 0.005 mg/L\n(Cadmium\n0.000 05 mg/L to 0.005 mg/L)",
+     "method": "- มอก. 1278-2555\n(TIS 1278-2555 (2012))\nโดยวิธี GFAAS\n(By using GFAAS technique)",
+     "standards": [
+      {
+       "raw": "มอก. 1278-2555 | TIS 1278-2555 (2012)",
+       "key": "TIS 1278",
+       "family": "TIS 1278",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• ตะกั่ว\n0.000 5 mg/L ถึง 0.01 mg/L\n(Lead\n0.000 5 mg/L to 0.01 mg/L)",
+     "method": "- มอก. 1278-2555\n(TIS 1278-2555 (2012))\nโดยวิธี GFAAS\n(By using GFAAS technique)",
+     "standards": [
+      {
+       "raw": "มอก. 1278-2555 | TIS 1278-2555 (2012)",
+       "key": "TIS 1278",
+       "family": "TIS 1278",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• สังกะสี\n0.03 mg/L ถึง 2.00 mg/L\n(Zinc\n0.03 mg/L to 2.00 mg/L)",
+     "method": "- มอก. 1278-2555\n(TIS 1278-2555 (2012))\nโดยวิธี FAAS\n(By using FAAS technique)",
+     "standards": [
+      {
+       "raw": "มอก. 1278-2555 | TIS 1278-2555 (2012)",
+       "key": "TIS 1278",
+       "family": "TIS 1278",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• สภาพสารละลายตัวอย่าง\n(Appearance of solution)",
+     "method": "- มอก. 1278-2555\n(TIS 1278-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1278-2555 | TIS 1278-2555 (2012)",
+       "key": "TIS 1278",
+       "family": "TIS 1278",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1278",
+     "family": "TIS 1278",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC-TE-7241",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC-TE-7240",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "10. ก๊อกน้ำปิดอัตโนมัติสำหรับอ่างล้าง\nหน้า-ล้างมือ\n(Self-closing faucets for wash basins)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- มิติ\n(Dimensions)",
+     "method": "- มอก. 1377-2555\n(TIS 1377-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1377-2555 | TIS 1377-2555 (2012)",
+       "key": "TIS 1377",
+       "family": "TIS 1377",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- ความทนความดัน\n(Pressure resistance)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• ที่ความดัน 1.75 MPa\n(At pressure 1.75 MPa)",
+     "method": "- มอก. 1377-2555\n(TIS 1377-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1377-2555 | TIS 1377-2555 (2012)",
+       "key": "TIS 1377",
+       "family": "TIS 1377",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• ที่ความดัน 0.5 MPa ถึง 5.0 MPa\n(At pressure 0.5 MPa to 5.0 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7241\nbased on มอก. 1377-2555\n(WI: 1-WI-QC-TE-7241\nbased on TIS 1377-2555 (2012))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7241",
+       "key": "IN-HOUSE WI-QC-TE-7241",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1377-2555 | TIS 1377-2555 (2012)",
+       "key": "TIS 1377",
+       "family": "TIS 1377",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- สมรรถนะ\n(Efficiency)\n• ปริมาตรน้ำต่อครั้ง\n(Water discharging volume)\n• เวลาที่น้ำไหลออก\n(Water discharging time)",
+     "method": "- มอก. 1377-2555\n(TIS 1377-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1377-2555 | TIS 1377-2555 (2012)",
+       "key": "TIS 1377",
+       "family": "TIS 1377",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 1377-2555\n(TIS 1377-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1377-2555 | TIS 1377-2555 (2012)",
+       "key": "TIS 1377",
+       "family": "TIS 1377",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- ผลที่เกิดขึ้นกับน้ำ\n(Effect to water quality)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• แคดเมียม\n0.000 05 mg/L ถึง 0.005 mg/L\n(Cadmium\n0.000 05 mg/L to 0.005 mg/L)",
+     "method": "- มอก. 1377-2555\n(TIS 1377-2555 (2012))\nโดยวิธี GFAAS\n(By using GFAAS technique)",
+     "standards": [
+      {
+       "raw": "มอก. 1377-2555 | TIS 1377-2555 (2012)",
+       "key": "TIS 1377",
+       "family": "TIS 1377",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• ตะกั่ว\n0.000 5 mg/L ถึง 0.01 mg/L\n(Lead\n0.000 5 mg/L to 0.01 mg/L)",
+     "method": "- มอก. 1377-2555\n(TIS 1377-2555 (2012))\nโดยวิธี GFAAS\n(By using GFAAS technique)",
+     "standards": [
+      {
+       "raw": "มอก. 1377-2555 | TIS 1377-2555 (2012)",
+       "key": "TIS 1377",
+       "family": "TIS 1377",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• สังกะสี\n0.03 mg/L ถึง 2.00 mg/L\n(Zinc\n0.03 mg/L to 2.00 mg/L)",
+     "method": "- มอก. 1377-2555\n(TIS 1377-2555 (2012))\nโดยวิธี FAAS\n(By using FAAS technique)",
+     "standards": [
+      {
+       "raw": "มอก. 1377-2555 | TIS 1377-2555 (2012)",
+       "key": "TIS 1377",
+       "family": "TIS 1377",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• สภาพสารละลายตัวอย่าง\n(Appearance of solution)",
+     "method": "- มอก. 1377-2555\n(TIS 1377-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1377-2555 | TIS 1377-2555 (2012)",
+       "key": "TIS 1377",
+       "family": "TIS 1377",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1377",
+     "family": "TIS 1377",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC-TE-7241",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "11. ชุดหัวฉีดชะล้าง\n(Rinsing sprays)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- ขนาดระบุเกลียวและความยาวเกลียว\n(Threads)",
+     "method": "- มอก. 1497-2548\n(TIS 1497-2548 (2005))",
+     "standards": [
+      {
+       "raw": "มอก. 1497-2548 | TIS 1497-2548 (2005)",
+       "key": "TIS 1497",
+       "family": "TIS 1497",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- ความทนความดัน\n(Pressure resistance)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• ที่ความดัน 1.8 MPa และ 3.0 MPa\n(At pressure 1.8 MPa and 3.0 MPa)",
+     "method": "- มอก. 1497-2548\n(TIS 1497-2548 (2005))",
+     "standards": [
+      {
+       "raw": "มอก. 1497-2548 | TIS 1497-2548 (2005)",
+       "key": "TIS 1497",
+       "family": "TIS 1497",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• ที่ความดัน 0.5 MPa ถึง 5.0 MPa\n(At pressure 0.5 MPa to 5.0 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7241\nbased on มอก. 1497-2548\n(WI: 1-WI-QC-TE-7241\nbased on TIS 1497-2548 (2005))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7241",
+       "key": "IN-HOUSE WI-QC-TE-7241",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1497-2548 | TIS 1497-2548 (2005)",
+       "key": "TIS 1497",
+       "family": "TIS 1497",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- ปริมาตรน้ำ\n(Water discharging rate)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• 1.0 L/min ถึง 6.0 L/min\nที่ความดัน 0.1 MPa\n(1.0 L/min to 6.0 L/min\nAt pressure 0.1 MPa)",
+     "method": "- มอก. 1497-2548\n(TIS 1497-2548 (2005))",
+     "standards": [
+      {
+       "raw": "มอก. 1497-2548 | TIS 1497-2548 (2005)",
+       "key": "TIS 1497",
+       "family": "TIS 1497",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• 1.0 L/min ถึง 25.0 L/min\nที่ความดัน 0.07 MPa ถึง 0.45 MPa\n(1.0 L/min to 25.0 L/min)\nAt pressure 0.07 MPa to 0.45 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7240\nbased on มอก. 1497-2548\n(WI: 1-WI-QC-TE-7240\nbased on TIS 1497-2548 (2005))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7240",
+       "key": "IN-HOUSE WI-QC-TE-7240",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1497-2548 | TIS 1497-2548 (2005)",
+       "key": "TIS 1497",
+       "family": "TIS 1497",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 1497-2548\n(TIS 1497-2548 (2005))",
+     "standards": [
+      {
+       "raw": "มอก. 1497-2548 | TIS 1497-2548 (2005)",
+       "key": "TIS 1497",
+       "family": "TIS 1497",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1497",
+     "family": "TIS 1497",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC-TE-7241",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC-TE-7240",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "12. ก๊อกน้ำอัตโนมัติสำหรับเครื่อง\nสุขภัณฑ์\n(Automatic faucets for sanitary wares)",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- ขนาดระบุเกลียว\n(Threads)",
+     "method": "- มอก. 2147-2546\n(TIS 2147-2546 (2003))",
+     "standards": [
+      {
+       "raw": "มอก. 2147-2546 | TIS 2147-2546 (2003)",
+       "key": "TIS 2147",
+       "family": "TIS 2147",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- ความทนความดัน\n(Pressure resistance)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• ที่ความดัน 1.0 MPa\n(At pressure 1.0 MPa)",
+     "method": "- มอก. 2147-2546\n(TIS 2147-2546 (2003))",
+     "standards": [
+      {
+       "raw": "มอก. 2147-2546 | TIS 2147-2546 (2003)",
+       "key": "TIS 2147",
+       "family": "TIS 2147",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• ที่ความดัน 0.5 MPa ถึง 5.0 MPa\n(At pressure 0.5 MPa to 5.0 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7241\nbased on มอก. 2147-2546\n(WI: 1-WI-QC-TE-7241\nbased on TIS 2147-2546 (2003))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7241",
+       "key": "IN-HOUSE WI-QC-TE-7241",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2147-2546 | TIS 2147-2546 (2003)",
+       "key": "TIS 2147",
+       "family": "TIS 2147",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- ปริมาตรน้ำ\n(Water discharging rate)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• 1.0 L/min ถึง 6.0 L/min\nที่ความดัน 0.1 MPa\n(1.0 L/min to 6.0 L/min\nAt pressure 0.1 MPa)",
+     "method": "- มอก. 2147-2546\n(TIS 2147-2546 (2003))",
+     "standards": [
+      {
+       "raw": "มอก. 2147-2546 | TIS 2147-2546 (2003)",
+       "key": "TIS 2147",
+       "family": "TIS 2147",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "• 1.0 L/min ถึง 25.0 L/min\nที่ความดัน 0.07 MPa ถึง 0.45 MPa\n(1.0 L/min to 25.0 L/min)\nAt pressure 0.07 MPa to 0.45 MPa)",
+     "method": "- WI: 1-WI-QC-TE-7241\nbased on มอก. 2147-2546\n(WI: 1-WI-QC-TE-7241\nbased on TIS 2147-2546 (2003))",
+     "standards": [
+      {
+       "raw": "WI-QC-TE-7241",
+       "key": "IN-HOUSE WI-QC-TE-7241",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2147-2546 | TIS 2147-2546 (2003)",
+       "key": "TIS 2147",
+       "family": "TIS 2147",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 2147-2546\n(TIS 2147-2546 (2003))",
+     "standards": [
+      {
+       "raw": "มอก. 2147-2546 | TIS 2147-2546 (2003)",
+       "key": "TIS 2147",
+       "family": "TIS 2147",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2147",
+     "family": "TIS 2147",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QC-TE-7241",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

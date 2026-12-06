@@ -1,0 +1,80 @@
+{
+ "id": 925,
+ "type": "calibration",
+ "accreditation_no": "0381",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-851/ABJvjnspQN-date_time20261116_091141.pdf/Calibration 0381 Issued no.2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-851/ABJvjnspQN-date_time20261116_091141.pdf/Calibration 0381 Issued no.2.pdf",
+  "sha256": "6af86088507ff6feedfb44fc72eaabbfd4f4accae5223f184bf68ed02b695b7d",
+  "bytes": 151249
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0144",
+  "accreditation_no": "0381",
+  "issue_no": "2",
+  "valid_from": "23 พฤษภาคม พ.ศ. 2567",
+  "valid_to": "26 พฤศจิกายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ความดัน (Pressure)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Pressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n0 kPa to 3 500 kPa",
+     "cmc": "1.2 kPa",
+     "method": "DKD-R 6-1\nPressure medium : Gas (N2)",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "DKD-R 6-1"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "0 kPa to 3 500 kPa",
+       "1.2 kPa",
+       "Pressure medium : Gas (N2)"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

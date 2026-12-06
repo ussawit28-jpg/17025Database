@@ -1,0 +1,286 @@
+{
+ "id": 191,
+ "type": "calibration",
+ "accreditation_no": "0348",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_161/RI8Ly6fsNV-date_time20241029_011041.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_161/RI8Ly6fsNV-date_time20241029_011041.pdf",
+  "sha256": "38c5f872ca3627cbaadd95bd7286b6514691a333b869ebc98fd0d3f417248055",
+  "bytes": 187367
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0128",
+  "accreditation_no": "0348",
+  "issue_no": "3",
+  "valid_from": "24 ตุลาคม พ.ศ. 2567",
+  "valid_to": "9 ตุลาคม พ.ศ. 2570",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.แรงบิด (1. Torque)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Torque meter\n3 N·m to 10 N·m",
+     "cmc": "0.59 %",
+     "method": "Based on DAkkS-DKD-R 3-8\n: 2010",
+     "lines": [
+      [
+       "Torque meter",
+       "",
+       "Based on DAkkS-DKD-R 3-8"
+      ],
+      [
+       "3 N·m to 10 N·m",
+       "0.59 %",
+       ": 2010"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 3-8\n: 2010",
+       "key": "DKD-R 3-8",
+       "family": "DKD-R 3",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 3-8",
+     "family": "DKD-R 3",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2.แรง (2. Force)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Force measuring system and\nUniversal testing machine\nClass 0.5, 1, 2 and 3\nTension mode\n10 N to 100 N\n> 100 N to 1 kN\n> 1 kN to 5 kN\n> 5 kN to 20 kN\n> 20 kN to 100 kN\nCompression mode\n10 N to 100 N\n> 100 N to 1 kN\n> 1 kN to 5 kN\n> 5 kN to 20 kN\n> 20 kN to 100 kN",
+     "cmc": "0.16 %\n0.099 %\n0.075 %\n0.14 %\n0.087 %\n0.25 %\n0.093 %\n0.079 %\n0.12 %\n0.17 %",
+     "method": "ISO 7500-1",
+     "lines": [
+      [
+       "Force measuring system and",
+       "",
+       "ISO 7500-1"
+      ],
+      [
+       "Universal testing machine",
+       "",
+       ""
+      ],
+      [
+       "Class 0.5, 1, 2 and 3",
+       "",
+       ""
+      ],
+      [
+       "Tension mode",
+       "",
+       ""
+      ],
+      [
+       "10 N to 100 N",
+       "0.16 %",
+       ""
+      ],
+      [
+       "> 100 N to 1 kN",
+       "0.099 %",
+       ""
+      ],
+      [
+       "> 1 kN to 5 kN",
+       "0.075 %",
+       ""
+      ],
+      [
+       "> 5 kN to 20 kN",
+       "0.14 %",
+       ""
+      ],
+      [
+       "> 20 kN to 100 kN",
+       "0.087 %",
+       ""
+      ],
+      [
+       "Compression mode",
+       "",
+       ""
+      ],
+      [
+       "10 N to 100 N",
+       "0.25 %",
+       ""
+      ],
+      [
+       "> 100 N to 1 kN",
+       "0.093 %",
+       ""
+      ],
+      [
+       "> 1 kN to 5 kN",
+       "0.079 %",
+       ""
+      ],
+      [
+       "> 5 kN to 20 kN",
+       "0.12 %",
+       ""
+      ],
+      [
+       "> 20 kN to 100 kN",
+       "0.17 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 7500-1",
+       "key": "ISO 7500-1",
+       "family": "ISO 7500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Push pull gauge\nTension mode\n10 N to 100 N\n> 100 N to 1 000 N\nCompression mode\n10 N to 100 N\n> 100 N to 1 000 N",
+     "cmc": "0.17 %\n0.11 %\n0.24 %\n0.099 %",
+     "method": "Based on ISO 7500-1 : 2018",
+     "lines": [
+      [
+       "Push pull gauge",
+       "",
+       "Based on ISO 7500-1 : 2018"
+      ],
+      [
+       "Tension mode",
+       "",
+       ""
+      ],
+      [
+       "10 N to 100 N",
+       "0.17 %",
+       ""
+      ],
+      [
+       "> 100 N to 1 000 N",
+       "0.11 %",
+       ""
+      ],
+      [
+       "Compression mode",
+       "",
+       ""
+      ],
+      [
+       "10 N to 100 N",
+       "0.24 %",
+       ""
+      ],
+      [
+       "> 100 N to 1 000 N",
+       "0.099 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 7500-1 : 2018",
+       "key": "ISO 7500-1",
+       "family": "ISO 7500",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 7500-1",
+     "family": "ISO 7500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "3.ความดัน (3. Pressure)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Pressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n-90 kPa to 0 kPa",
+     "cmc": "0.27 kPa",
+     "method": "DKD-R 6-1 (Sequence C)\nPressure medium : Air",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "DKD-R 6-1 (Sequence C)"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       "Pressure medium : Air"
+      ],
+      [
+       "-90 kPa to 0 kPa",
+       "0.27 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

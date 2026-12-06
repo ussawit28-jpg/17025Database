@@ -1,0 +1,89 @@
+{
+ "id": 878,
+ "type": "testing",
+ "accreditation_no": "0543",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_428/JTGf6eBS0R-date_time20240326_090348.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_428/JTGf6eBS0R-date_time20240326_090348.pdf",
+  "sha256": "bc01668604a4ceff4834311d5f66e8e9696b50001631520d8f72366500f3687f",
+  "bytes": 100776
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0113",
+  "accreditation_no": "0543",
+  "issue_no": "3",
+  "valid_from": "15 มีนาคม พ.ศ. 2567",
+  "valid_to": "14 มีนาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. น ้ำและน ้ำเสีย\n(water and wastewater)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Total suspended solids (TSS)\n10 mg/L to 4 000 mg/L",
+     "method": "- Standard Method for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\nPart 2540 D",
+     "standards": [
+      {
+       "raw": "APHA, AWWA,\nWEF, 24th edition, 2023,\nPart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Total Dissolved Solid (TDS)\n10 mg/L to 10 000 mg/L",
+     "method": "- Standard Method for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\nPart 2540 C",
+     "standards": [
+      {
+       "raw": "APHA, AWWA,\nWEF, 24th edition, 2023,\nPart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- pH\n2.0 to 10.0",
+     "method": "- Standard Method for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\nPart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "APHA, AWWA,\nWEF, 24th edition, 2023,\nPart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

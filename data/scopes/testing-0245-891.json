@@ -1,0 +1,64 @@
+{
+ "id": 891,
+ "type": "testing",
+ "accreditation_no": "0245",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-425/6UfOewEveA-date_time20240422_040421..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-425/6UfOewEveA-date_time20240422_040421..pdf",
+  "sha256": "07374f2aad67c553cc9d8440106ee1a8312a5b41ba651c1b080bc4161edb2ae7",
+  "bytes": 198935
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0121",
+  "accreditation_no": "0245",
+  "issue_no": "2",
+  "valid_from": "29 มีนาคม พ.ศ. 2567",
+  "valid_to": "19 มกราคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. โลหะดีบุก\n(Tin metal)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Lead\n0.025 6% by weight to\n0.151% by weight\n- Arsenic\n0.003 2% by weight to\n0.010 2% by weight\n- Bismuth\n0.002 9% by weight to\n0.040 3% by weight\n- Copper\n0.001 6% by weight to\n0.007 3 % by weight\n- Iron\n0.001 1% by weight to\n0.013 3% by weight\n- Nickel\n0.000 9% by weight to\n0.018 3% by weight\n- Silver\n0.002 4% by weight to\n0.016 5% by weight\n- Antimony\n0.005 5% by weight to\n0.028 4% by weight",
+     "method": "- W7.2-01 based on\nASTM E 1251-17a",
+     "standards": [
+      {
+       "raw": "W7.2-01",
+       "key": "IN-HOUSE W7.2-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 1251-17a",
+       "key": "ASTM E1251",
+       "family": "ASTM E1251",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE W7.2-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1251",
+     "family": "ASTM E1251",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

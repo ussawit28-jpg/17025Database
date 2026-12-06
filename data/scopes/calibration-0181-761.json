@@ -1,0 +1,112 @@
+{
+ "id": 761,
+ "type": "calibration",
+ "accreditation_no": "0181",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-66-037/WGdP0D0P4L-date_time20231018_081018..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-66-037/WGdP0D0P4L-date_time20231018_081018..pdf",
+  "sha256": "34bc1962d440c6158a5b95a6174c9718acd2dfce32721f7b5c8fccf1e724c60f",
+  "bytes": 144169
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0007",
+  "accreditation_no": "0181",
+  "issue_no": "2",
+  "valid_from": "30 สิงหาคม พ.ศ. 2566",
+  "valid_to": "20 พฤษภาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Dial gauge\n0 mm to 50 mm\nDial test indicator\n0 mm to 1.5 mm\nBore gauge\n0.1 mm to 1.5 mm",
+     "cmc": "7.7 µm\n5.0 µm\n5.0 µm",
+     "method": "Based on JIS B 7503 : 1997\nBased on JIS B 7533 : 1997\nBased on JIS B 7515 : 1982",
+     "lines": [
+      [
+       "Dial gauge",
+       "",
+       "Based on JIS B 7503 : 1997"
+      ],
+      [
+       "0 mm to 50 mm",
+       "7.7 µm",
+       ""
+      ],
+      [
+       "Dial test indicator",
+       "",
+       "Based on JIS B 7533 : 1997"
+      ],
+      [
+       "0 mm to 1.5 mm",
+       "5.0 µm",
+       ""
+      ],
+      [
+       "Bore gauge",
+       "",
+       "Based on JIS B 7515 : 1982"
+      ],
+      [
+       "0.1 mm to 1.5 mm",
+       "5.0 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7503 : 1997",
+       "key": "JIS B7503",
+       "family": "JIS B7503",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7533 : 1997",
+       "key": "JIS B7533",
+       "family": "JIS B7533",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7515 : 1982",
+       "key": "JIS B7515",
+       "family": "JIS B7515",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7503",
+     "family": "JIS B7503",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7533",
+     "family": "JIS B7533",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7515",
+     "family": "JIS B7515",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

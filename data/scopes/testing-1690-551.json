@@ -1,0 +1,250 @@
+{
+ "id": 551,
+ "type": "testing",
+ "accreditation_no": "1690",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_249/tRCyW2Rsxq-date_time20250305_100324.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_249/tRCyW2Rsxq-date_time20250305_100324.pdf",
+  "sha256": "12989108cdb3f4138b42fca8fe9384b5c04f0bedb06860076a044d925d1ae032",
+  "bytes": 120361
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0132",
+  "accreditation_no": "1690",
+  "issue_no": "2",
+  "valid_from": "28 กุมภาพันธ์ พ.ศ. 2568",
+  "valid_to": "23 กุมภาพันธ์ พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เครื่องใช้ไฟฟ้าภายในที่อยู่อาศัย\nเครื่องมือไฟฟ้า และเครื่องใช้\nไฟฟ้าอื่นๆ ที่คล้ายกัน\n(เครื่องปรับอากาศ)\nHousehold appliances, electric tools\nand similar apparatus\n(air-conditioner product)\nPart 1 emission",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Full test",
+     "method": "- CISPR 14-1 Edition 6.0\n2016-08\n- CISPR 14-1 Edition 7.0\n2020-09\n- AS CISPR 14-1 : 2018\n- AS/NZS CISPR 14-1 : 2021\n- TCVN 7492-1 : 2018\n- CNS 13783-1 : 2013",
+     "standards": [
+      {
+       "raw": "CISPR 14-1 Edition 6.0\n2016-08 | CISPR 14-1 Edition 7.0\n2020-09",
+       "key": "CISPR 14-1",
+       "family": "CISPR 14",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS CISPR 14-1 : 2018",
+       "key": "AS CISPR 14-1",
+       "family": "CISPR 14",
+       "role": "หลัก",
+       "aliases": [
+        "CISPR 14-1"
+       ]
+      },
+      {
+       "raw": "AS/NZS CISPR 14-1 : 2021",
+       "key": "AS/NZS CISPR 14-1",
+       "family": "CISPR 14",
+       "role": "หลัก",
+       "aliases": [
+        "CISPR 14-1"
+       ]
+      },
+      {
+       "raw": "TCVN 7492-1 : 2018",
+       "key": "TCVN 7492-1",
+       "family": "TCVN 7492-1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CNS 13783",
+       "key": "CNS 13783",
+       "family": "CNS 13783",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CISPR 14-1",
+     "family": "CISPR 14",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS CISPR 14-1",
+     "family": "CISPR 14",
+     "role": "หลัก",
+     "aliases": [
+      "CISPR 14-1"
+     ]
+    },
+    {
+     "key": "AS/NZS CISPR 14-1",
+     "family": "CISPR 14",
+     "role": "หลัก",
+     "aliases": [
+      "CISPR 14-1"
+     ]
+    },
+    {
+     "key": "TCVN 7492-1",
+     "family": "TCVN 7492-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "CNS 13783",
+     "family": "CNS 13783",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Household appliances and\nsimilar apparatus with\nregard to human exposure\n(In particular, air-\nconditioner product)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Full test",
+     "method": "- IEC 62233 Edition 1 : 2005",
+     "standards": [
+      {
+       "raw": "IEC 62233 Edition 1 : 2005",
+       "key": "IEC 62233",
+       "family": "IEC 62233",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62233",
+     "family": "IEC 62233",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. Electromagnetic\ncompatibility (EMC) –\nPart 6-3: Generic standards\n– Emission standard for\nequipment in residential\nenvironments",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Full test\nExcepted\n• Harmonic current emission\n• Voltage change, Voltage\nfluctuation and flicker",
+     "method": "- IEC 61000-6-3 Edition 3.0\n2020-07\n- AS/NZS 61000.6.3 : 2021",
+     "standards": [
+      {
+       "raw": "IEC 61000-6-3 Edition 3.0\n2020-07",
+       "key": "IEC 61000-6-3",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 61000.6.3 : 2021",
+       "key": "AS/NZS 61000.6.3",
+       "family": "AS/NZS 61000",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61000-6-3",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 61000.6.3",
+     "family": "AS/NZS 61000",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. Electromagnetic\ncompatibility (EMC) –\nPart 6-4: Generic standards\n– Emission standard for\nindustrial environments",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Full test",
+     "method": "- IEC 61000-6-4 Edition 3.0\n2018-02\n- AS 61000.6.4 : 2020",
+     "standards": [
+      {
+       "raw": "IEC 61000-6-4 Edition 3.0\n2018-02",
+       "key": "IEC 61000-6-4",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 61000.6.4 : 2020",
+       "key": "AS 61000.6.4",
+       "family": "AS 61000.6.4",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61000-6-4",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 61000.6.4",
+     "family": "AS 61000.6.4",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. Electromagnetic\ncompatibility (EMC) –\nPart 6-8: Generic standards\n– Emission standard for\nprofessional equipment in\ncommercial and light-\nindustrial locations",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Full test\nExcepted\n• Harmonic current emission\n• Voltage change, Voltage\nfluctuation and flicker",
+     "method": "- IEC 61000-6-8 Edition 1.0\n2020-07\n- AS/NZS 61000.6.8 : 2021",
+     "standards": [
+      {
+       "raw": "IEC 61000-6-8 Edition 1.0\n2020-07",
+       "key": "IEC 61000-6-8",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 61000.6.8 : 2021",
+       "key": "AS/NZS 61000.6.8",
+       "family": "AS/NZS 61000",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61000-6-8",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 61000.6.8",
+     "family": "AS/NZS 61000",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

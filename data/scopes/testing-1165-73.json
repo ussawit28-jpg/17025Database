@@ -1,0 +1,53 @@
+{
+ "id": 73,
+ "type": "testing",
+ "accreditation_no": "1165",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_192/Bib2Mx88Hg-date_time20261117_091147.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_192/Bib2Mx88Hg-date_time20261117_091147.pdf",
+  "sha256": "6fd7cbf7fb8f7d921db503a55904d67007129688fc3a60a8c67a90199462cb1b",
+  "bytes": 84584
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0042",
+  "accreditation_no": "1165",
+  "issue_no": "2",
+  "valid_from": "30 ตุลาคม พ.ศ. 2569",
+  "valid_to": "24 ตุลาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เครื่องสุขภัณฑ์เซรามิก :\nโถส้วมนั่งราบ\n(Ceramic sanitary wares :\nWater closets)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- มิติ\n(Dimension)\n- ลักษณะทั่วไป\n(General requirement)\n- สมรรถนะในการใช้งาน\n(Performance)\n- การราน\n(Craze)\n- การดูดซึมน้ำ\n(Water absorption)\n- ความทนสารเคมี\n(Chemical resistance)",
+     "method": "- มอก. 792-2554\n(TIS 792-2554 (2011))",
+     "standards": [
+      {
+       "raw": "มอก. 792-2554 | TIS 792-2554 (2011)",
+       "key": "TIS 792",
+       "family": "TIS 792",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 792",
+     "family": "TIS 792",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

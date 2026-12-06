@@ -1,0 +1,111 @@
+{
+ "id": 841,
+ "type": "testing",
+ "accreditation_no": "0622",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_103/3GvE6V9VXC-date_time20260123_020119.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_103/3GvE6V9VXC-date_time20260123_020119.pdf",
+  "sha256": "a892a1e6a5e756c9baf9cb2a7f9906585eb383c021c624dec00653dc0d7b9f6e",
+  "bytes": 81755
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0080",
+  "accreditation_no": "0622",
+  "issue_no": "4",
+  "valid_from": "27 ตุลาคม พ.ศ. 2568",
+  "valid_to": "7 พฤษภาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (chemical field)",
+   "product": "1. Nanometer-sized particles\nor droplet dispersed in\nliquid",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Particle size analysis -\nDynamic light scattering (DLS)\n50.00 nm to 1 000.00 nm",
+     "method": "- ISO 22412:2017",
+     "standards": [
+      {
+       "raw": "ISO 22412:2017",
+       "key": "ISO 22412",
+       "family": "ISO 22412",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 22412",
+     "family": "ISO 22412",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (chemical field)",
+   "product": "2. Materials-semiconductor,\nmetal, and polymer",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Particle size analysis -\nStatic image analysis methods\nby Scanning Electron\nMicroscope (SEM)\n100.00 nm to 5 000.00 nm",
+     "method": "- ISO 13322-1:2014",
+     "standards": [
+      {
+       "raw": "ISO 13322-1:2014",
+       "key": "ISO 13322-1",
+       "family": "ISO 13322",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Size measurement of\nnanoparticles using Atomic\nForce Microscopy (AFM)\n100.00 nm to 1 000.00 nm",
+     "method": "- ASTM E2859-11\n(Reapproved 2017)",
+     "standards": [
+      {
+       "raw": "ASTM E2859-11\n(Reapproved 2017)",
+       "key": "ASTM E2859",
+       "family": "ASTM E2859",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Particle size analysis -\nStatic image analysis methods\nby Transmission Electron\nMicroscope (TEM)\n50.00 nm to 300.00 nm",
+     "method": "- ISO 13322-1:2014",
+     "standards": [
+      {
+       "raw": "ISO 13322-1:2014",
+       "key": "ISO 13322-1",
+       "family": "ISO 13322",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 13322-1",
+     "family": "ISO 13322",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E2859",
+     "family": "ASTM E2859",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

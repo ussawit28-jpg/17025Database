@@ -1,0 +1,219 @@
+{
+ "id": 597,
+ "type": "testing",
+ "accreditation_no": "1695",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_015/SczKI85gc4-date_time20260903_100938.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_015/SczKI85gc4-date_time20260903_100938.pdf",
+  "sha256": "1a3d1b11bf275c77c2712e8c75b68e9f8265db3ce8f74e576f601b0da0472115",
+  "bytes": 187083
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0154",
+  "accreditation_no": "1695",
+  "issue_no": "2",
+  "valid_from": "23 กรกฎาคม พ.ศ. 2569",
+  "valid_to": "30 มีนาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. Leather",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Thickness",
+     "method": "- WI: TM-LA-01 based on\nASTM D1813-13\n(Reapproved 2017)",
+     "standards": [
+      {
+       "raw": "TM-LA-01",
+       "key": "IN-HOUSE TM-LA-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1813-13\n(Reapproved 2017)",
+       "key": "ASTM D1813",
+       "family": "ASTM D1813",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Colour fastness - colour fastness\nto cycles of to-and-fro rubbing\n• Dry leather and dry felt\n• Wet felt\n• Wet leather\n• Felt wetted with artificial\nperspiration solution",
+     "method": "- ISO 11640 Third edition\n2018-07(E)",
+     "standards": [
+      {
+       "raw": "ISO 11640",
+       "key": "ISO 11640",
+       "family": "ISO 11640",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Hexavalent chromium (Cr(VI))\n0.625 to 3.0 mg/kg",
+     "method": "- ISO 17075-1: 2017",
+     "standards": [
+      {
+       "raw": "ISO 17075-1: 2017",
+       "key": "ISO 17075-1",
+       "family": "ISO 17075",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-LA-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1813",
+     "family": "ASTM D1813",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 11640",
+     "family": "ISO 11640",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 17075-1",
+     "family": "ISO 17075",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "2. Polymeric interior materials",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Burning rate",
+     "method": "- SAE J369TM Aug 2019",
+     "standards": [
+      {
+       "raw": "SAE J369",
+       "key": "SAE J369",
+       "family": "SAE J369",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "SAE J369",
+     "family": "SAE J369",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "3. Interior materials",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Burning rate",
+     "method": "- ISO 3795 Second edition\n1989-10-15(E)",
+     "standards": [
+      {
+       "raw": "ISO 3795",
+       "key": "ISO 3795",
+       "family": "ISO 3795",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 3795",
+     "family": "ISO 3795",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "4. Interior automotive materials",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Fogging characteristics\n• Photometric procedure\n• Gravimetric procedure",
+     "method": "- WI: TM-LA-23 based on\nSAE J1756 Aug 2006",
+     "standards": [
+      {
+       "raw": "TM-LA-23",
+       "key": "IN-HOUSE TM-LA-23",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SAE J1756",
+       "key": "SAE J1756",
+       "family": "SAE J1756",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-LA-23",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "SAE J1756",
+     "family": "SAE J1756",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "5. Automotive body cloth, vinyl\nand leather",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Resistance to abrasion",
+     "method": "- SAE J948 TM June 2017\nclause 3 Taber method",
+     "standards": [
+      {
+       "raw": "SAE J948",
+       "key": "SAE J948",
+       "family": "SAE J948",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "SAE J948",
+     "family": "SAE J948",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

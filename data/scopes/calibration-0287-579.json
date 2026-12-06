@@ -1,0 +1,439 @@
+{
+ "id": 579,
+ "type": "calibration",
+ "accreditation_no": "0287",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_094/j65hd6wYfF-date_time20261120_021153.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_094/j65hd6wYfF-date_time20261120_021153.pdf",
+  "sha256": "83c5460098d71a88577521bf18e874caf76d8a61900c9a5443dbdff634ddebea",
+  "bytes": 186908
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0163",
+  "accreditation_no": "0287",
+  "issue_no": "3",
+  "valid_from": "22 ตุลาคม พ.ศ. 2569",
+  "valid_to": "2 เมษายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.อุณหภูมิ (1. Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature controlled\nenclosures\n-80 °C to -25 °C\n> -25 °C to 0 °C\n> 0 °C to 20 °C\n> 20 °C to 50 °C\n> 50 °C to 100 °C\n> 100 °C to 150 °C\n> 150 °C to 200 °C\nLiquid bath\n0 °C to 30 °C\n> 30 °C to 50 °C\n> 50 °C to 100 °C\nAutoclave\n105 °C to 135 °C",
+     "cmc": "1.6 °C\n0.73 °C\n0.37 °C\n0.30 °C\n0.33 °C\n0.45 °C\n1.4 °C\n0.24 °C\n0.16 °C\n0.22 °C\n0.57 °C",
+     "method": "TLAS G-20-1/02-08 (E)\nBased on ASTM E 715-80\n(Reapproved 2022)\nBased on BS 2646-1 : 2021",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20-1/02-08 (E)"
+      ],
+      [
+       "enclosures",
+       "",
+       ""
+      ],
+      [
+       "-80 °C to -25 °C",
+       "1.6 °C",
+       ""
+      ],
+      [
+       "> -25 °C to 0 °C",
+       "0.73 °C",
+       ""
+      ],
+      [
+       "> 0 °C to 20 °C",
+       "0.37 °C",
+       ""
+      ],
+      [
+       "> 20 °C to 50 °C",
+       "0.30 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "0.33 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 150 °C",
+       "0.45 °C",
+       ""
+      ],
+      [
+       "> 150 °C to 200 °C",
+       "1.4 °C",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "Based on ASTM E 715-80"
+      ],
+      [
+       "0 °C to 30 °C",
+       "0.24 °C",
+       "(Reapproved 2022)"
+      ],
+      [
+       "> 30 °C to 50 °C",
+       "0.16 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "0.22 °C",
+       ""
+      ],
+      [
+       "Autoclave",
+       "",
+       "Based on BS 2646-1 : 2021"
+      ],
+      [
+       "105 °C to 135 °C",
+       "0.57 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 715-80\n(Reapproved 2022)",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "BS 2646-1 : 2021",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Temperature indicator with\nsensor\nResistance thermometer\n-30 ºC to 100 ºC\n> 100 ºC to 150 ºC\n> 150 ºC to 200 ºC\nThermocouple\nType K, E, J and T\n-30 ºC to 0 ºC\n> 0 ºC to 50 ºC\n> 50 ºC to 100 ºC\n> 100 ºC to 150 ºC\n> 150 ºC to 200 ºC",
+     "cmc": "0.16 ºC\n0.23 ºC\n0.27 ºC\n0.34 ºC\n0.39 ºC\n0.48 ºC\n0.64 ºC\n0.79 ºC",
+     "method": "Comparison with\nStandard thermometer",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-30 ºC to 100 ºC",
+       "0.16 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 150 ºC",
+       "0.23 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "0.27 ºC",
+       ""
+      ],
+      [
+       "Thermocouple",
+       "",
+       ""
+      ],
+      [
+       "Type K, E, J and T",
+       "",
+       ""
+      ],
+      [
+       "-30 ºC to 0 ºC",
+       "0.34 ºC",
+       ""
+      ],
+      [
+       "> 0 ºC to 50 ºC",
+       "0.39 ºC",
+       ""
+      ],
+      [
+       "> 50 ºC to 100 ºC",
+       "0.48 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 150 ºC",
+       "0.64 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "0.79 ºC",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nStandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. มวล (2. Mass)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Non-automatic weighing\nInstruments\n1 mg to 50 mg\n> 50 mg to 10 g\n> 10 g to 100 g\n> 100 g to 150 g\n> 150 g to 200 g\n> 200 g to 250 g\n> 250 g to 300 g\n> 300 g to 400 g\n> 400 g to 500 g\n> 500 g to 750 g\n> 750 g to 1 000 g\n> 1 kg to 3 kg\n> 3 kg to 4 kg\n> 4 kg to 5 kg\n> 5 kg to 6 kg\n> 6 kg to 12 kg\n> 12 kg to 18 kg\n> 18 kg to 24 kg\n> 24 kg to 30 kg",
+     "cmc": "0.11 mg\n0.13 mg\n0.24 mg\n0.36 mg\n0.42 mg\n0.60 mg\n0.74 mg\n0.77 mg\n1.3 mg\n1.8 mg\n2.2 mg\n0.019 g\n0.025 g\n0.032 g\n0.039 g\n0.14 g\n0.18 g\n0.22 g\n0.27 g",
+     "method": "EURAMET cg-18\nVersion 4.0 (11/2015)",
+     "lines": [
+      [
+       "Non-automatic weighing",
+       "",
+       "EURAMET cg-18"
+      ],
+      [
+       "Instruments",
+       "",
+       "Version 4.0 (11/2015)"
+      ],
+      [
+       "1 mg to 50 mg",
+       "0.11 mg",
+       ""
+      ],
+      [
+       "> 50 mg to 10 g",
+       "0.13 mg",
+       ""
+      ],
+      [
+       "> 10 g to 100 g",
+       "0.24 mg",
+       ""
+      ],
+      [
+       "> 100 g to 150 g",
+       "0.36 mg",
+       ""
+      ],
+      [
+       "> 150 g to 200 g",
+       "0.42 mg",
+       ""
+      ],
+      [
+       "> 200 g to 250 g",
+       "0.60 mg",
+       ""
+      ],
+      [
+       "> 250 g to 300 g",
+       "0.74 mg",
+       ""
+      ],
+      [
+       "> 300 g to 400 g",
+       "0.77 mg",
+       ""
+      ],
+      [
+       "> 400 g to 500 g",
+       "1.3 mg",
+       ""
+      ],
+      [
+       "> 500 g to 750 g",
+       "1.8 mg",
+       ""
+      ],
+      [
+       "> 750 g to 1 000 g",
+       "2.2 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 3 kg",
+       "0.019 g",
+       ""
+      ],
+      [
+       "> 3 kg to 4 kg",
+       "0.025 g",
+       ""
+      ],
+      [
+       "> 4 kg to 5 kg",
+       "0.032 g",
+       ""
+      ],
+      [
+       "> 5 kg to 6 kg",
+       "0.039 g",
+       ""
+      ],
+      [
+       "> 6 kg to 12 kg",
+       "0.14 g",
+       ""
+      ],
+      [
+       "> 12 kg to 18 kg",
+       "0.18 g",
+       ""
+      ],
+      [
+       "> 18 kg to 24 kg",
+       "0.22 g",
+       ""
+      ],
+      [
+       "> 24 kg to 30 kg",
+       "0.27 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-18",
+       "key": "EURAMET cg-18",
+       "family": "EURAMET cg-18",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-18",
+     "family": "EURAMET cg-18",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "3. ไฟฟ้า (3. Electrical)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Centrifuge\nShaker and Rotation\n100 r/min to 500 r/min\n> 500 r/min to 7 500 r/min\n> 7 500 r/min to 10 000 r/min\n> 10 000 r/min to 14 000 r/min",
+     "cmc": "1.5 r/min\n2.3 r/min\n2.8 r/min\n3.3 r/min",
+     "method": "Direct measurement with\nStandard tachometer",
+     "lines": [
+      [
+       "Centrifuge",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "Shaker and Rotation",
+       "",
+       "Standard tachometer"
+      ],
+      [
+       "100 r/min to 500 r/min",
+       "1.5 r/min",
+       ""
+      ],
+      [
+       "> 500 r/min to 7 500 r/min",
+       "2.3 r/min",
+       ""
+      ],
+      [
+       "> 7 500 r/min to 10 000 r/min",
+       "2.8 r/min",
+       ""
+      ],
+      [
+       "> 10 000 r/min to 14 000 r/min",
+       "3.3 r/min",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nStandard tachometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

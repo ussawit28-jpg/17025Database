@@ -1,0 +1,113 @@
+{
+ "id": 430,
+ "type": "testing",
+ "accreditation_no": "1665",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-266/ZC6eIULP42-date_time20260917_040905.pdf/บ. แคลิเทค จำกัด.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-266/ZC6eIULP42-date_time20260917_040905.pdf/บ. แคลิเทค จำกัด.pdf",
+  "sha256": "2409b203c130989511d6fd1de8be9beb6fecef5b85a4a605ba0d667b71a189e0",
+  "bytes": 60520
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0017",
+  "accreditation_no": "1665",
+  "issue_no": "1",
+  "valid_from": "27 ตุลาคม พ.ศ. 2565",
+  "valid_to": "26 ตุลาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. แท่งทดสอบคอนกรีตรูปทรงกระบอก\nและรูปทรงลูกบาศก์\n(Cube and Cylindrical concrete specimens)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงอัด ยกเว้นข้อ 2.1,\n3.2 และ 3.3\n(Compressive strength except clause\n2.1, 3.2 and 3.3)",
+     "method": "- มอก.409-2525\n(TISI.409-2525(1982))\n- มอก.409-2562\n(TISI.409-2562(2019))",
+     "standards": [
+      {
+       "raw": "มอก.409-2525 | มอก.409-2562",
+       "key": "TIS 409",
+       "family": "TIS 409",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 409",
+     "family": "TIS 409",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Cube concrete specimens",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Compressive strength",
+     "method": "- BS EN 12390-3 : 2009 Part 3\n- BS EN 12390-3 : 2019 Part 3",
+     "standards": [
+      {
+       "raw": "BS EN 12390-3 : 2009 | BS EN 12390-3 : 2019",
+       "key": "BS EN 12390-3",
+       "family": "BS EN 12390",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12390-3"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 12390-3",
+     "family": "BS EN 12390",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12390-3"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. Cylindrical concrete specimens",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Compressive strength",
+     "method": "- ASTM C39/C39M – 18\n- ASTM C39/C39M – 21",
+     "standards": [
+      {
+       "raw": "ASTM C39/C39M",
+       "key": "ASTM C39",
+       "family": "ASTM C39",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM C39",
+     "family": "ASTM C39",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

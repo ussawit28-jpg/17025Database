@@ -1,0 +1,80 @@
+{
+ "id": 859,
+ "type": "calibration",
+ "accreditation_no": "0477",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-709/nC8248C9Gk-date_time20260511_100531.pdf/Calibration 0477 Issued No.1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-709/nC8248C9Gk-date_time20260511_100531.pdf/Calibration 0477 Issued No.1.pdf",
+  "sha256": "69f90b9121bd0658a9c2b0f957f5665e1772335a18c38b3ec9287ab1c9405c2a",
+  "bytes": 148662
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0096",
+  "accreditation_no": "0477",
+  "issue_no": "1",
+  "valid_from": "15 กุมภาพันธ์ พ.ศ. 2567",
+  "valid_to": "14 กุมภาพันธ์ พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ความดัน (Pressure)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Pressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n0 kPa to 2 000 kPa",
+     "cmc": "12 kPa",
+     "method": "DKD R 6-1 Sequence B, C\nPressure medium : Air",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD R 6-1 Sequence B, C"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       ""
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "0 kPa to 2 000 kPa",
+       "12 kPa",
+       "Pressure medium : Air"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

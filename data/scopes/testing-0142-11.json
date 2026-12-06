@@ -1,0 +1,438 @@
+{
+ "id": 11,
+ "type": "testing",
+ "accreditation_no": "0142",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_110/WXhloirZNo-date_time20260112_020144.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_110/WXhloirZNo-date_time20260112_020144.pdf",
+  "sha256": "b109a5c7e58be384799adf6a5ffd807190df4ea194d52c35f1ba75085c56ebcc",
+  "bytes": 191805
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0012",
+  "accreditation_no": "0142",
+  "issue_no": "5",
+  "valid_from": "28 พฤศจิกายน พ.ศ. 2568",
+  "valid_to": "17 พฤศจิกายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เครื่องปรับอากาศสำหรับห้อง\nแบบแยกส่วน\n(Air-Cooled split type room air\nconditions)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 1155-2557\n(TIS 1155-2557 (2014))",
+     "standards": [
+      {
+       "raw": "มอก. 1155-2557 | TIS 1155-2557 (2014)",
+       "key": "TIS 1155",
+       "family": "TIS 1155",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ประสิทธิภาพพลังงาน\n(Energy efficiency ratio)",
+     "method": "- มอก. 2134-2553\n(TIS 2134-2553 (2010))\n- มอก. 2134-2565\n(TIS 2134-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 2134-2553 | TIS 2134-2553 (2010) | มอก. 2134-2565 | TIS 2134-2565 (2022)",
+       "key": "TIS 2134",
+       "family": "TIS 2134",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1155",
+     "family": "TIS 1155",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2134",
+     "family": "TIS 2134",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. เครื่องปรับอากาศและปั๊มความ\nร้อนแบบไม่มีท่อส่งลม\n(Non-ducted air conditioners and heat\npumps)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ขีดความสามารถการทำความเย็น\n(Cooling capacity test)",
+     "method": "- มอก. 2710-2558\n(TIS 2710-2558 (2015))\n- ISO 5151 : 2010\n- ISO 5151 : 2017",
+     "standards": [
+      {
+       "raw": "มอก. 2710-2558 | TIS 2710-2558 (2015)",
+       "key": "TIS 2710",
+       "family": "TIS 2710",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 5151 : 2010 | ISO 5151 : 2017",
+       "key": "ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ปัจจัยด้านสมรรถนะการทำ\nความเย็นตามฤดูกาล\n(Cooling seasonal performance factor)",
+     "method": "- มอก. 2714 เล่ม 1-2558\n(TIS 2714-1-2558 (2015))\n- ISO 16358-1:2013",
+     "standards": [
+      {
+       "raw": "มอก. 2714 เล่ม 1-2558",
+       "key": "TIS 2714-1",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TIS 2714",
+       "key": "TIS 2714",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16358-1:2013",
+       "key": "ISO 16358-1",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2710",
+     "family": "TIS 2710",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2714-1",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2714",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16358-1",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. เครื่องปั๊มความร้อนไฟฟ้า\nเครื่องปรับอากาศ\nและเครื่องลดความชื้น\n(Electrical heat pumps, air\nconditioners and dehumidifiers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 1529-2541\n(TIS 1529-2541 (1998))\n- IEC60335-2-40 Edition 3.0 : 1995\n- IEC60335-2-40 Edition 3.1: 2002",
+     "standards": [
+      {
+       "raw": "มอก. 1529-2541 | TIS 1529-2541 (1998)",
+       "key": "TIS 1529",
+       "family": "TIS 1529",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC60335-2-40 Edition 3.0 : 1995 | IEC60335-2-40 Edition 3.1: 2002",
+       "key": "IEC 60335-2-40",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1529",
+     "family": "TIS 1529",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-2-40",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. เครื่องปั๊มความร้อนไฟฟ้า\nเครื่องปรับอากาศ\nและเครื่องลดความชื้น (Electrical heat pumps, air\nconditioners and dehumidifiers)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อกำหนด 14, 19.11.4,\n22.108, 22.16, 22.32 และ 22.46\n(Full test Except clause 14, 19.11.4,\n22.108, 22.16, 22.32 and 22.46)",
+     "method": "- IEC60335-2-40 Edition 4.0 : 2002\n- IEC60335-2-40 Edition 4.1 : 2005\n- IEC60335-2-40 Edition 4.2 : 2005\n- EN60335-2-40:2003 + And 2 : 2005",
+     "standards": [
+      {
+       "raw": "IEC60335-2-40 Edition 4.0 : 2002 | IEC60335-2-40 Edition 4.1 : 2005 | IEC60335-2-40 Edition 4.2 : 2005",
+       "key": "IEC 60335-2-40",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN60335-2-40:2003",
+       "key": "EN 60335-2-40",
+       "family": "EN 60335",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อกำหนด 14, 19.11.4,\n22.108, 22.16, 22.32 และ\n22.46\n(Full test Except clause 14, 19.11.4,\n22.108, 22.16, 22.32 and 22.46)",
+     "method": "- มอก.1529-2561\n(TIS 1529-2541 (1998))\n- IEC 60335-2-40 Edition 5.0 : 2013\n- IEC 60335-2-40 Edition 5.1 : 2016\n- EN 60335-2-40 Edition 5.0 : 2013\n- มอก.1375-2563\n(TIS 1375-2563 (2020))\n- IEC 60335-1 Edition 5.2 :2016",
+     "standards": [
+      {
+       "raw": "มอก.1529-2561 | TIS 1529-2541 (1998)",
+       "key": "TIS 1529",
+       "family": "TIS 1529",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-2-40 Edition 5.0 : 2013 | IEC 60335-2-40 Edition 5.1 : 2016",
+       "key": "IEC 60335-2-40",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 60335-2-40 Edition 5.0 : 2013",
+       "key": "EN 60335-2-40",
+       "family": "EN 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.1375-2563 | TIS 1375-2563 (2020)",
+       "key": "TIS 1375",
+       "family": "TIS 1375",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-1 Edition 5.2 :2016",
+       "key": "IEC 60335-1",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60335-2-40",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 60335-2-40",
+     "family": "EN 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1529",
+     "family": "TIS 1529",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1375",
+     "family": "TIS 1375",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-1",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. มอเตอร์คอมเพรสเซอร์\n(Motor-compressor)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การเดินเครื่องโหลดเกิน\n(Running Overload)",
+     "method": "- มอก. 812-2558\n(TIS 812-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 812-2558 | TIS 812-2558 (2015)",
+       "key": "TIS 812",
+       "family": "TIS 812",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 812",
+     "family": "TIS 812",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. เครื่องปรับอากาศและปั๊มความ\nร้อนแบบมีท่อส่งลม\n(Ducted air-conditioners and\nair-to-air heat pump)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2711-2558\n(TIS 2711-2558 (2015))\n- มอก. 2712-2558\n(TIS 2712-2558 (2015))\n- ISO 13253:1995\n- ISO 13253:2017\n- ISO 15042-2011\n- ISO 15042-2017\n- GSO ISO 13253:2009\n- ISO 13253:1995 Edition 2:2011-07\n- UAE.S ISO 13253:2011\n- SASO 2682:2007\n- SASO 2682:2013",
+     "standards": [
+      {
+       "raw": "มอก. 2711-2558 | TIS 2711-2558 (2015)",
+       "key": "TIS 2711",
+       "family": "TIS 2711",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2712-2558 | TIS 2712-2558 (2015)",
+       "key": "TIS 2712",
+       "family": "TIS 2712",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 13253:1995 | ISO 13253:2017 | ISO 13253:1995 Edition 2:2011-07",
+       "key": "ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15042-2011 | ISO 15042-2017",
+       "key": "ISO 15042",
+       "family": "ISO 15042",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO ISO 13253:2009",
+       "key": "GSO ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 13253"
+       ]
+      },
+      {
+       "raw": "UAE.S ISO 13253:2011",
+       "key": "UAE.S ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 13253"
+       ]
+      },
+      {
+       "raw": "SASO 2682:2007 | SASO 2682:2013",
+       "key": "SASO 2682",
+       "family": "SASO 2682",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ปัจจัยด้านสมรรถนะการทำ\nความเย็นตามฤดูกาล\n(Cooling seasonal performance factor)",
+     "method": "- มอก. 2714 เล่ม 1-2558\n(TIS 2714 Part 1-2558 (2015))\n- ISO 16358-1 : 2013",
+     "standards": [
+      {
+       "raw": "มอก. 2714 เล่ม 1-2558 | TIS 2714 Part 1-2558 (2015)",
+       "key": "TIS 2714-1",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16358-1 : 2013",
+       "key": "ISO 16358-1",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2711",
+     "family": "TIS 2711",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2712",
+     "family": "TIS 2712",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 15042",
+     "family": "ISO 15042",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 13253"
+     ]
+    },
+    {
+     "key": "UAE.S ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 13253"
+     ]
+    },
+    {
+     "key": "SASO 2682",
+     "family": "SASO 2682",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2714-1",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16358-1",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1500 @@
+{
+ "id": 1054,
+ "type": "testing",
+ "accreditation_no": "0002",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_308/tz32ZrNeRm-date_time20260922_010901.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_308/tz32ZrNeRm-date_time20260922_010901.pdf",
+  "sha256": "ba13ba09236a30b14fed168c97c6ad7336b6290bd34cd3de715849c6ee9bfd20",
+  "bytes": 460479
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 12,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0074",
+  "accreditation_no": "0002",
+  "issue_no": "8",
+  "valid_from": "18 มิถุนายน พ.ศ. 2569",
+  "valid_to": "5 มกราคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "1. อาหาร\n(Food)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "- ธัญพืชและผลิตภัณฑ์จาก\nธัญพืช (ของเหลว)\n(Cereals and cereal products (liquid))",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Lead\n0.05 mg/kg to 2.00 mg/kg",
+     "method": "- TM-502-02 based on AOAC\nOfficial Method 972.25, 20th\nedition, 2016",
+     "standards": [
+      {
+       "raw": "TM-502-02",
+       "key": "IN-HOUSE TM-502-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC\nOfficial Method 972.25",
+       "key": "AOAC 972.25",
+       "family": "AOAC 972.25",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-502-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 972.25",
+     "family": "AOAC 972.25",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "- ธัญพืชและผลิตภัณฑ์จากธัญพืช (ผง)\n(Cereals and cereal products (powder))",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Lead\n0.10 mg/kg to 4.00 mg/kg",
+     "method": "- TM-502-02 based on AOAC\nOfficial Method 972.25, 20th\nedition, 2016",
+     "standards": [
+      {
+       "raw": "TM-502-02",
+       "key": "IN-HOUSE TM-502-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC\nOfficial Method 972.25",
+       "key": "AOAC 972.25",
+       "family": "AOAC 972.25",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-502-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 972.25",
+     "family": "AOAC 972.25",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "- นมและผลิตภัณฑ์จากนม\n(ของเหลว)\n(Milk and milk products (liquid))",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Lead\n0.05 mg/kg to 2.00 mg/kg",
+     "method": "- TM-502-02 based on AOAC\nOfficial Method 972.25, 20th\nedition, 2016",
+     "standards": [
+      {
+       "raw": "TM-502-02",
+       "key": "IN-HOUSE TM-502-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC\nOfficial Method 972.25",
+       "key": "AOAC 972.25",
+       "family": "AOAC 972.25",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-502-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 972.25",
+     "family": "AOAC 972.25",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "- นมและผลิตภัณฑ์จากนม (ผง)\n(Milk and milk products (powder))",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Lead\n0.10 mg/kg to 4.00 mg/kg",
+     "method": "- TM-502-02 based on AOAC\nOfficial Method 972.25, 20th\nedition, 2016",
+     "standards": [
+      {
+       "raw": "TM-502-02",
+       "key": "IN-HOUSE TM-502-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC\nOfficial Method 972.25",
+       "key": "AOAC 972.25",
+       "family": "AOAC 972.25",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-502-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 972.25",
+     "family": "AOAC 972.25",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "- น้ำผลไม้\n(Juices)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Lead\n0.05 mg/kg to 2.00 mg/kg",
+     "method": "- TM-502-02 based on AOAC\nOfficial Method 972.25, 20th\nedition, 2016",
+     "standards": [
+      {
+       "raw": "TM-502-02",
+       "key": "IN-HOUSE TM-502-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC\nOfficial Method 972.25",
+       "key": "AOAC 972.25",
+       "family": "AOAC 972.25",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-502-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 972.25",
+     "family": "AOAC 972.25",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "1. อาหาร (Food)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "- กรดซิตริก\n(Citric acid)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Sulfated ash\n< 0.05% by weight",
+     "method": "- Joint FAO/WHO Expert\nCommittee on Food Additives\n(JECFA), Monograph 16, 2014",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Joint FAO/WHO Expert\nCommittee on Food Additives\n(JECFA), Monograph 16, 2014",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "- น้ำมันพืช\n(Vegetable oil)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Acid value\n0.05 mg KOH/g of sample\nto 4.00 mg KOH/g of sample",
+     "method": "- AOCS Official method Cd 3d –\n63 (Revised 2017)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "AOCS Official method Cd 3d –\n63 (Revised 2017)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "- สารเติมแต่งอาหาร\n(Food additives)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Water content\n0.10% by weight to\n70.0 % by weight",
+     "method": "- TM-501-10 based on Joint\nFAO/WHO Expert Committee\non Food Additives (JECFA),\n2011",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TM-501-10 based on Joint\nFAO/WHO Expert Committee\non Food Additives (JECFA),\n2011",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Melting point or melting range\n50 ๐C to 250 ๐C",
+     "method": "- TM-501-09 based on Joint\nFAO/WHO Expert Committee\non Food Additives (JECFA), 2011",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TM-501-09 based on Joint\nFAO/WHO Expert Committee\non Food Additives (JECFA), 2011",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "- เครื่องแกง (แดง) นม ผลิตภัณฑ์\nจากนม (ผง) แป้ง และผลิตภัณฑ์\nจากแป้ง\n(Curry paste (red), milk, milk products\n(powder),flour and flour products)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Water activity at 25 ๐C\n0.11 aw to 0.97 aw unit",
+     "method": "- TM-501-08 based on AOAC\nOfficial Method 978.18, 20th\nedition, 2016",
+     "standards": [
+      {
+       "raw": "TM-501-08",
+       "key": "IN-HOUSE TM-501-08",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC\nOfficial Method 978.18",
+       "key": "AOAC 978.18",
+       "family": "AOAC 978.18",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-501-08",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 978.18",
+     "family": "AOAC 978.18",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "1. อาหาร (Food)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "- เครื่องแกง (แดง) น้ำสลัด\nมายองเนส ซอสพริกและ\nซอสมะเขือเทศ\n(Curry paste (red), salad dressing,\nmayonnaise, chili sauce\nand tomato sauce)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Benzoic acid and sorbic acid\n8.0 mg/kg to 1 000.0 mg/kg\n- กรดเบนโซอิกคำนวณเป็นโซเดียมเบนโซเอท\n(Benzoic acid as Sodium benzoate)\n9.4 mg/kg to 1 180.0 mg/kg\n- กรดซอร์บิกคำนวณเป็นโซเดียมซอร์เบท\n(Sorbic acid as Sodium sorbate)\n9.6 mg/kg to 1 196.0 mg/kg\n- กรดซอร์บิกคำนวณเป็นโพแทสเซียม\nซอร์เบท\n(Sorbic acid as Potassium Sorbate)\n10.7 mg/kg to 1 340.0 mg/kg",
+     "method": "- TM-503-03 based on\nH.M.Pylypiw, M.T. Grether,\nJournal Chromatography A,\n883 (2000), page 299-304",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TM-503-03 based on\nH.M.Pylypiw, M.T. Grether,\nJournal Chromatography A,\n883 (2000), page 299-304",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "- เครื่องดื่ม\n(Beverage)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Benzoic acid and sorbic acid\n5.0 mg/l to 200.0 mg/l\n- กรดเบนโซอิกคำนวณเป็นโซเดียมเบนโซเอท\n(Sodium benzoate)\n5.9 mg/l to 236.0 mg/l\n- กรดซอร์บิกคำนวณเป็นโซเดียมซอร์เบท\n(Sodium sorbate)\n6.0 mg/l to 240.0 mg/l\n- กรดซอร์บิกคำนวณเป็นโพแทสเซียม\nซอร์เบท\n(Potassium sorbate)\n6.7 mg/l to 268.0 mg/l",
+     "method": "- TM-503-03 based on\nH.M.Pylypiw, M.T. Grether,\nJournal Chromatography A,\n883 (2000), page 299-304",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TM-503-03 based on\nH.M.Pylypiw, M.T. Grether,\nJournal Chromatography A,\n883 (2000), page 299-304",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "1. อาหาร (Food)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "- เครื่องปรุงรส\n(Seasoning)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Benzoic acid\n10 mg/kg to 1 000 mg/kg",
+     "method": "- TM- 503-05 based on\nH.M.Pylypiw, M.T. Grether,\nJournal Chromatography A,\n883 (2000), page 299-304",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TM- 503-05 based on\nH.M.Pylypiw, M.T. Grether,\nJournal Chromatography A,\n883 (2000), page 299-304",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "-วัตถุเจือปนอาหารชนิดของแข็ง\n(Food additive)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- การเสียน้ำหนักเมื่อแห้ง\n(loss on drying)\n≥ 0.10 %",
+     "method": "- JECFA 2007",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "JECFA 2007",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "1. สี วาร์นิช และวัสดุที่เกี่ยวข้อง\n(Paints, varnishes and related materials)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Density\n0.9 g/ml to 1.50 g/ml\n- Flash point\n0.0 °C to 70.0 °C",
+     "method": "- ISO 2811-1: 2016 (E)\n- ASTM D3278-20",
+     "standards": [
+      {
+       "raw": "ISO 2811-1: 2016",
+       "key": "ISO 2811-1",
+       "family": "ISO 2811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D3278-20",
+       "key": "ASTM D3278",
+       "family": "ASTM D3278",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 2811-1",
+     "family": "ISO 2811",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3278",
+     "family": "ASTM D3278",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "2. สีอุตสาหกรรม (สีประเภท water\nbase และ solvent base)\n3. สีอุตสาหกรรมประเภท\nwater base",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Chromium Hexavalent\n5 mg/kg to 100 mg/kg\nof non-volatile matter\n- Chromium Hexavalent\n0.001% to 0.004% by weight\nof non-volatile matter\n- Lead, Cadmium, Chromium, Cobalt\n0.001% to 0.03% by weight\nof non-volatile matter",
+     "method": "- TM-504-10 based on IEC\n62321 edition 1 : 2008,\nAnnex C\n- TM-504-12 based on ISO\n3856/5:1984 (E)\n- TM-504-01 based on\nASTM D3335-85a\n(Reapproved 2014)",
+     "standards": [
+      {
+       "raw": "TM-504-10",
+       "key": "IN-HOUSE TM-504-10",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC\n62321 edition 1 : 2008",
+       "key": "IEC 62321",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "TM-504-12",
+       "key": "IN-HOUSE TM-504-12",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO\n3856",
+       "key": "ISO 3856",
+       "family": "ISO 3856",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "TM-504-01",
+       "key": "IN-HOUSE TM-504-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D3335-85a\n(Reapproved 2014)",
+       "key": "ASTM D3335",
+       "family": "ASTM D3335",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-504-10",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE TM-504-12",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3856",
+     "family": "ISO 3856",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE TM-504-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3335",
+     "family": "ASTM D3335",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "4. สีอุตสาหกรรมประเภท\nsolvent base",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Lead, Cadmium, Chromium\n0.001% to 0.03% by weight\nof non-volatile matter",
+     "method": "- TM- 504-01 based on\nASTM D3335-85a\n(Reapproved 2014)",
+     "standards": [
+      {
+       "raw": "ASTM D3335-85a\n(Reapproved 2014)",
+       "key": "ASTM D3335",
+       "family": "ASTM D3335",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D3335",
+     "family": "ASTM D3335",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "5. สีน้ำและสีเคลือบเงา\n(Emulsion paints and enamel paints)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Non – volatile matter\n30% to 70% by weight",
+     "method": "- มอก.285เล่ม 6-2559",
+     "standards": [
+      {
+       "raw": "มอก.285เล่ม 6-2559",
+       "key": "TIS 285-6",
+       "family": "TIS 285",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 285-6",
+     "family": "TIS 285",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "6. สีเคลือบเงา\n(Enamel paints)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- QUV accelerated weathering\n(differential of gloss at 60๐)\n2% to 100%\n- Gloss (at 60๐)\n≥ 80 GU\n- Viscosity\n70 krebs unit to 110 krebs unit",
+     "method": "- ASTM G154-16\n- ISO 2813: 2014 (E)\n- มอก. 285 เล่ม 14-2559",
+     "standards": [
+      {
+       "raw": "ASTM G154-16",
+       "key": "ASTM G154",
+       "family": "ASTM G154",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 2813: 2014",
+       "key": "ISO 2813",
+       "family": "ISO 2813",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 285 เล่ม 14-2559",
+       "key": "TIS 285-14",
+       "family": "TIS 285",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Viscosity\n23 s to 35 s",
+     "method": "- ASTM D1200-10\n(Reapproved 2014)",
+     "standards": [
+      {
+       "raw": "ASTM D1200-10\n(Reapproved 2014)",
+       "key": "ASTM D1200",
+       "family": "ASTM D1200",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Color differences (ΔE)\n0.00 to 10.00",
+     "method": "- ASTM D2244-16",
+     "standards": [
+      {
+       "raw": "ASTM D2244-16",
+       "key": "ASTM D2244",
+       "family": "ASTM D2244",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM G154",
+     "family": "ASTM G154",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 2813",
+     "family": "ISO 2813",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 285-14",
+     "family": "TIS 285",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1200",
+     "family": "ASTM D1200",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2244",
+     "family": "ASTM D2244",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "7. สีอิมัลชัน\n(Emulsion paints)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Volatile organic compounds\n• Dichloromethane\n0.000 5 g/g to 0.005 g/g\n• Trichloroethane\n0.000 5 g/g to 0.005 g/g\n• n-Hexane\n0.000 5 g/g to 0.005 g/g\n• Ethylacetate\n0.000 5 g/g to 0.005 g/g\n• o-Xylene\n0.000 5 g/g to 0.005 g/g",
+     "method": "- TM- 503-04 based on\nEN ISO 11890 – 2: 2013 (E)",
+     "standards": [
+      {
+       "raw": "EN ISO 11890",
+       "key": "EN ISO 11890",
+       "family": "EN ISO 11890",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "ISO 11890"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EN ISO 11890",
+     "family": "EN ISO 11890",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "ISO 11890"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "7. สีอิมัลชัน (Emulsion paints)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "• p-Xylene\n0.000 5 g/g to 0.005 g/g\n• m-Xylene\n0.000 5 g/g to 0.005 g/g\n• Benzene\n0.000 5 g/g to 0.005 g/g\n• Toluene\n0.000 5 g/g to 0.005 g/g\n• Cyclohexanone\n0.000 5 g/g to 0.005 g/g",
+     "method": "- TM- 503-04 based on\nEN ISO 11890 – 2: 2013 (E)",
+     "standards": [
+      {
+       "raw": "EN ISO 11890",
+       "key": "EN ISO 11890",
+       "family": "EN ISO 11890",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "ISO 11890"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Mercury (Hg)\n0.010 mg/kg to 1.00 mg/kg",
+     "method": "- TM-504-02 อ้างอิง\nมอก.285 เล่ม 28-2559",
+     "standards": [
+      {
+       "raw": "TM-504-02",
+       "key": "IN-HOUSE TM-504-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.285 เล่ม 28-2559",
+       "key": "TIS 285-28",
+       "family": "TIS 285",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Scrub Resistance\n1 cycle to 3000 cycle",
+     "method": "- ASTM D2486-17\n- มอก. 272-2564\n- มอก. 2321-2564\n- มอก. 2514-2564",
+     "standards": [
+      {
+       "raw": "ASTM D2486-17",
+       "key": "ASTM D2486",
+       "family": "ASTM D2486",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 272-2564",
+       "key": "TIS 272",
+       "family": "TIS 272",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2321-2564",
+       "key": "TIS 2321",
+       "family": "TIS 2321",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2514-2564",
+       "key": "TIS 2514",
+       "family": "TIS 2514",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Gray Scale\n1.0 to 5.0",
+     "method": "- ASTM E3040-18",
+     "standards": [
+      {
+       "raw": "ASTM E3040-18",
+       "key": "ASTM E3040",
+       "family": "ASTM E3040",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ความทนน้ำ\n(Water resistance)",
+     "method": "- มอก. 272-2564\n- มอก. 2321-2564\n- มอก. 2514-2564",
+     "standards": [
+      {
+       "raw": "มอก. 272-2564",
+       "key": "TIS 272",
+       "family": "TIS 272",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2321-2564",
+       "key": "TIS 2321",
+       "family": "TIS 2321",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2514-2564",
+       "key": "TIS 2514",
+       "family": "TIS 2514",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ความทนด่าง\n(Alkali resistance)",
+     "method": "- มอก. 272-2564\n- มอก. 2321-2564\n- มอก. 2514-2564",
+     "standards": [
+      {
+       "raw": "มอก. 272-2564",
+       "key": "TIS 272",
+       "family": "TIS 272",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2321-2564",
+       "key": "TIS 2321",
+       "family": "TIS 2321",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2514-2564",
+       "key": "TIS 2514",
+       "family": "TIS 2514",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- ความทนทานต่อสภาพลมฟ้า\nอากาศโดยวิธีเร่งสภาวะ\n(Weathering resistance by accelerated\nQUV)",
+     "method": "- ASTM G154-16\n- มอก. 272-2564\n- มอก. 2321-2564\n- มอก. 2514-2564",
+     "standards": [
+      {
+       "raw": "ASTM G154-16",
+       "key": "ASTM G154",
+       "family": "ASTM G154",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 272-2564",
+       "key": "TIS 272",
+       "family": "TIS 272",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2321-2564",
+       "key": "TIS 2321",
+       "family": "TIS 2321",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2514-2564",
+       "key": "TIS 2514",
+       "family": "TIS 2514",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- ความทนทานต่อการเช็ดล้าง\n(Washability resistance)",
+     "method": "- มอก. 272-2564\n- มอก. 285 เล่ม 20-2564\n- มอก. 2321-2564",
+     "standards": [
+      {
+       "raw": "มอก. 272-2564",
+       "key": "TIS 272",
+       "family": "TIS 272",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 285 เล่ม 20-2564",
+       "key": "TIS 285-20",
+       "family": "TIS 285",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2321-2564",
+       "key": "TIS 2321",
+       "family": "TIS 2321",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EN ISO 11890",
+     "family": "EN ISO 11890",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "ISO 11890"
+     ]
+    },
+    {
+     "key": "IN-HOUSE TM-504-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 285-28",
+     "family": "TIS 285",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM D2486",
+     "family": "ASTM D2486",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 272",
+     "family": "TIS 272",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2321",
+     "family": "TIS 2321",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2514",
+     "family": "TIS 2514",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E3040",
+     "family": "ASTM E3040",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM G154",
+     "family": "ASTM G154",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 285-20",
+     "family": "TIS 285",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "8. สีทาอาคารภายนอก\n(exterior building paint)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- การสะท้อนรังสีแสงอาทิตย์\n(Solar Radiation reflectance)\n50.0 % to 100.0 %",
+     "method": "- มอก. 2514-2564\n- JIS R 3106:2019",
+     "standards": [
+      {
+       "raw": "มอก. 2514-2564",
+       "key": "TIS 2514",
+       "family": "TIS 2514",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS R 3106:2019",
+       "key": "JIS R3106",
+       "family": "JIS R3106",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2514",
+     "family": "TIS 2514",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS R3106",
+     "family": "JIS R3106",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "9. สารละลายน้ำ\n(water base solution)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Formaldehyde\n1.00 %w/w to 12.00 %w/w",
+     "method": "- TM-501-11 อ้างอิง\nมอก. 530-2557",
+     "standards": [
+      {
+       "raw": "TM-501-11",
+       "key": "IN-HOUSE TM-501-11",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 530-2557",
+       "key": "TIS 530",
+       "family": "TIS 530",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-501-11",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 530",
+     "family": "TIS 530",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "10. พลาสติกที่สัมผัสอาหาร\n(Food contact plastics)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Lead\n0.50 mg/kg to 20.00 mg/kg\n- Cadmium\n0.20 mg/kg to 20.00 mg/kg",
+     "method": "- TM-502-09 อ้างอิง\nมอก. 656-2556",
+     "standards": [
+      {
+       "raw": "TM-502-09",
+       "key": "IN-HOUSE TM-502-09",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-502-09",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "11. พลาสติกชนิดพอลิเอทิลีน\n(Polyethylene plastic)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Lead\n5 mg/kg to 200 mg/kg\n- Cadmium\n2 mg/kg to 200 mg/kg",
+     "method": "- TM-502-10 based on\nIEC 62321-5, Edition 1 :2013",
+     "standards": [
+      {
+       "raw": "TM-502-10",
+       "key": "IN-HOUSE TM-502-10",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-5",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-502-10",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-5",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "12. วัสดุสัมผัสอาหาร\n(Food contact materials)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- สารไพมารีอะโรมาติกเอมีน\n(Primary aromatic amines, PAAs)\n• 4-Aminobiphenyl\n0.004 mg/kg to 0.100 mg/kg\n• 2-Aminonaphthalene\n0.004 mg/kg to 0.100 mg/kg\n• 4-Chloroaniline\n0.004 mg/kg to 0.100 mg/kg\n• 2-Methoxy-5-methylaniline",
+     "method": "- TM-503-01 based on\nEUR 24815 EN 2011",
+     "standards": [
+      {
+       "raw": "TM-503-01",
+       "key": "IN-HOUSE TM-503-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 2011",
+       "key": "EN 2011",
+       "family": "EN 2011",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "0.004 mg/kg to 0.100 mg/kg\n• o-Toluidine",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "0.004mg/kg to 0.100 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• 2-Anisidine\n0.004mg/kg to 0.100 mg/kg\n• benzidine\n0.004 mg/kg to 0.100 mg/kg\n• 4-chloro-o-toluidine\n0.004 mg/kg to 0.100 mg/kg\n• 4-amino-2’,3’ dimethylazobenzene\n0.004 mg/kg to 0.100 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-503-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 2011",
+     "family": "EN 2011",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "12. วัสดุสัมผัสอาหาร (Food contact materials)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- สารไพมารีอะโรมาติกเอมีน (ต่อ)\n(Primary aromatic amines, PAAs) (cont.)\n• 5-nitro-o-toluidine",
+     "method": "- TM-503-01 based on\nEUR 24815 EN 2011",
+     "standards": [
+      {
+       "raw": "TM-503-01",
+       "key": "IN-HOUSE TM-503-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 2011",
+       "key": "EN 2011",
+       "family": "EN 2011",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "0.004 mg/kg to 0.100 mg/kg\n• 4-methoxy-m-phenylenediamine",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "0.004mg/kg to 0.100 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• 4,4’- methylenedianiline\n0.004mg/kg to 0.100 mg/kg\n• 3,3’-dichlorobenzidine\n0.004 mg/kg to 0.100 mg/kg\n• 3,3’-dimethoxybenzidine\n0.004 mg/kg to 0.100 mg/kg\n• 3,3’-dimethylbenzidine\n0.004 mg/kg to 0.100 mg/kg\n• 4,4’-methylenedi-o-toluidine\n0.004 mg/kg to 0.100 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-503-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 2011",
+     "family": "EN 2011",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำและน้ำเสีย\n(water and wastewater)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- Total dissolved solids (TDS)\n50 mg/L to 2 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Total suspended solids (TSS)\n5 mg/L to 300 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Total hardness\n10 mg/L to 300 mg/L\n(expressed as CaCO3)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2340 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 2340 C",
+       "key": "APHA 2340C",
+       "family": "APHA 2340",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- pH\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500 – H+B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500",
+       "key": "APHA 4500",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Conductivity\n84 µS/cm to 12 880 µS/cm",
+     "method": "- ASTM D1125-95\n(Reapproved 2014)",
+     "standards": [
+      {
+       "raw": "ASTM D1125-95\n(Reapproved 2014)",
+       "key": "ASTM D1125",
+       "family": "ASTM D1125",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Chemical oxygen demand (COD)\n50 mg/L to 600 mg/L",
+     "method": "- ASTM D1252-06\n(Reapproved 2012)",
+     "standards": [
+      {
+       "raw": "ASTM D1252-06\n(Reapproved 2012)",
+       "key": "ASTM D1252",
+       "family": "ASTM D1252",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Arsenic\n0.005 mg/L to 0.025 mg/L",
+     "method": "- TM-502-04 based on Standard\nMethods for the Examination of\nWater and Wastewater, APHA,\nAWWA, WEF, 23rdedition, 2017, part\n3114 C, part 3120 B and part 3030 E",
+     "standards": [
+      {
+       "raw": "TM-502-04",
+       "key": "IN-HOUSE TM-502-04",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard\nMethods for the Examination of\nWater and Wastewater, APHA,\nAWWA, WEF, 23rdedition, 2017, part\n3114 C",
+       "key": "APHA 3114C",
+       "family": "APHA 3114",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2340C",
+     "family": "APHA 2340",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1125",
+     "family": "ASTM D1125",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1252",
+     "family": "ASTM D1252",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE TM-502-04",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 3114C",
+     "family": "APHA 3114",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำและน้ำเสีย (Water and wastewater)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- Copper\n0.05 mg/L to 3.00 mg/L\n- Lead\n0.05 mg/L to 3.00 mg/L\n- Cadmium\n0.001 mg/L to 0.10 mg/L\n- Chromium\n0.05 mg/L to 3.00 mg/L\n- Iron\n0.05 mg/L to 3.00 mg/L\n- Manganese\n0.05 mg/L to 3.00 mg/L\n- Nickel\n0.05 mg/L to 3.00 mg/L\n- Zinc\n0.05 mg/L to 3.00 mg/L",
+     "method": "- TM-502-03 based on Standard\nMethods for the Examination of\nWater and Wastewater, APHA,\nAWWA, WEF, 23rd edition, 2017,\npart 3030 E and part 3120 B",
+     "standards": [
+      {
+       "raw": "TM-502-03",
+       "key": "IN-HOUSE TM-502-03",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard\nMethods for the Examination of\nWater and Wastewater, APHA,\nAWWA, WEF, 23rd edition, 2017,\npart 3030 E a",
+       "key": "APHA 3030EA",
+       "family": "APHA 3030",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Chloride\n0.10 mg/L to 250.00 mg/L",
+     "method": "- TM-503-06 based on Standard\nMethods for the Examination\nof Water and Wastewater, APHA,\nAWWA, WEF, 23rdedition, 2017,\npart 4110 B",
+     "standards": [
+      {
+       "raw": "TM-503-06",
+       "key": "IN-HOUSE TM-503-06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard\nMethods for the Examination\nof Water and Wastewater, APHA,\nAWWA, WEF, 23rdedition, 2017,\npart 4110 B",
+       "key": "APHA 4110B",
+       "family": "APHA 4110",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-502-03",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 3030EA",
+     "family": "APHA 3030",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE TM-503-06",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4110B",
+     "family": "APHA 4110",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

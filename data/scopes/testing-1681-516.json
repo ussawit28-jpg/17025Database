@@ -1,0 +1,86 @@
+{
+ "id": 516,
+ "type": "testing",
+ "accreditation_no": "1681",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-331/VMcH3wWKQm-date_time20260702_030731.pdf/scope_TPI Concrete Issue.01.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-331/VMcH3wWKQm-date_time20260702_030731.pdf/scope_TPI Concrete Issue.01.pdf",
+  "sha256": "dc3061dc8bd6dc25a36fc87f2b3fbac668b10bb96cd6aa8a479926a51031987f",
+  "bytes": 58319
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0062",
+  "accreditation_no": "1681",
+  "issue_no": "1",
+  "valid_from": "28 ธันวาคม พ.ศ. 2565",
+  "valid_to": "27 ธันวาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Cylindrical concrete\nspecimens",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Compressive strength\nLoad 200 - 2 000 kN",
+     "method": "- ASTM C39/C39M-18",
+     "standards": [
+      {
+       "raw": "ASTM C39/C39M-18",
+       "key": "ASTM C39",
+       "family": "ASTM C39",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM C39",
+     "family": "ASTM C39",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Cube concrete specimens",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Compressive strength\nLoad 200 - 2 000 kN",
+     "method": "- BS EN 12390-3 : 2009",
+     "standards": [
+      {
+       "raw": "BS EN 12390-3 : 2009",
+       "key": "BS EN 12390-3",
+       "family": "BS EN 12390",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12390-3"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 12390-3",
+     "family": "BS EN 12390",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12390-3"
+     ]
+    }
+   ]
+  }
+ ]
+}

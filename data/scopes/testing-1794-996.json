@@ -1,0 +1,140 @@
+{
+ "id": 996,
+ "type": "testing",
+ "accreditation_no": "1794",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-855/oMYVNRjaPu-date_time20260911_090924.pdf/ขอบข่าย อี.คิว.รับเบอร์.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-855/oMYVNRjaPu-date_time20260911_090924.pdf/ขอบข่าย อี.คิว.รับเบอร์.pdf",
+  "sha256": "a4a547d2727fe1eeead598155caaa2ee4e5dfc9ded9f84438866095e04cf54e9",
+  "bytes": 108374
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0018",
+  "accreditation_no": "1794",
+  "issue_no": "1",
+  "valid_from": "28 ตุลาคม พ.ศ. 2567",
+  "valid_to": "27 ตุลาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายางและผลิตภัณฑ์ยาง (Rubber and rubber products field)",
+   "product": "1. น้ำยางข้น\n(Concentrated latex)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การหาปริมาณของแข็งทั้งหมด\n(Total solids content)\nร้อยละ 61.00 สัดส่วนโดยมวล ถึง\nร้อยละ 63.00 สัดส่วนโดยมวล\n(61.00% by mass fraction to\n63.00% by mass fraction)",
+     "method": "- ISO 124:2014 – clause 6.2\n- มอก. 2632-2558 ข้อ 6.2\n(TIS 2632-2558 (2015) clause 6.2)",
+     "standards": [
+      {
+       "raw": "ISO 124:2014",
+       "key": "ISO 124",
+       "family": "ISO 124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2632-2558 | TIS 2632-2558 (2015)",
+       "key": "TIS 2632",
+       "family": "TIS 2632",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การหาปริมาณเนื้อยางแห้ง\n(Dry rubber content)\nร้อยละ 60.00 โดยมวล ถึง\nร้อยละ 62.00 โดยมวล\n(60.00% by mass to 62.00% by mass)",
+     "method": "- ISO 126:2005",
+     "standards": [
+      {
+       "raw": "ISO 126:2005",
+       "key": "ISO 126",
+       "family": "ISO 126",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 124",
+     "family": "ISO 124",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2632",
+     "family": "TIS 2632",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 126",
+     "family": "ISO 126",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายางและผลิตภัณฑ์ยาง (Rubber and rubber products field)",
+   "product": "2. ยางแท่ง เอสทีอาร์ 10, 20, CV\n(Block rubber STR 10, 20, CV)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความอ่อนตัวเริ่มแรก\n(Initial plasticity)\n20.0 ถึง 50.0\n(20.0 to 50.0)",
+     "method": "- การทดสอบตามมาตรฐานยาง\nแท่งเอสทีอาร์ กองการยาง\nกรมวิชาการเกษตร\nฉบับพิมพ์ครั้งที่ 1/2561\n(STR, Department of Agriculture (2018))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "การทดสอบตามมาตรฐานยาง\nแท่งเอสทีอาร์ กองการยาง\nกรมวิชาการเกษตร\nฉบับพิมพ์ครั้งที่ 1/2561\n(STR, Department of Agriculture (2018))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ดัชนีความอ่อนตัว\n(Plasticity retention index)\n50.0 ถึง 90.0\n(50.0 to 90.0)",
+     "method": "- การทดสอบตามมาตรฐานยาง\nแท่งเอสทีอาร์ กองการยาง\nกรมวิชาการเกษตร\nฉบับพิมพ์ครั้งที่ 1/2561\n(STR, Department of Agriculture (2018))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "การทดสอบตามมาตรฐานยาง\nแท่งเอสทีอาร์ กองการยาง\nกรมวิชาการเกษตร\nฉบับพิมพ์ครั้งที่ 1/2561\n(STR, Department of Agriculture (2018))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขายางและผลิตภัณฑ์ยาง (Rubber and rubber products field)",
+   "product": "2. ยางแท่ง เอสทีอาร์ 10, 20, CV (Block rubber STR 10, 20, CV)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความหนืดมูนนี ML (1+4) 100 °C\n(Mooney viscosity ML (1+4) 100°C)\n45.0 ถึง 95.0\n(45.0 to 95.0)",
+     "method": "- การทดสอบตามมาตรฐานยาง\nแท่งเอสทีอาร์ กองการยาง\nกรมวิชาการเกษตร\nฉบับพิมพ์ครั้งที่ 1/2561\n(STR, Department of Agriculture (2018))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "การทดสอบตามมาตรฐานยาง\nแท่งเอสทีอาร์ กองการยาง\nกรมวิชาการเกษตร\nฉบับพิมพ์ครั้งที่ 1/2561\n(STR, Department of Agriculture (2018))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

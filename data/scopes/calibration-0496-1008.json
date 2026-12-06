@@ -1,0 +1,100 @@
+{
+ "id": 1008,
+ "type": "calibration",
+ "accreditation_no": "0496",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-383/9LGUXBvq6d-date_time20241223_011233..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-383/9LGUXBvq6d-date_time20241223_011233..pdf",
+  "sha256": "4d4473b244043455a3964e61d209151dbe9a680fb18481e0ade989ffe5adf6f0",
+  "bytes": 126230
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0026",
+  "accreditation_no": "0496",
+  "issue_no": "1",
+  "valid_from": "21 พฤศจิกายน พ.ศ. 2567",
+  "valid_to": "20 พฤศจิกายน พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "แรง (Force)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Force-measuring system\nof the testing machine\nIncreasing and decreasing\nTension and compression\n4 N to 10 N\n> 10 N to 100 N\n> 100 N to 25 kN\n> 25 kN to 100 kN",
+     "cmc": "1.5 %\n0.60 %\n0.59 %\n0.58 %",
+     "method": "ISO 7500-1 : 2018",
+     "lines": [
+      [
+       "Force-measuring system",
+       "",
+       "ISO 7500-1 : 2018"
+      ],
+      [
+       "of the testing machine",
+       "",
+       ""
+      ],
+      [
+       "Increasing and decreasing",
+       "",
+       ""
+      ],
+      [
+       "Tension and compression",
+       "",
+       ""
+      ],
+      [
+       "4 N to 10 N",
+       "1.5 %",
+       ""
+      ],
+      [
+       "> 10 N to 100 N",
+       "0.60 %",
+       ""
+      ],
+      [
+       "> 100 N to 25 kN",
+       "0.59 %",
+       ""
+      ],
+      [
+       "> 25 kN to 100 kN",
+       "0.58 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 7500-1 : 2018",
+       "key": "ISO 7500-1",
+       "family": "ISO 7500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 7500-1",
+     "family": "ISO 7500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

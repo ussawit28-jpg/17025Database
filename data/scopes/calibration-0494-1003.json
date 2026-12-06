@@ -1,0 +1,319 @@
+{
+ "id": 1003,
+ "type": "calibration",
+ "accreditation_no": "0494",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-356/L0YgLZgFoE-date_time20241202_101220..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-356/L0YgLZgFoE-date_time20241202_101220..pdf",
+  "sha256": "4b9402253cc9f5a62417d157eb0cdaf0445eff54f8d9aa93948f578f5e7f73d9",
+  "bytes": 158238
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0010",
+  "accreditation_no": "0494",
+  "issue_no": "1",
+  "valid_from": "24 ตุลาคม พ.ศ. 2567",
+  "valid_to": "23 ตุลาคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. ไฟฟ้า (1. Electrical) 2. อุณหภูมิ (2. Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Centrifuge\n100 r/min to 3 000 r/min\n> 3 000 r/min to 5 000 r/min\n> 5 000 r/min to 12 000 r/min\nTemperature controlled\nenclosures\n-20 °C to 2 °C\n> 2 °C to 22 °C\n> 22 °C to 80 °C\n> 80 °C to 100 °C\n> 100 °C to 200 °C\nWater bath\n36 °C to 60 °C\n> 60 °C to 95 °C\nAutoclave\n110 °C to 121 °C\n> 121 °C to 135 °C",
+     "cmc": "4.3 r/min\n4.4 r/min\n5.0 r/min\n10 °C\n0.48 °C\n0.85 °C\n0.97 °C\n1.6 °C\n0.99 °C\n1.8 °C\n0.77 °C\n1.0 °C",
+     "method": "Direct measurement with\ndigital tachometer\nTLAS G20\nASTM E715-80\nBS 2646-1:2021",
+     "lines": [
+      [
+       "Centrifuge",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "100 r/min to 3 000 r/min",
+       "4.3 r/min",
+       "digital tachometer"
+      ],
+      [
+       "> 3 000 r/min to 5 000 r/min",
+       "4.4 r/min",
+       ""
+      ],
+      [
+       "> 5 000 r/min to 12 000 r/min",
+       "5.0 r/min",
+       ""
+      ],
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G20"
+      ],
+      [
+       "enclosures",
+       "",
+       ""
+      ],
+      [
+       "-20 °C to 2 °C",
+       "10 °C",
+       ""
+      ],
+      [
+       "> 2 °C to 22 °C",
+       "0.48 °C",
+       ""
+      ],
+      [
+       "> 22 °C to 80 °C",
+       "0.85 °C",
+       ""
+      ],
+      [
+       "> 80 °C to 100 °C",
+       "0.97 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 200 °C",
+       "1.6 °C",
+       ""
+      ],
+      [
+       "Water bath",
+       "",
+       "ASTM E715-80"
+      ],
+      [
+       "36 °C to 60 °C",
+       "0.99 °C",
+       ""
+      ],
+      [
+       "> 60 °C to 95 °C",
+       "1.8 °C",
+       ""
+      ],
+      [
+       "Autoclave",
+       "",
+       "BS 2646-1:2021"
+      ],
+      [
+       "110 °C to 121 °C",
+       "0.77 °C",
+       ""
+      ],
+      [
+       "> 121 °C to 135 °C",
+       "1.0 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E715-80",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS 2646-1:2021",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\ndigital tachometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1. ไฟฟ้า (1. Electrical) 2. อุณหภูมิ (Temperature)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Centrifuge\n100 r/min to 3000 r/min\n> 3 000 r/min to 5 000 r/min\n> 5 000 r/min to 12 000 r/min\nTemperature controlled\nenclosures\n-20 °C to 2 °C\n> 2 °C to 22 °C\n> 22 °C to 80 °C\n> 80 °C to 100 °C\n> 100 °C to 200 °C\nWater bath\n36 °C to 60 °C\n> 60 °C to 95 °C\nAutoclave\n110 °C to 121 °C\n> 121 °C to 135 °C",
+     "cmc": "4.3 r/min\n4.4 r/min\n5.0 r/min\n10 °C\n0.48 °C\n0.85 °C\n0.97 °C\n1.6 °C\n0.99 °C\n1.8 °C\n0.77 °C\n1.0 °C",
+     "method": "Direct measurement with\ndigital tachometer\nTLAS G20\nASTM E715-80\nBS 2646-1:2021",
+     "lines": [
+      [
+       "Centrifuge",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "100 r/min to 3000 r/min",
+       "4.3 r/min",
+       "digital tachometer"
+      ],
+      [
+       "> 3 000 r/min to 5 000 r/min",
+       "4.4 r/min",
+       ""
+      ],
+      [
+       "> 5 000 r/min to 12 000 r/min",
+       "5.0 r/min",
+       ""
+      ],
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G20"
+      ],
+      [
+       "enclosures",
+       "",
+       ""
+      ],
+      [
+       "-20 °C to 2 °C",
+       "10 °C",
+       ""
+      ],
+      [
+       "> 2 °C to 22 °C",
+       "0.48 °C",
+       ""
+      ],
+      [
+       "> 22 °C to 80 °C",
+       "0.85 °C",
+       ""
+      ],
+      [
+       "> 80 °C to 100 °C",
+       "0.97 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 200 °C",
+       "1.6 °C",
+       ""
+      ],
+      [
+       "Water bath",
+       "",
+       "ASTM E715-80"
+      ],
+      [
+       "36 °C to 60 °C",
+       "0.99 °C",
+       ""
+      ],
+      [
+       "> 60 °C to 95 °C",
+       "1.8 °C",
+       ""
+      ],
+      [
+       "Autoclave",
+       "",
+       "BS 2646-1:2021"
+      ],
+      [
+       "110 °C to 121 °C",
+       "0.77 °C",
+       ""
+      ],
+      [
+       "> 121 °C to 135 °C",
+       "1.0 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E715-80",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS 2646-1:2021",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\ndigital tachometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

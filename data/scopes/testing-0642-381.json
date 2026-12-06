@@ -1,0 +1,606 @@
+{
+ "id": 381,
+ "type": "testing",
+ "accreditation_no": "0642",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-134/NXrWVirqyl-date_time20230913_090921..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-134/NXrWVirqyl-date_time20230913_090921..pdf",
+  "sha256": "1c47db662ba6bb254870f5584a68e3300b994be6a1cd94735ac11c6e1e6c73f2",
+  "bytes": 263381
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 20,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0266",
+  "accreditation_no": "0642",
+  "issue_no": "4",
+  "valid_from": "29 สิงหาคม พ.ศ. 2566",
+  "valid_to": "16 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กเส้นเสริมคอนกรีต :\nเหล็กเส้นกลม\n(Steel bars for reinforced concrete :\nround bars)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ลักษณะทั่วไป\n(General characteristics)\n- มวลต่อเมตร\n(Mass per metre)\n- ความยาว\n(Length)\n- เครื่องหมายและฉลาก\n(Marking and Labeling)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความต้านทานแรงดึงที่จุดคราก\n(Yield strength)\n- ความยืด\n(Elongation)\nช่วงแรง 2 kN ถึง 2 000 kN\n(Load 2 kN to 2 000 kN)",
+     "method": "- มอก. 20-2559 อ้างถึง\nมอก. 244 เล่ม 4-2525\n(TIS 20-2559 (2016) referred to\nTIS 244 Part 4-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การดัดโค้ง\n(Bend test)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- คาร์บอน\n0.082 % ถึง 1.04 % โดยน้ำหนัก\n(Carbon\n0.082 % to 1.04 % by weight)\n- แมงกานีส\n0.220 % ถึง 1.84 % โดยน้ำหนัก\n(Manganese\n0.220 % to 1.84 % by weight)\n- ฟอสฟอรัส\n0.007 % ถึง 0.037 4 % โดยน้ำหนัก\n(Phosphorous\n0.007 % to 0.037 4 % by weight)\n- นิกเกิล\n0.018 9 % ถึง 0.380 % โดยน้ำหนัก\n(Nickel\n0.018 9 % to 0.380 % by weight)\n- โครเมียม\n0.045 % ถึง 0.348 % โดยน้ำหนัก\n(Chromium\n0.045 % to 0.348 % by weight)\n- ไนโอเบียม\n0.004 % ถึง 0.10 % โดยน้ำหนัก\n(Niobium\n0.004 % to 0.10 % by weight)\n- โคบอลต์\n0.006 % ถึง 0.198 % โดยน้ำหนัก\n(Cobalt\n0.006 % to 0.198 % by weight)",
+     "method": "- มอก. 20-2559 อ้างถึง\nASTM E 415-17\n(TIS 20-2559 (2016) referred to\nASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ซิลิคอน\n0.023 % ถึง 0.640 % โดยน้ำหนัก\n(Silicon\n0.023 % to 0.640 % by weight)\n- ไทเทเนียม\n0.001 % ถึง 0.06 % โดยน้ำหนัก\n(Titanium\n0.001 % to 0.06 % by weight)\n- โบรอน\n0.000 2 % ถึง 0.001 % โดยน้ำหนัก\n(Boron\n0.000 2 % to 0.001 % by weight)\n- วาเนเดียม\n0.003 % ถึง 0.105 % โดยน้ำหนัก\n(Vanadium\n0.003 % to 0.105 % by weight)",
+     "method": "- มอก. 20-2559 อ้างถึง\nASTM E 415-17\n(TIS 20-2559 (2016) referred to\nASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- กำมะถัน\n0.004 % ถึง 0.070 % โดยน้ำหนัก\n(Sulfur\n0.004 % to 0.070 % by weight)\n- อะลูมิเนียม\n0.001 8 % ถึง 0.11 % โดยน้ำหนัก\n(Aluminum\n0.001 8 % to 0.11 % by weight)\n- โมลิบดีนัม\n0.001 4 % ถึง 0.052 % โดยน้ำหนัก\n(Molybdenum\n0.001 4 % to 0.052 % by weight)\n- ทองแดง\n0.011 5 % ถึง 0.52 % โดยน้ำหนัก\n(Copper\n0.011 5 % to 0.52 % by weight)\n- ตะกั่ว\n0.008 % ถึง 0.018 9 % โดยน้ำหนัก\n(Lead\n0.008 % to 0.018 9 % by weight)\n- ทังสเตน\n0.004 % ถึง 0.38 % โดยน้ำหนัก\n(Tungsten\n0.004 % to 0.38 % by weight)\n- เซอร์โคเนียม\n0.002 % ถึง 0.074 % โดยน้ำหนัก\n(Zirconium\n0.002 % to 0.074 % by weight)\n- ดีบุก\n0.025 % ถึง 0.084 % โดยน้ำหนัก\n(Tin\n0.025 % to 0.084 % by weight)",
+     "method": "- มอก. 20-2559 อ้างถึง\nJIS G 1253-13\n(TIS 20-2559 (2016) referred to\nJIS G 1253-13)",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253-13",
+       "key": "JIS G1253-13",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 20",
+     "family": "TIS 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS G1253-13",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กเส้นเสริมคอนกรีต :\nเหล็กข้ออ้อย\n(Steel bars for reinforced concrete :\ndeformed bars)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ลักษณะทั่วไป\n(General characteristics)\n- มวลต่อเมตร\n(Mass per metre)\n- ช่วงระหว่างบั้ง ส่วนสูงของบั้ง\nความกว้างของครีบหรือช่องว่าง\nและมุมระหว่างบั้งกับแกน\n(Spacing of transverse rib, height of transverse\nrib, gap or rib width and angle between\ntransverse rib and bar axis)\n- ความยาว\n(Length)\n- เครื่องหมายและฉลาก\n(Marking and Labeling)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความต้านทานแรงดึงที่จุดคราก\n(Yield strength)\n- ความยืด\n(Elongation)\nช่วงแรง 2 kN ถึง 2 000 kN\n(Load 2 kN to 2 000 kN)",
+     "method": "- มอก. 24-2559 อ้างถึง\nมอก. 244 เล่ม 4-2525\n(TIS 24-2559 (2016) referred to\nTIS 244 Part 4-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- การดัดโค้ง\n(Bend test)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- คาร์บอน\n0.082 % ถึง 1.04 % โดยน้ำหนัก\n(Carbon\n0.082 % to 1.04 % by weight)\n- แมงกานีส\n0.220 % ถึง 1.84 % โดยน้ำหนัก\n(Manganese\n0.220 % to 1.84 % by weight)\n- ฟอสฟอรัส\n0.007 % ถึง 0.037 4 % โดยน้ำหนัก\n(Phosphorous\n0.007 % to 0.037 4 % by weight)\n- นิกเกิล\n0.018 9 % ถึง 0.380 % โดยน้ำหนัก\n(Nickel\n0.018 9 % to 0.380 % by weight)\n- โครเมียม\n0.045 % ถึง 0.348 % โดยน้ำหนัก\n(Chromium\n0.045 % to 0.348 % by weight)\n- ไนโอเบียม\n0.004 % ถึง 0.10 % โดยน้ำหนัก\n(Niobium\n0.004 % to 0.10 % by weight)\n- โคบอลต์\n0.006 % ถึง 0.198 % โดยน้ำหนัก\n(Cobalt\n0.006 % to 0.198 % by weight)",
+     "method": "- มอก. 24-2559 อ้างถึง\nASTM E 415-17\n(TIS 24-2559 (2016) referred to\nASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ซิลิคอน\n0.023 % ถึง 0.640 % โดยน้ำหนัก\n(Silicon\n0.023 % to 0.640 % by weight)\n- ไทเทเนียม\n0.001 % ถึง 0.06 % โดยน้ำหนัก\n(Titanium\n0.001 % to 0.06 % by weight)\n- โบรอน\n0.000 2 % ถึง 0.001 % โดยน้ำหนัก\n(Boron\n0.000 2 % to 0.001 % by weight)\n- วาเนเดียม\n0.003 % ถึง 0.105 % โดยน้ำหนัก\n(Vanadium\n0.003 % to 0.105 % by weight)",
+     "method": "- มอก. 24-2559 อ้างถึง\nASTM E 415-17\n(TIS 24-2559 (2016) referred to\nASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- กำมะถัน\n0.004 % ถึง 0.070 % โดยน้ำหนัก\n(Sulfur\n0.004 % to 0.070 % by weight)\n- อะลูมิเนียม\n0.001 8 % ถึง 0.11 % โดยน้ำหนัก\n(Aluminum\n0.001 8 % to 0.11 % by weight)\n- โมลิบดีนัม\n0.001 4 % ถึง 0.052 % โดยน้ำหนัก\n(Molybdenum\n0.001 4 % to 0.052 % by weight)\n- ทองแดง\n0.011 5 % ถึง 0.52 % โดยน้ำหนัก\n(Copper\n0.011 5 % to 0.52 % by weight)\n- ตะกั่ว\n0.008 % ถึง 0.018 9 % โดยน้ำหนัก\n(Lead\n0.008 % to 0.018 9 % by weight)\n- ทังสเตน\n0.004 % ถึง 0.38 % โดยน้ำหนัก\n(Tungsten\n0.004 % to 0.38 % by weight)\n- เซอร์โคเนียม\n0.002 % ถึง 0.074 % โดยน้ำหนัก\n(Zirconium\n0.002 % to 0.074 % by weight)\n- ดีบุก\n0.025 % ถึง 0.084 % โดยน้ำหนัก\n(Tin\n0.025 % to 0.084 % by weight)",
+     "method": "- มอก. 24-2559 อ้างถึง\nJIS G 1253-13\n(TIS 24-2559 (2016) referred to\nJIS G 1253-13)",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253-13",
+       "key": "JIS G1253-13",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 24",
+     "family": "TIS 24",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS G1253-13",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. Low alloy steel",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- Carbon\n0.082 % to 1.04 % by weight\n- Manganese\n0.220 % to 1.84 % by weight\n- Phosphorous\n0.007 % to 0.037 4 % by weight\n- Nickel\n0.018 9 % to 0.380 % by weight\n- Chromium\n0.045 % to 0.348 % by weight\n- Niobium\n0.004 % to 0.10 % by weight\n- Cobalt\n0.006 % to 0.198 % by weight\n- Silicon\n0.023 % to 0.640 % by weight\n- Titanium\n0.001 % to 0.06 % by weight\n- Vanadium\n0.003 % to 0.105 % by weight\n- Boron\n0.000 2 % to 0.001 % by weight",
+     "method": "- ASTM E 415-17",
+     "standards": [
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Sulfur\n0.004 % to 0.070 % by weight\n- Aluminum\n0.001 8 % to 0.11 % by weight\n- Molybdenum\n0.001 4 % to 0.052 % by weight\n- Copper\n0.011 5 % to 0.52 % by weight\n- Zirconium\n0.002 % to 0.074 % by weight\n- Tin\n0.025 % to 0.084 % by weight",
+     "method": "- WI: WI-QA-CH 01 base on\nASTM E 415-2017",
+     "standards": [
+      {
+       "raw": "WI-QA-CH",
+       "key": "IN-HOUSE WI-QA-CH",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-2017",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Carbon\n0.082 % to 1.04 % by weight\n- Manganese\n0.220 % to 1.84 % by weight\n- Phosphorous\n0.007 % to 0.037 4 % by weight\n- Nickel\n0.018 9 % to 0.380 % by weight\n- Chromium\n0.045 % to 0.348 % by weight\n- Niobium\n0.004 % to 0.10 % by weight\n- Cobalt\n0.006 % to 0.198 % by weight\n- Silicon\n0.023 % to 0.640 % by weight\n- Titanium\n0.001 % to 0.06 % by weight\n- Sulfur\n0.004 % to 0.070 % by weight\n- Aluminum\n0.001 8 % to 0.11 % by weight\n- Molybdenum\n0.001 4 % to 0.052 % by weight",
+     "method": "- JIS G 1253-2013",
+     "standards": [
+      {
+       "raw": "JIS G 1253-2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Boron\n0.000 2 % to 0.001 % by weight\n- Copper\n0.011 5 % to 0.52 % by weight\n- Lead\n0.008 % to 0.018 9 % by weight\n- Tungsten\n0.004 % to 0.38 % by weight\n- Vanadium\n0.003 % to 0.105 % by weight\n- Zirconium\n0.002 % to 0.074 % by weight\n- Tin\n0.025 % to 0.084 % by weight",
+     "method": "- JIS G 1253-2013",
+     "standards": [
+      {
+       "raw": "JIS G 1253-2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-QA-CH",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กลวดคาร์บอนต่ำ\n(Low carbon steel wire rods)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- ลักษณะทั่วไป\n(General characteristics)\n- ขนาดเส้นผ่านศูนย์กลาง\n(Diameter)\n- ความเบี้ยว\n(Roundness)\n- เครื่องหมายและฉลาก\n(Marking and Labeling)",
+     "method": "- มอก. 348-2559\n(TIS 348-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 348-2559 | TIS 348-2559 (2016)",
+       "key": "TIS 348",
+       "family": "TIS 348",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความยืด\n(Elongation)\nช่วงแรง 2 kN ถึง 2 000 kN\n(Load 2 kN to 2 000 kN)\n- การลดทอนพื้นที่\n(Reduction of area)",
+     "method": "- มอก. 348-2559 อ้างถึง\nมอก. 244 เล่ม 4-2525\n(TIS 348-2559 (2016) referred to\nTIS 244 Part 4-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 348-2559 | TIS 348-2559 (2016)",
+       "key": "TIS 348",
+       "family": "TIS 348",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- คาร์บอน\n0.082 % ถึง 1.04 % โดยน้ำหนัก\n(Carbon\n0.082 % to 1.04 % by weight)\n- แมงกานีส\n0.220 % ถึง 1.84 % โดยน้ำหนัก\n(Manganese\n0.220 % to 1.84 % by weight)\n- ฟอสฟอรัส\n0.007 % ถึง 0.037 4 % โดยน้ำหนัก\n(Phosphorous\n0.007 % to 0.037 4 % by weight)\n- นิกเกิล\n0.018 9 % ถึง 0.380 % โดยน้ำหนัก\n(Nickel\n0.018 9 % to 0.380 % by weight)\n- โครเมียม\n0.045 % ถึง 0.348 % โดยน้ำหนัก\n(Chromium\n0.045 % to 0.348 % by weight)\n- ไนโอเบียม\n0.004 % ถึง 0.10 % โดยน้ำหนัก\n(Niobium\n0.004 % to 0.10 % by weight)\n- โคบอลต์\n0.006 % ถึง 0.198 % โดยน้ำหนัก\n(Cobalt\n0.006 % to 0.198 % by weight)",
+     "method": "- มอก. 348-2559 อ้างถึง\nASTM E 415-17\n(TIS 348-2559 (2016) referred to\nASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 348-2559 | TIS 348-2559 (2016)",
+       "key": "TIS 348",
+       "family": "TIS 348",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- ซิลิคอน\n0.023 % ถึง 0.640 % โดยน้ำหนัก\n(Silicon\n0.023 % to 0.640 % by weight)\n- ไทเทเนียม\n0.001 % ถึง 0.06 % โดยน้ำหนัก\n(Titanium\n0.001 % to 0.06 % by weight)\n- โบรอน\n0.000 2 % ถึง 0.001 % โดยน้ำหนัก\n(Boron\n0.000 2 % to 0.001 % by weight)\n- วาเนเดียม\n0.003 % ถึง 0.105 % โดยน้ำหนัก\n(Vanadium\n0.003 % to 0.105 % by weight)",
+     "method": "- มอก. 348-2559 อ้างถึง\nASTM E 415-17\n(TIS 348-2559 (2016) referred to\nASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 348-2559 | TIS 348-2559 (2016)",
+       "key": "TIS 348",
+       "family": "TIS 348",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- กำมะถัน\n0.004 % ถึง 0.070 % โดยน้ำหนัก\n(Sulfur\n0.004 % to 0.070 % by weight)\n- อะลูมิเนียม\n0.001 8 % ถึง 0.11 % โดยน้ำหนัก\n(Aluminum\n0.001 8 % to 0.11 % by weight)\n- โมลิบดีนัม\n0.001 4 % ถึง 0.052 % โดยน้ำหนัก\n(Molybdenum\n0.001 4 % to 0.052 % by weight)\n- ทองแดง\n0.011 5 % ถึง 0.52 % โดยน้ำหนัก\n(Copper\n0.011 5 % to 0.52 % by weight)\n- ตะกั่ว\n0.008 % ถึง 0.018 9 % โดยน้ำหนัก\n(Lead\n0.008 % to 0.018 9 % by weight)\n- ทังสเตน\n0.004 % ถึง 0.38 % โดยน้ำหนัก\n(Tungsten\n0.004 % to 0.38 % by weight)\n- เซอร์โคเนียม\n0.002 % ถึง 0.074 % โดยน้ำหนัก\n(Zirconium\n0.002 % to 0.074 % by weight)\n- ดีบุก\n0.025 % ถึง 0.084 % โดยน้ำหนัก\n(Tin\n0.025 % to 0.084 % by weight)",
+     "method": "- มอก. 348-2559 อ้างถึง\nJIS G 1253-13\n(TIS 348-2559 (2016) referred to\nJIS G 1253-13)",
+     "standards": [
+      {
+       "raw": "มอก. 348-2559 | TIS 348-2559 (2016)",
+       "key": "TIS 348",
+       "family": "TIS 348",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253-13",
+       "key": "JIS G1253-13",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 348",
+     "family": "TIS 348",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS G1253-13",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. เหล็กลวดคาร์บอนสูง\n(High carbon steel wire rods)",
+   "page": 17,
+   "rows": [
+    {
+     "page": 17,
+     "parameter": "- ลักษณะทั่วไป\n(General characteristics)\n- ขนาดเส้นผ่านศูนย์กลาง\n(Diameter)\n- ความเบี้ยว\n(Roundness)\n- เครื่องหมายและฉลาก\n(Marking and Labeling)",
+     "method": "- มอก. 349-2561\n(TIS 349-2561 (2018))",
+     "standards": [
+      {
+       "raw": "มอก. 349-2561 | TIS 349-2561 (2018)",
+       "key": "TIS 349",
+       "family": "TIS 349",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความยืด\n(Elongation)\nช่วงแรง 2 kN ถึง 2 000 kN\n(Load 2 kN to 2 000 kN)\n- การลดทอนพื้นที่\n(Reduction of area)",
+     "method": "- มอก. 349-2561 อ้างถึง\nมอก. 244 เล่ม 4-2525\n(TIS 349-2561 (2018) referred to\nTIS 244 Part 4-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 349-2561 | TIS 349-2561 (2018)",
+       "key": "TIS 349",
+       "family": "TIS 349",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- คาร์บอน\n0.082 % ถึง 1.04 % โดยน้ำหนัก\n(Carbon\n0.082 % to 1.04 % by weight)\n- แมงกานีส\n0.220 % ถึง 1.84 % โดยน้ำหนัก\n(Manganese\n0.220 % to 1.84 % by weight)\n- ฟอสฟอรัส\n0.007 % ถึง 0.037 4 % โดยน้ำหนัก\n(Phosphorous\n0.007 % to 0.037 4 % by weight)\n- นิกเกิล\n0.018 9 % ถึง 0.380 % โดยน้ำหนัก\n(Nickel\n0.018 9 % to 0.380 % by weight)\n- โครเมียม\n0.045 % ถึง 0.348 % โดยน้ำหนัก\n(Chromium\n0.045 % to 0.348 % by weight)\n- ไนโอเบียม\n0.004 % ถึง 0.10 % โดยน้ำหนัก\n(Niobium\n0.004 % to 0.10 % by weight)\n- โคบอลต์\n0.006 % ถึง 0.198 % โดยน้ำหนัก\n(Cobalt\n0.006 % to 0.198 % by weight)",
+     "method": "- มอก. 349-2561 อ้างถึง\nASTM E 415-17\n(TIS 349-2561 (2018) referred to\nASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 349-2561 | TIS 349-2561 (2018)",
+       "key": "TIS 349",
+       "family": "TIS 349",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- ซิลิคอน\n0.023 % ถึง 0.640 % โดยน้ำหนัก\n(Silicon\n0.023 % to 0.640 % by weight)\n- ไทเทเนียม\n0.001 % ถึง 0.06 % โดยน้ำหนัก\n(Titanium\n0.001 % to 0.06 % by weight)\n- โบรอน\n0.000 2 % ถึง 0.001 % โดยน้ำหนัก\n(Boron\n0.000 2 % to 0.001 % by weight)\n- วาเนเดียม\n0.003 % ถึง 0.105 % โดยน้ำหนัก\n(Vanadium\n0.003 % to 0.105 % by weight)",
+     "method": "- มอก. 349-2561 อ้างถึง\nASTM E 415-17\n(TIS 349-2561 (2018) referred to\nASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 349-2561 | TIS 349-2561 (2018)",
+       "key": "TIS 349",
+       "family": "TIS 349",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- กำมะถัน\n0.004 % ถึง 0.070 % โดยน้ำหนัก\n(Sulfur\n0.004 % to 0.070 % by weight)\n- อะลูมิเนียม\n0.001 8 % ถึง 0.11 % โดยน้ำหนัก\n(Aluminum\n0.001 8 % to 0.11 % by weight)\n- โมลิบดีนัม\n0.001 4 % ถึง 0.052 % โดยน้ำหนัก\n(Molybdenum\n0.001 4 % to 0.052 % by weight)\n- ทองแดง\n0.011 5 % ถึง 0.52 % โดยน้ำหนัก\n(Copper\n0.011 5 % to 0.52 % by weight)\n- ตะกั่ว\n0.008 % ถึง 0.018 9 % โดยน้ำหนัก\n(Lead\n0.008 % to 0.018 9 % by weight)\n- ทังสเตน\n0.004 % ถึง 0.38 % โดยน้ำหนัก\n(Tungsten\n0.004 % to 0.38 % by weight)\n- เซอร์โคเนียม\n0.002 % ถึง 0.074 % โดยน้ำหนัก\n(Zirconium\n0.002 % to 0.074 % by weight)\n- ดีบุก\n0.025 % ถึง 0.084 % โดยน้ำหนัก\n(Tin\n0.025 % to 0.084 % by weight)",
+     "method": "- มอก. 349-2561 อ้างถึง\nJIS G 1253-13\n(TIS 349-2561 (2018) referred to\nJIS G 1253-13)",
+     "standards": [
+      {
+       "raw": "มอก. 349-2561 | TIS 349-2561 (2018)",
+       "key": "TIS 349",
+       "family": "TIS 349",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253-13",
+       "key": "JIS G1253-13",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 349",
+     "family": "TIS 349",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS G1253-13",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

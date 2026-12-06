@@ -1,0 +1,516 @@
+{
+ "id": 76,
+ "type": "calibration",
+ "accreditation_no": "0173",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_243/MEqk5Qxs2g-date_time20260817_080846.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_243/MEqk5Qxs2g-date_time20260817_080846.pdf",
+  "sha256": "a3c14e3e1fa2ec5f362d10eb7cfdb6a4e62d802029fe76302538bf39a97d7302",
+  "bytes": 193092
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0046",
+  "accreditation_no": "0173",
+  "issue_no": "6",
+  "valid_from": "29 พฤษภาคม พ.ศ. 2569",
+  "valid_to": "12 มีนาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.อุณหภูมิ (1. Temperature) 2. แรงบิด (2. Torque)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Analog Thermometer\n0 oC to 100 oC\nTemperature indicator with sensor\nResistance thermometer\n-30 oC to 150 oC\nThermocouple Type k\n100 oC to 400 oC\nTorque wrench for clockwise\ndirection\n100 N.m to 332 N.m\n>332 N.m to 600 N.m\n>600 N.m to 1 500 N.m",
+     "cmc": "1.2 oC\n0.18 oC\n1.2 oC\n2.5 %\n6.0 %\n4.0 %",
+     "method": "Comparison technique\nwith standard thermometer\nComparison technique\nwith standard thermometer\nISO 6789 : 2003",
+     "lines": [
+      [
+       "Analog Thermometer",
+       "",
+       "Comparison technique"
+      ],
+      [
+       "0 oC to 100 oC",
+       "1.2 oC",
+       "with standard thermometer"
+      ],
+      [
+       "Temperature indicator with sensor",
+       "",
+       "Comparison technique"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "with standard thermometer"
+      ],
+      [
+       "-30 oC to 150 oC",
+       "0.18 oC",
+       ""
+      ],
+      [
+       "Thermocouple Type k",
+       "",
+       ""
+      ],
+      [
+       "100 oC to 400 oC",
+       "1.2 oC",
+       ""
+      ],
+      [
+       "Torque wrench for clockwise",
+       "",
+       "ISO 6789 : 2003"
+      ],
+      [
+       "direction",
+       "",
+       ""
+      ],
+      [
+       "100 N.m to 332 N.m",
+       "2.5 %",
+       ""
+      ],
+      [
+       ">332 N.m to 600 N.m",
+       "6.0 %",
+       ""
+      ],
+      [
+       ">600 N.m to 1 500 N.m",
+       "4.0 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 6789 : 2003",
+       "key": "ISO 6789",
+       "family": "ISO 6789",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison technique\nwith standard thermometer\nComparison technique\nwith standard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 6789",
+     "family": "ISO 6789",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "3.ความดัน (3. Pressure)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Pressure Measuring Instrument\nPressure gauge\nGauge pressure\n0 MPa to 0.6 MPa\n> 0.6 MPa to 1 MPa\n> 1 MPa to 4 MPa\n> 4 MPa to 16 MPa\n> 16 MPa to 25 MPa\n> 25 MPa to 35 MPa\n> 35 MPa to 70 MPa\n0 MPa to 104 MPa\n> 104 MPa to 138 MPa\n> 138 MPa to 245 MPa\nPressure chart recorder\nGauge pressure\n0 MPa to 4 MPa\n> 4 MPa to 11 MPa\n> 11 MPa to 21 MPa\n> 21 MPa to 35 MPa\n> 35 MPa to 70 MPa\n> 0 MPa to 140 MPa",
+     "cmc": "3.0 kPa\n8.0 kPa\n21 kPa\n68 kPa\n77 kPa\n0.22 MPa\n0.44 MPa\n0.83 MPa\n1.0 MPa\n1.7 MPa\n27 kPa\n67 kPa\n0.14 MPa\n0.22 MPa\n0.35 MPa\n1.0 MPa",
+     "method": "DKD-R6-1\nPressure medium :\ndistilled water\nPressure medium : oil\nDKD R6-1\nPressure medium : water\nPressure medium : oil",
+     "lines": [
+      [
+       "Pressure Measuring Instrument",
+       "",
+       "DKD-R6-1"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       ""
+      ],
+      [
+       "Gauge pressure",
+       "",
+       ""
+      ],
+      [
+       "0 MPa to 0.6 MPa",
+       "3.0 kPa",
+       "Pressure medium :"
+      ],
+      [
+       "> 0.6 MPa to 1 MPa",
+       "8.0 kPa",
+       "distilled water"
+      ],
+      [
+       "> 1 MPa to 4 MPa",
+       "21 kPa",
+       ""
+      ],
+      [
+       "> 4 MPa to 16 MPa",
+       "68 kPa",
+       ""
+      ],
+      [
+       "> 16 MPa to 25 MPa",
+       "77 kPa",
+       ""
+      ],
+      [
+       "> 25 MPa to 35 MPa",
+       "0.22 MPa",
+       ""
+      ],
+      [
+       "> 35 MPa to 70 MPa",
+       "0.44 MPa",
+       ""
+      ],
+      [
+       "0 MPa to 104 MPa",
+       "0.83 MPa",
+       "Pressure medium : oil"
+      ],
+      [
+       "> 104 MPa to 138 MPa",
+       "1.0 MPa",
+       ""
+      ],
+      [
+       "> 138 MPa to 245 MPa",
+       "1.7 MPa",
+       ""
+      ],
+      [
+       "Pressure chart recorder",
+       "",
+       "DKD R6-1"
+      ],
+      [
+       "Gauge pressure",
+       "",
+       ""
+      ],
+      [
+       "0 MPa to 4 MPa",
+       "27 kPa",
+       "Pressure medium : water"
+      ],
+      [
+       "> 4 MPa to 11 MPa",
+       "67 kPa",
+       ""
+      ],
+      [
+       "> 11 MPa to 21 MPa",
+       "0.14 MPa",
+       ""
+      ],
+      [
+       "> 21 MPa to 35 MPa",
+       "0.22 MPa",
+       ""
+      ],
+      [
+       "> 35 MPa to 70 MPa",
+       "0.35 MPa",
+       ""
+      ],
+      [
+       "> 0 MPa to 140 MPa",
+       "1.0 MPa",
+       "Pressure medium : oil"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R6-1 | DKD R6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "4. มิติ (4. Dimension)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Steel ruler\n0 mm to 1 000 mm\nSteel tape\n0 mm to 8 000 mm\nVernier, dial and digital caliper\n(for external and internal\nMeasurement)\n0 mm to 300 mm\nDial thickness gauge\n0 mm to 5 mm",
+     "cmc": "0.35 mm\n1.5 mm\n0.030 mm\n0.012 mm",
+     "method": "JIS B 7516\nJIS B 7512\nJIS B 7507 : 2016\nJIS B 7503",
+     "lines": [
+      [
+       "Steel ruler",
+       "",
+       "JIS B 7516"
+      ],
+      [
+       "0 mm to 1 000 mm",
+       "0.35 mm",
+       ""
+      ],
+      [
+       "Steel tape",
+       "",
+       "JIS B 7512"
+      ],
+      [
+       "0 mm to 8 000 mm",
+       "1.5 mm",
+       ""
+      ],
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "JIS B 7507 : 2016"
+      ],
+      [
+       "(for external and internal",
+       "",
+       ""
+      ],
+      [
+       "Measurement)",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 300 mm",
+       "0.030 mm",
+       ""
+      ],
+      [
+       "Dial thickness gauge",
+       "",
+       "JIS B 7503"
+      ],
+      [
+       "0 mm to 5 mm",
+       "0.012 mm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7516",
+       "key": "JIS B7516",
+       "family": "JIS B7516",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7512",
+       "key": "JIS B7512",
+       "family": "JIS B7512",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7503",
+       "key": "JIS B7503",
+       "family": "JIS B7503",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7516",
+     "family": "JIS B7516",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7512",
+     "family": "JIS B7512",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7503",
+     "family": "JIS B7503",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "5. เคมี (5. Chemical)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Gas Detector\nCarbon Monoxide\n100 µmol/mol\nMethane\n22 mmol/mol\nOxygen\n18 cmol/mol\nHydrogen Sulfide\n25 µmol/mol",
+     "cmc": "2.0 µmol/mol\n4.4 mmol/mol\n0.22 cmol/mol\n1.4 µmol/mol",
+     "method": "Comparison with\nCertified reference\nmaterial (CRM)",
+     "lines": [
+      [
+       "Gas Detector",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Carbon Monoxide",
+       "",
+       "Certified reference"
+      ],
+      [
+       "100 µmol/mol",
+       "2.0 µmol/mol",
+       "material (CRM)"
+      ],
+      [
+       "Methane",
+       "",
+       ""
+      ],
+      [
+       "22 mmol/mol",
+       "4.4 mmol/mol",
+       ""
+      ],
+      [
+       "Oxygen",
+       "",
+       ""
+      ],
+      [
+       "18 cmol/mol",
+       "0.22 cmol/mol",
+       ""
+      ],
+      [
+       "Hydrogen Sulfide",
+       "",
+       ""
+      ],
+      [
+       "25 µmol/mol",
+       "1.4 µmol/mol",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nCertified reference\nmaterial (CRM)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1. อุณหภูมิ (1. Temperature)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Dryer Oven\n100 oC to 200 oC\n> 200 oC to 300 oC\n> 300 oC to 400 oC\nPortable Oven\nFor welding electrode\n100 oC to 200 oC",
+     "cmc": "o\n9.0 C\no\n10C\no\n13C\no\n6.0 C",
+     "method": "Based on G-20-1/02-08(E)\nBased on G-20-1/02-08(E)",
+     "lines": [
+      [
+       "Dryer Oven",
+       "",
+       "Based on G-20-1/02-08(E)"
+      ],
+      [
+       "100 oC to 200 oC",
+       "o 9.0 C",
+       ""
+      ],
+      [
+       "> 200 oC to 300 oC",
+       "o 10C",
+       ""
+      ],
+      [
+       "> 300 oC to 400 oC",
+       "o 13C",
+       ""
+      ],
+      [
+       "Portable Oven",
+       "",
+       "Based on G-20-1/02-08(E)"
+      ],
+      [
+       "For welding electrode",
+       "",
+       ""
+      ],
+      [
+       "100 oC to 200 oC",
+       "o 6.0 C",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on G-20-1/02-08(E)\nBased on G-20-1/02-08(E)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

@@ -1,0 +1,861 @@
+{
+ "id": 170,
+ "type": "calibration",
+ "accreditation_no": "0158",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_316/S65zWtC3Sh-date_time20250904_020905.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_316/S65zWtC3Sh-date_time20250904_020905.pdf",
+  "sha256": "555d25875642a8714dd3fdcf30e10555c06a2ad924cc2b42424f3ce6f93fb252",
+  "bytes": 208041
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 7,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0109",
+  "accreditation_no": "0158",
+  "issue_no": "5",
+  "valid_from": "25 กรกฎาคม พ.ศ. 2568",
+  "valid_to": "29 เมษายน พ.ศ. 2570",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 7,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. ปริมาตร (1. Volumetric)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Piston pipette\n0.1 µl to 1 µl\n> 1 µl to 10 µl\n> 10 µl to 20 µl\n> 20 µl to 200 µl\n> 200 µl to 500 µl\n> 500 µl to 1 000 µl\n> 1 000 µl to 2 000 µl\n> 2 000 µl to 5 000 µl\n> 5 000 µl to 10 000 µl\nDispenser\n0.2 ml to 1 ml\n> 1 ml to 10 ml\n> 10 ml to 25 ml\n> 25 ml to 50 ml",
+     "cmc": "0.030 µl\n0.027 µl\n0.035 µl\n0.27 µl\n0.95 µl\n1.4 µl\n2.7 µl\n6.6 µl\n14 µl\n0.012 ml\n0.035 ml\n0.076 ml\n0.15 ml",
+     "method": "ISO 8655-6: 2022\nISO 8655-6: 2022",
+     "lines": [
+      [
+       "Piston pipette",
+       "",
+       "ISO 8655-6: 2022"
+      ],
+      [
+       "0.1 µl to 1 µl",
+       "0.030 µl",
+       ""
+      ],
+      [
+       "> 1 µl to 10 µl",
+       "0.027 µl",
+       ""
+      ],
+      [
+       "> 10 µl to 20 µl",
+       "0.035 µl",
+       ""
+      ],
+      [
+       "> 20 µl to 200 µl",
+       "0.27 µl",
+       ""
+      ],
+      [
+       "> 200 µl to 500 µl",
+       "0.95 µl",
+       ""
+      ],
+      [
+       "> 500 µl to 1 000 µl",
+       "1.4 µl",
+       ""
+      ],
+      [
+       "> 1 000 µl to 2 000 µl",
+       "2.7 µl",
+       ""
+      ],
+      [
+       "> 2 000 µl to 5 000 µl",
+       "6.6 µl",
+       ""
+      ],
+      [
+       "> 5 000 µl to 10 000 µl",
+       "14 µl",
+       ""
+      ],
+      [
+       "Dispenser",
+       "",
+       "ISO 8655-6: 2022"
+      ],
+      [
+       "0.2 ml to 1 ml",
+       "0.012 ml",
+       ""
+      ],
+      [
+       "> 1 ml to 10 ml",
+       "0.035 ml",
+       ""
+      ],
+      [
+       "> 10 ml to 25 ml",
+       "0.076 ml",
+       ""
+      ],
+      [
+       "> 25 ml to 50 ml",
+       "0.15 ml",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 8655-6: 2022",
+       "key": "ISO 8655-6",
+       "family": "ISO 8655",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8655-6",
+     "family": "ISO 8655",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.ปริมาตร (1. Volumetric)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Piston Burette\n0.5 ml\n> 0.5 ml to 1 ml\n> 1 ml to 5 ml\n> 5 ml to 10 ml\n> 10 ml to 25 ml\n> 25 ml to 50 ml\nVolumetric pipette\n0.5 cm3\n1 cm3\n2 cm3\n3 cm3\n4 cm3\n5 cm3\n6 cm3\n7 cm3\n8 cm3\n9 cm3\n10 cm3\n15 cm3\n20 cm3\n25 cm3\n50 cm3\n100 cm3",
+     "cmc": "0.010 ml\n0.0065 ml\n0.0087 ml\n0.015 ml\n0.031 ml\n0.059 ml\n0.001 7 cm3\n0.001 8 cm3\n0.001 8 cm3\n0.001 8 cm3\n0.001 8 cm3\n0.001 9 cm3\n0.002 6 cm3\n0.002 7 cm3\n0.002 8 cm3\n0.002 8 cm3\n0.002 9 cm3\n0.004 7 cm3\n0.005 0 cm3\n0.005 4 cm3\n0.008 8 cm3\n0.016 cm3",
+     "method": "ISO 8655-6: 2022\nBased on ASTM E542 - 22",
+     "lines": [
+      [
+       "Piston Burette",
+       "",
+       "ISO 8655-6: 2022"
+      ],
+      [
+       "0.5 ml",
+       "0.010 ml",
+       ""
+      ],
+      [
+       "> 0.5 ml to 1 ml",
+       "0.0065 ml",
+       ""
+      ],
+      [
+       "> 1 ml to 5 ml",
+       "0.0087 ml",
+       ""
+      ],
+      [
+       "> 5 ml to 10 ml",
+       "0.015 ml",
+       ""
+      ],
+      [
+       "> 10 ml to 25 ml",
+       "0.031 ml",
+       ""
+      ],
+      [
+       "> 25 ml to 50 ml",
+       "0.059 ml",
+       ""
+      ],
+      [
+       "Volumetric pipette",
+       "",
+       "Based on ASTM E542 - 22"
+      ],
+      [
+       "0.5 cm3",
+       "0.001 7 cm3",
+       ""
+      ],
+      [
+       "1 cm3",
+       "0.001 8 cm3",
+       ""
+      ],
+      [
+       "2 cm3",
+       "0.001 8 cm3",
+       ""
+      ],
+      [
+       "3 cm3",
+       "0.001 8 cm3",
+       ""
+      ],
+      [
+       "4 cm3",
+       "0.001 8 cm3",
+       ""
+      ],
+      [
+       "5 cm3",
+       "0.001 9 cm3",
+       ""
+      ],
+      [
+       "6 cm3",
+       "0.002 6 cm3",
+       ""
+      ],
+      [
+       "7 cm3",
+       "0.002 7 cm3",
+       ""
+      ],
+      [
+       "8 cm3",
+       "0.002 8 cm3",
+       ""
+      ],
+      [
+       "9 cm3",
+       "0.002 8 cm3",
+       ""
+      ],
+      [
+       "10 cm3",
+       "0.002 9 cm3",
+       ""
+      ],
+      [
+       "15 cm3",
+       "0.004 7 cm3",
+       ""
+      ],
+      [
+       "20 cm3",
+       "0.005 0 cm3",
+       ""
+      ],
+      [
+       "25 cm3",
+       "0.005 4 cm3",
+       ""
+      ],
+      [
+       "50 cm3",
+       "0.008 8 cm3",
+       ""
+      ],
+      [
+       "100 cm3",
+       "0.016 cm3",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 8655-6: 2022",
+       "key": "ISO 8655-6",
+       "family": "ISO 8655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E542",
+       "key": "ASTM E542",
+       "family": "ASTM E542",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Measuring pipette\n0.5 cm3 to 2 cm3\n> 2 cm3 to 5 cm3\n> 5 cm3 to 10 cm3\n> 10 cm3 to 20 cm3\n> 20 cm3 to 25 cm3\n> 25 cm3 to 50 cm3\nCylinder\n5 cm3\n> 5 cm3 to 10 cm3\n> 10 cm3 to 25 cm3\n> 25 cm3 to 50 cm3\n> 50 cm3 to 100 cm3\n> 100 cm3 to 250 cm3\n> 250 cm3 to 500 cm3\n> 500 cm3 to 1 000 cm3",
+     "cmc": "0.001 8 cm3\n0.001 9 cm3\n0.002 9 cm3\n0.005 1 cm3\n0.005 4 cm3\n0.009 0 cm3\n0.008 8 cm3\n0.015 cm3\n0.024 cm3\n0.036 cm3\n0.058 cm3\n0.13 cm3\n0.34 cm3\n0.53 cm3",
+     "method": "Based on ASTM E542 - 22\nBased on ASTM E542 - 22",
+     "lines": [
+      [
+       "Measuring pipette",
+       "",
+       "Based on ASTM E542 - 22"
+      ],
+      [
+       "0.5 cm3 to 2 cm3",
+       "0.001 8 cm3",
+       ""
+      ],
+      [
+       "> 2 cm3 to 5 cm3",
+       "0.001 9 cm3",
+       ""
+      ],
+      [
+       "> 5 cm3 to 10 cm3",
+       "0.002 9 cm3",
+       ""
+      ],
+      [
+       "> 10 cm3 to 20 cm3",
+       "0.005 1 cm3",
+       ""
+      ],
+      [
+       "> 20 cm3 to 25 cm3",
+       "0.005 4 cm3",
+       ""
+      ],
+      [
+       "> 25 cm3 to 50 cm3",
+       "0.009 0 cm3",
+       ""
+      ],
+      [
+       "Cylinder",
+       "",
+       "Based on ASTM E542 - 22"
+      ],
+      [
+       "5 cm3",
+       "0.008 8 cm3",
+       ""
+      ],
+      [
+       "> 5 cm3 to 10 cm3",
+       "0.015 cm3",
+       ""
+      ],
+      [
+       "> 10 cm3 to 25 cm3",
+       "0.024 cm3",
+       ""
+      ],
+      [
+       "> 25 cm3 to 50 cm3",
+       "0.036 cm3",
+       ""
+      ],
+      [
+       "> 50 cm3 to 100 cm3",
+       "0.058 cm3",
+       ""
+      ],
+      [
+       "> 100 cm3 to 250 cm3",
+       "0.13 cm3",
+       ""
+      ],
+      [
+       "> 250 cm3 to 500 cm3",
+       "0.34 cm3",
+       ""
+      ],
+      [
+       "> 500 cm3 to 1 000 cm3",
+       "0.53 cm3",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E542",
+       "key": "ASTM E542",
+       "family": "ASTM E542",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Volumetric flask\n5 cm3\n10 cm3\n20 cm3\n25 cm3\n50 cm3\n100 cm3\n200 cm3\n250 cm3\n500 cm3\n1 000 cm3\nBurette\n5 cm3\n> 5 cm3 to 10 cm3\n> 10 cm3 to 25 cm3\n> 25 cm3 to 50 cm3\n> 50 cm3 to 100 cm3",
+     "cmc": "0.004 2 cm3\n0.004 5 cm3\n0.005 4 cm3\n0.005 4 cm3\n0.009 6 cm3\n0.016 cm3\n0.047 cm3\n0.050 cm3\n0.074 cm3\n0.14 cm3\n0.002 7 cm3\n0.002 9 cm3\n0.005 2 cm3\n0.008 9 cm3\n0.019 cm3",
+     "method": "Based on ASTM E542 - 22\nBased on ASTM E542 - 22",
+     "lines": [
+      [
+       "Volumetric flask",
+       "",
+       "Based on ASTM E542 - 22"
+      ],
+      [
+       "5 cm3",
+       "0.004 2 cm3",
+       ""
+      ],
+      [
+       "10 cm3",
+       "0.004 5 cm3",
+       ""
+      ],
+      [
+       "20 cm3",
+       "0.005 4 cm3",
+       ""
+      ],
+      [
+       "25 cm3",
+       "0.005 4 cm3",
+       ""
+      ],
+      [
+       "50 cm3",
+       "0.009 6 cm3",
+       ""
+      ],
+      [
+       "100 cm3",
+       "0.016 cm3",
+       ""
+      ],
+      [
+       "200 cm3",
+       "0.047 cm3",
+       ""
+      ],
+      [
+       "250 cm3",
+       "0.050 cm3",
+       ""
+      ],
+      [
+       "500 cm3",
+       "0.074 cm3",
+       ""
+      ],
+      [
+       "1 000 cm3",
+       "0.14 cm3",
+       ""
+      ],
+      [
+       "Burette",
+       "",
+       "Based on ASTM E542 - 22"
+      ],
+      [
+       "5 cm3",
+       "0.002 7 cm3",
+       ""
+      ],
+      [
+       "> 5 cm3 to 10 cm3",
+       "0.002 9 cm3",
+       ""
+      ],
+      [
+       "> 10 cm3 to 25 cm3",
+       "0.005 2 cm3",
+       ""
+      ],
+      [
+       "> 25 cm3 to 50 cm3",
+       "0.008 9 cm3",
+       ""
+      ],
+      [
+       "> 50 cm3 to 100 cm3",
+       "0.019 cm3",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E542",
+       "key": "ASTM E542",
+       "family": "ASTM E542",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8655-6",
+     "family": "ISO 8655",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E542",
+     "family": "ASTM E542",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. ไฟฟ้า (2. Electrical) 3.เคมี (3. Chemical) 4.อุณหภูมิ (4. Temperature)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Centrifuge\n500 r/min to 14 000 r/min\npH meter\nNominal pH\n4.0\n7.0\n10.0\nDC voltage\n-414.12 mV to 414.12 mV\nTemperature indicator with\nsensor\nResistance thermometer\n-80 °C to 200 °C",
+     "cmc": "2.4 r/min\n0.010\n0.010\n0.010\n0.065 mV\n0.060 ºC",
+     "method": "Comparison with\ndigital tachometer\nDirect measurement with\ncertified reference\nmaterial (CRM)\nDirect measurement with\nDC voltage standard\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Centrifuge",
+       "",
+       "Comparison with"
+      ],
+      [
+       "500 r/min to 14 000 r/min",
+       "2.4 r/min",
+       "digital tachometer"
+      ],
+      [
+       "pH meter",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "Nominal pH",
+       "",
+       "certified reference"
+      ],
+      [
+       "4.0",
+       "0.010",
+       "material (CRM)"
+      ],
+      [
+       "7.0",
+       "0.010",
+       ""
+      ],
+      [
+       "10.0",
+       "0.010",
+       ""
+      ],
+      [
+       "DC voltage",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "-414.12 mV to 414.12 mV",
+       "0.065 mV",
+       "DC voltage standard"
+      ],
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-80 °C to 200 °C",
+       "0.060 ºC",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\ndigital tachometer\nDirect measurement with\ncertified reference\nmaterial (CRM)\nDirect measurement with\nDC voltage standard\nComparison with\nstandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1.มวล (1. Mass)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Electronic balance\n1 mg to 10 mg\n> 10 mg to 20 mg\n> 20 mg to 50 mg\n> 50 mg to 200 mg\n> 200 mg to 500 mg\n> 0.5 g to 1 g\n> 1 g to 2 g\n> 2 g to 5 g\n> 5 g to 10 g\n> 10 g to 20 g\n> 20 g to 50 g\n> 50 g to 100 g\n> 100 g to 200 g\n> 200 g to 250 g\n> 250 g to 300 g\n> 300 g to 500 g\n> 500 g to 1 kg\n> 1 kg to 1.5 kg\n> 1.5 kg to 2 kg\n> 2 kg to 5 kg",
+     "cmc": "2.9 µg\n3.6 µg\n17 µg\n18 µg\n19 µg\n20 µg\n21 µg\n25 µg\n29 µg\n40 µg\n69 µg\n0.13 mg\n0.30 mg\n0.96 mg\n1.0 mg\n1.3 mg\n2.0 mg\n3.0 mg\n4.0 mg\n0.17 g",
+     "method": "Based on\nUKAS LAB 14 : 2019",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "Based on"
+      ],
+      [
+       "1 mg to 10 mg",
+       "2.9 µg",
+       "UKAS LAB 14 : 2019"
+      ],
+      [
+       "> 10 mg to 20 mg",
+       "3.6 µg",
+       ""
+      ],
+      [
+       "> 20 mg to 50 mg",
+       "17 µg",
+       ""
+      ],
+      [
+       "> 50 mg to 200 mg",
+       "18 µg",
+       ""
+      ],
+      [
+       "> 200 mg to 500 mg",
+       "19 µg",
+       ""
+      ],
+      [
+       "> 0.5 g to 1 g",
+       "20 µg",
+       ""
+      ],
+      [
+       "> 1 g to 2 g",
+       "21 µg",
+       ""
+      ],
+      [
+       "> 2 g to 5 g",
+       "25 µg",
+       ""
+      ],
+      [
+       "> 5 g to 10 g",
+       "29 µg",
+       ""
+      ],
+      [
+       "> 10 g to 20 g",
+       "40 µg",
+       ""
+      ],
+      [
+       "> 20 g to 50 g",
+       "69 µg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.13 mg",
+       ""
+      ],
+      [
+       "> 100 g to 200 g",
+       "0.30 mg",
+       ""
+      ],
+      [
+       "> 200 g to 250 g",
+       "0.96 mg",
+       ""
+      ],
+      [
+       "> 250 g to 300 g",
+       "1.0 mg",
+       ""
+      ],
+      [
+       "> 300 g to 500 g",
+       "1.3 mg",
+       ""
+      ],
+      [
+       "> 500 g to 1 kg",
+       "2.0 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 1.5 kg",
+       "3.0 mg",
+       ""
+      ],
+      [
+       "> 1.5 kg to 2 kg",
+       "4.0 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 5 kg",
+       "0.17 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 : 2019",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. ไฟฟ้า (2. Electrical) 3.อุณหภูมิ (3. Temperature)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "Centrifuge\n500 r/min to 14 000 r/min\nTemperature controlled\nenclosure\n-80 ๐C to -40 ๐C\n> -40 ๐C to 4 ๐C\n> 4 ๐C to 100 ๐C\n> 100 ๐C to 150 ๐C\n> 150 ๐C to 200 ๐C\nLiquid bath\n0 ºC to 100 ºC\nAutoclave\n110 ๐C to 130 ๐C",
+     "cmc": "2.4 r/min\n3.4 ๐C\n1.9 ๐C\n0.40 ๐C\n1.2 ๐C\n1.7 ๐C\n0.17 ºC\n0.70 ๐C",
+     "method": "Comparison with\ndigital tachometer\nTLAS G-20\nASTM E 715-80\nBS 2646 - 1",
+     "lines": [
+      [
+       "Centrifuge",
+       "",
+       "Comparison with"
+      ],
+      [
+       "500 r/min to 14 000 r/min",
+       "2.4 r/min",
+       "digital tachometer"
+      ],
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20"
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "-80 ๐C to -40 ๐C",
+       "3.4 ๐C",
+       ""
+      ],
+      [
+       "> -40 ๐C to 4 ๐C",
+       "1.9 ๐C",
+       ""
+      ],
+      [
+       "> 4 ๐C to 100 ๐C",
+       "0.40 ๐C",
+       ""
+      ],
+      [
+       "> 100 ๐C to 150 ๐C",
+       "1.2 ๐C",
+       ""
+      ],
+      [
+       "> 150 ๐C to 200 ๐C",
+       "1.7 ๐C",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "ASTM E 715-80"
+      ],
+      [
+       "0 ºC to 100 ºC",
+       "0.17 ºC",
+       ""
+      ],
+      [
+       "Autoclave",
+       "",
+       "BS 2646 - 1"
+      ],
+      [
+       "110 ๐C to 130 ๐C",
+       "0.70 ๐C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 715-80",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS 2646",
+       "key": "BS 2646",
+       "family": "BS 2646",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\ndigital tachometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS 2646",
+     "family": "BS 2646",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

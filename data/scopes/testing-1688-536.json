@@ -1,0 +1,114 @@
+{
+ "id": 536,
+ "type": "testing",
+ "accreditation_no": "1688",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-324/JGjPo4JLjC-date_time20250108_040122.pdf/L7aPqdC3d5-date_time20230221_090213..pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-324/JGjPo4JLjC-date_time20250108_040122.pdf/L7aPqdC3d5-date_time20230221_090213..pdf",
+  "sha256": "c4cacb1e93b19ec297d4dee6b65c343277b9d3b0dd5b2579fe07f60f4d1fe8cc",
+  "bytes": 127298
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0103",
+  "accreditation_no": "1688",
+  "issue_no": "1",
+  "valid_from": "30 มกราคม พ.ศ. 2566",
+  "valid_to": "29 มกราคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. สลักเกลียว\n(Bolts)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "- ขนาดระบุ 1/4 ถึง 1 นิ้ว\n(Size 1/4 to 1 inch)\n- ขนาดระบุ M6 ถึง M24 เมตริก\n(Size M6 to M24 metric)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Axial tension testing\n- Wedge tension testing",
+     "method": "- ASTM F606: 2016\n• clause 3.4\n- ASTM F606: 2016\n• clause 3.5.1",
+     "standards": [
+      {
+       "raw": "ASTM F606: 2016",
+       "key": "ASTM F606",
+       "family": "ASTM F606",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "clause 3.4",
+       "kind": "description"
+      },
+      {
+       "text": "clause 3.5.1",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM F606",
+     "family": "ASTM F606",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "- ขนาดระบุ M6 ถึง M24 เมตริก\n(Size M6 to M24 metric)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tension test under wedge loading\nof finished bolts\n- Tensile test for finished bolts\ndetermination of tensile strength, R\nm",
+     "method": "- ISO 898-1: 2013\n• clause 9.1\n- ISO 898-1: 2013\n• clause 9.2",
+     "standards": [
+      {
+       "raw": "ISO 898-1: 2013",
+       "key": "ISO 898-1",
+       "family": "ISO 898",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "clause 9.1",
+       "kind": "description"
+      },
+      {
+       "text": "clause 9.2",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 898-1",
+     "family": "ISO 898",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

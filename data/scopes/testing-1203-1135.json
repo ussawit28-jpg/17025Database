@@ -1,0 +1,86 @@
+{
+ "id": 1135,
+ "type": "testing",
+ "accreditation_no": "1203",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-075/NL6geogTdA-date_time20260703_070722..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-075/NL6geogTdA-date_time20260703_070722..pdf",
+  "sha256": "1cc7d11a56932ecac8d04aec398d7f7fc44d80de4ed6f300685052f34ec2fad3",
+  "bytes": 143618
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0048",
+  "accreditation_no": "1203",
+  "issue_no": "2",
+  "valid_from": "28 พฤษภาคม พ.ศ. 2569",
+  "valid_to": "26 กรกฎาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. Aerospace parts (wing\nstructure, engine, seat,\nkitchen counter)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Salt Spray (Neutral Salt Spray\n(NSS))\n- Paint and vanishes – Cross-\ncut test (up to 50 micron)\n- coating Thickness\nMeasurement",
+     "method": "- ASTM B117-19\n- ISO 9227-2017\n- ISO 2409-2020\n- ISO 2360-2017",
+     "standards": [
+      {
+       "raw": "ASTM B117-19",
+       "key": "ASTM B117",
+       "family": "ASTM B117",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 9227-2017",
+       "key": "ISO 9227",
+       "family": "ISO 9227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 2409-2020",
+       "key": "ISO 2409",
+       "family": "ISO 2409",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 2360-2017",
+       "key": "ISO 2360",
+       "family": "ISO 2360",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM B117",
+     "family": "ASTM B117",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 9227",
+     "family": "ISO 9227",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 2409",
+     "family": "ISO 2409",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 2360",
+     "family": "ISO 2360",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

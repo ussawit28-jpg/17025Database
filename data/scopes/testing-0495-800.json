@@ -1,0 +1,240 @@
+{
+ "id": 800,
+ "type": "testing",
+ "accreditation_no": "0495",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_401/vCRvUC4PNy-date_time20231214_081202.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_401/vCRvUC4PNy-date_time20231214_081202.pdf",
+  "sha256": "c2ea3428a8b82c75ef32c2d7ff907ba748aa5dbc5e8508db927b42b29cd23172",
+  "bytes": 168397
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0040",
+  "accreditation_no": "0495",
+  "issue_no": "3",
+  "valid_from": "28 พฤศจิกายน พ.ศ. 2566",
+  "valid_to": "11 ตุลาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กแผ่นรีดเย็น, เหล็กแผ่น\nเคลือบสังกะสี, เหล็กแผ่นเคลือบ\nดีบุก และ เหล็กแผ่นเคลือบ\nโครเมียมปลอดดีบุก\n(Cold rolled steel sheet, Galvanized\nand Galvannealed steel sheet, Tin\nplate and Chromium-coated tin free\nsteel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความเค้นครากบน\n(Upper yield strength)\n- ความเค้นพิสูจน์สำหรับการยืด\nช่วงพลาสติก\n(Proof strength (plastic extension))\n- การยืดรวมขณะขาด\n(Elongation)",
+     "method": "- มอก. 2172 เล่ม 1-2556\n(TIS 2172 Part 1-2556(2013))\n- มอก. 2172 เล่ม 1-2565\n(TIS 2172 Part 1-2565(2023))\n- ASTM A370-2012\n- ASTM A370-2022\n- ISO 6892-1 : 2009\n- ISO 6892-1 : 2019\n- JIS Z 2241 : 2011\n- JIS Z 2241 : 2022",
+     "standards": [
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS 2172 Part 1-2556(2013) | มอก. 2172 เล่ม 1-2565 | TIS 2172 Part 1-2565(2023)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-2012 | ASTM A370-2022",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1 : 2009 | ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241 : 2011 | JIS Z 2241 : 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การทดสอบความแข็ง\n(Rockwell hardness Test)\n• HRBS\n• HR15TS\n• HR30TS",
+     "method": "- มอก. 2171 เล่ม 1-2555\n(TIS 2171 Part 1-2555(2012))\n- ISO 6508-1 : 2005\n- JIS Z 2245 : 2011\n- JIS Z 2245 : 2016",
+     "standards": [
+      {
+       "raw": "มอก. 2171 เล่ม 1-2555 | TIS 2171 Part 1-2555(2012)",
+       "key": "TIS 2171-1",
+       "family": "TIS 2171",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6508-1 : 2005",
+       "key": "ISO 6508-1",
+       "family": "ISO 6508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2245 : 2011 | JIS Z 2245 : 2016",
+       "key": "JIS Z2245",
+       "family": "JIS Z2245",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การทดสอบความแข็ง\n(Rockwell hardness Test)\n• HRBW\n• HR15TW\n• HR30TW",
+     "method": "- มอก. 2171 เล่ม 1-2564\n(TIS 2171 Part 1-2564(2021))\n- ISO 6508-1 : 2016\n- JIS Z 2245 : 2021",
+     "standards": [
+      {
+       "raw": "มอก. 2171 เล่ม 1-2564 | TIS 2171 Part 1-2564(2021)",
+       "key": "TIS 2171-1",
+       "family": "TIS 2171",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6508-1 : 2016",
+       "key": "ISO 6508-1",
+       "family": "ISO 6508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2245 : 2021",
+       "key": "JIS Z2245",
+       "family": "JIS Z2245",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2171-1",
+     "family": "TIS 2171",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6508-1",
+     "family": "ISO 6508",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2245",
+     "family": "JIS Z2245",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กแผ่นรีดเย็น\nสำหรับแผ่นบาง\n(Cold rolled steel sheet for thin plate)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความเค้นครากบน\n(Upper yield strength)\n- ความเค้นพิสูจน์สำหรับ\nการยืดช่วงพลาสติก\n(Proof strength (plastic extension))\n- การยืดรวมขณะขาด\n(Elongation)",
+     "method": "- มอก. 2172 เล่ม 1-2556\n(TIS 2172 Part 1-2556(2013))\n- มอก. 2172 เล่ม 1-2565\n(TIS 2172 Part 1-2565(2022))\n- ASTM A370-2012\n- ASTM A370-2022\n- ISO 6892-1 : 2009\n- ISO 6892-1 : 2019\n- JIS Z 2241 : 2011\n- JIS Z 2241 : 2022",
+     "standards": [
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS 2172 Part 1-2556(2013) | มอก. 2172 เล่ม 1-2565 | TIS 2172 Part 1-2565(2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-2012 | ASTM A370-2022",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1 : 2009 | ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241 : 2011 | JIS Z 2241 : 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การทดสอบความแข็ง\n(Rockwell hardness Test)\n• HR15TSm\n• HR30TSm",
+     "method": "- มอก. 2171 เล่ม 1-2555\n(TIS 2171 Part 1-2555(2012))\n- มอก. 2171 เล่ม 1-2564\n(TIS 2171 Part 1-2564(2021))\n- ISO 6508-1 : 2016",
+     "standards": [
+      {
+       "raw": "มอก. 2171 เล่ม 1-2555 | TIS 2171 Part 1-2555(2012) | มอก. 2171 เล่ม 1-2564 | TIS 2171 Part 1-2564(2021)",
+       "key": "TIS 2171-1",
+       "family": "TIS 2171",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6508-1 : 2016",
+       "key": "ISO 6508-1",
+       "family": "ISO 6508",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2171-1",
+     "family": "TIS 2171",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6508-1",
+     "family": "ISO 6508",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

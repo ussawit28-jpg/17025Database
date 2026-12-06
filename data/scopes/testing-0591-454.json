@@ -1,0 +1,2004 @@
+{
+ "id": 454,
+ "type": "testing",
+ "accreditation_no": "0591",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_541/ZIj84kn5iK-date_time20240402_080420.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_541/ZIj84kn5iK-date_time20240402_080420.pdf",
+  "sha256": "2ba78bd3f6f768e54d3b3361a514933bdac644a2ddcdfed0cc23cc138982c173",
+  "bytes": 494220
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 23,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0020",
+  "accreditation_no": "0591",
+  "issue_no": "2",
+  "valid_from": "28 กุมภาพันธ์ พ.ศ. 2567",
+  "valid_to": "26 ตุลาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1.เหล็กและเหล็กกล้า\n(Iron and Steel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n- ความเค้นครากบน\n(Upperyield strength)\n- ความเค้นพิสูจน์สำหรับการยืด\nช่วงพลาสติก\n(Proof strength, plastic extension)\n- ความยืดหลังจากขาดเป็นร้อยละ\n(Percentage elongation after fracture)",
+     "method": "- มอก.2172 เล่ม 1 – 2556\n(TIS 2172 Part 1 – 2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก.2172 เล่ม 1 – 2556 | TIS 2172 Part 1 – 2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n- ความเค้นครากบน\n(Upperyield stress)\n- ความเค้นพิสูจน์สำหรับความยืด\nที่ไม่ได้สัดส่วน\n(Proof stressfor non-proportional\nelongation)\n- ความยืด\n(elongation)",
+     "method": "- มอก. 244 เล่ม 4 – 2525\n(TIS 244 Part 4 – 2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 4 – 2525 | TIS 244 Part 4 – 2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tensile strength\n- Upper yield strength\n- Proof strength, plastic extension\n- Percentage elongation after\nfracture",
+     "method": "- ISO 6892-1 : 2019\n- JIS Z 2241 : 2011\n- JIS Z 2241 : 2022\n- JIS Z 2241 : 2023\nAmendment 1\n- AS 1391 : 2020",
+     "standards": [
+      {
+       "raw": "ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241 : 2011 | JIS Z 2241 : 2022 | JIS Z 2241 : 2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1391 : 2020",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1391",
+     "family": "AS 1391",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กและเหล็กกล้า (Iron and Steel)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Tensile strength\n- Upper yield strength\n- Proof strength, non-proportional\nextension\n- Percentage elongation after\nfracture",
+     "method": "- BS EN 10002-1 : 2001",
+     "standards": [
+      {
+       "raw": "BS EN 10002-1 : 2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Tensile strength\n- Yield point\n- Yield strength\n- Elongation",
+     "method": "- ASTM A370 : 20\nBy autographic diagram method\nBy offset method",
+     "standards": [
+      {
+       "raw": "ASTM A370 : 20",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Tensile strength\n- Upper yield strength\n- Yield strength\n- Elongation",
+     "method": "- ASTM E8M : 21\nBy offset method",
+     "standards": [
+      {
+       "raw": "ASTM E8M : 21",
+       "key": "ASTM E8M",
+       "family": "ASTM E8M",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การดัดโค้ง\n(Bend test)\n• 180 องศา\n(180 degree)",
+     "method": "- มอก. 2173 – 2564 ข้อ 4.2\n(TIS 2173 – 2564 (2021) Clause 4.2)\n- มอก 244 เล่ม 11 – 2525\nข้อ 5.1 และ 5.3\n(TIS 244 Part 11 – 2525 (1982)\nClause 5.1 and 5.3)\n- JIS Z 2248 : 2022\n(clause 6.1)\n- JIS Z 2248 : 2022R\nAmendment 1\n(clause 6.1)\n- ISO 7438 : 2020\n(clause 4.2)",
+     "standards": [
+      {
+       "raw": "มอก. 2173 – 2564 | TIS 2173 – 2564 (2021)",
+       "key": "TIS 2173",
+       "family": "TIS 2173",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก 244 เล่ม 11 – 2525 | TIS 244 Part 11 – 2525 (1982)",
+       "key": "TIS 244-11",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2248 : 2022 | JIS Z 2248 : 2022R",
+       "key": "JIS Z2248",
+       "family": "JIS Z2248",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 7438 : 2020",
+       "key": "ISO 7438",
+       "family": "ISO 7438",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 10002-1",
+     "family": "BS EN 10002",
+     "role": "หลัก",
+     "aliases": [
+      "EN 10002-1"
+     ]
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8M",
+     "family": "ASTM E8M",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2173",
+     "family": "TIS 2173",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-11",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2248",
+     "family": "JIS Z2248",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7438",
+     "family": "ISO 7438",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กและเหล็กกล้า (Iron and Steel",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Impact test\n- Charpy V notch\nTemperature – 55 o C to\nambient temp.\n(Energy 1.63 - 434.64 Joule)",
+     "method": "- มอก. 2582 เล่ม 1 – 2564\n(TIS 2582 Part 1 – 2564 (2021))\n- JIS Z 2242 : 2018\n- JIS Z 2242 : 2020\nAmendment 1\n- JIS Z 2242 : 2023\n- ISO 148-1 : 2016\n- AS 1544.2 - 2003",
+     "standards": [
+      {
+       "raw": "มอก. 2582 เล่ม 1 – 2564 | TIS 2582 Part 1 – 2564 (2021)",
+       "key": "TIS 2582-1",
+       "family": "TIS 2582",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2242 : 2018 | JIS Z 2242 : 2020 | JIS Z 2242 : 2023",
+       "key": "JIS Z2242",
+       "family": "JIS Z2242",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 148-1 : 2016",
+       "key": "ISO 148-1",
+       "family": "ISO 148",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1544.2 - 2003",
+       "key": "AS 1544.2",
+       "family": "AS 1544.2",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Chemical composition\n- Carbon\n0.046% to 0.926% by weight\n- Silicon\n0.117% to 1.17% by weight\n- Manganese\n0.201% to 1.663% by weight\n- Phosphorous\n0.004 5% to 0.071% by weight\n- Sulphur\n0.001 7% to 0.056% by weight\n- Niobium\n0.007 5% to 0.024 7% by weight\n- Vanadium\n0.012% to 0.333% by weight\n- Copper\n0.017 2% to 0.688% by weight\n- Nickel\n0.021% to 2.99% by weight\n- Chromium\n0.024 7% to 3.01% by weight",
+     "method": "- JIS G 1253 : 2002\n- JIS G 1253 : 2013\nAmendment 1",
+     "standards": [
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2582-1",
+     "family": "TIS 2582",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2242",
+     "family": "JIS Z2242",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 148-1",
+     "family": "ISO 148",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1544.2",
+     "family": "AS 1544.2",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กและเหล็กกล้า (Iron and Steel)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Chemical composition (Cont.)\n- Molybdenum\n0.002 2% to 0.96% by weight\n- Titanium\n0.001 11% to 0.038% by weight\n- Boron\n0.000 15% to 0.006 4% by\nweight",
+     "method": "- JIS G 1253 : 2002\n- JIS G 1253 : 2013\nAmendment 1",
+     "standards": [
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Weld test coupon of metal",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Tension test",
+     "method": "- AS/NZS 3679.2 : 2016\nrefer to AS 1391 : 2020",
+     "standards": [
+      {
+       "raw": "AS/NZS 3679.2 : 2016",
+       "key": "AS/NZS 3679.2",
+       "family": "AS/NZS 3679",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1391 : 2020",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Macrostructure analysis",
+     "method": "- AS 2205.5.1 : 2003",
+     "standards": [
+      {
+       "raw": "AS 2205.5.1 : 2003",
+       "key": "AS 2205.5.1",
+       "family": "AS 2205.5.1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AS/NZS 3679.2",
+     "family": "AS/NZS 3679",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1391",
+     "family": "AS 1391",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "AS 2205.5.1",
+     "family": "AS 2205.5.1",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. ท่อเหล็กกล้าคาร์บอนสำหรับ\nงานโครงสร้างทั่วไป\n(Carbon steel tubes for general\nstructure)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)\n- คาร์บอน\n0.046% ถึง 0.926% โดยน้ำหนัก\n(Carbon 0.046% to 0.926% by weight)\n- ซิลิคอน\n0.117% ถึง 1.17% โดยน้ำหนัก\n(Silicon 0.117% to 1.17% by weight)\n- แมงกานีส\n0.201% ถึง 1.663% โดยน้ำหนัก\n(Manganese 0.201% to 1.663% by weight)\n- ฟอสฟอรัส\n0.004 5% ถึง 0.071% โดยน้ำหนัก\n(Phosphorous 0.004 5% to 0.071% by\nweight)\n- กำมะถัน\n0.001 7% ถึง 0.056% โดยน้ำหนัก\n(Sulphur 0.001 7% to 0.056% by weight)",
+     "method": "- มอก. 107-2561 อ้างถึง\nJIS G 1253 : 2002 และ\nJIS G 1253 : 2013\nAmendment 1\n(TIS 107-2561 (2018) refer to\nJIS G 1253 : 2002 and\nJIS G 1253 : 2013 Amendment 1)",
+     "standards": [
+      {
+       "raw": "มอก. 107-2561 | TIS 107-2561 (2018)",
+       "key": "TIS 107",
+       "family": "TIS 107",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 107",
+     "family": "TIS 107",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. ท่อเหล็กกล้าคาร์บอนสำหรับ\nงานโครงสร้างทั่วไป (Carbon steel tubes for general\nstructure)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- สมบัติทางกล (ท่อแบบสี่เหลี่ยมจัตุรัส\nและท่อแบบสี่เหลี่ยมผืนผ้า)\n(Mechanical properties (Square Tube and\nRectangular Tube))\n- ความเค้นคราก\n(Yield strength)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความยืดของท่อที่มีความหนา\nผนังท่อตั้งแต่ 8 มม.\n(Elongation for Tube wall thickness\n8 mm or more )\n- ความยืดของท่อที่มีความหนา\nผนังท่อน้อยกว่า 8 มม.\n(Elongation for Tube wall thickness\nless than 8 mm or more )",
+     "method": "- มอก. 107-2561 อ้างถึง\nมอก. 2172 เล่ม 1 – 2556\n(TIS 107-2561 (2018) refer to\nTIS 2172 Part 1 - 2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 107-2561 | TIS 107-2561 (2018)",
+       "key": "TIS 107",
+       "family": "TIS 107",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1 – 2556 | TIS 2172 Part 1 - 2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 107",
+     "family": "TIS 107",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กกล้าทรงแบนรีดร้อน\nสำหรับงานทั่วไปและงาน\nดึงขึ้นรูป\n(Hot-rolled flat steel of commercial\nand drawing qualities)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)\n- คาร์บอน\n0.046% ถึง 0.926% โดยน้ำหนั\n(Carbon 0.046% to 0.926% by weight)\n- แมงกานีส\n0.201% ถึง 1.663% โดยน้ำหนัก\n(Manganese 0.201% to 1.663% by\nweight)\n- ฟอสฟอรัส\n0.004 5% ถึง 0.071% โดยน้ำหนัก\n(Phosphorous 0.0045% to 0.071% by\nweight)\n- กำมะถัน\n0.001 7% ถึง 0.056% โดยน้ำหนัก\n(Sulphur 0.001 7% to 0.056% by weight)",
+     "method": "- มอก. 528 – 2560 อ้างถึง\nJIS G 1253 : 2002 และ\nJIS G 1253 : 2013\nAmendment 1\n(TIS 528-2560 (2017) refer to\nJIS G 1253 : 2002 and\nJIS G 1253 : 2013 Amendment 1)",
+     "standards": [
+      {
+       "raw": "มอก. 528 – 2560 | TIS 528-2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 528",
+     "family": "TIS 528",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กกล้าทรงแบนรีดร้อน\nสำหรับงานทั่วไปและงาน\nดึงขึ้นรูป (Hot-rolled flat steel of commercial\nand drawing qualities)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition (Cont.))\n- ทองแดง\n0.017 2% ถึง 0.688% โดยน้ำหนัก\n(Copper 0.017 2% to 0.688% by weight)\n- นิกเกิล\n0.021% ถึง 2.99%โดยน้ำหนัก\n(Nickel 0.021% to 2.99% by weight)\n- โครเมียม\n0.024 7%ถึง 3.01%โดยน้ำหนัก\n(Chromium 0.024 7% to 3.01% by\nweight)\n- โมลิบดีนัม\n0.002 0%ถึง 0.96% โดยน้ำหนัก\n(Molybdenum 0.002 0% to 0.96% by\nweight)\n- โบรอน\n0.000 15%ถึง 0.006 4%โดย\nน้ำหนัก\n(Boron 0.000 15% to 0.006 4% by weight)",
+     "method": "- มอก. 528 – 2560 อ้างถึง\nJIS G 1253 : 2002 และ\nJIS G 1253 : 2013\nAmendment 1\n(TIS 528-2560 (2017) refer to\nJIS G 1253 : 2002 and\nJIS G 1253 : 2013 Amendment 1)",
+     "standards": [
+      {
+       "raw": "มอก. 528 – 2560 | TIS 528-2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "สมบัติทางกล\n(Mechanical properties)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความเค้นครากบน\n(Upper yield strength)\n- ความเค้นพิสูจน์สำหรับการยืดช่วง\nพลาสติก 0.2%\n(0.2% Proof strength, plastic\nextension)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 528 – 2560 อ้างถึง\nมอก. 2172 เล่ม 1 – 2556\n(TIS 528-2560 (2017) refer to\nTIS 2172 Part 1 - 2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 528 – 2560 | TIS 528-2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1 – 2556 | TIS 2172 Part 1 - 2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ความสามารถในการดัดโค้ง\n(Bend test)",
+     "method": "- มอก. 528 – 2560 อ้างถึง\nมอก. 2173 เล่ม 1 - 2564\n(TIS 528-2560 (2017) refer to\nTIS 2173 Part 1 - 2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 528 – 2560 | TIS 528-2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2173 เล่ม 1 - 2564 | TIS 2173 Part 1 - 2564 (2021)",
+       "key": "TIS 2173-1",
+       "family": "TIS 2173",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "รูปร่างและมิติ\n(Shape and Dimensions)\n- ความหนา\n(Thickness)\n- ความกว้าง\n(Width)\n- ความยาว\n(Length)\n- ระยะเบี่ยงเบนของขอบโค้งที่ด้านเว้า\n(Camber)\n- ระยะเบี่ยงเบนของความราบ\n(Flatness)\n- ความไม่ได้ฉาก\n(Out of square)",
+     "method": "- มอก. 528 – 2560\n(TIS 528-2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก. 528 – 2560 | TIS 528-2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "ลักษณะทั่วไป\n(Appearance)",
+     "method": "- มอก. 528 – 2560\n(TIS 528-2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก. 528 – 2560 | TIS 528-2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "เครื่องหมายและฉลาก\n(Marking and Labels)",
+     "method": "- มอก. 528 – 2560\n(TIS 528-2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก. 528 – 2560 | TIS 528-2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 528",
+     "family": "TIS 528",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2173-1",
+     "family": "TIS 2173",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. เหล็กโครงสร้างรูปพรรณรีดร้อน\n(Hot rolled structural steel sections)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "ส่วนประกอบทางเคมี\n(Chemical composition)\n- คาร์บอน\n0.046% ถึง 0.926% โดยน้ำหนัก\n(Carbon 0.046% to 0.926% by weight)\n- ซิลิคอน\n0.117% ถึง 1.17% โดยน้ำหนัก\n(Silicon 0.117% to 1.17% by weight)",
+     "method": "- มอก. 1227 – 2558 อ้างถึง\nJIS G 1253 : 2002 และ\nJIS G 1253 : 2013\nAmendment 1\n(TIS 1227-2558 (2015) refer to\nJIS G 1253 : 2002 and\nJIS G 1253 : 2013 Amendment 1)",
+     "standards": [
+      {
+       "raw": "มอก. 1227 – 2558 | TIS 1227-2558 (2015)",
+       "key": "TIS 1227",
+       "family": "TIS 1227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1227",
+     "family": "TIS 1227",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. เหล็กโครงสร้างรูปพรรณรีดร้อน (Hot rolled structural steel sections)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition (Cont.))\n- แมงกานีส\n0.201% ถึง 1.663% โดยน้ำหนัก\n(Manganese 0.201% to 1.663% by weight)\n- ฟอสฟอรัส\n0.004 5% ถึง 0.071% โดยน้ำหนัก\n(Phosphorous 0.004 5% to 0.071% by weight)\n- กำมะถัน\n0.001 7% ถึง 0.056% โดยน้ำหนัก\n(Sulphur 0.001 7% to 0.056% by weight)",
+     "method": "- มอก. 1227 – 2558 อ้างถึง\nJIS G 1253 : 2002 และ\nJIS G 1253 : 2013\nAmendment 1\n(TIS 1227-2558 (2015) refer to\nJIS G 1253 : 2002 and\nJIS G 1253 : 2013 Amendment 1)",
+     "standards": [
+      {
+       "raw": "มอก. 1227 – 2558 | TIS 1227-2558 (2015)",
+       "key": "TIS 1227",
+       "family": "TIS 1227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "สมบัติทางกล\n(Mechanical properties)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความต้านแรงดึงที่จุดคราก\n(Yield strength)\n- ความยืด\n(elongation)",
+     "method": "- มอก. 1227 – 2558 อ้างถึง\nมอก. 244 เล่ม 4 - 2525\n(TIS 1227-2558 (2015))\nrefer to TIS 244Part 4 - 2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 1227 – 2558 | TIS 1227-2558 (2015)",
+       "key": "TIS 1227",
+       "family": "TIS 1227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 4 - 2525 | TIS 244Part 4 - 2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "การดัดโค้ง\n(Bend test)",
+     "method": "- มอก. 1227 – 2558 อ้างถึง\nมอก. 244 เล่ม 11 – 2525\n(TIS 1227-2558 (2015) refer to\nTIS 244Part 11 - 2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 1227 – 2558 | TIS 1227-2558 (2015)",
+       "key": "TIS 1227",
+       "family": "TIS 1227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 11 – 2525 | TIS 244Part 11 - 2525 (1982)",
+       "key": "TIS 244-11",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1227",
+     "family": "TIS 1227",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 244-11",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. เหล็กโครงสร้างรูปพรรณขึ้นรูป\nเย็นสำหรับงานโครงสร้างทั่วไป\n(Cold-formed structural steel sections\nfor general structure)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "ส่วนประกอบทางเคมี\n(Chemical composition)\n- คาร์บอน\n0.046% ถึง 0.926% โดยน้ำหนัก\n(Carbon 0.046% to 0.926% by weight)\n- แมงกานีส\n0.201% ถึง 1.663% โดยน้ำหนัก\n(Manganese 0.201% to 1.663% by weight)",
+     "method": "- มอก. 1228 – 2561 อ้างถึง\nJIS G 1253 : 2002 และ\nJIS G 1253 : 2013\nAmendment 1\n(TIS 1228-2561 (2018) refer to\nJIS G 1253 : 2002 and\nJIS G 1253 : 2013 Amendment 1)",
+     "standards": [
+      {
+       "raw": "มอก. 1228 – 2561 | TIS 1228-2561 (2018)",
+       "key": "TIS 1228",
+       "family": "TIS 1228",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1228",
+     "family": "TIS 1228",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. เหล็กโครงสร้างรูปพรรณขึ้นรูป\nเย็นสำหรับงานโครงสร้างทั่วไป (Cold-formed structural steel sections\nfor general structure)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition (Cont.))\n- ฟอสฟอรัส\n0.004 5% ถึง 0.071% โดยน้ำหนัก\n(Phosphorous 0.004 5% to 0.071% by\nweight)\n- กำมะถัน\n0.001 7% ถึง 0.056% โดยน้ำหนัก\n(Sulphur 0.001 7% to 0.056% by weight)",
+     "method": "- มอก. 1228 – 2561 อ้างถึง\nJIS G 1253 : 2002 และ\nJIS G 1253 : 2013\nAmendment 1\n(TIS 1228-2561 (2018) refer to\nJIS G 1253 : 2002 and\nJIS G 1253 : 2013 Amendment 1)",
+     "standards": [
+      {
+       "raw": "มอก. 1228 – 2561 | TIS 1228-2561 (2018)",
+       "key": "TIS 1228",
+       "family": "TIS 1228",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "สมบัติทางกล\n(Mechanical properties)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความเค้นคราก\n(Yield strength)\n- ความเค้นพิสูจน์\n(Proof strength)\n- ความยืด\n(elongation)",
+     "method": "- มอก. 1228 – 2561 อ้างถึง\nมอก. 2172 เล่ม 1 – 2556\n(TIS 1228-2561 (2018) refer to\nTIS 2172 Part 1 - 2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 1228 – 2561 | TIS 1228-2561 (2018)",
+       "key": "TIS 1228",
+       "family": "TIS 1228",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1 – 2556 | TIS 2172 Part 1 - 2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1228",
+     "family": "TIS 1228",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "7. เหล็กกล้าทรงแบนรีดร้อน\nสำหรับงานโครงสร้างทั่วไป\n(Hot rolled flat steel for general\nstructure)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "ส่วนประกอบทางเคมี\n(Chemical composition)\n- คาร์บอน\n0.046% ถึง 0.926% โดยน้ำหนัก\n(Carbon 0.046% to 0.926% by weight)\n- แมงกานีส\n0.201% ถึง 1.663% โดยน้ำหนัก\n(Manganese 0.201% to 1.663% by weight)\n- ฟอสฟอรัส\n0.004 5% ถึง 0.071% โดยน้ำหนัก\n(Phosphorous 0.004 5% to 0.071% by\nweight)",
+     "method": "- มอก. 1479 – 2558 อ้างถึง\nJIS G 1253 : 2002 และ\nJIS G 1253 : 2013\nAmendment 1\n(TIS 1479-2558 (2015) refer to\nJIS G 1253 : 2002 and\nJIS G 1253 : 2013 Amendment 1)",
+     "standards": [
+      {
+       "raw": "มอก. 1479 – 2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1479",
+     "family": "TIS 1479",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "7. เหล็กกล้าทรงแบนรีดร้อน\nสำหรับงานโครงสร้างทั่วไป (Hot rolled flat steel for general\nstructure)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition (Cont.))\n- กำมะถัน\n0.001 7% ถึง 0.056% โดยน้ำหนัก\n(Sulphur 0.001 7% to 0.056% by weight)\n- ทองแดง\n0.017 2% ถึง 0.688% โดยน้ำหนัก\n(Copper 0.017 2% to 0.688% by weight)",
+     "method": "- มอก. 1479 – 2558 อ้างถึง\nJIS G 1253 : 2002 และ\nJIS G 1253 : 2013\nAmendment 1\n(TIS 1479-2558 (2015) refer to\nJIS G 1253 : 2002 and\nJIS G 1253 : 2013 Amendment 1)",
+     "standards": [
+      {
+       "raw": "มอก. 1479 – 2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- นิกเกิล\n0.021% ถึง 2.99%โดยน้ำหนัก\n(Nickel 0.021% to 2.99% by weight)\n- โครเมียม\n0.024 7% ถึง 3.01%โดยน้ำหนัก\n(Chromium 0.024 7% to 3.01% by\nweight)\n- โมลิบดีนัม\n0.002 2% ถึง 0.96% โดยน้ำหนัก\n(Molybdenum 0.002 2% to 0.96% by\nweight)\n- โบรอน\n0.000 15%ถึง 0.006 4% โดยน้ำหนัก\n(Boron 0.000 15% to 0.006 4% by weight)\n- สมมูลคาร์บอน\n(carbon equivalent)\n- ส่วนประกอบที่ไวต่อการแตกร้าว\nจากการเชื่อม\n(Weld-crack sensitivity composition)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "สมบัติทางกล\n(Mechanical properties)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความเค้นครากบน\n(Upper Yield strength)\n- ความเค้นพิสูจน์สำหรับการยืดช่วง\nพลาสติก 0.2%\n(0.2% Proof strength, plastic extension)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 1479 – 2558 อ้างถึง\nมอก. 2172 เล่ม 1 – 2556\n(TIS 1479-2558 (2015) refer to\nTIS 2172 Part 1 - 2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 1479 – 2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1 – 2556 | TIS 2172 Part 1 - 2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "รูปร่างและมิติ\n(Shape and Dimensions)\n- ความหนา\n(Thickness)\n- ความกว้าง\n(Width)\n- ความยาว\n(Length)\n- ระยะเบี่ยงเบนของขอบโค้งที่ด้านเว้า\n(Camber)\n- ระยะเบี่ยงเบนของความราบ\n(Flatness)\n- ความไม่ได้ฉาก\n(Out of square)",
+     "method": "- มอก. 1479 - 2558\n(TIS 1479-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 1479 - 2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "ลักษณะทั่วไป\n(Appearance)",
+     "method": "- มอก. 1479 - 2558\n(TIS 1479-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 1479 - 2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "เครื่องหมายและฉลาก\n(Marking and Labels)",
+     "method": "- มอก. 1479 - 2558\n(TIS 1479-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 1479 - 2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1479",
+     "family": "TIS 1479",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "8. เหล็กกล้าคาร์บอนรีดร้อน\nสำหรับโครงสร้างเชื่อมประกอบ\n(Hot-rolled flat steel for welded\nstructure)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "ส่วนประกอบทางเคมี\n(Chemical composition)\n- คาร์บอน\n0.046% ถึง 0.926% โดยน้ำหนัก\n(Carbon 0.046% to 0.926% by weight)\n- แมงกานีส\n0.201% ถึง 1.663% โดยน้ำหนัก\n(Manganese 0.201% to 1.663% by weight)\n- ฟอสฟอรัส\n0.0045% ถึง 0.071% โดยน้ำหนัก\n(Phosphorous0.0045% to 0.071% by weight)\n- กำมะถัน\n0.001 7% ถึง 0.056% โดย\nน้ำหนัก\n(Sulphur0.001 7% to 0.056% by\nweight)\n- ซิลิคอน\n0.117% ถึง 1.17% โดยน้ำหนัก\n(Silicon 0.117% to 1.17% by weight)\n- วาเนเดียม\n0.012% ถึง 0.333% โดยน้ำหนัก\n(Vanadium0.012% to 0.333% by\nweight)\n- ทองแดง\n0.017 2% ถึง 0.688% โดยน้ำหนัก\n(Copper 0.017 2% to 0.688% by weight)\n- นิกเกิล\n0.021% ถึง 2.99%โดยน้ำหนัก\n(Nickel 0.021% to 2.99% by weight)\n- โครเมียม\n0.024 7% ถึง 3.01%โดยน้ำหนัก\n(Chromium 0.024 7% to 3.01% by weight)",
+     "method": "- มอก. 1499 – 2563 อ้างถึง\nJIS G 1253 : 2002 และ\nJIS G 1253 : 2013\nAmendment 1\n(TIS 1499-2563 (2020) refer to\nJIS G 1253 : 2002 and\nJIS G 1253 : 2013 Amendment 1)",
+     "standards": [
+      {
+       "raw": "มอก. 1499 – 2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1499",
+     "family": "TIS 1499",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "8. เหล็กกล้าคาร์บอนรีดร้อน\nสำหรับโครงสร้างเชื่อมประกอบ (Hot-rolled flat steel for welded\nstructure)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition (Cont.))\n- โมลิบดีนัม\n0.002 2% ถึง 0.96% โดยน้ำหนัก\n(Molybdenum 0.002 2% to 0.96% by\nweight)\n- โบรอน\n0.000 15%ถึง 0.006 4%โดย\nน้ำหนัก\n(Boron 0.000 15% to 0.006 4% by weight)\n- สมมูลคาร์บอน\n(Carbon equivalent)\n- ส่วนประกอบที่ไวต่อการแตกร้าว\nจากการเชื่อม\n(Weld-crack sensitivity composition)",
+     "method": "- มอก. 1499 – 2563 อ้างถึง\nJIS G 1253 : 2002 และ\nJIS G 1253 : 2013\nAmendment 1\n(TIS 1499-2563 (2020) refer to\nJIS G 1253 : 2002 and\nJIS G 1253 : 2013 Amendment 1)",
+     "standards": [
+      {
+       "raw": "มอก. 1499 – 2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "สมบัติทางกล\n(Mechanical properties)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความเค้นครากบน\n(Upper Yield strength)\n- ความเค้นพิสูจน์สำหรับการยืดช่วง\nพลาสติก 0.2%\n(Proof stress, plastic extension)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 1499 – 2563 อ้างถึง\nมอก. 2172 เล่ม 1 – 2556\n(TIS 1499-2563 (2020) refer to\nTIS 2172 Part 1 - 2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 1499 – 2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1 – 2556 | TIS 2172 Part 1 - 2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "พลังงานที่ถูกดูดกลืนชาร์ปีเฉลี่ย ̅̅̅̅\n(Charpy absorbed energy)",
+     "method": "- มอก. 1499 – 2563 อ้างถึง\nมอก. 2582 เล่ม 1–2564\n(TIS 1499-2563 (2020) refer to\nTIS 2582 Part 1 - 2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 1499 – 2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2582 เล่ม 1–2564 | TIS 2582 Part 1 - 2564 (2021)",
+       "key": "TIS 2582-1",
+       "family": "TIS 2582",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "รูปร่างและมิติ\n(Shape and Dimensions)\n- ความหนา\n(Thickness)\n- ความกว้าง\n(Width)\n- ความยาว\n(Length)\n- ระยะเบี่ยงเบนของขอบโค้งที่ด้านเว้า\n(Camber)\n- ระยะเบี่ยงเบนของความราบ\n(Flatness)\n- ความไม่ได้ฉาก\n(Out of square)",
+     "method": "- มอก. 1499 – 2563 อ้างถึง\nมอก.2914-2561\n(TIS 1499-2563 (2020) refer to\nTIS 2914 - 2561 (2018))",
+     "standards": [
+      {
+       "raw": "มอก. 1499 – 2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.2914-2561 | TIS 2914 - 2561 (2018)",
+       "key": "TIS 2914",
+       "family": "TIS 2914",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "ลักษณะทั่วไป\n(Appearance)",
+     "method": "- มอก. 1499 - 2563\n(TIS 1499-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 1499 - 2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "เครื่องหมายและฉลาก\n(Marking and Labels)",
+     "method": "- มอก. 1499 - 2563\n(TIS 1499-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 1499 - 2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1499",
+     "family": "TIS 1499",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2582-1",
+     "family": "TIS 2582",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2914",
+     "family": "TIS 2914",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "9. เหล็กกล้าทรงแบนรีดร้อน\nสำหรับงานโครงสร้าง\nเครื่องจักรกล\n(Hot rolled flat carbon steel for\nmachine structure)",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "ส่วนประกอบทางเคมี\n(Chemical composition)\n- คาร์บอน\n0.046% ถึง 0.926% โดยน้ำหนัก\n(Carbon 0.046% to 0.926% by weight)\n- แมงกานีส\n0.201% ถึง 1.663% โดยน้ำหนัก\n(Manganese 0.201% to 1.663% by weight)\n- ฟอสฟอรัส\n0.004 5% ถึง 0.071% โดยน้ำหนัก\n(Phosphorous 0.004 5% to 0.071% by\nweight)\n- กำมะถัน\n0.001 7% ถึง 0.056% โดยน้ำหนัก\n(Sulphur 0.001 7% to 0.056% by weight)",
+     "method": "- มอก. 1501 – 2564 อ้างถึง\nJIS G 1253 : 2002 และ\nJIS G 1253 : 2013\nAmendment 1\n(TIS 1501-2564 (2021) refer to\nJIS G 1253 : 2002 and\nJIS G 1253 : 2013 Amendment 1)",
+     "standards": [
+      {
+       "raw": "มอก. 1501 – 2564 | TIS 1501-2564 (2021)",
+       "key": "TIS 1501",
+       "family": "TIS 1501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- นิกเกิล\n0.021% ถึง 2.99%โดยน้ำหนัก\n(Nickel 0.021% to 2.99% by weight)\n- โครเมียม\n0.024 7%ถึง 3.01%โดยน้ำหนัก\n(Chromium 0.024 7% to 3.01% by weight)\n- โมลิบดีนัม\n0.002 2%ถึง 0.96% โดยน้ำหนัก\n(Molybdenum 0.002 2% to 0.96% by\nweight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1501",
+     "family": "TIS 1501",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "9. เหล็กกล้าทรงแบนรีดร้อน\nสำหรับงานโครงสร้าง\nเครื่องจักรกล (Hot rolled flat carbon steel for\nmachine structure)",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "รูปร่างและมิติ\n(Shape and Dimensions)\n- ความหนา\n(Thickness)\n- ความกว้าง\n(Width)\n- ความยาว\n(Length)\n- ระยะเบี่ยงเบนของขอบโค้งที่ด้านเว้า\n(Camber)\n- ระยะเบี่ยงเบนของความราบ\n(Flatness)\n- ความไม่ได้ฉาก\n(Out of square)",
+     "method": "- มอก. 1501 – 2564 อ้างถึง\nมอก.2914 - 2561\n(TIS 1501-2564 (2021) refer to\nTIS 2914 – 2561 (2018))",
+     "standards": [
+      {
+       "raw": "มอก. 1501 – 2564 | TIS 1501-2564 (2021)",
+       "key": "TIS 1501",
+       "family": "TIS 1501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.2914 - 2561 | TIS 2914 – 2561 (2018)",
+       "key": "TIS 2914",
+       "family": "TIS 2914",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "ลักษณะทั่วไป\n(Appearance)",
+     "method": "- มอก. 1501 – 2564 อ้างถึง\nมอก.3106 - 2563\n(TIS 1501-2564 (2021) refer to\nTIS 3106 – 2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 1501 – 2564 | TIS 1501-2564 (2021)",
+       "key": "TIS 1501",
+       "family": "TIS 1501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.3106 - 2563 | TIS 3106 – 2563 (2020)",
+       "key": "TIS 3106",
+       "family": "TIS 3106",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "เครื่องหมายและฉลาก\n(Marking and Labels)",
+     "method": "- มอก. 1501 – 2564 อ้างถึง\nมอก.3106 - 2563\n(TIS 1501-2564 (2021) refer to\nTIS 3106 – 2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 1501 – 2564 | TIS 1501-2564 (2021)",
+       "key": "TIS 1501",
+       "family": "TIS 1501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.3106 - 2563 | TIS 3106 – 2563 (2020)",
+       "key": "TIS 3106",
+       "family": "TIS 3106",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1501",
+     "family": "TIS 1501",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2914",
+     "family": "TIS 2914",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 3106",
+     "family": "TIS 3106",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "10.เหล็กกล้าทรงแบนรีดร้อนที่\nต้านการกัดกร่อนในบรรยากาศ\nสำหรับงานโครงสร้างเชื่อม\nประกอบ\n(Hot-rolled atmospheric corrosion\nresisting flat steels for welded\nstructure)",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "ส่วนประกอบทางเคมี\n(Chemical composition)\n- คาร์บอน\n0.046% ถึง 0.926% โดยน้ำหนัก\n(Carbon 0.046% to 0.926% by weight)\n- แมงกานีส\n0.201% ถึง 1.663% โดยน้ำหนัก\n(Manganese 0.201% to 1.663% by weight)",
+     "method": "- มอก. 2982 – 2562 อ้างถึง\nJIS G 1253 : 2002 และ\nJIS G 1253 : 2013\nAmendment 1\n(TIS 2982-2562 (2019) refer to\nJIS G 1253 : 2002 and\nJIS G 1253 : 2013 Amendment 1)",
+     "standards": [
+      {
+       "raw": "มอก. 2982 – 2562 | TIS 2982-2562 (2019)",
+       "key": "TIS 2982",
+       "family": "TIS 2982",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2982",
+     "family": "TIS 2982",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "10.เหล็กกล้าทรงแบนรีดร้อนที่\nต้านการกัดกร่อนใน\nบรรยากาศสำหรับงาน\nโครงสร้างเชื่อมประกอบ (Hot-rolled atmospheric corrosion\nresisting flat steels for welded\nstructure)",
+   "page": 17,
+   "rows": [
+    {
+     "page": 17,
+     "parameter": "ส่วนประกอบทางเคมี\n(Chemical composition)\n- ฟอสฟอรัส\n0.004 5% ถึง 0.071% โดยน้ำหนัก\n(Phosphorous 0.004 5% to 0.071% by\nweight)\n- กำมะถัน\n0.001 7% ถึง 0.056% โดยน้ำหนัก\n(Sulphur 0.001 7% to 0.056% by weight)\n- ทองแดง\n0.017 2% ถึง 0.688% โดยน้ำหนัก\n(Copper 0.017 2% to 0.688% by weight)\n- นิกเกิล\n0.021% ถึง 2.99%โดยน้ำหนัก\n(Nickel 0.021% to 2.99% by weight)\n- โครเมียม\n0.024 7% ถึง 3.01%โดยน้ำหนัก\n(Chromium 0.024 7% to 3.01% by weight)\n- โมลิบดีนัม\n0.002 2% ถึง 0.96% โดยน้ำหนัก\n(Molybdenum 0.002 2% to 0.96% by weight)\n- วาเนเดียม\n0.012% ถึง 0.333% โดยน้ำหนัก\n(Vanadium 0.012% to 0.333% by weight)\n- โบรอน\n0.000 15%ถึง 0.006 4% โดยน้ำหนัก\n(Boron 0.000 15% to 0.006 4% by weight)\n- สมมูลคาร์บอน\n(Carbon equivalent)\n- ส่วนประกอบที่ไวต่อการแตกร้าว\nจากการเชื่อม\n(Weld-crack sensitivity composition)",
+     "method": "- มอก. 2982 – 2562 อ้างถึง\nJIS G 1253 : 2002 และ\nJIS G 1253 : 2013\nAmendment 1\n(TIS 2982-2562 (2019) refer to\nJIS G 1253 : 2002 and\nJIS G 1253 : 2013 Amendment 1)",
+     "standards": [
+      {
+       "raw": "มอก. 2982 – 2562 | TIS 2982-2562 (2019)",
+       "key": "TIS 2982",
+       "family": "TIS 2982",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002 | JIS G 1253 : 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2982",
+     "family": "TIS 2982",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "10. เหล็กกล้าทรงแบนรีดร้อนที่\nต้านการกัดกร่อนใน\nบรรยากาศสำหรับงาน\nโครงสร้างเชื่อมประกอบ (Hot-rolled atmospheric corrosion\nresisting flat steels for welded\nstructure)",
+   "page": 18,
+   "rows": [
+    {
+     "page": 18,
+     "parameter": "สมบัติทางกล\n(Mechanical properties)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความเค้นครากบน\n(Upper Yield strength)\n- ความเค้นพิสูจน์สำหรับการยืดช่วง\nพลาสติก 0.2%\n(Proof stress, plastic extension)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 2982 – 2562 อ้างถึง\nมอก. 2172 เล่ม 1 – 2556\n(TIS 2982-2562 (2019)) refer to\nTIS 2172 Part 1 - 2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2982 – 2562 | TIS 2982-2562 (2019)",
+       "key": "TIS 2982",
+       "family": "TIS 2982",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1 – 2556 | TIS 2172 Part 1 - 2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "พลังงานที่ถูกดูดกลืนชาร์ปีเฉลี่ย̅̅̅̅\n(Charpy absorbed energy )",
+     "method": "- มอก. 2982 – 2562 อ้างถึง\nมอก. 2582 เล่ม 1 – 2564\n(TIS 2982-2562 (2019) refer to\nTIS 2582 Part 1 - 2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 2982 – 2562 | TIS 2982-2562 (2019)",
+       "key": "TIS 2982",
+       "family": "TIS 2982",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2582 เล่ม 1 – 2564 | TIS 2582 Part 1 - 2564 (2021)",
+       "key": "TIS 2582-1",
+       "family": "TIS 2582",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "รูปร่างและมิติ\n(Shape and Dimensions)\n- ความหนา\n(Thickness)\n- ความกว้าง\n(Width)\n- ความยาว\n(Length)\n- ระยะเบี่ยงเบนของขอบโค้งที่ด้านเว้า\n(Camber)\n- ระยะเบี่ยงเบนของความราบ\n(Flatness)\n- ความไม่ได้ฉาก\n(Out of square)",
+     "method": "- มอก. 2982 – 2562 อ้างถึง\nมอก. 2914 - 2561\n(TIS 2982-2562 (2019) refer to\nTIS 2914-2561 (2018))",
+     "standards": [
+      {
+       "raw": "มอก. 2982 – 2562 | TIS 2982-2562 (2019)",
+       "key": "TIS 2982",
+       "family": "TIS 2982",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2914 - 2561 | TIS 2914-2561 (2018)",
+       "key": "TIS 2914",
+       "family": "TIS 2914",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2982",
+     "family": "TIS 2982",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2582-1",
+     "family": "TIS 2582",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2914",
+     "family": "TIS 2914",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "10. เหล็กกล้าทรงแบนรีดร้อนที่\nต้านการกัดกร่อนในบรรยากาศ\nสำหรับงานโครงสร้างเชื่อม\nประกอบ (Hot-rolled atmospheric corrosion\nresisting flat steels for welded\nStructure)",
+   "page": 19,
+   "rows": [
+    {
+     "page": 19,
+     "parameter": "ลักษณะทั่วไป\n(Appearance)",
+     "method": "- มอก. 2982 - 2562\n(TIS 2982-2562 (2019))",
+     "standards": [
+      {
+       "raw": "มอก. 2982 - 2562 | TIS 2982-2562 (2019)",
+       "key": "TIS 2982",
+       "family": "TIS 2982",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "เครื่องหมายและฉลาก\n(Marking and Labels)",
+     "method": "- มอก. 2982 - 2562\n(TIS 2982-2562 (2019))",
+     "standards": [
+      {
+       "raw": "มอก. 2982 - 2562 | TIS 2982-2562 (2019)",
+       "key": "TIS 2982",
+       "family": "TIS 2982",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2982",
+     "family": "TIS 2982",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "11. เหล็กกล้าทรงแบน\n(Flat steel)",
+   "page": 19,
+   "rows": [
+    {
+     "page": 19,
+     "parameter": "รูปร่างและมิติ\n(Shape and Dimensions)\n- ความหนา\n(Thickness)\n- ความกว้าง\n(Width)\n- ความยาว\n(Length)\n- ระยะเบี่ยงเบนของขอบโค้งที่ด้านเว้า\n(Camber)\n- ระยะเบี่ยงเบนของความราบ\n(Flatness)\n- ความไม่ได้ฉาก\n(Out of square)",
+     "method": "- มอก. 2914 - 2561\n(TIS 2914-2561 (2018))",
+     "standards": [
+      {
+       "raw": "มอก. 2914 - 2561 | TIS 2914-2561 (2018)",
+       "key": "TIS 2914",
+       "family": "TIS 2914",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2914",
+     "family": "TIS 2914",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "12. เหล็กกล้าทรงแบนรีดร้อน\n(Hot-rolled flat steel)",
+   "page": 19,
+   "rows": [
+    {
+     "page": 19,
+     "parameter": "ลักษณะทั่วไป\n(Appearance)",
+     "method": "- มอก. 3106 - 2563\n(TIS 3106-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 3106 - 2563 | TIS 3106-2563 (2020)",
+       "key": "TIS 3106",
+       "family": "TIS 3106",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "เครื่องหมายและฉลาก\n(Marking and Labels)",
+     "method": "- มอก. 3106 - 2563\n(TIS 3106-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 3106 - 2563 | TIS 3106-2563 (2020)",
+       "key": "TIS 3106",
+       "family": "TIS 3106",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3106",
+     "family": "TIS 3106",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กกล้าทรงแบนรีดร้อน\nสำหรับงานทั่วไปและงาน\nดึงขึ้นรูป\n(Hot-rolled flat steel of commercial\nand drawing qualities)",
+   "page": 20,
+   "rows": [
+    {
+     "page": 20,
+     "parameter": "รูปร่างและมิติ\n(Shape and Dimensions)\n- ความหนา\n(Thickness)\n- ความกว้าง\n(Width)\n- ความยาว\n(Length)\n- ระยะเบี่ยงเบนของขอบโค้งที่ด้านเว้า\n(Camber)\n- ระยะเบี่ยงเบนของความราบ\n(Flatness)\n- ความไม่ได้ฉาก\n(Out of square)",
+     "method": "- มอก. 528 – 2560\n(TIS 528-2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก. 528 – 2560 | TIS 528-2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "ลักษณะทั่วไป\n(Appearance)",
+     "method": "- มอก. 528 – 2560\n(TIS 528-2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก. 528 – 2560 | TIS 528-2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "เครื่องหมายและฉลาก\n(Marking and Labels)",
+     "method": "- มอก. 528 – 2560\n(TIS 528-2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก. 528 – 2560 | TIS 528-2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 528",
+     "family": "TIS 528",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กกล้าทรงแบนรีดร้อน\nสำหรับงานโครงสร้างทั่วไป\n(Hot rolled flat steel for general\nstructure)",
+   "page": 20,
+   "rows": [
+    {
+     "page": 20,
+     "parameter": "รูปร่างและมิติ\n(Shape and Dimensions)\n- ความหนา\n(Thickness)\n- ความกว้าง\n(Width)\n- ความยาว\n(Length)\n- ระยะเบี่ยงเบนของขอบโค้งที่ด้านเว้า\n(Camber)\n- ระยะเบี่ยงเบนของความราบ\n(Flatness)\n- ความไม่ได้ฉาก\n(Out of square)",
+     "method": "- มอก. 1479 - 2558\n(TIS 1479-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 1479 - 2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "ลักษณะทั่วไป\n(Appearance)",
+     "method": "- มอก. 1479 - 2558\n(TIS 1479-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 1479 - 2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "เครื่องหมายและฉลาก\n(Marking and Labels)",
+     "method": "- มอก. 1479 - 2558\n(TIS 1479-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 1479 - 2558 | TIS 1479-2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1479",
+     "family": "TIS 1479",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. เหล็กกล้าคาร์บอนรีดร้อน\nสำหรับโครงสร้างเชื่อมประกอบ\n(Hot-rolled flat steel for welded\nstructure)",
+   "page": 21,
+   "rows": [
+    {
+     "page": 21,
+     "parameter": "รูปร่างและมิติ\n(Shape and Dimensions)\n- ความหนา\n(Thickness)\n- ความกว้าง\n(Width)\n- ความยาว\n(Length)\n- ระยะเบี่ยงเบนของขอบโค้งที่ด้านเว้า\n(Camber)\n- ระยะเบี่ยงเบนของความราบ\n(Flatness)\n- ความไม่ได้ฉาก\n(Out of square)",
+     "method": "- มอก. 1499 – 2563 อ้างถึง\nมอก.2914-2561\n(TIS 1499-2563 (2020) refer to\nTIS 2914 - 2561 (2018))",
+     "standards": [
+      {
+       "raw": "มอก. 1499 – 2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.2914-2561 | TIS 2914 - 2561 (2018)",
+       "key": "TIS 2914",
+       "family": "TIS 2914",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "ลักษณะทั่วไป\n(Appearance)",
+     "method": "- มอก. 1499 - 2563\n(TIS 1499-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 1499 - 2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "เครื่องหมายและฉลาก\n(Marking and Labels)",
+     "method": "- มอก. 1499 - 2563\n(TIS 1499-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 1499 - 2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1499",
+     "family": "TIS 1499",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2914",
+     "family": "TIS 2914",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กกล้าทรงแบนรีดร้อน\nสำหรับงานโครงสร้าง\nเครื่องจักรกล\n(Hot rolled flat carbon steel for\nmachine structure)",
+   "page": 21,
+   "rows": [
+    {
+     "page": 21,
+     "parameter": "รูปร่างและมิติ\n(Shape and Dimensions)\n- ความหนา\n(Thickness)\n- ความกว้าง\n(Width)\n- ความยาว\n(Length)",
+     "method": "- มอก. 1501 – 2564 อ้างถึง\nมอก.2914 - 2561\n(TIS 1501-2564 (2021) refer to\nTIS 2914 – 2561 (2018))",
+     "standards": [
+      {
+       "raw": "มอก. 1501 – 2564 | TIS 1501-2564 (2021)",
+       "key": "TIS 1501",
+       "family": "TIS 1501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.2914 - 2561 | TIS 2914 – 2561 (2018)",
+       "key": "TIS 2914",
+       "family": "TIS 2914",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1501",
+     "family": "TIS 1501",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2914",
+     "family": "TIS 2914",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กกล้าทรงแบนรีดร้อน\nสำหรับงานโครงสร้าง\nเครื่องจักรกล (Hot rolled flat carbon steel for\nmachine structure)",
+   "page": 22,
+   "rows": [
+    {
+     "page": 22,
+     "parameter": "รูปร่างและมิติ (ต่อ)\n(Shape and Dimensions (Cont.))\n- ระยะเบี่ยงเบนของขอบโค้งที่ด้านเว้า\n(Camber)\n- ระยะเบี่ยงเบนของความราบ\n(Flatness)\n- ความไม่ได้ฉาก\n(Out of square)",
+     "method": "- มอก. 1501 – 2564 อ้างถึง\nมอก.2914 - 2561\n(TIS 1501-2564 (2021) refer to\nTIS 2914 – 2561 (2018))",
+     "standards": [
+      {
+       "raw": "มอก. 1501 – 2564 | TIS 1501-2564 (2021)",
+       "key": "TIS 1501",
+       "family": "TIS 1501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.2914 - 2561 | TIS 2914 – 2561 (2018)",
+       "key": "TIS 2914",
+       "family": "TIS 2914",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "ลักษณะทั่วไป\n(Appearance)",
+     "method": "- มอก. 1501 – 2564 อ้างถึง\nมอก.3106 - 2563\n(TIS 1501-2564 (2021) refer to\nTIS 3106 – 2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 1501 – 2564 | TIS 1501-2564 (2021)",
+       "key": "TIS 1501",
+       "family": "TIS 1501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.3106 - 2563 | TIS 3106 – 2563 (2020)",
+       "key": "TIS 3106",
+       "family": "TIS 3106",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "เครื่องหมายและฉลาก\n(Marking and Labels)",
+     "method": "- มอก. 1501 – 2564 อ้างถึง\nมอก.3106 - 2563\n(TIS 1501-2564 (2021) refer to\nTIS 3106 – 2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 1501 – 2564 | TIS 1501-2564 (2021)",
+       "key": "TIS 1501",
+       "family": "TIS 1501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.3106 - 2563 | TIS 3106 – 2563 (2020)",
+       "key": "TIS 3106",
+       "family": "TIS 3106",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1501",
+     "family": "TIS 1501",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2914",
+     "family": "TIS 2914",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 3106",
+     "family": "TIS 3106",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. เหล็กกล้าทรงแบนรีดร้อนที่\nต้านการกัดกร่อนในบรรยากาศ\nสำหรับงานโครงสร้างเชื่อม\nประกอบ\n(Hot-rolled atmospheric corrosion\nresisting flat steels for welded\nstructure)",
+   "page": 22,
+   "rows": [
+    {
+     "page": 22,
+     "parameter": "รูปร่างและมิติ\n(Shape and Dimensions)\n- ความหนา\n(Thickness)\n- ความกว้าง\n(Width)\n- ความยาว\n(Length)\n- ระยะเบี่ยงเบนของขอบโค้งที่ด้านเว้า\n(Camber)\n- ระยะเบี่ยงเบนของความราบ\n(Flatness)\n- ความไม่ได้ฉาก\n(Out of square)",
+     "method": "- มอก. 2982 – 2562 อ้างถึง\nมอก. 2914 - 2561\n(TIS 2982-2562 (2019) refer to\nTIS 2914-2561 (2018))",
+     "standards": [
+      {
+       "raw": "มอก. 2982 – 2562 | TIS 2982-2562 (2019)",
+       "key": "TIS 2982",
+       "family": "TIS 2982",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2914 - 2561 | TIS 2914-2561 (2018)",
+       "key": "TIS 2914",
+       "family": "TIS 2914",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2982",
+     "family": "TIS 2982",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2914",
+     "family": "TIS 2914",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. เหล็กกล้าทรงแบนรีดร้อนที่\nต้านการกัดกร่อนในบรรยากาศ\nสำหรับงานโครงสร้างเชื่อม\nประกอบ (Hot-rolled atmospheric corrosion\nresisting flat steels for welded\nstructure)",
+   "page": 23,
+   "rows": [
+    {
+     "page": 23,
+     "parameter": "ลักษณะทั่วไป\n(Appearance)",
+     "method": "- มอก. 2982 - 2562\n(TIS 2982-2562 (2019))",
+     "standards": [
+      {
+       "raw": "มอก. 2982 - 2562 | TIS 2982-2562 (2019)",
+       "key": "TIS 2982",
+       "family": "TIS 2982",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "เครื่องหมายและฉลาก\n(Marking and Labels)",
+     "method": "- มอก. 2982 - 2562\n(TIS 2982-2562 (2019))",
+     "standards": [
+      {
+       "raw": "มอก. 2982 - 2562 | TIS 2982-2562 (2019)",
+       "key": "TIS 2982",
+       "family": "TIS 2982",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2982",
+     "family": "TIS 2982",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. เหล็กกล้าทรงแบน\n(Flat steel)",
+   "page": 23,
+   "rows": [
+    {
+     "page": 23,
+     "parameter": "รูปร่างและมิติ\n(Shape and Dimensions)\n- ความหนา\n(Thickness)\n- ความกว้าง\n(Width)\n- ความยาว\n(Length)\n- ระยะเบี่ยงเบนของขอบโค้งที่ด้านเว้า\n(Camber)\n- ระยะเบี่ยงเบนของความราบ\n(Flatness)\n- ความไม่ได้ฉาก\n(Out of square)",
+     "method": "- มอก. 2914 - 2561\n(TIS 2914-2561 (2018))",
+     "standards": [
+      {
+       "raw": "มอก. 2914 - 2561 | TIS 2914-2561 (2018)",
+       "key": "TIS 2914",
+       "family": "TIS 2914",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2914",
+     "family": "TIS 2914",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "7. เหล็กกล้าทรงแบนรีดร้อน\n(Hot-rolled flat steel)",
+   "page": 23,
+   "rows": [
+    {
+     "page": 23,
+     "parameter": "ลักษณะทั่วไป\n(Appearance)",
+     "method": "- มอก. 3106 - 2563\n(TIS 3106-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 3106 - 2563 | TIS 3106-2563 (2020)",
+       "key": "TIS 3106",
+       "family": "TIS 3106",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "เครื่องหมายและฉลาก\n(Marking and Labels)",
+     "method": "- มอก. 3106 - 2563\n(TIS 3106-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 3106 - 2563 | TIS 3106-2563 (2020)",
+       "key": "TIS 3106",
+       "family": "TIS 3106",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3106",
+     "family": "TIS 3106",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

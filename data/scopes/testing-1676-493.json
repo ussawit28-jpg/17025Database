@@ -1,0 +1,127 @@
+{
+ "id": 493,
+ "type": "testing",
+ "accreditation_no": "1676",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_273/TWmLwTyMyW-date_time20260226_030234.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_273/TWmLwTyMyW-date_time20260226_030234.pdf",
+  "sha256": "e0eaa6b3d3819c681e915193f2b38eefeae60cf0cd38236d642801fc3283ed03",
+  "bytes": 184314
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0052",
+  "accreditation_no": "1676",
+  "issue_no": "3",
+  "valid_from": "22 ธันวาคม พ.ศ. 2568",
+  "valid_to": "18 ธันวาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาวัสดุ และอุปกรณ์ทางการแพทย์ (medical materials and medical devices field)",
+   "product": "1. Spectacle lens",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Luminous Transmittance\nTv > 80%",
+     "method": "- ISO 8980-3 : 2022",
+     "standards": [
+      {
+       "raw": "ISO 8980-3 : 2022",
+       "key": "ISO 8980-3",
+       "family": "ISO 8980",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Impact resistance",
+     "method": "- US FDA 21CFR801.410",
+     "standards": [
+      {
+       "raw": "21CFR801.410",
+       "key": "CFR 801.410",
+       "family": "CFR 801",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Mechanical strength\n• Lens fracture\n• Lens deformation\n• Lens weight",
+     "method": "- ISO 14889 : 2025",
+     "standards": [
+      {
+       "raw": "ISO 14889 : 2025",
+       "key": "ISO 14889",
+       "family": "ISO 14889",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8980-3",
+     "family": "ISO 8980",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 801.410",
+     "family": "CFR 801",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 14889",
+     "family": "ISO 14889",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุ และอุปกรณ์ทางการแพทย์ (medical materials and medical devices field)",
+   "product": "2. Spectacle lens :\nsingle-vision spherical\nfinished lenses",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Opthamic\nBack vertex spherical lens power\n(-)8.00 to (+)8.00",
+     "method": "- ISO 8980-1 : 2017\nrefer to ISO 8598-1 : 2014",
+     "standards": [
+      {
+       "raw": "ISO 8980-1 : 2017",
+       "key": "ISO 8980-1",
+       "family": "ISO 8980",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 8598-1 : 2014",
+       "key": "ISO 8598-1",
+       "family": "ISO 8598",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8980-1",
+     "family": "ISO 8980",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 8598-1",
+     "family": "ISO 8598",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

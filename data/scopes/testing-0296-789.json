@@ -1,0 +1,100 @@
+{
+ "id": 789,
+ "type": "testing",
+ "accreditation_no": "0296",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_085/MxWFozStHm-date_time20251201_111224.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_085/MxWFozStHm-date_time20251201_111224.pdf",
+  "sha256": "1738f6156c807c52d06842aa55f51a8e02d213ddfc623837f6519a841365f2ef",
+  "bytes": 115559
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0045",
+  "accreditation_no": "0296",
+  "issue_no": "4",
+  "valid_from": "27 ตุลาคม พ.ศ. 2568",
+  "valid_to": "7 พฤษภาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (chemical field)",
+   "product": "1. surface treatment chemicals\n• zinc phosphate",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Lead\n2.0 mg/kg to 50.0 mg/kg sample",
+     "method": "- TM-Pb, Cd-01 based on\nIEC 62321-5: 2013 by ICP",
+     "standards": [
+      {
+       "raw": "IEC 62321-5: 2013",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Cadmium\n2.0 mg/kg to 50.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Total chromium\n2.0 mg/kg to 50.0 mg/kg sample",
+     "method": "- TM-Total Cr-01 based on\nIEC 62321-5: 2013 by ICP",
+     "standards": [
+      {
+       "raw": "IEC 62321-5: 2013",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62321-5",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (chemical field)",
+   "product": "2. coating on substrate",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Thickness\n10 µm to 120 µm",
+     "method": "- TM-Thickness-01 based on\nASTM B487-2020",
+     "standards": [
+      {
+       "raw": "ASTM B487-2020",
+       "key": "ASTM B487",
+       "family": "ASTM B487",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM B487",
+     "family": "ASTM B487",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

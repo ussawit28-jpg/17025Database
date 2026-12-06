@@ -1,0 +1,196 @@
+{
+ "id": 973,
+ "type": "calibration",
+ "accreditation_no": "0492",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-038/IYMyjhcuzF-date_time20240903_080948..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-038/IYMyjhcuzF-date_time20240903_080948..pdf",
+  "sha256": "31172a25befcfbb867c569f3ba598f2bd630ec30ba6bca322af0ea4626f71e54",
+  "bytes": 163264
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0202",
+  "accreditation_no": "0492",
+  "issue_no": "1",
+  "valid_from": "23 กรกฎาคม พ.ศ.2567",
+  "valid_to": "22 กรกฎาคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "เคมี (Chemical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Gas detector\nIsobutane in air\n0.75 cmol/mol\n50 % LEL\nGas mixture in nitrogen\nHydrogen sulfide\n25 µmol/mol\nMethane\n2.2 cmol/mol\n50 % LEL\nOxygen\n18 cmol/mol",
+     "cmc": "0.012 cmol/mol\n0.75 % LEL\n1.3 µmol/mol\n0.066 cmol/mol\n1.5 % LEL\n0.27 cmol/mol",
+     "method": "Comparison with\ncertified reference\nmaterial (CRM)",
+     "lines": [
+      [
+       "Gas detector",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Isobutane in air",
+       "",
+       "certified reference"
+      ],
+      [
+       "0.75 cmol/mol",
+       "0.012 cmol/mol",
+       "material (CRM)"
+      ],
+      [
+       "50 % LEL",
+       "0.75 % LEL",
+       ""
+      ],
+      [
+       "Gas mixture in nitrogen",
+       "",
+       ""
+      ],
+      [
+       "Hydrogen sulfide",
+       "",
+       ""
+      ],
+      [
+       "25 µmol/mol",
+       "1.3 µmol/mol",
+       ""
+      ],
+      [
+       "Methane",
+       "",
+       ""
+      ],
+      [
+       "2.2 cmol/mol",
+       "0.066 cmol/mol",
+       ""
+      ],
+      [
+       "50 % LEL",
+       "1.5 % LEL",
+       ""
+      ],
+      [
+       "Oxygen",
+       "",
+       ""
+      ],
+      [
+       "18 cmol/mol",
+       "0.27 cmol/mol",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\ncertified reference\nmaterial (CRM)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Gas detector\nIsobutane in air\n0.75 cmol/mol\n50 % LEL\nGas mixture in nitrogen\nHydrogen sulfide\n25 µmol/mol\nMethane\n2.2 cmol/mol\n50 % LEL\nOxygen\n18 cmol/mol",
+     "cmc": "0.012 cmol/mol\n0.75 % LEL\n1.3 µmol/mol\n0.088 cmol/mol\n2.0 % LEL\n0.27 cmol/mol",
+     "method": "Comparison with\ncertified reference\nmaterial (CRM)",
+     "lines": [
+      [
+       "Gas detector",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Isobutane in air",
+       "",
+       "certified reference"
+      ],
+      [
+       "0.75 cmol/mol",
+       "0.012 cmol/mol",
+       "material (CRM)"
+      ],
+      [
+       "50 % LEL",
+       "0.75 % LEL",
+       ""
+      ],
+      [
+       "Gas mixture in nitrogen",
+       "",
+       ""
+      ],
+      [
+       "Hydrogen sulfide",
+       "",
+       ""
+      ],
+      [
+       "25 µmol/mol",
+       "1.3 µmol/mol",
+       ""
+      ],
+      [
+       "Methane",
+       "",
+       ""
+      ],
+      [
+       "2.2 cmol/mol",
+       "0.088 cmol/mol",
+       ""
+      ],
+      [
+       "50 % LEL",
+       "2.0 % LEL",
+       ""
+      ],
+      [
+       "Oxygen",
+       "",
+       ""
+      ],
+      [
+       "18 cmol/mol",
+       "0.27 cmol/mol",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\ncertified reference\nmaterial (CRM)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

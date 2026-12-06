@@ -1,0 +1,664 @@
+{
+ "id": 781,
+ "type": "calibration",
+ "accreditation_no": "0010",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-66-330/ulR6QGHYs2-date_time20231127_031144..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-66-330/ulR6QGHYs2-date_time20231127_031144..pdf",
+  "sha256": "46b6e4de478796f04ef90299031786f58014fde026e134b38d6f9e452dc91bbe",
+  "bytes": 208373
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 7,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0031",
+  "accreditation_no": "0010",
+  "issue_no": "3",
+  "valid_from": "17 พฤศจิกายน พ.ศ. 2566",
+  "valid_to": "29 กันยายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 7,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.ไฟฟ้า (1. Electrical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Generating instrument\nDC resistance\n2-Wire\n0 Ω to < 2 Ω\n2 Ω to < 20 Ω\n20 Ω to < 200 Ω\n200 Ω to < 2 kΩ\n2 kΩ to < 20 kΩ\n20 kΩ to < 200 kΩ\n200 kΩ to < 2 MΩ\n2 MΩ to < 20 MΩ\n4-Wire\n0 Ω to < 2 Ω\n2 Ω to < 20 Ω\n20 Ω to < 200 Ω\n200 Ω to < 2 kΩ\n2 kΩ to < 20 kΩ\n20 kΩ to 200 kΩ",
+     "cmc": "0.30 mΩ/Ω + 10 µΩ\n20 µΩ/Ω + 20 µΩ\n10 µΩ/Ω + 60 µΩ\n10 µΩ/Ω + 6.0 mΩ\n10 µΩ/Ω + 10 mΩ\n10 µΩ/Ω + 60 mΩ\n11 µΩ/Ω + 6.0 Ω\n25 µΩ/Ω + 0.12 kΩ\n25 µΩ/Ω + 8.0 µΩ\n15 µΩ/Ω + 20 µΩ\n10 µΩ/Ω + 60 µΩ\n10 µΩ/Ω + 6.0 mΩ\n10 µΩ/Ω + 10 mΩ\n10 µΩ/Ω + 60 mΩ",
+     "method": "Direct measurement with\nDC resistance standard",
+     "lines": [
+      [
+       "Generating instrument",
+       "",
+       ""
+      ],
+      [
+       "DC resistance",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "2-Wire",
+       "",
+       "DC resistance standard"
+      ],
+      [
+       "0 Ω to < 2 Ω",
+       "0.30 mΩ/Ω + 10 µΩ",
+       ""
+      ],
+      [
+       "2 Ω to < 20 Ω",
+       "20 µΩ/Ω + 20 µΩ",
+       ""
+      ],
+      [
+       "20 Ω to < 200 Ω",
+       "10 µΩ/Ω + 60 µΩ",
+       ""
+      ],
+      [
+       "200 Ω to < 2 kΩ",
+       "10 µΩ/Ω + 6.0 mΩ",
+       ""
+      ],
+      [
+       "2 kΩ to < 20 kΩ",
+       "10 µΩ/Ω + 10 mΩ",
+       ""
+      ],
+      [
+       "20 kΩ to < 200 kΩ",
+       "10 µΩ/Ω + 60 mΩ",
+       ""
+      ],
+      [
+       "200 kΩ to < 2 MΩ",
+       "11 µΩ/Ω + 6.0 Ω",
+       ""
+      ],
+      [
+       "2 MΩ to < 20 MΩ",
+       "25 µΩ/Ω + 0.12 kΩ",
+       ""
+      ],
+      [
+       "4-Wire",
+       "",
+       ""
+      ],
+      [
+       "0 Ω to < 2 Ω",
+       "25 µΩ/Ω + 8.0 µΩ",
+       ""
+      ],
+      [
+       "2 Ω to < 20 Ω",
+       "15 µΩ/Ω + 20 µΩ",
+       ""
+      ],
+      [
+       "20 Ω to < 200 Ω",
+       "10 µΩ/Ω + 60 µΩ",
+       ""
+      ],
+      [
+       "200 Ω to < 2 kΩ",
+       "10 µΩ/Ω + 6.0 mΩ",
+       ""
+      ],
+      [
+       "2 kΩ to < 20 kΩ",
+       "10 µΩ/Ω + 10 mΩ",
+       ""
+      ],
+      [
+       "20 kΩ to 200 kΩ",
+       "10 µΩ/Ω + 60 mΩ",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nDC resistance standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Generating instrument\nDC voltage\n0 mV to < 200 mV\n200 mV to < 2 V\n2 V to < 20 V\n20 V to < 200 V\n200 V to < 1 000 V\nDC current\n0 µA to < 200 µA\n200 µA to < 2 mA\n2 mA to < 20 mA\n20 mA to < 200 mA\n200 mA to < 2 A\n2 A to 20 A",
+     "cmc": "7.0 µV/V + 2.0 µV\n4.1 µV/V + 6.0 µV\n5.0 µV/V + 8.0 µV\n7.0 µV/V + 50 µV\n7.0 µV/V + 0.60 mV\n15 µA/A + 0.50 nA\n14 µA/A + 8.0 nA\n17 µA/A + 50 nA\n17 µA/A + 50 nA\n17 µA/A + 50 µA\n20 µA/A + 50 µA",
+     "method": "Direct measurement with\nDC voltage standard\nDirect measurement with\nDC current standard",
+     "lines": [
+      [
+       "Generating instrument",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "DC voltage",
+       "",
+       "DC voltage standard"
+      ],
+      [
+       "0 mV to < 200 mV",
+       "7.0 µV/V + 2.0 µV",
+       ""
+      ],
+      [
+       "200 mV to < 2 V",
+       "4.1 µV/V + 6.0 µV",
+       ""
+      ],
+      [
+       "2 V to < 20 V",
+       "5.0 µV/V + 8.0 µV",
+       ""
+      ],
+      [
+       "20 V to < 200 V",
+       "7.0 µV/V + 50 µV",
+       ""
+      ],
+      [
+       "200 V to < 1 000 V",
+       "7.0 µV/V + 0.60 mV",
+       ""
+      ],
+      [
+       "DC current",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "0 µA to < 200 µA",
+       "15 µA/A + 0.50 nA",
+       "DC current standard"
+      ],
+      [
+       "200 µA to < 2 mA",
+       "14 µA/A + 8.0 nA",
+       ""
+      ],
+      [
+       "2 mA to < 20 mA",
+       "17 µA/A + 50 nA",
+       ""
+      ],
+      [
+       "20 mA to < 200 mA",
+       "17 µA/A + 50 nA",
+       ""
+      ],
+      [
+       "200 mA to < 2 A",
+       "17 µA/A + 50 µA",
+       ""
+      ],
+      [
+       "2 A to 20 A",
+       "20 µA/A + 50 µA",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nDC voltage standard\nDirect measurement with\nDC current standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Measuring instrument\nDC resistance\n2-Wire\n0 Ω to < 11 Ω\n11 Ω to < 110 Ω\n0.11 kΩ to < 1.1 kΩ\n1.1 kΩ to < 11 kΩ\n11 kΩ to < 110 kΩ\n0.11 MΩ to < 1.1 MΩ\n1.1 MΩ to < 11 MΩ\n4-Wire\n0 Ω to < 11 Ω\n11 Ω to < 110 Ω\n0.11 Ω to < 1.1 kΩ\n1.1 kΩ to < 11 kΩ\n11 kΩ to < 110 kΩ",
+     "cmc": "0.50 mΩ/Ω + 7.0 mΩ\n73 µΩ/Ω + 8.0 mΩ\n35 µΩ/Ω + 9.0 mΩ\n35 µΩ/Ω + 30 mΩ\n35 µΩ/Ω + 0.25 Ω\n40 µΩ/Ω + 2.5 Ω\n0.15 mΩ/Ω + 60 Ω\n0.20 mΩ/Ω + 1.2 mΩ\n37 µΩ/Ω + 2.0 mΩ\n33 µΩ/Ω + 2.5 mΩ\n33 µΩ/Ω + 25 mΩ\n33 µΩ/Ω + 0.25 Ω",
+     "method": "EURAMET cg-15",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "DC resistance",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "2-Wire",
+       "",
+       ""
+      ],
+      [
+       "0 Ω to < 11 Ω",
+       "0.50 mΩ/Ω + 7.0 mΩ",
+       ""
+      ],
+      [
+       "11 Ω to < 110 Ω",
+       "73 µΩ/Ω + 8.0 mΩ",
+       ""
+      ],
+      [
+       "0.11 kΩ to < 1.1 kΩ",
+       "35 µΩ/Ω + 9.0 mΩ",
+       ""
+      ],
+      [
+       "1.1 kΩ to < 11 kΩ",
+       "35 µΩ/Ω + 30 mΩ",
+       ""
+      ],
+      [
+       "11 kΩ to < 110 kΩ",
+       "35 µΩ/Ω + 0.25 Ω",
+       ""
+      ],
+      [
+       "0.11 MΩ to < 1.1 MΩ",
+       "40 µΩ/Ω + 2.5 Ω",
+       ""
+      ],
+      [
+       "1.1 MΩ to < 11 MΩ",
+       "0.15 mΩ/Ω + 60 Ω",
+       ""
+      ],
+      [
+       "4-Wire",
+       "",
+       ""
+      ],
+      [
+       "0 Ω to < 11 Ω",
+       "0.20 mΩ/Ω + 1.2 mΩ",
+       ""
+      ],
+      [
+       "11 Ω to < 110 Ω",
+       "37 µΩ/Ω + 2.0 mΩ",
+       ""
+      ],
+      [
+       "0.11 Ω to < 1.1 kΩ",
+       "33 µΩ/Ω + 2.5 mΩ",
+       ""
+      ],
+      [
+       "1.1 kΩ to < 11 kΩ",
+       "33 µΩ/Ω + 25 mΩ",
+       ""
+      ],
+      [
+       "11 kΩ to < 110 kΩ",
+       "33 µΩ/Ω + 0.25 Ω",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Measuring instrument\nDC voltage\n0 mV to < 330 mV\n0.33 V to < 3.3 V\n3.3 V to < 33 V\n33 V to < 330 V\n330 V to < 1 000 V\nAC voltage\n@ 50 Hz to 1 kHz\n3 mV to < 33 mV\n33 mV to < 330 mV\n0.33 V to < 3.3 V\n3.3 V to < 33 V\n33 V to < 330 V\n330 V to < 1 000 V",
+     "cmc": "100 µV/V + 2.0 µV\n13 µV/V + 7.0 µV\n15 µV/V + 25 µV\n21 µV/V + 0.20 mV\n21 µV/V + 2.0 mV\n2.0 mV/V + 0.40 mV\n0.20 mV/V + 0.40 mV\n0.20 mV/V + 0.40 mV\n0.20 mV/V + 0.80 mV\n0.22 mV/V + 3.0 mV\n0.35 mV/V + 12 mV",
+     "method": "EURAMET cg-15\nEURAMET cg-15",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "DC voltage",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "0 mV to < 330 mV",
+       "100 µV/V + 2.0 µV",
+       ""
+      ],
+      [
+       "0.33 V to < 3.3 V",
+       "13 µV/V + 7.0 µV",
+       ""
+      ],
+      [
+       "3.3 V to < 33 V",
+       "15 µV/V + 25 µV",
+       ""
+      ],
+      [
+       "33 V to < 330 V",
+       "21 µV/V + 0.20 mV",
+       ""
+      ],
+      [
+       "330 V to < 1 000 V",
+       "21 µV/V + 2.0 mV",
+       ""
+      ],
+      [
+       "AC voltage",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "@ 50 Hz to 1 kHz",
+       "",
+       ""
+      ],
+      [
+       "3 mV to < 33 mV",
+       "2.0 mV/V + 0.40 mV",
+       ""
+      ],
+      [
+       "33 mV to < 330 mV",
+       "0.20 mV/V + 0.40 mV",
+       ""
+      ],
+      [
+       "0.33 V to < 3.3 V",
+       "0.20 mV/V + 0.40 mV",
+       ""
+      ],
+      [
+       "3.3 V to < 33 V",
+       "0.20 mV/V + 0.80 mV",
+       ""
+      ],
+      [
+       "33 V to < 330 V",
+       "0.22 mV/V + 3.0 mV",
+       ""
+      ],
+      [
+       "330 V to < 1 000 V",
+       "0.35 mV/V + 12 mV",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Measuring instrument\nDC current\n0.33 mA to < 3.3 mA\n3.3 mA to < 33 mA\n33 mA to < 330 mA\n330 mA to < 1.1 A\n1.1 A to 2 A\nAC current\n@ 50 Hz to 1 kHz\n0.33 mA to < 3.3 mA\n3.3 mA to < 33 mA\n33 mA to < 330 mA\n330 mA to < 1.1 A\n1.1 A to 2 A",
+     "cmc": "0.12 mA/A + 60 nA\n0.12 mA/A + 0.30 µA\n0.12 mA/A + 3.0 µA\n0.25 mA/A + 50 µA\n0.50 mA/A + 50 µA\n5.0 mA/A + 6.0 µA\n2.0 mA/A + 7.0 µA\n0.50 mA/A + 25 µA\n0.60 mA/A + 0.12 mA\n0.70 mA/A + 0.13 mA",
+     "method": "EURAMET cg-15\nEURAMET cg-15",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "DC current",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "0.33 mA to < 3.3 mA",
+       "0.12 mA/A + 60 nA",
+       ""
+      ],
+      [
+       "3.3 mA to < 33 mA",
+       "0.12 mA/A + 0.30 µA",
+       ""
+      ],
+      [
+       "33 mA to < 330 mA",
+       "0.12 mA/A + 3.0 µA",
+       ""
+      ],
+      [
+       "330 mA to < 1.1 A",
+       "0.25 mA/A + 50 µA",
+       ""
+      ],
+      [
+       "1.1 A to 2 A",
+       "0.50 mA/A + 50 µA",
+       ""
+      ],
+      [
+       "AC current",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "@ 50 Hz to 1 kHz",
+       "",
+       ""
+      ],
+      [
+       "0.33 mA to < 3.3 mA",
+       "5.0 mA/A + 6.0 µA",
+       ""
+      ],
+      [
+       "3.3 mA to < 33 mA",
+       "2.0 mA/A + 7.0 µA",
+       ""
+      ],
+      [
+       "33 mA to < 330 mA",
+       "0.50 mA/A + 25 µA",
+       ""
+      ],
+      [
+       "330 mA to < 1.1 A",
+       "0.60 mA/A + 0.12 mA",
+       ""
+      ],
+      [
+       "1.1 A to 2 A",
+       "0.70 mA/A + 0.13 mA",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-15",
+     "family": "EURAMET cg-15",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2.อุณหภูมิ (2. Temperature)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Temperature indicator with\nsensor\nThermocouple\n0 ºC to 90 ºC\nResistance thermometer\n0 ºC to 90 ºC\nTemperature sensor\nResistance thermometer\n0 ºC to 90 ºC",
+     "cmc": "0.40 ºC\n0.060 ºC\n0.055 ºC",
+     "method": "Comparison with\nStandard thermometer\nASTM E 644-11",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "Thermocouple",
+       "",
+       ""
+      ],
+      [
+       "0 ºC to 90 ºC",
+       "0.40 ºC",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "0 ºC to 90 ºC",
+       "0.060 ºC",
+       ""
+      ],
+      [
+       "Temperature sensor",
+       "",
+       "ASTM E 644-11"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "0 ºC to 90 ºC",
+       "0.055 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 644-11",
+       "key": "ASTM E644",
+       "family": "ASTM E644",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nStandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E644",
+     "family": "ASTM E644",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "3.การไหล (3. Flow)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "Flow meter\nVolumetric flow rate\n0.5 m3/h to 6 500 m3/h",
+     "cmc": "0.40 %",
+     "method": "Based on PTB testing\ninstruction volume 25\nand PTB testing instruction\nVolume 29",
+     "lines": [
+      [
+       "Flow meter",
+       "",
+       ""
+      ],
+      [
+       "Volumetric flow rate",
+       "",
+       "Based on PTB testing"
+      ],
+      [
+       "0.5 m3/h to 6 500 m3/h",
+       "0.40 %",
+       "instruction volume 25"
+      ],
+      [
+       "",
+       "",
+       "and PTB testing instruction"
+      ],
+      [
+       "",
+       "",
+       "Volume 29"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on PTB testing\ninstruction volume 25\nand PTB testing instruction\nVolume 29",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

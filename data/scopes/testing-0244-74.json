@@ -1,0 +1,349 @@
+{
+ "id": 74,
+ "type": "testing",
+ "accreditation_no": "0244",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-64-270/kGFlYK1w03-date_time20260306_020332..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-64-270/kGFlYK1w03-date_time20260306_020332..pdf",
+  "sha256": "c82bae77cacf72c154db6be969d0cb14da4b4182f338bb5a1a74d0eb132f9f24",
+  "bytes": 360958
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0044",
+  "accreditation_no": "0244",
+  "issue_no": "4",
+  "valid_from": "24 กุมภาพันธ์ พ.ศ. 2569",
+  "valid_to": "21 กรกฎาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้ากำลังแบบ\nน้ำมันแรงดันไฟฟ้าสูงสุดไม่เกิน\n36 kV\n(Liquid-immersed power\ntransformers with rated voltage up\nto and including 36 kV)\n- หม้อแปลง 1 เฟส ขนาดพิกัด\nกำลังตั้งแต่ 1 kVA ถึง 500 kVA\n(Single-phase power transformers\nwith rated power 1 - 500 kVA)\n- หม้อแปลง 3 เฟส ขนาดพิกัด\nกำลังตั้งแต่ 5 kVA ถึง 2 500\nkVA\n(Three-phase power transformers\nwith rated power 5 - 2 500 kVA)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Measurement of winding resistance\n- Measurement of voltage ratio and\ncheck of phase displacement\n- Measurement of short-circuit\nimpedance and load loss\n- Measurement of no-load loss and\ncurrent\n- Measurement of d.c. insulation\nresistance",
+     "method": "- มอก. 384 เล่ม 1-2567\n(TIS 384 Part 1-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1-2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Applied voltage test\n- Induced voltage withstand test",
+     "method": "- มอก. 384 เล่ม 3-2567\n(TIS 384 Part 3-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 3-2567 | TIS 384 Part 3-2567 (2024)",
+       "key": "TIS 384-3",
+       "family": "TIS 384",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Temperature-rise test",
+     "method": "- มอก. 384 เล่ม 2-2567\n(TIS 384 Part 2-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 2-2567 | TIS 384 Part 2-2567 (2024)",
+       "key": "TIS 384-2",
+       "family": "TIS 384",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-1",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-3",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-2",
+     "family": "TIS 384",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1.หม้อแปลงไฟฟ้ากำลังแบบน้ำมัน\nแรงดันไฟฟ้าสูงสุดไม่เกิน 36 kV (Liquid-immersed power\ntransformers with rated voltage up\nto and including 36 kV)\n- หม้อแปลง 1 เฟส ชนาดพิกัด\nกำลังตั้งแต่ 1 kVA ถึง 500\nkVA\n(Single-phase power transformers\nwith rated power 1 - 500 kVA)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Measurement of winding resistance\n- Measurement of voltage ratio and\ncheck of phase displacement\n- Measurement of short-circuit\nimpedance and load loss\n- Measurement of no-load loss and\ncurrent\n- Measurement of d.c insulation\nresistance",
+     "method": "- IEC 60076-1 Edition 3.0\n(2011-04)",
+     "standards": [
+      {
+       "raw": "IEC 60076-1 Edition 3.0",
+       "key": "IEC 60076-1",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60076-1",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- หม้อแปลง 3 เฟส ขนาดพิกัด\nกำลังตั้งแต่ 5 kVA ถึง 2 500\nkVA\n(Three-phase power transformers\nwith rated power 5 - 2 500 kVA)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Applied voltage test\n- Induced voltage withstand test",
+     "method": "- IEC 60076-3 Edition 3.0\n(2013-07)",
+     "standards": [
+      {
+       "raw": "IEC 60076-3 Edition 3.0",
+       "key": "IEC 60076-3",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Temperature-rise test",
+     "method": "- IEC 60076-2 Edition 3.0\n(2011-02)",
+     "standards": [
+      {
+       "raw": "IEC 60076-2 Edition 3.0",
+       "key": "IEC 60076-2",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Resistance measurement\n- Polarity and phase-relation test\n- Ratio test\n- No-load loss and excitation current\n- Load losses and impedance voltage\n- Insulation resistance test\n- Applied voltage test\n- Induced voltage test\n- Temperature-rise test",
+     "method": "- IEEE C57.12.90-2010",
+     "standards": [
+      {
+       "raw": "IEEE C57.12.90-2010",
+       "key": "IEEE C57.12.90",
+       "family": "IEEE C57",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60076-3",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-2",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE C57.12.90",
+     "family": "IEEE C57",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. หม้อแปลงไฟฟ้ากำลังแบบแห้ง\nแรงดันไฟฟ้าสูงสุดไม่เกิน 36 kV\n(Dry-type power transformers with\nrated voltage up to and including\n36 kV)\n- หม้อแปลง 1 เฟส ชนาดพิกัด\nกำลังตั้งแต่ 1 kVA ถึง 500\nkVA\n(Single-phase power transformers\nwith rated power 1 - 500 kVA)\n- หม้อแปลง 3 เฟส ขนาดพิกัด\nกำลังตั้งแต่ 5 kVA ถึง 2 500\nkVA\n(Three-phase power transformers\nwith rated power 5 - 2 500 kVA)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- การวัดความต้านทานของขดลวด\n(Measurement of winding resistance)\n- การวัดอัตราส่วนแรงดัน และการ\nตรวจสอบการกระจัดเฟส\n(Measurement of voltage ratio and check of\nphase displacement)\n- การวัดอิมพีแดนซ์ลัดวงจร และการวัด\nความสูญเสียมีโหลด\n(Measurement of short-circuit impedance and\nload loss)\n- การวัดความสูญเสียไม่มีโหลดและกระแส\nไม่มีโหลด\n(Measurement of no-load loss and current)\n- การทดสอบการทนต่อแรงดันตามความถี่\nกำลังไฟฟ้าของตัวจ่ายอื่น\n(Separate-source AC withstand voltage test)\n- การทดสอบการทนต่อแรงดันเหนี่ยวนำ\nเกิน\n(Induced AC withstand voltage test)\n- การทดสอบอุณหภูมิที่เพิ่มขึ้น\n(Temperature-rise test)",
+     "method": "- มอก. 384-2543\n(TIS 384-2543 (2000))",
+     "standards": [
+      {
+       "raw": "มอก. 384-2543 | TIS 384-2543 (2000)",
+       "key": "TIS 384",
+       "family": "TIS 384",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384",
+     "family": "TIS 384",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2.หม้อแปลงไฟฟ้ากำลังแบบแห้ง\nแรงดันไฟฟ้าสูงสุดไม่เกิน 36 kV\n(Dry-type power transformers with\nrated voltage up to and including\n36 kV)\n- หม้อแปลง 1 เฟส ชนาดพิกัด\nกำลังตั้งแต่ 1 kVA ถึง 500\nkVA\n(Single-phase power transformers\nwith rated power 1 - 500 kVA)\n- หม้อแปลง 3 เฟส ขนาดพิกัด\nกำลังตั้งแต่ 5 kVA ถึง 2 500\nkVA\n(Three-phase power transformers\nwith rated power 5 - 2 500 kVA)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Measurement of winding resistance\n- Measurement of voltage ratio and\ncheck of phase displacement\n- Measurement of short-circuit\nimpedance and load loss\n- Measurement of no-load loss and\ncurrent\n- Separate-source AC withstand\nvoltage test\n- Induced AC withstand voltage test\n- Temperature-rise test",
+     "method": "- IEC 60076-11 Edition 1.0\n(2004-05)",
+     "standards": [
+      {
+       "raw": "IEC 60076-11 Edition 1.0",
+       "key": "IEC 60076-11",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Resistance measurement\n- Polarity and phase-relation test\n- Ratio test\n- No-load loss and excitation current\n- Load losses and impedance voltage\n- Applied voltage test\n- Induced voltage test\n- Insulation resistance test\n- Temperature-rise test",
+     "method": "- IEEE C57.12.91-2011",
+     "standards": [
+      {
+       "raw": "IEEE C57.12.91-2011",
+       "key": "IEEE C57.12.91",
+       "family": "IEEE C57",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60076-11",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE C57.12.91",
+     "family": "IEEE C57",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. หม้อแปลงกระแส 1 เฟส\nแรงดันไฟฟ้าสูงสุดไม่เกิน 36 kV\n(Single-phase current transformers\nwith rated voltage up to and\nincluding 36 kV)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Power-frequency voltage withstand\ntest",
+     "method": "- IEC 61869-1 Edition 1.0\n2007-10\n- IEC 61869-2 Edition 1.0\n2012-09\n- IEC 60060-1 Edition 3.0\n2010-09",
+     "standards": [
+      {
+       "raw": "IEC 61869-1 Edition 1.0\n2007-10",
+       "key": "IEC 61869-1",
+       "family": "IEC 61869",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61869-2 Edition 1.0\n2012-09",
+       "key": "IEC 61869-2",
+       "family": "IEC 61869",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60060-1 Edition 3.0\n2010-09",
+       "key": "IEC 60060-1",
+       "family": "IEC 60060",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61869-1",
+     "family": "IEC 61869",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61869-2",
+     "family": "IEC 61869",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60060-1",
+     "family": "IEC 60060",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. หม้อแปลงแรงดัน 1 เฟส\nแรงดันไฟฟ้าสูงสุดไม่เกิน 36 kV\n(Single-phase voltage transformers\nwith rated voltage up to and\nincluding 36 kV)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Power-frequency voltage withstand\ntest\n- Induced voltage test",
+     "method": "- IEC 61869-1 Edition 1.0\n2007-10\n- IEC 61869-3 Edition 1.0\n2011-07\n- IEC 60060-1 Edition 3.0\n2010-09",
+     "standards": [
+      {
+       "raw": "IEC 61869-1 Edition 1.0\n2007-10",
+       "key": "IEC 61869-1",
+       "family": "IEC 61869",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61869-3 Edition 1.0\n2011-07",
+       "key": "IEC 61869-3",
+       "family": "IEC 61869",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60060-1 Edition 3.0\n2010-09",
+       "key": "IEC 60060-1",
+       "family": "IEC 60060",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61869-1",
+     "family": "IEC 61869",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61869-3",
+     "family": "IEC 61869",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60060-1",
+     "family": "IEC 60060",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

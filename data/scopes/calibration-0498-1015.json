@@ -1,0 +1,150 @@
+{
+ "id": 1015,
+ "type": "calibration",
+ "accreditation_no": "0498",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-121/sxe92rhAib-date_time20250128_060115..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-121/sxe92rhAib-date_time20250128_060115..pdf",
+  "sha256": "a7f979aeaf29e754685d09e551c2f8b6a243133b0bcd144c31dc3b29b481402d",
+  "bytes": 155129
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0034",
+  "accreditation_no": "0498",
+  "issue_no": "1",
+  "valid_from": "23 ธันวาคม พ.ศ. 2567",
+  "valid_to": "22 ธันวาคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. อุณหภูมิ (Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature controlled\nenclosures\n-30 °C to 0 °C\n> 0 °C to 50 °C\n> 50 °C to 100 °C\n> 100 °C to 200 °C\n> 200 °C to 250 °C",
+     "cmc": "2.8 °C\n1.1 °C\n1.3 °C\n5.7 °C\n7.1 °C",
+     "method": "TLAS G20",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G20"
+      ],
+      [
+       "enclosures",
+       "",
+       ""
+      ],
+      [
+       "-30 °C to 0 °C",
+       "2.8 °C",
+       ""
+      ],
+      [
+       "> 0 °C to 50 °C",
+       "1.1 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "1.3 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 200 °C",
+       "5.7 °C",
+       ""
+      ],
+      [
+       "> 200 °C to 250 °C",
+       "7.1 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Temperature controlled\nenclosures\n-30 °C to 0 °C\n> 0 °C to 50 °C\n> 50 °C to 100 °C\n> 100 °C to 200 °C\n> 200 °C to 250 °C",
+     "cmc": "2.8 °C\n1.1 °C\n1.3 °C\n5.7 °C\n7.1 °C",
+     "method": "TLAS G20",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G20"
+      ],
+      [
+       "enclosures",
+       "",
+       ""
+      ],
+      [
+       "-30 °C to 0 °C",
+       "2.8 °C",
+       ""
+      ],
+      [
+       "> 0 °C to 50 °C",
+       "1.1 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "1.3 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 200 °C",
+       "5.7 °C",
+       ""
+      ],
+      [
+       "> 200 °C to 250 °C",
+       "7.1 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": 1140,
+ "type": "testing",
+ "accreditation_no": "1858",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-011/KEEtQy7j1D-date_time20260720_030748..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-011/KEEtQy7j1D-date_time20260720_030748..pdf",
+  "sha256": "b38fc9a2c1650d0347caa87670b0ba3e59698853ac16badcb0dfab488b78b53e",
+  "bytes": 137765
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0052",
+  "accreditation_no": "1858",
+  "issue_no": "1",
+  "valid_from": "26 มิถุนายน พ.ศ. 2569",
+  "valid_to": "25 มิถุนายน พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. มอร์ตาร์ควบคุมการกัดกร่อนของ\nเหล็กโครงสร้างในคอนกรีต\n(Activating mortar for corrosion\ncontrol products for structural steels\nin concrete)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การตรวจพินิจ\n(Visual inspection)\n- ระยะทำการและศักย์ไฟฟ้า\n(Operating range verification and\nhalf cell potential)",
+     "method": "- มอก. 3029-2563\n(TIS 3029-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 3029-2563 | TIS 3029-2563 (2020)",
+       "key": "TIS 3029",
+       "family": "TIS 3029",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3029",
+     "family": "TIS 3029",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. อะลูมิเนียมกันกร่อนสำหรับ\nป้องกันสนิมแบบแคโทดิก\n(Aluminum anode for cathodic\ncorrosion protection)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- สมบัติทางเคมีไฟฟ้า\n(Electrochemical property)\n• ค่าศักย์ไฟฟ้าแบบปิด\n(Closed circuit potential)\n• ค่าความจุกระแสไฟฟ้า\n(Current capacity)",
+     "method": "- มอก. 3359-2565\n(TIS 3359-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 3359-2565 | TIS 3359-2565 (2022)",
+       "key": "TIS 3359",
+       "family": "TIS 3359",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3359",
+     "family": "TIS 3359",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

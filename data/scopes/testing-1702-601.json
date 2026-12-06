@@ -1,0 +1,358 @@
+{
+ "id": 601,
+ "type": "testing",
+ "accreditation_no": "1702",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_020/dUygzIo3Iz-date_time20260511_100556.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_020/dUygzIo3Iz-date_time20260511_100556.pdf",
+  "sha256": "5e13b32797ecda7f5273909e1df2460bcfa9e0ad6f648355c843e5763eca1f14",
+  "bytes": 225229
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0182",
+  "accreditation_no": "1702",
+  "issue_no": "3",
+  "valid_from": "30 เมษายน พ.ศ. 2569",
+  "valid_to": "26 เมษายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1.เครื่องปรับอากาศ และปั๊ม-\nความร้อนแบบไม่มีท่อส่งลม\n(Non-ducted air conditioners and heat\npumps)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− ทุกรายการทดสอบ ยกเว้นข้อ 6\n(Full test except clause 6)",
+     "method": "− มอก. 2710-2558\n(TIS 2710-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 2710-2558 | TIS 2710-2558 (2015)",
+       "key": "TIS 2710",
+       "family": "TIS 2710",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2710",
+     "family": "TIS 2710",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. เครื่องปรับอากาศ และปั๊ม-\nความร้อนแบบมีท่อส่งลม\n(Ducted air-conditioners and air-to-air\nheat pumps)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− ทุกรายการทดสอบ ยกเว้นข้อ 7\n(Full test except clause 7)",
+     "method": "− มอก. 2711-2558\n(TIS 2711-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 2711-2558 | TIS 2711-2558 (2015)",
+       "key": "TIS 2711",
+       "family": "TIS 2711",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2711",
+     "family": "TIS 2711",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3.เครื่องปรับอากาศแบบ\nระบายความร้อนด้วยอากาศ\nและปั๊มความร้อนแบบ\nอากาศสู่อากาศ\n(Air-cooled air conditioners and air-to-\nair heat pumps)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2714 เล่ม 1-2558\n(TIS 2714 Part 1-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 2714 เล่ม 1-2558 | TIS 2714 Part 1-2558 (2015)",
+       "key": "TIS 2714-1",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2714-1",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4.Non-ducted air\nconditioners and heat\npumps",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Full test except clause 6",
+     "method": "− ISO 5151: 2017; Amd 1: 2020\n− SASO-ISO-5151: 2017\n− UAE.S ISO 5151: 2017",
+     "standards": [
+      {
+       "raw": "ISO 5151: 2017 | ISO-5151: 2017",
+       "key": "ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UAE.S ISO 5151: 2017",
+       "key": "UAE.S ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 5151"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก"
+    },
+    {
+     "key": "UAE.S ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 5151"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5.Ducted air-conditioners\nand air-to-air heat\npumps",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Full test except clause 7",
+     "method": "− ISO 13253: 2017\n− SASO-ISO-13253: 2017\n− UAE.S ISO 13253: 2011",
+     "standards": [
+      {
+       "raw": "ISO 13253: 2017 | ISO-13253: 2017",
+       "key": "ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UAE.S ISO 13253: 2011",
+       "key": "UAE.S ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 13253"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก"
+    },
+    {
+     "key": "UAE.S ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 13253"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6.Air-cooled air\nconditioners and air-to-\nair heat pumps",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− Full test",
+     "method": "− ISO 16358-1: 2013; Amd 1: 2019\n− SASO-ISO-16358-1: 2013",
+     "standards": [
+      {
+       "raw": "ISO 16358-1: 2013 | ISO-16358-1: 2013",
+       "key": "ISO 16358-1",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 16358-1",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7.Air conditioners",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− Energy labelling and\nminimum energy\nperformance\nrequirements",
+     "method": "− ข้อกำหนดโครงการฉลาก\nประหยัดไฟฟ้าเบอร์ 5\nเครื่องปรับอากาศ, EGAT AC\ned.3 (08-2022)\n(EGAT's Energy efficiency label No.5\nprogram regulations: Air conditioners,\nEGAT AC ed.3 (08-2022))\n− ข้อกำหนดโครงการฉลาก ประหยัด\nไฟฟ้าเบอร์ 5 เครื่องปรับอากาศ,\nEGAT AC ed.4 (11-2023)\n(EGAT's Energy efficiency label No.5\nprogram regulations: Air conditioners,\nEGAT AC ed.4 (11-2023))\n− SASO 2663: 2021\n− UAE.S 5010-1: 2019\n− UAE.S 5010-5: 2019\n− มอก. 2134 – 2565\n(TIS 2134 – 2565 (2022))",
+     "standards": [
+      {
+       "raw": "EGAT AC\ned.3 | EGAT AC ed.3 | EGAT AC ed.4",
+       "key": "EGAT AC",
+       "family": "EGAT AC",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SASO 2663: 2021",
+       "key": "SASO 2663",
+       "family": "SASO 2663",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UAE.S 5010-1: 2019",
+       "key": "UAE.S 5010-1",
+       "family": "UAE.S 5010",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UAE.S 5010-5: 2019",
+       "key": "UAE.S 5010-5",
+       "family": "UAE.S 5010",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2134 – 2565 | TIS 2134 – 2565 (2022)",
+       "key": "TIS 2134",
+       "family": "TIS 2134",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EGAT AC",
+     "family": "EGAT AC",
+     "role": "หลัก"
+    },
+    {
+     "key": "SASO 2663",
+     "family": "SASO 2663",
+     "role": "หลัก"
+    },
+    {
+     "key": "UAE.S 5010-1",
+     "family": "UAE.S 5010",
+     "role": "หลัก"
+    },
+    {
+     "key": "UAE.S 5010-5",
+     "family": "UAE.S 5010",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2134",
+     "family": "TIS 2134",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8.Water-chilling and Heat\npump water-heating\npackage",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− Full test",
+     "method": "− AHRI Standard 550/590\n(I-P) (2020)\n− ANSI/AHRI Standard 550/590 (I-\nP) (2023) and 551/591 (SI) (2023)\n− IS 16590 (2017)\n− IS 16590 : 2023",
+     "standards": [
+      {
+       "raw": "AHRI Standard 550/590",
+       "key": "AHRI 550/590",
+       "family": "AHRI 550/590",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IS 16590 (2017) | IS 16590 : 2023",
+       "key": "IS 16590",
+       "family": "IS 16590",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AHRI 550/590",
+     "family": "AHRI 550/590",
+     "role": "หลัก"
+    },
+    {
+     "key": "IS 16590",
+     "family": "IS 16590",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "9.เครื่องปรับอากาศสำหรับ\nห้อง ด้านประสิทธิภาพ\nพลังงาน (ROOM AIR\nCONDITIONER: ENERGY\nEFFICIENCY)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2134-2565\n(TIS 2134 – 2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 2134-2565 | TIS 2134 – 2565 (2022)",
+       "key": "TIS 2134",
+       "family": "TIS 2134",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2134",
+     "family": "TIS 2134",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

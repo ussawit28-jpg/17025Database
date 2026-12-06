@@ -1,0 +1,272 @@
+{
+ "id": 349,
+ "type": "calibration",
+ "accreditation_no": "0374",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_016/9h1Vgh7SpR-date_time20250611_090610.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_016/9h1Vgh7SpR-date_time20250611_090610.pdf",
+  "sha256": "060df439ad0468f66f455f6f05255f4fb96f418dfa45c280a7fc6eac04b00ba3",
+  "bytes": 154282
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0221",
+  "accreditation_no": "0374",
+  "issue_no": "4",
+  "valid_from": "16 พฤษภาคม พ.ศ. 2568",
+  "valid_to": "8 กันยายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ปริมาตร (Volume)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Piston Pipette\n0.1 µl to 10 µl\n> 10 µl to 100 µl\n> 100 µl to 500 µl\n> 500 µl to 1 000 µl\n> 1 000 µl to 5 000 µl\n> 5 000 µl to 10 000 µl\nDispensers\n1 cm3 to 10 cm3\n> 10 cm3 to 25 cm3\n> 25 cm3 to 50 cm3",
+     "cmc": "0.070 µl\n0.15 µl\n0.87 µl\n1.3 µl\n7.0 µl\n14 µl\n0.059 cm3\n0.58 cm3\n0.59 cm3",
+     "method": "based on\nISO 8655-2 : 2022 and\nISO 8655-6 : 2022\nbased on\nISO 8655-5 : 2022 and\nISO 8655-6 : 2022",
+     "lines": [
+      [
+       "Piston Pipette",
+       "",
+       "based on"
+      ],
+      [
+       "0.1 µl to 10 µl",
+       "0.070 µl",
+       "ISO 8655-2 : 2022 and"
+      ],
+      [
+       "> 10 µl to 100 µl",
+       "0.15 µl",
+       "ISO 8655-6 : 2022"
+      ],
+      [
+       "> 100 µl to 500 µl",
+       "0.87 µl",
+       ""
+      ],
+      [
+       "> 500 µl to 1 000 µl",
+       "1.3 µl",
+       ""
+      ],
+      [
+       "> 1 000 µl to 5 000 µl",
+       "7.0 µl",
+       ""
+      ],
+      [
+       "> 5 000 µl to 10 000 µl",
+       "14 µl",
+       ""
+      ],
+      [
+       "Dispensers",
+       "",
+       "based on"
+      ],
+      [
+       "1 cm3 to 10 cm3",
+       "0.059 cm3",
+       "ISO 8655-5 : 2022 and"
+      ],
+      [
+       "> 10 cm3 to 25 cm3",
+       "0.58 cm3",
+       "ISO 8655-6 : 2022"
+      ],
+      [
+       "> 25 cm3 to 50 cm3",
+       "0.59 cm3",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 8655-2 : 2022",
+       "key": "ISO 8655-2",
+       "family": "ISO 8655",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 8655-6 : 2022",
+       "key": "ISO 8655-6",
+       "family": "ISO 8655",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 8655-5 : 2022",
+       "key": "ISO 8655-5",
+       "family": "ISO 8655",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Volumetric flask\n1 cm3\n5 cm3\n10 cm3\n25 cm3\n50 cm3\n100 cm3\n250 cm3\n500 cm3\n1 000 cm3\n2 000 cm3\nGraduated Cylinder\n5 cm3\n> 5 cm3 to 10 cm3\n> 10 cm3 to 25 cm3\n> 25 cm3 to 50 cm3\n> 50 cm3 to 100 cm3\n> 100 cm3 to 250 cm3\n> 250 cm3 to 500 cm3\n> 500 cm3 to 1 000 cm3\n> 1 000 cm3 to 2 000 cm3",
+     "cmc": "0.004 8 cm3\n0.004 9 cm3\n0.005 3 cm3\n0.005 4 cm3\n0.011 cm3\n0.017 cm3\n0.035 cm3\n0.068 cm3\n0.16 cm3\n0.27 cm3\n0.008 4 cm3\n0.017 cm3\n0.024 cm3\n0.040 cm3\n0.060 cm3\n0.12 cm3\n0.34 cm3\n0.60 cm3\n0.96 cm3",
+     "method": "Based on ASTM E 542-22\nBased on ASTM E 542-22",
+     "lines": [
+      [
+       "Volumetric flask",
+       "",
+       "Based on ASTM E 542-22"
+      ],
+      [
+       "1 cm3",
+       "0.004 8 cm3",
+       ""
+      ],
+      [
+       "5 cm3",
+       "0.004 9 cm3",
+       ""
+      ],
+      [
+       "10 cm3",
+       "0.005 3 cm3",
+       ""
+      ],
+      [
+       "25 cm3",
+       "0.005 4 cm3",
+       ""
+      ],
+      [
+       "50 cm3",
+       "0.011 cm3",
+       ""
+      ],
+      [
+       "100 cm3",
+       "0.017 cm3",
+       ""
+      ],
+      [
+       "250 cm3",
+       "0.035 cm3",
+       ""
+      ],
+      [
+       "500 cm3",
+       "0.068 cm3",
+       ""
+      ],
+      [
+       "1 000 cm3",
+       "0.16 cm3",
+       ""
+      ],
+      [
+       "2 000 cm3",
+       "0.27 cm3",
+       ""
+      ],
+      [
+       "Graduated Cylinder",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Based on ASTM E 542-22"
+      ],
+      [
+       "5 cm3",
+       "0.008 4 cm3",
+       ""
+      ],
+      [
+       "> 5 cm3 to 10 cm3",
+       "0.017 cm3",
+       ""
+      ],
+      [
+       "> 10 cm3 to 25 cm3",
+       "0.024 cm3",
+       ""
+      ],
+      [
+       "> 25 cm3 to 50 cm3",
+       "0.040 cm3",
+       ""
+      ],
+      [
+       "> 50 cm3 to 100 cm3",
+       "0.060 cm3",
+       ""
+      ],
+      [
+       "> 100 cm3 to 250 cm3",
+       "0.12 cm3",
+       ""
+      ],
+      [
+       "> 250 cm3 to 500 cm3",
+       "0.34 cm3",
+       ""
+      ],
+      [
+       "> 500 cm3 to 1 000 cm3",
+       "0.60 cm3",
+       ""
+      ],
+      [
+       "> 1 000 cm3 to 2 000 cm3",
+       "0.96 cm3",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E 542-22",
+       "key": "ASTM E542",
+       "family": "ASTM E542",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8655-2",
+     "family": "ISO 8655",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 8655-6",
+     "family": "ISO 8655",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 8655-5",
+     "family": "ISO 8655",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E542",
+     "family": "ASTM E542",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

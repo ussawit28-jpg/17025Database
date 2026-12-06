@@ -1,0 +1,134 @@
+{
+ "id": 772,
+ "type": "testing",
+ "accreditation_no": "0633",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-085/0oT1ARS4h0-date_time20231108_021134..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-085/0oT1ARS4h0-date_time20231108_021134..pdf",
+  "sha256": "77019f5c636475d19da20387b5355f78b50ec2ffcfe7b58803d5986fe381abbc",
+  "bytes": 126747
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0021",
+  "accreditation_no": "0633",
+  "issue_no": "2",
+  "valid_from": "24 ตุลาคม พ.ศ. 2566",
+  "valid_to": "14 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. กับดักเสิร์จออกไซด์โลหะไม่มี\nช่องว่าง สำหรับระบบไฟฟ้า\nกระแสสลับ\n(Metal-oxide surge arresters without\ngaps for a.c. systems)\n- Rated Voltage (Ur)\n3 kVrms – 30 kVrms\n- Nominal discharge current\n(In) 5 kA, 10 kA Line\ndischarge Class 2 and\n10 kA Line discharge\nClass 3\n- Rated frequency 50 Hz",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Lighting impulse residual voltage\ntest\n- Measurement of power frequency\nvoltage on the complete arrester\nat the reference current\n- Internal partial discharge test",
+     "method": "- มอก. 2366-2551\n(TIS 2366-2551 (2008))",
+     "standards": [
+      {
+       "raw": "มอก. 2366-2551 | TIS 2366-2551 (2008)",
+       "key": "TIS 2366",
+       "family": "TIS 2366",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2366",
+     "family": "TIS 2366",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Surge arresters: Metal oxide\nsurge arresters without gaps\nfor a.c. systems\n- Rated Voltage (Ur)\n3 kVrms – 30 kVrms\n- Nominal discharge current\n(In) 5 kA, 10 kA Line\ndischarge Class 2 and\n10 kA Line discharge\nClass 3\n- Rated frequency 50Hz",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Lighting impulse residual voltage\ntest\n- Measurement of power\nfrequency voltage on the\ncomplete arrester\nat the reference current\n- Internal partial discharge test",
+     "method": "- IEC 60099-4 edition 2.1\n(2006-07)\n- IEC 60099-4 edition 2.2\n(2009-05)",
+     "standards": [
+      {
+       "raw": "IEC 60099-4 edition 2.1 | IEC 60099-4 edition 2.2",
+       "key": "IEC 60099-4",
+       "family": "IEC 60099",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60099-4",
+     "family": "IEC 60099",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. Surge arresters: Metal - oxide\nsurge arresters without gaps\nfor a.c. systems\n- Rated Voltage (Ur)\n3kVrms - 30kVrms\n- Nominal discharge current\n(In) 5 kA, 10 kA Line\ndischarge Class2 and 10kA\nLine discharge Class 3\n- Rated frequency 50Hz",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Lightning impulse residual\nvoltage test\n- Measurement of power-\nfrequency voltage on the\narrester at the reference current\n- Internal partial discharge test",
+     "method": "- IEC60099-4 edition 3.0\n(2014-06)",
+     "standards": [
+      {
+       "raw": "IEC60099-4 edition 3.0",
+       "key": "IEC 60099-4",
+       "family": "IEC 60099",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60099-4",
+     "family": "IEC 60099",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. Low voltage surge arrester\n- Voltage reference (Uref)\n400 - 900 Vac\n- Reference current (Iref)\n1.0 mA\n- Nominal discharge current\n(In) 5 kA\n- Continuous operating current\n(Ic) 0.0 - 0.6 mA\n- Rated voltage (Ur)\n400 - 500 Vac\n- Rated frequency 50 Hz",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Measurement of continuous\noperating current (Ic) at\nmaximum continuous operating\nvoltage (Uc)\n- Measurement of reference\nvoltage (Uref) at reference\ncurrent (Iref)",
+     "method": "- IEC 60099-4 edition 2.1\n(2006-07)\n- IEC 60099-4 edition 2.2\n(2009-05)",
+     "standards": [
+      {
+       "raw": "IEC 60099-4 edition 2.1 | IEC 60099-4 edition 2.2",
+       "key": "IEC 60099-4",
+       "family": "IEC 60099",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60099-4",
+     "family": "IEC 60099",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,976 @@
+{
+ "id": 145,
+ "type": "testing",
+ "accreditation_no": "0226",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_049/YcUoyDE3TI-date_time20250805_090813.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_049/YcUoyDE3TI-date_time20250805_090813.pdf",
+  "sha256": "3c9ebeef249e507125af28235ad93e0f5b44dabe89450f2b842818de2c5a611d",
+  "bytes": 209321
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 14,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0091",
+  "accreditation_no": "0226",
+  "issue_no": "5",
+  "valid_from": "25 กรกฎาคม พ.ศ. 2568",
+  "valid_to": "7 กันยายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ลวดเหล็กกล้าสำหรับคอนกรีต\nอัดแรง\n(Steel wire for prestressed concrete)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "– มวลต่อเมตร\n(Mass per length)\n– ลักษณะทั่วไป\n(Geometrical properties)\n– ความโก่ง\n(Curvature)\n– แรงดึงสูงสุด\n(Maximum force)\n– แรงดึงพิสูจน์\n(Proof force)\n– ความยืด\n(Elongation)\n– การดัดโค้งแบบดัดกลับ\n(Reverse bend)\n– ความผ่อนคลาย\n(Relaxation)",
+     "method": "– มอก. 95-2540\n(TIS 95-2540 (1997))",
+     "standards": [
+      {
+       "raw": "มอก. 95-2540 | TIS 95-2540 (1997)",
+       "key": "TIS 95",
+       "family": "TIS 95",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 95",
+     "family": "TIS 95",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Steel wire for prestressed\nconcrete",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "– Mass per length",
+     "method": "– ISO 15630-3:2010\n– ISO 15630-3:2019",
+     "standards": [
+      {
+       "raw": "ISO 15630-3:2010 | ISO 15630-3:2019",
+       "key": "ISO 15630-3",
+       "family": "ISO 15630",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "– Maximum force\n– Tensile strength\n– Proof force\n– Proof strength",
+     "method": "– ISO 15630-3:2010\n– ISO 15630-3:2019\n– ASTM A 370:09a\n– ASTM A 370:12a\n– ASTM A 370:17\n– ASTM A 370:20\n– ASTM A 370:22\n– ASTM A 370:23\n– BS EN 10002-1:2001\n– JIS Z 2241:1998\n– JIS Z 2241:2011\n– JIS Z 2241:2023",
+     "standards": [
+      {
+       "raw": "ISO 15630-3:2010 | ISO 15630-3:2019",
+       "key": "ISO 15630-3",
+       "family": "ISO 15630",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A 370:09a | ASTM A 370:12a | ASTM A 370:17 | ASTM A 370:20 | ASTM A 370:22 | ASTM A 370:23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10002-1:2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "JIS Z 2241:1998 | JIS Z 2241:2011 | JIS Z 2241:2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "– Total elongation at maximum\nforce",
+     "method": "– ISO 15630-3:2010\n– ISO 15630-3:2019",
+     "standards": [
+      {
+       "raw": "ISO 15630-3:2010 | ISO 15630-3:2019",
+       "key": "ISO 15630-3",
+       "family": "ISO 15630",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "– Elongation after fracture",
+     "method": "– BS EN 10002-1:2001",
+     "standards": [
+      {
+       "raw": "BS EN 10002-1:2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "– Elongation at fracture",
+     "method": "– ASTM A 370:09a\n– ASTM A 370:12a\n– ASTM A 370:17\n– ASTM A 370:20\n– ASTM A 370:22\n– ASTM A 370:23",
+     "standards": [
+      {
+       "raw": "ASTM A 370:09a | ASTM A 370:12a | ASTM A 370:17 | ASTM A 370:20 | ASTM A 370:22 | ASTM A 370:23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "– Total extension at maximum\nforce\n– Elongation after fracture",
+     "method": "– JIS Z 2241:1998\n– JIS Z 2241:2011\n– JIS Z 2241:2023",
+     "standards": [
+      {
+       "raw": "JIS Z 2241:1998 | JIS Z 2241:2011 | JIS Z 2241:2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "– Reverse bend",
+     "method": "– ISO 15630-3:2010\n– ISO 15630-3:2019",
+     "standards": [
+      {
+       "raw": "ISO 15630-3:2010 | ISO 15630-3:2019",
+       "key": "ISO 15630-3",
+       "family": "ISO 15630",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "– Relaxation",
+     "method": "– ISO 15630-3:2010\n– ISO 15630-3:2019\n– AS/NZS 4672.1:2007",
+     "standards": [
+      {
+       "raw": "ISO 15630-3:2010 | ISO 15630-3:2019",
+       "key": "ISO 15630-3",
+       "family": "ISO 15630",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4672.1:2007",
+       "key": "AS/NZS 4672.1",
+       "family": "AS/NZS 4672",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 15630-3",
+     "family": "ISO 15630",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 10002-1",
+     "family": "BS EN 10002",
+     "role": "หลัก",
+     "aliases": [
+      "EN 10002-1"
+     ]
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 4672.1",
+     "family": "AS/NZS 4672",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. ลวดเหล็กกล้าตีเกลียวสำหรับ\nคอนกรีตอัดแรง\n(Steel wires strands for prestressed\nconcrete)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "– มวลต่อเมตร\n(Mass per length)\n– แรงดึงสูงสุด\n(Maximum force)\n– แรงดึงพิสูจน์\n(Proof force)\n– ความยืด\n(Elongation)\n– ความผ่อนคลาย\n(Relaxation)\n– ขนาดเส้นผ่านศูนย์กลาง\n(Diameter)\n– ลักษณะทั่วไป\n(Geometrical properties)\n– ความโก่ง\n(Curvature)",
+     "method": "– มอก. 420-2540\n(TIS 420-2540 (1997))",
+     "standards": [
+      {
+       "raw": "มอก. 420-2540 | TIS 420-2540 (1997)",
+       "key": "TIS 420",
+       "family": "TIS 420",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "– ระยะพิตช์\n(Pitch)\n– ระยะช่วงเกลียว\n(Lay ratio)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 420",
+     "family": "TIS 420",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. Steel wire strand for\nprestressed concrete",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "– Mass per length",
+     "method": "– ISO 15630-3:2010\n– ISO 15630-3:2019",
+     "standards": [
+      {
+       "raw": "ISO 15630-3:2010 | ISO 15630-3:2019",
+       "key": "ISO 15630-3",
+       "family": "ISO 15630",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "– Maximum force\n– Proof force",
+     "method": "– ISO 15630-3:2010\n– ISO 15630-3:2019\n– ASTM A 370:09a\n– ASTM A 370:12a\n– ASTM A 370:17\n– ASTM A 370:20\n– ASTM A 370:22\n– ASTM A 370:23\n– BS EN 10002-1:2001\n– JIS Z 2241:1998\n– JIS Z 2241:2011\n– JIS Z 2241:23\n– AS 1391-2005\n– AS 1391-2007\n– AS 1391-2020",
+     "standards": [
+      {
+       "raw": "ISO 15630-3:2010 | ISO 15630-3:2019",
+       "key": "ISO 15630-3",
+       "family": "ISO 15630",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A 370:09a | ASTM A 370:12a | ASTM A 370:17 | ASTM A 370:20 | ASTM A 370:22 | ASTM A 370:23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10002-1:2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "JIS Z 2241:1998 | JIS Z 2241:2011 | JIS Z 2241:23",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1391-2005 | AS 1391-2007 | AS 1391-2020",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "– Total elongation at maximum\nforce\n– Elongation after fracture",
+     "method": "– ISO 15630-3:2010\n– ISO 15630-3:2019",
+     "standards": [
+      {
+       "raw": "ISO 15630-3:2010 | ISO 15630-3:2019",
+       "key": "ISO 15630-3",
+       "family": "ISO 15630",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "– Elongation at fracture",
+     "method": "– ASTM A 370:09a\n– ASTM A 370:12a\n– ASTM A 370:17\n– ASTM A 370:20\n– ASTM A 370:22\n– ASTM A 370:23",
+     "standards": [
+      {
+       "raw": "ASTM A 370:09a | ASTM A 370:12a | ASTM A 370:17 | ASTM A 370:20 | ASTM A 370:22 | ASTM A 370:23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "– Elongation after fracture\n– Total elongation at maximum\nforce",
+     "method": "– BS EN 10002-1:2001",
+     "standards": [
+      {
+       "raw": "BS EN 10002-1:2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "– Total extension at maximum\nforce\n– Elongation after fracture",
+     "method": "– JIS Z 2241:1998\n– JIS Z 2241:2011\n– JIS Z 2241:2023",
+     "standards": [
+      {
+       "raw": "JIS Z 2241:1998 | JIS Z 2241:2011 | JIS Z 2241:2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "– Total elongation at maximum\nforce",
+     "method": "– AS 1391-2005\n– AS 1391-2007\n– AS 1391-2020",
+     "standards": [
+      {
+       "raw": "AS 1391-2005 | AS 1391-2007 | AS 1391-2020",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "– Relaxation",
+     "method": "– ISO 15630-3:2010\n– ISO 15630-3:2019\n– AS/NZS 4672.1:2007",
+     "standards": [
+      {
+       "raw": "ISO 15630-3:2010 | ISO 15630-3:2019",
+       "key": "ISO 15630-3",
+       "family": "ISO 15630",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4672.1:2007",
+       "key": "AS/NZS 4672.1",
+       "family": "AS/NZS 4672",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "– Deflected tensile",
+     "method": "– ISO 15630-3:2010\n– ISO 15630-3:2019",
+     "standards": [
+      {
+       "raw": "ISO 15630-3:2010 | ISO 15630-3:2019",
+       "key": "ISO 15630-3",
+       "family": "ISO 15630",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 15630-3",
+     "family": "ISO 15630",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 10002-1",
+     "family": "BS EN 10002",
+     "role": "หลัก",
+     "aliases": [
+      "EN 10002-1"
+     ]
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1391",
+     "family": "AS 1391",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 4672.1",
+     "family": "AS/NZS 4672",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. เหล็กลวด\n(Wire rod)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "– ความต้านแรงดึง\n(Tensile strength)\n– การลดทอนพื้นที่\n(Reduction of area)",
+     "method": "– มอก. 244 เล่ม 4-2525\n(TIS 244 Part 4-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. Wire rod",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "– Tensile strength\n– Reduction of area",
+     "method": "– ASTM A 370:09a\n– ASTM A 370:12a\n– ASTM A 370:17\n– ASTM A 370:20\n– ASTM A 370:22\n– ASTM A 370:23",
+     "standards": [
+      {
+       "raw": "ASTM A 370:09a | ASTM A 370:12a | ASTM A 370:17 | ASTM A 370:20 | ASTM A 370:22 | ASTM A 370:23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "7. ลวดเหล็กกล้าคาร์บอนต่ำ\n(Ordinary low carbon steel wires)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "– ความต้านแรงดึง\n(Tensile strength)\n– ขนาดเส้นผ่านศูนย์กลาง\n(Diameter)\n– ลักษณะทั่วไป\n(Geometrical properties)\n– การทนความดัดโค้งเย็น\n(Bending)",
+     "method": "– มอก. 194–2535\n(TIS 194-2535 (1992))",
+     "standards": [
+      {
+       "raw": "มอก. 194–2535 | TIS 194-2535 (1992)",
+       "key": "TIS 194",
+       "family": "TIS 194",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 194",
+     "family": "TIS 194",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "8. ลวดเหล็กกล้าดึงเย็นเสริมคอนกรีต\n(Cold-drawn steel wire for concrete\nreinforcement)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "– ความต้านแรงดึง\n(Tensile strength)\n– ความเค้นพิสูจน์\n(Proof strength)\n– การลดทอนพื้นที่\n(Reduction of area)\n– ขนาดเส้นผ่านศูนย์กลาง\n(Diameter)\n– ลักษณะทั่วไป\n(Geometrical properties)\n– การทนความดัดโค้งเย็น\n(Bending)",
+     "method": "– มอก. 747–2531\n(TIS 747-2531 (1988))",
+     "standards": [
+      {
+       "raw": "มอก. 747–2531 | TIS 747-2531 (1988)",
+       "key": "TIS 747",
+       "family": "TIS 747",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 747",
+     "family": "TIS 747",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "9. Steel wire",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "– Tensile strength\n– Yield strength\n– Elongation after fracture",
+     "method": "– ASTM A 370:09a\n– ASTM A 370:12a\n– ASTM A 370:17\n– ASTM A 370:20",
+     "standards": [
+      {
+       "raw": "ASTM A 370:09a | ASTM A 370:12a | ASTM A 370:17 | ASTM A 370:20",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "method": "– ASTM A 370:22\n– ASTM A 370:23",
+     "standards": [
+      {
+       "raw": "ASTM A 370:22 | ASTM A 370:23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "– Tensile strength\n– Proof strength\n– Elongation after fracture",
+     "method": "– JIS Z 2241:1998\n– JIS Z 2241:2011\n– JIS Z 2241:2023",
+     "standards": [
+      {
+       "raw": "JIS Z 2241:1998 | JIS Z 2241:2011 | JIS Z 2241:2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "10. ลวดเหล็กเคลือบสังกะสี\n(Galvanized wire)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "– ความต้านแรงดึง\n(Tensile strength)\n– ขนาดเส้นผ่านศูนย์กลาง\n(Diameter)\n– ลักษณะทั่วไป\n(Geometrical properties)\n– การทนต่อการบิด\n(Torsion)\n– การพัน\n(Wrapping)\n– ความสม่ำเสมอของสังกะสีที่เคลือบ\n(Dip test)",
+     "method": "– มอก. 71-2532\n(TIS 71-2532 (1989))",
+     "standards": [
+      {
+       "raw": "มอก. 71-2532 | TIS 71-2532 (1989)",
+       "key": "TIS 71",
+       "family": "TIS 71",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 71",
+     "family": "TIS 71",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "11. ลวดเหล็กกล้าเคลือบสังกะสี\nสำหรับตัวนำตีเกลียว\n(Zinc-coated steel wires\nfor stranded conductors)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "– ความต้านแรงดึง\n(Tensile strength)\n– ความเค้นพิสูจน์\n(Proof strength)\n– ความยืด\n(Elongation)",
+     "method": "– มอก. 2221-2548\n(TIS 2221-2548 (2005))",
+     "standards": [
+      {
+       "raw": "มอก. 2221-2548 | TIS 2221-2548 (2005)",
+       "key": "TIS 2221",
+       "family": "TIS 2221",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2221",
+     "family": "TIS 2221",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "12. Galvanized steel wire",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "– Tensile strength\n– Stress at 1% extension\n– Elongation",
+     "method": "– ASTM A 370:09a\n– ASTM A 370:12a\n– ASTM A 370:17\n– ASTM A 370:20\n– ASTM A 370:22\n– ASTM A 370:23\n– JIS Z 2241:1998\n– JIS Z 2241:2011\n– JIS Z 2241:2023\n– ASTM B498/B498M-08",
+     "standards": [
+      {
+       "raw": "ASTM A 370:09a | ASTM A 370:12a | ASTM A 370:17 | ASTM A 370:20 | ASTM A 370:22 | ASTM A 370:23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241:1998 | JIS Z 2241:2011 | JIS Z 2241:2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM B498/B498M-08",
+       "key": "ASTM B498",
+       "family": "ASTM B498",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM B498",
+     "family": "ASTM B498",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "13. ลวดเหล็กเคลือบสังกะสีตีเกลียว\n(Galvanized steel wire strands)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "– ความต้านแรงดึง\n(Tensile strength)\n– ความเค้นพิสูจน์\n(Proof strength)\n– ความยืด\n(Elongation)",
+     "method": "– มอก. 404-2540\n(TIS 404-2540 (1997))",
+     "standards": [
+      {
+       "raw": "มอก. 404-2540 | TIS 404-2540 (1997)",
+       "key": "TIS 404",
+       "family": "TIS 404",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "– ขนาดเส้นผ่านศูนย์กลาง\n(Diameter)\n– ลักษณะทั่วไป\n(Geometrical properties)\n– ความติดแน่นของสังกะสีเคลือบ\n(Adherence)\n– สภาพดึงยืดได้\n(Ductility)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 404",
+     "family": "TIS 404",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "14. Galvanized steel wire\nstrand",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "– Mass per length",
+     "method": "– ISO 15630-3:2010\n– ISO 15630-3:2019",
+     "standards": [
+      {
+       "raw": "ISO 15630-3:2010 | ISO 15630-3:2019",
+       "key": "ISO 15630-3",
+       "family": "ISO 15630",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "– Tensile strength\n– Stress at 1% extension\n– Elongation",
+     "method": "– ASTM A 370:09a\n– ASTM A 370:12a\n– ASTM A 370:17\n– ASTM A 370:20\n– ASTM A 370:22\n– ASTM A 370:23\n– JIS Z 2241:1998\n– JIS Z 2241:2011\n– JIS Z 2241:2023\n– ASTM B500/B500M-12",
+     "standards": [
+      {
+       "raw": "ASTM A 370:09a | ASTM A 370:12a | ASTM A 370:17 | ASTM A 370:20 | ASTM A 370:22 | ASTM A 370:23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241:1998 | JIS Z 2241:2011 | JIS Z 2241:2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM B500/B500M-12",
+       "key": "ASTM B500",
+       "family": "ASTM B500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "– Breaking strength\n– Elongation",
+     "method": "– ASTM A 363:03\n– ASTM A 475:03",
+     "standards": [
+      {
+       "raw": "ASTM A 363:03",
+       "key": "ASTM A363",
+       "family": "ASTM A363",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A 475:03",
+       "key": "ASTM A475",
+       "family": "ASTM A475",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 15630-3",
+     "family": "ISO 15630",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM B500",
+     "family": "ASTM B500",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A363",
+     "family": "ASTM A363",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A475",
+     "family": "ASTM A475",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "15. ลวดชุบแข็งและอบคืนตัวสำหรับ\nคอนกรีตอัดแรง\n(Quenched and tempered wire for\nprestressed concrete)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "– Mass per length\n– Tensile strength, Rm\n– Proof strength, Rp0.2\n– Total extension at maximum\nforce, agt.\n– Elongation after fracture, A\n– Relaxation\n– ลักษณะทั่วไป\n(Geometrical properties)\n– มวลต่อเมตร\n(Mass per length)\n– เส้นผ่านศูนย์กลางภายนอก, D\n(Diameter of outer contour)\n– ความลึกร่อง, a\n(Helical groove depth)\n– ความกว้างร่อง, b\n(Helical groove width)\n– ระยะพิตซ์, c\n(Helical pitch)\n– ความโก่ง\n(Straightness)",
+     "method": "– ISO 15630-3:2010\n– ISO 15630-3:2019\n– ISO 6892-1:2019\n– JIS Z 2241:2011\n– JIS Z 2241:2023\n– GB/T 21839-2019\n– มอก. 3286-2564\n(TIS 3286-2564 (2021))",
+     "standards": [
+      {
+       "raw": "ISO 15630-3:2010 | ISO 15630-3:2019",
+       "key": "ISO 15630-3",
+       "family": "ISO 15630",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1:2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241:2011 | JIS Z 2241:2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB/T 21839-2019",
+       "key": "GB/T 21839",
+       "family": "GB/T 21839",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3286-2564 | TIS 3286-2564 (2021)",
+       "key": "TIS 3286",
+       "family": "TIS 3286",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 15630-3",
+     "family": "ISO 15630",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB/T 21839",
+     "family": "GB/T 21839",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3286",
+     "family": "TIS 3286",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "15. ลวดชุบแข็งและอบคืนตัวสำหรับ\nคอนกรีตอัดแรง (Quenched and tempered wire for\nprestressed concrete)",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "– ความต้านแรงดึง, Rm\n(Tensile strength)\n– ความเค้นพิสูจน์สำหรับการยืดช่วง\nพลาสติก, 0.2% Rp0.2\n(0.2% Proof stress)\n– ความยืดรวมที่แรงดึงสูงสุด, Agt\n(Total elongation at maximum force)\n– ความยืดหลังจากขาด, A\n(Elongation after fracture)\n– ความผ่อนคลาย\n(Relaxation)",
+     "method": "– มอก. 3286-2564\n(TIS 3286-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 3286-2564 | TIS 3286-2564 (2021)",
+       "key": "TIS 3286",
+       "family": "TIS 3286",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3286",
+     "family": "TIS 3286",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "16. ลวดเหล็กกล้า\n(Steel wire)",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "– ความต้านแรงดึง\n(Tensile strength)\n– ความเค้นพิสูจน์\n(Proof strength)\n– ความยืด\n(Elongation)\n– การลดทอนพื้นที่\n(Reduction of area)",
+     "method": "– มอก. 244 เล่ม 7-2525\n(TIS 244 Part 7-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 7-2525 | TIS 244 Part 7-2525 (1982)",
+       "key": "TIS 244-7",
+       "family": "TIS 244",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244-7",
+     "family": "TIS 244",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

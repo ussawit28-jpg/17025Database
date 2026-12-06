@@ -1,0 +1,158 @@
+{
+ "id": 757,
+ "type": "testing",
+ "accreditation_no": "0545",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_117/XlyIPSQKOA-date_time20251104_031116.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_117/XlyIPSQKOA-date_time20251104_031116.pdf",
+  "sha256": "af6bc0b8c347b5a9a7725c44e851049b3d16e026a34abb058e8b095ea1fb448b",
+  "bytes": 140667
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0004",
+  "accreditation_no": "0545",
+  "issue_no": "3",
+  "valid_from": "24 ตุลาคม พ.ศ. 2568",
+  "valid_to": "11 ตุลาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Solid-state lighting products",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Total luminous flux\n• Method: Sphere\nspectroradiometer system\n• Method:\nGoniophotometer system\n- Luminous efficacy\n- Luminous intensity\ndistribution\n- Color characteristics\n• Method: Sphere-\nspectroradiometer system\n- Electrical characteristics\n• Voltage\n• Current\n• Power\n• Power factor\n• Frequency\n• Total harmonic distortions",
+     "method": "- IES LM-79-08\n- IES LM-79-19\n- IES LM-79-24\n- ANSI C78.377:2024",
+     "standards": [
+      {
+       "raw": "IES LM-79-08 | IES LM-79-19 | IES LM-79-24",
+       "key": "IES LM-79",
+       "family": "IES LM-79",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ANSI C78.377:2024",
+       "key": "ANSI C78.377",
+       "family": "ANSI C78",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total luminous flux\n• Method A: Measurement\nwith an integrating sphere\n• Method B: Calculation from\nthe luminous intensity\ndistribution\n- Luminous Efficacy\n- Luminous intensity distribution\n- Center beam intensity and\nbeam angles\n- Color characteristics\n- Electrical characteristics\n• Voltage\n• Current\n• Power\n• Power factor\n• Frequency\n• Total harmonic distortions",
+     "method": "- CIE S 025/E:2015",
+     "standards": [
+      {
+       "raw": "CIE S 025",
+       "key": "CIE S025",
+       "family": "CIE S025",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IES LM-79",
+     "family": "IES LM-79",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI C78.377",
+     "family": "ANSI C78",
+     "role": "หลัก"
+    },
+    {
+     "key": "CIE S025",
+     "family": "CIE S025",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. ระดับชั้นการป้องกันของเปลือกหุ้ม\nบริภัณฑ์ไฟฟ้า (รหัส IP)\n(Degrees of protection provided by\nenclosures (IP Code))",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- IP5X, IP6X\n- IPX5, IPX6",
+     "method": "- มอก. 513 – 2553\n(TISI 513 – 2553 (2010))\n- IEC 60529 Edition\n2.2:2013-08",
+     "standards": [
+      {
+       "raw": "มอก. 513 – 2553",
+       "key": "TIS 513",
+       "family": "TIS 513",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60529 Edition\n2.2:2013-08",
+       "key": "IEC 60529",
+       "family": "IEC 60529",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 513",
+     "family": "TIS 513",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60529",
+     "family": "IEC 60529",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. ระดับชั้นการป้องกันของเปลือกหุ้ม\nสำหรับบริภัณฑ์ไฟฟ้าจากการ\nกระแทกเชิงกลภายนอก (รหัส IK)\n(Degrees of protection provided by\nenclosures for electrical equipment against\nexternal mechanical impacts (IK code))",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- IK06 – IK11",
+     "method": "- มอก. 62262 – 2566\n(TISI 62262 – 2566 (2023))\n- IEC 62262 Edition\n1.1:2021-09",
+     "standards": [
+      {
+       "raw": "มอก. 62262 – 2566",
+       "key": "TIS 62262",
+       "family": "TIS 62262",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62262 Edition\n1.1:2021-09",
+       "key": "IEC 62262",
+       "family": "IEC 62262",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 62262",
+     "family": "TIS 62262",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62262",
+     "family": "IEC 62262",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

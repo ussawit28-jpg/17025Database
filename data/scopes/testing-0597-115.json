@@ -1,0 +1,431 @@
+{
+ "id": 115,
+ "type": "testing",
+ "accreditation_no": "0597",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_276/Mpwk2Yycqj-date_time20241217_081250.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_276/Mpwk2Yycqj-date_time20241217_081250.pdf",
+  "sha256": "ec240499192759b9dc8e123e26326aefc6498357e520d205e008a3d713691501",
+  "bytes": 117765
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0069",
+  "accreditation_no": "0597",
+  "issue_no": "4",
+  "valid_from": "27 พฤศจิกายน พ.ศ. 2567",
+  "valid_to": "8 ธันวาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขา โยธา (Civil field)",
+   "product": "1. Bolt",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tensile Strength",
+     "method": "- ASTM F606/F606M-16",
+     "standards": [
+      {
+       "raw": "ASTM F606/F606M-16",
+       "key": "ASTM F606",
+       "family": "ASTM F606",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM F606",
+     "family": "ASTM F606",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขา โยธา (Civil field)",
+   "product": "2. Metallic Materials\n• Round Bar\n• Round Specimen",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tension Test\n• Tensile\n• Elongation\n• Reduction of area\nLoad: 20 kN- 2 000 kN",
+     "method": "- ISO 6892-1:2019\n- JIS Z 2241-2011\n- ASTM E8/E8M-21\n- ASTM A370-20",
+     "standards": [
+      {
+       "raw": "ISO 6892-1:2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241-2011",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M-21",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-20",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขา โยธา (Civil field)",
+   "product": "3. Steel Product\n• Steel\n• Stainless Steel\n• Related alloy",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tension Test\n• Tensile\n• Elongation\n• Reduction of area\nLoad: 20 kN- 2 000 kN",
+     "method": "- ISO 6892-1:2019\n- JIS Z 2241-2011\n- ASTM E8/E8M-21\n- ASTM A370-20",
+     "standards": [
+      {
+       "raw": "ISO 6892-1:2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241-2011",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M-21",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-20",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขา โยธา (Civil field)",
+   "product": "4. วัสดุโลหะ\n(Metallic Materials)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบแรงดึง\n(Tension Test)\n• ความต้านแรงดึง\n(Tensile)\n• การลดทอนพื้นที่เป็นร้อยละ\n(Reduction of area)\n• ความยืด\n(Elongation)\nแรง 20 กิโลนิวตัน – 2 000 กิโลนิวตัน\n(Load: 20 kN- 2 000 kN)",
+     "method": "- มอก 2172 เล่ม1:2556\n(TIS 2172 Part 1-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก 2172 เล่ม1:2556 | TIS 2172 Part 1-2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขา โยธา (Civil field)",
+   "product": "5. Threaded Fasteners\n• Externally threaded\nfasteners\n• Bolt\n• Stud",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Tension Test\n(Full-Size test, Tension test\nspecimen)\n• Tensile\n• Proof Load\n• Elongation\n• Reduction of area\nLoad: 20 kN – 2 000 kN",
+     "method": "- ASTM F606/F606M-19\n- ASTM A370-20\n- ISO 898-1:2013",
+     "standards": [
+      {
+       "raw": "ASTM F606/F606M-19",
+       "key": "ASTM F606",
+       "family": "ASTM F606",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-20",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 898-1:2013",
+       "key": "ISO 898-1",
+       "family": "ISO 898",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM F606",
+     "family": "ASTM F606",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 898-1",
+     "family": "ISO 898",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขา โยธา (Civil field)",
+   "product": "6. Threaded Fasteners\n• Internally threaded\nfasteners\n• Nut",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Proof Load\nLoad: 20 kN – 2 000 kN",
+     "method": "- ASTM F606/F606M-19\n- ASTM A370-20\n- ISO 898-2:2012",
+     "standards": [
+      {
+       "raw": "ASTM F606/F606M-19",
+       "key": "ASTM F606",
+       "family": "ASTM F606",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-20",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 898-2:2012",
+       "key": "ISO 898-2",
+       "family": "ISO 898",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM F606",
+     "family": "ASTM F606",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 898-2",
+     "family": "ISO 898",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขา โยธา (Civil field)",
+   "product": "7. Structural Bolt",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Rotational Capacity Test:\nLoad: 20 kN - 500 kN",
+     "method": "- ASTM F3125-19e2",
+     "standards": [
+      {
+       "raw": "ASTM F3125-19",
+       "key": "ASTM F3125",
+       "family": "ASTM F3125",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM F3125",
+     "family": "ASTM F3125",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขา โยธา (Civil field)",
+   "product": "8. Metallic Materials Hardness",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Rockwell Hardness Test\n• HRBW\n• HRC",
+     "method": "-ISO 6508-1:2023\n- ISO 6508-1:2016\n- JIS Z 2245-2016\n- ASTM E18-20\n- ASTM F606/F606M-19",
+     "standards": [
+      {
+       "raw": "ISO 6508-1:2023 | ISO 6508-1:2016",
+       "key": "ISO 6508-1",
+       "family": "ISO 6508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2245-2016",
+       "key": "JIS Z2245",
+       "family": "JIS Z2245",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E18-20",
+       "key": "ASTM E18",
+       "family": "ASTM E18",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F606/F606M-19",
+       "key": "ASTM F606",
+       "family": "ASTM F606",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Vickers Hardness Test\n• HV10\nRang 100 HV10 – 940 HV10",
+     "method": "- ISO 6507-1:2023\n- ISO 6507-1:2018\n- JIS Z 2244-2018\n- ASTM E92-17\n-ASTM F606/F606M-19",
+     "standards": [
+      {
+       "raw": "ISO 6507-1:2023 | ISO 6507-1:2018",
+       "key": "ISO 6507-1",
+       "family": "ISO 6507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2244-2018",
+       "key": "JIS Z2244",
+       "family": "JIS Z2244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E92-17",
+       "key": "ASTM E92",
+       "family": "ASTM E92",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F606/F606M-19",
+       "key": "ASTM F606",
+       "family": "ASTM F606",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 6508-1",
+     "family": "ISO 6508",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2245",
+     "family": "JIS Z2245",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E18",
+     "family": "ASTM E18",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F606",
+     "family": "ASTM F606",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6507-1",
+     "family": "ISO 6507",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2244",
+     "family": "JIS Z2244",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E92",
+     "family": "ASTM E92",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": 486,
+ "type": "calibration",
+ "accreditation_no": "0356",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-397/GhckS8I4Fh-date_time20261111_111127.pdf/Calibration 0356 Issue No.1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-397/GhckS8I4Fh-date_time20261111_111127.pdf/Calibration 0356 Issue No.1.pdf",
+  "sha256": "16244f334c2bd23f031c2c3465f47b189e2ffe4a53a8bc86cc187175a6fde33e",
+  "bytes": 144142
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0058",
+  "accreditation_no": "0356",
+  "issue_no": "1",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "เคมี (Chemical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Breath alcohol\nEvidential breath analyzers\n44 mg/100 ml\n70 mg/100 ml",
+     "cmc": "1.2 mg/100 ml\n1.4 mg/100 ml",
+     "method": "Based on dry gas\ntechnique",
+     "lines": [
+      [
+       "Breath alcohol",
+       "",
+       "Based on dry gas"
+      ],
+      [
+       "Evidential breath analyzers",
+       "",
+       "technique"
+      ],
+      [
+       "44 mg/100 ml",
+       "1.2 mg/100 ml",
+       ""
+      ],
+      [
+       "70 mg/100 ml",
+       "1.4 mg/100 ml",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on dry gas\ntechnique",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

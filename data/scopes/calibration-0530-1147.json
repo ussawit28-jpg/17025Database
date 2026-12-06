@@ -1,0 +1,105 @@
+{
+ "id": 1147,
+ "type": "calibration",
+ "accreditation_no": "0530",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-301/0tG9soYwJJ-date_time20260831_080821..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-301/0tG9soYwJJ-date_time20260831_080821..pdf",
+  "sha256": "7f58853bf0c204656b81143f1f390ca979ff3cf0bba863d2cce44f62a898b620",
+  "bytes": 145931
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0055",
+  "accreditation_no": "0530",
+  "issue_no": "1",
+  "valid_from": "23 กรกฎาคม พ.ศ. 2569",
+  "valid_to": "22 กรกฎาคม พ.ศ. 2574",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "เคมี (Chemical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Gas detector\nOxygen in Nitrogen\n18 cmol/mol\nMethane in Air\n2.2 cmol/mol\n50 %LEL\nCarbon monoxide in Air\n100 µmol/mol\nHydrogen sulfide in Nitrogen\n25 µmol/mol",
+     "cmc": "0.38 cmol/mol\n6.1 cmol/mol\n2.5 %LEL\n5.8 µmol/mol\n1.7 µmol/mol",
+     "method": "Comparison with\nstandard gas mixture\nbased on\n1 point calibration",
+     "lines": [
+      [
+       "Gas detector",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Oxygen in Nitrogen",
+       "",
+       "standard gas mixture"
+      ],
+      [
+       "18 cmol/mol",
+       "0.38 cmol/mol",
+       "based on"
+      ],
+      [
+       "Methane in Air",
+       "",
+       "1 point calibration"
+      ],
+      [
+       "2.2 cmol/mol",
+       "6.1 cmol/mol",
+       ""
+      ],
+      [
+       "50 %LEL",
+       "2.5 %LEL",
+       ""
+      ],
+      [
+       "Carbon monoxide in Air",
+       "",
+       ""
+      ],
+      [
+       "100 µmol/mol",
+       "5.8 µmol/mol",
+       ""
+      ],
+      [
+       "Hydrogen sulfide in Nitrogen",
+       "",
+       ""
+      ],
+      [
+       "25 µmol/mol",
+       "1.7 µmol/mol",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nstandard gas mixture\nbased on\n1 point calibration",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

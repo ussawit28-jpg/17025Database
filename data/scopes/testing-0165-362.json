@@ -1,0 +1,1400 @@
+{
+ "id": 362,
+ "type": "testing",
+ "accreditation_no": "0165",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_170/eYePgh5hST-date_time20260129_010134.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_170/eYePgh5hST-date_time20260129_010134.pdf",
+  "sha256": "3ad7613a3115f0863bb38700a5f72a1b0082ccae75a5eadef0ed265ca31d6499",
+  "bytes": 272859
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 20,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0250",
+  "accreditation_no": "0165",
+  "issue_no": "5",
+  "valid_from": "22 ธันวาคม พ.ศ. 2568",
+  "valid_to": "28 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "1. Polymer parts and materials or\nmixing polymers, electronic\nparts",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Cadmium\nLimit of quantitation:\n5.0 mg/kg sample\n- Chromium\nLimit of quantitation:\n10.0 mg/kg sample\n- Lead\nLimit of quantitation:\n50.0 mg/kg sample\n- Mercury\nLimit of quantitation:\n15.0 mg/kg sample",
+     "method": "- RDMT-1602 based on IEC\n62321-4 and IEC 62321-5,\nEdition 1.0, 2013-06 by ICP-OES",
+     "standards": [
+      {
+       "raw": "RDMT-1602",
+       "key": "IN-HOUSE RDMT-1602",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC\n62321-4",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC 62321-5",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Cadmium\nLimit of quantitation:\n9.0 mg/kg sample\n- Chromium\nLimit of Quantitation:\n21.0 mg/kg sample\n- Lead\nLimit of Quantitation:\n14.0 mg/kg sample",
+     "method": "- RDMT-1052 based on\nIEC 62321-3-1 Edition 1.0,\n2013-06 by EDXRF",
+     "standards": [
+      {
+       "raw": "RDMT-1052",
+       "key": "IN-HOUSE RDMT-1052",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-3-1 Edition 1.0",
+       "key": "IEC 62321-3-1",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE RDMT-1602",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 62321-5",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE RDMT-1052",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-3-1",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "1. Polymer parts and materials\nor mixing polymers\nelectronic parts",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Mercury\nLimit of Quantitation:\n10.0 mg/kg sample",
+     "method": "- RDMT-1052 based on\nIEC 62321-3-1 Edition 1.0,\n2013-06 by EDXRF",
+     "standards": [
+      {
+       "raw": "RDMT-1052",
+       "key": "IN-HOUSE RDMT-1052",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-3-1 Edition 1.0",
+       "key": "IEC 62321-3-1",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Bromine\nLimit of quantitation:\n96.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Polybrominated biphenyl\n• Octabrominated biphenyl\n(Octa-BB)\nLimit of quantitation:\n20.0 mg/kg sample",
+     "method": "- RDMT-2092 based on IEC 62321-6\nEdition 1.0, 2015-06 by GC-MS",
+     "standards": [
+      {
+       "raw": "RDMT-2092",
+       "key": "IN-HOUSE RDMT-2092",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-6\nEdition 1.0",
+       "key": "IEC 62321-6",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Nonabrominated biphenyl\n(Nona-BB)\nLimit of quantitation:\n20.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Decabrominated biphenyl\n(Deca-BB)\nLimit of quantitation:\n20.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Polybrominated diphenyl ether\n• Heptabrominated diphenyl\nether (Hepta-BDE)\nLimit of quantitation:\n20.0 mg/kg sample",
+     "method": "- RDMT-2092 based on\nIEC 62321-6 Edition 1.0,\n2015-06 by GC-MS",
+     "standards": [
+      {
+       "raw": "RDMT-2092",
+       "key": "IN-HOUSE RDMT-2092",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-6 Edition 1.0",
+       "key": "IEC 62321-6",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Octabrominated diphenyl\nether (Octa-BDE)\nLimit of quantitation:\n20.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Nonabrominated diphenyl\nether (Nona-BDE)\nLimit of quantitation:\n20.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Decabrominated diphenyl\nether (Deca-BDE)\nLimit of quantitation:\n20.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Polybrominated biphenyl\n• Octabrominated biphenyl (Octa-BB)\nLimit of quantitation:\n20.0 mg/kg sample",
+     "method": "- RDMT-2094 based on\nIEC 62321-6 Edition 1.0,\n2015-06 by GC-MS",
+     "standards": [
+      {
+       "raw": "RDMT-2094",
+       "key": "IN-HOUSE RDMT-2094",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-6 Edition 1.0",
+       "key": "IEC 62321-6",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Nonabrominated biphenyl (Nona-BB)\nLimit of quantitation:\n20.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Decabrominated biphenyl (Deca-BB)\nLimit of quantitation:\n20.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Polybrominated diphenyl ether\n• Heptabrominated diphenyl ether\n(Hepta-BDE)\nLimit of quantitation:\n20.0 mg/kg sample",
+     "method": "- RDMT-2094 based on\nIEC 62321-6 Edition 1.0,\n2015-06 by GC-MS",
+     "standards": [
+      {
+       "raw": "RDMT-2094",
+       "key": "IN-HOUSE RDMT-2094",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-6 Edition 1.0",
+       "key": "IEC 62321-6",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Octabrominated diphenyl ether\n(Octa-BDE)\nLimit of quantitation:\n20.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Polybrominated diphenyl ether\n(cont.)\n• Nonabrominated diphenyl ether\n(Nona-BDE)\nLimit of quantitation:\n20.0 mg/kg sample\n• Decabrominated diphenyl ether\n(Deca-BDE)\nLimit of Quantitation:\n20.0 mg/kg sample",
+     "method": "- RDMT-2094 based on\nIEC 62321-6 Edition 1.0,\n2015-06 by GC-MS",
+     "standards": [
+      {
+       "raw": "RDMT-2094",
+       "key": "IN-HOUSE RDMT-2094",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-6 Edition 1.0",
+       "key": "IEC 62321-6",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Phthalates\n• Di-(2-ethylhexyl) phthalate (DEHP)\nLimit of quantitation:\n200.0 mg/kg sample",
+     "method": "- RDMT-2095 based on\nIEC 62321-8 Edition 1.0,\n2017-03 by GC-MS\n(High-range)",
+     "standards": [
+      {
+       "raw": "RDMT-2095",
+       "key": "IN-HOUSE RDMT-2095",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-8 Edition 1.0",
+       "key": "IEC 62321-8",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Benzyl butyl phthalate (BBP)\nLimit of quantitation:\n200.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Di-n-butyl phthalate (DBP)\nLimit of quantitation:\n200.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Di-isobutyl phthalate (DIBP)\nLimit of quantitation:\n200.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE RDMT-1052",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-3-1",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE RDMT-2092",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-6",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE RDMT-2094",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE RDMT-2095",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-8",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "1. Polymer parts and materials or\nmixing-polymers, Electronic parts",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Phthalates\n•Di-(2-ethylhexyl) phthalate\n(DEHP)\nLimit of quantitation:\n30.0 mg/kg sample\n•Benzyl butyl phthalate (BBP)\nLimit of quantitation:\n30.0 mg/kg sample\n•Di-n-butyl phthalate (DBP)\nLimit of quantitation:\n30.0 mg/kg sample\n•Di-isobutyl phthalate (DIBP)\nLimit of quantitation:\n30.0 mg/kg sample",
+     "method": "- RDMT-2095 based on IEC\n62321-8 Edition 1.0, 2017-03\nBy GC-MS (Low range)",
+     "standards": [
+      {
+       "raw": "RDMT-2095",
+       "key": "IN-HOUSE RDMT-2095",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC\n62321-8 Edition 1.0",
+       "key": "IEC 62321-8",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE RDMT-2095",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-8",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "1. Polymer parts and materials\nor mixing polymers\nelectronic parts",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Hexavalent Chromium\nLimit of quantitation:\n34 mg/kg sample",
+     "method": "- IEC 62321-7-2 Edition 1.0,\n2017-03 by UV-VIS\n(Microwave extraction)",
+     "standards": [
+      {
+       "raw": "IEC 62321-7-2 Edition 1.0",
+       "key": "IEC 62321-7-2",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Hexavalent Chromium\nLimit of quantitation:\n20 mg/kg sample",
+     "method": "- RDMT-2049 base on\nIEC 62321-7-2 Edition 1.0,\n2017-03 by UV-VIS\n(Ultrasonic extraction)",
+     "standards": [
+      {
+       "raw": "RDMT-2049",
+       "key": "IN-HOUSE RDMT-2049",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-7-2 Edition 1.0",
+       "key": "IEC 62321-7-2",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Per and Poly Fluoroalkyl substances\n(PFAS)\n• Perfluoro-n-butanoic acid (PFBA)\n• Perfluoro-n-pentanoic acid (PFPeA)\n• Perfluoro-n-hexanoic acid (PFHxA)\n• Perfluoro-n-heptanoic acid (PFHpA)\n• Perfluoro-n-octanoic acid (PFOA)\n• Perfluoro-n-nonanoic acid (PFNA)\n• Perfluoro-n-decanoic acid (PFDA)\n• Perfluoro-n-undecanoic acid\n(PFUdA/PFUnDA)\nLimit of quantitation:\n1.0 µg/kg sample",
+     "method": "- RDMT-1218 based on CN/TS\n15968: 2010 (E) by\nLC-MS/MS and\nBS EN 17681-1 : 2022 by\nLC-MS/MS",
+     "standards": [
+      {
+       "raw": "RDMT-1218",
+       "key": "IN-HOUSE RDMT-1218",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 17681-1 : 2022",
+       "key": "BS EN 17681-1",
+       "family": "BS EN 17681",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN 17681-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Per and Poly Fluoroalkylsubstances\n(PFAS)\n• Perfluoro-n-dodecanoic acid\n(PFDoA/PFDoDA)\n• Perfluoro-n-tridecanoic acid (PFTrDA)\n• Perfluoro-n-tetradecanoic acid\n(PFTeDA/PFTDA)\n• Perfluoro-n-hexadecanoic acid\n(PFHxDA)\n• Perfluoro-n-octadecanoic acid\n(PFODA)\n• Perfluoro-1-butanesulfonate (PFBS)\n• Perfluoro-1-pentanesulfonate (PFPeS)\n• Perfluoro-1-hexanesulfonate (PFHxS)\n• Perfluoro-1-heptanesulfonate (PFHpS)\nLimit of quantitation:\n1.0 µg/kg sample",
+     "method": "- RDMT-1218 based on\nCN/TS 15968: 2010 (E) by\nLC-MS/MS and\nBS EN 17681-1: 2022 by\nLC-MS/MS",
+     "standards": [
+      {
+       "raw": "RDMT-1218",
+       "key": "IN-HOUSE RDMT-1218",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 17681-1: 2022",
+       "key": "BS EN 17681-1",
+       "family": "BS EN 17681",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN 17681-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Per and Poly Fluoroalkylsubstances\n(PFAS) (cont.)\n• Perfluoro-1-octanesulfonate (PFOS)\n• Perfluoro-1-nonanesulfonate (PFNS)\n• Perfluoro-1-decanesulfonate (PFDS)\n• Perfluoro-1-dodecanesulfonate\n(PFDoS)\nLimit of quantitation:\n1.0 µg/kg sample",
+     "method": "- RDMT-1218 based on\nCN/TS 15968: 2010 (E) by\nLC-MS/MS and\nBS EN 17681-1: 2022 by\nLC-MS/MS",
+     "standards": [
+      {
+       "raw": "RDMT-1218",
+       "key": "IN-HOUSE RDMT-1218",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 17681-1: 2022",
+       "key": "BS EN 17681-1",
+       "family": "BS EN 17681",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN 17681-1"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62321-7-2",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE RDMT-2049",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE RDMT-1218",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 17681-1",
+     "family": "BS EN 17681",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "EN 17681-1"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. Lubricants",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- Cadmium\nLimit of quantitation:\n5.0 mg/kg sample",
+     "method": "- RDMT-1602 based on\nIEC 62321-4 and IEC 62321-5,\nEdition 1.0, 2013-06 by\nICP-OES",
+     "standards": [
+      {
+       "raw": "RDMT-1602",
+       "key": "IN-HOUSE RDMT-1602",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-4",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC 62321-5",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Chromium\nLimit of quantitation:\n10.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Lead\nLimit of quantitation:\n50.0 mg/kg sample",
+     "method": "- RDMT-1602 based on\nIEC 62321-4 and IEC 62321-5,\nEdition 1.0, 2013-06 by\nICP-OES",
+     "standards": [
+      {
+       "raw": "RDMT-1602",
+       "key": "IN-HOUSE RDMT-1602",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-4",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC 62321-5",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Mercury\nLimit of quantitation:\n15.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Polybrominated biphenyl\n• Octabrominated biphenyl\n(Octa-BB)\nLimit of quantitation:\n200.0 mg/kg sample",
+     "method": "- RDMT-2092 based on\nIEC 62321-6 Edition 1.0,\n2015-06 by GC-MS",
+     "standards": [
+      {
+       "raw": "RDMT-2092",
+       "key": "IN-HOUSE RDMT-2092",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-6 Edition 1.0",
+       "key": "IEC 62321-6",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• Nonabrominated biphenyl\n(Nona-BB)\nLimit of quantitation:\n200.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• Decabrominated biphenyl (Deca-\nBB)\nLimit of quantitation:\n200.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Polybrominated diphenyl ether\n• Heptabrominated diphenyl ether\n(Hepta-BDE)\nLimit of quantitation:\n200.0 mg/kg sample",
+     "method": "- RDMT-2092 based on\nIEC 62321-6 Edition 1.0,\n2015-06 by GC-MS",
+     "standards": [
+      {
+       "raw": "RDMT-2092",
+       "key": "IN-HOUSE RDMT-2092",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-6 Edition 1.0",
+       "key": "IEC 62321-6",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• Octabrominated diphenyl ether\n(Octa-BDE)\nLimit of quantitation:\n200.0 mg/kg sample\n• Nonabrominated diphenyl ether\n(Nona-BDE)\nLimit of quantitation:\n200.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Polybrominated diphenyl ether\n(cont.)\n• Decabrominated diphenyl ether\n(Deca-BDE)\nLimit of quantitation:\n200.0 mg/kg sample",
+     "method": "- DMT-2092 based on\nIEC 62321-6 Edition 1.0,\n2015-06 by GC-MS",
+     "standards": [
+      {
+       "raw": "DMT-2092",
+       "key": "IN-HOUSE DMT-2092",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-6 Edition 1.0",
+       "key": "IEC 62321-6",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Phthalates\n• Di-(2-ethylhexyl) phthalate (DEHP)\nLimit of quantitation:\n200.0 mg/kg sample",
+     "method": "- RDMT-2095 based on\nIEC 62321-8 Edition 1.0,\n2017-03 by GC-MS",
+     "standards": [
+      {
+       "raw": "RDMT-2095",
+       "key": "IN-HOUSE RDMT-2095",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-8 Edition 1.0",
+       "key": "IEC 62321-8",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Benzyl butyl phthalate (BBP)\nLimit of quantitation:\n200.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Di-n-butyl phthalate (DBP)\nLimit of quantitation:\n200.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Di-isobutyl phthalate (DIBP)\nLimit of quantitation:\n200.0 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE RDMT-1602",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 62321-5",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE RDMT-2092",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-6",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE DMT-2092",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE RDMT-2095",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-8",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Electronic parts\n- Steel and stainless steel",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- Cadmium\nLimit of quantitation:\n10.0 mg/kg sample\n- Chromium\nLimit of quantitation:\n15.0 mg/kg sample\n- Lead\nLimit of quantitation:\n150.0 mg/kg sample\n- Mercury\nLimit of quantitation:\n25.0 mg/kg sample",
+     "method": "- RDMT-1616 based on IEC 62321-4\nand IEC 62321-5, Edition 1.0\n2013- 06 and US EPA 3052: 1996\nRev.0 by ICP-OES",
+     "standards": [
+      {
+       "raw": "RDMT-1616",
+       "key": "IN-HOUSE RDMT-1616",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-4",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC 62321-5",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "US EPA 3052: 1996\nRev.0",
+       "key": "US EPA 3052",
+       "family": "US EPA 3052",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE RDMT-1616",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 62321-5",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "US EPA 3052",
+     "family": "US EPA 3052",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- Copper and copper alloy",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- Cadmium\nLimit of quantitation:\n10.0 mg/kg sample\n- Chromium\nLimit of quantitation:\n15.0 mg/kg sample",
+     "method": "- RDMT-1616 based on IEC 62321-4\nand IEC 62321-5, Edition 1.0\n2013- 06 and US EPA 3052: 1996\nRev.0 by ICP-OES",
+     "standards": [
+      {
+       "raw": "RDMT-1616",
+       "key": "IN-HOUSE RDMT-1616",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-4",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC 62321-5",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "US EPA 3052: 1996\nRev.0",
+       "key": "US EPA 3052",
+       "family": "US EPA 3052",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE RDMT-1616",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 62321-5",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "US EPA 3052",
+     "family": "US EPA 3052",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Electronic parts",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- Copper and copper alloy",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- Lead\nLimit of quantitation:\n100.0 mg/kg sample\n- Mercury\nLimit of quantitation:\n20.0 mg/kg sample",
+     "method": "- RDMT-1616 based on\nIEC 62321-4 and IEC 62321-5,\nEdition 1.0 2013- 06 and\nUS EPA 3052: 1996 Rev.0\nby ICP-OES",
+     "standards": [
+      {
+       "raw": "RDMT-1616",
+       "key": "IN-HOUSE RDMT-1616",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-4",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC 62321-5",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "US EPA 3052: 1996 Rev.0",
+       "key": "US EPA 3052",
+       "family": "US EPA 3052",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE RDMT-1616",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 62321-5",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "US EPA 3052",
+     "family": "US EPA 3052",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- Aluminium and aluminium\nalloy",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- Cadmium\nLimit of quantitation:\n5.0 mg/kg sample\n- Chromium\nLimit of quantitation:\n10.0 mg/kg sample\n- Lead\nLimit of quantitation:\n150.0 mg/kg sample\n- Mercury\nLimit of quantitation:\n30.0 mg/kg sample",
+     "method": "- RDMT-1616 based on\nIEC 62321-4 and IEC 62321-5,\nEdition 1.0 2013- 06 and\nUS EPA 3052: 1996 Rev.0\nby ICP-OES",
+     "standards": [
+      {
+       "raw": "RDMT-1616",
+       "key": "IN-HOUSE RDMT-1616",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-4",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC 62321-5",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "US EPA 3052: 1996 Rev.0",
+       "key": "US EPA 3052",
+       "family": "US EPA 3052",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE RDMT-1616",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 62321-5",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "US EPA 3052",
+     "family": "US EPA 3052",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Electronic parts",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- Magnet",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "- Cadmium\nLimit of quantitation:\n30.0 mg/kg sample\n- Chromium\nLimit of quantitation:\n15.0 mg/kg sample\n- Lead\nLimit of quantitation:\n100.0 mg/kg sample\n- Mercury\nLimit of quantitation:\n40.0 mg/kg sample",
+     "method": "- RDMT-1616 based on\nIEC 62321-4 and IEC 62321-5,\nEdition 1.0 2013- 06 and\nUS EPA 3052: 1996 Rev.0\nby ICP-OES",
+     "standards": [
+      {
+       "raw": "RDMT-1616",
+       "key": "IN-HOUSE RDMT-1616",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-4",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC 62321-5",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "US EPA 3052: 1996 Rev.0",
+       "key": "US EPA 3052",
+       "family": "US EPA 3052",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE RDMT-1616",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 62321-5",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "US EPA 3052",
+     "family": "US EPA 3052",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "1. Solder",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "- Cadmium\nLimit of quantitation:\n5.0 mg/kg sample\n- Chromium\nLimit of quantitation:\n10.0 mg/kg sample",
+     "method": "- RDMT-1616 based on\nIEC 62321-4 and IEC 62321-5,\nEdition 1.0 2013- 06 and\nUS EPA 3052: 1996 Rev.0\nby ICP-OES",
+     "standards": [
+      {
+       "raw": "RDMT-1616",
+       "key": "IN-HOUSE RDMT-1616",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-4",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC 62321-5",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "US EPA 3052: 1996 Rev.0",
+       "key": "US EPA 3052",
+       "family": "US EPA 3052",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- Lead\nLimit of quantitation:\n50.0 mg/kg sample\n- Mercury\nLimit of quantitation:\n30.0 mg/kg sample",
+     "method": "- RDMT-1616 based on\nIEC 62321-4 and IEC 62321-5,\nEdition 1.0 2013- 06 and\nUS EPA 3052: 1996 Rev.0\nby ICP-OES",
+     "standards": [
+      {
+       "raw": "RDMT-1616",
+       "key": "IN-HOUSE RDMT-1616",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-4",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC 62321-5",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "US EPA 3052: 1996 Rev.0",
+       "key": "US EPA 3052",
+       "family": "US EPA 3052",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE RDMT-1616",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 62321-5",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "US EPA 3052",
+     "family": "US EPA 3052",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "2. Metal chemical surface\ntreatment metal and coating\nmetal",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "- Hexavalent Chromium\nLimit of quantitation:\n0.13 µg/cm² with 50 cm² sample",
+     "method": "- IEC 62321-7-1 Edition 1.0,\n2015-09 by UV-VIS",
+     "standards": [
+      {
+       "raw": "IEC 62321-7-1 Edition 1.0",
+       "key": "IEC 62321-7-1",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62321-7-1",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "3. Chemical solution and\nsolvent",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "- Per and Poly Fluoroalkyl substances\n(PFAS)\n• Perfluoro-n-butanoic acid (PFBA)\n• Perfluoro-n-pentanoic acid (PFPeA)\n• Perfluoro-n-hexanoic acid (PFHxA)\n• Perfluoro-n-heptanoic acid (PFHpA)\nLimit of quantitation:\n1.0 µg/kg sample",
+     "method": "- RDMT-1218 based on CN/TS\n15968: 2010 (E) by LCMS/MS\nand BS EN 17681-1: 2022\nby LC-MS/MS",
+     "standards": [
+      {
+       "raw": "RDMT-1218",
+       "key": "IN-HOUSE RDMT-1218",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 17681-1: 2022",
+       "key": "BS EN 17681-1",
+       "family": "BS EN 17681",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN 17681-1"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE RDMT-1218",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 17681-1",
+     "family": "BS EN 17681",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "EN 17681-1"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "3. Chemical solution and\nSolvent",
+   "page": 17,
+   "rows": [
+    {
+     "page": 17,
+     "parameter": "- Per and Poly Fluoroalkyl substances\n(PFAS) (cont.)\n• Perfluoro-n-octanoic acid (PFOA)\n• Perfluoro-n-nonanoic acid (PFNA)\n• Perfluoro-n-decanoic acid (PFDA)\n• Perfluoro-n-undecanoic acid\n(PFUdA/PFUnDA)\n• Perfluoro-n-dodecanoic acid\n(PFDoA/PFDoDA)\n• Perfluoro-n-tridecanoic acid\n(PFTrDA)\n• Perfluoro-n-tetradecanoic acid\n(PFTeDA/PFTDA)\n• Perfluoro-n-hexadecanoic acid\n(PFHxDA)\nLimit of quantitation:\n1.0 µg/kg sample",
+     "method": "- RDMT-1218 based on CN/TS\n15968: 2010 (E) by LCMS/MS\nand BS EN 17681-1: 2022\nby LC-MS/MS",
+     "standards": [
+      {
+       "raw": "RDMT-1218",
+       "key": "IN-HOUSE RDMT-1218",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 17681-1: 2022",
+       "key": "BS EN 17681-1",
+       "family": "BS EN 17681",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN 17681-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Per and Poly Fluoroalkyl substances\n(PFAS) (cont.)\n• Perfluoro-n-octadecanoic acid\n(PFODA)\n• Perfluoro-1-butanesulfonate (PFBS)\n• Perfluoro-1-pentanesulfonate\n(PFPeS)\n• Perfluoro-1-hexanesulfonate (PFHxS)\n• Perfluoro-1-heptanesulfonate\n(PFHpS)\n• Perfluoro-1-octanesulfonate (PFOS)\n• Perfluoro-1-nonanesulfonate (PFNS)\n• Perfluoro-1-decanesulfonate (PFDS)\n• Perfluoro-1-dodecanesulfonate\n(PFDoS)\nLimit of quantitation:\n1.0 µg/kg sample",
+     "method": "- RDMT-1218 based on CN/TS\n15968: 2010 (E) by LCMS/MS\nand BS EN 17681-1: 2022\nby LC-MS/MS",
+     "standards": [
+      {
+       "raw": "RDMT-1218",
+       "key": "IN-HOUSE RDMT-1218",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 17681-1: 2022",
+       "key": "BS EN 17681-1",
+       "family": "BS EN 17681",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN 17681-1"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE RDMT-1218",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 17681-1",
+     "family": "BS EN 17681",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "EN 17681-1"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "1. Road vehicle",
+   "page": 19,
+   "rows": [
+    {
+     "page": 19,
+     "parameter": "- Cleanliness components and systems\n• Extraction by Liquid extraction\nwith Pressure rinse and Ultrasonic\ntechnique\n• Measurement particles size\n> 5 µm\n• Size range of particles\n5 µm < X < 15 µm\n15 µm < X < 25 µm\n25 µm < X < 50 µm\n50 µm < X < 100 µm\n100 µm < X < 150 µm",
+     "method": "- ISO 16232 First edition\n2018-12 by Gravimetric and\nLight optical analysis\n- VDA volume 19 part 1\n2nd revised edition, March\n2015 Inspection Technical\nCleanliness",
+     "standards": [
+      {
+       "raw": "ISO 16232",
+       "key": "ISO 16232",
+       "family": "ISO 16232",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "VDA volume 19 part 1\n2nd revised edition, March\n2015 Inspection Technical\nCleanliness",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Cleanliness components and systems\n(cont.)\n• Size range of particles (cont.)\n150 µm < X < 200 µm\n200 µm < X < 400 µm\n400 µm < X < 600 µm\n600 µm < X < 1000 µm\n1000 µm < X < 1500 µm\n1500 µm < X < 2000 µm\n2000 µm < X < 3000 µm\n3000 µm < X",
+     "method": "- ISO 16232 First edition\n2018-12 by Gravimetric\nand Light optical analysis\n- VDA volume 19 part 1 2nd\nrevised edition, March\n2015 Inspection Technical\nCleanliness",
+     "standards": [
+      {
+       "raw": "ISO 16232",
+       "key": "ISO 16232",
+       "family": "ISO 16232",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "VDA volume 19 part 1 2nd\nrevised edition, March\n2015 Inspection Technical\nCleanliness",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "• Count for total particles",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "• Types of particles:\nmetallic\nnon-metallic\nfiber\n• Gravimetric analysis",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 16232",
+     "family": "ISO 16232",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

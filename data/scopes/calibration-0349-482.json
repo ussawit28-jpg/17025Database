@@ -1,0 +1,695 @@
+{
+ "id": 482,
+ "type": "calibration",
+ "accreditation_no": "0349",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_518/QGQsgX3GeV-date_time20241104_101147.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_518/QGQsgX3GeV-date_time20241104_101147.pdf",
+  "sha256": "aedde98da6620c2bc51d98ed261ae53bd1cf4ef20b91bcabb3f1e53f317ed0bd",
+  "bytes": 219630
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 7,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0059",
+  "accreditation_no": "0349",
+  "issue_no": "3",
+  "valid_from": "24 ตุลาคม พ.ศ. 2567",
+  "valid_to": "9 ตุลาคม พ.ศ. 2570",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 7,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มิติ (1. Dimention)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, dial and digital caliper\nfor external measurement\n0 mm to 200 mm\n> 200 mm to 250 mm\n> 250 mm to 300 mm\nMicrometer caliper\nfor external measurement\n0 mm to 25 mm",
+     "cmc": "14 µm\n15 µm\n16 µm\n1.5 µm",
+     "method": "Based on JIS B 7507 : 1993\nBased on JIS B 7502 : 1994",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "Based on JIS B 7507 : 1993"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 200 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 250 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "> 250 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "Micrometer caliper",
+       "",
+       "Based on JIS B 7502 : 1994"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.5 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 1993",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7502 : 1994",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1. มวล (1. Mass)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Electronic balance\n1 mg to 50 g\n> 50 g to 100 g\n> 100 g to 200 g\n> 200 g to 300 g\n> 300 g to 500 g\n> 500 g to 1 000 g\n> 1 000 g to 1 500 g\n> 1 500 g to 2 000 g\n> 2 000 g to 3 000 g\n> 3 kg to 5 kg\n> 5 kg to 10 kg\n> 10 kg to 15 kg\n> 15 kg to 20 kg\n> 20 kg to 30 kg\n> 30 kg to 50 kg\n> 50 kg to 60 kg\n> 60 kg to 100 kg\n> 100 kg to 150 kg",
+     "cmc": "0.83 mg\n0.85 mg\n0.93 mg\n8.2 mg\n8.3 mg\n8.5 mg\n8.9 mg\n9.2 mg\n11 mg\n83 mg\n0.23 g\n0.33 g\n0.98 g\n1.2 g\n1.5 g\n1.7 g\n2.5 g\n8.8 g",
+     "method": "Based on UKAS LAB 14\n: 2022",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "Based on UKAS LAB 14"
+      ],
+      [
+       "1 mg to 50 g",
+       "0.83 mg",
+       ": 2022"
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.85 mg",
+       ""
+      ],
+      [
+       "> 100 g to 200 g",
+       "0.93 mg",
+       ""
+      ],
+      [
+       "> 200 g to 300 g",
+       "8.2 mg",
+       ""
+      ],
+      [
+       "> 300 g to 500 g",
+       "8.3 mg",
+       ""
+      ],
+      [
+       "> 500 g to 1 000 g",
+       "8.5 mg",
+       ""
+      ],
+      [
+       "> 1 000 g to 1 500 g",
+       "8.9 mg",
+       ""
+      ],
+      [
+       "> 1 500 g to 2 000 g",
+       "9.2 mg",
+       ""
+      ],
+      [
+       "> 2 000 g to 3 000 g",
+       "11 mg",
+       ""
+      ],
+      [
+       "> 3 kg to 5 kg",
+       "83 mg",
+       ""
+      ],
+      [
+       "> 5 kg to 10 kg",
+       "0.23 g",
+       ""
+      ],
+      [
+       "> 10 kg to 15 kg",
+       "0.33 g",
+       ""
+      ],
+      [
+       "> 15 kg to 20 kg",
+       "0.98 g",
+       ""
+      ],
+      [
+       "> 20 kg to 30 kg",
+       "1.2 g",
+       ""
+      ],
+      [
+       "> 30 kg to 50 kg",
+       "1.5 g",
+       ""
+      ],
+      [
+       "> 50 kg to 60 kg",
+       "1.7 g",
+       ""
+      ],
+      [
+       "> 60 kg to 100 kg",
+       "2.5 g",
+       ""
+      ],
+      [
+       "> 100 kg to 150 kg",
+       "8.8 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14\n: 2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. อุณหภูมิ (2. Temperature)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Temperature indicator with\nsensor\nThermocouple\nType E, J, K, N, T\n-20 ºC to -10 ºC\n> -10 ºC to 0 ºC\n> 0 ºC to 30 ºC\n> 30 ºC to 50 ºC\n> 50 ºC to 100 ºC\n> 100 ºC to 120 ºC\n> 120 ºC to 150 ºC\n> 150 ºC to 180 ºC\n> 180 ºC to 200 ºC\nResistance thermometer\n-20 ºC to 50 ºC\n> 50 ºC to 200 ºC\nDial thermometer\n0 ºC to 100 ºC\n> 100 ºC to 200 ºC",
+     "cmc": "0.46 ºC\n0.45 ºC\n0.47 ºC\n0.51 ºC\n0.65 ºC\n0.72 ºC\n0.83 ºC\n0.95 ºC\n1.1 ºC\n0.28 ºC\n0.29 ºC\n0.64 ºC\n1.2 ºC",
+     "method": "Comparison with\nStandard thermometer\nComparison with\nStandard thermometer",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "Thermocouple",
+       "",
+       ""
+      ],
+      [
+       "Type E, J, K, N, T",
+       "",
+       ""
+      ],
+      [
+       "-20 ºC to -10 ºC",
+       "0.46 ºC",
+       ""
+      ],
+      [
+       "> -10 ºC to 0 ºC",
+       "0.45 ºC",
+       ""
+      ],
+      [
+       "> 0 ºC to 30 ºC",
+       "0.47 ºC",
+       ""
+      ],
+      [
+       "> 30 ºC to 50 ºC",
+       "0.51 ºC",
+       ""
+      ],
+      [
+       "> 50 ºC to 100 ºC",
+       "0.65 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 120 ºC",
+       "0.72 ºC",
+       ""
+      ],
+      [
+       "> 120 ºC to 150 ºC",
+       "0.83 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 180 ºC",
+       "0.95 ºC",
+       ""
+      ],
+      [
+       "> 180 ºC to 200 ºC",
+       "1.1 ºC",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-20 ºC to 50 ºC",
+       "0.28 ºC",
+       ""
+      ],
+      [
+       "> 50 ºC to 200 ºC",
+       "0.29 ºC",
+       ""
+      ],
+      [
+       "Dial thermometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "0 ºC to 100 ºC",
+       "0.64 ºC",
+       "Standard thermometer"
+      ],
+      [
+       "> 100 ºC to 200 ºC",
+       "1.2 ºC",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nStandard thermometer\nComparison with\nStandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "2.อุณหภูมิ (2. Temperature)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Temperature controlled\nenclosure\n-20 ºC to 0 ºC\n> 0 ºC to 50 ºC\n> 50 ºC to 100 ºC\n> 100 ºC to 200 ºC\nLiquid bath\n30 ºC to 100 ºC",
+     "cmc": "0.99 ºC\n0.93 ºC\n0.97 ºC\n1.1 ºC\n0.53 ºC",
+     "method": "Based on TLAS G-20-1\n/02-08 (E)\nBased on ASTM E715-80\n(Reapproved 2022)",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "Based on TLAS G-20-1"
+      ],
+      [
+       "enclosure",
+       "",
+       "/02-08 (E)"
+      ],
+      [
+       "-20 ºC to 0 ºC",
+       "0.99 ºC",
+       ""
+      ],
+      [
+       "> 0 ºC to 50 ºC",
+       "0.93 ºC",
+       ""
+      ],
+      [
+       "> 50 ºC to 100 ºC",
+       "0.97 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 200 ºC",
+       "1.1 ºC",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "Based on ASTM E715-80"
+      ],
+      [
+       "30 ºC to 100 ºC",
+       "0.53 ºC",
+       "(Reapproved 2022)"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM E715-80\n(Reapproved 2022)",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "3. ความดัน (3. Pressure)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Pressure Measuring Instrument\nPressure gauge\nGauge pressure (Pe)\n-0.08 MPa to 0 MPa\n> 0 MPa to 0.7 MPa\n> 0.7 MPa to 1.4 MPa\n> 1.4 MPa to 2.0 MPa",
+     "cmc": "1.1 kPa\n11 kPa\n16 kPa\n30 kPa",
+     "method": "DKD R 6-1 : 2014\n(Sequence C)\nPressure medium : Air",
+     "lines": [
+      [
+       "Pressure Measuring Instrument",
+       "",
+       ""
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "DKD R 6-1 : 2014"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       "(Sequence C)"
+      ],
+      [
+       "-0.08 MPa to 0 MPa",
+       "1.1 kPa",
+       "Pressure medium : Air"
+      ],
+      [
+       "> 0 MPa to 0.7 MPa",
+       "11 kPa",
+       ""
+      ],
+      [
+       "> 0.7 MPa to 1.4 MPa",
+       "16 kPa",
+       ""
+      ],
+      [
+       "> 1.4 MPa to 2.0 MPa",
+       "30 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R 6-1 : 2014",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "4.เคมี (4. Chemical)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "pH meter\nNominal pH\n4\n7\n10\nDC voltage\n-177.48 mV to 177.48 mV\nConductivity meter\n1 413 µS/cm\n12.88 mS/cm",
+     "cmc": "0.019\n0.019\n0.019\n0.074 mV\n26 µS/cm\n0.24 mS/cm",
+     "method": "Direct measurement with\nCertified reference material\nComparison with\nDC voltage standard\nDirect measurement with\nCertified reference material",
+     "lines": [
+      [
+       "pH meter",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "Nominal pH",
+       "",
+       "Certified reference material"
+      ],
+      [
+       "4",
+       "0.019",
+       ""
+      ],
+      [
+       "7",
+       "0.019",
+       ""
+      ],
+      [
+       "10",
+       "0.019",
+       ""
+      ],
+      [
+       "DC voltage",
+       "",
+       "Comparison with"
+      ],
+      [
+       "-177.48 mV to 177.48 mV",
+       "0.074 mV",
+       "DC voltage standard"
+      ],
+      [
+       "Conductivity meter",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "1 413 µS/cm",
+       "26 µS/cm",
+       "Certified reference material"
+      ],
+      [
+       "12.88 mS/cm",
+       "0.24 mS/cm",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nCertified reference material\nComparison with\nDC voltage standard\nDirect measurement with\nCertified reference material",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "5.ไฟฟ้า (5. Electrical)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "Measuring instrument\nTemperature indicator\nThermocouple\n(with cold junction\ncompensation)\nType J\n0 ºC to 1 190 ºC\nType K\n0 ºC to 1 300 ºC\nType T\n-100 ºC to 390 ºC\nResistance thermometer\n2-wire and 3-wire\n-190 ºC to 790 ºC",
+     "cmc": "0.69 ºC\n0.76 ºC\n0.74 ºC\n0.66 ºC",
+     "method": "Based on EURAMET cg-11\nversion 2.0 (03/2011)",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "Temperature indicator",
+       "",
+       "Based on EURAMET cg-11"
+      ],
+      [
+       "Thermocouple",
+       "",
+       "version 2.0 (03/2011)"
+      ],
+      [
+       "(with cold junction",
+       "",
+       ""
+      ],
+      [
+       "compensation)",
+       "",
+       ""
+      ],
+      [
+       "Type J",
+       "",
+       ""
+      ],
+      [
+       "0 ºC to 1 190 ºC",
+       "0.69 ºC",
+       ""
+      ],
+      [
+       "Type K",
+       "",
+       ""
+      ],
+      [
+       "0 ºC to 1 300 ºC",
+       "0.76 ºC",
+       ""
+      ],
+      [
+       "Type T",
+       "",
+       ""
+      ],
+      [
+       "-100 ºC to 390 ºC",
+       "0.74 ºC",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "2-wire and 3-wire",
+       "",
+       ""
+      ],
+      [
+       "-190 ºC to 790 ºC",
+       "0.66 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-11",
+       "key": "EURAMET cg-11",
+       "family": "EURAMET cg-11",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-11",
+     "family": "EURAMET cg-11",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

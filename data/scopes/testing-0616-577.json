@@ -1,0 +1,53 @@
+{
+ "id": 577,
+ "type": "testing",
+ "accreditation_no": "0616",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-554/A5yMIcY5hs-date_time20250508_090544.pdf/scope_GPV Issue.02.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-554/A5yMIcY5hs-date_time20250508_090544.pdf/scope_GPV Issue.02.pdf",
+  "sha256": "fd41fe04e9a293c572a090e0408b3a015f8d279ac554e5c8d13c4b17dde5a5c4",
+  "bytes": 58457
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0130",
+  "accreditation_no": "0616",
+  "issue_no": "2",
+  "valid_from": "7 เมษายน พ.ศ. 2566",
+  "valid_to": "6 เมษายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Printed circuit boards\nassembly",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Micro sectioning and measurement\nofprint wiring products",
+     "method": "- IPC-TM-650 Test Methods\nManual number 2.1.1\nRevision F Method A",
+     "standards": [
+      {
+       "raw": "IPC-TM-650",
+       "key": "IPC-TM-650",
+       "family": "IPC-TM-650",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IPC-TM-650",
+     "family": "IPC-TM-650",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

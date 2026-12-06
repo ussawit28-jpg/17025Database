@@ -1,0 +1,476 @@
+{
+ "id": 691,
+ "type": "testing",
+ "accreditation_no": "0217",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_017/0FqIIJVwMZ-date_time20250702_030737.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_017/0FqIIJVwMZ-date_time20250702_030737.pdf",
+  "sha256": "1c39c6d2c199def0b731561eabb416a631b92536a3d0971b91aadd089bf5458e",
+  "bytes": 170872
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0244",
+  "accreditation_no": "0217",
+  "issue_no": "3",
+  "valid_from": "23 มิถุนายน พ.ศ. 2568",
+  "valid_to": "14 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "1. น้ำตาลทรายดิบ\n(raw sugar)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Colour MOPs buffer\n700 IU7.0 to 3 500 IU7.0",
+     "method": "- ICUMSA Method GS9/1/2/3-8\n(2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS9/1/2/3-8\n(2011)",
+       "key": "ICUMSA GS-9/1/2/3-8",
+       "family": "ICUMSA GS-9/1/2/3-8",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-9/1/2/3-8",
+     "family": "ICUMSA GS-9/1/2/3-8",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "2. กากน้ำตาลสุดท้าย\n(final molasses)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Total reducing sugar\n(as invert sugar)\n40% by weight to\n80% by weight",
+     "method": "- ICUMSA Method GS4/3-7 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS4/3-7 (2011)",
+       "key": "ICUMSA GS-4/3-7",
+       "family": "ICUMSA GS-4/3-7",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-4/3-7",
+     "family": "ICUMSA GS-4/3-7",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (food and food products field)",
+   "product": "1. น้ำตาลทรายขาว\n(white sugar)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Moisture\n% by weight",
+     "method": "- ICUMSA Method GS 2/1/3/9-15\n(2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS 2/1/3/9-15\n(2007)",
+       "key": "ICUMSA GS-2/1/3/9-15",
+       "family": "ICUMSA GS-2/1/3/9-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Colour\nNot exceeding 50 IU",
+     "method": "- ICUMSA Method GS 2/3-10 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS 2/3-10 (2011)",
+       "key": "ICUMSA GS-2/3-10",
+       "family": "ICUMSA GS-2/3-10",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Colour\n50 IU7.0 to 300 IU7.0",
+     "method": "- ICUMSA Method GS2/3-9 (2005)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/3-9 (2005)",
+       "key": "ICUMSA GS-2/3-9",
+       "family": "ICUMSA GS-2/3-9",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Colour MOPs buffer\n9 IU7.0 to 300 IU7.0",
+     "method": "- ICUMSA Method GS9/1/2/3-8\n(2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS9/1/2/3-8\n(2011)",
+       "key": "ICUMSA GS-9/1/2/3-8",
+       "family": "ICUMSA GS-9/1/2/3-8",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Polarization\n97.00 ⸰Z to 99.99 ⸰Z",
+     "method": "- ICUMSA Method GS2/3-1 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/3-1 (2011)",
+       "key": "ICUMSA GS-2/3-1",
+       "family": "ICUMSA GS-2/3-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Conductivity ash\n0.004 0% by weight to\n0.064 5% by weight",
+     "method": "- ICUMSA Method GS2/3/9-17\n(2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/3/9-17\n(2011)",
+       "key": "ICUMSA GS-2/3/9-17",
+       "family": "ICUMSA GS-2/3/9-17",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "– Particle size distribution\n0.40 mm to 1.00 mm",
+     "method": "- ICUMSA Method GS2/9-37 (2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/9-37 (2007)",
+       "key": "ICUMSA GS-2/9-37",
+       "family": "ICUMSA GS-2/9-37",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2/1/3/9-15",
+     "family": "ICUMSA GS-2/1/3/9-15",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-10",
+     "family": "ICUMSA GS-2/3-10",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-9",
+     "family": "ICUMSA GS-2/3-9",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-9/1/2/3-8",
+     "family": "ICUMSA GS-9/1/2/3-8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-1",
+     "family": "ICUMSA GS-2/3-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3/9-17",
+     "family": "ICUMSA GS-2/3/9-17",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/9-37",
+     "family": "ICUMSA GS-2/9-37",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (food and food products field)",
+   "product": "3. น้ำตาลทรายขาวบริสุทธิ์\n(refined sugar)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Moisture\n% by weight",
+     "method": "ICUMSA Method GS2/1/3/9-15\n(2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/1/3/9-15\n(2007)",
+       "key": "ICUMSA GS-2/1/3/9-15",
+       "family": "ICUMSA GS-2/1/3/9-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Colour\nNot exceeding 50 IU",
+     "method": "ICUMSA Method GS2/3-10 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/3-10 (2011)",
+       "key": "ICUMSA GS-2/3-10",
+       "family": "ICUMSA GS-2/3-10",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Colour MOPs buffer\n9 IU7.0 to 300 IU7.0",
+     "method": "- ICUMSA Method GS9/1/2/3-8\n(2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS9/1/2/3-8\n(2011)",
+       "key": "ICUMSA GS-9/1/2/3-8",
+       "family": "ICUMSA GS-9/1/2/3-8",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Polarization\n97.00 ⸰Z to 99.99 ⸰Z",
+     "method": "- ICUMSA Method GS2/3-1 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/3-1 (2011)",
+       "key": "ICUMSA GS-2/3-1",
+       "family": "ICUMSA GS-2/3-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Conductivity ash\n0.004 0% by weight to\n0.064 5% by weight",
+     "method": "- ICUMSA Method GS2/3/9-17\n(2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/3/9-17\n(2011)",
+       "key": "ICUMSA GS-2/3/9-17",
+       "family": "ICUMSA GS-2/3/9-17",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Particle size distribution\n0.40 mm to 1.00 mm",
+     "method": "- ICUMSA Method GS2/9-37 (2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/9-37 (2007)",
+       "key": "ICUMSA GS-2/9-37",
+       "family": "ICUMSA GS-2/9-37",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2/1/3/9-15",
+     "family": "ICUMSA GS-2/1/3/9-15",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-10",
+     "family": "ICUMSA GS-2/3-10",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-9/1/2/3-8",
+     "family": "ICUMSA GS-9/1/2/3-8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-1",
+     "family": "ICUMSA GS-2/3-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3/9-17",
+     "family": "ICUMSA GS-2/3/9-17",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/9-37",
+     "family": "ICUMSA GS-2/9-37",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (food and food products field)",
+   "product": "4. น้ำตาลทรายขาวบริสุทธิ์พิเศษ\n(super refined sugar)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Moisture\n% by weight",
+     "method": "- ICUMSA Method GS2/1/3/9-15\n(2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/1/3/9-15\n(2007)",
+       "key": "ICUMSA GS-2/1/3/9-15",
+       "family": "ICUMSA GS-2/1/3/9-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Colour\nNot exceeding 50 IU",
+     "method": "- ICUMSA Method GS2/3-10 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/3-10 (2011)",
+       "key": "ICUMSA GS-2/3-10",
+       "family": "ICUMSA GS-2/3-10",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Colour MOPs buffer\n9 IU7.0 to 300 IU7.0",
+     "method": "- ICUMSA Method GS9/1/2/3-8\n(2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS9/1/2/3-8\n(2011)",
+       "key": "ICUMSA GS-9/1/2/3-8",
+       "family": "ICUMSA GS-9/1/2/3-8",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Polarization\n97.00 ⸰Z to 99.99 ⸰Z",
+     "method": "- ICUMSA Method GS2/3-1 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/3-1 (2011)",
+       "key": "ICUMSA GS-2/3-1",
+       "family": "ICUMSA GS-2/3-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Conductivity ash\n0.004 0% by weight to\n0.064 5% by weight",
+     "method": "- ICUMSA Method GS2/3/9-17\n(2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/3/9-17\n(2011)",
+       "key": "ICUMSA GS-2/3/9-17",
+       "family": "ICUMSA GS-2/3/9-17",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Particle size distribution\n0.40 mm to 1.00 mm",
+     "method": "- ICUMSA Method GS2/9-37 (2007)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2/9-37 (2007)",
+       "key": "ICUMSA GS-2/9-37",
+       "family": "ICUMSA GS-2/9-37",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2/1/3/9-15",
+     "family": "ICUMSA GS-2/1/3/9-15",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-10",
+     "family": "ICUMSA GS-2/3-10",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-9/1/2/3-8",
+     "family": "ICUMSA GS-9/1/2/3-8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-1",
+     "family": "ICUMSA GS-2/3-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3/9-17",
+     "family": "ICUMSA GS-2/3/9-17",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/9-37",
+     "family": "ICUMSA GS-2/9-37",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. น้ำเสีย\n(wastewater)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- pH\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24rd edition, 2023, part 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24rd edition, 2023, part 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

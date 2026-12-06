@@ -1,0 +1,64 @@
+{
+ "id": 754,
+ "type": "testing",
+ "accreditation_no": "1721",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-512/lpPDjhrl7g-date_time20231003_101011..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-512/lpPDjhrl7g-date_time20231003_101011..pdf",
+  "sha256": "d93457116ba0c4d73a207e0e4547839281ff02400f66529ff753f748c53ec117",
+  "bytes": 80289
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0001",
+  "accreditation_no": "1721",
+  "issue_no": "1",
+  "valid_from": "19 กันยายน พ.ศ. 2566",
+  "valid_to": "18 กันยายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "ยางล้อแบบสูบลมสำหรับ\nรถจักรยานยนต์และโมเปด\n(Pneumatic tyres for motor-cycles and\nmopeds)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ลักษณะทั่วไป\n(General requirement test)\n- ขนาด\n(Size)\n- Markings\n- Dimension of tyres\n- Load /Speed performance tests\nDynamic growth of tyres",
+     "method": "- มอก. 2720-2560\n(TIS 2720-2560 (2017))\n- UN Regulation No.75\nRevision 2",
+     "standards": [
+      {
+       "raw": "มอก. 2720-2560 | TIS 2720-2560 (2017)",
+       "key": "TIS 2720",
+       "family": "TIS 2720",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.75\nRevision 2",
+       "key": "UN R75",
+       "family": "UN R75",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2720",
+     "family": "TIS 2720",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R75",
+     "family": "UN R75",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

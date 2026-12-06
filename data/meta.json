@@ -1,0 +1,27 @@
+{
+ "source": "https://center.tisi.go.th",
+ "checked_at": "2026-12-06T01:49:33+00:00",
+ "parser_version": "23adc6e5e391",
+ "counts": {
+  "labs": 853,
+  "by_type": {
+   "calibration": 312,
+   "testing": 541
+  },
+  "by_status": {
+   "อ่านสำเร็จ": 841,
+   "ไม่มีลิงก์ขอบข่ายบนเว็บ": 8,
+   "ไฟล์ภาพ อ่านอัตโนมัติไม่ได้": 2,
+   "อ่านได้แต่มีข้อสังเกต": 2
+  },
+  "rows": 18125,
+  "stale": 0
+ },
+ "added": [],
+ "removed": [],
+ "scopes_reparsed": [],
+ "failures": [],
+ "contact_redactions": 0,
+ "duration_s": 1,
+ "note": "ชุดแรก: รายละเอียดห้องปฏิบัติการดึงจากเว็บ สมอ. เมื่อ 2026-12-06 01:15-01:49 UTC"
+}

@@ -1,0 +1,53 @@
+{
+ "id": 1155,
+ "type": "testing",
+ "accreditation_no": "1861",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-048/QK5XVgwqss-date_time20261021_031028..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-048/QK5XVgwqss-date_time20261021_031028..pdf",
+  "sha256": "92cdbbcab1c61f5106a303b9f0c30a275794d46508b561def01b70e239e4777e",
+  "bytes": 163282
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "27-LB0003",
+  "accreditation_no": "1861",
+  "issue_no": "1",
+  "valid_from": "23 กันยายน พ.ศ. 2569",
+  "valid_to": "22 กันยายน พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "Lubricating grease",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Dropping point\n100 °C to 316 °C",
+     "method": "- ASTM D2265-22",
+     "standards": [
+      {
+       "raw": "ASTM D2265-22",
+       "key": "ASTM D2265",
+       "family": "ASTM D2265",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D2265",
+     "family": "ASTM D2265",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

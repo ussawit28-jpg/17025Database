@@ -1,0 +1,284 @@
+{
+ "id": 340,
+ "type": "testing",
+ "accreditation_no": "0213",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-219/iwdJye9abE-date_time20241025_101027.pdf/GqJ26jynN0-date_time20240315_020322.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-219/iwdJye9abE-date_time20241025_101027.pdf/GqJ26jynN0-date_time20240315_020322.pdf",
+  "sha256": "720225d2b396159200e2e370651dc2fd93c0bb583fbdfdb551c5b7fd49d7a6bf",
+  "bytes": 169839
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0213",
+  "accreditation_no": "0213",
+  "issue_no": "2",
+  "valid_from": "27 กรกฎาคม พ.ศ. 2565",
+  "valid_to": "7 กรกฎาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "เหล็กกล้าไร้สนิม\n(Stainless steel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "การทดสอบทางกล\n(Mechanical testing)\n- การทดสอบความแข็งแบบรอกเวลล์\n(Rockwell hardness test)\n• HRBW\n- การทดสอบความแข็งแบบวิกเกอร์\n(Vickers hardness test)\n• HV05",
+     "method": "- มอก. 244 เล่ม 3 - 2520\n(TIS 244 Part 3 - 2520 (1977))\n- มอก. 2171 เล่ม 1 - 2555\n(TIS 2171 Part 1 - 2555 (2012))\n- ISO 6508-1: 2016\n- ASTM E 18-20\n- JIS Z 2245: 2016\n- มอก. 244 เล่ม 1 - 2520\n(TIS 244 Part 1 - 2520 (1977))\n- มอก. 2169 เล่ม 1 - 2555\n(TIS 2169 Part 1 - 2555 (2012))\n- ISO 6507-1: 2018\n- ASTM E 92 - 17\n- JIS Z 2244: 2009",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 3 - 2520 | TIS 244 Part 3 - 2520 (1977)",
+       "key": "TIS 244-3",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2171 เล่ม 1 - 2555 | TIS 2171 Part 1 - 2555 (2012)",
+       "key": "TIS 2171-1",
+       "family": "TIS 2171",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6508-1: 2016",
+       "key": "ISO 6508-1",
+       "family": "ISO 6508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 18-20",
+       "key": "ASTM E18",
+       "family": "ASTM E18",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2245: 2016",
+       "key": "JIS Z2245",
+       "family": "JIS Z2245",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 1 - 2520 | TIS 244 Part 1 - 2520 (1977)",
+       "key": "TIS 244-1",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2169 เล่ม 1 - 2555 | TIS 2169 Part 1 - 2555 (2012)",
+       "key": "TIS 2169-1",
+       "family": "TIS 2169",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6507-1: 2018",
+       "key": "ISO 6507-1",
+       "family": "ISO 6507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 92",
+       "key": "ASTM E92",
+       "family": "ASTM E92",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2244: 2009",
+       "key": "JIS Z2244",
+       "family": "JIS Z2244",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244-3",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2171-1",
+     "family": "TIS 2171",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6508-1",
+     "family": "ISO 6508",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E18",
+     "family": "ASTM E18",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2245",
+     "family": "JIS Z2245",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-1",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2169-1",
+     "family": "TIS 2169",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6507-1",
+     "family": "ISO 6507",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E92",
+     "family": "ASTM E92",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2244",
+     "family": "JIS Z2244",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "เหล็กกล้าไร้สนิม (Stainless steel)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบโดยการดึง\n(Tension test)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความเค้นพิสูจน์\n(Proof strength)\n• ความยืด\n(Elongation)\n• Tensile strength\n• Yield strength\n• Elongation",
+     "method": "- มอก. 244 เล่ม 4-5 - 2525\n(TIS 244 Part 4-5 - 2525 (1982))\n- มอก. 2172 เล่ม 1 - 2556\n(TIS 2172 Part 1 - 2556 (2013))\n- ISO 6892-1: 2019\n- JIS Z 2241: 2011\n- ASTM E8/E8M - 21",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 4 | TIS 244 Part 4",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1 - 2556 | TIS 2172 Part 1 - 2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1: 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241: 2011",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Chemical testing\n- Chromium\n17.20% to 19.96% by mass\n- Nickel\n7.5% to 11.92% by mass\n- Molybdenum\n0.07% to 2.74% by mass\n- Manganese\n0.06% to 1.83% by mass\n- Silicon\n0.08% to 0.90% by mass\n- Carbon\n0.011% to 0.14% by mass\n- Phosphorous\n0.005 3% to 0.045% by mass\n- Sulfur\n0.003 1% to 0.023% by mass",
+     "method": "- ASTM E 1086-14",
+     "standards": [
+      {
+       "raw": "ASTM E 1086-14",
+       "key": "ASTM E1086",
+       "family": "ASTM E1086",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Chemical testing\n- Chromium\n8.17% to 17.19% by mass\n- Nickel\n0.17% to 6.124% by mass\n- Manganese\n1.84% to 9.72% by mass\n- Silicon\n0.91% to 1.20% by mass\n- Sulfur\n0.024% to 0.049% by mass\n- Carbon\n0.010 3% to 0.15% by mass\n- Aluminium\n0.002% to 0.07% by mass\n- Nitrogen\n0.004 5% to 0.32% by mass",
+     "method": "- In-house method : LAB/WI17-\n07 based on ASTM E 1086-14",
+     "standards": [
+      {
+       "raw": "In-house method : LAB/WI17",
+       "key": "IN-HOUSE LAB/WI17",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 1086-14",
+       "key": "ASTM E1086",
+       "family": "ASTM E1086",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Copper\n0.98% to 3.69% by mass\n- Titanium\n0.002% to 1.04% by mass\n- Niobium\n0.04% to 0.99% by mass",
+     "method": "- In-house method : LAB/WI17-\n07 based on ASTM E 1086-14",
+     "standards": [
+      {
+       "raw": "In-house method : LAB/WI17",
+       "key": "IN-HOUSE LAB/WI17",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 1086-14",
+       "key": "ASTM E1086",
+       "family": "ASTM E1086",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1086",
+     "family": "ASTM E1086",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE LAB/WI17",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

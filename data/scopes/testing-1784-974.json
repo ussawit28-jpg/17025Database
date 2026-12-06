@@ -1,0 +1,158 @@
+{
+ "id": 974,
+ "type": "testing",
+ "accreditation_no": "1784",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-091/G9ndGV8I56-date_time20240902_090925..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-091/G9ndGV8I56-date_time20240902_090925..pdf",
+  "sha256": "080ce77bd5e645ba136c7ab6cf630a7836d0ed2226e26a204ec40f0bb6051df7",
+  "bytes": 95391
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0207",
+  "accreditation_no": "1784",
+  "issue_no": "1",
+  "valid_from": "27 สิงหาคม พ.ศ. 2567",
+  "valid_to": "26 สิงหาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาอุตสาหกรรมป้องกันประเทศ (National defense industry field)",
+   "product": "1. Personal Body Armor",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Ballistic test",
+     "method": "- NIJ Standard - 0101.06,\nJuly 2008",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "NIJ Standard - 0101.06,\nJuly 2008",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอุตสาหกรรมป้องกันประเทศ (National defense industry field)",
+   "product": "2. Personal Body Armor",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Stab resistance",
+     "method": "- NIJ Standard - 0115.00,\nSeptember 2006",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "NIJ Standard - 0115.00,\nSeptember 2006",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอุตสาหกรรมป้องกันประเทศ (National defense industry field)",
+   "product": "3. Ballistic Resistance Protective\nMaterials",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Ballistic resistance test",
+     "method": "- NIJ Standard - 0108.01,\nSeptember 1985",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "NIJ Standard - 0108.01,\nSeptember 1985",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอุตสาหกรรมป้องกันประเทศ (National defense industry field)",
+   "product": "4. Ballistic Helmets",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Ballistic penetration test\ncl. 5.2",
+     "method": "- NIJ Standard - 0106.01,\nDecember 1981",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "NIJ Standard - 0106.01,\nDecember 1981",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอุตสาหกรรมป้องกันประเทศ (National defense industry field)",
+   "product": "5. Advanced Combat Helmet\n(ACH)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Ballistic resistance test (First\nArticle Testing – Transient\ndeformation)\ncl. 4.9.11.1.3",
+     "method": "- AR/PD 10-02,\n14 December 2010",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "AR/PD 10-02,\n14 December 2010",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอุตสาหกรรมป้องกันประเทศ (National defense industry field)",
+   "product": "6. Personal Armour Materials and\nCombat Clothing",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Ballistic resistance test",
+     "method": "- NATO STANAG 2920\n(Edition 2), July 2003",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "NATO STANAG 2920\n(Edition 2), July 2003",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

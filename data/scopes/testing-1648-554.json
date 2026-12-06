@@ -1,0 +1,238 @@
+{
+ "id": 554,
+ "type": "testing",
+ "accreditation_no": "1648",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_055/DcmIKGHclD-date_time20261127_041120.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_055/DcmIKGHclD-date_time20261127_041120.pdf",
+  "sha256": "a11de5ffafb3bd9a4593c8008778608a3e742e80930b765f0e69768b101d0336",
+  "bytes": 105320
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0110",
+  "accreditation_no": "1648",
+  "issue_no": "5",
+  "valid_from": "30 ตุลาคม พ.ศ. 2569",
+  "valid_to": "19 กรกฎาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. Automotive interior material",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Flammability",
+     "method": "- FMVSS 302 (1998)",
+     "standards": [
+      {
+       "raw": "FMVSS 302 (1998)",
+       "key": "FMVSS 302",
+       "family": "FMVSS 302",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FMVSS 302",
+     "family": "FMVSS 302",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "2. Plastic parts - for interior trim",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Heat cycle resistance",
+     "method": "- ES-X60210 (30/03/2021) refer to\nES-X83239 (31/03/2021)\nTest method 4.12.1",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ES-X60210 (30/03/2021) refer to\nES-X83239 (31/03/2021)\nTest method 4.12.1",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Heat aging resistance",
+     "method": "- ES-X60210 (30/03/2021) refer to\nES-X83239 (31/03/2021)\nTest method 4.12.3",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ES-X60210 (30/03/2021) refer to\nES-X83239 (31/03/2021)\nTest method 4.12.3",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Humidity resistance",
+     "method": "- ES-X60210 (30/03/2021) refer to\nES-X83239 (31/03/2021)\nTest method 4.12.4.1",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ES-X60210 (30/03/2021) refer to\nES-X83239 (31/03/2021)\nTest method 4.12.4.1",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "3. Plastic parts - for exterior",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Heat cycle resistance",
+     "method": "- ES-X60211 (24/04/2023) refer to\nES-X83244 (24/04/2023)\nTest method 3.3, 3.4 and 3.5",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ES-X60211 (24/04/2023) refer to\nES-X83244 (24/04/2023)\nTest method 3.3, 3.4 and 3.5",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Weather resistance test",
+     "method": "- ISC-C92-002 refer to\nISC-F22-020 Weather resistance\nTest method B",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ISC-C92-002 refer to\nISC-F22-020 Weather resistance\nTest method B",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Accelerated weather\nresistance test",
+     "method": "- ES-X60211 (24/04/2023) refer to\nES-X83244 (24/04/2023)\nTest method 3.6.2 (B-I and-II)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ES-X60211 (24/04/2023) refer to\nES-X83244 (24/04/2023)\nTest method 3.6.2 (B-I and-II)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Water resistance test",
+     "method": "- ES-X60211 (24/04/2023) refer to\nES-X83244 (24/04/2023)\nTest method 3.8",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ES-X60211 (24/04/2023) refer to\nES-X83244 (24/04/2023)\nTest method 3.8",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "4. Automotive air guide",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Weather resistance\nperformance test",
+     "method": "- 92184NDS01 refer to\nNES M0135 Class 2 method 2",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "92184NDS01 refer to\nNES M0135 Class 2 method 2",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "5. Non-metallic interior parts",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Color fastness to artificial\nlight/natural ageing test",
+     "method": "- CVTC 52021 refer to\nCVTC 52031 Exposure test",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "CVTC 52021 refer to\nCVTC 52031 Exposure test",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. ตัวแยกสายชนิดพอลิเมอร์พร้อม\nอุปกรณ์จับยึดสายไฟ\n(Polymer cable spacers with clamps)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ความแข็งแรงทางกลสูงสุด\n(Ultimate mechanical-strength test)",
+     "method": "- มอก. 3250-2564\n(TIS 3250-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 3250-2564 | TIS 3250-2564 (2021)",
+       "key": "TIS 3250",
+       "family": "TIS 3250",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3250",
+     "family": "TIS 3250",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

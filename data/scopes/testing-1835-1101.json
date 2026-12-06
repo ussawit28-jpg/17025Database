@@ -1,0 +1,106 @@
+{
+ "id": 1101,
+ "type": "testing",
+ "accreditation_no": "1835",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-135/RVaTPCWJzS-date_time20260205_080236..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-135/RVaTPCWJzS-date_time20260205_080236..pdf",
+  "sha256": "0159cab2f50e677d4e464d5e7343d7359c59513df69a64554169ddebec38b90f",
+  "bytes": 163414
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0016",
+  "accreditation_no": "1835",
+  "issue_no": "1",
+  "valid_from": "23 มกราคม พ.ศ. 2569",
+  "valid_to": "22 มกราคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Carbon steels and stainless\nsteel",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Liquid penetration\nexamination solvent\nremovable technique with\nvisible penetrant",
+     "method": "- ASME Section V.2023,\narticle 6",
+     "standards": [
+      {
+       "raw": "ASME Section V",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Radiographic examination by\nIridium 192 (Ir 192)",
+     "method": "- ASME Section V.2023,\narticle 2",
+     "standards": [
+      {
+       "raw": "ASME Section V",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Ultrasonic examination",
+     "method": "- ASME Section V.2023,\narticle 4",
+     "standards": [
+      {
+       "raw": "ASME Section V",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASME BPVC V",
+     "family": "ASME BPVC V",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Carbon steels",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Magnetic particle\nexamination Yoke technique\nwith non-fluorescent wet\nparticle",
+     "method": "- ASME Section V.2023,\narticle 7",
+     "standards": [
+      {
+       "raw": "ASME Section V",
+       "key": "ASME BPVC V",
+       "family": "ASME BPVC V",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASME BPVC V",
+     "family": "ASME BPVC V",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

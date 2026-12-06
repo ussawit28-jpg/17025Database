@@ -1,0 +1,414 @@
+{
+ "id": 303,
+ "type": "testing",
+ "accreditation_no": "0423",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_251/eRAqjv4Lpe-date_time20260708_030739.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_251/eRAqjv4Lpe-date_time20260708_030739.pdf",
+  "sha256": "a1e33b33edce2ba9dc98bbe2f282a6fa2245aca1082b0650ccdca39069f665ba",
+  "bytes": 217845
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0225",
+  "accreditation_no": "0423",
+  "issue_no": "7",
+  "valid_from": "18 มิถุนายน พ.ศ. 2569",
+  "valid_to": "30 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gem and jewelry field)",
+   "product": "1. Loose diamond",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "– Weight\n0.02 g to 10.00 g\n(0.10 ct to 50.00 ct)",
+     "method": "– CIBJO Blue Book (The\nDiamond Book, 2020-12-26)\n– Standard Method for Testing\nDiamond for Hong Kong,\n2008-02-28",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "CIBJO Blue Book (The\nDiamond Book, 2020-12-26)",
+       "kind": "description"
+      },
+      {
+       "text": "Standard Method for Testing\nDiamond for Hong Kong,\n2008-02-28",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gem and jewelry field)",
+   "product": "2. Loose stone",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "– Weight\n0.02 g to 10.00 g\n(0.10 ct to 50.00 ct)",
+     "method": "– CIBJO Blue Book (The\nGemstone Book, 2020-12-01)\n- WI-IST-05 based on Standard\nMethod for Testing Diamond\nfor Hong Kong, 2008-02-28\n-",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "CIBJO Blue Book (The\nGemstone Book, 2020-12-01)",
+       "kind": "description"
+      },
+      {
+       "text": "WI-IST-05 based on Standard\nMethod for Testing Diamond\nfor Hong Kong, 2008-02-28",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gem and jewelry field)",
+   "product": "3. Loose pearl",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "– Weight\n0.02 g to 10.00 g\n(0.10 ct to 50.00 ct)",
+     "method": "– CIBJO Blue Book (The Pearl\nBook, 2020-04-01)\n- WI-IST-05 based on Standard\nMethod for Testing Diamond\nfor Hong Kong, 2008-02-28",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "CIBJO Blue Book (The Pearl\nBook, 2020-04-01)",
+       "kind": "description"
+      },
+      {
+       "text": "WI-IST-05 based on Standard\nMethod for Testing Diamond\nfor Hong Kong, 2008-02-28",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gem and jewelry field)",
+   "product": "4. Jewellery and precious\nmetals",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "– Gold (Au)\n32.69% by weight to\n99.99% by weight\n- Silver (Ag)\n92.51% by weight to\n99.99% by weight",
+     "method": "- ISO 23345:2021",
+     "standards": [
+      {
+       "raw": "ISO 23345:2021",
+       "key": "ISO 23345",
+       "family": "ISO 23345",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 23345",
+     "family": "ISO 23345",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gem and jewelry field)",
+   "product": "5. Jewellery silver in silver\njewellery alloys",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "– Silver (Ag)\n10.00% by weight to\n99.00% by weight",
+     "method": "– WI-IST-03 based on\nISO 11427:2014",
+     "standards": [
+      {
+       "raw": "WI-IST-03",
+       "key": "IN-HOUSE WI-IST-03",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 11427:2014",
+       "key": "ISO 11427",
+       "family": "ISO 11427",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-IST-03",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 11427",
+     "family": "ISO 11427",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gem and jewelry field)",
+   "product": "6. Jewelry or metals that are\npost assemblies which\nare inserted into pierced\nthe skin of the human\nbody",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Nickel (Ni)\n0.002 µg•cm-2•week-1 to\n0.254 µg•cm-2•week-1",
+     "method": "– WI-IST-26 based on\nBS EN 1811:2023",
+     "standards": [
+      {
+       "raw": "WI-IST-26",
+       "key": "IN-HOUSE WI-IST-26",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 1811:2023",
+       "key": "BS EN 1811",
+       "family": "BS EN 1811",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN 1811"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-IST-26",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 1811",
+     "family": "BS EN 1811",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "EN 1811"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gem and jewelry field)",
+   "product": "7. Jewellery gold in gold\njewellery alloys",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "– Gold (Au)\n33.30% by weight to\n99.95% by weight",
+     "method": "- WI-IST-17 based on\nISO 11426:2021",
+     "standards": [
+      {
+       "raw": "WI-IST-17",
+       "key": "IN-HOUSE WI-IST-17",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 11426:2021",
+       "key": "ISO 11426",
+       "family": "ISO 11426",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-IST-17",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 11426",
+     "family": "ISO 11426",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gem and jewelry field)",
+   "product": "8. Measurement of Coating\nThickness",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "– Thickness\n0.51 micron to 5.60 micron",
+     "method": "– WI-IST-36 based on\nASTM B568-98 (Reapproved\n2021)",
+     "standards": [
+      {
+       "raw": "WI-IST-36",
+       "key": "IN-HOUSE WI-IST-36",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM B568-98 (Reapproved\n2021)",
+       "key": "ASTM B568",
+       "family": "ASTM B568",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-IST-36",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM B568",
+     "family": "ASTM B568",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gem and jewelry field)",
+   "product": "9. Jewellery and precious\nmetals",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "– Silver\n99.90% by weight to\n99.99% by weight",
+     "method": "– WI-IST-41 based on\nISO 15096:2020",
+     "standards": [
+      {
+       "raw": "WI-IST-41",
+       "key": "IN-HOUSE WI-IST-41",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15096:2020",
+       "key": "ISO 15096",
+       "family": "ISO 15096",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-IST-41",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 15096",
+     "family": "ISO 15096",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gem and jewelry field)",
+   "product": "10. Jewellery and precious\nmetals –high purity gold,\nplatinum and palladium",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "– Gold\n99.50% by weight to\n99.99% by weight",
+     "method": "– WI-IST-42 based on\nISO 15093:2020",
+     "standards": [
+      {
+       "raw": "WI-IST-42",
+       "key": "IN-HOUSE WI-IST-42",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15093:2020",
+       "key": "ISO 15093",
+       "family": "ISO 15093",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-IST-42",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 15093",
+     "family": "ISO 15093",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gem and jewelry field)",
+   "product": "11. Jewellery and precious\nmetals — Grading\npolished diamonds\n12. อัญมณี\n(gem material)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "– Clarity\n– Cut\n– Color D to L\n- การวัดขนาด\n(determination of dimension)\n3.00 มิลลิเมตร ถึง 20.00 มิลลิเมตร\n(3.00 mm to 20.00 mm)",
+     "method": "– WI-IST-23 based on\nISO 24016:2020\n- สวอ. 1001-2566\n(GIT 1001-2566(2023))",
+     "standards": [
+      {
+       "raw": "WI-IST-23",
+       "key": "IN-HOUSE WI-IST-23",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 24016:2020",
+       "key": "ISO 24016",
+       "family": "ISO 24016",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "สวอ. 1001-2566 | GIT 1001-2566(2023)",
+       "key": "GIT 1001",
+       "family": "GIT 1001",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-IST-23",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 24016",
+     "family": "ISO 24016",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "GIT 1001",
+     "family": "GIT 1001",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

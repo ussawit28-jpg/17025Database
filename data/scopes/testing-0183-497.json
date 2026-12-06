@@ -1,0 +1,126 @@
+{
+ "id": 497,
+ "type": "testing",
+ "accreditation_no": "0183",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-337/9Oyosk4oU2-date_time20230124_090148..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-337/9Oyosk4oU2-date_time20230124_090148..pdf",
+  "sha256": "b8181045cfc7279d753423bb4de8f551d7ab7f2fb794bef5bb53408cf0b98367",
+  "bytes": 102336
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0085",
+  "accreditation_no": "0183",
+  "issue_no": "3",
+  "valid_from": "21 กุมภาพันธ์ พ.ศ. 2566",
+  "valid_to": "20 กุมภาพันธ์ พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "พอลิคาร์บอเนต เรซิน และ\nสารประกอบพอลิคาร์บอเนต เรซิน\n(Polycarbonate resins and\npolycarbonate compounded resins)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Melt mass-flow rate at 300 oC/1.20 kg\n6.00 g/10 min to 30.0 g/10 min",
+     "method": "- ISO 1133-1 : 2011\n(Procedure B)",
+     "standards": [
+      {
+       "raw": "ISO 1133-1 : 2011",
+       "key": "ISO 1133-1",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "-Melt volume-flow rate at 300 oC/1.20 kg\n5.60 cm3/10 min to\n28.0 cm3/10 min",
+     "method": "- ISO 1133-1 : 2011\n(Procedure B)",
+     "standards": [
+      {
+       "raw": "ISO 1133-1 : 2011",
+       "key": "ISO 1133-1",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Density at 23oC\n1.10 g/cm3 to 1.30 g/cm3",
+     "method": "- ASTM D792-20\n(Method A)",
+     "standards": [
+      {
+       "raw": "ASTM D792-20",
+       "key": "ASTM D792",
+       "family": "ASTM D792",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Specific gravity at 23/23oC\n1.10 to 1.30",
+     "method": "- ASTM D792-20\n(Method A)",
+     "standards": [
+      {
+       "raw": "ASTM D792-20",
+       "key": "ASTM D792",
+       "family": "ASTM D792",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tensile properties\n• Tensile strength\n63.0 MPa to 86.0 MPa\n• Nominal tensile strain\nat break\n60.0 % to 143 %",
+     "method": "- ISO 527-1 : 2019 and\nISO 527-2 : 2012",
+     "standards": [
+      {
+       "raw": "ISO 527-1 : 2019",
+       "key": "ISO 527-1",
+       "family": "ISO 527",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 527-2 : 2012",
+       "key": "ISO 527-2",
+       "family": "ISO 527",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1133-1",
+     "family": "ISO 1133",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D792",
+     "family": "ASTM D792",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-1",
+     "family": "ISO 527",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-2",
+     "family": "ISO 527",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

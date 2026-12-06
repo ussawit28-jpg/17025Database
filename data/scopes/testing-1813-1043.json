@@ -1,0 +1,80 @@
+{
+ "id": 1043,
+ "type": "testing",
+ "accreditation_no": "1813",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-331/G0OEOxDs87-date_time20250506_090538..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-331/G0OEOxDs87-date_time20250506_090538..pdf",
+  "sha256": "a064c9cba53c10abc62326b3effe3e2f3dc3e4c55ceb54369df0072e2e5f94e9",
+  "bytes": 111727
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0060",
+  "accreditation_no": "1813",
+  "issue_no": "1",
+  "valid_from": "25 เมษายน พ.ศ. 2568",
+  "valid_to": "24 เมษายน พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเครื่องกล (Mechanical field)",
+   "product": "1.มาตรวัดน้ำแบบทางกล,\nมาตรวัดน้ำแบบทางกลกับส่วน\nแสดงค่าแบบดิจิทัล ชนิด\nอิเล็กทรอนิกส์\n(Mechanical principles, Mechanical\nprinciples incorporating electronic\ndevice)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเที่ยง\n(Accuracy)\n- การทนความดันสถิต\n(Static pressure)\n- ความดันสูญเสีย\n(Pressure loss)\n- การไม่เปลี่ยนแปลงค่าอัตราการไหล (ถ้ามี)\nหรือปริมาตรของน้ำเมื่อไม่มีการไหล\n(Absence of flow)\n- การป้องกันสนามแม่เหล็กสถิต\n(Static magnetic field)",
+     "method": "- มอก. 3078-2563\n(TIS 3078-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 3078-2563 | TIS 3078-2563 (2020)",
+       "key": "TIS 3078",
+       "family": "TIS 3078",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3078",
+     "family": "TIS 3078",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเครื่องกล (Mechanical field)",
+   "product": "2.Water meter for cold\npotable water and hot\nwater",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Static pressure test\n- Determination of intrinsic errors\n(of indication)\n- Pressure loss test\n- Static magnetic field\n- Absence of flow test",
+     "method": "- ISO 4064-2:2014",
+     "standards": [
+      {
+       "raw": "ISO 4064-2:2014",
+       "key": "ISO 4064-2",
+       "family": "ISO 4064",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 4064-2",
+     "family": "ISO 4064",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

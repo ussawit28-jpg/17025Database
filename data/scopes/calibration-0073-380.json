@@ -1,0 +1,566 @@
+{
+ "id": 380,
+ "type": "calibration",
+ "accreditation_no": "0073",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_468/JuSeeoB64H-date_time20240419_020421.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_468/JuSeeoB64H-date_time20240419_020421.pdf",
+  "sha256": "c00e42fd550ab90046e49698cbc722ca94ce4a8f7ec64e1316a5f82d9f5ebbb0",
+  "bytes": 226070
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0258",
+  "accreditation_no": "0073",
+  "issue_no": "3",
+  "valid_from": "4 เมษายน พ.ศ. 2567",
+  "valid_to": "17 กุมภาพันธ์ พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.มิติ (1. Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, dial and digital caliper\n0 mm to 200 mm\n> 200 mm to 300 mm\nMicrometer for external\nmeasurement\n0 mm to 25 mm\nCan seam micrometer\n0 mm to 13 mm",
+     "cmc": "14 µm\n16 µm\n1.0 µm\n3.0 µm",
+     "method": "JIS B 7507\nJIS B 7502\nDirect measurement\nwith gauge block",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "JIS B 7507"
+      ],
+      [
+       "0 mm to 200 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "Micrometer for external",
+       "",
+       "JIS B 7502"
+      ],
+      [
+       "measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.0 µm",
+       ""
+      ],
+      [
+       "Can seam micrometer",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "0 mm to 13 mm",
+       "3.0 µm",
+       "with gauge block"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7502",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. ความดัน (2. Pressure)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Pressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n- 84 kPa to 0 kPa\n0 kPa to 2 068 kPa",
+     "cmc": "0.68 kPa\n1.4 kPa",
+     "method": "DKD R6-1\nsequence : B, C\nPressure medium : air\nPressure medium : air , N2",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD R6-1"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "sequence : B, C"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "- 84 kPa to 0 kPa",
+       "0.68 kPa",
+       "Pressure medium : air"
+      ],
+      [
+       "0 kPa to 2 068 kPa",
+       "1.4 kPa",
+       "Pressure medium : air , N2"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "3. มวล (3. Mass)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Conventional mass\nClass F2\n50 mg\n100 mg\n200 mg\n500 mg\n1 g\n2 g\n5 g\n10 g\n20 g\n50 g\n100 g\n200 g",
+     "cmc": "40 µg\n54 µg\n67 µg\n84 µg\n0.10 mg\n0.14 mg\n0.17 mg\n0.20 mg\n0.27 mg\n0.34 mg\n0.54 mg\n1.0 mg",
+     "method": "OIML R 111-1",
+     "lines": [
+      [
+       "Conventional mass",
+       "",
+       "OIML R 111-1"
+      ],
+      [
+       "Class F2",
+       "",
+       ""
+      ],
+      [
+       "50 mg",
+       "40 µg",
+       ""
+      ],
+      [
+       "100 mg",
+       "54 µg",
+       ""
+      ],
+      [
+       "200 mg",
+       "67 µg",
+       ""
+      ],
+      [
+       "500 mg",
+       "84 µg",
+       ""
+      ],
+      [
+       "1 g",
+       "0.10 mg",
+       ""
+      ],
+      [
+       "2 g",
+       "0.14 mg",
+       ""
+      ],
+      [
+       "5 g",
+       "0.17 mg",
+       ""
+      ],
+      [
+       "10 g",
+       "0.20 mg",
+       ""
+      ],
+      [
+       "20 g",
+       "0.27 mg",
+       ""
+      ],
+      [
+       "50 g",
+       "0.34 mg",
+       ""
+      ],
+      [
+       "100 g",
+       "0.54 mg",
+       ""
+      ],
+      [
+       "200 g",
+       "1.0 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "OIML R 111-1",
+       "key": "OIML R111-1",
+       "family": "OIML R111",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OIML R111-1",
+     "family": "OIML R111",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "4. อุณหภูมิ (4. Temperature)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Liquid in glass thermometer\nfor retort and pipe\nstraight\n75 °C to 135 °C\n90° back\n75 °C to 135 °C\nTemperature indicator with\nsensor\nThermocouple type K\n- 30 °C to 100 °C\n> 100 °C to 200 °C\nResistance thermometer\n- 30 °C to 200 °C\nDial thermometer\n- 30 °C to 150 °C\n> 150 °C to 200 °C",
+     "cmc": "0.25 °C\n0.28 °C\n0.45 °C\n0.75 °C\n0.20 °C\n0.60 °C\n1.2 °C",
+     "method": "Comparison with\nstandard thermometer\nComparison with\nstandard thermometer\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Liquid in glass thermometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "for retort and pipe",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "straight",
+       "",
+       ""
+      ],
+      [
+       "75 °C to 135 °C",
+       "0.25 °C",
+       ""
+      ],
+      [
+       "90° back",
+       "",
+       ""
+      ],
+      [
+       "75 °C to 135 °C",
+       "0.28 °C",
+       ""
+      ],
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Thermocouple type K",
+       "",
+       ""
+      ],
+      [
+       "- 30 °C to 100 °C",
+       "0.45 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 200 °C",
+       "0.75 °C",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "- 30 °C to 200 °C",
+       "0.20 °C",
+       ""
+      ],
+      [
+       "Dial thermometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "- 30 °C to 150 °C",
+       "0.60 °C",
+       "standard thermometer"
+      ],
+      [
+       "> 150 °C to 200 °C",
+       "1.2 °C",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nstandard thermometer\nComparison with\nstandard thermometer\nComparison with\nstandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1. ความดัน (1. Pressure) 2. อุณหภูมิ (2. Temperature)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Pressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n- 84 kPa to 0 kPa\n0 kPa to 2 068 kPa\nLiquid in glass thermometer\nfor retort and pipe\nstraight\n75 °C to 135 °C\n90° back\n75 °C to 135 °C",
+     "cmc": "1.2 kPa\n2.5 kPa\n0.25 °C\n0.28 °C",
+     "method": "DKD R6-1\nsequence : B, C\nPressure medium : air\nPressure medium : air , N2\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD R6-1"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "sequence : B, C"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "- 84 kPa to 0 kPa",
+       "1.2 kPa",
+       "Pressure medium : air"
+      ],
+      [
+       "0 kPa to 2 068 kPa",
+       "2.5 kPa",
+       "Pressure medium : air , N2"
+      ],
+      [
+       "Liquid in glass thermometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "for retort and pipe",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "straight",
+       "",
+       ""
+      ],
+      [
+       "75 °C to 135 °C",
+       "0.25 °C",
+       ""
+      ],
+      [
+       "90° back",
+       "",
+       ""
+      ],
+      [
+       "75 °C to 135 °C",
+       "0.28 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "3. มวล (3. Mass)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Non-automatic weighing\ninstruments\n1 mg to 100 g\n> 100 g to 200 g\n> 200 g to 300 g\n> 300 g to 400 g\n> 400 g to 600 g\n> 600 g to 1 500 g\n> 1.5 kg to 2.5 kg\n> 2.5 kg to 3 kg\n> 3 kg to 4 kg\n> 4 kg to 5 kg\n> 5 kg to 6 kg",
+     "cmc": "0.94 mg\n1.3 mg\n1.6 mg\n2.0 mg\n9.1 mg\n13 mg\n15 mg\n16 mg\n18 mg\n21 mg\n24 mg",
+     "method": "EURAMET cg-18",
+     "lines": [
+      [
+       "Non-automatic weighing",
+       "",
+       "EURAMET cg-18"
+      ],
+      [
+       "instruments",
+       "",
+       ""
+      ],
+      [
+       "1 mg to 100 g",
+       "0.94 mg",
+       ""
+      ],
+      [
+       "> 100 g to 200 g",
+       "1.3 mg",
+       ""
+      ],
+      [
+       "> 200 g to 300 g",
+       "1.6 mg",
+       ""
+      ],
+      [
+       "> 300 g to 400 g",
+       "2.0 mg",
+       ""
+      ],
+      [
+       "> 400 g to 600 g",
+       "9.1 mg",
+       ""
+      ],
+      [
+       "> 600 g to 1 500 g",
+       "13 mg",
+       ""
+      ],
+      [
+       "> 1.5 kg to 2.5 kg",
+       "15 mg",
+       ""
+      ],
+      [
+       "> 2.5 kg to 3 kg",
+       "16 mg",
+       ""
+      ],
+      [
+       "> 3 kg to 4 kg",
+       "18 mg",
+       ""
+      ],
+      [
+       "> 4 kg to 5 kg",
+       "21 mg",
+       ""
+      ],
+      [
+       "> 5 kg to 6 kg",
+       "24 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-18",
+       "key": "EURAMET cg-18",
+       "family": "EURAMET cg-18",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-18",
+     "family": "EURAMET cg-18",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

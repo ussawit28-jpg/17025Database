@@ -1,0 +1,1029 @@
+{
+ "id": 288,
+ "type": "testing",
+ "accreditation_no": "0525",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_393/XT9ChuT6Vw-date_time20250910_100925.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_393/XT9ChuT6Vw-date_time20250910_100925.pdf",
+  "sha256": "5e1b760f1596c7fe175057691e5dd29765db8427e2d1d0b962a343afc958df39",
+  "bytes": 189000
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 13,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0207",
+  "accreditation_no": "0525",
+  "issue_no": "6",
+  "valid_from": "25 สิงหาคม พ.ศ. 2568",
+  "valid_to": "7 มีนาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "1. แผ่นกระดาษลูกฟูก\n(Corrugated Fibreboard)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงกดในแนวตั้ง\n(Edgewise Crush Resistance)\n2 kN/m ถึง 45 kN/m\n(2 kN/m to 45 kN/m)",
+     "method": "- ISO 3037:2022",
+     "standards": [
+      {
+       "raw": "ISO 3037:2022",
+       "key": "ISO 3037",
+       "family": "ISO 3037",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงกดในแนวนอน\n(Flat crush resistance)\n150 kPa ถึง 500 kPa\n(150 kPa to 500 kPa)",
+     "method": "- ISO 3035:2011",
+     "standards": [
+      {
+       "raw": "ISO 3035:2011",
+       "key": "ISO 3035",
+       "family": "ISO 3035",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 3037",
+     "family": "ISO 3037",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3035",
+     "family": "ISO 3035",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "2. แผ่นกระดาษเหนียวและแผ่นกระดาษ\nลูกฟูก\n(Kraft Paper and Corrugated Fibreboard)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การดูดซึมน้ำ\n(Water Absorptiveness)\n2 2\n10 g/mถึง 300 g/m\n(10 g/m2 to 300 g/m2)",
+     "method": "- ISO 535:2023",
+     "standards": [
+      {
+       "raw": "ISO 535:2023",
+       "key": "ISO 535",
+       "family": "ISO 535",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 535",
+     "family": "ISO 535",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "3. กระดาษและกระดาษแข็ง\n(Paper and Board)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความต้านแรงดึง\n(Tensile Strength)\n0.5 kN/m ถึง 30 kN/m\n(0.5 kN/m to 30 kN/m)",
+     "method": "- ASTM D 828-22\n- ISO 1924-2: 2008\n- ISO 1924-3: 2005",
+     "standards": [
+      {
+       "raw": "ASTM D 828-22",
+       "key": "ASTM D828",
+       "family": "ASTM D828",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1924-2: 2008",
+       "key": "ISO 1924-2",
+       "family": "ISO 1924",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1924-3: 2005",
+       "key": "ISO 1924-3",
+       "family": "ISO 1924",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การยืดตัว ณ จุดขาด\n(Strain at Break)\n1 % ถึง 15%\n(1 % to 15%)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- น้ำหนักมาตรฐาน\n(Basis weight)\n2 2\n10 g/m ถึง 500 g/m\n(10 g/m2 to 500 g/m2)",
+     "method": "- ISO 536: 2019",
+     "standards": [
+      {
+       "raw": "ISO 536: 2019",
+       "key": "ISO 536",
+       "family": "ISO 536",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D828",
+     "family": "ASTM D828",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1924-2",
+     "family": "ISO 1924",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1924-3",
+     "family": "ISO 1924",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 536",
+     "family": "ISO 536",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "4. ฟิล์มพลาสติก\n(Plastic film)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความต้านแรงดึง\n(Tensile Strength)\n2 MPa ถึง 120 MPa\n(2 MPa to 120 MPa)",
+     "method": "-ASTM D882-18\n- ISO 527-3: 2018",
+     "standards": [
+      {
+       "raw": "ASTM D882-18",
+       "key": "ASTM D882",
+       "family": "ASTM D882",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 527-3: 2018",
+       "key": "ISO 527-3",
+       "family": "ISO 527",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การยืดตัว ณ จุดขาด\n(Nominal strain at break)\n2 % ถึง 1 000 %\n(2 % to 1 000 %)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D882",
+     "family": "ASTM D882",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-3",
+     "family": "ISO 527",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "5. กล่องกระดาษลูกฟูกบรรจุสินค้า\n(Corrugated Fibreboard Box for Products)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ความต้านการสั่นสะเทือนแบบความถี่\nคงที่\n(Vibration-fixed displacement test)\nfrequency:\n120 rpm to 300 rpm\nweight of sample:\nmaximum 68 kg",
+     "method": "- ISTA Resource Book 2024\nProcedure 1A",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ISTA Resource Book 2024\nProcedure 1A",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ความต้านการตกกระแทก\n(Drop test)\nweight of sample:\nmaximum 50 kg\nheight of drop:\n31 cm to 76 cm",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- การทดสอบการกดทับ\n(Compression test)\nsize of sample:\nmaximum 60 cm x 90 cm\nload: maximum 700 kg",
+     "method": "- ISTA Resource Book 2024\nProcedure 2A",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ISTA Resource Book 2024\nProcedure 2A",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "5.กล่องกระดาษลูกฟูกบรรจุสินค้า (Corrugated Fibreboard Box for Products)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ความต้านการสั่นสะเทือนแบบความถี่คงที่\n(Vibration-fixed displacement test)\nfrequency:\n120 rpm to 300 rpm\nweight of sample:\nmaximum 68 kg",
+     "method": "- ISTA Resource Book 2024\nProcedure 2A",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ISTA Resource Book 2024\nProcedure 2A",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความต้านการตกกระแทก\n(Drop test)\nweight of sample:\nmaximum 50 kg\nheight of drop:\n31 cm to 97 cm",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความต้านการสั่นสะเทือนแบบความถี่\nคงที่\n(Vibration - fixed displacement test)\nFrequency: 120 rpm to 300 rpm\nweight of sample:\nmaximum 68 kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "6. กล่องกระดาษลูกฟูกสำหรับบรรจุ\nสินค้าอันตราย\n(Corrugated Fibreboard Box for\nDangerous Goods)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ความต้านการตกกระแทก\n(Drop test)\nweight of sample:\nmaximum 50 kg\nheight of drop: 80 cm to 180 cm",
+     "method": "- IMDG Code, 2024 edition\n- ADR 2025 volume 2",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "IMDG Code, 2024 edition",
+       "kind": "description"
+      },
+      {
+       "text": "ADR 2025 volume 2",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- การเรียงซ้อน\n(Stacking test)\nsize of sample (W x L):\nmaximum 60 cm x 90 cm\nload : maximum 700 kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- การดูดซึมน้ำ ที่ 30 นาที\n(Water Absorptiveness at 30\nminutes)\n10 to 300 g/m2",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "7. ถังกระดาษสำหรับบรรจุสินค้า\nอันตราย\n(Fibre drum for Dangerous Goods)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ความต้านการเรียงซ้อน\n(Stacking test)\nsize of sample (• x h):\nmaximum 60 cm x 95 cm\nload: maximum 700 kg",
+     "method": "-IMDG Code, 2024 edition\n-ADR 2025 volume 2",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "IMDG Code, 2024 edition",
+       "kind": "description"
+      },
+      {
+       "text": "ADR 2025 volume 2",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "7. ถังกระดาษสำหรับบรรจุสินค้า\nอันตราย (Fibre drum for Dangerous Goods)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- ความต้านการตกกระแทก\n(Drop test)\nsize of sample (• x h):\nmaximum 60 cm x 95 cm\nload: maximum 200 kg\nheight of drop: 80 cm to 180 cm",
+     "method": "-IMDG Code, 2024 edition\nADR 2025 volume 2",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "IMDG Code, 2024 edition\nADR 2025 volume 2",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "8. ถุงพลาสติกสำหรับบรรจุสินค้า\nอันตราย\n(Plastic bag for Dangerous Goods)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- ความต้านการตกกระแทก\n(Drop test)\nsize of sample (W x L):\nmaximum 65 cm x 95 cm\nload: maximum 50 kg\nheight of drop : 80 cm to 180 cm",
+     "method": "-IMDG Code, 2024 edition\n- ADR 2025 volume 2",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "IMDG Code, 2024 edition",
+       "kind": "description"
+      },
+      {
+       "text": "ADR 2025 volume 2",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "9. ถังโลหะสำหรับบรรจุสินค้าอันตราย\n(Metal drum for Dangerous Goods)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- การเรียงซ้อน\n(Stacking test)\nsize of sample (• x h):\nmaximum 60 cm x 95 cm\nload : maximum 700 kg",
+     "method": "-IMDG Code, 2024 edition\n-ADR 2025 volume 2",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "IMDG Code, 2024 edition",
+       "kind": "description"
+      },
+      {
+       "text": "ADR 2025 volume 2",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "9. ถังโลหะสำหรับบรรจุสินค้าอันตราย (Metal drum for Dangerous Goods)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- ความต้านการตกกระแทก\n(Drop test)\nsize of sample (• x h):\nmaximum 60 cm x 95 cm\nweight of sample :\nmaximum 250 kg\nheight of drop : 80 cm to 180 cm",
+     "method": "-IMDG Code, 2024 edition\n-ADR 2025 volume 2",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "IMDG Code, 2024 edition",
+       "kind": "description"
+      },
+      {
+       "text": "ADR 2025 volume 2",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "10. ภาชนะพลาสติกบรรจุอาหาร\n(Plastic packaging for foods)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- สีผสมในพลาสติกที่ละลายออกมา\n(Colorants migration)\n• 3% acetic acid\n• 20% ethanol",
+     "method": "- ประกาศกระทรวงสาธารณสุข\n(ฉบับที่ 435) พ.ศ. 2565 เรื่อง\nกำหนดคุณภาพหรือมาตรฐานของ\nภาชนะบรรจุที่ทำจากพลาสติก\nอ้างอิง Resolution AP (89)1\non the use of colourants in\nplastic materials coming\ninto contact with food\n(The Notification of the Ministry of\nPublic Health (No. 435) B.E.2565 (2022)\nrefer to Council of Europe resolution\nAP 89 (1))",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกระทรวงสาธารณสุข\n(ฉบับที่ 435) พ.ศ. 2565 เรื่อง\nกำหนดคุณภาพหรือมาตรฐานของ\nภาชนะบรรจุที่ทำจากพลาสติก\nอ้างอิง Resolution AP (89)1\non the use of colourants in\nplastic materials coming\ninto contact with food\n(The Notification of the Ministry of\nPublic Health (No. 435) B.E.2565 (2022)\nrefer to Council of Europe resolution\nAP 89 (1))",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- สีผสมในพลาสติกที่ละลายออกมา\n(Colorants migration)\n• 3% acetic acid\n• 20% ethanol\n• Vegetable oil",
+     "method": "- ประกาศกระทรวงสาธารณสุข\n(ฉบับที่ 435) พ.ศ. 2565 เรื่อง\nกำหนดคุณภาพหรือมาตรฐานของ\nภาชนะบรรจุที่ทำจากพลาสติก\nอ้างอิง Resolution AP (89)1\non the use of colourants in\nplastic materials coming\ninto contact with food\n(The Notification of the Ministry of\nPublic Health (No. 435) B.E.2565 (2022)\nrefer to Council of Europe resolution\nAP 89 (1))",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกระทรวงสาธารณสุข\n(ฉบับที่ 435) พ.ศ. 2565 เรื่อง\nกำหนดคุณภาพหรือมาตรฐานของ\nภาชนะบรรจุที่ทำจากพลาสติก\nอ้างอิง Resolution AP (89)1\non the use of colourants in\nplastic materials coming\ninto contact with food\n(The Notification of the Ministry of\nPublic Health (No. 435) B.E.2565 (2022)\nrefer to Council of Europe resolution\nAP 89 (1))",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Specific migration of heavy metals\n• Aluminum\n• Barium\n• Copper\n• Iron\n• Lithium\n• Manganese\n• Zinc\nLimit of Quantitation (LOQ):\n0.100 mg/kg",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "10. ภาชนะพลาสติกบรรจุอาหาร (Plastic packaging for foods)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- Specific migration of heavy metals\n(Cont.)\n• Cobalt\n• Nickel\nLimit of Quantitation (LOQ):\n0.020 mg/kg",
+     "method": "- ประกาศกระทรวงสาธารณสุข\n(ฉบับที่ 435) พ.ศ. 2565 เรื่อง\nกำหนดคุณภาพหรือมาตรฐานของ\nภาชนะบรรจุที่ทำจากพลาสติก\nอ้างอิง Resolution AP (89)1\non the use of colourants in\nplastic materials coming\ninto contact with food\n(The Notification of the Ministry of\nPublic Health (No. 435) B.E.2565\n(2022) refer to Council of Europe\nresolution AP 89 (1))",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกระทรวงสาธารณสุข\n(ฉบับที่ 435) พ.ศ. 2565 เรื่อง\nกำหนดคุณภาพหรือมาตรฐานของ\nภาชนะบรรจุที่ทำจากพลาสติก\nอ้างอิง Resolution AP (89)1\non the use of colourants in\nplastic materials coming\ninto contact with food\n(The Notification of the Ministry of\nPublic Health (No. 435) B.E.2565\n(2022) refer to Council of Europe\nresolution AP 89 (1))",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "11.ภาชนะพลาสติกสำหรับบรรจุนม\n(Plastic containers for milk and milk\nproducts)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- คุณลักษณะด้านความปลอดภัย\n• ตะกั่ว (Pb)\n(Lead (Pb))\nLimit of Quantitation (LOQ):\n2.0 mg/kg sample",
+     "method": "- มอก. 653-2554 ข้อ 6.3.4\nอ้างอิง มอก.656-2556\n(TIS 653-2554 (2011) clause 6.3.4\nrefer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 653-2554 | TIS 653-2554 (2011)",
+       "key": "TIS 653",
+       "family": "TIS 653",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 653",
+     "family": "TIS 653",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "11. ภาชนะพลาสติกสำหรับบรรจุนม (Plastic containers for milk and milk\nproducts)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- คุณลักษณะด้านความปลอดภัย\n• แคดเมียม (Cd)\n(Cadmium (Cd))\nLimit of Quantitation (LOQ):\n2.0 mg/kg sample",
+     "method": "- มอก. 653-2554 ข้อ 6.3.4\nอ้างอิง มอก.656-2556\n(TIS 653-2554 (2011) clause 6.3.4\nrefer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 653-2554 | TIS 653-2554 (2011)",
+       "key": "TIS 653",
+       "family": "TIS 653",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 653",
+     "family": "TIS 653",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "12.ภาชนะพลาสติกสำหรับบรรจุ\nน้ำมันและไขมันบริโภค\n(Plastic containers for edible oils and\nfats)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- คุณลักษณะด้านความปลอดภัย\n• ตะกั่ว (Pb)\n(Lead (Pb))\nLimit of Quantitation (LOQ):\n2.0 mg/kg sample\n• แคดเมียม (Cd)\n(Cadmium (Cd))\nLimit of Quantitation (LOQ):\n2.0 mg/kg sample",
+     "method": "- มอก.654-2554 ข้อ 6.4.4\nอ้างอิง มอก.656-2556\n(TIS 654-2554 (2011) clause 6.4.4\nrefer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก.654-2554 | TIS 654-2554 (2011)",
+       "key": "TIS 654",
+       "family": "TIS 654",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 654",
+     "family": "TIS 654",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "13. ภาชนะและเครื่องใช้\nพลาสติกสำหรับอาหาร\nเล่ม 1\n(Plastic utensils for\nfood part 1)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- คุณลักษณะด้านความปลอดภัย\n• ตะกั่ว (Pb)\n(Lead (Pb))\nLimit of Quantitation (LOQ):\n2.0 mg/kg sample",
+     "method": "- มอก.655 เล่ม 1-2553 ข้อ 5.5.4\nอ้างอิง มอก.656-2556\n(TIS 655 Part 1-2553 (2010)\nclause 5.5.4 refer to TIS 656-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก.655 เล่ม 1-2553 | TIS 655 Part 1-2553 (2010)",
+       "key": "TIS 655-1",
+       "family": "TIS 655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.656-2556 | TIS 656-2556\n(2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 655-1",
+     "family": "TIS 655",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "13. ภาชนะและเครื่องใช้\nพลาสติกสำหรับอาหาร เล่ม 1 (Plastic utensils for food part 1)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- คุณลักษณะด้านความปลอดภัย\n• แคดเมียม (Cd)\n(Cadmium (Cd))\nLimit of Quantitation (LOQ):\n2.0 mg/kg sample",
+     "method": "- มอก.655 เล่ม 1-2553 ข้อ 5.5.4\nอ้างอิง มอก.656-2556\n(TIS 655 Part 1-2553 (2010)\nclause 5.5.4 refer to TIS 656-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก.655 เล่ม 1-2553 | TIS 655 Part 1-2553 (2010)",
+       "key": "TIS 655-1",
+       "family": "TIS 655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.656-2556 | TIS 656-2556\n(2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• สีผสมในพลาสติกที่ละลายออกมา\n(Color migration)",
+     "method": "- มอก.655 เล่ม 1-2553 ข้อ 5.5.2\n(TIS 655 Part 1-2553 (2010)\nclause 5.5.2)",
+     "standards": [
+      {
+       "raw": "มอก.655 เล่ม 1-2553 | TIS 655 Part 1-2553 (2010)",
+       "key": "TIS 655-1",
+       "family": "TIS 655",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• โลหะหนัก (เทียบเป็นตะกั่ว)\n(Heavy metal (as lead))",
+     "method": "- มอก.655 เล่ม 1-2553 ข้อ 5.5.3\nอ้างอิง มอก.656-2556\n(TIS 655 Part 1-2553 (2010)\nclause 5.5.3 refer to TIS 656-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก.655 เล่ม 1-2553 | TIS 655 Part 1-2553 (2010)",
+       "key": "TIS 655-1",
+       "family": "TIS 655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.656-2556 | TIS 656-2556\n(2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 655-1",
+     "family": "TIS 655",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "14. ภาชนะและเครื่องใช้พลาสติก\nสำหรับอาหาร เล่ม 2\n(Plastic utensils for food part 2)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- คุณลักษณะด้านความปลอดภัย\n• ตะกั่ว (Pb)\n(Lead (Pb))\nLimit of Quantitation (LOQ):\n2.0 mg/kg sample\n• แคดเมียม (Cd)\n(Cadmium (Cd))\nLimit of Quantitation (LOQ):\n2.0 mg/kg sample",
+     "method": "- มอก.655 เล่ม 2-2554 ข้อ 5.5.4\nอ้างอิง มอก.656-2556\n(TIS 655 Part 2-2554 (2011)\nclause 5.5.4 refer to TIS 656-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก.655 เล่ม 2-2554 | TIS 655 Part 2-2554 (2011)",
+       "key": "TIS 655-2",
+       "family": "TIS 655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.656-2556 | TIS 656-2556\n(2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 655-2",
+     "family": "TIS 655",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "14. ภาชนะและเครื่องใช้พลาสติก\nสำหรับอาหาร เล่ม 2 (Plastic utensils for food part 2)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- คุณลักษณะด้านความปลอดภัย\n• สีผสมในพลาสติกที่ละลายออกมา\n(Color migration)",
+     "method": "- มอก.655 เล่ม 2-2554 ข้อ 5.5.2\n(TIS 655 Part 2-2554 (2011)\nclause 5.5.2)",
+     "standards": [
+      {
+       "raw": "มอก.655 เล่ม 2-2554 | TIS 655 Part 2-2554 (2011)",
+       "key": "TIS 655-2",
+       "family": "TIS 655",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• โลหะหนัก (เทียบเป็นตะกั่ว)\n(Heavy metal (as lead))",
+     "method": "- มอก.655 เล่ม 2-2554 ข้อ 5.5.3\nอ้างอิง มอก.656-2556\n(TIS 655 Part 2-2554 (2011)\nclause 5.5.3 refer to TIS 656-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก.655 เล่ม 2-2554 | TIS 655 Part 2-2554 (2011)",
+       "key": "TIS 655-2",
+       "family": "TIS 655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.656-2556 | TIS 656-2556\n(2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 655-2",
+     "family": "TIS 655",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "15. ภาชนะและเครื่องใช้พลาสติก\nสำหรับอาหาร เล่ม 3\n(Plastic utensils for food part 3)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- คุณลักษณะด้านความปลอดภัย\n• สีผสมในพลาสติกที่ละลายออกมา\n(Color migration)",
+     "method": "- มอก.655 เล่ม 3-2554 ข้อ 4.5.2\n(TIS 655 Part 3-2554 (2011)\nclause 4.5.2)",
+     "standards": [
+      {
+       "raw": "มอก.655 เล่ม 3-2554 | TIS 655 Part 3-2554 (2011)",
+       "key": "TIS 655-3",
+       "family": "TIS 655",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• โลหะหนัก (เทียบเป็นตะกั่ว)\n(Heavy metal (as lead))",
+     "method": "- มอก.655 เล่ม 3-2554 ข้อ 4.5.4\nอ้างอิง มอก.656-2556\n(TIS 655 Part 3-2554 (2011) clause\n4.5.4 refer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก.655 เล่ม 3-2554 | TIS 655 Part 3-2554 (2011)",
+       "key": "TIS 655-3",
+       "family": "TIS 655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 655-3",
+     "family": "TIS 655",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "16. ฟิล์มยืดหุ้มห่ออาหาร\n(Stretch cling film for food)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- คุณลักษณะด้านความปลอดภัย\n• โลหะหนัก (เทียบเป็นตะกั่ว)\n(Heavy metal (as lead))",
+     "method": "- มอก.1136-2559 ข้อ 6.4.3\nอ้างอิง มอก.656-2556\n(TIS 1136-2559 (2016) clause 6.4.3\nrefer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก.1136-2559 | TIS 1136-2559 (2016)",
+       "key": "TIS 1136",
+       "family": "TIS 1136",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1136",
+     "family": "TIS 1136",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "17. ภาชนะพลาสติกบรรจุอาหาร\nสำหรับเตาไมโครเวฟ เล่ม 1\nสำหรับการอุ่น\n(Plastic food containers for\nmicrowave oven part 1 for reheating)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- คุณลักษณะด้านความปลอดภัย\n• สีผสมในพลาสติกที่ละลายออกมา\n(Color migration)",
+     "method": "- มอก.2493 เล่ม 1-2554\nข้อ 4.3.2\n(TIS 2493 Part 1-2554 (2011)\nclause 4.3.2)",
+     "standards": [
+      {
+       "raw": "มอก.2493 เล่ม 1-2554 | TIS 2493 Part 1-2554 (2011)",
+       "key": "TIS 2493-1",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• โลหะหนัก (เทียบเป็นตะกั่ว)\n(Heavy metal (as lead))",
+     "method": "- มอก.2493 เล่ม 1-2554\nข้อ 4.3.3อ้างอิง มอก.656-2556\n(TIS 2493 Part 1-2554 (2011)\nclause 4.3.3 refer to TIS 656-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก.2493 เล่ม 1-2554 | TIS 2493 Part 1-2554 (2011)",
+       "key": "TIS 2493-1",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.656-2556 | TIS 656-2556\n(2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2493-1",
+     "family": "TIS 2493",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "18. ภาชนะพลาสติกบรรจุอาหาร\nสำหรับเตาไมโครเวฟ เล่ม 2\nสำหรับการอุ่นครั้งเดียว\n(Plastic food containers for microwave\noven part 2 for single reheating",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- คุณลักษณะด้านความปลอดภัย\n• สีผสมในพลาสติกที่ละลายออกมา\n(Color migration)",
+     "method": "- มอก.2493 เล่ม 2-2556\nข้อ 4.3.2\n(TIS 2493 Part 2 – 2556 (2013)\nclause 4.3.2)",
+     "standards": [
+      {
+       "raw": "มอก.2493 เล่ม 2-2556 | TIS 2493 Part 2 – 2556 (2013)",
+       "key": "TIS 2493-2",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "• โลหะหนัก (เทียบเป็นตะกั่ว)\n(Heavy metal (as lead))",
+     "method": "- มอก.2493 เล่ม 2-2556\nข้อ 4.3.3 อ้างอิง มอก.656-2556\n(TIS 2493 Part 2 – 2556 (2013)\nclause 4.3.3 refer to TIS 656-2556\n(2013))",
+     "standards": [
+      {
+       "raw": "มอก.2493 เล่ม 2-2556 | TIS 2493 Part 2 – 2556 (2013)",
+       "key": "TIS 2493-2",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก.656-2556 | TIS 656-2556\n(2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2493-2",
+     "family": "TIS 2493",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": 592,
+ "type": "calibration",
+ "accreditation_no": "0447",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-474/NBmIf1bXY5-date_time20250526_100538.pdf/1. Scope_Plic_Issued2_SurLab-67-474.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-474/NBmIf1bXY5-date_time20250526_100538.pdf/1. Scope_Plic_Issued2_SurLab-67-474.pdf",
+  "sha256": "8b72f536e925fffbbd9dabea680e74f10b543951c37fd0edad58e7dcb3922de5",
+  "bytes": 144937
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0165",
+  "accreditation_no": "0447",
+  "issue_no": "2",
+  "valid_from": "16 พฤษภาคม พ.ศ. 2568",
+  "valid_to": "2 เมษายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "อุณหภูมิ (Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature sensor\nThermocouple\nType R, S\n35 °C to 400 °C\n> 400 °C to 600 °C\n> 600 °C to 1 200 °C\nType K, J, N\n35 °C to 200 °C\n> 200 °C to 400 °C\n> 400 °C to 600 °C\n> 600 °C to 800 °C\n> 800 °C to 1 200 °C\nResistance thermometer\n35 °C to 200 °C\n> 200 °C to 400 °C",
+     "cmc": "1.9 °C\n3.1 °C\n4.0 °C\n1.1 °C\n1.7 °C\n3.2 °C\n4.0 °C\n5.4 °C\n0.68 °C\n0.71 °C",
+     "method": "Comparison with\nStandard thermometer",
+     "lines": [
+      [
+       "Temperature sensor",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Thermocouple",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "Type R, S",
+       "",
+       ""
+      ],
+      [
+       "35 °C to 400 °C",
+       "1.9 °C",
+       ""
+      ],
+      [
+       "> 400 °C to 600 °C",
+       "3.1 °C",
+       ""
+      ],
+      [
+       "> 600 °C to 1 200 °C",
+       "4.0 °C",
+       ""
+      ],
+      [
+       "Type K, J, N",
+       "",
+       ""
+      ],
+      [
+       "35 °C to 200 °C",
+       "1.1 °C",
+       ""
+      ],
+      [
+       "> 200 °C to 400 °C",
+       "1.7 °C",
+       ""
+      ],
+      [
+       "> 400 °C to 600 °C",
+       "3.2 °C",
+       ""
+      ],
+      [
+       "> 600 °C to 800 °C",
+       "4.0 °C",
+       ""
+      ],
+      [
+       "> 800 °C to 1 200 °C",
+       "5.4 °C",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "35 °C to 200 °C",
+       "0.68 °C",
+       ""
+      ],
+      [
+       "> 200 °C to 400 °C",
+       "0.71 °C",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nStandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

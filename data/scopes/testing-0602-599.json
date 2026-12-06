@@ -1,0 +1,214 @@
+{
+ "id": 599,
+ "type": "testing",
+ "accreditation_no": "0602",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-446/J2zzJT0dMy-date_time20261127_091157.pdf/ขอบข่าย.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-446/J2zzJT0dMy-date_time20261127_091157.pdf/ขอบข่าย.pdf",
+  "sha256": "1567bb330b97753d3d60a29bc41c97d35d96f7ca75ba842fc0f9f979f2984df8",
+  "bytes": 116739
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0155",
+  "accreditation_no": "0602",
+  "issue_no": "2",
+  "valid_from": "31 มีนาคม พ.ศ. 2566",
+  "valid_to": "19 มกราคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "1. Interior automotive\nmaterials",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Flammability",
+     "method": "- FMVSS No.302:1998\n- ISO 3795:1989\n- GB 8410-2006\n- ES-X60410, REV.S, 7 Mar 2012",
+     "standards": [
+      {
+       "raw": "FMVSS No.302:1998",
+       "key": "FMVSS 302",
+       "family": "FMVSS 302",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 3795:1989",
+       "key": "ISO 3795",
+       "family": "ISO 3795",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB 8410-2006",
+       "key": "GB 8410",
+       "family": "GB 8410",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ES-X60410, REV.S, 7 Mar 2012",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Fogging Characteristics",
+     "method": "- WI-707-01-02 based on\nISO 6452:2007\n- WI-707-01-03 based on\nSAE J1756, REV., AUG 2006\n- WI-707-01-04 based on\nSMTC 5 400 010-2011 (V1)\n- ES-X60210, REV.O, 3 Dec 2008\nreferred to ES-X83231, REV.D,\n3 Sep 1997 (Type A)",
+     "standards": [
+      {
+       "raw": "WI-707-01-02",
+       "key": "IN-HOUSE WI-707-01-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6452:2007",
+       "key": "ISO 6452",
+       "family": "ISO 6452",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "WI-707-01-03",
+       "key": "IN-HOUSE WI-707-01-03",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SAE J1756",
+       "key": "SAE J1756",
+       "family": "SAE J1756",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-707-01-04 based on\nSMTC 5 400 010-2011 (V1)",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "ES-X60210, REV.O, 3 Dec 2008\nreferred to ES-X83231, REV.D,\n3 Sep 1997 (Type A)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FMVSS 302",
+     "family": "FMVSS 302",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3795",
+     "family": "ISO 3795",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB 8410",
+     "family": "GB 8410",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-707-01-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6452",
+     "family": "ISO 6452",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE WI-707-01-03",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "SAE J1756",
+     "family": "SAE J1756",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "2. Exterior plastic parts",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Heat aging resistance",
+     "method": "- WSS-M98P13-E, 3 Feb 2015",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WSS-M98P13-E, 3 Feb 2015",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "3. Interior plastic parts",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Heat aging resistance\n(exclude hardness)",
+     "method": "- ES-X60210, Rev.O, 3 Dec 2008\nreferred to ES-X83239, REV.B,\n3 Dec 2008, clause 4.12.3.1",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ES-X60210, Rev.O, 3 Dec 2008\nreferred to ES-X83239, REV.B,\n3 Dec 2008, clause 4.12.3.1",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "4. Interior components",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Long term heat exposure",
+     "method": "- WSS-M15P4-F, 14 Oct 2009",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WSS-M15P4-F, 14 Oct 2009",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

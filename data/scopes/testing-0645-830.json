@@ -1,0 +1,107 @@
+{
+ "id": 830,
+ "type": "testing",
+ "accreditation_no": "0645",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-686/2AH7rchmsc-date_time20260121_020141.pdf/AyG5C4JpFC-date_time20240111_090113..pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-686/2AH7rchmsc-date_time20260121_020141.pdf/AyG5C4JpFC-date_time20240111_090113..pdf",
+  "sha256": "f3179bc1113201449b470d03febf6739eb1ca908c58607b4332be09421f2f897",
+  "bytes": 133155
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0039",
+  "accreditation_no": "0645",
+  "issue_no": "2",
+  "valid_from": "28 พฤศจิกายน พ.ศ. 2566",
+  "valid_to": "7 กันยายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ฝักบัวอาบน้ำ\nเฉพาะด้านสิ่งแวดล้อม:\nการประหยัดน้ำ\nShower units:\nEnvironment requirements;\nwater-savings",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ขนาด\n(Dimensions)\n- การรั่วซึม\n(Leakage)\n- ปริมาตรน้ำ\n(Flow rate)\n- ความทนการหมุนของหัวฝักบัวแบบก้านแข็ง\n(Durability)",
+     "method": "- มอก. 2066-2552\n(TIS 2066-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 2066-2552 | TIS 2066-2552 (2009)",
+       "key": "TIS 2066",
+       "family": "TIS 2066",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2066",
+     "family": "TIS 2066",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. ก๊อกน้ำสำหรับเครื่องสุขภัณฑ์\nเฉพาะด้านสิ่งแวดล้อม:\nการประหยัดน้ำ\n(Faucet for sanitary wares:\nEnvironment requirements;\nwater-savings)\n- ก๊อกน้ำอ่างล้างชาม\n(Sink faucet)\n- ก๊อกน้ำอ่างล้างหน้า-ล้างมือ\n(Basin faucet)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- มิติ\n(Dimensions)\n- ความทนความดัน\n(Pressure resistance)\n- ปริมาตรน้ำ\n(Flow rate)\n- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 2067-2552\n(TIS 2067-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 2067-2552 | TIS 2067-2552 (2009)",
+       "key": "TIS 2067",
+       "family": "TIS 2067",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2067",
+     "family": "TIS 2067",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. ก๊อกน้ำสำหรับเครื่องสุขภัณฑ์\nเฉพาะด้านสิ่งแวดล้อม:\nการประหยัดน้ำ\n(Faucet for sanitary wares:\nEnvironment requirements;\nwater-savings)\n- ก๊อกน้ำปิดอัตโนมัติอ่างล่าง\nหน้า-ล้างมือ\n(Self-closing basin faucet)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- มิติ\n(Dimensions)\n- ความทนความดัน\n(Pressure resistance)\n- สมรรถนะ\n(Performance)\n• ปริมาตรน้ำ\n(Flow rate)\n• เวลาที่น้ำไหลออก\n(Water flow time)\n- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก. 2067-2552\n(TIS 2067-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 2067-2552 | TIS 2067-2552 (2009)",
+       "key": "TIS 2067",
+       "family": "TIS 2067",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2067",
+     "family": "TIS 2067",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

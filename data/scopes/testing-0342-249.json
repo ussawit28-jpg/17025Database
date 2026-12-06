@@ -1,0 +1,53 @@
+{
+ "id": 249,
+ "type": "testing",
+ "accreditation_no": "0342",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-836/zKGbLgF4IB-date_time20260707_050751.pdf/วาระที่ 67-5 PTTGC สาขา 9 ลดขอบข่าย_signed.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-836/zKGbLgF4IB-date_time20260707_050751.pdf/วาระที่ 67-5 PTTGC สาขา 9 ลดขอบข่าย_signed.pdf",
+  "sha256": "19eb4d938e1f1fa19ffa93b145e9aa4aeb3cf44fdb066771f298dfc67eca4340",
+  "bytes": 178624
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0181",
+  "accreditation_no": "0342",
+  "issue_no": "4",
+  "valid_from": "25 พฤษภาคม พ.ศ. 2569",
+  "valid_to": "20 มิถุนายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical fields)",
+   "product": "1. เอทิลีน\n(Ethylene)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Ethane\n-\n200 ppm mole to 800 ppm mole",
+     "method": "- ASTM D6159-17",
+     "standards": [
+      {
+       "raw": "ASTM D6159-17",
+       "key": "ASTM D6159",
+       "family": "ASTM D6159",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D6159",
+     "family": "ASTM D6159",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

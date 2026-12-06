@@ -1,0 +1,48 @@
+{
+ "id": 1056,
+ "type": "testing",
+ "accreditation_no": "1818",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-365/4BydjXX66o-date_time20250606_030646..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-365/4BydjXX66o-date_time20250606_030646..pdf",
+  "sha256": "d246f0b5cb85b4f6947226d45fc168bd20dad4c1182c425db25e61588ec5a4ab",
+  "bytes": 78309
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0075",
+  "accreditation_no": "1818",
+  "issue_no": "1",
+  "valid_from": "26 พฤษภาคม พ.ศ. 2568",
+  "valid_to": "25 พฤษภาคม พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. ดิน\n(soils)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเป็นกรด-ด่าง\n(pH)\n4.0 - 10.0",
+     "method": "- คู่มือวิธีวิเคราะห์ดินทางเคมีและ\nฟิสิกส์ กรมวิชาการเกษตร. 2553\nหน้า 3 - 4",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "คู่มือวิธีวิเคราะห์ดินทางเคมีและ\nฟิสิกส์ กรมวิชาการเกษตร. 2553\nหน้า 3 - 4",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

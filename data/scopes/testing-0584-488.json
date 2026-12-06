@@ -1,0 +1,392 @@
+{
+ "id": 488,
+ "type": "testing",
+ "accreditation_no": "0584",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-292/UspwgCtqbk-date_time20260924_030929.pdf/scope_TATA-SISCO Issue.03.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-292/UspwgCtqbk-date_time20260924_030929.pdf/scope_TATA-SISCO Issue.03.pdf",
+  "sha256": "7cc3ce5da81c94834dfd21c4e3143c78484d2363d6d16aa309a859924180492f",
+  "bytes": 165031
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 8,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0063",
+  "accreditation_no": "0584",
+  "issue_no": "3",
+  "valid_from": "28 ธันวาคม พ.ศ. 2565",
+  "valid_to": "6 ตุลาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กเส้นเสริมคอนกรีต :\nเหล็กเส้นกลม\n(Steel bars for reinforced concrete :\nround bars)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- มวลต่อเมตร\n(Mass per meter)",
+     "method": "- มอก.20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก.20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความต้านทานแรงดึงที่จุดคราก\n(Yield strength)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 20-2559 อ้างถึง\nมอก. 244 เล่ม 4-2525\n(TIS 20-2559 (2016) referred to\nTIS 244 Part 4-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การดัดโค้ง\n(Bending requirement)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- คาร์บอน\n0.026% ถึง 0.97% โดยน้ำหนัก\n(Carbon\n0.026% to 0.97% by weight)\n- ซิลิคอน\n0.025 3% ถึง 0.97% โดยน้ำหนัก\n(Silicon\n0.025 3% to 0.97% by weight\n- แมงกานีส\n0.155% ถึง 1.99% โดยน้ำหนัก\n(Manganese\n0.155% to 1.99% by weight))",
+     "method": "- มอก. 20-2559 อ้างถึง\nASTM E 415-17\n(TIS 20-2559 (2016) referred to\nASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 20",
+     "family": "TIS 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กเส้นเสริมคอนกรีต :\nเหล็กเส้นกลม (Steel bars for reinforced\nconcrete : round bars)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ฟอสฟอรัส\n0.002 5% ถึง 0.050% โดยน้ำหนัก\n(Phosphorous\n0.002 5% to 0.050% by weight)\n- กำมะถัน\n0.005 4% ถึง 0.055% โดยน้ำหนัก\n(Sulfur\n0.005 4% to 0.055% by weight)\n- นิกเกิล\n0.031% ถึง 1.15% โดยน้ำหนัก\n(Nickel\n0.031% to 1.15% by weight)\n- โครเมียม\n0.040% ถึง 0.498% โดยน้ำหนัก\n(Chromium\n0.040% to 0.498% by weight)\n- โมลิบดินัม\n0.003% ถึง 0.490% โดยน้ำหนัก\n(Molybdenum\n0.003% to 0.490% by weight)\n- ทองแดง\n0.017 1% ถึง 0.36% โดยน้ำหนัก\n(Copper\n0.017 1% to 0.36% by weight)\n- วาเนเดียม\n0.002% ถึง 0.307% โดยน้ำหนัก\n(Vanadium\n0.002% to 0.307% by weight)",
+     "method": "- มอก. 20-2559 อ้างถึง\nASTM E 415-17\n(TIS 20-2559 (2016) referred to\nASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- โคบอลต์\n0.007 0% ถึง 0.15% โดยน้ำหนัก\n(Cobalt\n0.007 0% to 0.15% by weight)\n- ไทเทเนียม\n0.000 4% ถึง 0.308% โดยน้ำหนัก\n(Titanium\n0.000 4% to 0.308% by weight)\n- อลูมิเนียม\n0.004% ถึง 0.076% โดยน้ำหนัก\n(Aluminum\n0.004% to 0.076% by weight)\n- โบรอน\n0.000 13% ถึง 0.005 4% โดยน้ำหนัก\n(Boron\n0.000 13% to 0.005 4% by weight)\n- เซอร์โคเนียม\n0.012% ถึง 0.069% โดยน้ำหนัก\n(Zirconium\n0.012% to 0.069% by weight)\n- ไนโอเบียม\n0.010 2% ถึง 0.100% โดยน้ำหนัก\n(Niobium\n0.010 2% to 0.100% by weight)",
+     "method": "- มอก. 20-2559 อ้างถึง\nASTM E 415-17\n(TIS 20-2559 (2016) referred to\nASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 20",
+     "family": "TIS 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กโครงสร้างรูปพรรณรีดร้อน\n(Hot rolled structural steel sections)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- มวลต่อเมตร\n(Mass per meter)",
+     "method": "- มอก.1227-2558\n(TIS 1227-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก.1227-2558 | TIS 1227-2558 (2015)",
+       "key": "TIS 1227",
+       "family": "TIS 1227",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความต้านทานแรงดึงที่จุดคราก\n(Yield strength)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 1227-2558 อ้างถึง\nมอก. 244 เล่ม 4-2525\n(TIS 1227-2558 (2015) referred to\nTIS 244 Part 4-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 1227-2558 | TIS 1227-2558 (2015)",
+       "key": "TIS 1227",
+       "family": "TIS 1227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- การดัดโค้ง\n(Bending requirement)\n- ความยาวขา\n(Size of leg angels)\n- ความหนา\n(Thickness)\n- ความยาว\n(Length)\n- ความได้ฉาก\n(Squareness)\n- ความโก่ง\n(Bend)",
+     "method": "- มอก. 1227-2558\n(TIS 1227-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 1227-2558 | TIS 1227-2558 (2015)",
+       "key": "TIS 1227",
+       "family": "TIS 1227",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1227",
+     "family": "TIS 1227",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2.เหล็กโครงสร้างรูปพรรณรีดร้อน (Hot rolled structural steel sections)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- คาร์บอน\n0.026% ถึง 0.97% โดยน้ำหนัก\n(Carbon\n0.026% to 0.97% by weight)\n- ซิลิคอน\n0.025 3% ถึง 0.97% โดยน้ำหนัก\n(Silicon\n0.025 3% to 0.97% by weight\n- แมงกานีส\n0.155% ถึง 1.99% โดยน้ำหนัก\n(Manganese\n0.155% to 1.99% by weight))\n- ฟอสฟอรัส\n0.002 5% ถึง 0.050% โดยน้ำหนัก\n(Phosphorous\n0.002 5% to 0.050% by weight)\n- กำมะถัน\n0.005 4% ถึง 0.055% โดยน้ำหนัก\n(Sulfur\n0.005 4% to 0.055% by weight)\n- นิกเกิล\n0.031% ถึง 1.15% โดยน้ำหนัก\n(Nickel\n0.031% to 1.15% by weight)\n- โครเมียม\n0.040% ถึง 0.498% โดยน้ำหนัก\n(Chromium\n0.040% to 0.498% by weight)",
+     "method": "- มอก. 1227-2558 อ้างถึง\nASTM E 415-17\n(TIS 1227-2558 (2015) referred to\nASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 1227-2558 | TIS 1227-2558 (2015)",
+       "key": "TIS 1227",
+       "family": "TIS 1227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- โมลิบดินัม\n0.003% ถึง 0.490% โดยน้ำหนัก\n(Molybdenum\n0.003% to 0.490% by weight)\n- ทองแดง\n0.017 1% ถึง 0.36% โดยน้ำหนัก\n(Copper\n0.017 1% to 0.36% by weight)\n- วาเนเดียม\n0.002% ถึง 0.307% โดยน้ำหนัก\n(Vanadium\n0.002% to 0.307% by weight)\n- โคบอลต์\n0.007 0% ถึง 0.15% โดยน้ำหนัก\n(Cobalt\n0.007 0% to 0.15% by weight)\n- ไทเทเนียม\n0.000 4% ถึง 0.308% โดยน้ำหนัก\n(Titanium\n0.000 4% to 0.308% by weight)\n- อลูมิเนียม\n0.004% ถึง 0.076% โดยน้ำหนัก\n(Aluminum\n0.004% to 0.076% by weight)\n- โบรอน\n0.000 13% ถึง 0.005 4% โดยน้ำหนัก\n(Boron\n0.000 13% to 0.005 4% by weight)",
+     "method": "- มอก. 1227-2558 อ้างถึง\nASTM E 415-17\n(TIS 1227-2558 (2015) referred to\nASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 1227-2558 | TIS 1227-2558 (2015)",
+       "key": "TIS 1227",
+       "family": "TIS 1227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- เซอร์โคเนียม\n0.012% ถึง 0.069% โดยน้ำหนัก\n(Zirconium\n0.012% to 0.069% by weight)\n- ไนโอเบียม\n0.010 2% ถึง 0.100% โดยน้ำหนัก\n(Niobium\n0.010 2% to 0.100% by weight)",
+     "method": "- มอก. 1227-2558 อ้างถึง\nASTM E 415-17\n(TIS 1227-2558 (2015) referred to\nASTM E 415-17)",
+     "standards": [
+      {
+       "raw": "มอก. 1227-2558 | TIS 1227-2558 (2015)",
+       "key": "TIS 1227",
+       "family": "TIS 1227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1227",
+     "family": "TIS 1227",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. Low alloy steel",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Carbon\n0.026% to 0.97% by weight\n- Silicon\n0.025 3% to 0.97% by weight\n- Manganese\n0.155% to 1.99% by weight\n- Phosphorous\n0.002 5% to 0.050% by weight\n- Sulfur\n0.005 4% to 0.55% by weight\n- Nickel\n0.031% to 1.15% by weight\n- Chromium\n0.040% to 0.498% by weight\n- Molybdenum\n0.003% to 0.490% by weight",
+     "method": "- ASTM E 415-17",
+     "standards": [
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3.Low alloy steel",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Copper\n0.017 1% to 0.36% by weight\n- Vanadium\n0.002% to 0.307% by weight\n- Cobalt\n0.007% to 0.15% by weight\n- Titanium\n0.000 4% to 0.308% by weight\n- Aluminum\n0.004% to 0.076% by weight\n- Boron\n0.000 13% to 0.005 4% by weight\n- Zirconium\n0.012% to 0.069% by weight\n- Niobium\n0.010 2% to 0.100% by weight",
+     "method": "- ASTM E 415-17",
+     "standards": [
+      {
+       "raw": "ASTM E 415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กลวด\n(Steel wire rods)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความยืด\n(Elongation)\n- การลดทอนพื้นที่\n(Reduction of area)",
+     "method": "- มอก.244เล่ม 4-2525\n(TIS 244 Part 4-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก.244เล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

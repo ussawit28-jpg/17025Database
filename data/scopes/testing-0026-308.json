@@ -1,0 +1,1097 @@
+{
+ "id": 308,
+ "type": "testing",
+ "accreditation_no": "0026",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_064/b396BrH6Af-date_time20251216_071220.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_064/b396BrH6Af-date_time20251216_071220.pdf",
+  "sha256": "f035f725545eda2cfc8da7701a2d680bf0c200dba0387181fab091ad1833867b",
+  "bytes": 328356
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 25,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0227",
+  "accreditation_no": "0026",
+  "issue_no": "5",
+  "valid_from": "27 ตุลาคม พ.ศ. 2568",
+  "valid_to": "30 ธันวาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ\n(natural gas)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Gas compositions\n• Methane\n65.000 mole % to 100.000 mole %\n(65.000 vol % to 100.000 vol %)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved 2019)",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved 2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Ethane\n2.925 mole % to 11.700 mole %\n(2.925 vol % to 11.700 vol %)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Propane\n0.643 mole % to 2.572 mole %\n(0.643 vol % to 2.572 vol %)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Isobutane\n0.128 mole % to 0.512 mole %\n(0.128 vol % to 0.512 vol %)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Normal butane\n0.153 mole % to 0.610 mole %\n(0.153 vol % to 0.610 vol %)\n• Isopentane\n0.013 mole % to 0.050 mole %\n(0.013 vol % to 0.050 vol %)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ (natural gas)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Gas compositions (Cont.)\n• Normal Pentane\n0.011 mole % to 0.040 mole %\n(0.011 vol % to 0.040 vol %)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved 2019)",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved 2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Normal Hexane\n0.011 mole % to 0.040 mole %\n(0.011 vol % to 0.040 vol %)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Carbon dioxide\n0.522 mole % to 2.088 mole %\n(0.522 vol % to 2.088 vol %)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Nitrogen\n0.363 mole % to 1.450 mole %\n(0.363 vol % to 1.450 vol %)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Heating value and specific gravity\nvalue by calculation method\n(Btu/scf)",
+     "method": "- AGA report No. 3, 1992",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "AGA report No. 3, 1992",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ\n(natural gas)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Gas compositions\n• Methane\n65.000 mole % to 100.000 mole %\n(65.000 vol % to 100.000 vol %)\n• Ethane\n2.906 mole % to 11.622 mole %\n(2.906 vol % to 11.622 vol %)\n• Propane\n0.666 mole % to 2.662 mole %\n(0.666 vol % to 2.662 vol %)\n• Isobutane\n0.135 mole % to 0.536 mole %\n(0.135 vol % to 0.536 vol %\n• Normal butane\n0.160 mole % to 0.637 mole %\n(0.160 vol % to 0.637 vol %)\n• Isopentane\n0.013 mole % to 0.050 mole %\n(0.013 vol % to 0.050 vol %)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Gas compositions (Cont.)\n• Normal Pentane\n0.011 mole % to 0.040 mole %\n(0.011 vol % to 0.040 vol %)\n• Normal Hexane\n0.011 mole % to 0.040 mole %\n(0.011 vol % to 0.040 vol %)\n• Carbon dioxide\n0.607 mole % to 2.428 mole %\n(0.607 vol % to 2.428 vol %)\n• Nitrogen\n0.372 mole % to 1.486 mole %\n(0.372 vol % to 1.486 vol %)\n- Heating value and specific gravity\nvalue by calculation method\n(Btu/scf)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved 2019)\n- AGA report No. 3, 1992",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved 2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "AGA report No. 3, 1992",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Gas compositions\n• Methane\n65.000 mole % to 100.000 mole %\n(65.000 vol % to 100.000 vol %)\n• Ethane\n2.913 mole % to 11.650 mole %\n(2.913 vol % to 11.650 vol %)\n• Propane\n0.633 mole % to 2.530 mole %\n(0.633 vol % to 2.530 vol %)\n• Isobutane\n0.129 mole % to 0.515 mole %\n(0.129 vol % to 0.515 vol %)\n• Normal butane\n0.148 mole % to 0.591 mole %\n(0.148 vol % to 0.591 vol %)\n• Isopentane\n0.013 mole % to 0.050 mole %\n(0.013 vol % to 0.050 vol %)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ (natural gas)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Gas compositions (Cont.)\n• Normal Pentane\n0.011 mole % to 0.040 mole %\n(0.011 vol % to 0.040 vol %)\n• Normal Hexane\n0.011 mole % to 0.040 mole %\n(0.011 vol % to 0.040 vol %)\n• Carbon dioxide\n0.561 mole % to 2.242 mole %\n(0.561 vol % to 2.242 vol %)\n• Nitrogen\n0.299 mole % to 1.195 mole %\n(0.299 vol % to 1.195 vol %)\n- Heating value and specific gravity\nvalue by calculation method\n(Btu/scf)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved 2019)\n- AGA report No. 3, 1992",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved 2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "AGA report No. 3, 1992",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ\n(natural gas)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Gas compositions\n• Methane\n65.000 mole % to 100.000 mole %\n(65.000 vol % to 100.000 vol %)\n• Ethane\n2.784 mole % to 11.136 mole %\n(2.784 vol % to 11.136 vol %)\n• Propane\n0.610 mole % to 2.440 mole %\n(0.610 vol % to 2.440 vol %)\n• Isobutane\n0.102 mole % to 0.404 mole %\n(0.102 vol % to 0.404 vol %)\n• Normal butane\n0.102 mole % to 0.404 mole %\n(0.102 vol % to 0.404 vol %)\n• Isopentane\n0.130 mole % to 0.051 mole %\n(0.130 vol % to 0.051 vol %)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ (natural gas)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Gas compositions (Cont.)\n• Normal Pentane\n0.011 mole % to 0.040 mole %\n(0.011 vol % to 0.040 vol %)\n• Normal Hexane\n0.011 mole % to 0.040 mole %\n(0.011 vol % to 0.040 vol %)\n• Carbon dioxide\n0.490 mole % to 1.958 mole %\n(0.490 vol % to 1.958 vol %)\n• Nitrogen\n0.349 mole % to 1.392 mole %\n0.349 vol % to 1.392 vol %\n- Heating value and specific gravity\nvalue by calculation method\n(Btu/scf)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved 2019)\n- AGA report No. 3, 1992",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved 2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "AGA report No. 3, 1992",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ\n(natural gas)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- Gas compositions\n• Methane\n65.000 mole % to 100.000 mole %\n(65.000 vol % to 100.000 vol %)\n• Ethane\n2.839 mole % to 11.354 mole %\n(2.839 vol % to 11.354 vol %)\n• Propane\n0.627 mole % to 2.506 mole %\n(0.627 vol % to 2.506 vol %)\n• Isobutane\n0.102 mole % to 0.407 mole %\n(0.102 vol % to 0.407 vol %)\n• Normal butane\n0.107 mole % to 0.424 mole %\n(0.107 vol % to 0.424 vol %)\n• Isopentane\n0.013 mole % to 0.050 mole %\n(0.013 vol % to 0.050 vol %)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ (natural gas)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- Gas compositions (Cont.)\n• Normal Pentane\n0.011 mole % to 0.041 mole %\n(0.011 vol % to 0.041 vol %)\n• Normal Hexane\n0.011 mole % to 0.040 mole %\n(0.011 vol % to 0.040 vol %)\n• Carbon dioxide\n0.508 mole % to 2.030 mole %\n(0.508 vol % to 2.030 vol %)\n• Nitrogen\n0.322 mole % to 1.285 mole %\n(0.322 vol % to 1.285 vol %)\n- Heating value and specific gravity\nvalue by calculation method (Btu/scf)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)\n- AGA report No. 3, 1992",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "AGA report No. 3, 1992",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ\n(natural gas)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- Gas compositions\n• Methane\n65.000 mole % to 100.000 mole %\n(65.000 vol % to 100.000 vol %)\n• Ethane\n0.385 mole % to 1.538 mole %\n(0.385 vol % to 1.538 vol %)\n• Propane\n0.078 mole % to 0.308 mole %\n(0.078 vol % to 0.308 vol %)\n• Isobutane\n0.016 mole % to 0.062 mole %\n(0.016 vol % to 0.062 vol %)\n• Normal butane\n0.014 mole % to 0.055 mole %\n(0.014 vol % to 0.055 vol %)\n• Isopentane\n0.013 mole % to 0.049 mole %\n(0.013 vol % to 0.049 vol %)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ (natural gas)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- Gas compositions (Cont.)\n• Normal Pentane\n0.013 mole % to 0.049 mole %\n(0.013 vol % to 0.049 vol %)\n• Normal Hexane\n0.013 mole % to 0.050 mole %\n(0.013 vol % to 0.050 vol %)\n• Carbon dioxide\n1.301 mole % to 5.202 mole %\n(1.301 vol % to 5.202 vol %)\n• Nitrogen\n8.355 mole % to 20.000 mole %\n(8.355 vol % to 20.000 vol %)\n- Heating value and specific gravity\nvalue by calculation method\n(Btu/scf)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved 2019)\n- AGA report No. 3, 1992",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved 2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "AGA report No. 3, 1992",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ\n(natural gas)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- Gas compositions\n• Methane\n65.000 mole % to 100.000 mole %\n(65.000 vol % to 100.000 vol %)\n• Ethane\n0.399 mole % to 1.593 mole %\n(0.399 vol % to 1.593 vol %)\n• Propane\n0.086 mole % to 0.340 mole %\n(0.086 vol % to 0.340 vol %)\n• Isobutane\n0.014 mole % to 0.055 mole %\n(0.014 vol % to 0.055 vol %)\n• Normal butane\n0.016 mole % to 0.062 mole %\n(0.016 vol % to 0.062 vol %)\n• Isopentane\n0.015 mole % to 0.059 mole %\n(0.015 vol % to 0.059 vol %)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ (natural gas)",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- Gas compositions (Cont.)\n• Normal Pentane\n0.013 mole % to 0.050 mole %\n(0.013 vol % to 0.050 vol %)\n• Normal Hexane\n0.013 mole % to 0.050 mole %\n(0.013 vol % to 0.050 vol %)\n• Carbon dioxide\n1.346 mole % to 5.382 mole %\n(1.346 vol % to 5.382 vol %)\n• Nitrogen\n8.315 mole % to 20.000 mole %\n(8.315 vol % to 20.000 vol %)\n- Heating value and specific gravity\nvalue by calculation method\n(Btu/scf)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)\n- AGA report No. 3, 1992",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "AGA report No. 3, 1992",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ\n(natural gas)",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "- Gas compositions\n• Methane\n65.000 mole % to 100.000 mole %\n(65.000 vol % to 100.000 vol %)\n• Ethane\n0.552 mole % to 2.206 mole %\n(0.552 vol % to 2.206 vol %)\n• Propane\n0.135 mole % to 0.538 mole %\n(0.135 vol % to 0.538 vol %)\n• Isobutane\n0.028 mole % to 0.109 mole %\n(0.028 vol % to 0.109 vol %)\n• Normal butane\n0.030 mole % to 0.118 mole %\n(0.030 vol % to 0.118 vol %)\n• Isopentane\n0.013 mole % to 0.050 mole %\n(0.013 vol % to 0.050 vol %)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ (natural gas)",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "- Gas compositions (Cont.)\n• Normal Pentane\n0.011 mole % to 0.040 mole %\n(0.011 vol % to 0.040 vol %)\n• Normal Hexane\n0.012 mole % to 0.046 mole %\n(0.012 vol % to 0.046 vol %)\n• Carbon dioxide\n1.143 mole % to 4.572 mole %\n(1.143 vol % to 4.572 vol %)\n• Nitrogen\n6.565 mole % to 20.000 mole %\n(6.565 vol % to 20.000 vol %)\n- Heating value and specific gravity\nvalue by calculation method\n(Btu/scf)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)\n- AGA report No. 3, 1992",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "AGA report No. 3, 1992",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ\n(natural gas)",
+   "page": 17,
+   "rows": [
+    {
+     "page": 17,
+     "parameter": "- Gas compositions\n• Methane\n65.000 mole % to 100.000 mole %\n(65.000 vol % to 100.000 vol %)\n• Ethane\n0.552 mole % to 2.206 mole %\n(0.552 vol % to 2.206 vol %)\n• Propane\n0.135 mole % to 0.538 mole %\n(0.135 vol % to 0.538 vol %)\n• Isobutane\n0.028 mole % to 0.109 mole %\n(0.028 vol % to 0.109 vol %)\n• Normal butane\n0.029 mole % to 0.115 mole %\n(0.029 vol % to 0.115 vol %)\n• Isopentane\n0.013 mole % to 0.050 mole %\n(0.013 vol % to 0.050 vol %)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ (natural gas)",
+   "page": 18,
+   "rows": [
+    {
+     "page": 18,
+     "parameter": "- Gas compositions (Cont.)\n• Normal Pentane\n0.011 mole % to 0.040 mole %\n(0.011 vol % to 0.040 vol %)\n• Normal Hexane\n0.011 mole % to 0.042 mole %\n(0.011 vol % to 0.042 vol %)\n• Carbon dioxide\n1.137 mole % to 4.548 mole %\n(1.137 vol % to 4.548 vol %)\n• Nitrogen\n6.570 mole % to 20.000 mole %\n(6.570 vol % to 20.000 vol %)\n- Heating value and specific gravity\nvalue by calculation method\n(Btu/scf)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)\n- AGA report No. 3, 1992",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "AGA report No. 3, 1992",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ\n(natural gas)",
+   "page": 19,
+   "rows": [
+    {
+     "page": 19,
+     "parameter": "- Gas compositions\n• Methane\n65.000 mole % to 100.000 mole %\n(65.000 vol % to 100.000 vol %)\n• Ethane\n0.446 mole % to 1.782 mole %\n(0.446 vol % to 1.782 vol %)\n• Propane\n0.056 mole % to 0.220 mole %\n(0.056 vol % to 0.220 vol %)\n• Isobutane\n0.015 mole % to 0.059 mole %\n(0.015 vol % to 0.059 vol %)\n• Normal butane\n0.020 mole % to 0.079 mole %\n(0.020 vol % to 0.079 vol %)\n• Isopentane\n0.013 mole % to 0.050 mole %\n(0.013 vol % to 0.050 vol %)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ (natural gas)",
+   "page": 20,
+   "rows": [
+    {
+     "page": 20,
+     "parameter": "- Gas compositions (Cont.)\n• Normal Hexane\n0.031 mole % to 0.120 mole %\n(0.031 vol % to 0.120 vol %)\n• Carbon dioxide\n0.320 mole % to 1.276 mole %\n(0.320 vol % to 1.276 vol %)\n• Nitrogen\n0.832 mole % to 3.328 mole %\n(0.832 vol % to 3.328 vol %)\n- Heating value and specific gravity\nvalue by calculation method\n(Btu/scf)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)\n- AGA report No. 3, 1992",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "AGA report No. 3, 1992",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ\n(natural gas)",
+   "page": 21,
+   "rows": [
+    {
+     "page": 21,
+     "parameter": "- Gas compositions\n• Methane\n65.000 mole % to 100.000 mole %\n(65.000 vol % to 100.000 vol %)\n• Ethane\n2.128 mole % to 8.512 mole %\n(2.128 vol % to 8.512 vol %)\n• Propane\n1.060 mole % to 4.238 mole %\n(1.060 vol % to 4.238 vol %)\n• Isobutane\n0.297 mole % to 1.185 mole %\n(0.297 vol % to 1.185 vol %)\n• Normal butane\n0.206 mole % to 0.823 mole %\n(0.206 vol % to 0.823 vol %)\n• Isopentane\n0.093 mole % to 0.368 mole %\n(0.093 vol % to 0.368 vol %)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ (natural gas)",
+   "page": 22,
+   "rows": [
+    {
+     "page": 22,
+     "parameter": "- Gas compositions (Cont.)\n• Normal Pentane\n0.054 mole % to 0.214 mole %\n(0.054 vol % to 0.214 vol %)\n• Normal Hexane\n0.101 mole % to 0.402 mole %\n(0.101 vol % to 0.402 vol %)\n• Carbon dioxide\n8.990 mole % to 20.000 mole %\n(8.990 vol % to 20.000 vol %)\n• Nitrogen\n0.781 mole % to 3.124 mole %\n(0.781 vol % to 3.124 vol %)\n- Heating value and specific gravity\nvalue by calculation method\n(Btu/scf)",
+     "method": "- I-บคต.-1001 based on\nASTM D1945-14 (Reapproved\n2019)\n- AGA report No. 3, 1992",
+     "standards": [
+      {
+       "raw": "I-บคต.-1001",
+       "key": "IN-HOUSE I-บคต.-1001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "AGA report No. 3, 1992",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-บคต.-1001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ\n(natural gas)",
+   "page": 23,
+   "rows": [
+    {
+     "page": 23,
+     "parameter": "- Gas compositions\n• Methane\n65.000 mole % to 100.000 mole %\n(65.000 mole % to 100.000 mole %)\n• Ethane\n0.446 mole % to 20.000 mole %\n(0.446 vol % to 20.000 vol %)\n• Propane\n0.056 mole % to 8.732 mole %\n(0.056 vol % to 8.732 vol %)\n• Isobutane\n0.016 mole % to 2.256 mole %\n(0.016 vol % to 2.256 vol %)\n• Normal butane\n0.021 mole % to 1.909 mole %\n(0.021 vol % to 1.909 vol %)\n• Isopentane\n0.013 mole % to 0.562 mole %\n(0.013 vol % to 0.562 vol %)",
+     "method": "- I-คภ.บคต.-0045 based on\nASTM D1945-14 (Reapproved\n2019)",
+     "standards": [
+      {
+       "raw": "I-คภ.",
+       "key": "IN-HOUSE I-คภ.",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved\n2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-คภ.",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ก๊าซธรรมชาติ (natural gas)",
+   "page": 24,
+   "rows": [
+    {
+     "page": 24,
+     "parameter": "- Gas compositions (Cont.)\n• Normal Pentane\n0.011 mole % to 0.401 mole %\n(0.011 vol % to 0.401 vol %)\n• Normal Hexane\n0.011 mole % to 0.421 mole %\n(0.011 vol % to 0.421 vol %)\n• Carbon dioxide\n0.364 mole % to 20.000 mole %\n(0.364 vol % to 20.000 vol %)\n• Nitrogen\n0.350 mole % to 20.000 mole %\n(0.350 vol % to 20.000 vol %)\n- Heating value and specific gravity\nvalue by calculation method\n(Btu/scf)",
+     "method": "- I-คภ.บคต.-0045 based on\nASTM D1945-14 (Reapproved 2019)\n- AGA report No. 3, 1992\n- ASTM D3588-98 (Reapproved 2017)ε1",
+     "standards": [
+      {
+       "raw": "I-คภ.",
+       "key": "IN-HOUSE I-คภ.",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-14 (Reapproved 2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM D3588-98 (Reapproved 2017)",
+       "key": "ASTM D3588",
+       "family": "ASTM D3588",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "AGA report No. 3, 1992",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "- Wobbe Index (Btu/scf)\n- Methane Number\n- Hydrogen sulfide\n0.4 ppm to 100 ppm\n- Mercury\n0.007 µg/m3 to 50 µg/m3",
+     "method": "- ISO 6976: 1995\n- ISO 15403-1: 2006\n- AGA Report 5: 3/2009\n- ASTM D5504-12\n- ASTM D5954-22a",
+     "standards": [
+      {
+       "raw": "ISO 6976: 1995",
+       "key": "ISO 6976",
+       "family": "ISO 6976",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15403-1: 2006",
+       "key": "ISO 15403-1",
+       "family": "ISO 15403",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D5504-12",
+       "key": "ASTM D5504",
+       "family": "ASTM D5504",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D5954-22a",
+       "key": "ASTM D5954",
+       "family": "ASTM D5954",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "AGA Report 5: 3/2009",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-คภ.",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM D3588",
+     "family": "ASTM D3588",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6976",
+     "family": "ISO 6976",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 15403-1",
+     "family": "ISO 15403",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5504",
+     "family": "ASTM D5504",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5954",
+     "family": "ASTM D5954",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

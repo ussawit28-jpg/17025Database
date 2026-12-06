@@ -1,0 +1,634 @@
+{
+ "id": 254,
+ "type": "testing",
+ "accreditation_no": "0021",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_295/T0rP2z1GJd-date_time20240307_090315.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_295/T0rP2z1GJd-date_time20240307_090315.pdf",
+  "sha256": "f2a87a9a3b3dddade3c5abe4381eebb97b6680ce3a761b0be0263c3f2e1ad128",
+  "bytes": 207198
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0193",
+  "accreditation_no": "0021",
+  "issue_no": "4",
+  "valid_from": "25 ธันวาคม พ.ศ. 2566",
+  "valid_to": "18 ตุลาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "1. ก๊าซธรรมชาติ\n(natural gas)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Total Mercury\n0.002 to 50 µg/m3",
+     "method": "- ASTM D5954-22a",
+     "standards": [
+      {
+       "raw": "ASTM D5954-22a",
+       "key": "ASTM D5954",
+       "family": "ASTM D5954",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Total Sulfur\n3.2 to 18.2 mg/kg\n(3.2 to 18.2 ppm weight)\n(1.8 to 10.1 ppm mole)",
+     "method": "- ASTM D6667-21",
+     "standards": [
+      {
+       "raw": "ASTM D6667-21",
+       "key": "ASTM D6667",
+       "family": "ASTM D6667",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D5954",
+     "family": "ASTM D5954",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6667",
+     "family": "ASTM D6667",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "2. อีเทน\n(Ethane)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Gas compositions",
+     "method": "- ASTM D1945-14\n(Reapproved 2019)",
+     "standards": [
+      {
+       "raw": "ASTM D1945-14\n(Reapproved 2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Carbon dioxide\n1.00 to 2.90 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Methane\n0.70 to 2.00 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Ethane\n90.00 to 100.00 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Propane\n0.20 to 0.80 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "2. อีเทน (Ethane)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Gas compositions (cont.)",
+     "method": "- ASTM D1945-14\n(Reapproved 2019)",
+     "standards": [
+      {
+       "raw": "ASTM D1945-14\n(Reapproved 2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Carbon dioxide\n1.0 to 30.0 ppm volume\n(1.0 to 30.0 ppm mole)",
+     "method": "- I-คพ.ทผก.-0178\nbased on ASTM D2505-88\n(Reapproved 2015)",
+     "standards": [
+      {
+       "raw": "I-คพ.",
+       "key": "IN-HOUSE I-คพ.",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2505-88\n(Reapproved 2015)",
+       "key": "ASTM D2505",
+       "family": "ASTM D2505",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total Mercury\n0.002 to 50 µg/m3\n(0.0015 to 37.0000 ppb weight)",
+     "method": "- ASTM D5954-22a",
+     "standards": [
+      {
+       "raw": "ASTM D5954-22a",
+       "key": "ASTM D5954",
+       "family": "ASTM D5954",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total sulfur\n0.96 to 10.93 mg/kg\n(2.0 to 11.5 ppm weight)\n(1.8 to 10.1 ppm mole)",
+     "method": "- ASTM D6667-21",
+     "standards": [
+      {
+       "raw": "ASTM D6667-21",
+       "key": "ASTM D6667",
+       "family": "ASTM D6667",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE I-คพ.",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2505",
+     "family": "ASTM D2505",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM D5954",
+     "family": "ASTM D5954",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6667",
+     "family": "ASTM D6667",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "3. โพรเพน\n(propane)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "• Gas compositions\n• Methane\n0.04 to 0.14 %by volume\n(0.06 to 0.23 %mole)\n• Ethane\n0.15 to 0.50 %by volume\n(0.14 to 0.55 %mole)\n• Propane\n90.00 to 100.00 %by volume\n(90.00 to 100.00 %mole)",
+     "method": "1\n- ASTM D2163-23ε",
+     "standards": [
+      {
+       "raw": "ASTM D2163-23",
+       "key": "ASTM D2163",
+       "family": "ASTM D2163",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "1",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D2163",
+     "family": "ASTM D2163",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "3. โพรเพน (propane)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Gas compositions (cont.)\n• i – Butane\n0.01 to 0.04 %by volume\n(0.01 to 0.04 %mole)\n• n – Butane\n0.01 to 0.03 %by volume\n(0.01 to 0.04 %mole)",
+     "method": "1\n- ASTM D2163-23 ε",
+     "standards": [
+      {
+       "raw": "ASTM D2163-23",
+       "key": "ASTM D2163",
+       "family": "ASTM D2163",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "1",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Total Mercury\n0.002 to 50 µg/m3\n(0.0010 to 25.0000 ppb weight)",
+     "method": "- ASTM D5954-22a",
+     "standards": [
+      {
+       "raw": "ASTM D5954-22a",
+       "key": "ASTM D5954",
+       "family": "ASTM D5954",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Total sulfur\n1.4 to 7.9 mg/kg\n(1.4 to 7.9 ppm weight)\n(1.8 to 10.1 ppm mole)",
+     "method": "- ASTM D6667-21",
+     "standards": [
+      {
+       "raw": "ASTM D6667-21",
+       "key": "ASTM D6667",
+       "family": "ASTM D6667",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Density at 15oC\n0.5076 to 0.5840 g/mL\n(0.5076 to 0.5840 kg/L)",
+     "method": "- I-คพ.ทผก.-0181 based on\nASTM D4052-22",
+     "standards": [
+      {
+       "raw": "I-คพ.",
+       "key": "IN-HOUSE I-คพ.",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Gas compositions\n• Methane\n0.10 to 0.15 mole %\n• Ethane\n0.15 to 0.50 mole %\n• Propane\n90.00 to 100.00 mole %",
+     "method": "- ASTM D1945-14\n(Reapproved 2019)",
+     "standards": [
+      {
+       "raw": "ASTM D1945-14\n(Reapproved 2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Gas compositions (cont.)\n• Isobutane\n0.01 to 0.03 mole %\n• n-Butane\n0.01 to 0.03 mole %",
+     "method": "- ASTM D1945-14\n(Reapproved 2019)",
+     "standards": [
+      {
+       "raw": "ASTM D1945-14\n(Reapproved 2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Vapor Pressure at 37.8 °C\n250 to 1250 kPa\n(36.2 to 181.2 psi)",
+     "method": "- ASTM D6897-16",
+     "standards": [
+      {
+       "raw": "ASTM D6897-16",
+       "key": "ASTM D6897",
+       "family": "ASTM D6897",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D2163",
+     "family": "ASTM D2163",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5954",
+     "family": "ASTM D5954",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6667",
+     "family": "ASTM D6667",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE I-คพ.",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6897",
+     "family": "ASTM D6897",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "4. ก๊าซปิโตรเลียมเหลว\n(liquefied petroleum gas)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Gas compositions\n• Ethane\n0.04 to 0.14 %by volume\n(0.05 to 0.15 %mole)\n• Propane\n28.20 to 67.00 %by volume\n(30.00 to 70.00 %mole)\n• IsoButane\n10.60 to 32.00 %by volume\n(10.00 to 27.00 %mole)\n• n–Butane\n10.60 to 32.00 %by volume\n(10.00 to 27.00 %mole)",
+     "method": "1\n- ASTM D2163-23ε",
+     "standards": [
+      {
+       "raw": "ASTM D2163-23",
+       "key": "ASTM D2163",
+       "family": "ASTM D2163",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "1",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D2163",
+     "family": "ASTM D2163",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "4. ก๊าซปิโตรเลียมเหลว (liquefied petroleum gas)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Gas compositions (cont.)\n• isoPentane\n0.80 to 2.50 %by volume\n(0.70 to 1.85 %mole)\n• n–Pentane\n0.06 to 0.20 %by volume\n(0.05 to 0.15 %mole)",
+     "method": "1\n- ASTM D2163-23ε",
+     "standards": [
+      {
+       "raw": "ASTM D2163-23",
+       "key": "ASTM D2163",
+       "family": "ASTM D2163",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "1",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Total Mercury\n0.002 to 50 µg/m3\n(0.0009 to 22.5110 ppb weight)",
+     "method": "- ASTM D5954-22a",
+     "standards": [
+      {
+       "raw": "ASTM D5954-22a",
+       "key": "ASTM D5954",
+       "family": "ASTM D5954",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Total sulfur\n1.1 to 6.3 mg/kg\n(1.1 to 6.3 ppm weight)\n(1.8 to 10.1 ppm mole)",
+     "method": "- ASTM D6667-21",
+     "standards": [
+      {
+       "raw": "ASTM D6667-21",
+       "key": "ASTM D6667",
+       "family": "ASTM D6667",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Density at 15oC\n0.5076 to 0.5840 g/mL\n(0.5076 to 0.5840 kg/L)",
+     "method": "- I-คพ.ทผก.-0181 based on\nASTM D4052-22",
+     "standards": [
+      {
+       "raw": "I-คพ.",
+       "key": "IN-HOUSE I-คพ.",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Carbon dioxide\n1.0 to 30.0 ppm volume\n(1.0 to 30.0 ppm mole)",
+     "method": "- I-คพ.ทผก.-0178 based on\nASTM D2505-88\n(Reapproved 2015)",
+     "standards": [
+      {
+       "raw": "I-คพ.",
+       "key": "IN-HOUSE I-คพ.",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2505-88\n(Reapproved 2015)",
+       "key": "ASTM D2505",
+       "family": "ASTM D2505",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Vapor Pressure at 37.8 °C\n250 to 1200 kPa\n(36.2 to 174.0 psi)",
+     "method": "- ASTM D6897-16",
+     "standards": [
+      {
+       "raw": "ASTM D6897-16",
+       "key": "ASTM D6897",
+       "family": "ASTM D6897",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D2163",
+     "family": "ASTM D2163",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5954",
+     "family": "ASTM D5954",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6667",
+     "family": "ASTM D6667",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE I-คพ.",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM D2505",
+     "family": "ASTM D2505",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM D6897",
+     "family": "ASTM D6897",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "5. ก๊าซโซลีนธรรมชาติ\n(natural gasoline)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Density at 15 oC\n0.6500 to 0.7000 g/mL\n(0.6500 to 0.7000 g/cm3)",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Vapor pressure at 37.8 oC\n51.7 to 107.9 kPa\n(7.50 to 15.65 psi)",
+     "method": "- ASTM D6378-22",
+     "standards": [
+      {
+       "raw": "ASTM D6378-22",
+       "key": "ASTM D6378",
+       "family": "ASTM D6378",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Distillation\n30.0 to 150.0 oC",
+     "method": "- ASTM D86-23",
+     "standards": [
+      {
+       "raw": "ASTM D86-23",
+       "key": "ASTM D86",
+       "family": "ASTM D86",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6378",
+     "family": "ASTM D6378",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D86",
+     "family": "ASTM D86",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

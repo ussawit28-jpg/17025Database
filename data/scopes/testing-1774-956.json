@@ -1,0 +1,429 @@
+{
+ "id": 956,
+ "type": "testing",
+ "accreditation_no": "1774",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_213/xl7JbHUvQ1-date_time20260313_100332.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_213/xl7JbHUvQ1-date_time20260313_100332.pdf",
+  "sha256": "99a14da24ed7ef8d8bc4b765ff19a9ba7d43e82c7cfad9bc0b55fc3d6eb9bab7",
+  "bytes": 322942
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0188",
+  "accreditation_no": "1774",
+  "issue_no": "2",
+  "valid_from": "24 กุมภาพันธ์ พ.ศ. 2569",
+  "valid_to": "27 มิถุนายน พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "1. วงล้ออลูมิเนียมอัลลอยด์\n(Aluminium Alloy)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− แรงดึง\n(Tensile strength)\n• ความต้านแรงดึง\n(Tensile strength (Rm))\n• ความต้านแรงดึงที่จุดคราก\n(Yield point (Rp 0.2))\n• ความยืด\n(Elongation (A%))",
+     "method": "− ISO 6892-1-2019",
+     "standards": [
+      {
+       "raw": "ISO 6892-1-2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− ความแข็ง\n(Hardness)\n• ช่วงความแข็ง 5/250 HBW\n(Hardness range 5/250 HBW)",
+     "method": "− ISO 6506-1-2014",
+     "standards": [
+      {
+       "raw": "ISO 6506-1-2014",
+       "key": "ISO 6506-1",
+       "family": "ISO 6506",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− แรงกระแทก\n(Impact strength)\n• องศากระแทก 13, 90 องศา\n(Impact angle 13, 90 degrees)\n• ช่วงน้ำหนัก 350-1,200 กิโลกรัม\n(Weight range 350-1,200 Kg.)",
+     "method": "− ISO 7141-2022\n− SAE J 175-2021\n− GMW 14910-2019\n− GMW 15321-2022",
+     "standards": [
+      {
+       "raw": "ISO 7141-2022",
+       "key": "ISO 7141",
+       "family": "ISO 7141",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SAE J 175-2021",
+       "key": "SAE J175",
+       "family": "SAE J175",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GMW 14910-2019",
+       "key": "GMW 14910",
+       "family": "GMW 14910",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GMW 15321-2022",
+       "key": "GMW 15321",
+       "family": "GMW 15321",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6506-1",
+     "family": "ISO 6506",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7141",
+     "family": "ISO 7141",
+     "role": "หลัก"
+    },
+    {
+     "key": "SAE J175",
+     "family": "SAE J175",
+     "role": "หลัก"
+    },
+    {
+     "key": "GMW 14910",
+     "family": "GMW 14910",
+     "role": "หลัก"
+    },
+    {
+     "key": "GMW 15321",
+     "family": "GMW 15321",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field)",
+   "product": "1. วงล้ออลูมิเนียมอัลลอยด์ (Aluminium Alloy)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− การทดสอบการกระแทก\n(Impact test)\n• องศากระแทก 13 องศา\n(Impact angle 13 degrees)\n• ช่วงน้ำหนัก 350-1,200 กิโลกรัม\n(Weight range 350-1,200 Kg.)",
+     "method": "− มอก. 3506-2565 อ้างถึง UN\nRegulation No. 124 Annex 8\n(TIS 3506-2565 refer to UN Regulation\nNo. 124 Annex 8)\n− ECE 324 Rev.2 Addendum 123:\nUN Regulation No. 124\n(Annex 8)",
+     "standards": [
+      {
+       "raw": "มอก. 3506-2565 | TIS 3506-2565",
+       "key": "TIS 3506",
+       "family": "TIS 3506",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN\nRegulation No. 124 | UN Regulation\nNo. 124",
+       "key": "UN R124",
+       "family": "UN R124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ECE 324 Rev.2",
+       "key": "UN R324",
+       "family": "UN R324",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− การล้าจากการดัดแบบ\nควบคุมเหวี่ยง\n(Bending fatigue)\n• ช่วงแรงบิด 5-16 กิโลนิวตัน-\nเมตร\n(BD moment: 5-16 kNm.)\n• ช่วงความเร็วรอบ 800-2,400 rpm.\n(Speed: 800-2,400 rpm.)",
+     "method": "− SAE J 328-2021\n− ISO 3894-2023\n− GMW 14341-2017",
+     "standards": [
+      {
+       "raw": "SAE J 328-2021",
+       "key": "SAE J328",
+       "family": "SAE J328",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 3894-2023",
+       "key": "ISO 3894",
+       "family": "ISO 3894",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GMW 14341-2017",
+       "key": "GMW 14341",
+       "family": "GMW 14341",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− การทดสอบโมเมนต์ดัดขณะหมุน\n(Rotating bending test)\n• ช่วงแรงบิด 5-16 กิโลนิวตัน-\nเมตร\n(BD moment: 5-16 kNm.)\n• ช่วงความเร็วรอบ 800-2,400 rpm.\n(Speed: 800-2,400 rpm.)",
+     "method": "− มอก. 3506-2565 อ้างถึง UN\nRegulation No. 124 Annex 6\n(TIS 3506-2565 refer to UN Regulation\nNo. 124 Annex 6)\n− ECE 324 Rev.2 Addendum\n123: UN Regulation No. 124\n(Annex 6)",
+     "standards": [
+      {
+       "raw": "มอก. 3506-2565 | TIS 3506-2565",
+       "key": "TIS 3506",
+       "family": "TIS 3506",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN\nRegulation No. 124 | UN Regulation\nNo. 124",
+       "key": "UN R124",
+       "family": "UN R124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ECE 324 Rev.2",
+       "key": "UN R324",
+       "family": "UN R324",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− การล้าของล้อทดสอบ\n(Radial fatigue)\n• ช่วงแรงบิด 10-38 กิโลนิวตัน\n(Load 10-38 kN.)",
+     "method": "− SAE J 328-2021\n− GMW 14909-2023\n− ISO 3894-2023",
+     "standards": [
+      {
+       "raw": "SAE J 328-2021",
+       "key": "SAE J328",
+       "family": "SAE J328",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GMW 14909-2023",
+       "key": "GMW 14909",
+       "family": "GMW 14909",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 3894-2023",
+       "key": "ISO 3894",
+       "family": "ISO 3894",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− การทดสอบการหมุน\n(Rolling test)\n• ช่วงแรงบิด 10-38 กิโลนิวตัน\n(Load 10-38 kN.)",
+     "method": "− มอก. 3506-2565 อ้างถึง\nUN Regulation No. 124 Annex 7\n(TIS 3506-2565 refer to UN Regulation\nNo. 124 Annex 7)\n− ECE 324 Rev.2 Addendum\n123: UN Regulation No. 124\n(Annex 7)",
+     "standards": [
+      {
+       "raw": "มอก. 3506-2565 | TIS 3506-2565",
+       "key": "TIS 3506",
+       "family": "TIS 3506",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 124 | UN Regulation\nNo. 124",
+       "key": "UN R124",
+       "family": "UN R124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ECE 324 Rev.2",
+       "key": "UN R324",
+       "family": "UN R324",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− การกัดกร่อนไอเกลือพื้นฐาน\n(Neutral salt pray/NSS)",
+     "method": "- ISO 9227-2022\n- ISO 4628-2-2016",
+     "standards": [
+      {
+       "raw": "ISO 9227-2022",
+       "key": "ISO 9227",
+       "family": "ISO 9227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 4628-2-2016",
+       "key": "ISO 4628-2",
+       "family": "ISO 4628",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− การกัดกร่อนไอเกลือขั้นสูง\n(Copper accelerated acetic acid\nsalt spray/CASS)",
+     "method": "- ISO 9227-2022\n- ISO 4628-2-2016\n- ASTM B 368-21 (2021)",
+     "standards": [
+      {
+       "raw": "ISO 9227-2022",
+       "key": "ISO 9227",
+       "family": "ISO 9227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 4628-2-2016",
+       "key": "ISO 4628-2",
+       "family": "ISO 4628",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM B 368-21 (2021)",
+       "key": "ASTM B368",
+       "family": "ASTM B368",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− การทดสอบการกัดกร่อน\n(Corrosion test)",
+     "method": "− มอก. 3506-2565 อ้างถึง\nUN Regulation No. 124 Annex 5\n(TIS 3506-2565 refer to UN Regulation\nNo. 124 Annex 5)\n− ECE 324 Rev.2 Addendum 123:\nUN Regulation No. 124\n(Annex 5)",
+     "standards": [
+      {
+       "raw": "มอก. 3506-2565 | TIS 3506-2565",
+       "key": "TIS 3506",
+       "family": "TIS 3506",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 124 | UN Regulation\nNo. 124",
+       "key": "UN R124",
+       "family": "UN R124",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ECE 324 Rev.2",
+       "key": "UN R324",
+       "family": "UN R324",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− การต้านทานน้ำ\n(Water resistance)",
+     "method": "- ISO 1521-1973",
+     "standards": [
+      {
+       "raw": "ISO 1521-1973",
+       "key": "ISO 1521",
+       "family": "ISO 1521",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− การกัดกร่อนเชิงเส้น\n(Filiform corrosion)",
+     "method": "- GMW 15287-2018",
+     "standards": [
+      {
+       "raw": "GMW 15287-2018",
+       "key": "GMW 15287",
+       "family": "GMW 15287",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− การยึดเกาะ\n(Adhesion resistance)",
+     "method": "- ISO 2409-2020",
+     "standards": [
+      {
+       "raw": "ISO 2409-2020",
+       "key": "ISO 2409",
+       "family": "ISO 2409",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3506",
+     "family": "TIS 3506",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R124",
+     "family": "UN R124",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R324",
+     "family": "UN R324",
+     "role": "หลัก"
+    },
+    {
+     "key": "SAE J328",
+     "family": "SAE J328",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3894",
+     "family": "ISO 3894",
+     "role": "หลัก"
+    },
+    {
+     "key": "GMW 14341",
+     "family": "GMW 14341",
+     "role": "หลัก"
+    },
+    {
+     "key": "GMW 14909",
+     "family": "GMW 14909",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 9227",
+     "family": "ISO 9227",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 4628-2",
+     "family": "ISO 4628",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM B368",
+     "family": "ASTM B368",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1521",
+     "family": "ISO 1521",
+     "role": "หลัก"
+    },
+    {
+     "key": "GMW 15287",
+     "family": "GMW 15287",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 2409",
+     "family": "ISO 2409",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

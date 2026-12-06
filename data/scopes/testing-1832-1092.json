@@ -1,0 +1,53 @@
+{
+ "id": 1092,
+ "type": "testing",
+ "accreditation_no": "1832",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-199/fhpz3m0osB-date_time20251202_101229..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-199/fhpz3m0osB-date_time20251202_101229..pdf",
+  "sha256": "2d550f8b3aa398964adab7aa19dda10f8666d1fa1f8e9cdae705a269f5683bd4",
+  "bytes": 86048
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0010",
+  "accreditation_no": "1832",
+  "issue_no": "1",
+  "valid_from": "28 พฤศจิกายน พ.ศ. 2568",
+  "valid_to": "27 พฤศจิกายน พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive parts field))",
+   "product": "1. ยางล้อแบบสูบลม สำหรับรถยนต์\nและส่วนพ่วง\n(Pneumatic tyres for motor vehicles\nand their trailers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Abrasion performance of tyres",
+     "method": "- UN Regulation No. 117-2024\nAmendments 4,\nSupplement 2",
+     "standards": [
+      {
+       "raw": "UN Regulation No. 117-2024",
+       "key": "UN R117",
+       "family": "UN R117",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UN R117",
+     "family": "UN R117",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

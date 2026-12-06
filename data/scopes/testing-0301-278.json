@@ -1,0 +1,124 @@
+{
+ "id": 278,
+ "type": "testing",
+ "accreditation_no": "0301",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_369/dRF9MTJAQd-date_time20250422_040441.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_369/dRF9MTJAQd-date_time20250422_040441.pdf",
+  "sha256": "86c5ca88362276e6fc7b985b26d9a196673c45a3c467591fd3ae8f8b8687ff01",
+  "bytes": 85043
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0183",
+  "accreditation_no": "0301",
+  "issue_no": "5",
+  "valid_from": "24 มีนาคม พ.ศ. 2568",
+  "valid_to": "16 เมษายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. น้ำมันหล่อลื่นพื้นฐาน\n(Lube base oil)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Density at 15 oC\n0.800 0 g/mL to 0.950 0 g/mL\n- Density at 30 oC\n0.800 0 g/mL to 0.950 0 g/mL\n- Kinematic viscosity at 40 oC\n(Viscosity, kinematic at 40 oC)\n8.000 mm2/s to 400.0 mm2/s\n- Kinematic viscosity at 100 oC\n(Viscosity, kinematic at 100 oC)\n2.000 mm2/s to 34.00 mm2/s\n- Viscosity index\n(Viscosity index (VI))",
+     "method": "- ASTM D4052-22\n- ASTM D445-24\n- ASTM D2270-24",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D445-24",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2270-24",
+       "key": "ASTM D2270",
+       "family": "ASTM D2270",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2270",
+     "family": "ASTM D2270",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "2. ยางมะตอย\n(Bitumen)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Penetration at 25 oC\n40 to 100\n- Softening point\n45.0 oC to 56.0 oC\n- Specific gravity at 25/25 oC\n1.000 to 1.070",
+     "method": "- ASTM D5/D5M-20\n- ASTM D36/36M-14\n(Reapproved 2020)\n- ASTM D70/D70M-21",
+     "standards": [
+      {
+       "raw": "ASTM D5/D5M-20",
+       "key": "ASTM D5",
+       "family": "ASTM D5",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D36",
+       "key": "ASTM D36",
+       "family": "ASTM D36",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D70/D70M-21",
+       "key": "ASTM D70",
+       "family": "ASTM D70",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D5",
+     "family": "ASTM D5",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D36",
+     "family": "ASTM D36",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D70",
+     "family": "ASTM D70",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

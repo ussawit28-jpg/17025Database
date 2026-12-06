@@ -1,0 +1,133 @@
+{
+ "id": 924,
+ "type": "calibration",
+ "accreditation_no": "0271",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-867/6iQQ0YQ3Q6-date_time20261116_011151.pdf/Scope_C0271_Issue3_Interhides.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-867/6iQQ0YQ3Q6-date_time20261116_011151.pdf/Scope_C0271_Issue3_Interhides.pdf",
+  "sha256": "1072aa10298c99dc5eb267ffcb6a7da388498bde1ad913b60f7e5c907d433f83",
+  "bytes": 162185
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0158",
+  "accreditation_no": "0271",
+  "issue_no": "3",
+  "valid_from": "22 ตุลาคม พ.ศ. 2569",
+  "valid_to": "30 พฤษภาคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.มิติ (1. Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, dial and digital caliper\nfor external measurement\n0 mm to 100 mm\nDial thickness gauge\n0 mm to 10 mm",
+     "cmc": "14 µm\n5.8 µm",
+     "method": "Based on JIS B 7507 : 2022\nDirect measurement with\nGauge block",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "Based on JIS B 7507 : 2022"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 100 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "Dial thickness gauge",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "0 mm to 10 mm",
+       "5.8 µm",
+       "Gauge block"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 2022",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. มวล (2. Mass)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Electronic balance\n5 g to 3 000 g\n> 3 kg to 30 kg",
+     "cmc": "85 mg\n0.83 g",
+     "method": "Based on\nUKAS LAB 14 : 2022",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "Based on"
+      ],
+      [
+       "5 g to 3 000 g",
+       "85 mg",
+       "UKAS LAB 14 : 2022"
+      ],
+      [
+       "> 3 kg to 30 kg",
+       "0.83 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 : 2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

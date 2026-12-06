@@ -1,0 +1,3400 @@
+{
+ "id": 923,
+ "type": "testing",
+ "accreditation_no": "0396",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_319/vpzSi1XrWH-date_time20250410_040403.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_319/vpzSi1XrWH-date_time20250410_040403.pdf",
+  "sha256": "c1fff255fef52cc9e2c1968ece732a7906f00a19eec2000357cc2f034954d640",
+  "bytes": 382930
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 20,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0166",
+  "accreditation_no": "0396",
+  "issue_no": "7",
+  "valid_from": "25 มีนาคม พ.ศ. 2568",
+  "valid_to": "1 มีนาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งทอ (Textile field)",
+   "product": "1. สิ่งทอ\n(Textiles)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Colour fastness test",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Rubbing / Crocking",
+     "method": "- ISO 105-X12 : 2016\n- BS EN ISO 105-X12 : 2016\n- AATCC TM8-2016e(2022)e\n- มอก. 121 เล่ม 5-2552\n(TIS 121 part 5-2552 (2009))",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      },
+      {
+       "raw": "AATCC TM8-2016e(2022)e",
+       "key": "AATCC 8",
+       "family": "AATCC 8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 5-2552 | TIS 121 part 5-2552 (2009)",
+       "key": "TIS 121-5",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Dry cleaning",
+     "method": "- ISO 105-D01 : 2010\n- BS EN ISO 105-D01 : 2010\n- AATCC TM132-2004e3(2013)e3",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      },
+      {
+       "raw": "AATCC TM132-2004e",
+       "key": "AATCC 132",
+       "family": "AATCC 132",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Non-chlorine bleach in home\nlaundering",
+     "method": "- AATCC TM172-2010e(2016)e2",
+     "standards": [
+      {
+       "raw": "AATCC TM172-2010e(2016)",
+       "key": "AATCC 172",
+       "family": "AATCC 172",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Perspiration",
+     "method": "- ISO 105-E04 : 2013\n- BS EN ISO 105-E04 : 2013\n- AATCC TM15-2021e\n- มอก. 121 เล่ม 4-2552\n(TIS 121 part 4-2552 (2009))",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      },
+      {
+       "raw": "AATCC TM15-2021e",
+       "key": "AATCC 15",
+       "family": "AATCC 15",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 4-2552 | TIS 121 part 4-2552 (2009)",
+       "key": "TIS 121-4",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Colour fastness test (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Sea water",
+     "method": "- ISO 105-E02 : 2013\n- BS EN ISO 105-E02 : 2013\n- AATCC TM106-2009e(2013)e3",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      },
+      {
+       "raw": "AATCC TM106-2009e(2013)",
+       "key": "AATCC 106",
+       "family": "AATCC 106",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Water",
+     "method": "- ISO 105-E01 : 2013\n- BS EN ISO 105-E01 : 2013\n- AATCC TM107-2022e\n- มอก. 121 เล่ม 25-2552\n(TIS 121 part 25-2552 (2009))",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      },
+      {
+       "raw": "AATCC TM107-2022e",
+       "key": "AATCC 107",
+       "family": "AATCC 107",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 25-2552 | TIS 121 part 25-2552 (2009)",
+       "key": "TIS 121-25",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Water : chlorinated Pool",
+     "method": "- AATCC TM162-2011e2,\nOption 1",
+     "standards": [
+      {
+       "raw": "AATCC TM162-2011e",
+       "key": "AATCC 162",
+       "family": "AATCC 162",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Articles for common use",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Test with artificial saliva",
+     "method": "- DIN 53160-1 : 2010",
+     "standards": [
+      {
+       "raw": "DIN 53160-1 : 2010",
+       "key": "DIN 53160-1",
+       "family": "DIN 53160",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Test with artificial sweat",
+     "method": "- DIN 53160-2 : 2010",
+     "standards": [
+      {
+       "raw": "DIN 53160-2 : 2010",
+       "key": "DIN 53160-2",
+       "family": "DIN 53160",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Domestic and commercial\nlaundering",
+     "method": "- ISO 105-C06 : 2010\n- BS EN ISO 105-C06 : 2010\n- AATCC TM61-2013e(2020)e2",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      },
+      {
+       "raw": "AATCC TM61-2013e(2020)",
+       "key": "AATCC 61",
+       "family": "AATCC 61",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Colour fastness test (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Washing",
+     "method": "- ISO 105-C01 : 1989\n- ISO 105-C02 : 1989\n- ISO 105-C03 : 1989\n- ISO 105-C04 : 1989\n- ISO 105-C05 : 1989\n- BS EN 20105-C01 : 1993\n- BS EN 20105-C02 : 1993\n- BS EN 20105-C03 : 1993\n- BS EN 20105-C04 : 1993\n- BS EN 20105-C05 : 1993",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 20105",
+       "key": "BS EN 20105",
+       "family": "BS EN 20105",
+       "role": "หลัก",
+       "aliases": [
+        "EN 20105"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Domestic and commercial\nlaundering - using a non-\nphosphate reference detergent\nincorporating a low-temperature\nbleach",
+     "method": "- ISO 105-C08 : 2010\n- BS EN ISO 105-C08 : 2010",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Colour fastness test (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Domestic and commercial\nlaundering – Oxidative bleach\nresponse using a non-\nphosphate reference\ndetergent incorporating a low\ntemperature bleach activator",
+     "method": "- ISO 105-C09 : 2001 / Amd.1 :\n2003\n- BS EN ISO 105-C09 : 2003",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Washing with soap or soap and\nsoda",
+     "method": "- ISO 105-C10 : 2006\n- BS EN ISO 105-C10 : 2007\n- มอก. 121 เล่ม 3-2552\n(TIS 121 part 3-2552 (2009))",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      },
+      {
+       "raw": "มอก. 121 เล่ม 3-2552 | TIS 121 part 3-2552 (2009)",
+       "key": "TIS 121-3",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Assessment of the potential to\nphenolic yellowing of materials",
+     "method": "- ISO 105-X18 : 2007\n- James H. Heal Test Method 1995",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "James H. Heal Test Method 1995",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Artificial light: Xenon arc fading\nlamp test",
+     "method": "- ISO 105-B02 : 2014\n- BS EN ISO 105-B02 : 2014\n- AATCC TM16.3-2020\n- มอก. 121 เล่ม 2-2552\n(TIS 121 part 2-2552 (2009))",
+     "standards": [
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      },
+      {
+       "raw": "AATCC TM16",
+       "key": "AATCC 16",
+       "family": "AATCC 16",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 2-2552 | TIS 121 part 2-2552 (2009)",
+       "key": "TIS 121-2",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Colour fastness test (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Heat : Hot Pressing",
+     "method": "- AATCC TM133-2020e\n- ISO 105-X11 : 1994\n- BS EN ISO 105-X11 : 1996",
+     "standards": [
+      {
+       "raw": "AATCC TM133-2020e",
+       "key": "AATCC 133",
+       "family": "AATCC 133",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 105",
+       "key": "ISO 105",
+       "family": "ISO 105",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 105",
+       "key": "BS EN ISO 105",
+       "family": "BS EN ISO 105",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 105",
+        "ISO 105"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Storage : Dye Transfer",
+     "method": "- AATCC TM163-2013(2020)e4",
+     "standards": [
+      {
+       "raw": "AATCC TM163-2013(2020)",
+       "key": "AATCC 163",
+       "family": "AATCC 163",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Sublimation in Storage",
+     "method": "- JIS L 0854 : 2013",
+     "standards": [
+      {
+       "raw": "JIS L 0854 : 2013",
+       "key": "JIS L0854",
+       "family": "JIS L0854",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Burn Gas Fumes",
+     "method": "- AATCC TM23-2015e(2020)",
+     "standards": [
+      {
+       "raw": "AATCC TM23-2015e(2020)",
+       "key": "AATCC 23",
+       "family": "AATCC 23",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Care performance test",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Flammability of general\nclothing textile",
+     "method": "- U.S. CPSC, Code of Federal\nRegulations, 16 CFR Part 1610\nEffective 22 April 2024\n- ASTM D1230-22a\n- CAN/CGSB 4.2 No. 27.5-2023\n- มอก. 121 เล่ม 31-2553\n(TIS 121 part 31-2553 (2010))",
+     "standards": [
+      {
+       "raw": "16 CFR Part 1610",
+       "key": "CFR 1610",
+       "family": "CFR 1610",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1230-22a",
+       "key": "ASTM D1230",
+       "family": "ASTM D1230",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 31-2553 | TIS 121 part 31-2553 (2010)",
+       "key": "TIS 121-31",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "CAN/CGSB 4.2 No. 27.5-2023",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Flammability of Children’s\nsleepwear",
+     "method": "- US CPSC, Code of Federal\nRegulations,16 CFR Part\n1615 and 1616 - July\n2010",
+     "standards": [
+      {
+       "raw": "16 CFR Part\n1615",
+       "key": "CFR 1615",
+       "family": "CFR 1615",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Care performance test (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Dimensional stability to\nwashing and drying",
+     "method": "- ISO 5077 : 2007 refer to\n• ISO 3759 : 2011\n• ISO 6330 : 2021",
+     "standards": [
+      {
+       "raw": "ISO 5077 : 2007",
+       "key": "ISO 5077",
+       "family": "ISO 5077",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 3759 : 2011",
+       "key": "ISO 3759",
+       "family": "ISO 3759",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6330 : 2021",
+       "key": "ISO 6330",
+       "family": "ISO 6330",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "method": "- BS EN ISO 5077 : 2008 refer to\n• BS EN ISO 3759 : 2011\n• BS EN ISO 6330 : 2021",
+     "standards": [
+      {
+       "raw": "BS EN ISO 5077 : 2008",
+       "key": "BS EN ISO 5077",
+       "family": "BS EN ISO 5077",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 5077",
+        "ISO 5077"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 3759 : 2011",
+       "key": "BS EN ISO 3759",
+       "family": "BS EN ISO 3759",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 3759",
+        "ISO 3759"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 6330 : 2021",
+       "key": "BS EN ISO 6330",
+       "family": "BS EN ISO 6330",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6330",
+        "ISO 6330"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "method": "- AATCC TM135-2018t\n- AATCC TM150-2018t\n- มอก. 121 เล่ม 21-2552\n(TIS 121 part 21-2552 (2009))",
+     "standards": [
+      {
+       "raw": "AATCC TM135-2018t",
+       "key": "AATCC 135",
+       "family": "AATCC 135",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AATCC TM150-2018t",
+       "key": "AATCC 150",
+       "family": "AATCC 150",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 21-2552 | TIS 121 part 21-2552 (2009)",
+       "key": "TIS 121-21",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Skew change in fabrics\nafter home laundering",
+     "method": "- AATCC TM179-2023",
+     "standards": [
+      {
+       "raw": "AATCC TM179-2023",
+       "key": "AATCC 179",
+       "family": "AATCC 179",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Seam twist garments\nbefore and after home\nlaundering",
+     "method": "- AATCC TM207-2019",
+     "standards": [
+      {
+       "raw": "AATCC TM207-2019",
+       "key": "AATCC 207",
+       "family": "AATCC 207",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Smoothness Appearance of\nFabrics after Home\nLaundering",
+     "method": "- AATCC TM124-2018te",
+     "standards": [
+      {
+       "raw": "AATCC TM124-2018te",
+       "key": "AATCC 124",
+       "family": "AATCC 124",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Bow and Skew in Woven\nand Knitted Fabrics",
+     "method": "- ASTM D3882-08(2020)",
+     "standards": [
+      {
+       "raw": "ASTM D3882-08(2020)",
+       "key": "ASTM D3882",
+       "family": "ASTM D3882",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Care performance test (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Determination of spirality after\nlaundering - Part 2 : Woven and\nknitted fabrics",
+     "method": "- ISO 16322-2 : 2021\n- BS ISO 16322-2 : 2021",
+     "standards": [
+      {
+       "raw": "ISO 16322-2 : 2021",
+       "key": "ISO 16322-2",
+       "family": "ISO 16322",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS ISO 16322-2 : 2021",
+       "key": "BS ISO 16322-2",
+       "family": "ISO 16322",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 16322-2"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Determination of spirality after\nlaundering - Part 3: Woven and\nknitted garments",
+     "method": "- ISO 16322-3 : 2021\n- BS ISO 16322-3 : 2021",
+     "standards": [
+      {
+       "raw": "ISO 16322-3 : 2021",
+       "key": "ISO 16322-3",
+       "family": "ISO 16322",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS ISO 16322-3 : 2021",
+       "key": "BS ISO 16322-3",
+       "family": "ISO 16322",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 16322-3"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Strength tests",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Tensile strength",
+     "method": "- ISO 13934-1 : 2013\n(excluding clause 8.4, 9.5)",
+     "standards": [
+      {
+       "raw": "ISO 13934-1 : 2013",
+       "key": "ISO 13934-1",
+       "family": "ISO 13934",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "method": "- BS EN ISO 13934-1 : 2013\n(excluding clause 8.4, 9.5)",
+     "standards": [
+      {
+       "raw": "BS EN ISO 13934-1 : 2013",
+       "key": "BS EN ISO 13934-1",
+       "family": "BS EN ISO 13934",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13934-1",
+        "ISO 13934-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "method": "- ISO 13934-2 : 2014\n(excluding clause 8.4, 9.5)",
+     "standards": [
+      {
+       "raw": "ISO 13934-2 : 2014",
+       "key": "ISO 13934-2",
+       "family": "ISO 13934",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "method": "- BS EN ISO 13934-2 : 2014\n(excluding clause 8.4, 9.5)",
+     "standards": [
+      {
+       "raw": "BS EN ISO 13934-2 : 2014",
+       "key": "BS EN ISO 13934-2",
+       "family": "BS EN ISO 13934",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13934-2",
+        "ISO 13934-2"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "method": "- ASTM D5034-21\n(excluding clause 8.2)",
+     "standards": [
+      {
+       "raw": "ASTM D5034-21",
+       "key": "ASTM D5034",
+       "family": "ASTM D5034",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "method": "- ASTM D5035-11\n(Reapproved 2019)\n(excluding clause 8.2)",
+     "standards": [
+      {
+       "raw": "ASTM D5035-11\n(Reapproved 2019)",
+       "key": "ASTM D5035",
+       "family": "ASTM D5035",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Strength tests (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Tensile strength",
+     "method": "- มอก. 121 เล่ม 9-2552\nยกเวน้ข้อ 7.2.3.2, 8.5\n(TIS 121 part 9-2552 (2009))\n(excluding clause 7.2.3.2, 8.5)",
+     "standards": [
+      {
+       "raw": "มอก. 121 เล่ม 9-2552 | TIS 121 part 9-2552 (2009)",
+       "key": "TIS 121-9",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "method": "- มอก. 121 เล่ม 16-2553\nยกเว้น ข้อ7.2.3.2, 8.5\n(TIS 121 part 16-2553 (2010))\n(excluding clause 7.2.3.2, 8.5)",
+     "standards": [
+      {
+       "raw": "มอก. 121 เล่ม 16-2553 | TIS 121 part 16-2553 (2010)",
+       "key": "TIS 121-16",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Bursting strength",
+     "method": "- ISO 13938-1 : 2019\n(excluding clause 8.6)\n- BS EN ISO 13938-1 :2019\n(excluding clause 8.6)\n- ISO 13938-2 : 2019\n(excluding clause 8.6)\n- BS EN ISO 13938-2 : 2019\n(excluding clause 8.6)\n- ASTM D3786/D3786M-18\n(Reapproved 2023)",
+     "standards": [
+      {
+       "raw": "ISO 13938-1 : 2019",
+       "key": "ISO 13938-1",
+       "family": "ISO 13938",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 13938-1 :2019",
+       "key": "BS EN ISO 13938-1",
+       "family": "BS EN ISO 13938",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13938-1",
+        "ISO 13938-1"
+       ]
+      },
+      {
+       "raw": "ISO 13938-2 : 2019",
+       "key": "ISO 13938-2",
+       "family": "ISO 13938",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 13938-2 : 2019",
+       "key": "BS EN ISO 13938-2",
+       "family": "BS EN ISO 13938",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13938-2",
+        "ISO 13938-2"
+       ]
+      },
+      {
+       "raw": "ASTM D3786/D3786M-18\n(Reapproved 2023)",
+       "key": "ASTM D3786",
+       "family": "ASTM D3786",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Seam slippage",
+     "method": "- ASTM D434-1995\n- ASTM D 1683/D 1683M-22",
+     "standards": [
+      {
+       "raw": "ASTM D434-1995",
+       "key": "ASTM D434",
+       "family": "ASTM D434",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D 1683/D 1683M-22",
+       "key": "ASTM D1683",
+       "family": "ASTM D1683",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "method": "- ISO 13936-1 : 2004\n- BS EN ISO 13936-1 : 2004",
+     "standards": [
+      {
+       "raw": "ISO 13936-1 : 2004",
+       "key": "ISO 13936-1",
+       "family": "ISO 13936",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 13936-1 : 2004",
+       "key": "BS EN ISO 13936-1",
+       "family": "BS EN ISO 13936",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13936-1",
+        "ISO 13936-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Strength tests (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Seam slippage",
+     "method": "- ISO 13936-2 : 2004",
+     "standards": [
+      {
+       "raw": "ISO 13936-2 : 2004",
+       "key": "ISO 13936-2",
+       "family": "ISO 13936",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "method": "- BS EN ISO 13936-2 : 2004",
+     "standards": [
+      {
+       "raw": "BS EN ISO 13936-2 : 2004",
+       "key": "BS EN ISO 13936-2",
+       "family": "BS EN ISO 13936",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13936-2",
+        "ISO 13936-2"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "method": "- มอก. 121 เล่ม 28-2552\n(TIS 121 part 28-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 121 เล่ม 28-2552 | TIS 121 part 28-2552 (2009)",
+       "key": "TIS 121-28",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Seam strength",
+     "method": "- ISO 13935-1 : 2014",
+     "standards": [
+      {
+       "raw": "ISO 13935-1 : 2014",
+       "key": "ISO 13935-1",
+       "family": "ISO 13935",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "method": "- BS EN ISO 13935-1 : 2014",
+     "standards": [
+      {
+       "raw": "BS EN ISO 13935-1 : 2014",
+       "key": "BS EN ISO 13935-1",
+       "family": "BS EN ISO 13935",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13935-1",
+        "ISO 13935-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "method": "- ISO 13935-2 : 2014",
+     "standards": [
+      {
+       "raw": "ISO 13935-2 : 2014",
+       "key": "ISO 13935-2",
+       "family": "ISO 13935",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "method": "- BS EN ISO 13935-2 : 2014",
+     "standards": [
+      {
+       "raw": "BS EN ISO 13935-2 : 2014",
+       "key": "BS EN ISO 13935-2",
+       "family": "BS EN ISO 13935",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13935-2",
+        "ISO 13935-2"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "method": "- มอก. 121 เล่ม 27-2552\n(TIS 121 part 27-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 121 เล่ม 27-2552 | TIS 121 part 27-2552 (2009)",
+       "key": "TIS 121-27",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Tearing strength",
+     "method": "- ASTM D1424-21\n(excluding clause 9.2, 10.5)",
+     "standards": [
+      {
+       "raw": "ASTM D1424-21",
+       "key": "ASTM D1424",
+       "family": "ASTM D1424",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "method": "- ISO 13937-1 : 2000/Cor.1 : 2004",
+     "standards": [
+      {
+       "raw": "ISO 13937-1 : 2000",
+       "key": "ISO 13937-1",
+       "family": "ISO 13937",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "method": "- BS EN ISO 13937-1 : 2000",
+     "standards": [
+      {
+       "raw": "BS EN ISO 13937-1 : 2000",
+       "key": "BS EN ISO 13937-1",
+       "family": "BS EN ISO 13937",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13937-1",
+        "ISO 13937-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "method": "- ISO 13937-2 : 2000",
+     "standards": [
+      {
+       "raw": "ISO 13937-2 : 2000",
+       "key": "ISO 13937-2",
+       "family": "ISO 13937",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "method": "- BS EN ISO 13937-2 : 2000",
+     "standards": [
+      {
+       "raw": "BS EN ISO 13937-2 : 2000",
+       "key": "BS EN ISO 13937-2",
+       "family": "BS EN ISO 13937",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13937-2",
+        "ISO 13937-2"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "method": "- มอก. 121 เล่ม 17-2553\n(TIS 121 part 17-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 121 เล่ม 17-2553 | TIS 121 part 17-2553 (2010)",
+       "key": "TIS 121-17",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "method": "- มอก. 121 เล่ม 18-2553\n(TIS 121 part 18-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 121 เล่ม 18-2553 | TIS 121 part 18-2553 (2010)",
+       "key": "TIS 121-18",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Strength tests (cont.)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• Pilling resistance",
+     "method": "- ISO 12945-1 : 2020",
+     "standards": [
+      {
+       "raw": "ISO 12945-1 : 2020",
+       "key": "ISO 12945-1",
+       "family": "ISO 12945",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "method": "- BS EN ISO 12945-1 : 2020",
+     "standards": [
+      {
+       "raw": "BS EN ISO 12945-1 : 2020",
+       "key": "BS EN ISO 12945-1",
+       "family": "BS EN ISO 12945",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 12945-1",
+        "ISO 12945-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "method": "- ISO 12945-2 : 2020",
+     "standards": [
+      {
+       "raw": "ISO 12945-2 : 2020",
+       "key": "ISO 12945-2",
+       "family": "ISO 12945",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "method": "- BS EN ISO 12945-2 : 2020",
+     "standards": [
+      {
+       "raw": "BS EN ISO 12945-2 : 2020",
+       "key": "BS EN ISO 12945-2",
+       "family": "BS EN ISO 12945",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 12945-2",
+        "ISO 12945-2"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "method": "- ASTM D3512/D3512M-22",
+     "standards": [
+      {
+       "raw": "ASTM D3512/D3512M-22",
+       "key": "ASTM D3512",
+       "family": "ASTM D3512",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• Abrasion resistance",
+     "method": "- ISO 12947-2 : 2016\n(excluding clause 7.5)",
+     "standards": [
+      {
+       "raw": "ISO 12947-2 : 2016",
+       "key": "ISO 12947-2",
+       "family": "ISO 12947",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "method": "- BS EN ISO 12947-2 : 2016\n(excluding clause 7.5)",
+     "standards": [
+      {
+       "raw": "BS EN ISO 12947-2 : 2016",
+       "key": "BS EN ISO 12947-2",
+       "family": "BS EN ISO 12947",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 12947-2",
+        "ISO 12947-2"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "method": "- ISO 12947-3 : 1998/Cor.1 : 2002\n(excluding clause 7.5)",
+     "standards": [
+      {
+       "raw": "ISO 12947-3 : 1998",
+       "key": "ISO 12947-3",
+       "family": "ISO 12947",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "method": "- BS EN ISO 12947-3 : 1998\n(excluding clause 7.5)",
+     "standards": [
+      {
+       "raw": "BS EN ISO 12947-3 : 1998",
+       "key": "BS EN ISO 12947-3",
+       "family": "BS EN ISO 12947",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 12947-3",
+        "ISO 12947-3"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "method": "- ISO 12947-4 : 1998/Cor.1 : 2002",
+     "standards": [
+      {
+       "raw": "ISO 12947-4 : 1998",
+       "key": "ISO 12947-4",
+       "family": "ISO 12947",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "method": "- BS EN ISO 12947-4 : 1999",
+     "standards": [
+      {
+       "raw": "BS EN ISO 12947-4 : 1999",
+       "key": "BS EN ISO 12947-4",
+       "family": "BS EN ISO 12947",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 12947-4",
+        "ISO 12947-4"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "method": "- ASTM D4966-22",
+     "standards": [
+      {
+       "raw": "ASTM D4966-22",
+       "key": "ASTM D4966",
+       "family": "ASTM D4966",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 105",
+     "family": "ISO 105",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 105",
+     "family": "BS EN ISO 105",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 105",
+      "ISO 105"
+     ]
+    },
+    {
+     "key": "AATCC 8",
+     "family": "AATCC 8",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-5",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 132",
+     "family": "AATCC 132",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 172",
+     "family": "AATCC 172",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 15",
+     "family": "AATCC 15",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-4",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 106",
+     "family": "AATCC 106",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 107",
+     "family": "AATCC 107",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-25",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 162",
+     "family": "AATCC 162",
+     "role": "หลัก"
+    },
+    {
+     "key": "DIN 53160-1",
+     "family": "DIN 53160",
+     "role": "หลัก"
+    },
+    {
+     "key": "DIN 53160-2",
+     "family": "DIN 53160",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 61",
+     "family": "AATCC 61",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 20105",
+     "family": "BS EN 20105",
+     "role": "หลัก",
+     "aliases": [
+      "EN 20105"
+     ]
+    },
+    {
+     "key": "TIS 121-3",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 16",
+     "family": "AATCC 16",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-2",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 133",
+     "family": "AATCC 133",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 163",
+     "family": "AATCC 163",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS L0854",
+     "family": "JIS L0854",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 23",
+     "family": "AATCC 23",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1610",
+     "family": "CFR 1610",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1230",
+     "family": "ASTM D1230",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-31",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1615",
+     "family": "CFR 1615",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 5077",
+     "family": "ISO 5077",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3759",
+     "family": "ISO 3759",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6330",
+     "family": "ISO 6330",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 5077",
+     "family": "BS EN ISO 5077",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 5077",
+      "ISO 5077"
+     ]
+    },
+    {
+     "key": "BS EN ISO 3759",
+     "family": "BS EN ISO 3759",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 3759",
+      "ISO 3759"
+     ]
+    },
+    {
+     "key": "BS EN ISO 6330",
+     "family": "BS EN ISO 6330",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6330",
+      "ISO 6330"
+     ]
+    },
+    {
+     "key": "AATCC 135",
+     "family": "AATCC 135",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 150",
+     "family": "AATCC 150",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-21",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 179",
+     "family": "AATCC 179",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 207",
+     "family": "AATCC 207",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 124",
+     "family": "AATCC 124",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3882",
+     "family": "ASTM D3882",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16322-2",
+     "family": "ISO 16322",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS ISO 16322-2",
+     "family": "ISO 16322",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 16322-2"
+     ]
+    },
+    {
+     "key": "ISO 16322-3",
+     "family": "ISO 16322",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS ISO 16322-3",
+     "family": "ISO 16322",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 16322-3"
+     ]
+    },
+    {
+     "key": "ISO 13934-1",
+     "family": "ISO 13934",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13934-1",
+     "family": "BS EN ISO 13934",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13934-1",
+      "ISO 13934-1"
+     ]
+    },
+    {
+     "key": "ISO 13934-2",
+     "family": "ISO 13934",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13934-2",
+     "family": "BS EN ISO 13934",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13934-2",
+      "ISO 13934-2"
+     ]
+    },
+    {
+     "key": "ASTM D5034",
+     "family": "ASTM D5034",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5035",
+     "family": "ASTM D5035",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-9",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-16",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13938-1",
+     "family": "ISO 13938",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13938-1",
+     "family": "BS EN ISO 13938",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13938-1",
+      "ISO 13938-1"
+     ]
+    },
+    {
+     "key": "ISO 13938-2",
+     "family": "ISO 13938",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13938-2",
+     "family": "BS EN ISO 13938",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13938-2",
+      "ISO 13938-2"
+     ]
+    },
+    {
+     "key": "ASTM D3786",
+     "family": "ASTM D3786",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D434",
+     "family": "ASTM D434",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1683",
+     "family": "ASTM D1683",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13936-1",
+     "family": "ISO 13936",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13936-1",
+     "family": "BS EN ISO 13936",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13936-1",
+      "ISO 13936-1"
+     ]
+    },
+    {
+     "key": "ISO 13936-2",
+     "family": "ISO 13936",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13936-2",
+     "family": "BS EN ISO 13936",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13936-2",
+      "ISO 13936-2"
+     ]
+    },
+    {
+     "key": "TIS 121-28",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13935-1",
+     "family": "ISO 13935",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13935-1",
+     "family": "BS EN ISO 13935",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13935-1",
+      "ISO 13935-1"
+     ]
+    },
+    {
+     "key": "ISO 13935-2",
+     "family": "ISO 13935",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13935-2",
+     "family": "BS EN ISO 13935",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13935-2",
+      "ISO 13935-2"
+     ]
+    },
+    {
+     "key": "TIS 121-27",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1424",
+     "family": "ASTM D1424",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13937-1",
+     "family": "ISO 13937",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13937-1",
+     "family": "BS EN ISO 13937",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13937-1",
+      "ISO 13937-1"
+     ]
+    },
+    {
+     "key": "ISO 13937-2",
+     "family": "ISO 13937",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13937-2",
+     "family": "BS EN ISO 13937",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13937-2",
+      "ISO 13937-2"
+     ]
+    },
+    {
+     "key": "TIS 121-17",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-18",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 12945-1",
+     "family": "ISO 12945",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 12945-1",
+     "family": "BS EN ISO 12945",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 12945-1",
+      "ISO 12945-1"
+     ]
+    },
+    {
+     "key": "ISO 12945-2",
+     "family": "ISO 12945",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 12945-2",
+     "family": "BS EN ISO 12945",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 12945-2",
+      "ISO 12945-2"
+     ]
+    },
+    {
+     "key": "ASTM D3512",
+     "family": "ASTM D3512",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 12947-2",
+     "family": "ISO 12947",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 12947-2",
+     "family": "BS EN ISO 12947",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 12947-2",
+      "ISO 12947-2"
+     ]
+    },
+    {
+     "key": "ISO 12947-3",
+     "family": "ISO 12947",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 12947-3",
+     "family": "BS EN ISO 12947",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 12947-3",
+      "ISO 12947-3"
+     ]
+    },
+    {
+     "key": "ISO 12947-4",
+     "family": "ISO 12947",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 12947-4",
+     "family": "BS EN ISO 12947",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 12947-4",
+      "ISO 12947-4"
+     ]
+    },
+    {
+     "key": "ASTM D4966",
+     "family": "ASTM D4966",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (Textile field)",
+   "product": "1. สิ่งทอ (Textiles)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- UV protective properties",
+     "method": "- AATCC TM183-2020e\n- AATCC TM183-2020e with\nreference to ASTM D6544-21\nand ASTM D6603-19\n- BS EN 13758-1 : 2002 +A1 : 2006\n- BS EN 13758-2 : 2003 +A1 : 2006\n- AS 4399 : 2020",
+     "standards": [
+      {
+       "raw": "AATCC TM183-2020e",
+       "key": "AATCC 183",
+       "family": "AATCC 183",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D6544-21",
+       "key": "ASTM D6544",
+       "family": "ASTM D6544",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM D6603-19",
+       "key": "ASTM D6603",
+       "family": "ASTM D6603",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "BS EN 13758-1 : 2002 +A1 : 2006",
+       "key": "BS EN 13758-1",
+       "family": "BS EN 13758",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13758-1"
+       ]
+      },
+      {
+       "raw": "BS EN 13758-2 : 2003 +A1 : 2006",
+       "key": "BS EN 13758-2",
+       "family": "BS EN 13758",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13758-2"
+       ]
+      },
+      {
+       "raw": "AS 4399 : 2020",
+       "key": "AS 4399",
+       "family": "AS 4399",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Determination of number of\nthreads per unit length",
+     "method": "- ISO 7211-2 : 1984 (E) (method B)\n- BS EN 1049-2 : 1994 (method B)\n- ASTM D3775-2017(Reapproved\n2023)\n- ASTM D3887-1996\n(Reapproved 2008), test method 12\n- มอก. 121 เล่ม 13-2553\n(TIS 121 part 13-2553 (2010))",
+     "standards": [
+      {
+       "raw": "ISO 7211-2 : 1984",
+       "key": "ISO 7211-2",
+       "family": "ISO 7211",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 1049-2 : 1994",
+       "key": "BS EN 1049-2",
+       "family": "BS EN 1049",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1049-2"
+       ]
+      },
+      {
+       "raw": "ASTM D3775-2017(Reapproved\n2023)",
+       "key": "ASTM D3775",
+       "family": "ASTM D3775",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D3887-1996\n(Reapproved 2008)",
+       "key": "ASTM D3887",
+       "family": "ASTM D3887",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 13-2553 | TIS 121 part 13-2553 (2010)",
+       "key": "TIS 121-13",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Measurement of width of\npieces",
+     "method": "- ISO 3932: 1976\n- ISO 22198: 2006 (excluding clause\n8.2)\n- ASTM D3774-2018, Option B",
+     "standards": [
+      {
+       "raw": "ISO 3932: 1976",
+       "key": "ISO 3932",
+       "family": "ISO 3932",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 22198: 2006",
+       "key": "ISO 22198",
+       "family": "ISO 22198",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D3774-2018",
+       "key": "ASTM D3774",
+       "family": "ASTM D3774",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "-Determination of mass per\nunit length and mass per\nunit area",
+     "method": "- ISO 3801 : 1977 (Method 5)\n- BS EN 12127 : 1998\n- ASTM D3776/D3776M- 20, option C\n- มอก. 121 เล่ม 12-2553\n(TIS 121 part 12-2553 (2010))",
+     "standards": [
+      {
+       "raw": "ISO 3801 : 1977",
+       "key": "ISO 3801",
+       "family": "ISO 3801",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 12127 : 1998",
+       "key": "BS EN 12127",
+       "family": "BS EN 12127",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12127"
+       ]
+      },
+      {
+       "raw": "ASTM D3776/D3776M",
+       "key": "ASTM D3776",
+       "family": "ASTM D3776",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 12-2553 | TIS 121 part 12-2553 (2010)",
+       "key": "TIS 121-12",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Snagging Resistance of fabrics\n• Snagpod\n• Mace",
+     "method": "- BS 8479 :2008\n- ASTM D3939/D3939M − 13\n(Reapproved 2017)\n(excluding clause 9.1.2, 12.8)",
+     "standards": [
+      {
+       "raw": "BS 8479 :2008",
+       "key": "BS 8479",
+       "family": "BS 8479",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D3939/D3939M",
+       "key": "ASTM D3939",
+       "family": "ASTM D3939",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Permeability of fabric to air",
+     "method": "- ASTM D737-18 (Reapproved 2023)\n- ISO 9237 : 1995\n- BS EN ISO 9237 : 1995",
+     "standards": [
+      {
+       "raw": "ASTM D737-18 (Reapproved 2023)",
+       "key": "ASTM D737",
+       "family": "ASTM D737",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 9237 : 1995",
+       "key": "ISO 9237",
+       "family": "ISO 9237",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 9237 : 1995",
+       "key": "BS EN ISO 9237",
+       "family": "BS EN ISO 9237",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 9237",
+        "ISO 9237"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Water Resistance",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Spray Test",
+     "method": "- AATCC TM22-2017e\n- ISO 4920 : 2012\n- BS EN ISO 4920 : 2012",
+     "standards": [
+      {
+       "raw": "AATCC TM22-2017e",
+       "key": "AATCC 22",
+       "family": "AATCC 22",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 4920 : 2012",
+       "key": "ISO 4920",
+       "family": "ISO 4920",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 4920 : 2012",
+       "key": "BS EN ISO 4920",
+       "family": "BS EN ISO 4920",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 4920",
+        "ISO 4920"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Rain Test",
+     "method": "- AATCC TM35-2018e2\n- ISO 22958 : 2021\n- BS ISO 22958 : 2021",
+     "standards": [
+      {
+       "raw": "AATCC TM35-2018e",
+       "key": "AATCC 35",
+       "family": "AATCC 35",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 22958 : 2021",
+       "key": "ISO 22958",
+       "family": "ISO 22958",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS ISO 22958 : 2021",
+       "key": "BS ISO 22958",
+       "family": "ISO 22958",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 22958"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Impact Penetration",
+     "method": "- AATCC TM42-2017e",
+     "standards": [
+      {
+       "raw": "AATCC TM42-2017e",
+       "key": "AATCC 42",
+       "family": "AATCC 42",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "• Hydrostatic Pressure",
+     "method": "- AATCC TM127-2017(2018)e\n- ISO 811 : 2018\n- BS EN ISO 811 : 2018",
+     "standards": [
+      {
+       "raw": "AATCC TM127-2017(2018)e",
+       "key": "AATCC 127",
+       "family": "AATCC 127",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 811 : 2018",
+       "key": "ISO 811",
+       "family": "ISO 811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 811 : 2018",
+       "key": "BS EN ISO 811",
+       "family": "BS EN ISO 811",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 811",
+        "ISO 811"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Free formaldehyde content",
+     "method": "- AATCC TM206-2020\n- ISO 14184-1 : 2011\n- JIS L-1041 : 2011 (method A, B)\n- มอก. 121 เล่ม 33-2556\n(TIS 121 part 33-2556 (2013))",
+     "standards": [
+      {
+       "raw": "AATCC TM206-2020",
+       "key": "AATCC 206",
+       "family": "AATCC 206",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 14184-1 : 2011",
+       "key": "ISO 14184-1",
+       "family": "ISO 14184",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 121 เล่ม 33-2556 | TIS 121 part 33-2556 (2013)",
+       "key": "TIS 121-33",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "JIS L-1041 : 2011 (method A, B)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Released formaldehyde\ncontent",
+     "method": "- AATCC TM112-2020\n- ISO 14184-2 : 2011",
+     "standards": [
+      {
+       "raw": "AATCC TM112-2020",
+       "key": "AATCC 112",
+       "family": "AATCC 112",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 14184-2 : 2011",
+       "key": "ISO 14184-2",
+       "family": "ISO 14184",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- pH value\n4.0 – 10.0",
+     "method": "- AATCC TM81-2022\n- ISO 3071 : 2020\n- BS EN ISO 3071 : 2020\n- มอก. 121 เล่ม 32-2556\n(TIS 121 part 32-2556 (2013))",
+     "standards": [
+      {
+       "raw": "AATCC TM81-2022",
+       "key": "AATCC 81",
+       "family": "AATCC 81",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 3071 : 2020",
+       "key": "ISO 3071",
+       "family": "ISO 3071",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 3071 : 2020",
+       "key": "BS EN ISO 3071",
+       "family": "BS EN ISO 3071",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 3071",
+        "ISO 3071"
+       ]
+      },
+      {
+       "raw": "มอก. 121 เล่ม 32-2556 | TIS 121 part 32-2556 (2013)",
+       "key": "TIS 121-32",
+       "family": "TIS 121",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Fiber content",
+     "method": "- AATCC TM20A-2021e\n- AATCC TM20-2021 method 9.5\n- AATCC TM20-2021 method 9.7\n- ISO/TR 11827 : 2012\n- ISO 1833-1 : 2020\n- ISO 1833-3 : 2020\n- ISO 1833-4 : 2023\n- ISO 1833-5 : 2006\n- ISO 1833-7 : 2017",
+     "standards": [
+      {
+       "raw": "AATCC TM20A-2021e | AATCC TM20-2021",
+       "key": "AATCC 20",
+       "family": "AATCC 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO/TR 11827 : 2012",
+       "key": "ISO 11827",
+       "family": "ISO 11827",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-1 : 2020",
+       "key": "ISO 1833-1",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-3 : 2020",
+       "key": "ISO 1833-3",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-4 : 2023",
+       "key": "ISO 1833-4",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-5 : 2006",
+       "key": "ISO 1833-5",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-7 : 2017",
+       "key": "ISO 1833-7",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- Fiber content (cont.)",
+     "method": "- ISO 1833-11 : 2017\n- ISO 1833-12 : 2020\n- ISO 1833-14 : 2019\n- ISO 1833-18 : 2020\n- ISO 1833-20 : 2018",
+     "standards": [
+      {
+       "raw": "ISO 1833-11 : 2017",
+       "key": "ISO 1833-11",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-12 : 2020",
+       "key": "ISO 1833-12",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-14 : 2019",
+       "key": "ISO 1833-14",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-18 : 2020",
+       "key": "ISO 1833-18",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1833-20 : 2018",
+       "key": "ISO 1833-20",
+       "family": "ISO 1833",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "method": "- BS EN ISO 1833-1 : 2020\n- BS EN ISO 1833-3 : 2020\n- BS EN ISO 1833-4 : 2023\n- BS EN ISO 1833-5 : 2010\n- BS EN ISO 1833-7 : 2017\n- BS EN ISO 1833-11 : 2017\n- BS EN ISO 1833-12 : 2020\n- BS EN ISO 1833-14 : 2019\n- BS EN ISO 1833-18 : 2020\n- BS EN ISO 1833-20 : 2019",
+     "standards": [
+      {
+       "raw": "BS EN ISO 1833-1 : 2020",
+       "key": "BS EN ISO 1833-1",
+       "family": "BS EN ISO 1833",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 1833-1",
+        "ISO 1833-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 1833-3 : 2020",
+       "key": "BS EN ISO 1833-3",
+       "family": "BS EN ISO 1833",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 1833-3",
+        "ISO 1833-3"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 1833-4 : 2023",
+       "key": "BS EN ISO 1833-4",
+       "family": "BS EN ISO 1833",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 1833-4",
+        "ISO 1833-4"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 1833-5 : 2010",
+       "key": "BS EN ISO 1833-5",
+       "family": "BS EN ISO 1833",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 1833-5",
+        "ISO 1833-5"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 1833-7 : 2017",
+       "key": "BS EN ISO 1833-7",
+       "family": "BS EN ISO 1833",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 1833-7",
+        "ISO 1833-7"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 1833-11 : 2017",
+       "key": "BS EN ISO 1833-11",
+       "family": "BS EN ISO 1833",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 1833-11",
+        "ISO 1833-11"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 1833-12 : 2020",
+       "key": "BS EN ISO 1833-12",
+       "family": "BS EN ISO 1833",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 1833-12",
+        "ISO 1833-12"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 1833-14 : 2019",
+       "key": "BS EN ISO 1833-14",
+       "family": "BS EN ISO 1833",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 1833-14",
+        "ISO 1833-14"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 1833-18 : 2020",
+       "key": "BS EN ISO 1833-18",
+       "family": "BS EN ISO 1833",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 1833-18",
+        "ISO 1833-18"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 1833-20 : 2019",
+       "key": "BS EN ISO 1833-20",
+       "family": "BS EN ISO 1833",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 1833-20",
+        "ISO 1833-20"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- ผ้า\n(Fabrics)\nความปลอดภัยจากสีและสารเคมี\nและสารที่เป็นอันตราย\n(Safety from harmful dyestuffs and\nchemical substances)",
+     "method": "- มอก. 2231-2566\n(TIS 2231-2566 (2023))\n(ยกเว้น ข้อ 4.2 รายการที่ 2)\n(excluding clause 4.2 item no. 2)",
+     "standards": [
+      {
+       "raw": "มอก. 2231-2566 | TIS 2231-2566 (2023)",
+       "key": "TIS 2231",
+       "family": "TIS 2231",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- เสื้อผ้าสำเร็จรูป\n(Garments)\nความปลอดภัยจากสีและสารเคมี\nและสารที่เป็นอันตราย\n(Safety from harmful dyestuffs and\nchemical substances)",
+     "method": "- มอก. 2346-2566\n(TIS 2346-2566 (2023))\n(ยกเว้น ข้อ 4.2 รายการที่ 2)\n(excluding clause 4.2 item no. 2)",
+     "standards": [
+      {
+       "raw": "มอก. 2346-2566 | TIS 2346-2566 (2023)",
+       "key": "TIS 2346",
+       "family": "TIS 2346",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- เสื้อผ้าเด็ก\n(Children’s clothing)",
+     "method": "- มอก. 2435-2552\n(TIS 2435-2552 (2009))\n(ยกเว้น ข้อ 3.1.1.2 รายการที่ 1 และ 4)\n(excluding clause 3.1.1.2 item no. 1 and 4)",
+     "standards": [
+      {
+       "raw": "มอก. 2435-2552 | TIS 2435-2552 (2009)",
+       "key": "TIS 2435",
+       "family": "TIS 2435",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AATCC 183",
+     "family": "AATCC 183",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6544",
+     "family": "ASTM D6544",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM D6603",
+     "family": "ASTM D6603",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "BS EN 13758-1",
+     "family": "BS EN 13758",
+     "role": "หลัก",
+     "aliases": [
+      "EN 13758-1"
+     ]
+    },
+    {
+     "key": "BS EN 13758-2",
+     "family": "BS EN 13758",
+     "role": "หลัก",
+     "aliases": [
+      "EN 13758-2"
+     ]
+    },
+    {
+     "key": "AS 4399",
+     "family": "AS 4399",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7211-2",
+     "family": "ISO 7211",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 1049-2",
+     "family": "BS EN 1049",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1049-2"
+     ]
+    },
+    {
+     "key": "ASTM D3775",
+     "family": "ASTM D3775",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3887",
+     "family": "ASTM D3887",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-13",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3932",
+     "family": "ISO 3932",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 22198",
+     "family": "ISO 22198",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3774",
+     "family": "ASTM D3774",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3801",
+     "family": "ISO 3801",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 12127",
+     "family": "BS EN 12127",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12127"
+     ]
+    },
+    {
+     "key": "ASTM D3776",
+     "family": "ASTM D3776",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-12",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS 8479",
+     "family": "BS 8479",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3939",
+     "family": "ASTM D3939",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D737",
+     "family": "ASTM D737",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 9237",
+     "family": "ISO 9237",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 9237",
+     "family": "BS EN ISO 9237",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 9237",
+      "ISO 9237"
+     ]
+    },
+    {
+     "key": "AATCC 22",
+     "family": "AATCC 22",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 4920",
+     "family": "ISO 4920",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 4920",
+     "family": "BS EN ISO 4920",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 4920",
+      "ISO 4920"
+     ]
+    },
+    {
+     "key": "AATCC 35",
+     "family": "AATCC 35",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 22958",
+     "family": "ISO 22958",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS ISO 22958",
+     "family": "ISO 22958",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 22958"
+     ]
+    },
+    {
+     "key": "AATCC 42",
+     "family": "AATCC 42",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 127",
+     "family": "AATCC 127",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 811",
+     "family": "ISO 811",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 811",
+     "family": "BS EN ISO 811",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 811",
+      "ISO 811"
+     ]
+    },
+    {
+     "key": "AATCC 206",
+     "family": "AATCC 206",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 14184-1",
+     "family": "ISO 14184",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 121-33",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 112",
+     "family": "AATCC 112",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 14184-2",
+     "family": "ISO 14184",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 81",
+     "family": "AATCC 81",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3071",
+     "family": "ISO 3071",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 3071",
+     "family": "BS EN ISO 3071",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 3071",
+      "ISO 3071"
+     ]
+    },
+    {
+     "key": "TIS 121-32",
+     "family": "TIS 121",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 20",
+     "family": "AATCC 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 11827",
+     "family": "ISO 11827",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-1",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-3",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-4",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-5",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-7",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-11",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-12",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-14",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-18",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1833-20",
+     "family": "ISO 1833",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 1833-1",
+     "family": "BS EN ISO 1833",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 1833-1",
+      "ISO 1833-1"
+     ]
+    },
+    {
+     "key": "BS EN ISO 1833-3",
+     "family": "BS EN ISO 1833",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 1833-3",
+      "ISO 1833-3"
+     ]
+    },
+    {
+     "key": "BS EN ISO 1833-4",
+     "family": "BS EN ISO 1833",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 1833-4",
+      "ISO 1833-4"
+     ]
+    },
+    {
+     "key": "BS EN ISO 1833-5",
+     "family": "BS EN ISO 1833",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 1833-5",
+      "ISO 1833-5"
+     ]
+    },
+    {
+     "key": "BS EN ISO 1833-7",
+     "family": "BS EN ISO 1833",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 1833-7",
+      "ISO 1833-7"
+     ]
+    },
+    {
+     "key": "BS EN ISO 1833-11",
+     "family": "BS EN ISO 1833",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 1833-11",
+      "ISO 1833-11"
+     ]
+    },
+    {
+     "key": "BS EN ISO 1833-12",
+     "family": "BS EN ISO 1833",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 1833-12",
+      "ISO 1833-12"
+     ]
+    },
+    {
+     "key": "BS EN ISO 1833-14",
+     "family": "BS EN ISO 1833",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 1833-14",
+      "ISO 1833-14"
+     ]
+    },
+    {
+     "key": "BS EN ISO 1833-18",
+     "family": "BS EN ISO 1833",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 1833-18",
+      "ISO 1833-18"
+     ]
+    },
+    {
+     "key": "BS EN ISO 1833-20",
+     "family": "BS EN ISO 1833",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 1833-20",
+      "ISO 1833-20"
+     ]
+    },
+    {
+     "key": "TIS 2231",
+     "family": "TIS 2231",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2346",
+     "family": "TIS 2346",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2435",
+     "family": "TIS 2435",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (Textile field)",
+   "product": "2.เสื้อพยุงตัว และ เสื้อชูชีพ\n(ประเภทวัสดุลอยตัวได้ด้วยตัวเอง)\n(Buoyancy aids and Lifejackets\nInherently buoyant material types)",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "- เสื้อพยุงตัว ระดับ 50 นิวตัน\n(Buoyancy aids level 50 N)",
+     "method": "- มอก. 3149-2564\n(TIS 3149-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 3149-2564 | TIS 3149-2564 (2021)",
+       "key": "TIS 3149",
+       "family": "TIS 3149",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- เสื้อชูชีพ ระดับ 100 นิวตัน\n(Lifejackets level 100 N)",
+     "method": "- มอก. 3150-2564\n(TIS 3150-2564 (2021))\n(ยกเว้น ข้อ 10.7, 10.8)\n(excluding clause 10.7, 10.8)",
+     "standards": [
+      {
+       "raw": "มอก. 3150-2564 | TIS 3150-2564 (2021)",
+       "key": "TIS 3150",
+       "family": "TIS 3150",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- เสื้อชูชีพ ระดับ 150 นิวตัน\n(Lifejackets level 150 N)",
+     "method": "- มอก. 3151-2564\n(TIS 3151-2564 (2021))\n(ยกเว้น ข้อ 10.7, 10.8)\n(excluding clause 10.7, 10.8)",
+     "standards": [
+      {
+       "raw": "มอก. 3151-2564 | TIS 3151-2564 (2021)",
+       "key": "TIS 3151",
+       "family": "TIS 3151",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3149",
+     "family": "TIS 3149",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3150",
+     "family": "TIS 3150",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3151",
+     "family": "TIS 3151",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1.เครื่องซักผ้าใช้ในที่อยู่อาศัย\n(Clothes washing machines for\nhousehold use)",
+   "page": 17,
+   "rows": [
+    {
+     "page": 17,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)\n- ทุกรายการทดสอบ ยกเว้น ข้อ 10\n(Full test excluding clause 10)\n- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 1462-2562\n(TIS 1462-2562 (2019))\n- มอก. 2537-2562\n(TIS 2357-2562 (2019))\n- ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้าเบอร์ 5 เครื่องซักผ้า\n(EGAT WM ed.5/11-2023)",
+     "standards": [
+      {
+       "raw": "มอก. 1462-2562 | TIS 1462-2562 (2019)",
+       "key": "TIS 1462",
+       "family": "TIS 1462",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2537-2562",
+       "key": "TIS 2537",
+       "family": "TIS 2537",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TIS 2357-2562 (2019)",
+       "key": "TIS 2357",
+       "family": "TIS 2357",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EGAT WM ed.5",
+       "key": "EGAT WM",
+       "family": "EGAT WM",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้าเบอร์ 5 เครื่องซักผ้า",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1462",
+     "family": "TIS 1462",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2537",
+     "family": "TIS 2537",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2357",
+     "family": "TIS 2357",
+     "role": "หลัก"
+    },
+    {
+     "key": "EGAT WM",
+     "family": "EGAT WM",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Washing machines",
+   "page": 17,
+   "rows": [
+    {
+     "page": 17,
+     "parameter": "- Performance\n• Washing performance\n• Rinsing performance\n• Water extracting performance\n• Water consumption\n• Power consumption",
+     "method": "- JIS C 9606 : 1993 / Amendment\n1:2007\n- IEC 60456 : 2003/Amd.2005\n(Ed.4.0)\n- IEC 60456 : 2010/Cor1.2011\n(Ed.5.0)\n- IEC 60456 : 2010/AMD1:2022\n- MS IEC 60456 : 2012\n- PNS IEC 60456 : 2013\n- GSO IEC 60456 : 2015\n- TCVN 6575 : 2014\n- UAE.S.IEC 60456 : 2010",
+     "standards": [
+      {
+       "raw": "JIS C 9606 : 1993",
+       "key": "JIS C9606",
+       "family": "JIS C9606",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60456 : 2003 | IEC 60456 : 2010/Cor1 | IEC 60456 : 2010/AMD1:2022",
+       "key": "IEC 60456",
+       "family": "IEC 60456",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS IEC 60456 : 2012",
+       "key": "MS IEC 60456",
+       "family": "IEC 60456",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 60456"
+       ]
+      },
+      {
+       "raw": "PNS IEC 60456 : 2013",
+       "key": "PNS IEC 60456",
+       "family": "IEC 60456",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 60456"
+       ]
+      },
+      {
+       "raw": "GSO IEC 60456 : 2015",
+       "key": "GSO IEC 60456",
+       "family": "IEC 60456",
+       "role": "หลัก",
+       "aliases": [
+        "IEC 60456"
+       ]
+      },
+      {
+       "raw": "TCVN 6575 : 2014",
+       "key": "TCVN 6575",
+       "family": "TCVN 6575",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Full test excluding clause 10",
+     "method": "- BS EN 60456 : 2016\n- BS EN 60456 : 2016 +A11:2020\n- EN 60456 : 2016\n- EN 60456 : 2016 +A11:2020",
+     "standards": [
+      {
+       "raw": "BS EN 60456 : 2016 | BS EN 60456 : 2016 +A11:2020",
+       "key": "BS EN 60456",
+       "family": "BS EN 60456",
+       "role": "หลัก",
+       "aliases": [
+        "EN 60456"
+       ]
+      },
+      {
+       "raw": "EN 60456 : 2016 | EN 60456 : 2016 +A11:2020",
+       "key": "EN 60456",
+       "family": "EN 60456",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Full test excluding clause 12",
+     "method": "- SASO 2683 : 2007",
+     "standards": [
+      {
+       "raw": "SASO 2683 : 2007",
+       "key": "SASO 2683",
+       "family": "SASO 2683",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "-Energy and Water\nPerformance Requirements\nand Labelling\n(Full test)",
+     "method": "- SASO 2885 : 2018",
+     "standards": [
+      {
+       "raw": "SASO 2885 : 2018",
+       "key": "SASO 2885",
+       "family": "SASO 2885",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "-Energy and Water\nPerformance Requirements\nand Labeling (Full test)",
+     "method": "- KWS 1899 : 2023",
+     "standards": [
+      {
+       "raw": "KWS 1899 : 2023",
+       "key": "KWS 1899",
+       "family": "KWS 1899",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "-Energy and Water\nPerformance Requirements\nand Consumption Efficiency\nLabeling (Full test)",
+     "method": "- OS 1651 : 2022",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "OS 1651 : 2022",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Energy labelling requirements",
+     "method": "- Guide on Minimum Energy\nPerformance Standard (MEPS)\nRequirement for Washing\nMachine (Ammendment1) July\n24, 2018",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Guide on Minimum Energy\nPerformance Standard (MEPS)\nRequirement for Washing\nMachine (Ammendment1) July\n24, 2018",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Energy Efficiency (Full test)",
+     "method": "- TCVN 8526 : 2013",
+     "standards": [
+      {
+       "raw": "TCVN 8526 : 2013",
+       "key": "TCVN 8526",
+       "family": "TCVN 8526",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Energy Efficiency Labelling\n(Full test)",
+     "method": "- The Hong Kong Voluntary\nEnergy Efficiency Labelling\nScheme (VEELS) for Washing\nMachines, January 2024",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "The Hong Kong Voluntary\nEnergy Efficiency Labelling\nScheme (VEELS) for Washing\nMachines, January 2024",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Energy Efficiency Labelling for\nWashing Machines",
+     "method": "- Code of Practice on Energy\nLabelling of Products 2024,\nClause 10",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Code of Practice on Energy\nLabelling of Products 2024,\nClause 10",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Energy Efficiency Label for\nElectrical Appliances Part 2:\nWashing Machines",
+     "method": "- UAE.S5010-2 : 2019",
+     "standards": [
+      {
+       "raw": "UAE.S5010-2 : 2019",
+       "key": "UAE.S 5010-2",
+       "family": "UAE.S 5010",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Water Consumption\nEfficiency Requirements –\nRating and labelling (Full test\nexcluding clause 6)",
+     "method": "- SASO 2772 : 2016",
+     "standards": [
+      {
+       "raw": "SASO 2772 : 2016",
+       "key": "SASO 2772",
+       "family": "SASO 2772",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Water Efficiency Performance\n(Full test)",
+     "method": "- SPAN TS 3006 : 2021",
+     "standards": [
+      {
+       "raw": "SPAN TS 3006 : 2021",
+       "key": "SPAN TS 3006",
+       "family": "SPAN TS 3006",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Water Efficiency Labelling\n(Full test)",
+     "method": "- The Hong Kong Voluntary Water\nEfficiency Labelling Scheme\n(WELS) on Washing Machines,\nApril 2021\n- PUB Singapore’s National Water\nAgency: Water Efficiency\nLabelling Scheme (WELS)\nGuidebook (1 Sep 2021)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "The Hong Kong Voluntary Water\nEfficiency Labelling Scheme\n(WELS) on Washing Machines,\nApril 2021",
+       "kind": "description"
+      },
+      {
+       "text": "PUB Singapore’s National Water\nAgency: Water Efficiency\nLabelling Scheme (WELS)\nGuidebook (1 Sep 2021)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS C9606",
+     "family": "JIS C9606",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60456",
+     "family": "IEC 60456",
+     "role": "หลัก"
+    },
+    {
+     "key": "MS IEC 60456",
+     "family": "IEC 60456",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 60456"
+     ]
+    },
+    {
+     "key": "PNS IEC 60456",
+     "family": "IEC 60456",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 60456"
+     ]
+    },
+    {
+     "key": "GSO IEC 60456",
+     "family": "IEC 60456",
+     "role": "หลัก",
+     "aliases": [
+      "IEC 60456"
+     ]
+    },
+    {
+     "key": "TCVN 6575",
+     "family": "TCVN 6575",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 60456",
+     "family": "BS EN 60456",
+     "role": "หลัก",
+     "aliases": [
+      "EN 60456"
+     ]
+    },
+    {
+     "key": "EN 60456",
+     "family": "EN 60456",
+     "role": "หลัก"
+    },
+    {
+     "key": "SASO 2683",
+     "family": "SASO 2683",
+     "role": "หลัก"
+    },
+    {
+     "key": "SASO 2885",
+     "family": "SASO 2885",
+     "role": "หลัก"
+    },
+    {
+     "key": "KWS 1899",
+     "family": "KWS 1899",
+     "role": "หลัก"
+    },
+    {
+     "key": "TCVN 8526",
+     "family": "TCVN 8526",
+     "role": "หลัก"
+    },
+    {
+     "key": "UAE.S 5010-2",
+     "family": "UAE.S 5010",
+     "role": "หลัก"
+    },
+    {
+     "key": "SASO 2772",
+     "family": "SASO 2772",
+     "role": "หลัก"
+    },
+    {
+     "key": "SPAN TS 3006",
+     "family": "SPAN TS 3006",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": 1026,
+ "type": "calibration",
+ "accreditation_no": "0502",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-222/OlQsxaNZwH-date_time20250217_110243..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-222/OlQsxaNZwH-date_time20250217_110243..pdf",
+  "sha256": "ea4b1903170bbe34c057b19a7adc865dec2ca64bb5520d761263d669ca38e781",
+  "bytes": 156993
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0044",
+  "accreditation_no": "0502",
+  "issue_no": "1",
+  "valid_from": "5 กุมภาพันธ์ พ.ศ. 2568",
+  "valid_to": "4 กุมภาพันธ์ พ.ศ. 2573",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มวล (1. Mass) 2. เครื่องมือแพทย์ (2. Medical devices)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Electronic balance\n50 mg to 1 kg\n> 1 kg to 200 kg\nInfrared ear thermometer\n34 °C to 43 °C\nInfrared forehead thermometer\n34 °C to 43 °C\nNon-Invasive sphygmomanometer\nStatic pressure\n0 kPa to 40 kPa",
+     "cmc": "10 mg\n20 g\n0.20 °C\n0.20 °C\n0.34 kPa",
+     "method": "Based on\nUKAS LAB 14 : 2019\nComparison with contact\nthermometer\nComparison with contact\nthermometer\nSMM 02-1\nClause 7.3.3",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "Based on"
+      ],
+      [
+       "50 mg to 1 kg",
+       "10 mg",
+       "UKAS LAB 14 : 2019"
+      ],
+      [
+       "> 1 kg to 200 kg",
+       "20 g",
+       ""
+      ],
+      [
+       "Infrared ear thermometer",
+       "",
+       "Comparison with contact"
+      ],
+      [
+       "34 °C to 43 °C",
+       "0.20 °C",
+       "thermometer"
+      ],
+      [
+       "Infrared forehead thermometer",
+       "",
+       "Comparison with contact"
+      ],
+      [
+       "34 °C to 43 °C",
+       "0.20 °C",
+       "thermometer"
+      ],
+      [
+       "Non-Invasive sphygmomanometer",
+       "",
+       "SMM 02-1"
+      ],
+      [
+       "Static pressure",
+       "",
+       "Clause 7.3.3"
+      ],
+      [
+       "0 kPa to 40 kPa",
+       "0.34 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 : 2019",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "SMM 02-1",
+       "key": "SMM 02-1",
+       "family": "SMM 02-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Electronic balance\n50 mg to 1 kg\n> 1 kg to 200 kg\nNon-Invasive sphygmomanometer\nStatic pressure\n0 kPa to 40 kPa",
+     "cmc": "10 mg\n20 g\n0.34 kPa",
+     "method": "Based on\nUKAS LAB 14 : 2019\nSMM 02-1\nClause 7.3.3",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "Based on"
+      ],
+      [
+       "50 mg to 1 kg",
+       "10 mg",
+       "UKAS LAB 14 : 2019"
+      ],
+      [
+       "> 1 kg to 200 kg",
+       "20 g",
+       ""
+      ],
+      [
+       "Non-Invasive sphygmomanometer",
+       "",
+       "SMM 02-1"
+      ],
+      [
+       "Static pressure",
+       "",
+       "Clause 7.3.3"
+      ],
+      [
+       "0 kPa to 40 kPa",
+       "0.34 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 : 2019",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "SMM 02-1",
+       "key": "SMM 02-1",
+       "family": "SMM 02-1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "SMM 02-1",
+     "family": "SMM 02-1",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

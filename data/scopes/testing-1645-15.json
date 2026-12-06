@@ -1,0 +1,963 @@
+{
+ "id": 15,
+ "type": "testing",
+ "accreditation_no": "1645",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_371/qDLUMadmAZ-date_time20250827_090811.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_371/qDLUMadmAZ-date_time20250827_090811.pdf",
+  "sha256": "83057c5528f0722c48d341a15c8ce46bb1d16ce7460731a5ab32e3e0943caec3",
+  "bytes": 219896
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 10,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0006",
+  "accreditation_no": "1645",
+  "issue_no": "2",
+  "valid_from": "25 กรกฎาคม พ.ศ. 2568",
+  "valid_to": "19 กรกฎาคม พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. แผงเซลล์แสงอาทิตย์ภาคพื้นดิน\nชนิดผลึกซิลิคอน (กำลังไฟฟ้า\nสูงสุดไม่เกิน 1000 วัตต์)\n(Terrestrial photovoltaic modules:\ncrystalline silicon (Maximum power\n≤ 1000 W))",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)\n- Potential-induced degradation\n- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- IEC 61215 second edition:\n2005-04\n- มอก. 61215 เล่ม 1-2561\n(TIS 61215 Part 1-2561 (2018))\n- มอก. 61215 เล่ม 1(1)-2561\n(TIS 61215 Part 1(1)-2561 (2018))\n- มอก. 61215 เล่ม 2-2561\n(TIS 61215 Part 2-2561 (2018))\n- IEC 61215-1 : 2016\n- IEC 61215-1-1 : 2016\n- IEC 61215-2 : 2016\n- IEC 61215-1 : 2021\n- IEC 61215-1-1 : 2021\n- IEC 61215-2 : 2021\n- IEC TS 62804-1 : 2015\n- มอก. 2580 เล่ม 2-2555\n(TIS 2580 Part 2-2555 (2012))\n- IEC 61730-2 : 2004\n- IEC 61730-2 : 2004 + A1 : 2011",
+     "standards": [
+      {
+       "raw": "IEC 61215",
+       "key": "IEC 61215",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 61215 เล่ม 1-2561 | TIS 61215 Part 1-2561 (2018)",
+       "key": "TIS 61215-1",
+       "family": "TIS 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 61215 เล่ม 1(1)-2561 | TIS 61215 Part 1(1)-2561 (2018)",
+       "key": "TIS 61215-1(1)",
+       "family": "TIS 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 61215 เล่ม 2-2561 | TIS 61215 Part 2-2561 (2018)",
+       "key": "TIS 61215-2",
+       "family": "TIS 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-1 : 2016 | IEC 61215-1 : 2021",
+       "key": "IEC 61215-1",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-1-1 : 2016 | IEC 61215-1-1 : 2021",
+       "key": "IEC 61215-1-1",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-2 : 2016 | IEC 61215-2 : 2021",
+       "key": "IEC 61215-2",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC TS 62804-1 : 2015",
+       "key": "IEC TS62804-1",
+       "family": "IEC TS62804",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2580 เล่ม 2-2555 | TIS 2580 Part 2-2555 (2012)",
+       "key": "TIS 2580-2",
+       "family": "TIS 2580",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61730-2 : 2004 | IEC 61730-2 : 2004 + A1 : 2011",
+       "key": "IEC 61730-2",
+       "family": "IEC 61730",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61215",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61215-1",
+     "family": "TIS 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61215-1(1)",
+     "family": "TIS 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61215-2",
+     "family": "TIS 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61215-1",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61215-1-1",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61215-2",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC TS62804-1",
+     "family": "IEC TS62804",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2580-2",
+     "family": "TIS 2580",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61730-2",
+     "family": "IEC 61730",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2.แผงเซลล์แสงอาทิตย์ภาคพื้นดิน\nชนิดฟิล์มบาง (กำลังไฟฟ้าสูงสุด\nไม่เกิน 1000 วัตต์)\n(Terrestrial photovoltaic modules:\nthin-film (Maximum power ≤ 1000 W))",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)\n- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2210-2555\n(TIS 2210-2555 (2012))\n- IEC 61646 second edition :\n2008-05\n- มอก. 2580 เล่ม 2-2555\n(TIS 2580 Part 2-2555 (2012))\n- IEC 61730-2 : 2004\n- IEC 61730-2 : 2004 + A1 :\n2011",
+     "standards": [
+      {
+       "raw": "มอก. 2210-2555 | TIS 2210-2555 (2012)",
+       "key": "TIS 2210",
+       "family": "TIS 2210",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61646",
+       "key": "IEC 61646",
+       "family": "IEC 61646",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2580 เล่ม 2-2555 | TIS 2580 Part 2-2555 (2012)",
+       "key": "TIS 2580-2",
+       "family": "TIS 2580",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61730-2 : 2004 | IEC 61730-2 : 2004 + A1 :\n2011",
+       "key": "IEC 61730-2",
+       "family": "IEC 61730",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2210",
+     "family": "TIS 2210",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61646",
+     "family": "IEC 61646",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2580-2",
+     "family": "TIS 2580",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61730-2",
+     "family": "IEC 61730",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. แผงเซลล์แสงอาทิตย์ภาคพื้นดิน\nชนิดฟิล์มบางแคดเมียมเทลลู\nไรด์ (CdTe) (กำลังไฟฟ้าสูงสุด\nไม่เกิน 1000 วัตต์)\n(Terrestrial photovoltaic (PV)\nmodules : thin-film Cadmium\nTelluride (CdTe) (Maximum power\n≤ 1000 W))",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 61215 เล่ม 1-2561\n(TIS 61215 Part 1-2561 (2018))\n- มอก. 61215 เล่ม 1(2)-2561\n(TIS 61215 Part 1(2)-2561 (2018))\n- มอก. 61215 เล่ม 2-2561\n(TIS 61215 Part 2-2561 (2018))\n- IEC 61215-1 : 2016\n- IEC 61215-1-2 : 2016\n- IEC 61215-2 : 2016\n- IEC 61215-1 : 2021\n- IEC 61215-1-2 : 2021\n- IEC 61215-2 : 2021",
+     "standards": [
+      {
+       "raw": "มอก. 61215 เล่ม 1-2561 | TIS 61215 Part 1-2561 (2018)",
+       "key": "TIS 61215-1",
+       "family": "TIS 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 61215 เล่ม 1(2)-2561 | TIS 61215 Part 1(2)-2561 (2018)",
+       "key": "TIS 61215-1(2)",
+       "family": "TIS 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 61215 เล่ม 2-2561 | TIS 61215 Part 2-2561 (2018)",
+       "key": "TIS 61215-2",
+       "family": "TIS 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-1 : 2016 | IEC 61215-1 : 2021",
+       "key": "IEC 61215-1",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-1-2 : 2016 | IEC 61215-1-2 : 2021",
+       "key": "IEC 61215-1-2",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-2 : 2016 | IEC 61215-2 : 2021",
+       "key": "IEC 61215-2",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 61215-1",
+     "family": "TIS 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61215-1(2)",
+     "family": "TIS 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61215-2",
+     "family": "TIS 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61215-1",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61215-1-2",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61215-2",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. แผงเซลล์แสงอาทิตย์\nภาคพื้นดินชนิดฟิล์มบางอะ\nมอร์ฟัสซิลิคอน (กำลังไฟฟ้า\nสูงสุดไม่เกิน 1000 วัตต์)\n(Terrestrial photovoltaic (PV)\nmodules: thin-film amorphous\nsilicon (Maximum power ≤ 1000 W))",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 61215 เล่ม 1-2561\n(TIS 61215 Part 1-2561 (2018))\n- มอก. 61215 เล่ม 1(3)-2561\n(TIS 61215 Part 1(3)-2561 (2018))\n- มอก. 61215 เล่ม 2-2561\n(TIS 61215 Part 2-2561 (2018))\n- IEC 61215-1 : 2016\n- IEC 61215-1-3 : 2016\n- IEC 61215-2 : 2016",
+     "standards": [
+      {
+       "raw": "มอก. 61215 เล่ม 1-2561 | TIS 61215 Part 1-2561 (2018)",
+       "key": "TIS 61215-1",
+       "family": "TIS 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 61215 เล่ม 1(3)-2561 | TIS 61215 Part 1(3)-2561 (2018)",
+       "key": "TIS 61215-1(3)",
+       "family": "TIS 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 61215 เล่ม 2-2561 | TIS 61215 Part 2-2561 (2018)",
+       "key": "TIS 61215-2",
+       "family": "TIS 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-1 : 2016",
+       "key": "IEC 61215-1",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-1-3 : 2016",
+       "key": "IEC 61215-1-3",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-2 : 2016",
+       "key": "IEC 61215-2",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "method": "- IEC 61215-1 : 2021\n- IEC 61215-1-3 : 2021\n- IEC 61215-2 : 2021",
+     "standards": [
+      {
+       "raw": "IEC 61215-1 : 2021",
+       "key": "IEC 61215-1",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-1-3 : 2021",
+       "key": "IEC 61215-1-3",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-2 : 2021",
+       "key": "IEC 61215-2",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 61215-1",
+     "family": "TIS 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61215-1(3)",
+     "family": "TIS 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61215-2",
+     "family": "TIS 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61215-1",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61215-1-3",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61215-2",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. แผงเซลล์แสงอาทิตย์\nภาคพื้นดินชนิดฟิล์มบาง\nCu(In,Ga)(S,Se)2 (กำลังไฟฟ้า\nสูงสุดไม่เกิน 1000 วัตต์)\n(Terrestrial photovoltaic (PV)\nmodules: thin-film Cu(In,GA)(S,Se)2\n(Maximum power ≤ 1000 W))",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 61215 เล่ม 1-2561\n(TIS 61215 Part 1-2561 (2018))\n- มอก. 61215 เล่ม 1(4)-2561\n(TIS 61215 Part 1(4)-2561 (2018))\n- มอก. 61215 เล่ม 2-2561\n(TIS 61215 Part 2-2561 (2018))\n- IEC 61215-1 : 2016\n- IEC 61215-1-4 : 2016\n- IEC 61215-2 : 2016",
+     "standards": [
+      {
+       "raw": "มอก. 61215 เล่ม 1-2561 | TIS 61215 Part 1-2561 (2018)",
+       "key": "TIS 61215-1",
+       "family": "TIS 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 61215 เล่ม 1(4)-2561 | TIS 61215 Part 1(4)-2561 (2018)",
+       "key": "TIS 61215-1(4)",
+       "family": "TIS 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 61215 เล่ม 2-2561 | TIS 61215 Part 2-2561 (2018)",
+       "key": "TIS 61215-2",
+       "family": "TIS 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-1 : 2016",
+       "key": "IEC 61215-1",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-1-4 : 2016",
+       "key": "IEC 61215-1-4",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-2 : 2016",
+       "key": "IEC 61215-2",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "method": "- IEC 61215-1 : 2021\n- IEC 61215-1-4 : 2021\n- IEC 61215-2 : 2021",
+     "standards": [
+      {
+       "raw": "IEC 61215-1 : 2021",
+       "key": "IEC 61215-1",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-1-4 : 2021",
+       "key": "IEC 61215-1-4",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61215-2 : 2021",
+       "key": "IEC 61215-2",
+       "family": "IEC 61215",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 61215-1",
+     "family": "TIS 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61215-1(4)",
+     "family": "TIS 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61215-2",
+     "family": "TIS 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61215-1",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61215-1-4",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61215-2",
+     "family": "IEC 61215",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6.แผงเซลล์แสงอาทิตย์\n(Photovoltaic (PV) modules)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2580 เล่ม 2-2555\n(TIS 2580 Part 2-2555 (2012))\n- IEC 61730-2 : 2004\n- IEC 61730-2 : 2004 + A1 :\n2011",
+     "standards": [
+      {
+       "raw": "มอก. 2580 เล่ม 2-2555 | TIS 2580 Part 2-2555 (2012)",
+       "key": "TIS 2580-2",
+       "family": "TIS 2580",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61730-2 : 2004 | IEC 61730-2 : 2004 + A1 :\n2011",
+       "key": "IEC 61730-2",
+       "family": "IEC 61730",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ทุกรายการทดสอบ ยกเว้น\n(Full test except)\n• Ignitability test MST 24\n• Peel test MST 35\n• Lap shear strength test MST 36",
+     "method": "- มอก. 2580 เล่ม 2-2561\n(TIS 2580 Part 2-2561 (2018))\n- IEC 61730-2 : 2016\n- IEC 61730-2 : 2023",
+     "standards": [
+      {
+       "raw": "มอก. 2580 เล่ม 2-2561 | TIS 2580 Part 2-2561 (2018)",
+       "key": "TIS 2580-2",
+       "family": "TIS 2580",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61730-2 : 2016 | IEC 61730-2 : 2023",
+       "key": "IEC 61730-2",
+       "family": "IEC 61730",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Electroluminescence of\nphotovoltaic modules",
+     "method": "- IEC TS 60904-13 : 2018",
+     "standards": [
+      {
+       "raw": "IEC TS 60904-13 : 2018",
+       "key": "IEC TS60904-13",
+       "family": "IEC TS60904",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2580-2",
+     "family": "TIS 2580",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61730-2",
+     "family": "IEC 61730",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC TS60904-13",
+     "family": "IEC TS60904",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7. แบตเตอรี่ชนิดตะกั่ว-กรดใช้\nประจำที่ประเภทช่องระบาย\nอากาศ (แรงดันไฟฟ้าทำงานที่\n2 โวลต์ ถึง 12 โวลต์ และกระแส\nคายประจุสูงสุด 30 แอมแปร์)\n(Stationary lead-acid batteries :\nVented types (Operating voltage\n2 V to 12 V and discharge current\n≤ 30 A))",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Visual inspection\n- Capacity test",
+     "method": "- IEC 62093 edition 1 : 2005-03\n- IEC 62093 : 2022\n- มอก. 62093-2565\n(TIS 62093-2565 (2022))\n- IEC 60896-11 edition 1 :\n2002-12",
+     "standards": [
+      {
+       "raw": "IEC 62093 edition 1 : 2005-03 | IEC 62093 : 2022",
+       "key": "IEC 62093",
+       "family": "IEC 62093",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 62093-2565 | TIS 62093-2565 (2022)",
+       "key": "TIS 62093",
+       "family": "TIS 62093",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60896-11 edition 1 :\n2002-12",
+       "key": "IEC 60896-11",
+       "family": "IEC 60896",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62093",
+     "family": "IEC 62093",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 62093",
+     "family": "TIS 62093",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60896-11",
+     "family": "IEC 60896",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8. แบตเตอรี่ชนิดตะกั่ว-กรดใช้\nประจำที่ประเภทวาล์วระบาย\nแรงดัน (แรงดันไฟฟ้าทำงานที่\n2 โวลต์ ถึง 12 โวลต์ และ\nกระแสคายประจุสูงสุด\n30 แอมแปร์)\n(Stationary lead-acid batteries :\nValve regulated types (Operating\nvoltage 2 V to 12 V and discharge\ncurrent ≤ 30 A))",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Visual inspection\n- Discharge capacity",
+     "method": "- IEC 62093 edition 1 : 2005-03\n- IEC 62093 : 2022\n- มอก. 62093-2565\n(TIS 62093-2565 (2022))\n- IEC 60896-21 edition 1 :\n2004-02",
+     "standards": [
+      {
+       "raw": "IEC 62093 edition 1 : 2005-03 | IEC 62093 : 2022",
+       "key": "IEC 62093",
+       "family": "IEC 62093",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 62093-2565 | TIS 62093-2565 (2022)",
+       "key": "TIS 62093",
+       "family": "TIS 62093",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60896-21 edition 1 :\n2004-02",
+       "key": "IEC 60896-21",
+       "family": "IEC 60896",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62093",
+     "family": "IEC 62093",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 62093",
+     "family": "TIS 62093",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60896-21",
+     "family": "IEC 60896",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "9. แบตเตอรี่ใช้สตาร์ต ชนิดตะกั่ว-\nกรด (แรงดันไฟฟ้าทำงานที่ 2\nโวลต์ ถึง 12 โวลต์ และกระแส\nคายประจุสูงสุด 30 แอมแปร์)\n(Lead-acid starter batteries\n(Operating voltage 2 V to 12 V and\ndischarge current ≤ 30 A))",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- 20 hour capacity check Ce\n- Reserve capacity check Cr, e",
+     "method": "- มอก. 6 เล่ม 1-2559\n(TIS 6 Part 1-2559 (2016))\n- IEC 60095-1 edition 7 :\n2006-11",
+     "standards": [
+      {
+       "raw": "มอก. 6 เล่ม 1-2559 | TIS 6 Part 1-2559 (2016)",
+       "key": "TIS 6-1",
+       "family": "TIS 6",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60095-1 edition 7 :\n2006-11",
+       "key": "IEC 60095-1",
+       "family": "IEC 60095",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 6-1",
+     "family": "TIS 6",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60095-1",
+     "family": "IEC 60095",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "10. แบตเตอรี่ Lithium ion\n(แรงดันไฟฟ้าทำงานที่ 2 โวลต์\nถึง 100 โวลต์ และกระแสคาย\nประจุสูงสุด 30 แอมแปร์)\n(Lithium ion batteries (Operating\nvoltage 2 V to 100 V and discharge\ncurrent ≤ 30 A))",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Visual inspection\n- Discharge capacity",
+     "method": "- IEC 62093 : 2022\n- มอก. 62093-2565\n(TIS 62093-2565 (2022))\n- IEC 61427-1 : 2013",
+     "standards": [
+      {
+       "raw": "IEC 62093 : 2022",
+       "key": "IEC 62093",
+       "family": "IEC 62093",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 62093-2565 | TIS 62093-2565 (2022)",
+       "key": "TIS 62093",
+       "family": "TIS 62093",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61427-1 : 2013",
+       "key": "IEC 61427-1",
+       "family": "IEC 61427",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62093",
+     "family": "IEC 62093",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 62093",
+     "family": "TIS 62093",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61427-1",
+     "family": "IEC 61427",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "11.อินเวอร์เตอร์ ชนิดเชื่อมต่อ\nระบบจำหน่ายไฟฟ้า\nกระแสสลับ 1 เฟส และ 3 เฟส\nแรงดันไม่เกิน 600 โวลต์\nความถี่ 50/60 เฮิรตซ์\n(Inverter : single phase and three\nphase, Grid-connected/Grid-tied,\n≤ 600 Vac, 50/60 Hz)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Visual inspection\n- Voltage, current and frequency\n- Normal voltage operating range\n- Flicker\n- DC injection\n- Normal frequency operating range\n- Harmonics and waveform distortion\n- Power factor\n- Over/Under voltage and frequency\n- Islanding protection\n- Response to utility recovery",
+     "method": "- IEC 62093 edition 1 : 2005-03\n- IEC 62093 : 2022\n- มอก. 62093-2565\n(TIS 62093-2565 (2022))\n- มอก. 2606-2557\n(TIS 2606 -2557 (2014))\n- IEC 61727 edition 2 : 2004-12",
+     "standards": [
+      {
+       "raw": "IEC 62093 edition 1 : 2005-03 | IEC 62093 : 2022",
+       "key": "IEC 62093",
+       "family": "IEC 62093",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 62093-2565 | TIS 62093-2565 (2022)",
+       "key": "TIS 62093",
+       "family": "TIS 62093",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2606-2557 | TIS 2606 -2557 (2014)",
+       "key": "TIS 2606",
+       "family": "TIS 2606",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61727 edition 2 : 2004-12",
+       "key": "IEC 61727",
+       "family": "IEC 61727",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62093",
+     "family": "IEC 62093",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 62093",
+     "family": "TIS 62093",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2606",
+     "family": "TIS 2606",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61727",
+     "family": "IEC 61727",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "11.อินเวอร์เตอร์ ชนิดเชื่อมต่อ\nระบบจำหน่ายไฟฟ้า\nกระแสสลับ 1 เฟส และ 3 เฟส\nแรงดันไม่เกิน 600 โวลต์\nความถี่ 50/60 เฮิรตซ์ (Inverter : single phase and three\nphase, Grid-connected/Grid-tied,\n≤ 600 Vac, 50/60 Hz)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Islanding prevention",
+     "method": "- มอก. 2607-2557\n(TIS 2607-2557 (2014))\n- มอก. 2607-2563\n(TIS 2607-2563 (2020))\n- IEC 62116 edition 1 : 2008-09\n- IEC 62116 edition 2 : 2014-02",
+     "standards": [
+      {
+       "raw": "มอก. 2607-2557 | TIS 2607-2557 (2014) | มอก. 2607-2563 | TIS 2607-2563 (2020)",
+       "key": "TIS 2607",
+       "family": "TIS 2607",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62116 edition 1 : 2008-09 | IEC 62116 edition 2 : 2014-02",
+       "key": "IEC 62116",
+       "family": "IEC 62116",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- การทดสอบกระแสฮาร์มอนิก\n(Harmonic current)\n- แรงดันกระเพื่อม\n(Voltage fluctuation)\n- การจ่ายไฟฟ้ากระแสตรง\n(Direct current)\n- ช่วงแรงดันทำงาน\n(Operating voltage range)\n- ช่วงความถี่ทำงาน\n(Operating frequency range)\n- การป้องกันสภาวะไอส์แลนดิ่ง\n(Islanding protection)\n- การเชื่อมต่อหลังไฟฟ้ากลับคืน\n(Power recovery response)",
+     "method": "- ระเบียบการไฟฟ้านครหลวง ว่า\nด้วยข้อกำหนดการเชื่อมต่อระบบ\nโครงข่ายไฟฟ้า พ.ศ. 2558 สิ่งแนบ\n8 ข้อกำหนดสำหรับอินเวอร์เตอร์ที่\nใช้ในระบบผลิตไฟฟ้า ประเภท\nเชื่อมต่อกับระบบโครงข่ายไฟฟ้า\n(Metropolitan Electricity Authority’s\nRegulation on the Power Network\nSystem Interconnection Code B.E.\n2558 (2015) Attachment 8 :\nRegulation for an Inverter Used in\nGrid-connected Power Generating\nSystem of the Metropolitan\nElectricity Authority)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ระเบียบการไฟฟ้านครหลวง ว่า\nด้วยข้อกำหนดการเชื่อมต่อระบบ\nโครงข่ายไฟฟ้า พ.ศ. 2558 สิ่งแนบ\n8 ข้อกำหนดสำหรับอินเวอร์เตอร์ที่\nใช้ในระบบผลิตไฟฟ้า ประเภท\nเชื่อมต่อกับระบบโครงข่ายไฟฟ้า\n(Metropolitan Electricity Authority’s\nRegulation on the Power Network\nSystem Interconnection Code B.E.\n2558 (2015) Attachment 8 :\nRegulation for an Inverter Used in\nGrid-connected Power Generating\nSystem of the Metropolitan\nElectricity Authority)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Harmonics\n- Limit of DC Injection for inverters\nwithout interconnection transformer\n- Reconnect following abnormal\ncondition disconnect",
+     "method": "- IEEE 1547.1 edition 1 : 2005",
+     "standards": [
+      {
+       "raw": "IEEE 1547.1 edition 1 : 2005",
+       "key": "IEEE 1547.1",
+       "family": "IEEE 1547",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- การวัดประสิทธิภาพ\n(Measurement efficiency)",
+     "method": "- IEC 61683 : 1999",
+     "standards": [
+      {
+       "raw": "IEC 61683 : 1999",
+       "key": "IEC 61683",
+       "family": "IEC 61683",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2607",
+     "family": "TIS 2607",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62116",
+     "family": "IEC 62116",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE 1547.1",
+     "family": "IEEE 1547",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61683",
+     "family": "IEC 61683",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "12. อินเวอร์เตอร์ ชนิดเชื่อมต่อ\nระบบจำหน่ายไฟฟ้า\nกระแสสลับ 1 เฟส\nแรงดันไม่เกิน 600 โวลต์\nความถี่ 50 เฮิรตซ์\n(Inverter : single phase, Grid-\nconnected/Grid-tied, ≤ 600 Vac,\n50 Hz)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- การควบคุมกำลังไฟฟ้า\n(Active power control)\n- การควบคุมกำลังไฟฟ้ารีแอคทีฟ\n(Reactive Power control)\n- วิธีการควบคุมกำลังไฟฟ้ารีแอคทีฟชนิด\nควบคุมการจ่ายไฟในโหมดควบคุม Power\nFactor แบบคงที่\n(Reactive power control methods: A fixed\ndisplacement factor cos Ө)\n- การป้องกันความถี่ต่ำและความถี่เกิน\n(Under/Over frequency protection)\n- แรงดันกระเพื่อม\n(Voltage fluctuation)\n- ฮาร์มอนิก\n(Harmonics)\n- การจ่ายไฟฟ้ากระแสตรง\n(DC injection)\n- การป้องกันแรงดันต่ำและแรงดันเกิน\n(Under/Over voltage protection)\n- การป้องกันการจ่ายไฟแบบระบบไฟฟ้า\nแยกโดด\n(Anti-Islanding)\n- การเชื่อมต่อกลับคืนเข้าสู่ระบบโครงข่าย\n(Response to utility recovery)",
+     "method": "- ระเบียบการไฟฟ้าส่วนภูมิภาค\nว่าด้วยข้อกำหนดการเชื่อมต่อ\nระบบโครงข่ายไฟฟ้า พ.ศ. 2559\nสิ่งแนบที่ 6 รายละเอียดขั้นตอน\nและวิธีการทดสอบคอนเวอร์เตอร์\n(Provincial Electricity Authority’s\nRegulation on the Power Network\nSystem Interconnection Code B.E.\n2559 (2016) Attachment 6 :\nConverter Test Procedure and\nMethodology)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ระเบียบการไฟฟ้าส่วนภูมิภาค\nว่าด้วยข้อกำหนดการเชื่อมต่อ\nระบบโครงข่ายไฟฟ้า พ.ศ. 2559\nสิ่งแนบที่ 6 รายละเอียดขั้นตอน\nและวิธีการทดสอบคอนเวอร์เตอร์\n(Provincial Electricity Authority’s\nRegulation on the Power Network\nSystem Interconnection Code B.E.\n2559 (2016) Attachment 6 :\nConverter Test Procedure and\nMethodology)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "13. อินเวอร์เตอร์ ชนิดใช้งานอิสระ\n1 เฟส และ 3 เฟส\nแรงดันไม่เกิน 600 โวลต์\nความถี่ 50/60 เฮิรตซ์\n(Stand-alone Inverter: single phase\nand three phase, ≤ 600 Vac,\n50/60 Hz)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- การวัดประสิทธิภาพ\n(Measurement efficiency)",
+     "method": "- IEC 61683 : 1999",
+     "standards": [
+      {
+       "raw": "IEC 61683 : 1999",
+       "key": "IEC 61683",
+       "family": "IEC 61683",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61683",
+     "family": "IEC 61683",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

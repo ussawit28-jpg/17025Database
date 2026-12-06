@@ -1,0 +1,197 @@
+{
+ "id": 72,
+ "type": "calibration",
+ "accreditation_no": "0337",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_64_223/MWVLSGimLY-date_time20220705_010724.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_64_223/MWVLSGimLY-date_time20220705_010724.pdf",
+  "sha256": "376b11ea603652870e8cf904643b45bfbd52f93bb0179f3de644119ff25797da",
+  "bytes": 158948
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0019",
+  "accreditation_no": "0337",
+  "issue_no": "2",
+  "valid_from": "15 มีนาคม พ.ศ. 2565",
+  "valid_to": "14 มีนาคม พ.ศ. 2570",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มิติ (1. Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, dial and digital caliper\nExternal measurement\n0 mm to 150 mm\nMicrometer caliper for external\nmeasurement\n0 mm to 25 mm",
+     "cmc": "14 µm\n0.69 µm",
+     "method": "In-house method :\nWS-MC-001 based on\nJIS B 7507 : 2016\nIn-house method :\nWS-MC-002 based on\nJIS B 7502 : 2016",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "In-house method :"
+      ],
+      [
+       "External measurement",
+       "",
+       "WS-MC-001 based on"
+      ],
+      [
+       "0 mm to 150 mm",
+       "14 µm",
+       "JIS B 7507 : 2016"
+      ],
+      [
+       "Micrometer caliper for external",
+       "",
+       "In-house method :"
+      ],
+      [
+       "measurement",
+       "",
+       "WS-MC-002 based on"
+      ],
+      [
+       "0 mm to 25 mm",
+       "0.69 µm",
+       "JIS B 7502 : 2016"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In-house method :\nWS-MC-001",
+       "key": "IN-HOUSE WS-MC-001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "In-house method :\nWS-MC-002",
+       "key": "IN-HOUSE WS-MC-002",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7502 : 2016",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WS-MC-001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE WS-MC-002",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. มวล (2. Mass)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Electronic balance\n10 mg to 200 g\n> 200 g to 400 g\n> 400 g to 600 g\n> 600 g to 800 g\n> 800 g to 1 kg",
+     "cmc": "0.97 mg\n1.4 mg\n1.9 mg\n2.3 mg\n2.9 mg",
+     "method": "In-house method :\nWS-MC-003 based on\nUKAS LAB 14 : 2019",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "In-house method :"
+      ],
+      [
+       "10 mg to 200 g",
+       "0.97 mg",
+       "WS-MC-003 based on"
+      ],
+      [
+       "> 200 g to 400 g",
+       "1.4 mg",
+       "UKAS LAB 14 : 2019"
+      ],
+      [
+       "> 400 g to 600 g",
+       "1.9 mg",
+       ""
+      ],
+      [
+       "> 600 g to 800 g",
+       "2.3 mg",
+       ""
+      ],
+      [
+       "> 800 g to 1 kg",
+       "2.9 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In-house method :\nWS-MC-003",
+       "key": "IN-HOUSE WS-MC-003",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UKAS LAB 14 : 2019",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WS-MC-003",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

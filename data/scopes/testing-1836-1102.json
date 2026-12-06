@@ -1,0 +1,120 @@
+{
+ "id": 1102,
+ "type": "testing",
+ "accreditation_no": "1836",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-171/7wwWzUwNGh-date_time20260206_010252..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-171/7wwWzUwNGh-date_time20260206_010252..pdf",
+  "sha256": "ca926b91f5c2fb165f4930e7f16f327d6caffd71db14a57d3ad9d7d80447fc43",
+  "bytes": 149554
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0017",
+  "accreditation_no": "1836",
+  "issue_no": "1",
+  "valid_from": "23 มกราคม พ.ศ. 2569",
+  "valid_to": "22 มกราคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. Seat belt",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Locking Performance test\n• Retracting force test\n• Vehicle sensitive test\n• Webbing sensitive test\n• Locking angle test\n• Adjustment force test\n• Buckle unload release force\n- Durability test\n• ELR durability test\n• Salt spray test\n• Dust resistance test\n• BKL durability test\n• Temperature and humidity\ntest\n• Micro slip test",
+     "method": "- มอก. 721-2551\n(TIS 721 -2551 (2008))\n- UN Regulation No. 16\nRevision 6\n- UN Regulation No. 16\nRevision 7\n- UN Regulation No. 16\nRevision 8\n- UN Regulation No. 16\nRevision 9\n- UN Regulation No. 16\nRevision 10\n- JIS D 4604-1995\n- IS 15140:2003\n- IS 15140:2018",
+     "standards": [
+      {
+       "raw": "มอก. 721-2551 | TIS 721 -2551 (2008)",
+       "key": "TIS 721",
+       "family": "TIS 721",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 16\nRevision 6 | UN Regulation No. 16\nRevision 7 | UN Regulation No. 16\nRevision 8 | UN Regulation No. 16\nRevision 9 | UN Regulation No. 16\nRevision 10",
+       "key": "UN R16",
+       "family": "UN R16",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS D 4604-1995",
+       "key": "JIS D4604",
+       "family": "JIS D4604",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IS 15140:2003 | IS 15140:2018",
+       "key": "IS 15140",
+       "family": "IS 15140",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tensile strength test",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 721",
+     "family": "TIS 721",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R16",
+     "family": "UN R16",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS D4604",
+     "family": "JIS D4604",
+     "role": "หลัก"
+    },
+    {
+     "key": "IS 15140",
+     "family": "IS 15140",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "2. Airbag module",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Static deployment test",
+     "method": "- ISO 12097-2:1996",
+     "standards": [
+      {
+       "raw": "ISO 12097-2:1996",
+       "key": "ISO 12097-2",
+       "family": "ISO 12097",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 12097-2",
+     "family": "ISO 12097",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2411 @@
+{
+ "id": 692,
+ "type": "testing",
+ "accreditation_no": "1709",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_099/HiJM5bNUrs-date_time20260805_120836.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_099/HiJM5bNUrs-date_time20260805_120836.pdf",
+  "sha256": "089be0b8763b06f3439d771f9dd298be27183987de9071f4888ebffbf912a7da",
+  "bytes": 382949
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 27,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0245",
+  "accreditation_no": "1709",
+  "issue_no": "4",
+  "valid_from": "25 พฤษภาคม พ.ศ. 2569",
+  "valid_to": "16 กรกฎาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer field)",
+   "product": "1. Ceramic",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Particle sizes\n(Image analysis methods)\n100 nm to 5 000 nm",
+     "method": "- ISO 13322-1 : 2014\nby SEM",
+     "standards": [
+      {
+       "raw": "ISO 13322-1 : 2014",
+       "key": "ISO 13322-1",
+       "family": "ISO 13322",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Particle sizes\n(Image analysis methods)\n100 nm to 5 000 nm",
+     "method": "- ISO 19749 : 2021",
+     "standards": [
+      {
+       "raw": "ISO 19749 : 2021",
+       "key": "ISO 19749",
+       "family": "ISO 19749",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 13322-1",
+     "family": "ISO 13322",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 19749",
+     "family": "ISO 19749",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer field)",
+   "product": "โลหะ คือ กระป๋องบรรจุอาหาร\nพลาสติกเคลือบด้วยโลหะ และ\nอนุมูลของโลหะ ในบร รจุภัณฑ์ถุง\nขนมในการ code จะตัด Cross\nse ction เพื่อดู Coding",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Particle sizes\n(Image analysis methods)\n0.4 nm to 150 nm",
+     "method": "- ISO 13322-1 : 2014\nby TEM",
+     "standards": [
+      {
+       "raw": "ISO 13322-1 : 2014",
+       "key": "ISO 13322-1",
+       "family": "ISO 13322",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Particle sizes\n(Image analysis methods)\n100 nm to 1 000 nm",
+     "method": "- ISO 21363 : 2020",
+     "standards": [
+      {
+       "raw": "ISO 21363 : 2020",
+       "key": "ISO 21363",
+       "family": "ISO 21363",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Particle sizes\n(Image analysis methods)\n10 nm to 100 nm",
+     "method": "- ASTM E2859–11\n(Reapprove 2023)\nby Atomic Force Microscope",
+     "standards": [
+      {
+       "raw": "ASTM E2859",
+       "key": "ASTM E2859",
+       "family": "ASTM E2859",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 13322-1",
+     "family": "ISO 13322",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 21363",
+     "family": "ISO 21363",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E2859",
+     "family": "ASTM E2859",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer field)",
+   "product": "1. Ceramic",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Particle sizes\n(Dynamic light scattering)\n20 nm – 1 000 nm",
+     "method": "- ISO 22412 : 2025",
+     "standards": [
+      {
+       "raw": "ISO 22412 : 2025",
+       "key": "ISO 22412",
+       "family": "ISO 22412",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 22412",
+     "family": "ISO 22412",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer field)",
+   "product": "หลอดขนาดเล็ก (คล้ายๆเข็มฉีดยา)\nอุปกรณ์อิเล็กทรอนิกส์ เซมิคอนดัก\nเตอร์",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Chromium (Cr)\n5.00% to 40.00% by weight\n- Nickel (Ni)\n5.00% to 60.00% by weight",
+     "method": "- ISO 22489 : 2016 by Electron\nProbe Micro Analyzer (EPMA)",
+     "standards": [
+      {
+       "raw": "ISO 22489 : 2016",
+       "key": "ISO 22489",
+       "family": "ISO 22489",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Grain sizes",
+     "method": "- ASTM E112–25",
+     "standards": [
+      {
+       "raw": "ASTM E112",
+       "key": "ASTM E112",
+       "family": "ASTM E112",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 22489",
+     "family": "ISO 22489",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E112",
+     "family": "ASTM E112",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer field)",
+   "product": "ความแตกต่างของแต่ละ phase\nConfirm ในการขึ้นรูป reactor",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Phase content",
+     "method": "- ASTM E1245-03\n(Reapprove 2023)\nby Optical Microscope (OM)",
+     "standards": [
+      {
+       "raw": "ASTM E1245-03",
+       "key": "ASTM E1245",
+       "family": "ASTM E1245",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1245",
+     "family": "ASTM E1245",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer field)",
+   "product": "2. Ceramic and biological\nmaterials\nBถ่ioาlยoภgiาcพalเพื่Cอoหmาpdoesfietectเช่ในนอเาปหลืาอรกเพื่กุ้อง (idCehnittosต่aอnไ)ป",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Boron (5B) to Uranium (92U)\n% by weight (%Wt),\n% by atomic (%At)\nSTD ให้ตั้งแต่ Na (11) แต่ในมาตรฐานเปิดให้สามารถ prove ได้ ซึ่ง\nห้องปฏิบัติการได้ Prove ว่าทำได้ตั้ง แต่ boron โดยแลปเทียบใน B MN(25)\nTH ในเอกสาร รายงานผลการทวนสอบความใช้ได้ของวิธี เรื่องการวิเคราะห์หา\nปริมาณ\nองค์ประกอบทางเคมี ตั้งแต่ B ถึง U ด้วยเทคนิค Energy-Dispersive\nX-ray Spectrometry (EDS) ในกล้องจุลทรรศน์อิเล็กตรอน\n(Electron Microscopy) แก้ไขครั้งที่ : 0\nวันที่ : 20 ตุลาคม 2565 อ้างอิง ISO 22309 และ ISO 17470 relative\nerror กับ relative accuracy อยู่ในช่วง 98-102% แล้ว",
+     "method": "- ISO 22309 : 2011\nby SEM-EDS\nscattering @ 523 nm -fix\nwavelength (ไม่ใช้ UV vis – ที่เป็น\nscanning wavelength)",
+     "standards": [
+      {
+       "raw": "ISO 22309 : 2011",
+       "key": "ISO 22309",
+       "family": "ISO 22309",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 22309",
+     "family": "ISO 22309",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer field)",
+   "product": "3. Non-porous surface",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Antibacterial activity\nAntibacterial activity and efficacy",
+     "method": "- ISO 22196 : 2011",
+     "standards": [
+      {
+       "raw": "ISO 22196 : 2011",
+       "key": "ISO 22196",
+       "family": "ISO 22196",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Antibacterial activity\nAntibacterial activity and efficacy",
+     "method": "- JIS Z 2801 : 2010",
+     "standards": [
+      {
+       "raw": "JIS Z 2801 : 2010",
+       "key": "JIS Z2801",
+       "family": "JIS Z2801",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 22196",
+     "family": "ISO 22196",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2801",
+     "family": "JIS Z2801",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer field)",
+   "product": "4. Alcohol spray\nand alcohol gel",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Purity\n•Methanol\n0.50% to 5.00%v/v\n•Ethanol\n2.00% to 90.00%v/v\n•2-Propanol\n2.00% to 20.00%v/v\n•n-Propanol\n0.50% to 5.00%v/v",
+     "method": "- I-NS-NCTC-T45 based on\nUSP 43 – NF38 : 2020 <611>\nby GC-BID",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T45",
+       "key": "IN-HOUSE I-NS-NCTC-T45",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "USP 43 – NF38 : 2020 <611>",
+       "key": "USP <611>",
+       "family": "USP <611>",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T45",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "USP <611>",
+     "family": "USP <611>",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer field)",
+   "product": "5. Germicidal spray products\nas disinfectants",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Antibacterial activity\nAntibacterial activity and efficacy",
+     "method": "- AOAC Official Method Edition\n(2012) 961.02",
+     "standards": [
+      {
+       "raw": "AOAC Official Method Edition\n(2012) 961.02",
+       "key": "AOAC 961.02",
+       "family": "AOAC 961.02",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AOAC 961.02",
+     "family": "AOAC 961.02",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งทอ (textile field)",
+   "product": "1. Textiles",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Antibacterial finishes",
+     "method": "- AATCC Test method 100-2019",
+     "standards": [
+      {
+       "raw": "AATCC Test method 100-2019",
+       "key": "AATCC 100",
+       "family": "AATCC 100",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AATCC 100",
+     "family": "AATCC 100",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "1. Cannabis oils\nใช้นำมันมะพร้าวเป็น matrix แล้ว spike THC กับCBD ไป เพื่อหา\nปริมาณที่พิสูจน์ เลยได้ทั้งน้ำมันกัญชาและกัญชง",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Cannabinoids\n•d9-Tetrahydrocannabinol\n(d9-THC)\n0.0025 %w/w to\n0.2500 %w/w\n(25 mg/kg sample to\n2 500 mg/kg sample)",
+     "method": "- I-NS-NCTC-T30 based on\nAOAC Official Method 2018.11\nby HPLC",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T30",
+       "key": "IN-HOUSE I-NS-NCTC-T30",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC Official Method 2018.11",
+       "key": "AOAC 2018.11",
+       "family": "AOAC 2018.11",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T30",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 2018.11",
+     "family": "AOAC 2018.11",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "แต่ในกรณีเป็นหาปริมาณปรอทในการ validate น้ำมันกัญชาต้องใช้\nน้ำมันมะพร้าว เป็น matrix แล้ว THC สูงๆกลายเป็นตัวแทน\nน้ำมันกัญชา แล้วค่อย spike ปรอท เพื่อพิสูจน์ปริมาณปรอทที่\nทำได้ ในทางเดียวกันตัวแทนน้ำมันกัญชงใช้ น้ำมันมะพร้าว เป็น\nmatrix แล้ว THC ต่ำๆกลายเป็นตัวแทนน้ำมันกัญชง แล้วค่อย\nspike ปรอท เพื่อพิสูจน์ปริมาณปรอทที่ทำได้",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "•Cannabidiol (CBD)\n0.0025 %w/w to\n0.2500 %w/w\n(25 mg/kg sample to\n2 500 mg/kg sample)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "1. Cannabis oils",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Total aerobic microbial count\n(TAMC)\n- Total combined yeasts and mold\ncount (TYMC)",
+     "method": "- USP 43 – NF38 : 2020 <61>",
+     "standards": [
+      {
+       "raw": "USP 43 – NF38 : 2020 <61>",
+       "key": "USP <61>",
+       "family": "USP <61>",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Bile-Tolerant Gram-Negative\nBacteria",
+     "method": "- USP 43 – NF38 : 2020 <62>",
+     "standards": [
+      {
+       "raw": "USP 43 – NF38 : 2020 <62>",
+       "key": "USP <62>",
+       "family": "USP <62>",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Escherichia coli",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Salmonella",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Pseudomonas aeruginosa",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Staphylococcus aureus",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Clostridia",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Candida albicans",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Residue solvent\n• Benzene\n0.50 µg/g to 10.00 µg/g\n• 1,2-dichloroethane\n0.50 µg/g to 10.00 µg/g\n• Trichloroethene\n0.50 µg/g to 10.00 µg/g\n• Acetonitrile\n0.50 µg/g to 10.00 µg/g\n• Heptane\n0.50 µg/g to 10.00 µg/g\n• Hexane\n0.50 µg/g to 10.00 µg/g\n• Pentane\n0.50 µg/g to 10.00 µg/g",
+     "method": "- I-NS-NCTC-T18 based on\nUSP 43 – NF38 : 2020 <467>\n(procedure C) by GC-MS",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T18",
+       "key": "IN-HOUSE I-NS-NCTC-T18",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "USP 43 – NF38 : 2020 <467>",
+       "key": "USP <467>",
+       "family": "USP <467>",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Methanol\n100 µg/g to 10 000 µg/g\n• Ethanol\n100 µg/g to 10 000 µg/g\n• 2-Propanol\n100 µg/g to 7 000 µg/g\n• Acetone\n40 µg/g to 4 000 µg/g",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "USP <61>",
+     "family": "USP <61>",
+     "role": "หลัก"
+    },
+    {
+     "key": "USP <62>",
+     "family": "USP <62>",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T18",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "USP <467>",
+     "family": "USP <467>",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "2. Cannabis and hemp oils",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Heavy metal\n•Mercury (Hg)\n0.10 mg/kg to 2.00 mg/kg",
+     "method": "- I-NS-NCTC-T67 based on\nUSP 43 – NF38 : 2020 <233>\nby Mercury Analyzer",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T67",
+       "key": "IN-HOUSE I-NS-NCTC-T67",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "USP 43 – NF38 : 2020 <233>",
+       "key": "USP <233>",
+       "family": "USP <233>",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Heavy metal\n• Cadmium (Cd)\n0.10 mg/kg to 2.00 mg/kg\n• Mercury (Hg)\n0.10 mg/kg to 2.00 mg/kg\n• Lead (Pb)\n5.00 mg/kg to 100.00 mg/kg\n• Arsenic (As)\n0.10 mg/kg to 10.00 mg/kg",
+     "method": "- I-NS-NCTC-T84 based on\nUSP 43 – NF38 : 2020 <233>\nby ICP-MS",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T84",
+       "key": "IN-HOUSE I-NS-NCTC-T84",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "USP 43 – NF38 : 2020 <233>",
+       "key": "USP <233>",
+       "family": "USP <233>",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T67",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "USP <233>",
+     "family": "USP <233>",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T84",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "3. Cannabis and hemp\nห้องปฏิบัติการขอทั้ง 50 mg/kg sample\n5 mg/100 g sample แลปขอทั้งสองอันเพรา\nว่า ppm ขอให้ทั้ง Curve ที่ได้ และ 100\ng sample เพราะ",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Cannabinoids\n• d9-Tetrahydrocannabinol\n(d9-THC)\n0.0050 %w/w to\n2.0000 %w/w (dry basis)\n(50 mg/kg sample to\n2 000 mg/kg sample\n5 mg/100 g sample to\n200 mg/100 g sample)",
+     "method": "- I-NS-NCTC-T33 based on\nAOAC Official Method\n2018.11 by HPLC",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T33",
+       "key": "IN-HOUSE I-NS-NCTC-T33",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC Official Method\n2018.11",
+       "key": "AOAC 2018.11",
+       "family": "AOAC 2018.11",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Cannabidiol (CBD)\n0.0050 %w/w to\n2.0000 %w/w (dry basis)\n(50 mg/kg sample to\n2 000 mg/kg sample\n5 mg/100 g sample to\n200 mg/100 g sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Cannabidiolic acid (CBDA)\n0.0100 %w/w to\n20.000 %w/w (dry basis)\n(100 mg/kg sample to\n20 000 mg/kg sample\n10 mg/100 g sample to\n2 000 mg/100 g sample)",
+     "method": "- I-NS-NCTC-T95 based on\nAOAC Official Method\n2018.11 by HPLC",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T95",
+       "key": "IN-HOUSE I-NS-NCTC-T95",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC Official Method\n2018.11",
+       "key": "AOAC 2018.11",
+       "family": "AOAC 2018.11",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T33",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 2018.11",
+     "family": "AOAC 2018.11",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T95",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "3. Cannabis and hemp",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- Cannabinoids\n• Cannabinol (CBN)\n0.0100 %w/w to\n2.0000 %w/w (dry basis)\n(100 mg/kg sample to\n2 000 mg/kg sample\n10 mg/100 g sample to\n200 mg/100 g sample",
+     "method": "- I-NS-NCTC-T95 based on\nAOAC Official Method\n2018.11 by HPLC",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T95",
+       "key": "IN-HOUSE I-NS-NCTC-T95",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC Official Method\n2018.11",
+       "key": "AOAC 2018.11",
+       "family": "AOAC 2018.11",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• d9-Tetrahydrocannabinolic\nacid A (THCA-A)\n0.0100 %w/w to\n20.000 %w/w (dry basis)\n(100 mg/kg sample to\n20 000 mg/kg sample\n10 mg/100 g sample to\n2 000 mg/100 g sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Heavy metal\n• Cadmium (Cd)\n0.10 mg/kg to 2.00 mg/kg\n• Mercury (Hg)\n0.10 mg/kg to 2.00 mg/kg\n• Lead (Pb)\n5.00 mg/kg to 100.00 mg/kg\n• Arsenic (As)\n0.10 mg/kg to 2.00 mg/kg",
+     "method": "- I-NS-NCTC-T44 based on\nUSP 43 – NF38 : 2020 <233>\nby ICP-MS",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T44",
+       "key": "IN-HOUSE I-NS-NCTC-T44",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "USP 43 – NF38 : 2020 <233>",
+       "key": "USP <233>",
+       "family": "USP <233>",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• Mercury (Hg)\n0.10 mg/kg to 2.00 mg/kg",
+     "method": "I-NS-NCTC-T67 based on\nUSP 43 – NF38 : 2020 <233>\nby Mercury Analyzer",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T67",
+       "key": "IN-HOUSE I-NS-NCTC-T67",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "USP 43 – NF38 : 2020 <233>",
+       "key": "USP <233>",
+       "family": "USP <233>",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Total aerobic microbial count\n(TAMC)\n- Total combined yeasts and mold\ncount (TYMC)",
+     "method": "- USP 43 – NF38 : 2020 <61>",
+     "standards": [
+      {
+       "raw": "USP 43 – NF38 : 2020 <61>",
+       "key": "USP <61>",
+       "family": "USP <61>",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Bile-Tolerant Gram-Negative\nBacteria",
+     "method": "- USP 43 – NF38 : 2020 <62>",
+     "standards": [
+      {
+       "raw": "USP 43 – NF38 : 2020 <62>",
+       "key": "USP <62>",
+       "family": "USP <62>",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Escherichia coli",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Salmonella",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Pseudomonas aeruginosa",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Staphylococcus aureus",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Clostridia",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Candida albicans",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T95",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 2018.11",
+     "family": "AOAC 2018.11",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T44",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "USP <233>",
+     "family": "USP <233>",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T67",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "USP <61>",
+     "family": "USP <61>",
+     "role": "หลัก"
+    },
+    {
+     "key": "USP <62>",
+     "family": "USP <62>",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field",
+   "product": "4. Kratom",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- Mitragynine\n0.005 mg/g to 50.00 mg/g\n(dry basis)\n(0.005%w/w - 50.00%w/w\n(dry basis))\n50 mg/kg – 50 000 mg/kg\n(dry basis)",
+     "method": "- I-NS-NCTC-T72 based on\nJournal of AOAC International\nVol. 100, No.1, 2017 by HPLC-\nPDA photodiode array detector",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "I-NS-NCTC-T72 based on\nJournal of AOAC International\nVol. 100, No.1, 2017 by HPLC-\nPDA photodiode array detector",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Heavy metal\n•Mercury (Hg)\n0.10 mg/kg to 2.00 mg/kg",
+     "method": "- I-NS-NCTC-T67 based on\nUSP 43 – NF38: 2020 <233>\nby Mercury Analyzer",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T67",
+       "key": "IN-HOUSE I-NS-NCTC-T67",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "USP 43 – NF38: 2020 <233>",
+       "key": "USP <233>",
+       "family": "USP <233>",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T67",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "USP <233>",
+     "family": "USP <233>",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field",
+   "product": "5. Krathum",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- Heavy metal\n•Mercury (Hg)\n0.10 mg/kg to 2.00 mg/kg",
+     "method": "- I-NS-NCTC-T67 based on\nUSP 43 – NF38: 2020 <233>\nby Mercury Analyzer",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T67",
+       "key": "IN-HOUSE I-NS-NCTC-T67",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "USP 43 – NF38: 2020 <233>",
+       "key": "USP <233>",
+       "family": "USP <233>",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T67",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "USP <233>",
+     "family": "USP <233>",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "6. Corn and corn products",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- CaMV 35S promoter\nLimit of detection 0.1%",
+     "method": "- I-NS-NCTC-T27 based on\nISO 21569 : 2005/Amd.1: 2013(E)\nby Real-time PCR",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T27",
+       "key": "IN-HOUSE I-NS-NCTC-T27",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 21569 : 2005",
+       "key": "ISO 21569",
+       "family": "ISO 21569",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- NOS terminator\nLimit of detection 0.1%",
+     "method": "- I-NS-NCTC-T28 based on\nISO 21569 : 2005/Amd.1: 2013(E)\nby Real-time PCR\n-",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T28",
+       "key": "IN-HOUSE I-NS-NCTC-T28",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 21569 : 2005",
+       "key": "ISO 21569",
+       "family": "ISO 21569",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T27",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 21569",
+     "family": "ISO 21569",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T28",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "7. Soy and soy products",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- CaMV 35S promoter\nLimit of detection 0.1%",
+     "method": "- I-NS-NCTC-T27 based on\nISO 21569 : 2005/Amd.1: 2013(E)\nby Real-time PCR",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T27",
+       "key": "IN-HOUSE I-NS-NCTC-T27",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 21569 : 2005",
+       "key": "ISO 21569",
+       "family": "ISO 21569",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- NOS terminator\nLimit of detection 0.1%",
+     "method": "- I-NS-NCTC-T28 based on\nISO 21569 : 2005/Amd.1: 2013(E)\nby Real-time PCR",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T28",
+       "key": "IN-HOUSE I-NS-NCTC-T28",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 21569 : 2005",
+       "key": "ISO 21569",
+       "family": "ISO 21569",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T27",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 21569",
+     "family": "ISO 21569",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T28",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "8. Rice",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- Amylose\n4.00 % to 40.00 %\n(4.00 g/100 g to 40.00 g/100 g)",
+     "method": "- I-NS-NCTC-T52 based on\nTAS 4001-2017\n(มกษ. 4001-2560)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "I-NS-NCTC-T52 based on\nTAS 4001-2017\n(มกษ. 4001-2560)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Moisture content",
+     "method": "- ISO 712-1 : 2024",
+     "standards": [
+      {
+       "raw": "ISO 712-1 : 2024",
+       "key": "ISO 712-1",
+       "family": "ISO 712",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 712-1",
+     "family": "ISO 712",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "9. Rice flours",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- Amylose\n4.00 % to 40.00 %\n(4.00 g/100 g to 40.00 g/100 g)",
+     "method": "- I-NS-NCTC-T52 based on\nTAS 4001-2017\n(มกษ. 4001-2560)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "I-NS-NCTC-T52 based on\nTAS 4001-2017\n(มกษ. 4001-2560)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "10. Peanut",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- Total Aflatoxin\n4.0 µg/kg to 50 µg/kg",
+     "method": "- I-NS-NCTC-T48 based on\nAOAC (2019) 991.31\nby Fluorometer",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T48",
+       "key": "IN-HOUSE I-NS-NCTC-T48",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC (2019) 991.31",
+       "key": "AOAC 991.31",
+       "family": "AOAC 991.31",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T48",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 991.31",
+     "family": "AOAC 991.31",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "11. Durian\n- Pulp",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- Heavy metal\n• Cadmium (Cd)\n0.10 mg/kg to 2.00 mg/kg",
+     "method": "- I-NS-NCTC-T94 based on\nAOAC (2023) 999.10\nby ICP-MS",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T94",
+       "key": "IN-HOUSE I-NS-NCTC-T94",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC (2023) 999.10",
+       "key": "AOAC 999.10",
+       "family": "AOAC 999.10",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- Basic yellow 2 (BY2)\n1.00 µg/kg - 50.00 µg/kg",
+     "method": "- I-NS-NCTC-T93 based on\nBJS Food Supplement Testing\nMethod 202204",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "I-NS-NCTC-T93 based on\nBJS Food Supplement Testing\nMethod 202204",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T94",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 999.10",
+     "family": "AOAC 999.10",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "- Peel",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- Basic yellow 2 (BY2)\n1.00 µg/kg - 50.00 µg/kg",
+     "method": "- I-NS-NCTC-T93 based on\nBJS Food Supplement Testing\nMethod 202204",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "I-NS-NCTC-T93 based on\nBJS Food Supplement Testing\nMethod 202204",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "12. Feed",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "- Total Aflatoxin\n4.0 µg/kg to 500 µg/kg",
+     "method": "- I-NS-NCTC-T48 based on\nAOAC (2019) 991.31\nby Fluorometer",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T48",
+       "key": "IN-HOUSE I-NS-NCTC-T48",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC (2019) 991.31",
+       "key": "AOAC 991.31",
+       "family": "AOAC 991.31",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- Ash content",
+     "method": "- AOAC Official Method (2019)\n942.05",
+     "standards": [
+      {
+       "raw": "AOAC Official Method (2019)\n942.05",
+       "key": "AOAC 942.05",
+       "family": "AOAC 942.05",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- Moisture content",
+     "method": "- AOAC Official Method (2019)\n930.15",
+     "standards": [
+      {
+       "raw": "AOAC Official Method (2019)\n930.15",
+       "key": "AOAC 930.15",
+       "family": "AOAC 930.15",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T48",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 991.31",
+     "family": "AOAC 991.31",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "AOAC 942.05",
+     "family": "AOAC 942.05",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 930.15",
+     "family": "AOAC 930.15",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "13. Feeding stuff",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "- Ash content",
+     "method": "- AOAC Official Method (2019)\n942.05",
+     "standards": [
+      {
+       "raw": "AOAC Official Method (2019)\n942.05",
+       "key": "AOAC 942.05",
+       "family": "AOAC 942.05",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- Moisture content",
+     "method": "- AOAC Official Method (2019)\n930.15",
+     "standards": [
+      {
+       "raw": "AOAC Official Method (2019)\n930.15",
+       "key": "AOAC 930.15",
+       "family": "AOAC 930.15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "method": "ถ้าเป็น animal feed 920.36",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ถ้าเป็น animal feed 920.36",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AOAC 942.05",
+     "family": "AOAC 942.05",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 930.15",
+     "family": "AOAC 930.15",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "(กากถั่วเหลือง ข้าวโพด\nถั่วลิสง เปลือกหอย ปลาป่น\nรำละเอียด)",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (food and food products field)",
+   "product": "1. Plant-based food\nand alternative protein",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "- Pork DNA",
+     "method": "I-NS-NCTC-T77 based on\nPD ISO/TS 20224-3: 2020\nby Real-time PCR",
+     "standards": [
+      {
+       "raw": "I-NS-NCTC-T77",
+       "key": "IN-HOUSE I-NS-NCTC-T77",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO/TS 20224-3: 2020",
+       "key": "ISO 20224-3",
+       "family": "ISO 20224",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE I-NS-NCTC-T77",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 20224-3",
+     "family": "ISO 20224",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (food and food products field)",
+   "product": "2. Food in a Hermetically\nSealed Container",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "- Staphylococcus aureus",
+     "method": "- FDA BAM online, 2016\n(Chapter 12)",
+     "standards": [
+      {
+       "raw": "FDA BAM online, 2016",
+       "key": "FDA BAM 2016",
+       "family": "FDA BAM 2016",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FDA BAM 2016",
+     "family": "FDA BAM 2016",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (food and food products field)",
+   "product": "ชื่ออ้ภางาอิชงนฉะบัที่บปิที่ดส3นิ55ทพ.ศ. 2556 เรื่อง อาหารใน",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "- Bacillus cereus",
+     "method": "- FDA BAM online, 2022\n(Chapter 14)",
+     "standards": [
+      {
+       "raw": "FDA BAM online, 2022",
+       "key": "FDA BAM 2022",
+       "family": "FDA BAM 2022",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- Yeasts and Molds",
+     "method": "- FDA BAM online, 2001\n(Chapter 18)",
+     "standards": [
+      {
+       "raw": "FDA BAM online, 2001",
+       "key": "FDA BAM 2001",
+       "family": "FDA BAM 2001",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- Salmonella spp.",
+     "method": "- ISO 6579-1 : 2017/Amd 1:2020",
+     "standards": [
+      {
+       "raw": "ISO 6579-1 : 2017/Amd 1:2020",
+       "key": "ISO 6579-1",
+       "family": "ISO 6579",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FDA BAM 2022",
+     "family": "FDA BAM 2022",
+     "role": "หลัก"
+    },
+    {
+     "key": "FDA BAM 2001",
+     "family": "FDA BAM 2001",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6579-1",
+     "family": "ISO 6579",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (polymer field)",
+   "product": "1. Thermoplastics",
+   "page": 17,
+   "rows": [
+    {
+     "page": 17,
+     "parameter": "- Melt flow rate at 190 oC,\n230 oC and 250 oC\n1.0 g/10 min to\n20.0 g/10 min",
+     "method": "- ASTM D1238-23a\n(procedure A)",
+     "standards": [
+      {
+       "raw": "ASTM D1238-23a",
+       "key": "ASTM D1238",
+       "family": "ASTM D1238",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- Melt flow rate at 190 oC,\n230 oC and 250 oC\n1.0 g/10 min to\n20.0 g/10 min",
+     "method": "- ISO 1133-1 : 2022\n(procedure A)",
+     "standards": [
+      {
+       "raw": "ISO 1133-1 : 2022",
+       "key": "ISO 1133-1",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- Melt flow rate at 190 oC,\n230 oC and 250 oC\n1.0 g/10 min to\n20.0 g/10 min",
+     "method": "- ASTM D1238-23a\n(procedure B)",
+     "standards": [
+      {
+       "raw": "ASTM D1238-23a",
+       "key": "ASTM D1238",
+       "family": "ASTM D1238",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- Melt flow rate at 190 oC,\n230 oC and 250 oC\n1.0 g/10 min to\n20.0 g/10 min",
+     "method": "- ISO 1133-1 : 2022\n(procedure B)",
+     "standards": [
+      {
+       "raw": "ISO 1133-1 : 2022",
+       "key": "ISO 1133-1",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1238",
+     "family": "ASTM D1238",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1133-1",
+     "family": "ISO 1133",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (polymer field)",
+   "product": "2. Plastic",
+   "page": 18,
+   "rows": [
+    {
+     "page": 18,
+     "parameter": "- Moisture content",
+     "method": "- ASTM D6980-17",
+     "standards": [
+      {
+       "raw": "ASTM D6980-17",
+       "key": "ASTM D6980",
+       "family": "ASTM D6980",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Density at 23 °C",
+     "method": "- ASTM D792-20",
+     "standards": [
+      {
+       "raw": "ASTM D792-20",
+       "key": "ASTM D792",
+       "family": "ASTM D792",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Specific gravity at 23/23 °C",
+     "method": "- ASTM D792-20",
+     "standards": [
+      {
+       "raw": "ASTM D792-20",
+       "key": "ASTM D792",
+       "family": "ASTM D792",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Density at 23 °C",
+     "method": "- ISO 1183-1: 2025\n(Method A)",
+     "standards": [
+      {
+       "raw": "ISO 1183-1: 2025",
+       "key": "ISO 1183-1",
+       "family": "ISO 1183",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Hardness (Shore D)",
+     "method": "- ASTM D2240-15\n(Reapproved 2021)",
+     "standards": [
+      {
+       "raw": "ASTM D2240-15\n(Reapproved 2021)",
+       "key": "ASTM D2240",
+       "family": "ASTM D2240",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "− Tensile strength at yield\n18.0 MPa to 50.0 MPa\n− Tensile strength at break\n9.00 MPa to 80.0 MPa\n− Elongation at yield\n2.0% to 11%\n− Elongation at break\n4.0% to 1,200%\n− Tensile modulus of elasticity\n900 MPa to 3,300 MPa\n− Nominal strain at break\n4.0% to 850%",
+     "method": "- ASTM D638-22",
+     "standards": [
+      {
+       "raw": "ASTM D638-22",
+       "key": "ASTM D638",
+       "family": "ASTM D638",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Tensile stress at yield\n9.00 MPa to 66.0 MPa\n- Tensile stress at break\n7.00 MPa to 185 MPa\n- Tensile strain at yield\n2.00 % to 18 %\n- Tensile strain at break\n2.00 % to 700 %\n- Tensile modulus of elasticity\n450 MPa to 3,450 MPa\n- Nominal strain at break, method A\n3.0 % to 600 %",
+     "method": "- ISO 527-1:2019\n- ISO 527-2:2025",
+     "standards": [
+      {
+       "raw": "ISO 527-1:2019",
+       "key": "ISO 527-1",
+       "family": "ISO 527",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 527-2:2025",
+       "key": "ISO 527-2",
+       "family": "ISO 527",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D6980",
+     "family": "ASTM D6980",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D792",
+     "family": "ASTM D792",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1183-1",
+     "family": "ISO 1183",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2240",
+     "family": "ASTM D2240",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D638",
+     "family": "ASTM D638",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-1",
+     "family": "ISO 527",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-2",
+     "family": "ISO 527",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (polymer field)",
+   "product": "3. Polymer",
+   "page": 20,
+   "rows": [
+    {
+     "page": 20,
+     "parameter": "- Particle sizes\n(Image analysis methods)\n100 nm to 5 000 nm",
+     "method": "ISO 13322-1: 2014\nby SEM",
+     "standards": [
+      {
+       "raw": "ISO 13322-1: 2014",
+       "key": "ISO 13322-1",
+       "family": "ISO 13322",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Particle sizes\n(Image analysis methods)\n100 nm to 5 000 nm",
+     "method": "- ISO 19749:2021",
+     "standards": [
+      {
+       "raw": "ISO 19749:2021",
+       "key": "ISO 19749",
+       "family": "ISO 19749",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Particle sizes\n(Image analysis methods)\n0.4 nm to 150 nm",
+     "method": "- ISO 13322-1:2014\nby TEM",
+     "standards": [
+      {
+       "raw": "ISO 13322-1:2014",
+       "key": "ISO 13322-1",
+       "family": "ISO 13322",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Particle sizes\n(Image analysis methods)\n100 nm to 1 000 nm",
+     "method": "- ISO 21363:2020",
+     "standards": [
+      {
+       "raw": "ISO 21363:2020",
+       "key": "ISO 21363",
+       "family": "ISO 21363",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Particle sizes\n(Image analysis methods)\n10 nm to 100 nm",
+     "method": "- ASTM E2859 – 11\n(Reapprove 2023)\nby Atomic Force\nMicroscope",
+     "standards": [
+      {
+       "raw": "ASTM E2859",
+       "key": "ASTM E2859",
+       "family": "ASTM E2859",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 13322-1",
+     "family": "ISO 13322",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 19749",
+     "family": "ISO 19749",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 21363",
+     "family": "ISO 21363",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E2859",
+     "family": "ASTM E2859",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (polymer field)",
+   "product": "Biological Composite เช่น เปลือกกุ้ง (Chitosan)\nถ่ายภาพเพื่อหา defect ในอาหารเพื่อ ident ต่อไป",
+   "page": 20,
+   "rows": [
+    {
+     "page": 20,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (polymer field)",
+   "product": "3. Polymer",
+   "page": 21,
+   "rows": [
+    {
+     "page": 21,
+     "parameter": "- Particle sizes\n(Dynamic light scattering)\n20 nm – 1 000 nm",
+     "method": "- ISO 22412 : 2025",
+     "standards": [
+      {
+       "raw": "ISO 22412 : 2025",
+       "key": "ISO 22412",
+       "family": "ISO 22412",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- Chromium (Cr)\n5.00% to 40.00% by weight\n- Nickel (Ni)\n5.00% to 60.00% by weight",
+     "method": "- ISO 22489: 2016 by Electron\nProbe Micro Analyzer (EPMA)",
+     "standards": [
+      {
+       "raw": "ISO 22489: 2016",
+       "key": "ISO 22489",
+       "family": "ISO 22489",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- Grain sizes",
+     "method": "- ASTM E112 – 25",
+     "standards": [
+      {
+       "raw": "ASTM E112",
+       "key": "ASTM E112",
+       "family": "ASTM E112",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- Phase content",
+     "method": "- ASTM E1245-03\n(Reapprove 2023)\nby Optical Microscope (OM)",
+     "standards": [
+      {
+       "raw": "ASTM E1245-03",
+       "key": "ASTM E1245",
+       "family": "ASTM E1245",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- Boron (5B) to Uranium (92U)\n% by weight (%Wt),\n% by atomic (%At)",
+     "method": "- ISO 22309: 2011\nby SEM-EDS\ns–cที่atเtป็eนrisncgan@ni5n2g3wnamve-lfeixngwthav)elength (ไม่ใช้ UV vis",
+     "standards": [
+      {
+       "raw": "ISO 22309: 2011",
+       "key": "ISO 22309",
+       "family": "ISO 22309",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 22412",
+     "family": "ISO 22412",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 22489",
+     "family": "ISO 22489",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E112",
+     "family": "ASTM E112",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1245",
+     "family": "ASTM E1245",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 22309",
+     "family": "ISO 22309",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายางและผลิตภัณฑ์ยาง (rubber and rubber products)",
+   "product": "1. Rubber",
+   "page": 22,
+   "rows": [
+    {
+     "page": 22,
+     "parameter": "- Hardness (Shore D)",
+     "method": "- ASTM D2240-15\n(Reapproved 2021)",
+     "standards": [
+      {
+       "raw": "ASTM D2240-15\n(Reapproved 2021)",
+       "key": "ASTM D2240",
+       "family": "ASTM D2240",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D2240",
+     "family": "ASTM D2240",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Metals, alloys and metal\nproducts",
+   "page": 22,
+   "rows": [
+    {
+     "page": 22,
+     "parameter": "- Rockwell hardness (HRC)",
+     "method": "- ASTM E18-25",
+     "standards": [
+      {
+       "raw": "ASTM E18-25",
+       "key": "ASTM E18",
+       "family": "ASTM E18",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "- Rockwell hardness (HRBW)",
+     "method": "- ASTM E18-25",
+     "standards": [
+      {
+       "raw": "ASTM E18-25",
+       "key": "ASTM E18",
+       "family": "ASTM E18",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E18",
+     "family": "ASTM E18",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Metal\nBiological Composite เช่น เปลือกกุ้ง (Chitosan)\nถ่ายภาพเพื่อหา defect ในอาหารเพื่อ ident ต่อไป",
+   "page": 23,
+   "rows": [
+    {
+     "page": 23,
+     "parameter": "- Particle sizes\n(Image analysis methods)\n100 nm to 5 000 nm",
+     "method": "- ISO 13322-1 : 2014\nby SEM",
+     "standards": [
+      {
+       "raw": "ISO 13322-1 : 2014",
+       "key": "ISO 13322-1",
+       "family": "ISO 13322",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- Particle sizes\n(Image analysis methods)\n100 nm to 5 000 nm",
+     "method": "- ISO 19749 : 2021",
+     "standards": [
+      {
+       "raw": "ISO 19749 : 2021",
+       "key": "ISO 19749",
+       "family": "ISO 19749",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- Particle sizes\n(Image analysis methods)\n0.4 nm to 150 nm",
+     "method": "- ISO 13322-1 : 2014\nby TEM",
+     "standards": [
+      {
+       "raw": "ISO 13322-1 : 2014",
+       "key": "ISO 13322-1",
+       "family": "ISO 13322",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- Particle sizes\n(Image analysis methods)\n100 nm to 1 000 nm",
+     "method": "- ISO 21363 : 2020",
+     "standards": [
+      {
+       "raw": "ISO 21363 : 2020",
+       "key": "ISO 21363",
+       "family": "ISO 21363",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- Particle sizes\n(Image analysis methods)\n10 nm to 100 nm",
+     "method": "- ASTM E2859 – 11\n(Reapprove 2023)\nby Atomic Force Microscope",
+     "standards": [
+      {
+       "raw": "ASTM E2859",
+       "key": "ASTM E2859",
+       "family": "ASTM E2859",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 13322-1",
+     "family": "ISO 13322",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 19749",
+     "family": "ISO 19749",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 21363",
+     "family": "ISO 21363",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E2859",
+     "family": "ASTM E2859",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Metal",
+   "page": 24,
+   "rows": [
+    {
+     "page": 24,
+     "parameter": "- Particle sizes\n(Dynamic light scattering)\n20 nm – 1 000 nm",
+     "method": "ISO 22412 : 2025",
+     "standards": [
+      {
+       "raw": "ISO 22412 : 2025",
+       "key": "ISO 22412",
+       "family": "ISO 22412",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "- Chromium (Cr)\n5.00% to 40.00% by weight\n- Nickel (Ni)\n5.00% to 60.00% by weight",
+     "method": "ISO 22489 : 2016 by Electron\nProbe Micro Analyzer (EPMA)",
+     "standards": [
+      {
+       "raw": "ISO 22489 : 2016",
+       "key": "ISO 22489",
+       "family": "ISO 22489",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "- Grain sizes",
+     "method": "ASTM E112 – 25",
+     "standards": [
+      {
+       "raw": "ASTM E112",
+       "key": "ASTM E112",
+       "family": "ASTM E112",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "- Phase content",
+     "method": "ASTM E1245-03\n(Reapprove 2023)\nby Optical Microscope (OM)",
+     "standards": [
+      {
+       "raw": "ASTM E1245-03",
+       "key": "ASTM E1245",
+       "family": "ASTM E1245",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 22412",
+     "family": "ISO 22412",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 22489",
+     "family": "ISO 22489",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E112",
+     "family": "ASTM E112",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1245",
+     "family": "ASTM E1245",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. Water\nพี่อ๊อดเสนอแนะว่าควรปรับวิธีการ\nทดสอบเพิ่มเป็น AOAC และ\npH ให้ เหมาะสมกับตัวอย่าง\nตามที่ทำการทดสอบจริงและมี\nbuffer ครอบคลุม 3.0 - 10.0",
+   "page": 25,
+   "rows": [
+    {
+     "page": 25,
+     "parameter": "− pH\n4.0 - 9.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "1. Aviation turbine fuel,\nJet A-1 and kerosene",
+   "page": 26,
+   "rows": [
+    {
+     "page": 26,
+     "parameter": "- Sulfur\n150 mg/kg to 750 mg/kg",
+     "method": "- ASTM D4294-24\nby Energy dispersive X-ray\nfluorescence spectroscopy",
+     "standards": [
+      {
+       "raw": "ASTM D4294-24",
+       "key": "ASTM D4294",
+       "family": "ASTM D4294",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- Sulfur\n150 mg/kg to 750 mg/kg",
+     "method": "- ASTM D2622-24a\nby Wavelength dispersive\nX-ray fluorescence\nspectroscopy)",
+     "standards": [
+      {
+       "raw": "ASTM D2622-24a",
+       "key": "ASTM D2622",
+       "family": "ASTM D2622",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4294",
+     "family": "ASTM D4294",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2622",
+     "family": "ASTM D2622",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "2. Gasoline, gasohol and\nbase gasoline for gasohol",
+   "page": 26,
+   "rows": [
+    {
+     "page": 26,
+     "parameter": "- Sulfur\n10 mg/kg to 100 mg/kg",
+     "method": "- ASTM D2622-24\nby Wavelength dispersive\nX-ray fluorescence\nspectroscopy)",
+     "standards": [
+      {
+       "raw": "ASTM D2622-24",
+       "key": "ASTM D2622",
+       "family": "ASTM D2622",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- Sulfur\n30 mg/kg to 100 mg/kg",
+     "method": "- ASTM D4294-24\nBy Energy dispersive X-ray\nfluorescence spectroscopy",
+     "standards": [
+      {
+       "raw": "ASTM D4294-24",
+       "key": "ASTM D4294",
+       "family": "ASTM D4294",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D2622",
+     "family": "ASTM D2622",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4294",
+     "family": "ASTM D4294",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "3. Diesel, Bio - diesel\nand gas oil",
+   "page": 26,
+   "rows": [
+    {
+     "page": 26,
+     "parameter": "- Sulfur\n3 mg/kg to 100 mg/kg",
+     "method": "- ASTM D2622-24a\nby Wavelength dispersive\nX-ray fluorescence\nspectroscopy",
+     "standards": [
+      {
+       "raw": "ASTM D2622-24a",
+       "key": "ASTM D2622",
+       "family": "ASTM D2622",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- Sulfur\n30 mg/kg to 100 mg/kg",
+     "method": "- ASTM D4294-24\nBy Energy dispersive X-ray\nfluorescence spectroscopy",
+     "standards": [
+      {
+       "raw": "ASTM D4294-24",
+       "key": "ASTM D4294",
+       "family": "ASTM D4294",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D2622",
+     "family": "ASTM D2622",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4294",
+     "family": "ASTM D4294",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "4. Fuel oil\nand residual fuel oil",
+   "page": 27,
+   "rows": [
+    {
+     "page": 27,
+     "parameter": "- Sulfur content\n10 000 mg/kg to 40 000 mg/kg\n1.00 mass% to 4.00 mass%\n(1.00 %wt to 4.00%wt)",
+     "method": "- ASTM D4294-24\nBy Energy dispersive X-ray\nfluorescence spectroscopy",
+     "standards": [
+      {
+       "raw": "ASTM D4294-24",
+       "key": "ASTM D4294",
+       "family": "ASTM D4294",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "- Sulfur content\n10 000 mg/kg to 40 000 mg/kg\n1.00 mass% to 4.00 mass%\n(1.00 %wt to 4.00%wt)",
+     "method": "- ASTM D2622-24a\nby Wavelength dispersive\nX-ray fluorescence\nspectroscopy",
+     "standards": [
+      {
+       "raw": "ASTM D2622-24a",
+       "key": "ASTM D2622",
+       "family": "ASTM D2622",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4294",
+     "family": "ASTM D4294",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2622",
+     "family": "ASTM D2622",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

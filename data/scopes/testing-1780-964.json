@@ -1,0 +1,282 @@
+{
+ "id": 964,
+ "type": "testing",
+ "accreditation_no": "1780",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-565/qinjRnrE4v-date_time20240709_030742..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-565/qinjRnrE4v-date_time20240709_030742..pdf",
+  "sha256": "14e0a9f1ef324216ba7fd155a3c485dd6505412f36626e263e93abe6ef5b98df",
+  "bytes": 146080
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0197",
+  "accreditation_no": "1780",
+  "issue_no": "1",
+  "valid_from": "24 มิถุนายน พ.ศ. 2567",
+  "valid_to": "23 มิถุนายน พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "1. ก๊าซธรรมชาติ\n(natural gas)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Gas composition\n• Methane\n40.960 mole % to 100.00 mole %",
+     "method": "- ASTM D1945-14\n(reapproved 2019)\n- GPA 2261-20 (2020)",
+     "standards": [
+      {
+       "raw": "ASTM D1945-14\n(reapproved 2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "GPA 2261-20 (2020)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Ethane\n0.005 mole % to 0.02 mole %\n1.25 mole % to 24.06 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Propane\n0.005 mole % to 0.02 mole %\n0.15 mole % to 0.60 mole %\n1.05 mole % to 6.846 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Carbon Dioxide\n0.0025 mole % to 0.02 mole %\n0.025 mole % to 0.20 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Isobutane\n0.0025 mole % to 0.06 mole %\n0.225 mole % to 1.630 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• n-butane\n0.0025 mole % to 0.06 mole %\n0.125 mole % to 1.422 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "1. ก๊าซธรรมชาติ (natural gas)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Gas composition (cont.)\n• Isopentane\n0.0025 mole % to 0.02 mole %\n0.025 mole % to 0.201 mole %",
+     "method": "- ASTM D1945-14\n(reapproved 2019)\n- GPA 2261-20 (2020)",
+     "standards": [
+      {
+       "raw": "ASTM D1945-14\n(reapproved 2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "GPA 2261-20 (2020)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• n-Pentane\n0.0025 mole % to 0.02 mole %\n0.025 mole % to 0.201 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Nitrogen\n0.0025 mole % to 0.02 mole %\n0.025 mole % to 1.40 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• n-Hexanes\n0.0025 mole % to 0.020 mole %\n0.025 mole % to 0.2 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "1. ก๊าซธรรมชาติ\n(natural gas)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Gas composition\n• Methane\n40.960 mole % to 100.00 mole %",
+     "method": "- ASTM D1945-14\n(reapproved 2019)\n- GPA 2261-20 (2020)",
+     "standards": [
+      {
+       "raw": "ASTM D1945-14\n(reapproved 2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "GPA 2261-20 (2020)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Ethane\n0.005 mole % to 0.02 mole %\n1.25 mole % to 24.06 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Propane\n0.005 mole % to 0.02 mole %\n0.15 mole % to 0.60 mole %\n1.05 mole % to 6.846 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Carbon Dioxide\n0.0025 mole % to 0.02 mole %\n0.025 mole % to 0.20 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Isobutane\n0.0025 mole % to 0.06 mole %\n0.225 mole % to 1.630 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• n-butane\n0.0025 mole % to 0.06 mole %\n0.125 mole % to 1.422 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "1. ก๊าซธรรมชาติ (natural gas)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Gas composition (cont.)\n• Isopentane\n0.0025 mole % to 0.02 mole %\n0.025 mole % to 0.201 mole %",
+     "method": "- ASTM D1945-14\n(reapproved 2019)\n- GPA 2261-20 (2020)",
+     "standards": [
+      {
+       "raw": "ASTM D1945-14\n(reapproved 2019)",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "GPA 2261-20 (2020)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• n-Pentane\n0.0025 mole % to 0.02 mole %\n0.025 mole % to 0.201 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Nitrogen\n0.0025 mole % to 0.02 mole %\n0.025 mole % to 1.40 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• n-Hexanes\n0.0025 mole % to 0.020 mole %\n0.025 mole % to 0.2 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

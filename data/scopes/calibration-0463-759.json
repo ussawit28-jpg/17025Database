@@ -1,0 +1,104 @@
+{
+ "id": 759,
+ "type": "calibration",
+ "accreditation_no": "0463",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-66-241/yw1XECO2xw-date_time20231005_101047..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-66-241/yw1XECO2xw-date_time20231005_101047..pdf",
+  "sha256": "91311156ed618b6f5c6128186944f984a60380d2be55fe7033c2968acda27f92",
+  "bytes": 135387
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0006",
+  "accreditation_no": "0463",
+  "issue_no": "1",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ไฟฟ้า (Electrical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Magnetic Rod\n0.4 T to 1 T\n> 1 T to 1.4 T",
+     "cmc": "3.9 mT\n6.0 mT",
+     "method": "By direct measurement\nwith tesla meter",
+     "lines": [
+      [
+       "Magnetic Rod",
+       "",
+       "By direct measurement"
+      ],
+      [
+       "0.4 T to 1 T",
+       "3.9 mT",
+       "with tesla meter"
+      ],
+      [
+       "> 1 T to 1.4 T",
+       "6.0 mT",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "By direct measurement\nwith tesla meter",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Magnetic Rod\n0.4 T to 1 T\n> 1 T to 1.4 T",
+     "cmc": "3.9 mT\n6.0 mT",
+     "method": "By direct measurement\nwith tesla meter",
+     "lines": [
+      [
+       "Magnetic Rod",
+       "",
+       "By direct measurement"
+      ],
+      [
+       "0.4 T to 1 T",
+       "3.9 mT",
+       "with tesla meter"
+      ],
+      [
+       "> 1 T to 1.4 T",
+       "6.0 mT",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "By direct measurement\nwith tesla meter",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

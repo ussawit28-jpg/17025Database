@@ -1,0 +1,75 @@
+{
+ "id": 39,
+ "type": "calibration",
+ "accreditation_no": "0400",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-608/ShtLppiyNd-date_time20260519_010513.pdf/Calibration 0400 Issue no 1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-608/ShtLppiyNd-date_time20260519_010513.pdf/Calibration 0400 Issue no 1.pdf",
+  "sha256": "4a12837bfebc35d2d59b701d68098df3753fbc639bc61fc753455758a0ef9200",
+  "bytes": 154743
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0052",
+  "accreditation_no": "0400",
+  "issue_no": "1",
+  "valid_from": "2 กันยายน พ.ศ. 2564",
+  "valid_to": "1 กันยายน พ.ศ. 2569",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.ไฟฟ้า (Electrical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Measuring instrument\nAC voltage @ 50 Hz\n10 kV to 200 kV",
+     "cmc": "5.0 mV/V",
+     "method": "IEC 60060-2",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       "IEC 60060-2"
+      ],
+      [
+       "AC voltage @ 50 Hz",
+       "",
+       ""
+      ],
+      [
+       "10 kV to 200 kV",
+       "5.0 mV/V",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "IEC 60060-2",
+       "key": "IEC 60060-2",
+       "family": "IEC 60060",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60060-2",
+     "family": "IEC 60060",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

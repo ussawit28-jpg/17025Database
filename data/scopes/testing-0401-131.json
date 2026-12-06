@@ -1,0 +1,552 @@
+{
+ "id": 131,
+ "type": "testing",
+ "accreditation_no": "0401",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_338/8TrLMUgYdK-date_time20250610_090617.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_338/8TrLMUgYdK-date_time20250610_090617.pdf",
+  "sha256": "2edc33e52bb086a835186c3dabd154546874e2d6c4307f2f15712420eb43d442",
+  "bytes": 134795
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 7,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0229",
+  "accreditation_no": "0401",
+  "issue_no": "5",
+  "valid_to": "9 มกราคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "น้ำ\n(water)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ค่าความเป็นกรด-ด่าง\n(pH)\n4.0 ถึง 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- คลอไรด์\n(chloride)\n5.0 mg/L ถึง 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewathter, APHA, AWWA,\nWEF, 24 ed-ition, 2023,\npart 4500-Cl B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewathter, APHA, AWWA,\nWEF, 24 ed-ition, 2023,\npart 4500-Cl B",
+       "key": "APHA 4500CLB",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ของแข็งที่ละลายได้ทั งหมด\n(total dissolved solid : TDS)\n30 mg/L ถึง 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ไซยาไนด์ทั งหมด\n(total cyanide)\n1.0 µg/L ถึง 100 µg/L\n(0.0010 mg/L ถึง 0.1000 mg/L)",
+     "method": "- ISO 14403-2:2012",
+     "standards": [
+      {
+       "raw": "ISO 14403-2:2012",
+       "key": "ISO 14403-2",
+       "family": "ISO 14403",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500CLB",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 14403-2",
+     "family": "ISO 14403",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "น้ำ (water)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "-โลหะหนัก\n(heavy metals)\n• แคดเมียม (Cd)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 3030 E and 3125 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 3030 E a",
+       "key": "APHA 3030EA",
+       "family": "APHA 3030",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• สารหนู (As)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• โครเมียม (Cr)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• ตะกั่ว (Pb)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• ซีลีเนียม (Se)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• แบเรียม (Ba)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• แมงกานีส (Mn)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "-โลหะหนัก (ต่อ)\n(heavy metals) ((cont.))\n• นิกเกิล (Ni)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 3030 E and 3125 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 3030 E a",
+       "key": "APHA 3030EA",
+       "family": "APHA 3030",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• ทองแดง (Cu)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 3030EA",
+     "family": "APHA 3030",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "1. น้ำประปา\n(tap water)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ค่าความเป็นกรด-ด่าง\n(pH)\n4.0 ถึง 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- คลอไรด์\n(chloride)\n5.0 mg/L ถึง 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500-Cl- B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500-Cl- B",
+       "key": "APHA 4500CLB",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500CLB",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "1. น้ำประปา (tap water)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ของแข็งที่ละลายได้ทั งหมด\n(total dissolved solid: TDS)\n30 mg/L ถึง 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ไซยาไนด์ทั งหมด\n(total cyanide)\n1.0 µg/L ถึง 100 µg/L\n(0.0010 mg/L ถึง 0.1000 mg/L)",
+     "method": "- ISO 14403-2:2012",
+     "standards": [
+      {
+       "raw": "ISO 14403-2:2012",
+       "key": "ISO 14403-2",
+       "family": "ISO 14403",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- โคลิฟอร์มแบคทีเรียทั งหมด\n(total coliform bacteria: TCB)\nพบ/ไม่พบ ใน 100 mL",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 9221 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 9221 D",
+       "key": "APHA 9221D",
+       "family": "APHA 9221",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- โลหะหนัก\n(heavy metals)\n• แคดเมียม (Cd)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 3030 E and 3125 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 3030 E a",
+       "key": "APHA 3030EA",
+       "family": "APHA 3030",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• สารหนู (As)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• โครเมียม (Cr)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- โลหะหนัก\n(heavy metals)\n• ตะกั่ว (Pb)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 3030 E and 3125 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 3030 E a",
+       "key": "APHA 3030EA",
+       "family": "APHA 3030",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• ซีลีเนียม (Se)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• แบเรียม (Ba)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• แมงกานีส (Mn)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• นิกเกิล (Ni)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• ทองแดง (Cu)\n2.0 µg/L ถึง 100 µg/L\n(0.0020 mg/L ถึง 0.1000 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- สารประกอบกลุ่มไตรฮาโลมีเทน\n(trihalomethanes: THMs)\n• คลอโรฟอร์ม\n(chloroform)\n5.0 µg/L ถึง 100 µg/L",
+     "method": "- TE-THM-01 based on\nStandard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 6200 C and 6232 D",
+     "standards": [
+      {
+       "raw": "TE-THM-01",
+       "key": "IN-HOUSE TE-THM-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 6200 C a",
+       "key": "APHA 6200CA",
+       "family": "APHA 6200",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• โบรโมไดคลอโรมีเทน\n(bromodichloromethane)\n5.0 µg/L ถึง 100 µg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• ไดโบรโมคลอโรมีเทน\n(dibromochloromethane)\n5.0 µg/L ถึง 60 µg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• โบรโมฟอร์ม\n(bromoform)\n5.0 µg/L ถึง 30 µg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "ผลรวมอัตราส่วนไตรฮาโลมีเทน\n(THMs : sum of ratio)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 14403-2",
+     "family": "ISO 14403",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 9221D",
+     "family": "APHA 9221",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 3030EA",
+     "family": "APHA 3030",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE TE-THM-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 6200CA",
+     "family": "APHA 6200",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "2. สารกรอง\n(filter material)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- ขนาด\n(effective size)\n0.30 มิลลิเมตร ถึง 6.00 มิลลิเมตร",
+     "method": "- ANSI/AWWA B100-16\nSection 5.3.4",
+     "standards": [
+      {
+       "raw": "ANSI/AWWA B100-16",
+       "key": "AWWA B100",
+       "family": "AWWA B100",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- สัมประสิทธิ์ความสม่้าเสมอ\n(uniformity coefficient)\n1.10 ถึง 2.05",
+     "method": "- ANSI/AWWA B100-16\nSection 5.3.4",
+     "standards": [
+      {
+       "raw": "ANSI/AWWA B100-16",
+       "key": "AWWA B100",
+       "family": "AWWA B100",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AWWA B100",
+     "family": "AWWA B100",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (food and food product field)",
+   "product": "น้ำดื่ม\n(drinking water)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- โคลิฟอร์มแบคทีเรียทั งหมด\n(total coliform bacteria: TCB)\nพบ/ไม่พบ ใน 100 mL",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 9221 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 9221 D",
+       "key": "APHA 9221D",
+       "family": "APHA 9221",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 9221D",
+     "family": "APHA 9221",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (polymer field)",
+   "product": "พอลิเอทิลีน\n(polyethylene)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- อัตราการไหลแบบน้ำหนัก เมื่อหลอมเหลว\n(melt mass-flow rate) ที่ 190 oC\n0.10 g/10 min ถึง 5.00 g/10 min",
+     "method": "- ISO 1133-1 : 2022,\nProcedure A",
+     "standards": [
+      {
+       "raw": "ISO 1133-1 : 2022",
+       "key": "ISO 1133-1",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ระยะเวลาเกิดออกซิเดชัน\n(oxidation induction time)\nที่ 180 oC ถึง 230 oC\n10.0 min ถึง 60.0 min",
+     "method": "- ISO 11357-6 : 2018",
+     "standards": [
+      {
+       "raw": "ISO 11357-6 : 2018",
+       "key": "ISO 11357-6",
+       "family": "ISO 11357",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1133-1",
+     "family": "ISO 1133",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 11357-6",
+     "family": "ISO 11357",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

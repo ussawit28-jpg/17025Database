@@ -1,0 +1,71 @@
+{
+ "id": 966,
+ "type": "testing",
+ "accreditation_no": "1781",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-437/xzex8elccY-date_time20240715_090751..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-437/xzex8elccY-date_time20240715_090751..pdf",
+  "sha256": "a1e5102fee7a9cd66ca52d7b0c40acad5aaa87c695e7b25535ea07cd92fc07cc",
+  "bytes": 82318
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0198",
+  "accreditation_no": "1781",
+  "issue_no": "1",
+  "valid_from": "25 มีนาคม พ.ศ. 2567",
+  "valid_to": "24 มีนาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาพอลิเมอร์ (polymer field)",
+   "product": "1. พอลิบิวทิลีน ซัคซิเนต\n(polybutylene succinate)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Percent Modern Carbon (pMC)\n0.00 – 100.00",
+     "method": "- WI-RDC-18 based on\nASTM D6866-22 (Method C)",
+     "standards": [
+      {
+       "raw": "WI-RDC-18",
+       "key": "IN-HOUSE WI-RDC-18",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D6866-22",
+       "key": "ASTM D6866",
+       "family": "ASTM D6866",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Bio – based carbon content\n0% – 100%",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-RDC-18",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6866",
+     "family": "ASTM D6866",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

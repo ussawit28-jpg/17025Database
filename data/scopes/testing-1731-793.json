@@ -1,0 +1,866 @@
+{
+ "id": 793,
+ "type": "testing",
+ "accreditation_no": "1731",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-393/H3PhbIyePv-date_time20231208_081250..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-393/H3PhbIyePv-date_time20231208_081250..pdf",
+  "sha256": "dac226d335480fc9e19711ef1872bafc6332c5b9fc6546b859387182e91bf1f8",
+  "bytes": 173205
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 7,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0037",
+  "accreditation_no": "1731",
+  "issue_no": "1",
+  "valid_from": "28 พฤศจิกายน พ.ศ. 2566",
+  "valid_to": "27 พฤศจิกายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กและเหล็กกล้า\n(Iron and steel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเค้นครากบน\n(Upper yield strength)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความยืด\n(Elongation)\n- การลดทอนพื้นที่\n(Reduction of area)",
+     "method": "- มอก. 244 เล่ม 4-2525\n(TIS 244 Part 4-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. ท่อเหล็กกล้า\n(Steel Tubes)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเค้นครากบน\n(Upper yield strength)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความยืด\n(Elongation)\n- การลดทอนพื้นที่\n(Reduction of area)",
+     "method": "- มอก. 244 เล่ม 6-2525\n(TIS 244 Part 6-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 6-2525 | TIS 244 Part 6-2525 (1982)",
+       "key": "TIS 244-6",
+       "family": "TIS 244",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244-6",
+     "family": "TIS 244",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. ลวดเหล็กกล้า\n(Steel Wires)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเค้นครากบน\n(Upper yield strength)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความยืด\n(Elongation)\n- การลดทอนพื้นที่\n(Reduction of area)",
+     "method": "- มอก. 244 เล่ม 7-2525\n(TIS 244 Part 7-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 7-2525 | TIS 244 Part 7-2525 (1982)",
+       "key": "TIS 244-7",
+       "family": "TIS 244",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244-7",
+     "family": "TIS 244",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. วัสดุโลหะ\n(Metallic Materials)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความเค้นครากบน\n(Upper yield strength)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความยืดหลังจากขาดเป็นร้อยละ\n(Percentage elongation)\n- การลดทอนพื้นที่เป็นร้อยละ\n(Percentage reduction of area)",
+     "method": "- มอก. 2172 เล่ม 1-2556\n(TIS 2172 Part 1-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS 2172 Part 1-2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Yield strength\n(Autographic diagram method)\n- Tensile strength\n- Elongation\n- Reduction of area",
+     "method": "- ASTM A370-2017\n- ASTM A370-2020\n- ASTM A370-2022\n- ASTM E8/E8M-16a\n- ASTM E8/E8M-22\n- BS EN 10002-1: 2001\n- BS EN ISO 6892-1: 2016\n- JIS Z 2241: 2011\n- JIS Z 2241: 2022\n- ISO 6892-1: 2019",
+     "standards": [
+      {
+       "raw": "ASTM A370-2017 | ASTM A370-2020 | ASTM A370-2022",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M-16a | ASTM E8/E8M-22",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10002-1: 2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 6892-1: 2016",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "JIS Z 2241: 2011 | JIS Z 2241: 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1: 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Bend test",
+     "method": "- ASTM A370-2017\n- ASTM A370-2020\n- ASTM A370-2022\n- ASTM E290-2014\n- ASTM E290-2022",
+     "standards": [
+      {
+       "raw": "ASTM A370-2017 | ASTM A370-2020 | ASTM A370-2022",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E290-2014 | ASTM E290-2022",
+       "key": "ASTM E290",
+       "family": "ASTM E290",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 10002-1",
+     "family": "BS EN 10002",
+     "role": "หลัก",
+     "aliases": [
+      "EN 10002-1"
+     ]
+    },
+    {
+     "key": "BS EN ISO 6892-1",
+     "family": "BS EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6892-1",
+      "ISO 6892-1"
+     ]
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E290",
+     "family": "ASTM E290",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. Weld specimen of metallic\nmaterials",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Yield strength\n(Autographic diagram method)\n- Tensile strength\n- Elongation\n- Reduction of area",
+     "method": "- AWS D1.1/D1.1M: 2015\n- AWS D1.1/D1.1M: 2020\n- AWS D1.2/D1.2M: 2014\n- AWS D1.6/D1.6M: 2007\n- AWS D1.6/D1.6M: 2017\n- ASME IX-2015\n- ASME IX-2017\n- ASME IX-2019\n- ASME IX-2021\n- ASME IX-2023\n- API 1104 21st Edition: 2013,\nAddendum 1: 2014\n- API 1104 22nd Edition:\nJuly 2021\n- ISO 15614-1: 2017\n- ISO 4136-2012\n- ISO 4136-2022",
+     "standards": [
+      {
+       "raw": "AWS D1.1/D1.1M: 2015 | AWS D1.1/D1.1M: 2020",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.2/D1.2M: 2014",
+       "key": "AWS D1.2",
+       "family": "AWS D1.2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.6/D1.6M: 2007 | AWS D1.6/D1.6M: 2017",
+       "key": "AWS D1.6",
+       "family": "AWS D1.6",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME IX-2015 | ASME IX-2017 | ASME IX-2019 | ASME IX-2021 | ASME IX-2023",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      },
+      {
+       "raw": "API 1104",
+       "key": "API 1104",
+       "family": "API 1104",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15614-1: 2017",
+       "key": "ISO 15614-1",
+       "family": "ISO 15614",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 4136-2012 | ISO 4136-2022",
+       "key": "ISO 4136",
+       "family": "ISO 4136",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Bend test",
+     "method": "- AWS D1.1/D1.1M: 2015\n- AWS D1.1/D1.1M: 2020\n- AWS D1.2/D1.2M: 2014\n- AWS D1.6/D1.6M: 2007\n- AWS D1.6/D1.6M: 2017\n- ASME IX-2015\n- ASME IX-2017\n- ASME IX-2019\n- ASME IX-2021\n- ASME IX-2023\n- API 1104 21st Edition: 2013,\nAddendum 1: 2014\n- API 1104 22nd Edition:\nJuly 2021\n- BS EN ISO 5173: 2010 +\nA1: 2011\n- ISO 15614-1: 2017\n- ASTM E190-2014\n- ASTM E190-2021",
+     "standards": [
+      {
+       "raw": "AWS D1.1/D1.1M: 2015 | AWS D1.1/D1.1M: 2020",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.2/D1.2M: 2014",
+       "key": "AWS D1.2",
+       "family": "AWS D1.2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.6/D1.6M: 2007 | AWS D1.6/D1.6M: 2017",
+       "key": "AWS D1.6",
+       "family": "AWS D1.6",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME IX-2015 | ASME IX-2017 | ASME IX-2019 | ASME IX-2021 | ASME IX-2023",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      },
+      {
+       "raw": "API 1104",
+       "key": "API 1104",
+       "family": "API 1104",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 5173: 2010 +\nA1: 2011",
+       "key": "BS EN ISO 5173",
+       "family": "BS EN ISO 5173",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 5173",
+        "ISO 5173"
+       ]
+      },
+      {
+       "raw": "ISO 15614-1: 2017",
+       "key": "ISO 15614-1",
+       "family": "ISO 15614",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E190-2014 | ASTM E190-2021",
+       "key": "ASTM E190",
+       "family": "ASTM E190",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Nick break test",
+     "method": "- AWS D1.2/D1.2M: 2014\n- API 1104 21st Edition: 2013,\nAddendum 1: 2014\n- API 1104 22nd Edition:\nJuly 2021",
+     "standards": [
+      {
+       "raw": "AWS D1.2/D1.2M: 2014",
+       "key": "AWS D1.2",
+       "family": "AWS D1.2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "API 1104",
+       "key": "API 1104",
+       "family": "API 1104",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Fillet break test",
+     "method": "- AWS D1.1/D1.1M: 2015\n- AWS D1.1/D1.1M: 2020\n- AWS D1.2/D1.2M: 2014\n- ASME IX-2015\n- ASME IX-2017\n- ASME IX-2019\n- ASME IX-2021\n- ASME IX-2023",
+     "standards": [
+      {
+       "raw": "AWS D1.1/D1.1M: 2015 | AWS D1.1/D1.1M: 2020",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.2/D1.2M: 2014",
+       "key": "AWS D1.2",
+       "family": "AWS D1.2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME IX-2015 | ASME IX-2017 | ASME IX-2019 | ASME IX-2021 | ASME IX-2023",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AWS D1.1",
+     "family": "AWS D1.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "AWS D1.2",
+     "family": "AWS D1.2",
+     "role": "หลัก"
+    },
+    {
+     "key": "AWS D1.6",
+     "family": "AWS D1.6",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME BPVC IX",
+     "family": "ASME BPVC IX",
+     "role": "หลัก"
+    },
+    {
+     "key": "API 1104",
+     "family": "API 1104",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 15614-1",
+     "family": "ISO 15614",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 4136",
+     "family": "ISO 4136",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 5173",
+     "family": "BS EN ISO 5173",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 5173",
+      "ISO 5173"
+     ]
+    },
+    {
+     "key": "ASTM E190",
+     "family": "ASTM E190",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. Railway applications-Track",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Slow bend test",
+     "method": "- BS EN 14730-1: 2017",
+     "standards": [
+      {
+       "raw": "BS EN 14730-1: 2017",
+       "key": "BS EN 14730-1",
+       "family": "BS EN 14730",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14730-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Bend test",
+     "method": "- BS EN 14587-1: 2018\n- BS EN 14587-2: 2009",
+     "standards": [
+      {
+       "raw": "BS EN 14587-1: 2018",
+       "key": "BS EN 14587-1",
+       "family": "BS EN 14587",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14587-1"
+       ]
+      },
+      {
+       "raw": "BS EN 14587-2: 2009",
+       "key": "BS EN 14587-2",
+       "family": "BS EN 14587",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14587-2"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Fatigue test",
+     "method": "- BS EN 14730-1: 2017\n- BS EN 14587-1: 2018\n- BS EN 14587-2: 2009\n- BS EN 14587-3: 2012",
+     "standards": [
+      {
+       "raw": "BS EN 14730-1: 2017",
+       "key": "BS EN 14730-1",
+       "family": "BS EN 14730",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14730-1"
+       ]
+      },
+      {
+       "raw": "BS EN 14587-1: 2018",
+       "key": "BS EN 14587-1",
+       "family": "BS EN 14587",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14587-1"
+       ]
+      },
+      {
+       "raw": "BS EN 14587-2: 2009",
+       "key": "BS EN 14587-2",
+       "family": "BS EN 14587",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14587-2"
+       ]
+      },
+      {
+       "raw": "BS EN 14587-3: 2012",
+       "key": "BS EN 14587-3",
+       "family": "BS EN 14587",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14587-3"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 14730-1",
+     "family": "BS EN 14730",
+     "role": "หลัก",
+     "aliases": [
+      "EN 14730-1"
+     ]
+    },
+    {
+     "key": "BS EN 14587-1",
+     "family": "BS EN 14587",
+     "role": "หลัก",
+     "aliases": [
+      "EN 14587-1"
+     ]
+    },
+    {
+     "key": "BS EN 14587-2",
+     "family": "BS EN 14587",
+     "role": "หลัก",
+     "aliases": [
+      "EN 14587-2"
+     ]
+    },
+    {
+     "key": "BS EN 14587-3",
+     "family": "BS EN 14587",
+     "role": "หลัก",
+     "aliases": [
+      "EN 14587-3"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Arc welding equipment",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Validation of arc welding\nequipment\n- Welding power sources",
+     "method": "- BS EN 50504: 2008\n(Excluded annex A, B, C, E and F)\n- BS EN 60974-1: 2012\n(Clause 11.1, 11.2 and 11.4)\n- IEC 60974-1: 2012\n(Clause 11.1, 11.2 and 11.4)\n- BS EN IEC 60974-1: 2018+A1: 2019\n(Clause11.1, 11.2,11.4andannexM)\n- IEC 60974-1: 2018+A1: 2019\n(Clause11.1,11.2,11.4andannexM)\n- BS EN IEC 60974-14: 2018\n(Excluded clause 8 and annex C)\n- BS EN IEC 60974-1: 2022+\nA11: 2022/ IEC 60974-1: 2021\n(Clause 11.1, 11.2 and 11.4)",
+     "standards": [
+      {
+       "raw": "BS EN 50504: 2008",
+       "key": "BS EN 50504",
+       "family": "BS EN 50504",
+       "role": "หลัก",
+       "aliases": [
+        "EN 50504"
+       ]
+      },
+      {
+       "raw": "BS EN 60974-1: 2012",
+       "key": "BS EN 60974-1",
+       "family": "BS EN 60974",
+       "role": "หลัก",
+       "aliases": [
+        "EN 60974-1"
+       ]
+      },
+      {
+       "raw": "IEC 60974-1: 2012 | IEC 60974-1: 2018+A1: 2019 | IEC 60974-1: 2021",
+       "key": "IEC 60974-1",
+       "family": "IEC 60974",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN IEC 60974-1: 2018+A1: 2019 | BS EN IEC 60974-1: 2022+\nA11: 2022",
+       "key": "BS EN IEC 60974-1",
+       "family": "BS EN IEC 60974",
+       "role": "หลัก",
+       "aliases": [
+        "EN IEC 60974-1",
+        "IEC 60974-1"
+       ]
+      },
+      {
+       "raw": "BS EN IEC 60974-14: 2018",
+       "key": "BS EN IEC 60974-14",
+       "family": "BS EN IEC 60974",
+       "role": "หลัก",
+       "aliases": [
+        "EN IEC 60974-14",
+        "IEC 60974-14"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 50504",
+     "family": "BS EN 50504",
+     "role": "หลัก",
+     "aliases": [
+      "EN 50504"
+     ]
+    },
+    {
+     "key": "BS EN 60974-1",
+     "family": "BS EN 60974",
+     "role": "หลัก",
+     "aliases": [
+      "EN 60974-1"
+     ]
+    },
+    {
+     "key": "IEC 60974-1",
+     "family": "IEC 60974",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN IEC 60974-1",
+     "family": "BS EN IEC 60974",
+     "role": "หลัก",
+     "aliases": [
+      "EN IEC 60974-1",
+      "IEC 60974-1"
+     ]
+    },
+    {
+     "key": "BS EN IEC 60974-14",
+     "family": "BS EN IEC 60974",
+     "role": "หลัก",
+     "aliases": [
+      "EN IEC 60974-14",
+      "IEC 60974-14"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Ultrasonic examination\nEquipment for\nNon-destructive testing",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Characterization and verification\nof ultrasonic examination\nequipment",
+     "method": "- BS EN 12668-1: 2010\n(Group 2 tests)\n- ISO 22232-1: 2020\n(Group 2 tests)",
+     "standards": [
+      {
+       "raw": "BS EN 12668-1: 2010",
+       "key": "BS EN 12668-1",
+       "family": "BS EN 12668",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12668-1"
+       ]
+      },
+      {
+       "raw": "ISO 22232-1: 2020",
+       "key": "ISO 22232-1",
+       "family": "ISO 22232",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 12668-1",
+     "family": "BS EN 12668",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12668-1"
+     ]
+    },
+    {
+     "key": "ISO 22232-1",
+     "family": "ISO 22232",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Arc welding equipment",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Validation of arc welding\nequipment\n- Welding power sources",
+     "method": "- BS EN 50504: 2008\n(Excluded annex A, B, C, E and F)\n- BS EN 60974-1: 2012\n(Clause 11.1, 11.2 and 11.4)\n- IEC 60974-1: 2012\n(Clause 11.1, 11.2 and 11.4)\n- BS EN IEC 60974-1: 2018+A1: 2019\n(Clause11.1,11.2,11.4andannexM)\n- IEC 60974-1: 2018+A1: 2019\n(Clause11.1,11.2,11.4andannexM)\n- BS EN IEC 60974-14: 2018\n(Excluded clause 8 and annex C)\n- BS EN IEC 60974-1: 2022+\nA11: 2022/ IEC 60974-1: 2021\n(Clause 11.1, 11.2 and 11.4)",
+     "standards": [
+      {
+       "raw": "BS EN 50504: 2008",
+       "key": "BS EN 50504",
+       "family": "BS EN 50504",
+       "role": "หลัก",
+       "aliases": [
+        "EN 50504"
+       ]
+      },
+      {
+       "raw": "BS EN 60974-1: 2012",
+       "key": "BS EN 60974-1",
+       "family": "BS EN 60974",
+       "role": "หลัก",
+       "aliases": [
+        "EN 60974-1"
+       ]
+      },
+      {
+       "raw": "IEC 60974-1: 2012 | IEC 60974-1: 2018+A1: 2019 | IEC 60974-1: 2021",
+       "key": "IEC 60974-1",
+       "family": "IEC 60974",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN IEC 60974-1: 2018+A1: 2019 | BS EN IEC 60974-1: 2022+\nA11: 2022",
+       "key": "BS EN IEC 60974-1",
+       "family": "BS EN IEC 60974",
+       "role": "หลัก",
+       "aliases": [
+        "EN IEC 60974-1",
+        "IEC 60974-1"
+       ]
+      },
+      {
+       "raw": "BS EN IEC 60974-14: 2018",
+       "key": "BS EN IEC 60974-14",
+       "family": "BS EN IEC 60974",
+       "role": "หลัก",
+       "aliases": [
+        "EN IEC 60974-14",
+        "IEC 60974-14"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 50504",
+     "family": "BS EN 50504",
+     "role": "หลัก",
+     "aliases": [
+      "EN 50504"
+     ]
+    },
+    {
+     "key": "BS EN 60974-1",
+     "family": "BS EN 60974",
+     "role": "หลัก",
+     "aliases": [
+      "EN 60974-1"
+     ]
+    },
+    {
+     "key": "IEC 60974-1",
+     "family": "IEC 60974",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN IEC 60974-1",
+     "family": "BS EN IEC 60974",
+     "role": "หลัก",
+     "aliases": [
+      "EN IEC 60974-1",
+      "IEC 60974-1"
+     ]
+    },
+    {
+     "key": "BS EN IEC 60974-14",
+     "family": "BS EN IEC 60974",
+     "role": "หลัก",
+     "aliases": [
+      "EN IEC 60974-14",
+      "IEC 60974-14"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Ultrasonic examination\nEquipment for\nNon-destructive testing",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Characterization and verification\nof ultrasonic examination\nequipment",
+     "method": "- BS EN 12668-1: 2010\n(Group 2 tests)\n- ISO 22232-1: 2020\n(Group 2 tests)",
+     "standards": [
+      {
+       "raw": "BS EN 12668-1: 2010",
+       "key": "BS EN 12668-1",
+       "family": "BS EN 12668",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12668-1"
+       ]
+      },
+      {
+       "raw": "ISO 22232-1: 2020",
+       "key": "ISO 22232-1",
+       "family": "ISO 22232",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 12668-1",
+     "family": "BS EN 12668",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12668-1"
+     ]
+    },
+    {
+     "key": "ISO 22232-1",
+     "family": "ISO 22232",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

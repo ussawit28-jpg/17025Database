@@ -1,0 +1,102 @@
+{
+ "id": 153,
+ "type": "testing",
+ "accreditation_no": "1171",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_026/hUuTAQk58z-date_time20220119_090156.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_026/hUuTAQk58z-date_time20220119_090156.pdf",
+  "sha256": "62e38c58f2b379e3970492be0e1c51f734c1cd8cd33a22548b324865dced6dc5",
+  "bytes": 67588
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0088",
+  "accreditation_no": "1171",
+  "issue_no": "1",
+  "valid_from": "28 ธันวาคม พ.ศ. 2564",
+  "valid_to": "27 ธันวาคม พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Electronic Components\n(All optoelectronic diodes,\nmodules and integrated\nmodules)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Vibration test\n(Condition A)",
+     "method": "- GR-468-CORE, Issue 2, September\n2004 in item 3.3.1.1.2 Vibration,\nTable 4-3 and MIL-STD-883-2\nMETHOD 2007.3 : 1998",
+     "standards": [
+      {
+       "raw": "GR-468-CORE",
+       "key": "Telcordia GR-468-CORE",
+       "family": "Telcordia GR-468-CORE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MIL-STD-883-2",
+       "key": "MIL-STD-883-2",
+       "family": "MIL-STD-883",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "Telcordia GR-468-CORE",
+     "family": "Telcordia GR-468-CORE",
+     "role": "หลัก"
+    },
+    {
+     "key": "MIL-STD-883-2",
+     "family": "MIL-STD-883",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Transportation Vibration\nPackaged Equipment for\nElectronic Products and\nComponents",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Vibration test\n(Random)",
+     "method": "- GR-63-CORE, Issue 5, December\n2017 in item 5.4.3 Transportation\nVibration Packaged Equipment,\nTable 5-13 and ETSI EN 300 019-\n2-2 V2.2.1 (2012-01)",
+     "standards": [
+      {
+       "raw": "GR-63-CORE",
+       "key": "Telcordia GR-63-CORE",
+       "family": "Telcordia GR-63-CORE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ETSI EN 300 019",
+       "key": "ETSI 300 019",
+       "family": "ETSI 300 019",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "Telcordia GR-63-CORE",
+     "family": "Telcordia GR-63-CORE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ETSI 300 019",
+     "family": "ETSI 300 019",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

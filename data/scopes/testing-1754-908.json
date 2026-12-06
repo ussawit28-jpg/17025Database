@@ -1,0 +1,492 @@
+{
+ "id": 908,
+ "type": "testing",
+ "accreditation_no": "1754",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-903/ymfJ9f7uq0-date_time20260924_040912.pdf/903.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-903/ymfJ9f7uq0-date_time20260924_040912.pdf/903.pdf",
+  "sha256": "06e367a001f04657ac9153be52df74dbc3e4b83ebad1034db38bdfde3e51b30b",
+  "bytes": 274931
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 10,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0120",
+  "accreditation_no": "1754",
+  "issue_no": "1",
+  "valid_from": "29 มีนาคม พ.ศ. 2567",
+  "valid_to": "28 มีนาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ท่อเหล็กกล้าคาร์บอนสำหรับงาน\nโครงสร้างทั่วไป\n(Carbon steel tubes for general\nstructure)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n- ความเค้นคราก\n(Yield strength)\n- ความยืด\n(Elongation)\nช่วงแรง 2 kN ถึง 500 kN\n(Load 2 kN to 500 kN)",
+     "method": "- มอก. 107 - 2561 อ้างถึง\nมอก. 2172 เล่ม 1 - 2556\n(TIS 107 - 2561 (2018) refer to\nTIS 2172 part 1 – 2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 107 - 2561 | TIS 107 - 2561 (2018)",
+       "key": "TIS 107",
+       "family": "TIS 107",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1 - 2556 | TIS 2172 part 1 – 2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)\n• คาร์บอน\n0.006% ถึง 1.05% โดยน้ำหนัก\n(Carbon 0.006% to 1.05% by weight)\n• ซิลิคอน\n0.007 1% ถึง 1.121% โดยน้ำหนัก\n(Silicon 0.007 1% to 1.121% by weight)\n• แมงกานีส\n0.144% ถึง 1.99% โดยน้ำหนัก\n(Manganese 0.144% to 1.99% by weight)",
+     "method": "- มอก. 107 - 2561 อ้างถึง\nJIS G 1253 : 2002\n(Amendment 1 : 2013)\n(TIS 107 – 2561 (2018) refer to\nJIS G 1253 : 2002 Amendment 1 : 2013)",
+     "standards": [
+      {
+       "raw": "มอก. 107 - 2561 | TIS 107 – 2561 (2018)",
+       "key": "TIS 107",
+       "family": "TIS 107",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 107",
+     "family": "TIS 107",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ท่อเหล็กกล้าคาร์บอนสำหรับงาน\nโครงสร้างทั่วไป (Carbon steel tubes for general\nstructure)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)\n• ฟอสฟอรัส\n0.005 2% ถึง 0.061 1% โดย\nน้ำหนัก\n(Phosphorous 0.005 2% to 0.061 1%\nby weight)\n• กำมะถัน\n0.003 8% ถึง 0.043% โดย\nน้ำหนัก\n(Sulfur 0.003 8% to 0.043% by weight)",
+     "method": "- มอก. 107 - 2561 อ้างถึง\nJIS G 1253 : 2002\n(Amendment 1 : 2013)\n(TIS 107 – 2561 (2018) refer to\nJIS G 1253 : 2002 Amendment 1 : 2013",
+     "standards": [
+      {
+       "raw": "มอก. 107 - 2561 | TIS 107 – 2561 (2018)",
+       "key": "TIS 107",
+       "family": "TIS 107",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n- ความเค้นคราก\n(Yield strength)\n- ความยืด\n(Elongation)\nช่วงแรง 2 kN ถึง 500 kN\n(Load 2 kN to 500 kN)",
+     "method": "- มอก. 1228 - 2561 อ้างถึง\nมอก. 2172 เล่ม 1 – 2556\n(TIS 1228 – 2561 (2018) refer to\nTIS 2172 part 1 – 2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 1228 - 2561 | TIS 1228 – 2561 (2018)",
+       "key": "TIS 1228",
+       "family": "TIS 1228",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1 – 2556 | TIS 2172 part 1 – 2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 107",
+     "family": "TIS 107",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 1228",
+     "family": "TIS 1228",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กโครงสร้างรูปพรรณขึ้นรูปเย็น\n(Cold formed structural steel\nsections)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)\n• คาร์บอน\n0.006% ถึง 1.05% โดยน้ำหนัก\n(Carbon 0.006% to 1.05% by weight)\n• แมงกานีส\n0.144% ถึง 1.99% โดยน้ำหนัก\n(Manganese 0.144% to 1.99% by\nweight)\n• ฟอสฟอรัส\n0.005 2% ถึง 0.061 1% โดย\nน้ำหนัก\n(Phosphorous 0.005 2% to 0.061 1%\nby weight)\n• กำมะถัน\n0.003 8% ถึง 0.043% โดย\nน้ำหนัก\n(Sulfur 0.003 8% to 0.043% by weight)",
+     "method": "- มอก. 1228 - 2561 อ้างถึง\nJIS G 1253 : 2002\n(Amendment 1 : 2013)\n(TIS 1228 - 2561 (2018) reference to\nJIS G 1253 : 2002 Amendment 1 : 2013)",
+     "standards": [
+      {
+       "raw": "มอก. 1228 - 2561 | TIS 1228 - 2561 (2018)",
+       "key": "TIS 1228",
+       "family": "TIS 1228",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253 : 2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1228",
+     "family": "TIS 1228",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. วัสดุโลหะ\n(Carbon and low-alloy steel)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n- ความเค้นคราก\n(Yield strength)\n- ความยืด\n(Elongation)\nช่วงแรง 2 kN ถึง 500 kN\n(Load 2 kN to 500 kN)",
+     "method": "- มอก. 2172 เล่ม 1 - 2556\n(TIS 2172 part 1 – 2556 (2013))\n- ASTM A370 – 23\n- ASTM E8/E8M – 22\n- BS EN ISO 6892 - 1 : 2019\n- ISO 6892 : 2019\n- JIS Z 2241 : 2022\n- WI-6.4-02-30 base on\nJIS Z 2241 : 2022,\nASTM A370 - 23\nand TIS 2172 part 1 - 2556",
+     "standards": [
+      {
+       "raw": "มอก. 2172 เล่ม 1 - 2556 | TIS 2172 part 1 – 2556 (2013) | TIS 2172 part 1 - 2556",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 6892",
+       "key": "BS EN ISO 6892",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892",
+        "ISO 6892"
+       ]
+      },
+      {
+       "raw": "ISO 6892 : 2019",
+       "key": "ISO 6892",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241 : 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "WI-6",
+       "key": "IN-HOUSE WI-6",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- การดัดโค้ง\nหัวกดขนาด 6 8 10 16 20 และ 36 มม.\n(Bending test\nmandrel sizes 6 8 10 16 20 and 36 mm)",
+     "method": "- มอก. 244 เล่ม 11 ถึง 12 - 2525\n(TIS 244 part 11 to 12 - 2525 (1982))\n- มอก. 2173 - 2564\n(TIS 2173 – 2564 (2021))\n- AS 2505.1 - 2004\n- ASTM E290 - 22\n- ISO 7438 : 2020\n- JIS Z 2248 : 2022",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 11 | TIS 244 part 11",
+       "key": "TIS 244-11",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2173 - 2564 | TIS 2173 – 2564 (2021)",
+       "key": "TIS 2173",
+       "family": "TIS 2173",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 2505.1 - 2004",
+       "key": "AS 2505.1",
+       "family": "AS 2505.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E290",
+       "key": "ASTM E290",
+       "family": "ASTM E290",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 7438 : 2020",
+       "key": "ISO 7438",
+       "family": "ISO 7438",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2248 : 2022",
+       "key": "JIS Z2248",
+       "family": "JIS Z2248",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 6892",
+     "family": "BS EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6892",
+      "ISO 6892"
+     ]
+    },
+    {
+     "key": "ISO 6892",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-6",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-11",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2173",
+     "family": "TIS 2173",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2505.1",
+     "family": "AS 2505.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E290",
+     "family": "ASTM E290",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7438",
+     "family": "ISO 7438",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2248",
+     "family": "JIS Z2248",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. วัสดุโลหะ (Carbon and low-alloy steel)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition)\n• คาร์บอน\n0.006% ถึง 1.05% โดยน้ำหนัก\n(Carbon 0.006% to 1.05% by weight)\n• ซิลิคอน\n0.007 1% ถึง 1.121% โดยน้ำหนัก\n(Silicon 0.007 1% to 1.121% by weight)\n• แมงกานีส\n0.144% ถึง 1.99% โดยน้ำหนัก\n(Manganese 0.144% to 1.99% by weight)\n• ฟอสฟอรัส\n0.005 2% ถึง 0.061 1% โดยน้ำหนัก\n(Phosphorous 0.005 2% to 0.061 1% by\nweight))\n• กำมะถัน\n0.003 8% ถึง 0.043% โดยน้ำหนัก\n(Sulfur 0.003 8% to 0.043% by weight)\n• ทองแดง\n0.001 3% ถึง 0.427% โดยน้ำหนัก\n(Copper 0.001 3% to 0.427% by weight)\n• นิกเกิล\n0.019 6% ถึง 4.13% โดยน้ำหนัก\n(Nickel 0.019 6% to 4.13% by weight)\n• โครเมียม\n0.016 6% ถึง 2.001% โดยน้ำหนัก\n(Chromium 0.016 6% to 2.001% by weight)",
+     "method": "- JIS G 1253 : 2002\n(Amendment 1 : 2013)",
+     "standards": [
+      {
+       "raw": "JIS G 1253 : 2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)\n• โมลิบดีนัม\n0.005% ถึง 0.599% โดยน้ำหนัก\n(Molybdenum 0.005% to 0.599% by weight)\n• วาเนเดียม\n0.008% ถึง 0.201 0% โดยน้ำหนัก\n(Vanadium 0.008% to 0.201 0% by weight)\n• อลูมิเนียม\n0.013% ถึง 0.070 6% โดยน้ำหนัก\n(Aluminum 0.013% to 0.070 6% by weight)\n• ไนโอเบียม\n0.017 4% ถึง 0.069 2% โดยน้ำหนัก\n(Niobium 0.017 4% to 0.069 2% by weight)\n• ไทเทเนียม\n0.005 5% ถึง 0.173% โดยน้ำหนัก\n(Titanium 0.005 5% to 0.173% by weight)",
+     "method": "- JIS G 1253 : 2002\n(Amendment 1 : 2013)",
+     "standards": [
+      {
+       "raw": "JIS G 1253 : 2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)\n• คาร์บอน\n0.024 9% ถึง 0.750% โดยน้ำหนัก\n(Carbon 0.024 9% to 0.750% by weight)\n• ซิลิคอน\n0.059 5% ถึง 1.18% โดยน้ำหนัก\n(Silicon 0.059 5% to 1.18% by weight)\n• แมงกานีส\n0.067% ถึง 1.677%\n(Manganese 0.067% to 1.677% by weight)\n• ฟอสฟอรัส\n0.009 1% ถึง 0.061 1% โดยน้ำหนัก\n(Phosphorous 0.009 1% to 0.061 1% by weight)\n• กำมะถัน\n0.002 4% ถึง 0.043% โดยน้ำหนัก\n(Sulfur 0.002 4% to 0.043% by weight)\n• ทองแดง\n0.007 7% ถึง 0.427% โดยน้ำหนัก\n(Copper 0.007 7% to 0.427% by weight)\n• นิกเกิล\n0.011 5% ถึง 4.13% โดยน้ำหนัก\n(Nickel 0.011 5% to 4.13% by weight)\n• โครเมียม\n0.016 6% ถึง 3.03% โดยน้ำหนัก\n(Chromium 0.016 6% to 3.03% by weight)",
+     "method": "- ASTM E415 – 21",
+     "standards": [
+      {
+       "raw": "ASTM E415",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- ส่วนประกอบทางเคมี (ต่อ)\n(Chemical composition) (Cont.)\n• โมลิบดีนัม\n0.088% ถึง 0.98% โดยน้ำหนัก\n(Molybdenum 0.088% to 0.98% by weight)\n• วาเนเดียม\n0.004 0% ถึง 0.201 0% โดยน้ำหนัก\n(Vanadium 0.004 0% to 0.201 0% by weight)\n• อลูมิเนียม\n0.009 8% ถึง 0.070 6% โดยน้ำหนัก\n(Aluminum 0.009 8% to 0.070 6% by weight)\n• ไนโอเบียม\n0.004 0% ถึง 0.100% โดยน้ำหนัก\n(Niobium 0.004 0% to 0.100% by weight)\n• ไทเทเนียม\n0.005 5% ถึง 0.173% โดยน้ำหนัก\n(Titanium 0.005 5% to 0.173% by weight)",
+     "method": "- ASTM E415 – 21",
+     "standards": [
+      {
+       "raw": "ASTM E415",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. ท่อเหล็กกล้าคาร์บอนสำหรับงาน\nโครงสร้างทั่วไป\n(Carbon steel tubes for general\nstructure)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- เส้นผ่านศูนย์กลางภายนอก\n(Outside Diameter)\n- ความหนา\n(Thickness)\n- มวลต่อเมตร\n(Unit mass)\n- ความยาว\n(Length)\n- ความโก่ง\n(Unstraightness)\n- ความได้ฉากของด้านประชิด\n(Angularity)\n- ความโค้งหรือความเว้าส่วนราบ\n(Unevenness)\n- ส่วนโค้งของมุม\n(Corner dimension)\n- ลักษณะทั่วไป\n(Appearance)\n- เครื่องหมายและฉลาก\n(Mark and label)",
+     "method": "- มอก. 107 – 2561\n(TIS 107 – 2561)",
+     "standards": [
+      {
+       "raw": "มอก. 107 – 2561 | TIS 107 – 2561",
+       "key": "TIS 107",
+       "family": "TIS 107",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 107",
+     "family": "TIS 107",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. เหล็กโครงสร้างรูปพรรณขึ้นรูปเย็น\n(Cold formed structural steel\nsections)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- ขนาด\n(Dimension)\n- ความหนา\n(Thickness)\n- มวลต่อเมตร\n(Unit mass)\n- ความยาว\n(Length)\n- ความโก่ง\n(Unstraightness)\n- ความได้ฉากของด้านประชิด\n(Angularity)\n- ความโค้งหรือความเว้าส่วนราบ\n(Unevenness)\n- ส่วนโค้งของมุม\n(Corner dimension)\n- ลักษณะทั่วไป\n(Appearance)\n- เครื่องหมายและฉลาก\n(Mark and label)",
+     "method": "- มอก. 1228 – 2561\n(TIS 1228 – 2561)",
+     "standards": [
+      {
+       "raw": "มอก. 1228 – 2561 | TIS 1228 – 2561",
+       "key": "TIS 1228",
+       "family": "TIS 1228",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1228",
+     "family": "TIS 1228",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": 20,
+ "type": "testing",
+ "accreditation_no": "1652",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-127/atvMve59sA-date_time20250903_080907.pdf/scope_EGA Issue.01.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-127/atvMve59sA-date_time20250903_080907.pdf/scope_EGA Issue.01.pdf",
+  "sha256": "605525410390f7ff3418e8f974ecd3c66d449d41019de38ea93d9d1606e80728",
+  "bytes": 48568
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0027",
+  "accreditation_no": "1652",
+  "issue_no": "1",
+  "valid_from": "31 สิงหาคม พ.ศ. 2564",
+  "valid_to": "30 สิงหาคม พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้ากำลังแบบ\nน้ำมันแรงดันไฟฟ้าสูงสุดไม่เกิน\n550 kV\n- หม้อแปลง 1 เฟส ขนาดพิกัด\nกำลังตั้งแต่ 1 kVA ถึง 333.33\nMVA\n- หม้อแปลง 3 เฟส ขนาดพิกัด\nกำลังตั้งแต่ 5 kVA ถึง 300\nMVA\n(Power transformer : Oil immerged\nup to 550 kV\n- 1 kVA to 333.33 MVA 1 phase\n- 5 kVA to 300 MVA 3 phase)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การวัดความต้านทานของขดลวด\n(Winding resistance measurement)\n- การวัดอัตราส่วนแรงดันและการตรวจสอบ\nการกระจัดเฟส\n(Ratio test and phase displacement\nmeasurement)\n- Measurement of d.c. insulation\nresistance",
+     "method": "- มอก. 384-2543\n(TIS 384-2543 (2000))\n- IEC 60076-1 Edition 3.0\n2011-04\n- IEC 60076-1 Edition 3.0\n2011-04",
+     "standards": [
+      {
+       "raw": "มอก. 384-2543 | TIS 384-2543 (2000)",
+       "key": "TIS 384",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-1 Edition 3.0\n2011-04",
+       "key": "IEC 60076-1",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-1",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

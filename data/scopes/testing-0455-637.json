@@ -1,0 +1,93 @@
+{
+ "id": 637,
+ "type": "testing",
+ "accreditation_no": "0455",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-300/ob30KuaJkq-date_time20251209_101235.pdf/0455.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-300/ob30KuaJkq-date_time20251209_101235.pdf/0455.pdf",
+  "sha256": "1733edd4c5022bd4febc2e956f3a27d9dac2aa3f520557365ec7a6d0fc866d0e",
+  "bytes": 81930
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0211",
+  "accreditation_no": "0455",
+  "issue_no": "2",
+  "valid_from": "20 มีนาคม พ.ศ. 2566",
+  "valid_to": "13 กุมภาพันธ์ พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "1. ปุ๋ยเคมี\n(chemical fertilizers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Total nitrogen\n5 % by weight to 50 % by weight",
+     "method": "- WI-LAB-001 based on AOAC\n955.04: 2012",
+     "standards": [
+      {
+       "raw": "WI-LAB-001",
+       "key": "IN-HOUSE WI-LAB-001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC\n955.04: 2012",
+       "key": "AOAC 955.04",
+       "family": "AOAC 955.04",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Total phosphorus (as P2O5)\n5 % by weight to 50 % by weight",
+     "method": "- WI-LAB-004 based on AOAC\n958.01: 2012",
+     "standards": [
+      {
+       "raw": "WI-LAB-004",
+       "key": "IN-HOUSE WI-LAB-004",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC\n958.01: 2012",
+       "key": "AOAC 958.01",
+       "family": "AOAC 958.01",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-LAB-001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 955.04",
+     "family": "AOAC 955.04",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE WI-LAB-004",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 958.01",
+     "family": "AOAC 958.01",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

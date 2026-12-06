@@ -1,0 +1,162 @@
+{
+ "id": 1124,
+ "type": "calibration",
+ "accreditation_no": "0527",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-202/TRU9yX2Jri-date_time20260525_100521..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-202/TRU9yX2Jri-date_time20260525_100521..pdf",
+  "sha256": "279dcbee0ba7cc45d4aec74909c7b395aaeeb2a5cacc459962ce7389e9598de7",
+  "bytes": 143860
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0031",
+  "accreditation_no": "0527",
+  "issue_no": "1",
+  "valid_from": "30 เมษายน พ.ศ. 2569",
+  "valid_to": "29 เมษายน พ.ศ. 2574",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "แรง (Force)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Universal Testing Machine\n(Increasing only)\nCompression\n1 N to 100 N\n> 100 N to 2 kN\n> 2 kN to 247 kN\nTension\n1 N to 100 N\n> 100 N to 2 kN\n> 2 kN to 247 kN\nVerification of Displacement\n1 mm to 2.5 mm\n> 2.5 mm to 50 mm\n> 50 mm to 1 000 mm\nVerification of Speed\n0.1 mm/min to 500 mm/min",
+     "cmc": "0.26 %\n0.59 %\n029 %\n0.26 %\n0.21 %\n0.26 %\n1.3 %\n0.36 %\n0.21 %\n0.35 %",
+     "method": "ISO 7500-1:2018\nASTM E2309/E2309M-20\nASTM E2658-15",
+     "lines": [
+      [
+       "Universal Testing Machine",
+       "",
+       ""
+      ],
+      [
+       "(Increasing only)",
+       "",
+       "ISO 7500-1:2018"
+      ],
+      [
+       "Compression",
+       "",
+       ""
+      ],
+      [
+       "1 N to 100 N",
+       "0.26 %",
+       ""
+      ],
+      [
+       "> 100 N to 2 kN",
+       "0.59 %",
+       ""
+      ],
+      [
+       "> 2 kN to 247 kN",
+       "029 %",
+       ""
+      ],
+      [
+       "Tension",
+       "",
+       ""
+      ],
+      [
+       "1 N to 100 N",
+       "0.26 %",
+       ""
+      ],
+      [
+       "> 100 N to 2 kN",
+       "0.21 %",
+       ""
+      ],
+      [
+       "> 2 kN to 247 kN",
+       "0.26 %",
+       ""
+      ],
+      [
+       "Verification of Displacement",
+       "",
+       "ASTM E2309/E2309M-20"
+      ],
+      [
+       "1 mm to 2.5 mm",
+       "1.3 %",
+       ""
+      ],
+      [
+       "> 2.5 mm to 50 mm",
+       "0.36 %",
+       ""
+      ],
+      [
+       "> 50 mm to 1 000 mm",
+       "0.21 %",
+       ""
+      ],
+      [
+       "Verification of Speed",
+       "",
+       "ASTM E2658-15"
+      ],
+      [
+       "0.1 mm/min to 500 mm/min",
+       "0.35 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 7500-1:2018",
+       "key": "ISO 7500-1",
+       "family": "ISO 7500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E2309/E2309M-20",
+       "key": "ASTM E2309",
+       "family": "ASTM E2309",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E2658-15",
+       "key": "ASTM E2658",
+       "family": "ASTM E2658",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 7500-1",
+     "family": "ISO 7500",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E2309",
+     "family": "ASTM E2309",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E2658",
+     "family": "ASTM E2658",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

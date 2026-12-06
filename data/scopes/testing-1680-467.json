@@ -1,0 +1,751 @@
+{
+ "id": 467,
+ "type": "testing",
+ "accreditation_no": "1680",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_302/0IYO7JCqGB-date_time20260910_090942.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_302/0IYO7JCqGB-date_time20260910_090942.pdf",
+  "sha256": "6467f66a605f7d32629347672aa4bc0b0f96257c562f7e972d4c3ddd5dbfa46a",
+  "bytes": 269048
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 21,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0056",
+  "accreditation_no": "1680",
+  "issue_no": "3",
+  "valid_from": "24 สิงหาคม พ.ศ. 2569",
+  "valid_to": "24 ตุลาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "1. Water",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Chloride\n5.0 mg/L to 1 000 mg/L\n- Total hardness\n5 mg/L to 1 000 mg/L\n(Expressed as CaCO3)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500-Cl- D\n- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2340 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500-Cl- D",
+       "key": "APHA 4500CLD",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2340 C",
+       "key": "APHA 2340C",
+       "family": "APHA 2340",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Total solids\n10 mg/L to 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 B",
+       "key": "APHA 2540B",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500CLD",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2340C",
+     "family": "APHA 2340",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540B",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "2. Wastewater",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Total dissolved solids\n5 mg/L to 1 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total suspended solids\n5 mg/L to 1 000 mg/",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Biochemical oxygen demand\n(BOD)\n2.0 mg/L to 210 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5210 B. and part\n4500 O G",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5210 B",
+       "key": "APHA 5210B",
+       "family": "APHA 5210",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Chemical oxygen demand\n(COD)\n5 mg/L to 50 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5220 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5220 B",
+       "key": "APHA 5220B",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Chemical oxygen demand\n(COD)\n40 mg/L to 500 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5220 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5220 C",
+       "key": "APHA 5220C",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Oil and grease\n2.0 mg/L to 100.0 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5520 B.",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5520 B",
+       "key": "APHA 5520B",
+       "family": "APHA 5520",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5210B",
+     "family": "APHA 5210",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5220B",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5220C",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5520B",
+     "family": "APHA 5520",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "3. Water and wastewater",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Conductivity\n150 µS/cm to 110 000 µS/cm",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2510 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2510 B",
+       "key": "APHA 2510B",
+       "family": "APHA 2510",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- pH\n4.0 to 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Temperature\n15 ºC to 50 ºC",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2550 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2550 B",
+       "key": "APHA 2550B",
+       "family": "APHA 2550",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2510B",
+     "family": "APHA 2510",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2550B",
+     "family": "APHA 2550",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "4. Stack",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Particulate matte)\n2 mg/m3 to 2 000 mg/m3\n(Actual O2)\n2 mg/m3 to 3 100 mg/m3\n(7% O2)",
+     "method": "- US EPA Method 5,\nDetermination of Particulate\nMatter Emission From\nStationary Sources,\n7th December 2020",
+     "standards": [
+      {
+       "raw": "US EPA Method 5",
+       "key": "US EPA 5",
+       "family": "US EPA 5",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Sulfur dioxide\n3.4 mg/m3 to 120 mg/m3\n1.3 ppm to 45 ppm\n(Actual O2)\n3.4 mg/m3 to 180 mg/m3\n1.3 ppm to 70 ppm\n(7% O2)",
+     "method": "- US EPA Method 6,\nDetermination of Sulfur\nDioxide Emission From\nStationary Sources,\n3rd August 2017\n- US EPA Method 8,\nDetermination of Sulfuric\nAcid and Sulfur Dioxide\nEmission From Stationary\nSources, 14th January 2019",
+     "standards": [
+      {
+       "raw": "US EPA Method 6",
+       "key": "US EPA 6",
+       "family": "US EPA 6",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US EPA Method 8",
+       "key": "US EPA 8",
+       "family": "US EPA 8",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Oxides of Nitrogen\n2.0 mg/m3 to 400 mg/m3\n1.0 ppm to 213 ppm\n(Actual O2)\n2.0 mg/m3 to 600 mg/m3\n1.0 ppm to 300 ppm\n(7% O2)",
+     "method": "- US EPA Method 7,\nDetermination of Nitrogen\nOxide Emissions From\nStationary Sources,\n14th January 2019",
+     "standards": [
+      {
+       "raw": "US EPA Method 7",
+       "key": "US EPA 7",
+       "family": "US EPA 7",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "US EPA 5",
+     "family": "US EPA 5",
+     "role": "หลัก"
+    },
+    {
+     "key": "US EPA 6",
+     "family": "US EPA 6",
+     "role": "หลัก"
+    },
+    {
+     "key": "US EPA 8",
+     "family": "US EPA 8",
+     "role": "หลัก"
+    },
+    {
+     "key": "US EPA 7",
+     "family": "US EPA 7",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "5. Ambient",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Total suspended particulate\n≤100 µm\n2 µg/m3 to 750 µg/m3",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR chapter\npart 50 appendix B,\nReference Method For the\nDetermination of Suspended\nParticulate Matter in the\nAtmosphere. (High- Volume\nMethod) (1st July 2018)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "US EPA, Code of Federal\nRegulations, 40 CFR chapter\npart 50 appendix B,\nReference Method For the\nDetermination of Suspended\nParticulate Matter in the\nAtmosphere. (High- Volume\nMethod) (1st July 2018)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Particulate matter ≤10 µm\n2 µg /m3 to 300 µg/m3",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR chapter\npart 50 appendix J,\nReference Method For the\nDetermination of Particulate\nMatter As PM-10 in the\nAtmosphere. (1st July 2018)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "US EPA, Code of Federal\nRegulations, 40 CFR chapter\npart 50 appendix J,\nReference Method For the\nDetermination of Particulate\nMatter As PM-10 in the\nAtmosphere. (1st July 2018)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Particulate matter ≤2.5 µm\n2 µg/m3 to 200 µg/m3",
+     "method": "- US EPA, Code of Federal\nRegulations, 40 CFR chapter\npart 50 appendix L,\nReference Method For the\nDetermination of Particulate\nMatter As PM 2.5 in the\nAtmosphere. (1st July 2018)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "US EPA, Code of Federal\nRegulations, 40 CFR chapter\npart 50 appendix L,\nReference Method For the\nDetermination of Particulate\nMatter As PM 2.5 in the\nAtmosphere. (1st July 2018)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "6. เสียงในสิ่งแวดล้อม\n(environmental noise)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- ระดับเสียง\n(Sound level)",
+     "method": "- ISO 1996-1 : 2016\n- ISO 1996-2 : 2017",
+     "standards": [
+      {
+       "raw": "ISO 1996-1 : 2016",
+       "key": "ISO 1996-1",
+       "family": "ISO 1996",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1996-2 : 2017",
+       "key": "ISO 1996-2",
+       "family": "ISO 1996",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1996-1",
+     "family": "ISO 1996",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1996-2",
+     "family": "ISO 1996",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "6. เสียงในสิ่งแวดล้อม\n(environmental noise)\n- ระดับเสียงที่เกิดจากการ\nประกอบกิจการโรงงาน\n(sound level generated from factory\noperation)\n- ระดับเสียงโดยทั่วไป\n(general sound level)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- ระดับเสียง\n(Sound level)\n• ระดับเสียงเฉลี่ย\n(Equivalent continuous sound\npressure level: LAeq,T)\n30.0 dB (A) to\n140.0 dB (A)\n• ระดับเสียงสูงสุด\n(Maximum sound level: LAmax)\n30.0 dB (A) to\n140.0 dB (A)\n• ระดับเสียงต่ำสุด\n(Minimum sound level: LAmin)\n30.0 dB (A) to\n140.0 dB (A)\n• ระดับเสียงเปอร์เซ็นต์ไทล์ที่ N\n(Percentile sound level: LAN)\n30.0 dB (A) to\n140.0 dB (A)",
+     "method": "- ประกาศกระทรวงทรัพยากร ธรรมชาติ\nและสิ่งแวดล้อม เรื่อง กำหนด\nมาตรฐานควบคุมระดับเสียง และความ\nสั่นสะเทือนจาก การทำเหมืองหิน\nลงวันที่ 29 ธันวาคม พ.ศ. 2548\n(Notification of the Ministry of Natural\nResources and\nEnvironment on the Determination of\nStandards for Controlling Noise Levels and\nVibration from Stone\nQuarrying, dated December 29, B.E. 2548\n(2005))\n- ประกาศคณะกรรมการสิ่งแวดล้อม\nแห่งชาติ ฉบับที่ 15 (พ.ศ. 2540) เรื่อง\nกำหนดมาตรฐานระดับเสียงโดยทั่วไป\nลงวันที่ 3 เมษายน พ.ศ. 2540 และ\nประกาศกรมควบคุมมลพิษ เรื่อง\nการคำนวณค่าระดับเสียง ลงวันที่\n25 พฤศจิกายน 2540\n(Notification of National Environmental\nBoard No. 15 (B.E. 2540 (1997)) on the\nDetermination of General Sound Level\nStandards, dated April 3, B.E. 2540 (1997)\nand Notification of the Pollution Control\nDepartment on the Calculation of Sound\nLevels, dated November 25, B.E. 2540\n(1997))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกระทรวงทรัพยากร ธรรมชาติ\nและสิ่งแวดล้อม เรื่อง กำหนด\nมาตรฐานควบคุมระดับเสียง และความ\nสั่นสะเทือนจาก การทำเหมืองหิน\nลงวันที่ 29 ธันวาคม พ.ศ. 2548\n(Notification of the Ministry of Natural\nResources and\nEnvironment on the Determination of\nStandards for Controlling Noise Levels and\nVibration from Stone\nQuarrying, dated December 29, B.E. 2548\n(2005))",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศคณะกรรมการสิ่งแวดล้อม\nแห่งชาติ ฉบับที่ 15 (พ.ศ. 2540) เรื่อง\nกำหนดมาตรฐานระดับเสียงโดยทั่วไป\nลงวันที่ 3 เมษายน พ.ศ. 2540 และ\nประกาศกรมควบคุมมลพิษ เรื่อง\nการคำนวณค่าระดับเสียง ลงวันที่\n25 พฤศจิกายน 2540\n(Notification of National Environmental\nBoard No. 15 (B.E. 2540 (1997)) on the\nDetermination of General Sound Level\nStandards, dated April 3, B.E. 2540 (1997)\nand Notification of the Pollution Control\nDepartment on the Calculation of Sound\nLevels, dated November 25, B.E. 2540\n(1997))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "6. เสียงในสิ่งแวดล้อม (environmental noise)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- ระดับเสียงรบกวน\n(Noise level)\n• ระดับเสียงพื้นฐานหรือระดับ",
+     "method": "- ISO 1996-1 : 2016\n- ISO 1996-2 : 2017",
+     "standards": [
+      {
+       "raw": "ISO 1996-1 : 2016",
+       "key": "ISO 1996-1",
+       "family": "ISO 1996",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1996-2 : 2017",
+       "key": "ISO 1996-2",
+       "family": "ISO 1996",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1996-1",
+     "family": "ISO 1996",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1996-2",
+     "family": "ISO 1996",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "6. เสียงในสิ่งแวดล้อม (environmental noise) - ระดับเสียงที่เกิดจากการ\nประกอบกิจการโรงงาน\n(sound level generated from factory\noperation)\n- ระดับเสียงโดยทั่วไป\n(general sound level)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- ระดับเสียงรบกวน\n(Noise level)\n• ระดับเสียงพื้นฐานหรือระดับเสียง\nเปอร์เซ็นต์ไทล์ที่ 90\n(Background noise level: L90)\n30.0 dB (A) to 140.0 dB (A)\n• ระดับเสียงขณะมีการรบกวน\n(Specific noise level : LAeq,T)\n30.0 dB (A) to 140.0 dB (A)\n• ระดับเสียงขณะไม่มีการรบกวน\n(Residual noise level : LAeq,T)\n30.0 dB (A) to 140.0 dB (A)\n• ระดับการรบกวน\n(Noise level)\n2.0 dB (A) to 40.0 dB (A)",
+     "method": "- ประกาศคณะกรรมการ\nสิ่งแวดล้อมแห่งชาติ ฉบับที่ 29\n(พ.ศ. 2550) เรื่องค่าระดับเสียง\nรบกวน ลงวันที่ 16 สิงหาคม\nพ.ศ. 2550 และประกาศ\nคณะกรรมการควบคุมมลพิษ\nเรื่อง วิธีการตรวจวัดระดับเสียง\nพื้นฐาน ระดับเสียงขณะไม่มีการ\nรบกวน การตรวจวัดและคำนวณ\nระดับเสียงขณะมีการรบกวนการ\nคำนวณค่าระดับการรบกวน และ\nแบบบันทึกการตรวจวัดเสียง\nรบกวน พ.ศ. 2565 ลงวันที่ 11\nพฤศจิกายน พ.ศ. 2565\n(Notification of National Environmental\nBoard No. 29 (B.E. 2550 (2007)) on Noise\nLevel, dated August 16, B.E. 2550 (2007)\nand Notification of the Pollution\nControl Department on the Methods for\nMeasuring Background Sound Level,\nSound Level in the Absence of\nDisturbance, Measurement of Sound\nLevel in the Presence of Disturbance\nand Record Form of Noise\nMeasurement, B.E. 2565 (2022), dated\nNovember 11, B.E. 2565 (2022))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศคณะกรรมการ\nสิ่งแวดล้อมแห่งชาติ ฉบับที่ 29\n(พ.ศ. 2550) เรื่องค่าระดับเสียง\nรบกวน ลงวันที่ 16 สิงหาคม\nพ.ศ. 2550 และประกาศ\nคณะกรรมการควบคุมมลพิษ\nเรื่อง วิธีการตรวจวัดระดับเสียง\nพื้นฐาน ระดับเสียงขณะไม่มีการ\nรบกวน การตรวจวัดและคำนวณ\nระดับเสียงขณะมีการรบกวนการ\nคำนวณค่าระดับการรบกวน และ\nแบบบันทึกการตรวจวัดเสียง\nรบกวน พ.ศ. 2565 ลงวันที่ 11\nพฤศจิกายน พ.ศ. 2565\n(Notification of National Environmental\nBoard No. 29 (B.E. 2550 (2007)) on Noise\nLevel, dated August 16, B.E. 2550 (2007)\nand Notification of the Pollution\nControl Department on the Methods for\nMeasuring Background Sound Level,\nSound Level in the Absence of\nDisturbance, Measurement of Sound\nLevel in the Presence of Disturbance\nand Record Form of Noise\nMeasurement, B.E. 2565 (2022), dated\nNovember 11, B.E. 2565 (2022))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "7. Workplace",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- ฝุ่นทุกขนาด\n(Total dust)\n1.0 mg/m3 to 20.0 mg/m3\n- ฝุ่นขนาดที่สามารถเข้าถึงและสะสม\nในถุงลมของปอดได้\n(Respirable dust)\n0.5 mg/m3 to 10.0 mg/m3",
+     "method": "- NIOSH manual of analytical\nmethod (NMAM), method\n0500, fourth edition,\n15th August 1994\n- NIOSH manual of analytical\nmethod (NMAM), method\n0600, fourth edition,\n15thJanuary 1998",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "NIOSH manual of analytical\nmethod (NMAM), method\n0500, fourth edition,\n15th August 1994",
+       "kind": "description"
+      },
+      {
+       "text": "NIOSH manual of analytical\nmethod (NMAM), method\n0600, fourth edition,\n15thJanuary 1998",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "8. บริเวณปฏิบัติงาน",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- ระดับเสียง",
+     "method": "- ISO 11202:2010",
+     "standards": [
+      {
+       "raw": "ISO 11202:2010",
+       "key": "ISO 11202",
+       "family": "ISO 11202",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 11202",
+     "family": "ISO 11202",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "8. บริเวณปฏิบัติงาน (work station)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- ระดับเสียง\n(Sound level)\n• ระดับเสียงเฉลี่ย\n(Equivalent continuous sound pressure\nlevel: Leq,T)\n30 dB (A) to 140 dB (A)\n• ระดับเสียงสูงสุด\n(Maximum sound level: Lmax)\n30 dB (A) to 140 dB (A)",
+     "method": "- กฎกระทรวง กำหนดมาตรฐาน\nในการบริหาร จัดการ และ\nดำเนินการด้านความปลอดภัย\nอาชีวอนามัย และสภาพแวดล้อม\nในการทำงานเกี่ยวกับความร้อน แสง\nสว่าง และเสียง พ.ศ. 2559 ลงวันที่\n17 ตุลาคม พ.ศ. 2559\n(Ministerial Regulation Prescribing\nStandards for Administration,\nManagement and Implementation of\nOccupational Safety, Health and\nWorking Environment Concerning Heat,\nLight and Noise, B.E. 2559 (2016), dated\nOctober 17, B.E. 2559 (2016))\n- ประกาศกรมสวัสดิการและคุ้มครอง\nแรงงาน เรื่อง หลักเกณฑ์ วิธีการ\nตรวจวัด และการวิเคราะห์สภาวะการ\nทำงานเกี่ยวกับระดับความร้อน แสง\nสว่าง หรือเสียง รวมทั้งระยะเวลาและ\nประเภทกิจการที่ต้องดำเนินการ\nลงวันที่ 12 มีนาคม พ.ศ. 2561\n(Notification of the Department of Labour\nProtection and Welfare on Criteria,\nMethods for Measurement, and Analysis of\nWorking Conditions Relating to Heat, Light\nor Noise Levels Including the Duration and\nTypes of Establishments Required to Carry\nOut the Implementation, dated March 12,\nB.E. 2561 (2018))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "กฎกระทรวง กำหนดมาตรฐาน\nในการบริหาร จัดการ และ\nดำเนินการด้านความปลอดภัย\nอาชีวอนามัย และสภาพแวดล้อม\nในการทำงานเกี่ยวกับความร้อน แสง\nสว่าง และเสียง พ.ศ. 2559 ลงวันที่\n17 ตุลาคม พ.ศ. 2559\n(Ministerial Regulation Prescribing\nStandards for Administration,\nManagement and Implementation of\nOccupational Safety, Health and\nWorking Environment Concerning Heat,\nLight and Noise, B.E. 2559 (2016), dated\nOctober 17, B.E. 2559 (2016))",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศกรมสวัสดิการและคุ้มครอง\nแรงงาน เรื่อง หลักเกณฑ์ วิธีการ\nตรวจวัด และการวิเคราะห์สภาวะการ\nทำงานเกี่ยวกับระดับความร้อน แสง\nสว่าง หรือเสียง รวมทั้งระยะเวลาและ\nประเภทกิจการที่ต้องดำเนินการ\nลงวันที่ 12 มีนาคม พ.ศ. 2561\n(Notification of the Department of Labour\nProtection and Welfare on Criteria,\nMethods for Measurement, and Analysis of\nWorking Conditions Relating to Heat, Light\nor Noise Levels Including the Duration and\nTypes of Establishments Required to Carry\nOut the Implementation, dated March 12,\nB.E. 2561 (2018))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "method": "- ประกาศกรมสวัสดิการและคุ้มครอง",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมสวัสดิการและคุ้มครอง",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "8. บริเวณปฏิบัติงาน (work station)",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- ระดับเสียง\n(Sound level)\n• ระดับเสียงเฉลี่ย\n(Equivalent continuous sound pressure\nlevel: Leq,T)\n30 dB (A) to 140 dB (A)\n• ระดับเสียงสูงสุด\n(Maximum sound level: Lmax)\n30 dB (A) to 140 dB (A)",
+     "method": "แรงงาน เรื่อง หลักเกณฑ์ วิธีการ\nตรวจวัด และการ วิเคราะห์สภาวะ\nการทำงานเกี่ยวกับระดับ ความร้อน\nแสงสว่าง หรือเสียงรวมทั้งระยะเวลา\nและประเภทกิจการที่ต้องดำเนินการ\nฉบับที่ 2 ลงวันที่ 11 มกราคม พ.ศ.\n2565\n(Notification of the Department of Labour\nProtection and Welfare on Criteria,\nMethods for Measurement, and Analysis of\nWorking Conditions Relating to Heat, Light\nor Noise Levels, Including the Duration and\nTypes of Establishments Required to Carry\nOut the Implementation No. 2, dated,\nJanuary 11, 2022))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "แรงงาน เรื่อง หลักเกณฑ์ วิธีการ\nตรวจวัด และการ วิเคราะห์สภาวะ\nการทำงานเกี่ยวกับระดับ ความร้อน\nแสงสว่าง หรือเสียงรวมทั้งระยะเวลา\nและประเภทกิจการที่ต้องดำเนินการ\nฉบับที่ 2 ลงวันที่ 11 มกราคม พ.ศ.\n2565\n(Notification of the Department of Labour\nProtection and Welfare on Criteria,\nMethods for Measurement, and Analysis of\nWorking Conditions Relating to Heat, Light\nor Noise Levels, Including the Duration and\nTypes of Establishments Required to Carry\nOut the Implementation No. 2, dated,\nJanuary 11, 2022))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- ระดับเสียงสะสม\n(Noise dose)\n43 dB (A) to 141 dB (A)",
+     "method": "- OSHA Technical Manual\n(OTM) Section III: Chapter 5\nSound Level & Noise Dose\nMeasurement (August 2013)\n- Occupational Safety &\nHealth Administration.\nU.S. Department of Labor\nRegulation (Standards-29\nCFR) Occupational noise\nexposure -1910.95\n- ประกาศกรมสวัสดิการและ\nคุ้มครองแรงงาน เรื่อง มาตรฐาน\nระดับเสียงที่ยอมให้ลูกจ้างได้รับ\nเฉลี่ยตลอดระยะเวลาการทำงาน\nในแต่ละวัน ลงวันที่ 26 มกราคม\nพ.ศ. 2561\n(Notification of the Department of\nLabour Protection and Welfare on\nPermissible Noise Exposure Standards\nAveraged Over the Working Period of\nEach Day, dated, January 26, B.E. 2561\n(2018))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "OSHA Technical Manual\n(OTM) Section III: Chapter 5\nSound Level & Noise Dose\nMeasurement (August 2013)",
+       "kind": "description"
+      },
+      {
+       "text": "Occupational Safety &\nHealth Administration.\nU.S. Department of Labor\nRegulation (Standards-29\nCFR) Occupational noise\nexposure -1910.95",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศกรมสวัสดิการและ\nคุ้มครองแรงงาน เรื่อง มาตรฐาน\nระดับเสียงที่ยอมให้ลูกจ้างได้รับ\nเฉลี่ยตลอดระยะเวลาการทำงาน\nในแต่ละวัน ลงวันที่ 26 มกราคม\nพ.ศ. 2561\n(Notification of the Department of\nLabour Protection and Welfare on\nPermissible Noise Exposure Standards\nAveraged Over the Working Period of\nEach Day, dated, January 26, B.E. 2561\n(2018))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- ระดับความร้อน\n(Wet bulb globe temperature index :\nWBGT-index)\nº º\n25 C to 70 C",
+     "method": "- ประกาศกรมสวัสดิการและ\nคุ้มครองแรงงาน เรื่อง หลักเกณฑ์\nวิธีการตรวจวัด และการวิเคราะห์\nสภาวะการทำงานเกี่ยวกับระดับ\nความร้อน แสงสว่าง หรือเสียง\nรวมทั้งระยะเวลาและประเภท\nกิจการที่ต้องดำเนินการ ลงวันที่\n12 มีนาคม พ.ศ. 2561\n(Notification of the Department of Labour\nProtection and Welfare on Criteria, Methods\nfor Measurement, and Analysis of Working\nConditions Relating to Heat, Light or Noise\nLevels Including the Duration and Types of\nEstablishments Required to Carry Out the\nImplementation, dated March 12, B.E. 2561\n(2018))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมสวัสดิการและ\nคุ้มครองแรงงาน เรื่อง หลักเกณฑ์\nวิธีการตรวจวัด และการวิเคราะห์\nสภาวะการทำงานเกี่ยวกับระดับ\nความร้อน แสงสว่าง หรือเสียง\nรวมทั้งระยะเวลาและประเภท\nกิจการที่ต้องดำเนินการ ลงวันที่\n12 มีนาคม พ.ศ. 2561\n(Notification of the Department of Labour\nProtection and Welfare on Criteria, Methods\nfor Measurement, and Analysis of Working\nConditions Relating to Heat, Light or Noise\nLevels Including the Duration and Types of\nEstablishments Required to Carry Out the\nImplementation, dated March 12, B.E. 2561\n(2018))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- ระดับความร้อน\n(Wet bulb globe temperature index :\nWBGT-index)\nº º\n25 C to 70 C",
+     "method": "- ประกาศกรมสวัสดิการและคุ้มครอง\nแรงงาน เรื่อง หลักเกณฑ์ วิธีการ\nตรวจวัด และการ วิเคราะห์สภาวะการ\nทำงานเกี่ยวกับระดับ ความร้อนแสง\nสว่าง หรือเสียงรวมทั้งระยะเวลาและ\nประเภทกิจการที่ต้องดำเนินการ ฉบับ\nที่ 2 ลงวันที่ 11 มกราคม พ.ศ. 2565\n(Notification of the Department of Labour\nProtection and Welfare on Criteria, Methods\nfor Measurement, and Analysis of Working\nConditions Relating to Heat, Light or Noise\nLevels, Including the Duration and Types of\nEstablishments Required to Carry Out the\nImplementation No. 2, dated, January 11,\n2022))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมสวัสดิการและคุ้มครอง\nแรงงาน เรื่อง หลักเกณฑ์ วิธีการ\nตรวจวัด และการ วิเคราะห์สภาวะการ\nทำงานเกี่ยวกับระดับ ความร้อนแสง\nสว่าง หรือเสียงรวมทั้งระยะเวลาและ\nประเภทกิจการที่ต้องดำเนินการ ฉบับ\nที่ 2 ลงวันที่ 11 มกราคม พ.ศ. 2565\n(Notification of the Department of Labour\nProtection and Welfare on Criteria, Methods\nfor Measurement, and Analysis of Working\nConditions Relating to Heat, Light or Noise\nLevels, Including the Duration and Types of\nEstablishments Required to Carry Out the\nImplementation No. 2, dated, January 11,\n2022))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- ความเข้มของแสงสว่าง\n(Lighting)",
+     "method": "- ANSI/IES-RP-7-1991\n(Industrial lighting)",
+     "standards": [
+      {
+       "raw": "ANSI/IES-RP-7-1991",
+       "key": "IES RP-7",
+       "family": "IES RP-7",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- ความเข้มของแสงสว่าง\n(Lighting)\nMaximum 4 000 Lux",
+     "method": "- ประกาศกรมสวัสดิการและ\nคุ้มครองแรงงาน เรื่อง หลักเกณฑ์\nวิธีการตรวจวัด และการวิเคราะห์\nสภาวะการทำงานเกี่ยวกับระดับ\nความร้อน แสงสว่าง หรือเสียง\nรวมทั้งระยะเวลาและประเภท\nกิจการที่ต้องดำเนินการ\nลงวันที่ 12 มีนาคม พ.ศ. 2561\n(Notification of the Department of\nLabour Protection and Welfare on\nCriteria, Methods for Measurement,\nand Analysis of Working Conditions\nRelating to Heat, Light or Noise Levels\nIncluding the Duration and Types of\nEstablishments Required to Carry Out\nthe Implementation, dated March 12,\nB.E. 2561 (2018))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมสวัสดิการและ\nคุ้มครองแรงงาน เรื่อง หลักเกณฑ์\nวิธีการตรวจวัด และการวิเคราะห์\nสภาวะการทำงานเกี่ยวกับระดับ\nความร้อน แสงสว่าง หรือเสียง\nรวมทั้งระยะเวลาและประเภท\nกิจการที่ต้องดำเนินการ\nลงวันที่ 12 มีนาคม พ.ศ. 2561\n(Notification of the Department of\nLabour Protection and Welfare on\nCriteria, Methods for Measurement,\nand Analysis of Working Conditions\nRelating to Heat, Light or Noise Levels\nIncluding the Duration and Types of\nEstablishments Required to Carry Out\nthe Implementation, dated March 12,\nB.E. 2561 (2018))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IES RP-7",
+     "family": "IES RP-7",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "-",
+   "page": 20,
+   "rows": [
+    {
+     "page": 20,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "8. บริเวณปฏิบัติงาน (work station)",
+   "page": 21,
+   "rows": [
+    {
+     "page": 21,
+     "parameter": "- ความเข้มของแสงสว่าง\n(Lighting)\nMaximum 4 000 Lux",
+     "method": "- ประกาศกรมสวัสดิการและ\nคุ้มครองแรงงาน เรื่อง หลักเกณฑ์\nวิธีการตรวจวัด และการ วิเคราะห์\nสภาวะการทำงานเกี่ยวกับระดับ\nความร้อนแสงสว่าง หรือเสียง\nรวมทั้งระยะเวลาและประเภท\nกิจการที่ต้องดำเนินการ ฉบับที่ 2\nลงวันที่ 11 มกราคม พ.ศ. 2565\n(Notification of the Department of\nLabour Protection and Welfare on\nCriteria, Methods for Measurement, and\nAnalysis of Working Conditions Relating\nto Heat, Light or Noise Levels, Including\nthe Duration and Types of\nEstablishments Required to Carry Out\nthe Implementation No. 2, dated,\nJanuary 11, 2022))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมสวัสดิการและ\nคุ้มครองแรงงาน เรื่อง หลักเกณฑ์\nวิธีการตรวจวัด และการ วิเคราะห์\nสภาวะการทำงานเกี่ยวกับระดับ\nความร้อนแสงสว่าง หรือเสียง\nรวมทั้งระยะเวลาและประเภท\nกิจการที่ต้องดำเนินการ ฉบับที่ 2\nลงวันที่ 11 มกราคม พ.ศ. 2565\n(Notification of the Department of\nLabour Protection and Welfare on\nCriteria, Methods for Measurement, and\nAnalysis of Working Conditions Relating\nto Heat, Light or Noise Levels, Including\nthe Duration and Types of\nEstablishments Required to Carry Out\nthe Implementation No. 2, dated,\nJanuary 11, 2022))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

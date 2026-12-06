@@ -1,0 +1,602 @@
+{
+ "id": 947,
+ "type": "calibration",
+ "accreditation_no": "0258",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-638/sIKd8GZ9yh-date_time20251119_111100.pdf/Calibration 0258 Issued no.4.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-638/sIKd8GZ9yh-date_time20251119_111100.pdf/Calibration 0258 Issued no.4.pdf",
+  "sha256": "ca73b8b32e69a621ec089a7bb5f644de41c6cc621c4b6be4d5b2985fc24ec669",
+  "bytes": 223704
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0141",
+  "accreditation_no": "0258",
+  "issue_no": "4",
+  "valid_from": "25 เมษายน พ.ศ. 2567",
+  "valid_to": "8 กันยายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Profile projector\n(Vertical and horizontal type)\n0 mm to 400 mm\nMeasuring accuracy each axis\nSquareness\nMagnification accuracy\nConcentricity of rotation screen\nMeasuring microscope\n0 mm to 400 mm\nIndicating accuracy\nPerpendicularity of travelling\ndirection (XY), (ZX) and (YZ)\nMagnification accuracy\nParallelism of upper face in\nRespect to table travelling",
+     "cmc": "0.63 µm + 9.0 x 10-6 · 𝐿\n𝐿 : length in unit mm\n2.0 µm + 9.0 x 10-6 · 𝐿\n𝐿 : length in unit mm\n0.004 0 %\n0.082 µm\n0.63 µm + 9.0 x 10-6 · 𝐿\n𝐿 : length in unit mm\n2.0 µm + 9.0 x 10-6 · 𝐿\n𝐿 : length in unit mm\n0.11 %\n1.2 µm",
+     "method": "Based on JIS B 7184 : 1999\nBased on JIS B 7513 : 1995",
+     "lines": [
+      [
+       "Profile projector",
+       "",
+       "Based on JIS B 7184 : 1999"
+      ],
+      [
+       "(Vertical and horizontal type)",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 400 mm",
+       "",
+       ""
+      ],
+      [
+       "Measuring accuracy each axis",
+       "0.63 µm + 9.0 x 10-6 · 𝐿",
+       ""
+      ],
+      [
+       "",
+       "𝐿 : length in unit mm",
+       ""
+      ],
+      [
+       "Squareness",
+       "2.0 µm + 9.0 x 10-6 · 𝐿",
+       ""
+      ],
+      [
+       "",
+       "𝐿 : length in unit mm",
+       ""
+      ],
+      [
+       "Magnification accuracy",
+       "0.004 0 %",
+       ""
+      ],
+      [
+       "Concentricity of rotation screen",
+       "0.082 µm",
+       ""
+      ],
+      [
+       "Measuring microscope",
+       "",
+       "Based on JIS B 7513 : 1995"
+      ],
+      [
+       "0 mm to 400 mm",
+       "",
+       ""
+      ],
+      [
+       "Indicating accuracy",
+       "0.63 µm + 9.0 x 10-6 · 𝐿",
+       ""
+      ],
+      [
+       "",
+       "𝐿 : length in unit mm",
+       ""
+      ],
+      [
+       "Perpendicularity of travelling",
+       "2.0 µm + 9.0 x 10-6 · 𝐿",
+       ""
+      ],
+      [
+       "direction (XY), (ZX) and (YZ)",
+       "𝐿 : length in unit mm",
+       ""
+      ],
+      [
+       "Magnification accuracy",
+       "0.11 %",
+       ""
+      ],
+      [
+       "Parallelism of upper face in",
+       "1.2 µm",
+       ""
+      ],
+      [
+       "Respect to table travelling",
+       "",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7184 : 1999",
+       "key": "JIS B7184",
+       "family": "JIS B7184",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7513 : 1995",
+       "key": "JIS B7513",
+       "family": "JIS B7513",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Surface roughness\nDetector 0 µm to 800 µm\nX-axis 200 mm\nRa\nRz\nRsm\nPt (straightness)\nContracer\nX-axis : 0 mm to 200 mm\nZ-axis : 0 mm to 30 mm\nX-axis measuring accuracy\nZ-axis measuring accuracy\nStraightness of drive unit\nRadius of stylus",
+     "cmc": "√0.0212+(0.030⋅𝑍𝑚)2 µm\n√0.102+(0.048⋅𝑍𝑚)2 µm\n𝑍𝑚 : being the measured\nvalue in mm\n√0.742+(0.004 0⋅𝑋𝑚)2 µm\n𝑋𝑚 : being the measured\nvalue in mm\n0.087 µm\n2.8 µm + 0.23 x 10-6 · 𝐿\n𝐿 : length in unit mm\n0.34 µm + 0.29 x 10-6 · ℎ\nℎ : height in unit mm\n0.22 µm\n1.4 µm + 0.55 x 10-6 · 𝑑\n𝑑 : diameter in unit mm",
+     "method": "Based on ISO 12179 : 2000\nBased on ISO 12179 : 2000",
+     "lines": [
+      [
+       "Surface roughness",
+       "",
+       "Based on ISO 12179 : 2000"
+      ],
+      [
+       "Detector 0 µm to 800 µm",
+       "",
+       ""
+      ],
+      [
+       "X-axis 200 mm",
+       "",
+       ""
+      ],
+      [
+       "Ra",
+       "√0.0212+(0.030⋅𝑍𝑚)2 µm",
+       ""
+      ],
+      [
+       "Rz",
+       "√0.102+(0.048⋅𝑍𝑚)2 µm",
+       ""
+      ],
+      [
+       "",
+       "𝑍𝑚 : being the measured",
+       ""
+      ],
+      [
+       "",
+       "value in mm",
+       ""
+      ],
+      [
+       "Rsm",
+       "√0.742+(0.004 0⋅𝑋𝑚)2 µm",
+       ""
+      ],
+      [
+       "",
+       "𝑋𝑚 : being the measured",
+       ""
+      ],
+      [
+       "",
+       "value in mm",
+       ""
+      ],
+      [
+       "Pt (straightness)",
+       "0.087 µm",
+       ""
+      ],
+      [
+       "Contracer",
+       "",
+       "Based on ISO 12179 : 2000"
+      ],
+      [
+       "X-axis : 0 mm to 200 mm",
+       "",
+       ""
+      ],
+      [
+       "Z-axis : 0 mm to 30 mm",
+       "",
+       ""
+      ],
+      [
+       "X-axis measuring accuracy",
+       "2.8 µm + 0.23 x 10-6 · 𝐿",
+       ""
+      ],
+      [
+       "",
+       "𝐿 : length in unit mm",
+       ""
+      ],
+      [
+       "Z-axis measuring accuracy",
+       "0.34 µm + 0.29 x 10-6 · ℎ",
+       ""
+      ],
+      [
+       "",
+       "ℎ : height in unit mm",
+       ""
+      ],
+      [
+       "Straightness of drive unit",
+       "0.22 µm",
+       ""
+      ],
+      [
+       "Radius of stylus",
+       "1.4 µm + 0.55 x 10-6 · 𝑑",
+       ""
+      ],
+      [
+       "",
+       "𝑑 : diameter in unit mm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 12179 : 2000",
+       "key": "ISO 12179",
+       "family": "ISO 12179",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Roundness tester\n± 400 µm\nPerform the calibration of\ndetector\nParallelism of column and\nrotating axis\nRelative error of measured\nmagnification\nCylindricity measurement\nRotational accuracy in radius\ndirection\nStraightness of arm-axis",
+     "cmc": "√0.0772+(0.004 1⋅𝑍)2 µm\n𝑍 : height in unit mm\n√5.42+(0.000 12⋅ℎ)2 µm\nℎ : height in unit mm\n√0.462+(0.004 1⋅𝑍)2 µm\n𝑍 : height in unit mm\n√1.72+(0.000 12⋅𝑍)2 µm\n𝑍 : height in unit mm\n√0.0902+(0.000 098⋅𝑑)2µm\n𝑑 : diameter in unit mm\n√0.0702+(0.000 098⋅𝐿)2 µm\n𝐿 : length in unit mm",
+     "method": "JIS B 7451 : 1997",
+     "lines": [
+      [
+       "Roundness tester",
+       "",
+       "JIS B 7451 : 1997"
+      ],
+      [
+       "± 400 µm",
+       "",
+       ""
+      ],
+      [
+       "Perform the calibration of",
+       "√0.0772+(0.004 1⋅𝑍)2 µm",
+       ""
+      ],
+      [
+       "detector",
+       "𝑍 : height in unit mm",
+       ""
+      ],
+      [
+       "Parallelism of column and",
+       "√5.42+(0.000 12⋅ℎ)2 µm",
+       ""
+      ],
+      [
+       "rotating axis",
+       "ℎ : height in unit mm",
+       ""
+      ],
+      [
+       "Relative error of measured",
+       "√0.462+(0.004 1⋅𝑍)2 µm",
+       ""
+      ],
+      [
+       "magnification",
+       "𝑍 : height in unit mm",
+       ""
+      ],
+      [
+       "Cylindricity measurement",
+       "√1.72+(0.000 12⋅𝑍)2 µm",
+       ""
+      ],
+      [
+       "",
+       "𝑍 : height in unit mm",
+       ""
+      ],
+      [
+       "Rotational accuracy in radius",
+       "√0.0902+(0.000 098⋅𝑑)2µm",
+       ""
+      ],
+      [
+       "direction",
+       "𝑑 : diameter in unit mm",
+       ""
+      ],
+      [
+       "Straightness of arm-axis",
+       "√0.0702+(0.000 098⋅𝐿)2 µm",
+       ""
+      ],
+      [
+       "",
+       "𝐿 : length in unit mm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7451 : 1997",
+       "key": "JIS B7451",
+       "family": "JIS B7451",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Coordinate measuring machine\nX-axis : 0 mm to 1 600 mm\nY-axis : 0 mm to 2 000 mm\nZ-axis : 0 mm to 1 500 mm\nLength measurement error\nwith zero ram axis stylus\noffset, E0\nUse check master\nUse gauge block\nLength measurement error\nwith zero ram axis stylus\nOffset of 150 mm, E150\nUse check master\nUse gauge block\nSingle stylus-form error, PFTU",
+     "cmc": "(0.40 + 0.001 1 · 𝐿) µm\n𝐿 : length in unit mm\n(0.13 + 0.000 36 · 𝐿) µm\n𝐿 : length in unit mm\n(0.40 + 0.001 1 · 𝐿) µm\n𝐿 : length in unit mm\n(0.14 + 0.000 36 · 𝐿) µm\n𝐿 : length in unit mm\n0.060 µm",
+     "method": "ISO 10360-2 : 2009\nISO 10360-5 : 2011,\nclause 6.2",
+     "lines": [
+      [
+       "Coordinate measuring machine",
+       "",
+       "ISO 10360-2 : 2009"
+      ],
+      [
+       "X-axis : 0 mm to 1 600 mm",
+       "",
+       ""
+      ],
+      [
+       "Y-axis : 0 mm to 2 000 mm",
+       "",
+       ""
+      ],
+      [
+       "Z-axis : 0 mm to 1 500 mm",
+       "",
+       ""
+      ],
+      [
+       "Length measurement error",
+       "",
+       ""
+      ],
+      [
+       "with zero ram axis stylus",
+       "",
+       ""
+      ],
+      [
+       "offset, E0",
+       "",
+       ""
+      ],
+      [
+       "Use check master",
+       "(0.40 + 0.001 1 · 𝐿) µm",
+       ""
+      ],
+      [
+       "",
+       "𝐿 : length in unit mm",
+       ""
+      ],
+      [
+       "Use gauge block",
+       "(0.13 + 0.000 36 · 𝐿) µm",
+       ""
+      ],
+      [
+       "",
+       "𝐿 : length in unit mm",
+       ""
+      ],
+      [
+       "Length measurement error",
+       "",
+       ""
+      ],
+      [
+       "with zero ram axis stylus",
+       "",
+       ""
+      ],
+      [
+       "Offset of 150 mm, E150",
+       "",
+       ""
+      ],
+      [
+       "Use check master",
+       "(0.40 + 0.001 1 · 𝐿) µm",
+       ""
+      ],
+      [
+       "",
+       "𝐿 : length in unit mm",
+       ""
+      ],
+      [
+       "Use gauge block",
+       "(0.14 + 0.000 36 · 𝐿) µm",
+       ""
+      ],
+      [
+       "",
+       "𝐿 : length in unit mm",
+       ""
+      ],
+      [
+       "Single stylus-form error, PFTU",
+       "0.060 µm",
+       "ISO 10360-5 : 2011,"
+      ],
+      [
+       "",
+       "",
+       "clause 6.2"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 10360-2 : 2009",
+       "key": "ISO 10360-2",
+       "family": "ISO 10360",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10360-5 : 2011",
+       "key": "ISO 10360-5",
+       "family": "ISO 10360",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Vision measuring machine\nX-axis : 0 mm to 600 mm\nY-axis : 0 mm to 600 mm\nZ-axis : 0 mm to 250 mm\nX/Y unidirectional length\nmeasurement error, EUX, EUY\nZ unidirectional length\nmeasurement error, EUZ\nXY unidirectional length\nmeasurement error, EUXY\nSquareness error, ESQ",
+     "cmc": "(0.10 + 0.000 47 · 𝐿) µm\n𝐿 : length in unit mm\n(0.20 + 0.001 8 · 𝐿) µm\n𝐿 : length in unit mm\n(0.10 + 0.000 47 · 𝐿) µm\n𝐿 : length in unit mm\n0.15 µm",
+     "method": "Based on ISO 10360-7\n: 2011, clause 5.3.2",
+     "lines": [
+      [
+       "Vision measuring machine",
+       "",
+       "Based on ISO 10360-7"
+      ],
+      [
+       "X-axis : 0 mm to 600 mm",
+       "",
+       ": 2011, clause 5.3.2"
+      ],
+      [
+       "Y-axis : 0 mm to 600 mm",
+       "",
+       ""
+      ],
+      [
+       "Z-axis : 0 mm to 250 mm",
+       "",
+       ""
+      ],
+      [
+       "X/Y unidirectional length",
+       "(0.10 + 0.000 47 · 𝐿) µm",
+       ""
+      ],
+      [
+       "measurement error, EUX, EUY",
+       "𝐿 : length in unit mm",
+       ""
+      ],
+      [
+       "Z unidirectional length",
+       "(0.20 + 0.001 8 · 𝐿) µm",
+       ""
+      ],
+      [
+       "measurement error, EUZ",
+       "𝐿 : length in unit mm",
+       ""
+      ],
+      [
+       "XY unidirectional length",
+       "(0.10 + 0.000 47 · 𝐿) µm",
+       ""
+      ],
+      [
+       "measurement error, EUXY",
+       "𝐿 : length in unit mm",
+       ""
+      ],
+      [
+       "Squareness error, ESQ",
+       "0.15 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 10360-7\n: 2011",
+       "key": "ISO 10360-7",
+       "family": "ISO 10360",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7184",
+     "family": "JIS B7184",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7513",
+     "family": "JIS B7513",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 12179",
+     "family": "ISO 12179",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7451",
+     "family": "JIS B7451",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 10360-2",
+     "family": "ISO 10360",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 10360-5",
+     "family": "ISO 10360",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 10360-7",
+     "family": "ISO 10360",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

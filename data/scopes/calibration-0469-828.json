@@ -1,0 +1,68 @@
+{
+ "id": 828,
+ "type": "calibration",
+ "accreditation_no": "0469",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-615/KClvBWT9Ys-date_time20250926_010946.pdf/Calibration 0469 Issue No.1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-615/KClvBWT9Ys-date_time20250926_010946.pdf/Calibration 0469 Issue No.1.pdf",
+  "sha256": "429a6970bdb0050d9397d5be3923e1a25fb522e7b5f73870d1129876c53f056a",
+  "bytes": 143984
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0061",
+  "accreditation_no": "0469",
+  "issue_no": "1",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "อุณหภูมิ (Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Autoclave\n110°C to 130°C",
+     "cmc": "0.65 °C",
+     "method": "BS 2646-1",
+     "lines": [
+      [
+       "Autoclave",
+       "",
+       "BS 2646-1"
+      ],
+      [
+       "110°C to 130°C",
+       "0.65 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "BS 2646-1",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

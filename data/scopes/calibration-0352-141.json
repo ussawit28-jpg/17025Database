@@ -1,0 +1,867 @@
+{
+ "id": 141,
+ "type": "calibration",
+ "accreditation_no": "0352",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_040/imdXQVYOaw-date_time20241018_021052.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_040/imdXQVYOaw-date_time20241018_021052.pdf",
+  "sha256": "155d6b4a6938ba71cc42880ddfa76c93a1735d6c7b327ff9c97119f5351aee55",
+  "bytes": 209470
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 8,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0083",
+  "accreditation_no": "0352",
+  "issue_no": "3",
+  "valid_from": "17 กันยายน พ.ศ. 2567",
+  "valid_to": "30 พฤษภาคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 7,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 8,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. อุณหภูมิ (1. Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature indicator with\nsensor\nThermocouple\nType K, T, E, J, N\n0 ºC\n50 ºC to 100 ºC\n> 100 ºC to 150 ºC\n> 150 ºC to 200 ºC\n> 200 ºC to 250 ºC\n> 250 ºC to 300 ºC\nResistance thermometer\n0 ºC\n50 ºC to 150 ºC\n> 150 ºC to 300 ºC",
+     "cmc": "0.10 ºC\n0.40 ºC\n0.60 ºC\n0.75 ºC\n0.90 ºC\n1.1 ºC\n0.055 ºC\n0.10 ºC\n0.13 ºC",
+     "method": "Comparison with\nStandard thermometer",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "Thermocouple",
+       "",
+       ""
+      ],
+      [
+       "Type K, T, E, J, N",
+       "",
+       ""
+      ],
+      [
+       "0 ºC",
+       "0.10 ºC",
+       ""
+      ],
+      [
+       "50 ºC to 100 ºC",
+       "0.40 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 150 ºC",
+       "0.60 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "0.75 ºC",
+       ""
+      ],
+      [
+       "> 200 ºC to 250 ºC",
+       "0.90 ºC",
+       ""
+      ],
+      [
+       "> 250 ºC to 300 ºC",
+       "1.1 ºC",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "0 ºC",
+       "0.055 ºC",
+       ""
+      ],
+      [
+       "50 ºC to 150 ºC",
+       "0.10 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 300 ºC",
+       "0.13 ºC",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nStandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "2. ไฟฟ้า (2. Electrical) 3.ความดัน (3. Pressure)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Measuring instrument\nTemperature indicator\nThermocouple\nType K and E\n-100 ºC to 0 ºC\n> 0 ºC to 400 ºC\nResistance thermometer\nPT-100 (385)\n-100 ºC to 100 ºC\n> 100 ºC to 300 ºC\n> 300 ºC to 400 ºC\nPressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n-90 kPa to 0 kPa\n> 0 kPa to 4 MPa\n0 kPa to 40 MPa",
+     "cmc": "1.2 ºC\n0.87 ºC\n0.35 ºC\n0.46 ºC\n0.60 ºC\n0.60 kPa\n30 kPa\n48 kPa",
+     "method": "Based on EURAMET cg-11\nversion 2.0 (03/2011)\nBased on DKD-R 6-1\nEdition 03/2014\nSequence B and C\nPressure medium : Air\nPressure medium : Oil",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "Temperature indicator",
+       "",
+       "Based on EURAMET cg-11"
+      ],
+      [
+       "Thermocouple",
+       "",
+       "version 2.0 (03/2011)"
+      ],
+      [
+       "Type K and E",
+       "",
+       ""
+      ],
+      [
+       "-100 ºC to 0 ºC",
+       "1.2 ºC",
+       ""
+      ],
+      [
+       "> 0 ºC to 400 ºC",
+       "0.87 ºC",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "PT-100 (385)",
+       "",
+       ""
+      ],
+      [
+       "-100 ºC to 100 ºC",
+       "0.35 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 300 ºC",
+       "0.46 ºC",
+       ""
+      ],
+      [
+       "> 300 ºC to 400 ºC",
+       "0.60 ºC",
+       ""
+      ],
+      [
+       "Pressure measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "Based on DKD-R 6-1"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       "Edition 03/2014"
+      ],
+      [
+       "",
+       "",
+       "Sequence B and C"
+      ],
+      [
+       "-90 kPa to 0 kPa",
+       "0.60 kPa",
+       "Pressure medium : Air"
+      ],
+      [
+       "> 0 kPa to 4 MPa",
+       "30 kPa",
+       ""
+      ],
+      [
+       "0 kPa to 40 MPa",
+       "48 kPa",
+       "Pressure medium : Oil"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-11",
+       "key": "EURAMET cg-11",
+       "family": "EURAMET cg-11",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "DKD-R 6-1\nEdition 03",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-11",
+     "family": "EURAMET cg-11",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "4. มิติ (4. Dimension) 5. มวล (5. Mass)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Vernier, dial and digital caliper\n0 mm to 300 mm\nElectronic balance\n50 mg to 500 g\n> 500 g to 2 kg\n> 2 kg to 6 kg\n> 6 kg to 8 kg\n> 8 kg to 20 kg\n> 20 kg to 100 kg\n> 100 kg to 300 kg",
+     "cmc": "16 µm\n9.8 mg\n13 mg\n28 mg\n0.11 g\n0.18 g\n8.9 g\n43 g",
+     "method": "JIS B 7507 : 2022\nUKAS LAB 14 : 2022",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "JIS B 7507 : 2022"
+      ],
+      [
+       "0 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "Electronic balance",
+       "",
+       "UKAS LAB 14 : 2022"
+      ],
+      [
+       "50 mg to 500 g",
+       "9.8 mg",
+       ""
+      ],
+      [
+       "> 500 g to 2 kg",
+       "13 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 6 kg",
+       "28 mg",
+       ""
+      ],
+      [
+       "> 6 kg to 8 kg",
+       "0.11 g",
+       ""
+      ],
+      [
+       "> 8 kg to 20 kg",
+       "0.18 g",
+       ""
+      ],
+      [
+       "> 20 kg to 100 kg",
+       "8.9 g",
+       ""
+      ],
+      [
+       "> 100 kg to 300 kg",
+       "43 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 2022",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UKAS LAB 14 : 2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    },
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1. อุณหภูมิ (1. Temperature)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Temperature indicator with\nsensor\nThermocouple\nType K, T, E, J, N\n0 ºC\n50 ºC to 100 ºC\n> 100 ºC to 150 ºC\n> 150 ºC to 200 ºC\n> 200 ºC to 250 ºC\n> 250 ºC to 300 ºC\nResistance thermometer\n0 ºC\n50 ºC to 150 ºC\n> 150 ºC to 300 ºC\nTemperature indicator with\nsensor on mooney viscometer\nmachine\nResistance thermometer\n85 ºC to 160 ºC",
+     "cmc": "0.10 ºC\n0.40 ºC\n0.60 ºC\n0.75 ºC\n0.90 ºC\n1.1 ºC\n0.055 ºC\n0.10 ºC\n0.13 ºC\n0.43 ºC",
+     "method": "Comparison with\nStandard thermometer\nComparison with\nStandard thermometer",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "Thermocouple",
+       "",
+       ""
+      ],
+      [
+       "Type K, T, E, J, N",
+       "",
+       ""
+      ],
+      [
+       "0 ºC",
+       "0.10 ºC",
+       ""
+      ],
+      [
+       "50 ºC to 100 ºC",
+       "0.40 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 150 ºC",
+       "0.60 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "0.75 ºC",
+       ""
+      ],
+      [
+       "> 200 ºC to 250 ºC",
+       "0.90 ºC",
+       ""
+      ],
+      [
+       "> 250 ºC to 300 ºC",
+       "1.1 ºC",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "0 ºC",
+       "0.055 ºC",
+       ""
+      ],
+      [
+       "50 ºC to 150 ºC",
+       "0.10 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 300 ºC",
+       "0.13 ºC",
+       ""
+      ],
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor on mooney viscometer",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "machine",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "85 ºC to 160 ºC",
+       "0.43 ºC",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nStandard thermometer\nComparison with\nStandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1.อุณหภูมิ (1. Temperature)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Temperature indicator with\nsensor on rheometer and\nmooney viscometer machine\nby adapter\nResistance thermometer\n100 ºC\n>100 ºC to 150 ºC\n>150 ºC to 200 ºC\nTemperature controlled\nenclosures\n50 ºC\n> 50 ºC to 150 ºC\n> 150 ºC to 200 ºC\n> 200 ºC to 250 ºC\nLiquid bath\n0 ºC\n> 0 ºC to 50 ºC\n> 50 ºC to 100 ºC\n> 100 ºC to 150 ºC",
+     "cmc": "0.45 ºC\n0.71 ºC\n0.79 ºC\n0.70 ºC\n0.90 ºC\n1.5 ºC\n1.7 ºC\n0.41 ºC\n0.44 ºC\n0.65 ºC\n0.90 ºC",
+     "method": "Comparison with\nStandard thermometer\nBased on TLAS G-20-1\n/02-08 (E)\nBased on ASTM E715-80\n(Reapproved 2022)",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor on rheometer and",
+       "",
+       "Standard thermometer"
+      ],
+      [
+       "mooney viscometer machine",
+       "",
+       ""
+      ],
+      [
+       "by adapter",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "100 ºC",
+       "0.45 ºC",
+       ""
+      ],
+      [
+       ">100 ºC to 150 ºC",
+       "0.71 ºC",
+       ""
+      ],
+      [
+       ">150 ºC to 200 ºC",
+       "0.79 ºC",
+       ""
+      ],
+      [
+       "Temperature controlled",
+       "",
+       "Based on TLAS G-20-1"
+      ],
+      [
+       "enclosures",
+       "",
+       "/02-08 (E)"
+      ],
+      [
+       "50 ºC",
+       "0.70 ºC",
+       ""
+      ],
+      [
+       "> 50 ºC to 150 ºC",
+       "0.90 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "1.5 ºC",
+       ""
+      ],
+      [
+       "> 200 ºC to 250 ºC",
+       "1.7 ºC",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "Based on ASTM E715-80"
+      ],
+      [
+       "0 ºC",
+       "0.41 ºC",
+       "(Reapproved 2022)"
+      ],
+      [
+       "> 0 ºC to 50 ºC",
+       "0.44 ºC",
+       ""
+      ],
+      [
+       "> 50 ºC to 100 ºC",
+       "0.65 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 150 ºC",
+       "0.90 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM E715-80\n(Reapproved 2022)",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. ไฟฟ้า (2. Electrical) 3.ความดัน (3. Pressure)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Measuring instrument\nTemperature indicator\nThermocouple\nType K and E\n-100 ºC to 0 ºC\n> 0 ºC to 400 ºC\nResistance thermometer\nPT-100 (385)\n-100 ºC to 100 ºC\n> 100 ºC to 300 ºC\n> 300 ºC to 400 ºC\nPressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n-90 kPa to 0 kPa\n> 0 kPa to 4 MPa\n0 kPa to 40 MPa",
+     "cmc": "1.2 ºC\n0.87 ºC\n0.35 ºC\n0.46 ºC\n0.60 ºC\n0.60 kPa\n30 kPa\n48 kPa",
+     "method": "Based on EURAMET cg-11\nversion 2.0 (03/2011)\nBased on DKD-R 6-1\nEdition 03/2014\nSequence B and C\nPressure medium : Air\nPressure medium : Oil",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "Temperature indicator",
+       "",
+       "Based on EURAMET cg-11"
+      ],
+      [
+       "Thermocouple",
+       "",
+       "version 2.0 (03/2011)"
+      ],
+      [
+       "Type K and E",
+       "",
+       ""
+      ],
+      [
+       "-100 ºC to 0 ºC",
+       "1.2 ºC",
+       ""
+      ],
+      [
+       "> 0 ºC to 400 ºC",
+       "0.87 ºC",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "PT-100 (385)",
+       "",
+       ""
+      ],
+      [
+       "-100 ºC to 100 ºC",
+       "0.35 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 300 ºC",
+       "0.46 ºC",
+       ""
+      ],
+      [
+       "> 300 ºC to 400 ºC",
+       "0.60 ºC",
+       ""
+      ],
+      [
+       "Pressure measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "Based on DKD-R 6-1"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       "Edition 03/2014"
+      ],
+      [
+       "",
+       "",
+       "Sequence B and C"
+      ],
+      [
+       "-90 kPa to 0 kPa",
+       "0.60 kPa",
+       "Pressure medium : Air"
+      ],
+      [
+       "> 0 kPa to 4 MPa",
+       "30 kPa",
+       ""
+      ],
+      [
+       "0 kPa to 40 MPa",
+       "48 kPa",
+       "Pressure medium : Oil"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-11",
+       "key": "EURAMET cg-11",
+       "family": "EURAMET cg-11",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "DKD-R 6-1\nEdition 03",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-11",
+     "family": "EURAMET cg-11",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "4. มวล (4. Mass) 5. แรง (5. Force)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "Electronic balance\n50 mg to 500 g\n> 500 g to 2 kg\n> 2 kg to 6 kg\n> 6 kg to 8 kg\n> 8 kg to 20 kg\n> 20 kg to 100 kg\n> 100 kg to 300 kg\nForce-measuring system of\ntesting machine\nIncreasing and decreasing\nTension mode\n9.8 N to 782.6 N\n> 782.6 N to 978.2 N",
+     "cmc": "9.8 mg\n13 mg\n28 mg\n0.11 g\n0.18 g\n8.9 g\n43 g\n0.49 N\n0.63 N",
+     "method": "Based on UKAS LAB 14 :\n2022\nISO 7500-1 : 2018",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "Based on UKAS LAB 14 :"
+      ],
+      [
+       "50 mg to 500 g",
+       "9.8 mg",
+       "2022"
+      ],
+      [
+       "> 500 g to 2 kg",
+       "13 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 6 kg",
+       "28 mg",
+       ""
+      ],
+      [
+       "> 6 kg to 8 kg",
+       "0.11 g",
+       ""
+      ],
+      [
+       "> 8 kg to 20 kg",
+       "0.18 g",
+       ""
+      ],
+      [
+       "> 20 kg to 100 kg",
+       "8.9 g",
+       ""
+      ],
+      [
+       "> 100 kg to 300 kg",
+       "43 g",
+       ""
+      ],
+      [
+       "Force-measuring system of",
+       "",
+       "ISO 7500-1 : 2018"
+      ],
+      [
+       "testing machine",
+       "",
+       ""
+      ],
+      [
+       "Increasing and decreasing",
+       "",
+       ""
+      ],
+      [
+       "Tension mode",
+       "",
+       ""
+      ],
+      [
+       "9.8 N to 782.6 N",
+       "0.49 N",
+       ""
+      ],
+      [
+       "> 782.6 N to 978.2 N",
+       "0.63 N",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 :\n2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 7500-1 : 2018",
+       "key": "ISO 7500-1",
+       "family": "ISO 7500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 7500-1",
+     "family": "ISO 7500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "id": 732,
+ "type": "testing",
+ "accreditation_no": "1720",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_050/TPLu95GAKx-date_time20250627_020603.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_050/TPLu95GAKx-date_time20250627_020603.pdf",
+  "sha256": "53f189c119ad1185e4395ce4732ea2fad967cecf3251a8835cff9a922bed5a4c",
+  "bytes": 146066
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0279",
+  "accreditation_no": "1720",
+  "issue_no": "2",
+  "valid_from": "23 มิถุนายน พ.ศ. 2568",
+  "valid_to": "16 กรกฎาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำเสีย\n(Wastewater)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ของแข็งละลายน้ำทั้งหมด (TDS)\n(Total dissolved solids (TDS))",
+     "method": "- Standard Method for the\nExamination of Water and",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Method for the\nExamination of Water and",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "50 มิลลิกรัมต่อลิตร ถึง",
+     "method": "Wastewater, APHA, AWWA,",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Wastewater, APHA, AWWA,",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "20 000 มิลลิกรัมต่อลิตร",
+     "method": "WEF, 24th edition, 2023,",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "WEF, 24th edition, 2023,",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "(50 mg/L to 20 000 mg/L)",
+     "method": "part 2540 C",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "part 2540 C",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ของแข็งแขวนลอยทั้งหมด (TSS)\n(Total suspended solids (TSS))\n20 มิลลิกรัมต่อลิตร ถึง\n20 000 มิลลิกรัมต่อลิตร\n(20 mg/L to 20 000 mg/L)",
+     "method": "- Standard Method for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 D",
+     "standards": [
+      {
+       "raw": "APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "-ซีโอดี (COD)\n(Chemical oxygen demand (COD))\n40 มิลลิกรัมต่อลิตร ถึง\n4 000 มิลลิกรัมต่อลิตร\n(40 mg/L to 4 000 mg/L)",
+     "method": "- Standard Method for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5220 C",
+     "standards": [
+      {
+       "raw": "APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5220 C",
+       "key": "APHA 5220C",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5220C",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำเสีย (Wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความเป็นกรดและด่าง\n(pH)\n4.0 ถึง 10.0\n(4.0 to 10.0)",
+     "method": "- Standard Method for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "APHA, AWWA,\nWEF, 24th edition, 2023,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- บีโอดี (BOD)\n(Biochemical oxygen demand (BOD))\n2.0 มิลลิกรัมต่อลิตร ถึง\n2 000 มิลลิกรัมต่อลิตร\n(2.0 mg/L to 2 000 mg/L)",
+     "method": "- Standard Method for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5210 B and part\n4500-O G",
+     "standards": [
+      {
+       "raw": "APHA, AWWA,\nWEF, 24th edition, 2023,\npart 5210 B a",
+       "key": "APHA 5210BA",
+       "family": "APHA 5210",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5210BA",
+     "family": "APHA 5210",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "2. เสียงในสิ่งแวดล้อม\n(Environmental noise)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ระดับเสียง\n(Sound level)",
+     "method": "- ISO 1996-1 : 2016\n- ISO 1996-2 : 2017",
+     "standards": [
+      {
+       "raw": "ISO 1996-1 : 2016",
+       "key": "ISO 1996-1",
+       "family": "ISO 1996",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1996-2 : 2017",
+       "key": "ISO 1996-2",
+       "family": "ISO 1996",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1996-1",
+     "family": "ISO 1996",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1996-2",
+     "family": "ISO 1996",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "3. บริเวณปฏิบัติงาน",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ระดับเสียง",
+     "method": "- ISO 11202 : 2010",
+     "standards": [
+      {
+       "raw": "ISO 11202 : 2010",
+       "key": "ISO 11202",
+       "family": "ISO 11202",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 11202",
+     "family": "ISO 11202",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

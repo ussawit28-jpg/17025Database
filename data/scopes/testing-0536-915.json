@@ -1,0 +1,433 @@
+{
+ "id": 915,
+ "type": "testing",
+ "accreditation_no": "0536",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_058/jR0kOgUoI7-date_time20260612_010629.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_058/jR0kOgUoI7-date_time20260612_010629.pdf",
+  "sha256": "952f6a04b115dad3aa58e98b6ddb6bfee84f27e387b7634f9eef58e89beb5d82",
+  "bytes": 372426
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0154",
+  "accreditation_no": "0536",
+  "issue_no": "3",
+  "valid_from": "28 พฤษภาคม พ.ศ. 2569",
+  "valid_to": "15 พฤษภาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้ากำลัง: ชนิดระบาย\nความร้อนด้วยน้ำมัน\n- 1 เฟส ขนาด 1 kVA ถึง 1 000 kVA\nแรงดันไฟฟ้าไม่เกิน 36 kV\n- 3 เฟส ขนาด 5 kVA ถึง 2 500 kVA\nแรงดันไฟฟ้าไม่เกิน 36 kV\n(Power transformer: Liquid-immersed type\ntransformer\n- 1 phase transformer with rated power\n1 kVA up to and including 1 000 kVA and\nrated voltage up to and including 36 kV\n- 3 phase transformer with rated power\n5 kVA up to and including 2 500 kVA and\nrated voltage up to and including 36 kV)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Measurement of winding\nresistance\n− Measurement of voltage\nratio and check of phase\ndisplacement\n− Measurement of short-circuit\nimpedance and load loss\n− Measurement of no-load loss\nand current\n− Leak testing with pressure for\nliquid-immersed transformers\n(tightness test)\n− Check of core and frame\ninsulation",
+     "method": "− มอก. 384 เล่ม 1-2567\n(TIS 384 Part 1-2567 (2024))\n− IEC 60076-1 Edition 3.0\n2011-04",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1-2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-1 Edition 3.0\n2011-04",
+       "key": "IEC 60076-1",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-1",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-1",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้ากำลัง: ชนิดระบาย\nความร้อนด้วยน้ำมัน - 1 เฟส ขนาด 1 kVA ถึง 1 000 kVA\nแรงดันไฟฟ้าไม่เกิน 36 kV - 3 เฟส ขนาด 5 kVA ถึง 2 500 kVA\nแรงดันไฟฟ้าไม่เกิน 36 kV\n(Power transformer: Liquid-immersed type\ntransformer - 1 phase transformer with rated power\n1 kVA up to and including 1 000 kVA and\nrated voltage up to and including 36 kV - 3 phase transformer with rated power\n5 kVA up to and including 2 500 kVA and\nrated voltage up to and including 36 kV)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− Induced voltage withstand\ntest\n− Applied voltage test",
+     "method": "− มอก. 384 เล่ม 3-2567\n(TIS 384 Part 3-2567 (2024))\n− IEC 60076-3 Edition 3.1\n2018-03",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 3-2567 | TIS 384 Part 3-2567 (2024)",
+       "key": "TIS 384-3",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-3 Edition 3.1\n2018-03",
+       "key": "IEC 60076-3",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Temperature rise test",
+     "method": "− มอก. 384 เล่ม 2-2567\n(TIS 384 Part 2-2567 (2024))\n− IEC 60076-2 Edition 3.0\n2011-02",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 2-2567 | TIS 384 Part 2-2567 (2024)",
+       "key": "TIS 384-2",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-2 Edition 3.0\n2011-02",
+       "key": "IEC 60076-2",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Insulation resistance test",
+     "method": "− IEEE Std C57.12.90-2015",
+     "standards": [
+      {
+       "raw": "IEEE Std C57.12.90-2015",
+       "key": "IEEE C57.12.90",
+       "family": "IEEE C57",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-3",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-3",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-2",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-2",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE C57.12.90",
+     "family": "IEEE C57",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Surge arrester: Metal-oxide surge\narresters without gaps for a.c.\nsystems\n− Rated voltage (Ur) 3 kV r.m.s\nto 36 kV r.m.s\n− Rated frequency 50Hz\n− Nominal discharge current (In)\n5 kA peak designation\nDistribution medium duty\n(DM)\n− Nominal discharge current (In)\n10 kA peak Designation\nDistribution high duty (DH)\n− Nominal discharge current (In)\n10 kA peak Designation\nStation low duty (SL)\n− Nominal discharge current (In)\n10 kA peak Designation\nStation medium duty (SM)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− Measurements of reference\nvoltage (Uref) at the\nreference current (Iref)\n− Lightning impulse residual\nvoltage test\n− Measurement of power-\nfrequency voltage on the\narrester at the reference\ncurrent (Iref)\n− Internal partial discharge test\n− Measurement of resistance\nfor disconnecting device",
+     "method": "− มอก. 60099 เล่ม 4-2567\n(TIS 60099 Part 4-2567)\n− IEC 60099-4 Edition 3.0\n2014-06",
+     "standards": [
+      {
+       "raw": "มอก. 60099 เล่ม 4-2567 | TIS 60099 Part 4-2567",
+       "key": "TIS 60099-4",
+       "family": "TIS 60099",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60099-4 Edition 3.0\n2014-06",
+       "key": "IEC 60099-4",
+       "family": "IEC 60099",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− Average of zinc coating\nthickness",
+     "method": "− ASTM A123: 2024\n− ASTM A153: 2023",
+     "standards": [
+      {
+       "raw": "ASTM A123: 2024",
+       "key": "ASTM A123",
+       "family": "ASTM A123",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A153: 2023",
+       "key": "ASTM A153",
+       "family": "ASTM A153",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 60099-4",
+     "family": "TIS 60099",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60099-4",
+     "family": "IEC 60099",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A123",
+     "family": "ASTM A123",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A153",
+     "family": "ASTM A153",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. Low voltage surge arrester\n− Reference Voltage (Uref)\n490V r.m.s. - 940V r.m.s.\n− Reference Current (Iref)\n1.0 mA peak\n− Continuous Operating\nCurrent (Ic) <1 mA r.m.s.\n− Nominal discharge current\n(In) 5kA peak\n− Maximum discharge\ncurrent (Imax) 10kA peak\n− Rated Frequency 50Hz",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "− Measurement of continuous\noperating current (Ic) at\nmaximum continuous operating\nvoltage (Uc)",
+     "method": "− IEC 61643-1 Edition 1.1\n(2002-01)\n− IEC 61643-1 Edition 2.0\n(2005-03)",
+     "standards": [
+      {
+       "raw": "IEC 61643-1 Edition 1.1 | IEC 61643-1 Edition 2.0",
+       "key": "IEC 61643-1",
+       "family": "IEC 61643",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Measurement of reference\nvoltage (Uref) at reference\ncurrent (Iref)",
+     "method": "− IEC 60099-4 Edition 3.0\n(2014-06)\n− IEC 60099-4 Edition 2.2\n(2009-05)\n− IEC 60099-4 Edition 2.1\n(2006-07)",
+     "standards": [
+      {
+       "raw": "IEC 60099-4 Edition 3.0 | IEC 60099-4 Edition 2.2 | IEC 60099-4 Edition 2.1",
+       "key": "IEC 60099-4",
+       "family": "IEC 60099",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Identification and marking",
+     "method": "− IEC 61643-1 Edition 1.1\n(2002-01)\n− IEC 61643-1 Edition 2.0\n(2005-03)",
+     "standards": [
+      {
+       "raw": "IEC 61643-1 Edition 1.1 | IEC 61643-1 Edition 2.0",
+       "key": "IEC 61643-1",
+       "family": "IEC 61643",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61643-1",
+     "family": "IEC 61643",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60099-4",
+     "family": "IEC 60099",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. High-voltage distribution fuse\ncutouts\n− Rate maximum (design)\nvoltage 27kV r.m.s\n− Rate continuous current\n100 A r.m.s\n− Rate interrupting current\n12 kA r.m.s asymmetrical\n− Rate frequency 50Hz\n−",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "− Power frequency dry withstand\nvoltage tests",
+     "method": "− IEEE C37.42: 2009",
+     "standards": [
+      {
+       "raw": "IEEE C37.42: 2009",
+       "key": "IEEE C37.42",
+       "family": "IEEE C37",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Pressure tests for the fuse\nholders\n− Average of Zn coating\nthickness\n− Mechanical strength (operation)\ntest for the fuse cutouts\n− Dimension tests for the fuse\nholder",
+     "method": "− PEA Specification no.\nRPRO-012/2556 Rev.02",
+     "standards": [
+      {
+       "raw": "PEA Specification no.\nRPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEEE C37.42",
+     "family": "IEEE C37",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RPRO-012",
+     "family": "PEA RPRO-012",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. High-voltage distribution fuse\ncutouts\n− Rate maximum (design)\nvoltage 38kV r.m.s\n− Rate continuous current\n100 A r.m.s\n− Rate interrupting current 8\nkA r.m.s asymmetrical\n− Rate frequency 50 Hz",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "− Power frequency dry withstand\nvoltage tests",
+     "method": "− IEEE C37.42: 2009",
+     "standards": [
+      {
+       "raw": "IEEE C37.42: 2009",
+       "key": "IEEE C37.42",
+       "family": "IEEE C37",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Pressure tests for the fuse\nholders\n− Average of zinc coating\nthickness\n− Mechanical strength (operation)\ntest for the fuse cutouts\n− Dimension tests for the\nfuse holder",
+     "method": "− PEA Specification no.\nRPRO-012/2556 Rev.02",
+     "standards": [
+      {
+       "raw": "PEA Specification no.\nRPRO-012",
+       "key": "PEA RPRO-012",
+       "family": "PEA RPRO-012",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEEE C37.42",
+     "family": "IEEE C37",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RPRO-012",
+     "family": "PEA RPRO-012",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. Low-Voltage fuse switch\ndisconnectors\n− Rated operational voltage\n(Ue) 500V r.m.s.\n− Rated operational current\n(Ie) 400A r.m.s.\n− Rated frequency 50Hz",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "− Visual check\n− Dimension test\n− Mechanical endurance test\n− Contact Resistance\n− Torque test\n− Assembly test\n− Temperature rise test\n− Indicator check\n− Power frequency withstand\nvoltage test",
+     "method": "− PEA Specification No.\nRPRO-052/2562",
+     "standards": [
+      {
+       "raw": "PEA Specification No.\nRPRO-052",
+       "key": "PEA RPRO-052",
+       "family": "PEA RPRO-052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "− Leakage current",
+     "method": "− IEC 60947-3 Edition 4.0\n(2020-04)",
+     "standards": [
+      {
+       "raw": "IEC 60947-3 Edition 4.0",
+       "key": "IEC 60947-3",
+       "family": "IEC 60947",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "− Average of zinc coating\nthickness",
+     "method": "− PEA Specification No.\nRPRO-052/2562\n− ASTM E376-19",
+     "standards": [
+      {
+       "raw": "PEA Specification No.\nRPRO-052",
+       "key": "PEA RPRO-052",
+       "family": "PEA RPRO-052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E376-19",
+       "key": "ASTM E376",
+       "family": "ASTM E376",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RPRO-052",
+     "family": "PEA RPRO-052",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60947-3",
+     "family": "IEC 60947",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E376",
+     "family": "ASTM E376",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

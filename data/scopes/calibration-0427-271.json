@@ -1,0 +1,93 @@
+{
+ "id": 271,
+ "type": "calibration",
+ "accreditation_no": "0427",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-306/0xtby13oOa-date_time20260319_090340.pdf/C0427.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-306/0xtby13oOa-date_time20260319_090340.pdf/C0427.pdf",
+  "sha256": "1c5a2213caf0ab55d480a1e7142ec0590023ab73fb423438577005f237e92828",
+  "bytes": 145626
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0189",
+  "accreditation_no": "0427",
+  "issue_no": "1",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "อุณหภูมิ (Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature sensor\nThermocouple\nType K\n100 °C to 600 °C\n> 600 °C to 1 200 °C\nType S, R\n100 °C to 600 °C\n> 600 °C to 1 200 °C",
+     "cmc": "2.9°C\n3.8°C\n3.2°C\n3.8°C",
+     "method": "Comparison with standard\nthermometer",
+     "lines": [
+      [
+       "Temperature sensor",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "Thermocouple",
+       "",
+       "thermometer"
+      ],
+      [
+       "Type K",
+       "",
+       ""
+      ],
+      [
+       "100 °C to 600 °C",
+       "2.9°C",
+       ""
+      ],
+      [
+       "> 600 °C to 1 200 °C",
+       "3.8°C",
+       ""
+      ],
+      [
+       "Type S, R",
+       "",
+       ""
+      ],
+      [
+       "100 °C to 600 °C",
+       "3.2°C",
+       ""
+      ],
+      [
+       "> 600 °C to 1 200 °C",
+       "3.8°C",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with standard\nthermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

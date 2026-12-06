@@ -1,0 +1,48 @@
+{
+ "id": 459,
+ "type": "testing",
+ "accreditation_no": "1673",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-274/Sg87f3qIr7-date_time20221223_091223..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-65-274/Sg87f3qIr7-date_time20221223_091223..pdf",
+  "sha256": "2967b179c681f8541bf00cd149254eac4b82e8bd9944af6f933395caa3f9b0a1",
+  "bytes": 94111
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0049",
+  "accreditation_no": "1673",
+  "issue_no": "1",
+  "valid_from": "21 พฤศจิกายน พ.ศ. 2565",
+  "valid_to": "20 พฤศจิกายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "สถานที่ทำงาน\n(workplace)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Heavy metal in filter (PVC)\n• Pb\n0.0006 mg/filter to 0.025 mg/filter",
+     "method": "- WI-AS-VE-02 based on NIOSH\nmanual of analytical method\n(NMAM), method 7304, fifth\nedition, 25 June 2014\n(exclude sampling)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-AS-VE-02 based on NIOSH\nmanual of analytical method\n(NMAM), method 7304, fifth\nedition, 25 June 2014\n(exclude sampling)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

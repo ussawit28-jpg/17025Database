@@ -1,0 +1,107 @@
+{
+ "id": 532,
+ "type": "testing",
+ "accreditation_no": "1689",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-990/xdo24jsMFg-date_time20260924_100924.pdf/วาระที่ 71-2 บริษัท โคโคคุ อินโนเวทีฟ เทคโนโลยี จำกัด_signed.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-990/xdo24jsMFg-date_time20260924_100924.pdf/วาระที่ 71-2 บริษัท โคโคคุ อินโนเวทีฟ เทคโนโลยี จำกัด_signed.pdf",
+  "sha256": "a9357b701a5fc740d33f7bbaf6699466529010a894bcab99d23400a317b61f95",
+  "bytes": 178051
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0120",
+  "accreditation_no": "1689",
+  "issue_no": "3",
+  "valid_from": "23 กันยายน พ.ศ. 2569",
+  "valid_to": "15 มกราคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายางและผลิตภัณฑ์ยาง (Rubber and rubber products field)",
+   "product": "1. Vulcanized rubber",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Density\n0.10 g/cm3 to 8.00 g/cm3",
+     "method": "- JIS K 6268: 1998\nMethod A",
+     "standards": [
+      {
+       "raw": "JIS K 6268: 1998",
+       "key": "JIS K6268",
+       "family": "JIS K6268",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Hardness\nShore A",
+     "method": "- JIS K 6253-3: 2012",
+     "standards": [
+      {
+       "raw": "JIS K 6253-3: 2012",
+       "key": "JIS K6253-3",
+       "family": "JIS K6253",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tensile stress-strain properties\nLoad 200 N to 1000 N\n•Tensile Strength at break\n20 MPa to 100 MPa\n•Elongation at break (%)",
+     "method": "- JIS K 6251: 2017",
+     "standards": [
+      {
+       "raw": "JIS K 6251: 2017",
+       "key": "JIS K6251",
+       "family": "JIS K6251",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Compression set at\ntemperature 70 °C (%)",
+     "method": "- JIS K 6262: 2013",
+     "standards": [
+      {
+       "raw": "JIS K 6262: 2013",
+       "key": "JIS K6262",
+       "family": "JIS K6262",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS K6268",
+     "family": "JIS K6268",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS K6253-3",
+     "family": "JIS K6253",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS K6251",
+     "family": "JIS K6251",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS K6262",
+     "family": "JIS K6262",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": 1017,
+ "type": "testing",
+ "accreditation_no": "1804",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-174/pSimCC00vX-date_time20250130_030111..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-174/pSimCC00vX-date_time20250130_030111..pdf",
+  "sha256": "d6c8ceee869a47970997afc6372dec053a17a20f0a5ab72e3c095b1a767d9a36",
+  "bytes": 93340
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0037",
+  "accreditation_no": "1804",
+  "issue_no": "1",
+  "valid_from": "23 ธันวาคม พ.ศ. 2567",
+  "valid_to": "22 ธันวาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "ผลิตภัณฑ์เครื่องสำอาง\n(cosmetic products)\n•เจล\n(gel)\n•ครีม\n(cream)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- pH\n4.0 to 10.0",
+     "method": "- USP 43 – NF38 <791> 2020",
+     "standards": [
+      {
+       "raw": "USP 43 – NF38 <791> 2020",
+       "key": "USP <791>",
+       "family": "USP <791>",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "USP <791>",
+     "family": "USP <791>",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

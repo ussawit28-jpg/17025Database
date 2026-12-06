@@ -1,0 +1,109 @@
+{
+ "id": 42,
+ "type": "calibration",
+ "accreditation_no": "0399",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-577/sCYtTNgUei-date_time20250908_110940.pdf/Calibration 0399 Issue no 1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-577/sCYtTNgUei-date_time20250908_110940.pdf/Calibration 0399 Issue no 1.pdf",
+  "sha256": "40454f63f94a03f4b1588bdb32b3a7c73708d3038512ed6726396719c4b1a259",
+  "bytes": 175993
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0041",
+  "accreditation_no": "0399",
+  "issue_no": "1",
+  "valid_from": "2 กันยายน พ.ศ. 2564",
+  "valid_to": "1 กันยายน พ.ศ. 2569",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "เคมี (Chemical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Benzoic acid in water\naqueous - based beverages and\naqueous - based condiments\n50 mg/kg to 1 000 mg/kg\nMethyl paraben in water\naqueous - based beverages and\naqueous - based condiments\n50 mg/kg to 200 mg/kg\nn-Butyl paraben in water\naqueous - based beverages and\naqueous - based condiments\n50 mg/kg to 200 mg/kg",
+     "cmc": "8.0 % to 5.7 % in relative\n8.0 % to 6 % in relative\n10 % to 7.4 % in relative",
+     "method": "In-housed method:\nCA PA-01 by LC- IDMS,\nbased on J.Chromatogr.\nA, 883 (2000) 299 - 304.",
+     "lines": [
+      [
+       "Benzoic acid in water",
+       "",
+       "In-housed method:"
+      ],
+      [
+       "aqueous - based beverages and",
+       "",
+       "CA PA-01 by LC- IDMS,"
+      ],
+      [
+       "aqueous - based condiments",
+       "",
+       "based on J.Chromatogr."
+      ],
+      [
+       "50 mg/kg to 1 000 mg/kg",
+       "8.0 % to 5.7 % in relative",
+       "A, 883 (2000) 299 - 304."
+      ],
+      [
+       "Methyl paraben in water",
+       "",
+       ""
+      ],
+      [
+       "aqueous - based beverages and",
+       "",
+       ""
+      ],
+      [
+       "aqueous - based condiments",
+       "",
+       ""
+      ],
+      [
+       "50 mg/kg to 200 mg/kg",
+       "8.0 % to 6 % in relative",
+       ""
+      ],
+      [
+       "n-Butyl paraben in water",
+       "",
+       ""
+      ],
+      [
+       "aqueous - based beverages and",
+       "",
+       ""
+      ],
+      [
+       "aqueous - based condiments",
+       "",
+       ""
+      ],
+      [
+       "50 mg/kg to 200 mg/kg",
+       "10 % to 7.4 % in relative",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีภายในของห้องปฏิบัติการ ไม่อ้างถึงมาตรฐาน"
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

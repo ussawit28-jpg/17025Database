@@ -1,0 +1,561 @@
+{
+ "id": 750,
+ "type": "testing",
+ "accreditation_no": "0385",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_011/3jRirSuMLR-date_time20250814_020852.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_011/3jRirSuMLR-date_time20250814_020852.pdf",
+  "sha256": "b92ec3344b98137ec40c8e6cc895e21ff2a26d74bf98ea451f22b4d1224fe361",
+  "bytes": 176493
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0013",
+  "accreditation_no": "0385",
+  "issue_no": "4",
+  "valid_from": "25 กรกฎาคม พ.ศ. 2568",
+  "valid_to": "7 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "เทอร์โมพลาสติก\n(Thermoplastics)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tensile properties\n• Tensile stress\n4 N/mm2 to 196 N/mm2\n• Tensile strength\n4 N/mm2 to 196 N/mm2\n• Elongation\nup to 400%\n• Nominal strain at break\nup to 400%\n- Tensile properties\n• Stress\n4 MPa to 196 MPa\n• Strength\n4 MPa to 196 MPa\n• Strain\nup to 400%\n• Nominal strain at break\nup to 400%",
+     "method": "- ASTM D638-22\n- ISO 527-1:2019 and\nISO 527-2:2012",
+     "standards": [
+      {
+       "raw": "ASTM D638-22",
+       "key": "ASTM D638",
+       "family": "ASTM D638",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 527-1:2019",
+       "key": "ISO 527-1",
+       "family": "ISO 527",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 527-2:2012",
+       "key": "ISO 527-2",
+       "family": "ISO 527",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Hardness, shore D\n20 to 80",
+     "method": "- ASTM D2240-15\n(Reapproved 2021)\n- ISO 868:2003",
+     "standards": [
+      {
+       "raw": "ASTM D2240-15\n(Reapproved 2021)",
+       "key": "ASTM D2240",
+       "family": "ASTM D2240",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 868:2003",
+       "key": "ISO 868",
+       "family": "ISO 868",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D638",
+     "family": "ASTM D638",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-1",
+     "family": "ISO 527",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 527-2",
+     "family": "ISO 527",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2240",
+     "family": "ASTM D2240",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 868",
+     "family": "ISO 868",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "เทอร์โมพลาสติก (Thermoplastics)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Melt flow rate at 190°C, 200°C,\n220°C, 230°C and 250 °C\n0.10g/10 min to 50 g/10 min",
+     "method": "- ASTM D1238-23\n(Procedure A)\n- ISO 1133-1:2022\n(Procedure A)",
+     "standards": [
+      {
+       "raw": "ASTM D1238-23",
+       "key": "ASTM D1238",
+       "family": "ASTM D1238",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1133-1:2022",
+       "key": "ISO 1133-1",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Specific gravity at 23/23°C\n0.800 to 1.500",
+     "method": "- ASTM D792-20 (Method A)",
+     "standards": [
+      {
+       "raw": "ASTM D792-20",
+       "key": "ASTM D792",
+       "family": "ASTM D792",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Density at 23°C\n0.800 g/cm3 to 1.500 g/cm3",
+     "method": "- ASTM D792-20 (Method A)\n- ISO 1183-1:2019\n(Method A)",
+     "standards": [
+      {
+       "raw": "ASTM D792-20",
+       "key": "ASTM D792",
+       "family": "ASTM D792",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1183-1:2019",
+       "key": "ISO 1183-1",
+       "family": "ISO 1183",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Izod pendulum impact resistance\n2 J/m to 900 J/m\n(0.2 kg-cm/cm to 90 kg-cm/cm)",
+     "method": "- ASTM D256-23ε1\n(Method A)",
+     "standards": [
+      {
+       "raw": "ASTM D256-23ε1",
+       "key": "ASTM D256",
+       "family": "ASTM D256",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Izod impact strength at 23°C\n0.071 kJ/m2 to 67.5 kJ/m2",
+     "method": "- ISO 180:2023",
+     "standards": [
+      {
+       "raw": "ISO 180:2023",
+       "key": "ISO 180",
+       "family": "ISO 180",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1238",
+     "family": "ASTM D1238",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1133-1",
+     "family": "ISO 1133",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D792",
+     "family": "ASTM D792",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1183-1",
+     "family": "ISO 1183",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D256",
+     "family": "ASTM D256",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 180",
+     "family": "ISO 180",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายางและผลิตภัณฑ์ยาง (Rubber and rubber products field)",
+   "product": "ยางและผลิตภัณฑ์ยาง\n(Rubber and rubber products)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Hardness, Shore A\n20 to 80",
+     "method": "- ASTM D2240-15\n(Reapproved 2021)\n- ISO 868: 2003",
+     "standards": [
+      {
+       "raw": "ASTM D2240-15\n(Reapproved 2021)",
+       "key": "ASTM D2240",
+       "family": "ASTM D2240",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 868: 2003",
+       "key": "ISO 868",
+       "family": "ISO 868",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Rubber deterioration",
+     "method": "- ASTM D1149-18\n(Method B, Procedure B1)",
+     "standards": [
+      {
+       "raw": "ASTM D1149-18",
+       "key": "ASTM D1149",
+       "family": "ASTM D1149",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D2240",
+     "family": "ASTM D2240",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 868",
+     "family": "ISO 868",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1149",
+     "family": "ASTM D1149",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. วัสดุฉนวน\n(Insulation materials)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Thermal conductivity\n0.005 W/m·K to 0.500 W/m·K",
+     "method": "- ASTM C518-21",
+     "standards": [
+      {
+       "raw": "ASTM C518-21",
+       "key": "ASTM C518",
+       "family": "ASTM C518",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Linear Shrinkage\nPreformed Flexible Elastomeric\nCellular Thermal Insulation in\nSheet and Tubular Form",
+     "method": "- ASTM C534/C534M-24",
+     "standards": [
+      {
+       "raw": "ASTM C534/C534M-24",
+       "key": "ASTM C534",
+       "family": "ASTM C534",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM C518",
+     "family": "ASTM C518",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C534",
+     "family": "ASTM C534",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. วัสดุโลหะ และวัสดุเคลือบโลหะ\n(Metal and coated metal materials)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Salt spray (fog) test",
+     "method": "- ASTM B117-19\n- ISO 9227-2022",
+     "standards": [
+      {
+       "raw": "ASTM B117-19",
+       "key": "ASTM B117",
+       "family": "ASTM B117",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 9227-2022",
+       "key": "ISO 9227",
+       "family": "ISO 9227",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM B117",
+     "family": "ASTM B117",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 9227",
+     "family": "ISO 9227",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. วัสดุฉนวน\n(Insulation materials)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Thermal conductivity\n0.005 W/m·K to\n0.500 W/m·K",
+     "method": "- ASTM C518-21",
+     "standards": [
+      {
+       "raw": "ASTM C518-21",
+       "key": "ASTM C518",
+       "family": "ASTM C518",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM C518",
+     "family": "ASTM C518",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "2. วัสดุโลหะ และวัสดุเคลือบโลหะ\n(Metal and coated metal materials)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Salt spray (fog) test",
+     "method": "- ASTM B117-19\n- ISO9227-2022",
+     "standards": [
+      {
+       "raw": "ASTM B117-19",
+       "key": "ASTM B117",
+       "family": "ASTM B117",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO9227-2022",
+       "key": "ISO 9227",
+       "family": "ISO 9227",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM B117",
+     "family": "ASTM B117",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 9227",
+     "family": "ISO 9227",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "3. วัสดุภายในรถยนต์\n(Automotive interior material)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Temperature resistance\n• Heat resistance at 80°C",
+     "method": "- TSM0502G (2021)\nSection 4.1.1 (Method A)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TSM0502G (2021)\nSection 4.1.1 (Method A)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Thermal cycle test",
+     "method": "- TSM0502G (2021)\nSection 4.1.3 (Method A)",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TSM0502G (2021)\nSection 4.1.3 (Method A)",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Vibration resistance",
+     "method": "- ES-X83244 (2008) Section3.7",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ES-X83244 (2008) Section3.7",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Accelerated exposure using\na controlled irradiance\nXenon-Arc",
+     "method": "- SAE J2412 : 2024",
+     "standards": [
+      {
+       "raw": "SAE J2412 : 2024",
+       "key": "SAE J2412",
+       "family": "SAE J2412",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Xenon Arc Exposure Test with\nEnhanced Light and water\nExposure for Transportation\ncoatings",
+     "method": "- ASTM D7869-17",
+     "standards": [
+      {
+       "raw": "ASTM D7869-17",
+       "key": "ASTM D7869",
+       "family": "ASTM D7869",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Resistance to interior weathering",
+     "method": "- FLTM BO116-01:2018",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "FLTM BO116-01:2018",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Fogging characteristics\n• Photometric\n• Gravimetric",
+     "method": "- SAE J1756:2006",
+     "standards": [
+      {
+       "raw": "SAE J1756:2006",
+       "key": "SAE J1756",
+       "family": "SAE J1756",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Fogging characteristics\n• Fogging value\n• Mass of condensable\nconstituents",
+     "method": "- ISO 6452-2021",
+     "standards": [
+      {
+       "raw": "ISO 6452-2021",
+       "key": "ISO 6452",
+       "family": "ISO 6452",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "SAE J2412",
+     "family": "SAE J2412",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D7869",
+     "family": "ASTM D7869",
+     "role": "หลัก"
+    },
+    {
+     "key": "SAE J1756",
+     "family": "SAE J1756",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6452",
+     "family": "ISO 6452",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

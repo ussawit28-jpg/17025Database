@@ -1,0 +1,155 @@
+{
+ "id": 1030,
+ "type": "testing",
+ "accreditation_no": "1808",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-246/1z6ukI6Jga-date_time20250303_070309..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-246/1z6ukI6Jga-date_time20250303_070309..pdf",
+  "sha256": "a0dab0924ddbc3d50b621075084f635951682b206a90055799d974e74fd3d1ed",
+  "bytes": 96053
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0052",
+  "accreditation_no": "1808",
+  "issue_no": "1",
+  "valid_from": "27 มกราคม พ.ศ. 2568",
+  "valid_to": "26 มกราคม พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "",
+   "product": "1. สาขาวัสดุและอุปกรณ์ทางการแพทย์\n(Material and medical device field)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "",
+   "product": "Material nonwoven fabric",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Water resistance\n• Hydrostatic pressure test\n0 mbar to 800 mbar",
+     "method": "- AATCC 127-2018",
+     "standards": [
+      {
+       "raw": "AATCC 127-2018",
+       "key": "AATCC 127",
+       "family": "AATCC 127",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Impact penetration test\n0 g to 30 g",
+     "method": "- AATCC 42-2017",
+     "standards": [
+      {
+       "raw": "AATCC 42-2017",
+       "key": "AATCC 42",
+       "family": "AATCC 42",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Strength-Grab test\n10 N to 200 N",
+     "method": "- ASTM D5034-21",
+     "standards": [
+      {
+       "raw": "ASTM D5034-21",
+       "key": "ASTM D5034",
+       "family": "ASTM D5034",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Elongation-Grab test\n10 % to 500 %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tear Test\n10 N to 200 N",
+     "method": "- ASTM D5587-15\n(Reapproved 2019)",
+     "standards": [
+      {
+       "raw": "ASTM D5587-15\n(Reapproved 2019)",
+       "key": "ASTM D5587",
+       "family": "ASTM D5587",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AATCC 127",
+     "family": "AATCC 127",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 42",
+     "family": "AATCC 42",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5034",
+     "family": "ASTM D5034",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5587",
+     "family": "ASTM D5587",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "",
+   "product": "Face Mask",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Differential pressure test (Delta P)\n0 Pa/cm2 to 60 Pa/cm2\n(0 mmH2O/cm2 to\n6.0 mmH2O/cm2)",
+     "method": "- EN 14683-2019\n(Annex C)",
+     "standards": [
+      {
+       "raw": "EN 14683-2019",
+       "key": "EN 14683",
+       "family": "EN 14683",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EN 14683",
+     "family": "EN 14683",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

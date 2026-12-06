@@ -1,0 +1,338 @@
+{
+ "id": 612,
+ "type": "calibration",
+ "accreditation_no": "0451",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_047/dbWQspYIwo-date_time20240916_080905.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_047/dbWQspYIwo-date_time20240916_080905.pdf",
+  "sha256": "2d0706a6194db2195a277a912cce9a3bd06d52f6f32e13d2244d4750f9f06b08",
+  "bytes": 175263
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0177",
+  "accreditation_no": "0451",
+  "issue_no": "2",
+  "valid_from": "27 สิงหาคม พ.ศ. 2567",
+  "valid_to": "2 เมษายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "เครื่องมือแพทย์ (Medical devices)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Non-Invasive sphygmomanometer\nStatic pressure\n0 kPa to 40 kPa\nPulse rate\n40 BPM to 180 BPM\nInvasive critical care ventilator\n(Intermittent positive pressure\nventilator)\nInspiratory pressure\n1.47 kPa to 2.46 kPa\nPositive end expiratory pressure\n0.49 kPa to 0.99 kPa\nInspiratory tidal volume\n300 ml to 500 ml\nExpiratory tidal volume\n300 ml to 500 ml\nOxygen concentration\n30 % to 90 %",
+     "cmc": "0.32 kPa\n2.0 BPM\n4.5 %\n4.5 %\n4.0 %\n4.0 %\n2.6 %",
+     "method": "SMM 02-1\nClause 7.3.2 and 7.3.3\nSMM 04-1",
+     "lines": [
+      [
+       "Non-Invasive sphygmomanometer",
+       "",
+       "SMM 02-1"
+      ],
+      [
+       "Static pressure",
+       "",
+       "Clause 7.3.2 and 7.3.3"
+      ],
+      [
+       "0 kPa to 40 kPa",
+       "0.32 kPa",
+       ""
+      ],
+      [
+       "Pulse rate",
+       "",
+       ""
+      ],
+      [
+       "40 BPM to 180 BPM",
+       "2.0 BPM",
+       ""
+      ],
+      [
+       "Invasive critical care ventilator",
+       "",
+       "SMM 04-1"
+      ],
+      [
+       "(Intermittent positive pressure",
+       "",
+       ""
+      ],
+      [
+       "ventilator)",
+       "",
+       ""
+      ],
+      [
+       "Inspiratory pressure",
+       "",
+       ""
+      ],
+      [
+       "1.47 kPa to 2.46 kPa",
+       "4.5 %",
+       ""
+      ],
+      [
+       "Positive end expiratory pressure",
+       "",
+       ""
+      ],
+      [
+       "0.49 kPa to 0.99 kPa",
+       "4.5 %",
+       ""
+      ],
+      [
+       "Inspiratory tidal volume",
+       "",
+       ""
+      ],
+      [
+       "300 ml to 500 ml",
+       "4.0 %",
+       ""
+      ],
+      [
+       "Expiratory tidal volume",
+       "",
+       ""
+      ],
+      [
+       "300 ml to 500 ml",
+       "4.0 %",
+       ""
+      ],
+      [
+       "Oxygen concentration",
+       "",
+       ""
+      ],
+      [
+       "30 % to 90 %",
+       "2.6 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "SMM 02-1",
+       "key": "SMM 02-1",
+       "family": "SMM 02-1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SMM 04-1",
+       "key": "SMM 04-1",
+       "family": "SMM 04-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Volumetric infusion pump\nFlow rate\n10 ml/h to 200 ml/h",
+     "cmc": "3.0 %",
+     "method": "SMM 03-1",
+     "lines": [
+      [
+       "Volumetric infusion pump",
+       "",
+       "SMM 03-1"
+      ],
+      [
+       "Flow rate",
+       "",
+       ""
+      ],
+      [
+       "10 ml/h to 200 ml/h",
+       "3.0 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "SMM 03-1",
+       "key": "SMM 03-1",
+       "family": "SMM 03-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Non-Invasive sphygmomanometer\nStatic pressure\n0 kPa to 40 kPa\nPulse rate\n40 BPM to 180 BPM\nInvasive critical care ventilator\n(Intermittent positive pressure\nventilator)\nInspiratory pressure\n1.47 kPa to 2.46 kPa\nPositive end expiratory pressure\n0.49 kPa to 0.99 kPa\nInspiratory tidal volume\n300 ml to 500 ml\nExpiratory tidal volume\n300 ml to 500 ml\nOxygen concentration\n30 % to 90 %\nVolumetric infusion pump\nFlow rate\n10 ml/h to 200 ml/h",
+     "cmc": "0.32 kPa\n2.0 BPM\n4.5 %\n4.5 %\n4.0 %\n4.0 %\n2.6 %\n3.0 %",
+     "method": "SMM 02-1\nClause 7.3.2 and 7.3.3\nSMM 04-1\nSMM 03-1",
+     "lines": [
+      [
+       "Non-Invasive sphygmomanometer",
+       "",
+       "SMM 02-1"
+      ],
+      [
+       "Static pressure",
+       "",
+       "Clause 7.3.2 and 7.3.3"
+      ],
+      [
+       "0 kPa to 40 kPa",
+       "0.32 kPa",
+       ""
+      ],
+      [
+       "Pulse rate",
+       "",
+       ""
+      ],
+      [
+       "40 BPM to 180 BPM",
+       "2.0 BPM",
+       ""
+      ],
+      [
+       "Invasive critical care ventilator",
+       "",
+       "SMM 04-1"
+      ],
+      [
+       "(Intermittent positive pressure",
+       "",
+       ""
+      ],
+      [
+       "ventilator)",
+       "",
+       ""
+      ],
+      [
+       "Inspiratory pressure",
+       "",
+       ""
+      ],
+      [
+       "1.47 kPa to 2.46 kPa",
+       "4.5 %",
+       ""
+      ],
+      [
+       "Positive end expiratory pressure",
+       "",
+       ""
+      ],
+      [
+       "0.49 kPa to 0.99 kPa",
+       "4.5 %",
+       ""
+      ],
+      [
+       "Inspiratory tidal volume",
+       "",
+       ""
+      ],
+      [
+       "300 ml to 500 ml",
+       "4.0 %",
+       ""
+      ],
+      [
+       "Expiratory tidal volume",
+       "",
+       ""
+      ],
+      [
+       "300 ml to 500 ml",
+       "4.0 %",
+       ""
+      ],
+      [
+       "Oxygen concentration",
+       "",
+       ""
+      ],
+      [
+       "30 % to 90 %",
+       "2.6 %",
+       ""
+      ],
+      [
+       "Volumetric infusion pump",
+       "",
+       "SMM 03-1"
+      ],
+      [
+       "Flow rate",
+       "",
+       ""
+      ],
+      [
+       "10 ml/h to 200 ml/h",
+       "3.0 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "SMM 02-1",
+       "key": "SMM 02-1",
+       "family": "SMM 02-1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SMM 04-1",
+       "key": "SMM 04-1",
+       "family": "SMM 04-1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SMM 03-1",
+       "key": "SMM 03-1",
+       "family": "SMM 03-1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "SMM 02-1",
+     "family": "SMM 02-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "SMM 04-1",
+     "family": "SMM 04-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "SMM 03-1",
+     "family": "SMM 03-1",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

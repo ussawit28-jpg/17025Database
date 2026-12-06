@@ -1,0 +1,499 @@
+{
+ "id": 813,
+ "type": "testing",
+ "accreditation_no": "1733",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_266/R7BFpOZr0p-date_time20260427_020420.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_266/R7BFpOZr0p-date_time20260427_020420.pdf",
+  "sha256": "7568c86d197bc958d80ffe8ed629d9cf360d03e23781722943af1d346c83bd40",
+  "bytes": 408527
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 7,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0043",
+  "accreditation_no": "1733",
+  "issue_no": "3",
+  "valid_from": "31 มีนาคม พ.ศ. 2569",
+  "valid_to": "27 พฤศจิกายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Cross connector,\nParallel connector,\nIn line connector,\nT connector,\nClamp for parallel\nconnection,\nClamp for T connection,\nPipe clamp for parallel\nconnection,\nPipe clamp T connection,\nBridging component,\nEquipotential bonding bar",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Static mechanical withstand-\ncapability test\n- Electrical test\n- Static mechanical test\n- Electrical test",
+     "method": "- IEC 62561-1 Edition 3.0 2023\n- มอก. 3024 เล่ม 1-2563\n(TIS 3024 Part 1-2563 (2020))",
+     "standards": [
+      {
+       "raw": "IEC 62561-1 Edition 3.0 2023",
+       "key": "IEC 62561-1",
+       "family": "IEC 62561",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3024 เล่ม 1-2563 | TIS 3024 Part 1-2563 (2020)",
+       "key": "TIS 3024-1",
+       "family": "TIS 3024",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62561-1",
+     "family": "IEC 62561",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3024-1",
+     "family": "TIS 3024",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Air termination conductors",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Test for thickness of coating\n- Bend and adhesion test for\ncoated conductors\n- Electrical resistivity test\n- Tensile test\n- Testing rate base on stress rate\n(Method B)\n• Upper yield strength\n• Lower yield strength\n• Proof strength\n• Tensile strength\n• Percentage elongation after\nfracture",
+     "method": "- มอก. 3024 เล่ม 2-2563\n(TIS 3024 Part 2-2563 (2020))\n- IEC 62561-2 Edition 2.0 2018\n- ISO 6892-1 Third edition 2019",
+     "standards": [
+      {
+       "raw": "มอก. 3024 เล่ม 2-2563 | TIS 3024 Part 2-2563 (2020)",
+       "key": "TIS 3024-2",
+       "family": "TIS 3024",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62561-2 Edition 2.0 2018",
+       "key": "IEC 62561-2",
+       "family": "IEC 62561",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3024-2",
+     "family": "TIS 3024",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62561-2",
+     "family": "IEC 62561",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. Air termination rods",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Test for thickness of coating\n- Bend and adhesion test for\ncoated conductors\n- Electrical resistivity test\n- Tensile test\n- Testing rate base on stress rate\n(Method B)\n• Upper yield strength\n• Lower yield strength\n• Proof strength\n• Tensile strength\n• Percentage elongation after\nfracture",
+     "method": "- มอก. 3024 เล่ม 2-2563\n(TIS 3024 Part 2-2563 (2020))\n- IEC 62561-2 Edition 2.0 2018\n- ISO 6892-1 Third edition 2019",
+     "standards": [
+      {
+       "raw": "มอก. 3024 เล่ม 2-2563 | TIS 3024 Part 2-2563 (2020)",
+       "key": "TIS 3024-2",
+       "family": "TIS 3024",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62561-2 Edition 2.0 2018",
+       "key": "IEC 62561-2",
+       "family": "IEC 62561",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3024-2",
+     "family": "TIS 3024",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62561-2",
+     "family": "IEC 62561",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. Earth-lead in rods",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Test for thickness of coating\n- Bend and adhesion test for\ncoated conductors\n- Electrical resistivity test\n- Tensile test\n- Testing rate base on stress rate\n(Method B)\n• Upper yield strength\n• Lower yield strength\n• Proof strength\n• Tensile strength\n• Percentage elongation after\nfracture",
+     "method": "- มอก. 3024 เล่ม 2-2563\n(TIS 3024 Part 2-2563 (2020))\n- IEC 62561-2 Edition 2.0 2018\n- ISO 6892-1 Third edition 2019",
+     "standards": [
+      {
+       "raw": "มอก. 3024 เล่ม 2-2563 | TIS 3024 Part 2-2563 (2020)",
+       "key": "TIS 3024-2",
+       "family": "TIS 3024",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62561-2 Edition 2.0 2018",
+       "key": "IEC 62561-2",
+       "family": "IEC 62561",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3024-2",
+     "family": "TIS 3024",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62561-2",
+     "family": "IEC 62561",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. Down-conductor",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Test for thickness of coating\n- Bend and adhesion test for\ncoated conductors\n- Electrical resistivity test\n- Tensile test\n- Testing rate base on stress rate\n(Method B)\n• Upper yield strength\n• Lower yield strength\n• Proof strength\n• Tensile strength\n• Percentage elongation after\nfracture",
+     "method": "- มอก. 3024 เล่ม 2-2563\n(TIS 3024 Part 2-2563 (2020))\n- IEC 62561-2 Edition 2.0 2018\n- ISO 6892-1 Third edition 2019",
+     "standards": [
+      {
+       "raw": "มอก. 3024 เล่ม 2-2563 | TIS 3024 Part 2-2563 (2020)",
+       "key": "TIS 3024-2",
+       "family": "TIS 3024",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62561-2 Edition 2.0 2018",
+       "key": "IEC 62561-2",
+       "family": "IEC 62561",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3024-2",
+     "family": "TIS 3024",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62561-2",
+     "family": "IEC 62561",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. Earth electrodes",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Test for thickness of coating on\nearth rods\n- Adhesion test\n- Bend test\n- Electrical resistivity test\n- Tensile strength test\n- Test for yield/tensile ratio\n- Testing rate base on stress rate\n(Method B)\n• Upper yield strength\n• Lower yield strength\n• Proof strength\n• Tensile strength\n• Percentage elongation after\nfracture",
+     "method": "- มอก. 3024 เล่ม 2-2563\n(TIS 3024 Part 2-2563 (2020))\n- IEC 62561-2 Edition 2.0 2018\n- ISO 6892-1 Third edition 2019",
+     "standards": [
+      {
+       "raw": "มอก. 3024 เล่ม 2-2563 | TIS 3024 Part 2-2563 (2020)",
+       "key": "TIS 3024-2",
+       "family": "TIS 3024",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62561-2 Edition 2.0 2018",
+       "key": "IEC 62561-2",
+       "family": "IEC 62561",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-1",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3024-2",
+     "family": "TIS 3024",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62561-2",
+     "family": "IEC 62561",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7. Couplers for earth rods",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Electrical test\n- Tensile strength test",
+     "method": "- มอก. 3024 เล่ม 2-2563\n(TIS 3024 Part 2-2563 (2020))\n- IEC 62561-2 Edition 2.0 2018",
+     "standards": [
+      {
+       "raw": "มอก. 3024 เล่ม 2-2563 | TIS 3024 Part 2-2563 (2020)",
+       "key": "TIS 3024-2",
+       "family": "TIS 3024",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62561-2 Edition 2.0 2018",
+       "key": "IEC 62561-2",
+       "family": "IEC 62561",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3024-2",
+     "family": "TIS 3024",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62561-2",
+     "family": "IEC 62561",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8. Conductor fasteners",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Lateral load test\n- Axial load test",
+     "method": "- มอก. 3024 เล่ม 4-2563\n(TIS 3024 Part 4-2563 (2020))\n- IEC 62561-4 Edition 3.0 2023-10",
+     "standards": [
+      {
+       "raw": "มอก. 3024 เล่ม 4-2563 | TIS 3024 Part 4-2563 (2020)",
+       "key": "TIS 3024-4",
+       "family": "TIS 3024",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62561-4 Edition 3.0 2023-10",
+       "key": "IEC 62561-4",
+       "family": "IEC 62561",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3024-4",
+     "family": "TIS 3024",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62561-4",
+     "family": "IEC 62561",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "9. Earth electrodes inspection\nhousing",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Load test",
+     "method": "- มอก. 3024 เล่ม 5-2564\n(TIS 3024 Part 5-2564 (2021))\n- IEC 62561-5 Edition 2.0 2017\n- IEC 62561-5 Edition 3.0 2023",
+     "standards": [
+      {
+       "raw": "มอก. 3024 เล่ม 5-2564 | TIS 3024 Part 5-2564 (2021)",
+       "key": "TIS 3024-5",
+       "family": "TIS 3024",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62561-5 Edition 2.0 2017 | IEC 62561-5 Edition 3.0 2023",
+       "key": "IEC 62561-5",
+       "family": "IEC 62561",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3024-5",
+     "family": "TIS 3024",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62561-5",
+     "family": "IEC 62561",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "10. Earthing enhancing\ncompounds",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Determination of resistivity",
+     "method": "- มอก. 3024 เล่ม 7-2564\n(TIS 3024 Part 7-2564 (2021))\n- IEC 62561-7 Edition 2.0 2018",
+     "standards": [
+      {
+       "raw": "มอก. 3024 เล่ม 7-2564 | TIS 3024 Part 7-2564 (2021)",
+       "key": "TIS 3024-7",
+       "family": "TIS 3024",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62561-7 Edition 2.0 2018",
+       "key": "IEC 62561-7",
+       "family": "IEC 62561",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3024-7",
+     "family": "TIS 3024",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62561-7",
+     "family": "IEC 62561",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "11. Surge protective devices\nconnected to AC low\nvoltage power systems",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Residual voltage\n- Residual voltage with 8/20 current\nImpulses",
+     "method": "- IEC 61643-11 Edition 2.0\n2025-06\n- IEC 61643-01 Edition 1.0\n2024-12",
+     "standards": [
+      {
+       "raw": "IEC 61643-11 Edition 2.0\n2025-06",
+       "key": "IEC 61643-11",
+       "family": "IEC 61643",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61643-01 Edition 1.0\n2024-12",
+       "key": "IEC 61643-01",
+       "family": "IEC 61643",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61643-11",
+     "family": "IEC 61643",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61643-01",
+     "family": "IEC 61643",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "id": 958,
+ "type": "testing",
+ "accreditation_no": "1779",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-798/gSNHMrSzQQ-date_time20260804_030811.pdf/1779.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-798/gSNHMrSzQQ-date_time20260804_030811.pdf/1779.pdf",
+  "sha256": "7e7e19c25d561fbc9bb6dfc2da8f063ee8108229f9ae840cb7ce905654445566",
+  "bytes": 83929
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0194",
+  "accreditation_no": "1779",
+  "issue_no": "1",
+  "valid_from": "24 มิถุนายน พ.ศ. 2567",
+  "valid_to": "23 มิถุนายน พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "ปล่องระบายอากาศเสีย\n(Stack)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Polychlorinated dibenzo-p-dioxins\n(PCDDs)\n• 2,3,7,8-TeCDD\n0.000500 ng/sample to\n0.100 ng/sample (TEQ)",
+     "method": "- UIA.T.01 based on US EPA,\nCode of Federal Regulation, 40\nCFR Part 60 Appendix A-7,\nMethod 23, July\n2018 and JIS K 0311, June 2005",
+     "standards": [
+      {
+       "raw": "CFR Part 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS K 0311",
+       "key": "JIS K0311",
+       "family": "JIS K0311",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "UIA.T.01 based on US EPA,\nCode of Federal Regulation, 40",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• 1,2,3,7,8-PeCDD\n0.00250 ng/sample to\n0.500 ng/sample (TEQ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• 1,2,3,4,7,8-HxCDD\n0.00250 ng/sample to\n0.500 ng/sample (TEQ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• 1,2,3,6,7,8-HxCDD\n0.00250 ng/sample to\n0.500 ng/sample (TEQ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• 1,2,3,7,8,9-HxCDD\n0.00250 ng/sample to\n0.500 ng/sample (TEQ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• 1,2,3,4,6,7,8-HpCDD\n0.00250 ng/sample to\n0.500 ng/sample (TEQ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• OCDD\n0.00500 ng/sample to\n1.00 ng/sample (TEQ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CFR 60",
+     "family": "CFR 60",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS K0311",
+     "family": "JIS K0311",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "ปล่องระบายอากาศเสีย (Stack)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Polychlorinated dibenzofurans\n(PCDFs)\n• 2,3,7,8-TeCDF\n0.000500 ng/sample to\n0.100 ng/sample (TEQ)",
+     "method": "- UIA.T.01 based on US EPA,\nCode of Federal Regulation,\n40 CFR Part 60 Appendix\nA-7, Method 23, July 2018\nand JIS K 0311, June 2005",
+     "standards": [
+      {
+       "raw": "40 CFR Part 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS K 0311",
+       "key": "JIS K0311",
+       "family": "JIS K0311",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• 1,2,3,7,8-PeCDF\n0.00250 ng/sample to\n0.500 ng/sample (TEQ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• 2,3,4,7,8-PeCDF\n0.00250 ng/sample to\n0.500 ng/sample (TEQ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• 1,2,3,4,7,8-HxCDF\n0.00250 ng/sample to\n0.500 ng/sample (TEQ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• 1,2,3,6,7,8- HxCDF\n0.00250 ng/sample to\n0.500 ng/sample (TEQ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• 2,3,4,6,7,8-HxCDF\n0.00250 ng/sample to\n0.500 ng/sample (TEQ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• 1,2,3,7,8,9-HxCDF\n0.00250 ng/sample to\n0.500 ng/sample (TEQ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Polychlorinated dibenzofurans\n(PCDFs) (Cont.)\n• 1,2,3,4,6,7,8-HpCDF\n0.00250 ng/sample to\n0.500 ng/sample (TEQ)",
+     "method": "- UIA.T.01 based on US EPA,\nCode of Federal Regulation,\n40 CFR Part 60 Appendix\nA-7, Method 23, July 2018\nand JIS K 0311, June 2005",
+     "standards": [
+      {
+       "raw": "40 CFR Part 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS K 0311",
+       "key": "JIS K0311",
+       "family": "JIS K0311",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• 1,2,3,4,7,8,9- HpCDF\n0.00250 ng/sample to\n0.500 ng/sample (TEQ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• OCDF\n0.00500 ng/sample to\n1.00 ng/sample (TEQ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Total PCDDs and PCDFs (TEQ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CFR 60",
+     "family": "CFR 60",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS K0311",
+     "family": "JIS K0311",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": 917,
+ "type": "calibration",
+ "accreditation_no": "0482",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-430/B3QAeOpPH6-date_time20241204_091228.pdf/Scope_E-Acc_Mass_Issue1_Cal-66-424_24May2024.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-430/B3QAeOpPH6-date_time20241204_091228.pdf/Scope_E-Acc_Mass_Issue1_Cal-66-424_24May2024.pdf",
+  "sha256": "be055c7289d38f3258ba0bfc056aa54084d5a0fa014e07f82ba59cccb6b569a5",
+  "bytes": 117377
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0156",
+  "accreditation_no": "0482",
+  "issue_no": "1",
+  "valid_from": "25 เมษายน พ.ศ. 2567",
+  "valid_to": "24 เมษายน พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.เครื่องมือแพทย์ (1. Medical device)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Non-Invasive\nSphygmomanometer\nStatic pressure\n0 kPa to 40 kPa\nPulse rate\n30 BPM to 200 BPM",
+     "cmc": "0.27 kPa\n2.0 BPM",
+     "method": "SMM 02-01\nclause 7.3.2 and 7.3.3",
+     "lines": [
+      [
+       "Non-Invasive",
+       "",
+       "SMM 02-01"
+      ],
+      [
+       "Sphygmomanometer",
+       "",
+       "clause 7.3.2 and 7.3.3"
+      ],
+      [
+       "Static pressure",
+       "",
+       ""
+      ],
+      [
+       "0 kPa to 40 kPa",
+       "0.27 kPa",
+       ""
+      ],
+      [
+       "Pulse rate",
+       "",
+       ""
+      ],
+      [
+       "30 BPM to 200 BPM",
+       "2.0 BPM",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "SMM 02-01",
+       "key": "SMM 02-01",
+       "family": "SMM 02-01",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "SMM 02-01",
+     "family": "SMM 02-01",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "id": 1062,
+ "type": "calibration",
+ "accreditation_no": "0512",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-314/eoDka5DGbK-date_time20250630_120619..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-314/eoDka5DGbK-date_time20250630_120619..pdf",
+  "sha256": "da04b1144abf936f1dce63ec93d2cc545e9d4f7bf0710c0757122cde5a4ff243",
+  "bytes": 178475
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0078",
+  "accreditation_no": "0512",
+  "issue_no": "1",
+  "valid_from": "25 เมษายน พ.ศ. 2568",
+  "valid_to": "24 เมษายน พ.ศ. 2573",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ไฟฟ้า (Electrical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Measuring instrument\nDC voltage\n0 mV to < 104 mV\n0.104 V to < 1.04 V\n1.04 V to < 10.4 V\n10.4 V to < 104 V\n104 V to 1 000 V\nAC voltage\n@ 40 Hz to 1 kHz\n10 mV to < 104 mV\n0.104 V to < 1.04 V\n1.04 V to < 10.4 V\n10.4 V to < 104 V\n104 V to 1 000 V",
+     "cmc": "93 µV/V + 13 µV\n93 µV/V + 68 µV\n93 µV/V + 0.68 mV\n93 µV/V + 6.8 mV\n93 µV/V + 68 mV\n0.93 mV/V + 36 µV\n0.93 mV/V + 0.36 mV\n0.93 mV/V + 3.6 mV\n0.93 mV/V + 36 mV\n0.93 mV/V + 0.36 V",
+     "method": "EURAMET cg-15\nEURAMET cg-15",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "DC voltage",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "0 mV to < 104 mV",
+       "93 µV/V + 13 µV",
+       ""
+      ],
+      [
+       "0.104 V to < 1.04 V",
+       "93 µV/V + 68 µV",
+       ""
+      ],
+      [
+       "1.04 V to < 10.4 V",
+       "93 µV/V + 0.68 mV",
+       ""
+      ],
+      [
+       "10.4 V to < 104 V",
+       "93 µV/V + 6.8 mV",
+       ""
+      ],
+      [
+       "104 V to 1 000 V",
+       "93 µV/V + 68 mV",
+       ""
+      ],
+      [
+       "AC voltage",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "@ 40 Hz to 1 kHz",
+       "",
+       ""
+      ],
+      [
+       "10 mV to < 104 mV",
+       "0.93 mV/V + 36 µV",
+       ""
+      ],
+      [
+       "0.104 V to < 1.04 V",
+       "0.93 mV/V + 0.36 mV",
+       ""
+      ],
+      [
+       "1.04 V to < 10.4 V",
+       "0.93 mV/V + 3.6 mV",
+       ""
+      ],
+      [
+       "10.4 V to < 104 V",
+       "0.93 mV/V + 36 mV",
+       ""
+      ],
+      [
+       "104 V to 1 000 V",
+       "0.93 mV/V + 0.36 V",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Measuring instrument\nAC voltage (cont.)\n@ 1 kHz to 2 kHz\n10 mV to < 104 mV\n0.104 V to < 1.04 V\n1.04 V to < 10.4 V\n@ 2 kHz to 20 kHz\n10 mV to < 104 mV\n0.104 V to < 1.04 V\n1.04 V to < 10.4 V\nDC current\n0 µA to < 104 µA\n0.104 mA to < 1.04 mA\n1.04 mA to < 10.4 mA\n10.4 mA to < 104 mA\n104 mA to < 1 040 mA\n1.04 A to 10 A",
+     "cmc": "0.93 mV/V + 36 µV\n0.93 mV/V + 0.36 mV\n0.93 mV/V + 3.6 mV\n1.8 mV/V + 82 µV\n1.8 mV/V + 0.82 mV\n1.8 mV/V + 8.2 mV\n0.35 mA/A + 36 nA\n0.35 mA/A+ 0.13 µA\n0.35 mA/A + 1.3 µA\n0.35 mA/A + 13 µA\n0.35 mA/A + 0.19 mA\n0.58 mA/A + 2.4 mA",
+     "method": "EURAMET cg-15\nEURAMET cg-15",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "AC voltage (cont.)",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "@ 1 kHz to 2 kHz",
+       "",
+       ""
+      ],
+      [
+       "10 mV to < 104 mV",
+       "0.93 mV/V + 36 µV",
+       ""
+      ],
+      [
+       "0.104 V to < 1.04 V",
+       "0.93 mV/V + 0.36 mV",
+       ""
+      ],
+      [
+       "1.04 V to < 10.4 V",
+       "0.93 mV/V + 3.6 mV",
+       ""
+      ],
+      [
+       "@ 2 kHz to 20 kHz",
+       "",
+       ""
+      ],
+      [
+       "10 mV to < 104 mV",
+       "1.8 mV/V + 82 µV",
+       ""
+      ],
+      [
+       "0.104 V to < 1.04 V",
+       "1.8 mV/V + 0.82 mV",
+       ""
+      ],
+      [
+       "1.04 V to < 10.4 V",
+       "1.8 mV/V + 8.2 mV",
+       ""
+      ],
+      [
+       "DC current",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "0 µA to < 104 µA",
+       "0.35 mA/A + 36 nA",
+       ""
+      ],
+      [
+       "0.104 mA to < 1.04 mA",
+       "0.35 mA/A+ 0.13 µA",
+       ""
+      ],
+      [
+       "1.04 mA to < 10.4 mA",
+       "0.35 mA/A + 1.3 µA",
+       ""
+      ],
+      [
+       "10.4 mA to < 104 mA",
+       "0.35 mA/A + 13 µA",
+       ""
+      ],
+      [
+       "104 mA to < 1 040 mA",
+       "0.35 mA/A + 0.19 mA",
+       ""
+      ],
+      [
+       "1.04 A to 10 A",
+       "0.58 mA/A + 2.4 mA",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Measuring instrument\nAC current\n@ 40 Hz to 2 kHz\n10 µA to < 104 µA\n0.104 mA to < 1.04 mA\n1.04 mA to < 10.4 mA\n10.4 mA to < 104 mA\n104 mA to < 1 040 mA\n1.04 A to 10A\nDC resistance\n0 Ω to < 10 Ω\n10 Ω to < 100 Ω\n100 Ω to < 1 kΩ\n1 kΩ to < 10 kΩ\n10 kΩ to < 100 kΩ\n100 kΩ to < 1 MΩ\n1 MΩ to < 10 MΩ",
+     "cmc": "1.2 mA/A + 0.47 µA\n1.2 mA/A + 0.93 µA\n1.2 mA/A+ 9.3 µA\n1.2 mA/A + 93 µA\n1.2 mA/A + 0.93 mA\n1.2 mA/A+ 18 mA\n0.24 mΩ/Ω + 59 mΩ\n0.24 mΩ/Ω + 82 mΩ\n0.24 mΩ/Ω + 0.59 Ω\n0.24 mΩ/Ω + 5.8 Ω\n0.24 mΩ/Ω + 58 Ω\n0.24 mΩ/Ω + 0.58 kΩ\n0.58 mΩ/Ω + 5.8 kΩ",
+     "method": "EURAMET cg-15\nEURAMET cg-15",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "AC current",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "@ 40 Hz to 2 kHz",
+       "",
+       ""
+      ],
+      [
+       "10 µA to < 104 µA",
+       "1.2 mA/A + 0.47 µA",
+       ""
+      ],
+      [
+       "0.104 mA to < 1.04 mA",
+       "1.2 mA/A + 0.93 µA",
+       ""
+      ],
+      [
+       "1.04 mA to < 10.4 mA",
+       "1.2 mA/A+ 9.3 µA",
+       ""
+      ],
+      [
+       "10.4 mA to < 104 mA",
+       "1.2 mA/A + 93 µA",
+       ""
+      ],
+      [
+       "104 mA to < 1 040 mA",
+       "1.2 mA/A + 0.93 mA",
+       ""
+      ],
+      [
+       "1.04 A to 10A",
+       "1.2 mA/A+ 18 mA",
+       ""
+      ],
+      [
+       "DC resistance",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "0 Ω to < 10 Ω",
+       "0.24 mΩ/Ω + 59 mΩ",
+       ""
+      ],
+      [
+       "10 Ω to < 100 Ω",
+       "0.24 mΩ/Ω + 82 mΩ",
+       ""
+      ],
+      [
+       "100 Ω to < 1 kΩ",
+       "0.24 mΩ/Ω + 0.59 Ω",
+       ""
+      ],
+      [
+       "1 kΩ to < 10 kΩ",
+       "0.24 mΩ/Ω + 5.8 Ω",
+       ""
+      ],
+      [
+       "10 kΩ to < 100 kΩ",
+       "0.24 mΩ/Ω + 58 Ω",
+       ""
+      ],
+      [
+       "100 kΩ to < 1 MΩ",
+       "0.24 mΩ/Ω + 0.58 kΩ",
+       ""
+      ],
+      [
+       "1 MΩ to < 10 MΩ",
+       "0.58 mΩ/Ω + 5.8 kΩ",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-15",
+     "family": "EURAMET cg-15",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

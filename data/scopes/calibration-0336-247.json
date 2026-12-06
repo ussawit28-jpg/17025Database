@@ -1,0 +1,89 @@
+{
+ "id": 247,
+ "type": "calibration",
+ "accreditation_no": "0336",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-848/rFSUCoAI5f-date_time20260915_120928.pdf/Calibration 0336 Issue no 2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-848/rFSUCoAI5f-date_time20260915_120928.pdf/Calibration 0336 Issue no 2.pdf",
+  "sha256": "1f9fdbf38adf858ad001c07d5e64f1ff86db70c0fcd283f91eeb5ca55a08b4eb",
+  "bytes": 148849
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0177",
+  "accreditation_no": "0336",
+  "issue_no": "2",
+  "valid_from": "23rdธันวาคม พ.ศ. 2567",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Plain plug gauge\n1.5 mm to 100 mm\nPlain ring gauge\n12 mm to 100 mm\nSnap gauge\n12 mm to 100 mm",
+     "cmc": "(0.56 + (5.6 x 10-3 d)) µm\n1.1 µm\n1.5 µm",
+     "method": "Based on JIS B 7420 : 1997\nWhen d = diameter in mm\nBased on JIS B 7420 : 1997\nBased on JIS B 7420 : 1997",
+     "lines": [
+      [
+       "Plain plug gauge",
+       "",
+       "Based on JIS B 7420 : 1997"
+      ],
+      [
+       "1.5 mm to 100 mm",
+       "(0.56 + (5.6 x 10-3 d)) µm",
+       "When d = diameter in mm"
+      ],
+      [
+       "Plain ring gauge",
+       "",
+       "Based on JIS B 7420 : 1997"
+      ],
+      [
+       "12 mm to 100 mm",
+       "1.1 µm",
+       ""
+      ],
+      [
+       "Snap gauge",
+       "",
+       "Based on JIS B 7420 : 1997"
+      ],
+      [
+       "12 mm to 100 mm",
+       "1.5 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7420 : 1997",
+       "key": "JIS B7420",
+       "family": "JIS B7420",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7420",
+     "family": "JIS B7420",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

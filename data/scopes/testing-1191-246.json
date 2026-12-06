@@ -1,0 +1,169 @@
+{
+ "id": 246,
+ "type": "testing",
+ "accreditation_no": "1191",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_361/re2Ye16DHu-date_time20220621_090632.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_361/re2Ye16DHu-date_time20220621_090632.pdf",
+  "sha256": "a14c36433fd38162e10d785a1f4ea7b7ce5d933b31db3b8528eb7ac62f31dc7e",
+  "bytes": 108573
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0172",
+  "accreditation_no": "1191",
+  "issue_no": "1",
+  "valid_from": "17 พฤษภาคม พ.ศ. 2565",
+  "valid_to": "16 พฤษภาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Hose clamps\n(worm drive type)\nWorking rang\n•\n9.5-140 mm",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Pressure test",
+     "method": "- BS 5315:1991",
+     "standards": [
+      {
+       "raw": "BS 5315:1991",
+       "key": "BS 5315",
+       "family": "BS 5315",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS 5315",
+     "family": "BS 5315",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Hose clamps\n(worm drive type)\nWorking rang\n•\n9.5-140 mm\n•\n>140 mm",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Free torque test",
+     "method": "- BS 5315:1991",
+     "standards": [
+      {
+       "raw": "BS 5315:1991",
+       "key": "BS 5315",
+       "family": "BS 5315",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS 5315",
+     "family": "BS 5315",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "Working rang\n•\n9.5-140 mm",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Torque test",
+     "method": "- BS 5315:1991",
+     "standards": [
+      {
+       "raw": "BS 5315:1991",
+       "key": "BS 5315",
+       "family": "BS 5315",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS 5315",
+     "family": "BS 5315",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "Working rang\n•\n>140 mm",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Band tension and torque test",
+     "method": "- BS 5315:1991",
+     "standards": [
+      {
+       "raw": "BS 5315:1991",
+       "key": "BS 5315",
+       "family": "BS 5315",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS 5315",
+     "family": "BS 5315",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. Hose clamps\n(Worm drive type)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Neutral salt spray (NSS)",
+     "method": "- BS EN ISO 9227:2006",
+     "standards": [
+      {
+       "raw": "BS EN ISO 9227:2006",
+       "key": "BS EN ISO 9227",
+       "family": "BS EN ISO 9227",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 9227",
+        "ISO 9227"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN ISO 9227",
+     "family": "BS EN ISO 9227",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 9227",
+      "ISO 9227"
+     ]
+    }
+   ]
+  }
+ ]
+}

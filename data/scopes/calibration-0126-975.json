@@ -1,0 +1,221 @@
+{
+ "id": 975,
+ "type": "calibration",
+ "accreditation_no": "0126",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-796/0WRxwIGcPE-date_time20260930_010904.pdf/Calibration 0126 Issue no 2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-796/0WRxwIGcPE-date_time20260930_010904.pdf/Calibration 0126 Issue no 2.pdf",
+  "sha256": "34a81ae0ecfba39e6e184f1fbf4bcf94c2237ec883064f46172b317dc783c650",
+  "bytes": 160202
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0206",
+  "accreditation_no": "0126",
+  "issue_no": "2",
+  "valid_from": "23 กรกฎาคม พ.ศ. 2567",
+  "valid_to": "21 ธันวาคม พ.ศ. 2569",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "การไหล (FLow)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Flow rate\nVolumetric flow mode\n54 l/h to 3 400 l/h\n> 3 400 l/h to 35 000 l/h\n> 35 000 l/h to 300 000 l/h\nMass flow mode\n54 kg/h to 3 400 kg/h\n> 3 400 kg/h to 35 000 kg/h\n> 35 000 kg/h to 300 000kg/h",
+     "cmc": "0.038 %\n0.052 %\n0.050 %\n0.027 %\n0.046 %\n0.045 %",
+     "method": "Based on ISO 4185 : 1980\n/COR 1 : 1993",
+     "lines": [
+      [
+       "Flow rate",
+       "",
+       "Based on ISO 4185 : 1980"
+      ],
+      [
+       "Volumetric flow mode",
+       "",
+       "/COR 1 : 1993"
+      ],
+      [
+       "54 l/h to 3 400 l/h",
+       "0.038 %",
+       ""
+      ],
+      [
+       "> 3 400 l/h to 35 000 l/h",
+       "0.052 %",
+       ""
+      ],
+      [
+       "> 35 000 l/h to 300 000 l/h",
+       "0.050 %",
+       ""
+      ],
+      [
+       "Mass flow mode",
+       "",
+       ""
+      ],
+      [
+       "54 kg/h to 3 400 kg/h",
+       "0.027 %",
+       ""
+      ],
+      [
+       "> 3 400 kg/h to 35 000 kg/h",
+       "0.046 %",
+       ""
+      ],
+      [
+       "> 35 000 kg/h to 300 000kg/h",
+       "0.045 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 4185 : 1980\n/COR 1 : 1993",
+       "key": "ISO 4185",
+       "family": "ISO 4185",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Flow meter\nQuantity of fluid\nVolume of liquid (water)\n100 l to 10 000 l\n(at flow rate 3 000 l/h to\n200 000 l/h)\nMass of liquid (water)\n100 kg to 10 000 kg\n(at flow rate 3 000 kg/h to\n200 000 kg/h)",
+     "cmc": "0.12 %\n0.11 %",
+     "method": "Based on\nManual of Petroleum\nMeasurement Standards\nChapter 4.8 Operation of\nProving Systems First :\nNOVEMBER 1995\nBased on\nManual of Petroleum\nMeasurement Standards\nChapter 5 Metering\nSection 6 Measurement\nof Liquid Hydrocarbons\nby Coriolis Meters :\nOCTOBER 2002",
+     "lines": [
+      [
+       "Flow meter",
+       "",
+       ""
+      ],
+      [
+       "Quantity of fluid",
+       "",
+       ""
+      ],
+      [
+       "Volume of liquid (water)",
+       "",
+       "Based on"
+      ],
+      [
+       "100 l to 10 000 l",
+       "0.12 %",
+       "Manual of Petroleum"
+      ],
+      [
+       "(at flow rate 3 000 l/h to",
+       "",
+       "Measurement Standards"
+      ],
+      [
+       "200 000 l/h)",
+       "",
+       "Chapter 4.8 Operation of"
+      ],
+      [
+       "",
+       "",
+       "Proving Systems First :"
+      ],
+      [
+       "",
+       "",
+       "NOVEMBER 1995"
+      ],
+      [
+       "Mass of liquid (water)",
+       "",
+       "Based on"
+      ],
+      [
+       "100 kg to 10 000 kg",
+       "0.11 %",
+       "Manual of Petroleum"
+      ],
+      [
+       "(at flow rate 3 000 kg/h to",
+       "",
+       "Measurement Standards"
+      ],
+      [
+       "200 000 kg/h)",
+       "",
+       "Chapter 5 Metering"
+      ],
+      [
+       "",
+       "",
+       "Section 6 Measurement"
+      ],
+      [
+       "",
+       "",
+       "of Liquid Hydrocarbons"
+      ],
+      [
+       "",
+       "",
+       "by Coriolis Meters :"
+      ],
+      [
+       "",
+       "",
+       "OCTOBER 2002"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "Manual of Petroleum\nMeasurement Standards\nChapter 4.8",
+       "key": "API MPMS 4.8",
+       "family": "API MPMS 4.8",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "Manual of Petroleum\nMeasurement Standards\nChapter 5",
+       "key": "API MPMS 5",
+       "family": "API MPMS 5",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 4185",
+     "family": "ISO 4185",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "API MPMS 4.8",
+     "family": "API MPMS 4.8",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "API MPMS 5",
+     "family": "API MPMS 5",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

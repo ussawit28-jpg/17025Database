@@ -1,0 +1,112 @@
+{
+ "id": 183,
+ "type": "testing",
+ "accreditation_no": "1178",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_177/Pnf3BxvFbx-date_time20220317_090331.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_177/Pnf3BxvFbx-date_time20220317_090331.pdf",
+  "sha256": "e956b82a063a49cb09373de45cbdaeba9142c0df4187f0cc205328fd6b005ed7",
+  "bytes": 75379
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0115",
+  "accreditation_no": "1178",
+  "issue_no": "1",
+  "valid_from": "24 กุมภาพันธ์ พ.ศ. 2565",
+  "valid_to": "23 กุมภาพันธ์ พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. 3003 Aluminium Alloy",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Chemical composition analysis\n(Spark Atomic Emission Spectrometer)\n• Silicon\n0.120% to 0.60% by mass\n• Iron\n0.375% to 0.700% by mass\n• Copper\n0.050% to 0.200% by mass\n• Manganese\n1.000% to 1.200% by mass\n• Zinc\n0.001% to 0.100% by mass",
+     "method": "- ASTM B209-14 Cl.7.1\nin conjunction with\nASTM E1251-17a",
+     "standards": [
+      {
+       "raw": "ASTM B209-14",
+       "key": "ASTM B209",
+       "family": "ASTM B209",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E1251-17a",
+       "key": "ASTM E1251",
+       "family": "ASTM E1251",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Tensile strength\nLoad 10 KN – 30 KN",
+     "method": "- ASTM B209-14 Cl.9\nin conjunction with\nASTM B557-15",
+     "standards": [
+      {
+       "raw": "ASTM B209-14",
+       "key": "ASTM B209",
+       "family": "ASTM B209",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM B557-15",
+       "key": "ASTM B557",
+       "family": "ASTM B557",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Bend test\nV-bend\nAngle of bend 90 degree\nRadius 1.25 mm",
+     "method": "- ASTM B209-14 Cl.12\nin conjunction with\nASTM E290-14",
+     "standards": [
+      {
+       "raw": "ASTM B209-14",
+       "key": "ASTM B209",
+       "family": "ASTM B209",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E290-14",
+       "key": "ASTM E290",
+       "family": "ASTM E290",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM B209",
+     "family": "ASTM B209",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1251",
+     "family": "ASTM E1251",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM B557",
+     "family": "ASTM B557",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E290",
+     "family": "ASTM E290",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

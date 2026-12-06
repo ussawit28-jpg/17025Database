@@ -1,0 +1,448 @@
+{
+ "id": 27,
+ "type": "testing",
+ "accreditation_no": "1654",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_050/94NyhMneNX-date_time20210913_100910.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_050/94NyhMneNX-date_time20210913_100910.pdf",
+  "sha256": "86b08a7dbf74ffe0be2b82029dc6ec93ffd03e458cc5038a4d58f9789c9f21b9",
+  "bytes": 156578
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0029",
+  "accreditation_no": "1654",
+  "issue_no": "1",
+  "valid_from": "31 สิงหาคม พ.ศ. 2564",
+  "valid_to": "30 สิงหาคม พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. กระเบื้องเซรามิก\n(Ceramic tiles)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- มิติและคุณภาพผิวหน้า\n(Dimension and surface quality)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 2-2563\n(TIS 2508-2555 (2012) Refer to TIS\n2398 part 2-2563 (2020))\n- ISO 10545-2 : 2018",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 2-2563 | TIS\n2398 part 2-2563 (2020)",
+       "key": "TIS 2398-2",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 10545-2 : 2018",
+       "key": "ISO 10545-2",
+       "family": "ISO 10545",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การดูดซึมน้ำ\n(Water absorption)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 3-2564\n(TIS 2508-2555 (2012) Refer to TIS\n2398 part 3-2564 (2021))\n- ISO 10545-3 : 2018\n- ASTM C 373-14a",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 3-2564 | TIS\n2398 part 3-2564 (2021)",
+       "key": "TIS 2398-3",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 10545-3 : 2018",
+       "key": "ISO 10545-3",
+       "family": "ISO 10545",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 373-14a",
+       "key": "ASTM C373",
+       "family": "ASTM C373",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- มอดุลัสแตกร้าวและความต้านแรง\nกดแตก\n(Modulus of rupture and breaking\nstrength)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 4-2563\n(TIS 2508-2555 (2012) Refer to TIS\n2398 part 4-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 4-2563 | TIS\n2398 part 4-2563 (2020)",
+       "key": "TIS 2398-4",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2508",
+     "family": "TIS 2508",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2398-2",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 10545-2",
+     "family": "ISO 10545",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2398-3",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 10545-3",
+     "family": "ISO 10545",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C373",
+     "family": "ASTM C373",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2398-4",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. กระเบื้องเซรามิก (Ceramic tiles)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความทนสารเคมี\n(Chemical resistance)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 13-2564\n(TIS 2508-2555 (2012) Refer to TIS\n2398 part 13-2564 (2021))\n- ISO 10545-13 : 2016",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 13-2564 | TIS\n2398 part 13-2564 (2021)",
+       "key": "TIS 2398-13",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 10545-13 : 2016",
+       "key": "ISO 10545-13",
+       "family": "ISO 10545",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ความทนการเปรอะเปื้อน\n(Resistance to stains)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 14-2563\n(TIS 2508-2555 (2012) Refer to TIS\n2398 part 14-2563 (2020)\n- ISO 10545-14 : 2015",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 14-2563 | TIS\n2398 part 14-2563 (2020)",
+       "key": "TIS 2398-14",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 10545-14 : 2015",
+       "key": "ISO 10545-14",
+       "family": "ISO 10545",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Static coefficient of friction",
+     "method": "- ASTM C 1028-07",
+     "standards": [
+      {
+       "raw": "ASTM C 1028-07",
+       "key": "ASTM C1028",
+       "family": "ASTM C1028",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Dynamic coefficient of\nfriction",
+     "method": "- ANSI A 137.1 : 2012\nSection 9.6",
+     "standards": [
+      {
+       "raw": "ANSI A 137.1 : 2012",
+       "key": "ANSI A137.1",
+       "family": "ANSI A137",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Breaking strength",
+     "method": "- ASTM C 648-04\n(Reapproved 2014)",
+     "standards": [
+      {
+       "raw": "ASTM C 648-04\n(Reapproved 2014)",
+       "key": "ASTM C648",
+       "family": "ASTM C648",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Slip resistance classification\nof new pedestrian surface\nmaterials",
+     "method": "- AS/NZS 4586:2004\n(Appendix D)",
+     "standards": [
+      {
+       "raw": "AS/NZS 4586:2004",
+       "key": "AS/NZS 4586",
+       "family": "AS/NZS 4586",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2508",
+     "family": "TIS 2508",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2398-13",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 10545-13",
+     "family": "ISO 10545",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2398-14",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 10545-14",
+     "family": "ISO 10545",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C1028",
+     "family": "ASTM C1028",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI A137.1",
+     "family": "ANSI A137",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C648",
+     "family": "ASTM C648",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 4586",
+     "family": "AS/NZS 4586",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. กระเบื้องเซรามิกชนิดเคลือบ\n(Glazed tiles)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ความทนการราน\n(Crazing resistance)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 11-2553\n(TIS 2508-2555 (2012) Refer to TIS\n2398 part 11-2553 (2010))\n- ISO 10545-11 : 1994",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 11-2553 | TIS\n2398 part 11-2553 (2010)",
+       "key": "TIS 2398-11",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 10545-11 : 1994",
+       "key": "ISO 10545-11",
+       "family": "ISO 10545",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2508",
+     "family": "TIS 2508",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2398-11",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 10545-11",
+     "family": "ISO 10545",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. กระเบื้องเซรามิกแบบปูพื้นชนิดไม่\nเคลือบ\n(Unglazed tiles)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ความทนการขัดถูลึก\n(Resistance to deep abrasion)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 6-2563\n(TIS 2508-2555 (2012) Refer to TIS\n2398 part 6-2563 (2020))\n- ISO 10545-6 : 2010",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 6-2563 | TIS\n2398 part 6-2563 (2020)",
+       "key": "TIS 2398-6",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 10545-6 : 2010",
+       "key": "ISO 10545-6",
+       "family": "ISO 10545",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2508",
+     "family": "TIS 2508",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2398-6",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 10545-6",
+     "family": "ISO 10545",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. กระเบื้องเซรามิกแบบปูพื้น ชนิด\nเคลือบ\n(Glazed tiles)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ความทนการขัดถูผิวหน้า\n(Resistance to surface abrasion)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 7-2553\n(TIS 2508-2555 (2012) Refer to TIS\n2398 part 7-2553 (2010))\n- ISO 10545-7 : 1996",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 7-2553 | TIS\n2398 part 7-2553 (2010)",
+       "key": "TIS 2398-7",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 10545-7 : 1996",
+       "key": "ISO 10545-7",
+       "family": "ISO 10545",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2508",
+     "family": "TIS 2508",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2398-7",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 10545-7",
+     "family": "ISO 10545",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

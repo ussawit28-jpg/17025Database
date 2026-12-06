@@ -1,0 +1,773 @@
+{
+ "id": 43,
+ "type": "testing",
+ "accreditation_no": "0004",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_111/eP5H3sWyQr-date_time20261116_021135.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_111/eP5H3sWyQr-date_time20261116_021135.pdf",
+  "sha256": "45d4cc09cdaf66cc469a31ea2d068a615e9c0467845639af55404ae58b559acc",
+  "bytes": 485750
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0042",
+  "accreditation_no": "0004",
+  "issue_no": "6",
+  "valid_from": "26 ตุลาคม พ.ศ. 2569",
+  "valid_to": "17 กันยายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "1. Liquefied petroleum gas",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Volatility (95% boiling point temperature)\n(95% boiling pointtemperatureat760mmHg)\n-4.0 oC to 5.0 oC",
+     "method": "- ASTM D1837-17",
+     "standards": [
+      {
+       "raw": "ASTM D1837-17",
+       "key": "ASTM D1837",
+       "family": "ASTM D1837",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Copper strip corrosion\nNo.1 to No.4",
+     "method": "- ASTM D1838-21",
+     "standards": [
+      {
+       "raw": "ASTM D1838-21",
+       "key": "ASTM D1838",
+       "family": "ASTM D1838",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Residue on evaporation\n(residue after evaporation)",
+     "method": "- ASTM D2158-21",
+     "standards": [
+      {
+       "raw": "ASTM D2158-21",
+       "key": "ASTM D2158",
+       "family": "ASTM D2158",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1837",
+     "family": "ASTM D1837",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1838",
+     "family": "ASTM D1838",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2158",
+     "family": "ASTM D2158",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "2. Gasoline",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Distillation\n30.0 oC to 220.0 oC",
+     "method": "- ASTM D86-23aε2",
+     "standards": [
+      {
+       "raw": "ASTM D86-23aε2",
+       "key": "ASTM D86",
+       "family": "ASTM D86",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Benzene (benzene content)\n0.38 volume% to 0.89 volume%\n(0.38%vol. to 0.89%vol.)",
+     "method": "- ASTM D6839-25\n(Part A)",
+     "standards": [
+      {
+       "raw": "ASTM D6839-25",
+       "key": "ASTM D6839",
+       "family": "ASTM D6839",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Vapor pressure\n35.0 kPa to 100 kPa\n(5.00 psi to 15.00 psi)",
+     "method": "- ASTM D4953-20\n(Procedure B)",
+     "standards": [
+      {
+       "raw": "ASTM D4953-20",
+       "key": "ASTM D4953",
+       "family": "ASTM D4953",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Total sulfur content\n3.0 mg/kg to 1 000 mg/kg\n(0.000 30%wt. to 0.100%wt.)",
+     "method": "- ASTM D2622-26",
+     "standards": [
+      {
+       "raw": "ASTM D2622-26",
+       "key": "ASTM D2622",
+       "family": "ASTM D2622",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Corrosion copper strip (3h/50 oC)\n(copper strip corrosion (3h/50 oC))\nNo.1a to No.4c",
+     "method": "- ASTM D130-19",
+     "standards": [
+      {
+       "raw": "ASTM D130-19",
+       "key": "ASTM D130",
+       "family": "ASTM D130",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Density at 15 oC\n0.600 0 g/mL to 1.000 g/mL\n600 kg/m3 to 1 000 kg/m3\n(0.600 0 kg/L to 1.000 kg/L)",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D86",
+     "family": "ASTM D86",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6839",
+     "family": "ASTM D6839",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4953",
+     "family": "ASTM D4953",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2622",
+     "family": "ASTM D2622",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D130",
+     "family": "ASTM D130",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "3. Aviation turbine fuels",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Smoke point\n15.0 mm to 26.0 mm",
+     "method": "- ASTM D1322-25",
+     "standards": [
+      {
+       "raw": "ASTM D1322-25",
+       "key": "ASTM D1322",
+       "family": "ASTM D1322",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Water reaction of aviation fuels",
+     "method": "- ASTM D1094-24",
+     "standards": [
+      {
+       "raw": "ASTM D1094-24",
+       "key": "ASTM D1094",
+       "family": "ASTM D1094",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Distillation\n130.0 oC to 320.0 oC",
+     "method": "- ASTM D86-23aε2",
+     "standards": [
+      {
+       "raw": "ASTM D86-23aε2",
+       "key": "ASTM D86",
+       "family": "ASTM D86",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Density at 15 oC\n0.600 0 g/mL to 1.000 g/mL\n600 kg/m3 to 1 000 kg/m3\n(0.600 0 kg/L to 1.000 kg/L)",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Flash point\n19.0 oC to 70.0 oC",
+     "method": "- IP 170-21",
+     "standards": [
+      {
+       "raw": "IP 170-21",
+       "key": "IP 170",
+       "family": "IP 170",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Electrical conductivity at 25 oC\n100 pS/m to 500 pS/m",
+     "method": "- ASTM D2624-24",
+     "standards": [
+      {
+       "raw": "ASTM D2624-24",
+       "key": "ASTM D2624",
+       "family": "ASTM D2624",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Total sulfur content\n3.0 mg/kg to 1 000 mg/kg\n(0.000 30%wt. to 0.100%wt.)",
+     "method": "- ASTM D2622-26",
+     "standards": [
+      {
+       "raw": "ASTM D2622-26",
+       "key": "ASTM D2622",
+       "family": "ASTM D2622",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Corrosion copper strip (2h/100 oC)\n(copper strip corrosion (2h/100 oC))\nNo.1a to No.4c",
+     "method": "- ASTM D130-19",
+     "standards": [
+      {
+       "raw": "ASTM D130-19",
+       "key": "ASTM D130",
+       "family": "ASTM D130",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Saybolt color\n+10 to +30",
+     "method": "- ASTM D156-23",
+     "standards": [
+      {
+       "raw": "ASTM D156-23",
+       "key": "ASTM D156",
+       "family": "ASTM D156",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1322",
+     "family": "ASTM D1322",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1094",
+     "family": "ASTM D1094",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D86",
+     "family": "ASTM D86",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "IP 170",
+     "family": "IP 170",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2624",
+     "family": "ASTM D2624",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2622",
+     "family": "ASTM D2622",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D130",
+     "family": "ASTM D130",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D156",
+     "family": "ASTM D156",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "4. High and low speed diesel",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Kinematic viscosity at 40 oC\n(viscosity, kinematic at 40 oC)\n2.000 mm2/s to 10.00 mm2/s",
+     "method": "- ASTM D445-24",
+     "standards": [
+      {
+       "raw": "ASTM D445-24",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Distillation\n150.0 oC to 370.0 oC",
+     "method": "- ASTM D86-23aε2",
+     "standards": [
+      {
+       "raw": "ASTM D86-23aε2",
+       "key": "ASTM D86",
+       "family": "ASTM D86",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Pour point\n-30 oC to 15 oC",
+     "method": "- ASTM D5950-25",
+     "standards": [
+      {
+       "raw": "ASTM D5950-25",
+       "key": "ASTM D5950",
+       "family": "ASTM D5950",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Flash point (flash point PMCC)\n40.0 oC to 100.0 oC",
+     "method": "- ASTM D93-25\n(Procedure A)",
+     "standards": [
+      {
+       "raw": "ASTM D93-25",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Density at 15 oC\n0.600 0 g/mL to 1.000 g/mL\n600 kg/m3 to 1 000 kg/m3\n(0.600 0 kg/L to 1.000 kg/L)",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ASTM Color\nL0.5 to D7",
+     "method": "- ASTM D1500-24",
+     "standards": [
+      {
+       "raw": "ASTM D1500-24",
+       "key": "ASTM D1500",
+       "family": "ASTM D1500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Total sulfur content\n3.0 mg/kg to 1 000 mg/kg\n(0.000 30%wt. to 0.100%wt.)",
+     "method": "- ASTM D2622-26",
+     "standards": [
+      {
+       "raw": "ASTM D2622-26",
+       "key": "ASTM D2622",
+       "family": "ASTM D2622",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Corrosion copper strip (3h/50 oC)\n(copper strip corrosion (3h/50 oC))\nNo.1a to No.4c",
+     "method": "- ASTM D130-19",
+     "standards": [
+      {
+       "raw": "ASTM D130-19",
+       "key": "ASTM D130",
+       "family": "ASTM D130",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D86",
+     "family": "ASTM D86",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5950",
+     "family": "ASTM D5950",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1500",
+     "family": "ASTM D1500",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2622",
+     "family": "ASTM D2622",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D130",
+     "family": "ASTM D130",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "5. Kerosene",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Smoke point\n15.0 mm to 26.0 mm",
+     "method": "- ASTM D1322-25",
+     "standards": [
+      {
+       "raw": "ASTM D1322-25",
+       "key": "ASTM D1322",
+       "family": "ASTM D1322",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Total sulfur content\n3.0 mg/kg to 1 000 mg/kg\n(0.000 30%wt. to 0.100%wt.)",
+     "method": "- ASTM D2622-26",
+     "standards": [
+      {
+       "raw": "ASTM D2622-26",
+       "key": "ASTM D2622",
+       "family": "ASTM D2622",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Density at 15 oC\n0.600 0 g/mL to 1.000 g/mL\n600 kg/m3 to 1 000 kg/m3\n(0.600 0 kg/L to 1.000 kg/L)",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Distillation\n130.0 oC to 320.0 oC",
+     "method": "- ASTM D86-23aε2",
+     "standards": [
+      {
+       "raw": "ASTM D86-23aε2",
+       "key": "ASTM D86",
+       "family": "ASTM D86",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Corrosion copper strip (2h/100 oC)\n(copper strip corrosion (2h/100 oC))\nNo.1a to No.4c",
+     "method": "- ASTM D130-19",
+     "standards": [
+      {
+       "raw": "ASTM D130-19",
+       "key": "ASTM D130",
+       "family": "ASTM D130",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Saybolt color\n+10 to +30",
+     "method": "- ASTM D156-23",
+     "standards": [
+      {
+       "raw": "ASTM D156-23",
+       "key": "ASTM D156",
+       "family": "ASTM D156",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1322",
+     "family": "ASTM D1322",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2622",
+     "family": "ASTM D2622",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D86",
+     "family": "ASTM D86",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D130",
+     "family": "ASTM D130",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D156",
+     "family": "ASTM D156",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "6. Fuel oil",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Total sulfur content\n1.00 mass% to 4.00 mass%\n(1.00%wt. to 4.00%wt.)",
+     "method": "- ASTM D4294-24",
+     "standards": [
+      {
+       "raw": "ASTM D4294-24",
+       "key": "ASTM D4294",
+       "family": "ASTM D4294",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Flash point (flash point PMCC)\n40.0 oC to 120.0 oC",
+     "method": "- ASTM D93-25\n(Procedure B)",
+     "standards": [
+      {
+       "raw": "ASTM D93-25",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Water content\n0.00%v/v to 2.00%v/v\n(0.00%vol. to 2.00%vol.)",
+     "method": "- ASTM D95-23ε1",
+     "standards": [
+      {
+       "raw": "ASTM D95-23ε1",
+       "key": "ASTM D95",
+       "family": "ASTM D95",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Density at 15 oC\n0.600 0 g/mL to 1.000 g/mL\n600 kg/m3 to 1 000 kg/m3\n(0.600 0 kg/L to 1.000 kg/L)",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4294",
+     "family": "ASTM D4294",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D95",
+     "family": "ASTM D95",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "7. Asphalt\nสาขาสิ่งแวดล้อม\n(environmental field)\nWastewater before and\nafter treatment",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Specific gravity at 25 oC\n(relative density at 25 oC)\n(specific gravity 25/25 oC)\n1.000 to 1.060",
+     "method": "- ASTM D70/D70M-21",
+     "standards": [
+      {
+       "raw": "ASTM D70/D70M-21",
+       "key": "ASTM D70",
+       "family": "ASTM D70",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- pH\n4.0 to 9.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D70",
+     "family": "ASTM D70",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "id": 818,
+ "type": "calibration",
+ "accreditation_no": "0378",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-726/EG7ajdrqL2-date_time20260629_050622.pdf/Calibration 0378 Issued no.2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-726/EG7ajdrqL2-date_time20260629_050622.pdf/Calibration 0378 Issued no.2.pdf",
+  "sha256": "cfe86e6d831666a978ae4f013a853aa1df94f97a2b829abb6356f54a92787d12",
+  "bytes": 170400
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0055",
+  "accreditation_no": "0378",
+  "issue_no": "2",
+  "valid_from": "30 พฤศจิกายน พ.ศ. 2566",
+  "valid_to": "29 กันยายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มวล (Mass)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Electronic Balance\n1 mg to 500 mg\n> 500 mg to 2 g\n> 2 g to 5 g\n> 5 g to 10 g\n> 10 g to 20 g\n> 20 g to 50 g\n> 50 g to 100 g\n> 100 g to 200 g\n> 200 g to 500 g\n> 500 g to 1 kg\n> 1 kg to 2 kg\n> 2 kg to 5 kg\n> 5 kg to 10 kg\n> 10 kg to 20 kg\n> 20 kg to 50 kg",
+     "cmc": "0.016 mg\n0.021 mg\n0.028 mg\n0.035 mg\n0.048 mg\n0.080 mg\n0.16 mg\n0.31 mg\n1.7 mg\n2.9 mg\n9.8 mg\n0.017 g\n0.029 g\n0.098 g\n4.2 g",
+     "method": "Based on\nUKAS Lab 14 : 2022",
+     "lines": [
+      [
+       "Electronic Balance",
+       "",
+       "Based on"
+      ],
+      [
+       "1 mg to 500 mg",
+       "0.016 mg",
+       "UKAS Lab 14 : 2022"
+      ],
+      [
+       "> 500 mg to 2 g",
+       "0.021 mg",
+       ""
+      ],
+      [
+       "> 2 g to 5 g",
+       "0.028 mg",
+       ""
+      ],
+      [
+       "> 5 g to 10 g",
+       "0.035 mg",
+       ""
+      ],
+      [
+       "> 10 g to 20 g",
+       "0.048 mg",
+       ""
+      ],
+      [
+       "> 20 g to 50 g",
+       "0.080 mg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.16 mg",
+       ""
+      ],
+      [
+       "> 100 g to 200 g",
+       "0.31 mg",
+       ""
+      ],
+      [
+       "> 200 g to 500 g",
+       "1.7 mg",
+       ""
+      ],
+      [
+       "> 500 g to 1 kg",
+       "2.9 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "9.8 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 5 kg",
+       "0.017 g",
+       ""
+      ],
+      [
+       "> 5 kg to 10 kg",
+       "0.029 g",
+       ""
+      ],
+      [
+       "> 10 kg to 20 kg",
+       "0.098 g",
+       ""
+      ],
+      [
+       "> 20 kg to 50 kg",
+       "4.2 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS Lab 14 : 2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Electronic Balance (cont.)\n> 50 kg to 100 kg\n> 100 kg to 200 kg\n> 200 kg to 500 kg",
+     "cmc": "8.5 g\n42 g\n43 g",
+     "method": "Based on\nUKAS Lab 14 : 2022",
+     "lines": [
+      [
+       "Electronic Balance (cont.)",
+       "",
+       "Based on"
+      ],
+      [
+       "> 50 kg to 100 kg",
+       "8.5 g",
+       "UKAS Lab 14 : 2022"
+      ],
+      [
+       "> 100 kg to 200 kg",
+       "42 g",
+       ""
+      ],
+      [
+       "> 200 kg to 500 kg",
+       "43 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS Lab 14 : 2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Electronic Balance\n1 mg to 500 mg\n> 500 mg to 2 g\n> 2 g to 5 g\n> 5 g to 10 g\n> 10 g to 20 g\n> 20 g to 50 g\n> 50 g to 100 g\n> 100 g to 200 g\n> 200 g to 500 g\n> 500 g to 1 kg\n> 1 kg to 2 kg\n> 2 kg to 5 kg\n> 5 kg to 10 kg\n> 10 kg to 20 kg\n> 20 kg to 50 kg\n> 50 kg to 100 kg\n> 100 kg to 200 kg\n> 200 kg to 500 kg\n> 500 kg to 1000 kg\n> 1000 kg to 1500 kg",
+     "cmc": "0.016 mg\n0.021 mg\n0.028 mg\n0.035 mg\n0.048 mg\n0.080 mg\n0.16 mg\n0.31 mg\n1.7 mg\n2.9 mg\n9.8 mg\n0.017 g\n0.029 g\n0.098 g\n4.2 g\n8.5 g\n42 g\n43 g\n0.085 kg\n0.41 kg",
+     "method": "Based on\nUKAS Lab 14 : 2022",
+     "lines": [
+      [
+       "Electronic Balance",
+       "",
+       "Based on"
+      ],
+      [
+       "1 mg to 500 mg",
+       "0.016 mg",
+       "UKAS Lab 14 : 2022"
+      ],
+      [
+       "> 500 mg to 2 g",
+       "0.021 mg",
+       ""
+      ],
+      [
+       "> 2 g to 5 g",
+       "0.028 mg",
+       ""
+      ],
+      [
+       "> 5 g to 10 g",
+       "0.035 mg",
+       ""
+      ],
+      [
+       "> 10 g to 20 g",
+       "0.048 mg",
+       ""
+      ],
+      [
+       "> 20 g to 50 g",
+       "0.080 mg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.16 mg",
+       ""
+      ],
+      [
+       "> 100 g to 200 g",
+       "0.31 mg",
+       ""
+      ],
+      [
+       "> 200 g to 500 g",
+       "1.7 mg",
+       ""
+      ],
+      [
+       "> 500 g to 1 kg",
+       "2.9 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "9.8 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 5 kg",
+       "0.017 g",
+       ""
+      ],
+      [
+       "> 5 kg to 10 kg",
+       "0.029 g",
+       ""
+      ],
+      [
+       "> 10 kg to 20 kg",
+       "0.098 g",
+       ""
+      ],
+      [
+       "> 20 kg to 50 kg",
+       "4.2 g",
+       ""
+      ],
+      [
+       "> 50 kg to 100 kg",
+       "8.5 g",
+       ""
+      ],
+      [
+       "> 100 kg to 200 kg",
+       "42 g",
+       ""
+      ],
+      [
+       "> 200 kg to 500 kg",
+       "43 g",
+       ""
+      ],
+      [
+       "> 500 kg to 1000 kg",
+       "0.085 kg",
+       ""
+      ],
+      [
+       "> 1000 kg to 1500 kg",
+       "0.41 kg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS Lab 14 : 2022",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

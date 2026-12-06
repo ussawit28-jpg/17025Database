@@ -1,0 +1,183 @@
+{
+ "id": 918,
+ "type": "testing",
+ "accreditation_no": "1766",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-827/SvOwOwsWFt-date_time20260518_100537.pdf/scope_Maxxis Issue.01 (TESTING 1766).pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-827/SvOwOwsWFt-date_time20260518_100537.pdf/scope_Maxxis Issue.01 (TESTING 1766).pdf",
+  "sha256": "db0972fdc0dd5ae680d1c76d0ea30ac7b1412dc69ce8372a235d0530e16cae47",
+  "bytes": 219469
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0152",
+  "accreditation_no": "1766",
+  "issue_no": "1",
+  "valid_from": "16 พฤษภาคม พ.ศ. 2567",
+  "valid_to": "15 พฤษภาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. ยางล้อแบบสูบลม สำหรับ\nรถยนต์และส่วนพ่วง\n(Pneumatic tyres for motor vehicles\nand their trailers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Markings\n- Dimensions of tyres\n- Load/speed performance test\n- Tread-wear indicators",
+     "method": "- มอก. 2718 - 2560\n(TIS 2718-2560 (2017))\n- UN Regulation No. 30 Revision\n3",
+     "standards": [
+      {
+       "raw": "มอก. 2718 - 2560 | TIS 2718-2560 (2017)",
+       "key": "TIS 2718",
+       "family": "TIS 2718",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 30 Revision\n3",
+       "key": "UN R30",
+       "family": "UN R30",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2718",
+     "family": "TIS 2718",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R30",
+     "family": "UN R30",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "2. ยางล้อแบบสูบลม สำหรับ\nรถยนต์เชิงพาณิชย์และส่วนพ่วง\n(Pneumatic tyres for commercial\nvehicles and their trailers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Markings\n- Dimensions of tyres\n- Load/speed endurance test\n- Tread pattern of a tyre",
+     "method": "- มอก. 2719 - 2560\n(TIS 2719-2560 (2017))\n- UN Regulation No. 54 Revision\n3",
+     "standards": [
+      {
+       "raw": "มอก. 2719 - 2560 | TIS 2719-2560 (2017)",
+       "key": "TIS 2719",
+       "family": "TIS 2719",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No. 54 Revision\n3",
+       "key": "UN R54",
+       "family": "UN R54",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2719",
+     "family": "TIS 2719",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R54",
+     "family": "UN R54",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "3. New pneu-matic radial tires\nfor light vehicles",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Treadwear indicators\n- Tire markings\n- Tire dimensions\n- High speed performance\n- Tire endurance\n- Low inflation pressure performance\n- Tire strength\n- Tubeless tire bead unseating\nresistance",
+     "method": "- FMVSS No.139",
+     "standards": [
+      {
+       "raw": "FMVSS No.139",
+       "key": "FMVSS 139",
+       "family": "FMVSS 139",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FMVSS 139",
+     "family": "FMVSS 139",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "4. New pneu-matic and\ncertain specialty tires",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Labeling requirements\n- Physical dimensions\n- Tubeless tire bead unseating\nresistance\n- Tire strength\n- Tire endurance\n- High speed performance",
+     "method": "- FMVSS No.109",
+     "standards": [
+      {
+       "raw": "FMVSS No.109",
+       "key": "FMVSS 109",
+       "family": "FMVSS 109",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FMVSS 109",
+     "family": "FMVSS 109",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "5. New pneu-matic tires for\nmotor vehicles with a\nGVWR of more than 4,536\nkilograms (10,000 pounds)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Treadwear indicators\n- Tire markings\n- Endurance\n- Strength\n- High speed performance",
+     "method": "- FMVSS No.119",
+     "standards": [
+      {
+       "raw": "FMVSS No.119",
+       "key": "FMVSS 119",
+       "family": "FMVSS 119",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FMVSS 119",
+     "family": "FMVSS 119",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

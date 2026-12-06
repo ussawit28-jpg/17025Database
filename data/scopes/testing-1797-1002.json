@@ -1,0 +1,1103 @@
+{
+ "id": 1002,
+ "type": "testing",
+ "accreditation_no": "1797",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-200/fZ3HPyfIme-date_time20241129_031136..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-200/fZ3HPyfIme-date_time20241129_031136..pdf",
+  "sha256": "065df4075dce3c5b9281851a4072cb55c0bd00c7cff2169ef69b45976ff958c0",
+  "bytes": 145937
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 9,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0021",
+  "accreditation_no": "1797",
+  "issue_no": "1",
+  "valid_from": "27 พฤศจิกายน พ.ศ. 2567",
+  "valid_to": "26 พฤศจิกายน พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. ยางลอแบบสูบลมสำหรับรถยนต์\nและสวนพวง แบบ C1\n(Pneumatic tyres for motor\nvehicles and their trailers type C1)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ประสิทธิภาพความทนทานของยาง\n(Endurance test)",
+     "method": "- GB/T 4502-2023\n- FMVSS No.109\n- FMVSS No.139\n- Inmetro Ordinance No.379\n- PNS 25:1994\n- MS 149:2018\n- GSO 52/2007\n- GSO 53/2007",
+     "standards": [
+      {
+       "raw": "GB/T 4502-2023",
+       "key": "GB/T 4502",
+       "family": "GB/T 4502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.109",
+       "key": "FMVSS 109",
+       "family": "FMVSS 109",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.139",
+       "key": "FMVSS 139",
+       "family": "FMVSS 139",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Inmetro Ordinance No.379",
+       "key": "INMETRO 379",
+       "family": "INMETRO 379",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PNS 25:1994",
+       "key": "PNS 25",
+       "family": "PNS 25",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS 149:2018",
+       "key": "MS 149",
+       "family": "MS 149",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 52",
+       "key": "GSO 52",
+       "family": "GSO 52",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 53",
+       "key": "GSO 53",
+       "family": "GSO 53",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ประสิทธิภาพแรงดันต่ำ\n(Low inflation pressure performance)",
+     "method": "- GB/T 4502-2023\n- FMVSS No.139\n- MS 149:2018",
+     "standards": [
+      {
+       "raw": "GB/T 4502-2023",
+       "key": "GB/T 4502",
+       "family": "GB/T 4502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.139",
+       "key": "FMVSS 139",
+       "family": "FMVSS 139",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS 149:2018",
+       "key": "MS 149",
+       "family": "MS 149",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GB/T 4502",
+     "family": "GB/T 4502",
+     "role": "หลัก"
+    },
+    {
+     "key": "FMVSS 109",
+     "family": "FMVSS 109",
+     "role": "หลัก"
+    },
+    {
+     "key": "FMVSS 139",
+     "family": "FMVSS 139",
+     "role": "หลัก"
+    },
+    {
+     "key": "INMETRO 379",
+     "family": "INMETRO 379",
+     "role": "หลัก"
+    },
+    {
+     "key": "PNS 25",
+     "family": "PNS 25",
+     "role": "หลัก"
+    },
+    {
+     "key": "MS 149",
+     "family": "MS 149",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 52",
+     "family": "GSO 52",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 53",
+     "family": "GSO 53",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1.ยางลอแบบสูบลมสำหรับรถยนต์\nและสวนพวง แบบ C1 (Pneumatic tyres for motor\nvehicles and their trailers type C1)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- สมรรถนะความเร็วสูง\n(Speed performance test)\n- ขนาดยาง\n(Dimensions of tyres)",
+     "method": "- GB/T 4502-2023\n- UN Regulation No.30\n- FMVSS No.109\n- FMVSS No.139\n- Inmetro Ordinance No.379\n- PNS 25:1994\n- MS 149:2018\n- มอก. 2718-2560\n(TIS 2718-2560 (2017))\n- GSO 52/2007\n- GSO 53/2007\n- GB/T 521-2023\n- UN Regulation No.30\n- FMVSS No.109\n- FMVSS No.139\n- Inmetro Ordinance No.379\n- PNS 25 1994\n- MS 149-2018\n- มอก. 2718-2560\n(TIS 2718-2560 (2017))\n- GSO 52/2007\n- GSO 53/2007",
+     "standards": [
+      {
+       "raw": "GB/T 4502-2023",
+       "key": "GB/T 4502",
+       "family": "GB/T 4502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.30",
+       "key": "UN R30",
+       "family": "UN R30",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.109",
+       "key": "FMVSS 109",
+       "family": "FMVSS 109",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.139",
+       "key": "FMVSS 139",
+       "family": "FMVSS 139",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Inmetro Ordinance No.379",
+       "key": "INMETRO 379",
+       "family": "INMETRO 379",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PNS 25:1994 | PNS 25 1994",
+       "key": "PNS 25",
+       "family": "PNS 25",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS 149:2018 | MS 149-2018",
+       "key": "MS 149",
+       "family": "MS 149",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2718-2560 | TIS 2718-2560 (2017)",
+       "key": "TIS 2718",
+       "family": "TIS 2718",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 52",
+       "key": "GSO 52",
+       "family": "GSO 52",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 53",
+       "key": "GSO 53",
+       "family": "GSO 53",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB/T 521-2023",
+       "key": "GB/T 521",
+       "family": "GB/T 521",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ตัวชี้วัดการสึกหรอของดอกยาง\n(Tread wear indicator)\n- เครื่องหมาย\n(Markings)",
+     "method": "- FMVSS No.109\n- FMVSS No.139\n- GB/T 521-2023\n- UN Regulation No.30\n- Inmetro Ordinance No.379\n- MS 149:2018\n- มอก. 2718-2560\n(TIS 2718-2560 (2017))\n- GSO 51/2007\n- GSO 53/2007\n- GB 9743-2015\n- FMVSS No.109\n- FMVSS No.139\n- UN Regulation No.30\n- Inmetro Ordinance No.379\n- PNS 25:1994\n- MS 149:2018\n- มอก. 2718-2560\n(TIS 2718-2560 (2017))\n- GSO 51/2007",
+     "standards": [
+      {
+       "raw": "FMVSS No.109",
+       "key": "FMVSS 109",
+       "family": "FMVSS 109",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.139",
+       "key": "FMVSS 139",
+       "family": "FMVSS 139",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB/T 521-2023",
+       "key": "GB/T 521",
+       "family": "GB/T 521",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.30",
+       "key": "UN R30",
+       "family": "UN R30",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Inmetro Ordinance No.379",
+       "key": "INMETRO 379",
+       "family": "INMETRO 379",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS 149:2018",
+       "key": "MS 149",
+       "family": "MS 149",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2718-2560 | TIS 2718-2560 (2017)",
+       "key": "TIS 2718",
+       "family": "TIS 2718",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 51",
+       "key": "GSO 51",
+       "family": "GSO 51",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 53",
+       "key": "GSO 53",
+       "family": "GSO 53",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB 9743-2015",
+       "key": "GB 9743",
+       "family": "GB 9743",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PNS 25:1994",
+       "key": "PNS 25",
+       "family": "PNS 25",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- การรับแรงกด การหลุดของขอบยาง\n(Plunger test)",
+     "method": "- GB/T 4502-2023\n- FMVSS No.109\n- FMVSS No.139\n- PNS 25:1994\n- MS 149:2018\n- GSO 52/2007\n- GSO 53/2007",
+     "standards": [
+      {
+       "raw": "GB/T 4502-2023",
+       "key": "GB/T 4502",
+       "family": "GB/T 4502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.109",
+       "key": "FMVSS 109",
+       "family": "FMVSS 109",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.139",
+       "key": "FMVSS 139",
+       "family": "FMVSS 139",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PNS 25:1994",
+       "key": "PNS 25",
+       "family": "PNS 25",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS 149:2018",
+       "key": "MS 149",
+       "family": "MS 149",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 52",
+       "key": "GSO 52",
+       "family": "GSO 52",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 53",
+       "key": "GSO 53",
+       "family": "GSO 53",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- การหลุดของขอบลวด\n(Bead unseating)",
+     "method": "- GB/T 4502-2023\n- FMVSS No.109\n- FMVSS No.139\n- PNS 25:1994\n- MS 149:2018\n- GSO 52/2007\n- GSO 53/2007",
+     "standards": [
+      {
+       "raw": "GB/T 4502-2023",
+       "key": "GB/T 4502",
+       "family": "GB/T 4502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.109",
+       "key": "FMVSS 109",
+       "family": "FMVSS 109",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.139",
+       "key": "FMVSS 139",
+       "family": "FMVSS 139",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PNS 25:1994",
+       "key": "PNS 25",
+       "family": "PNS 25",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS 149:2018",
+       "key": "MS 149",
+       "family": "MS 149",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 52",
+       "key": "GSO 52",
+       "family": "GSO 52",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 53",
+       "key": "GSO 53",
+       "family": "GSO 53",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GB/T 4502",
+     "family": "GB/T 4502",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R30",
+     "family": "UN R30",
+     "role": "หลัก"
+    },
+    {
+     "key": "FMVSS 109",
+     "family": "FMVSS 109",
+     "role": "หลัก"
+    },
+    {
+     "key": "FMVSS 139",
+     "family": "FMVSS 139",
+     "role": "หลัก"
+    },
+    {
+     "key": "INMETRO 379",
+     "family": "INMETRO 379",
+     "role": "หลัก"
+    },
+    {
+     "key": "PNS 25",
+     "family": "PNS 25",
+     "role": "หลัก"
+    },
+    {
+     "key": "MS 149",
+     "family": "MS 149",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2718",
+     "family": "TIS 2718",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 52",
+     "family": "GSO 52",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 53",
+     "family": "GSO 53",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB/T 521",
+     "family": "GB/T 521",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 51",
+     "family": "GSO 51",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB 9743",
+     "family": "GB 9743",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "2.ยางลอแบบสูบลมสำหรับรถยนต์\nเชิงพาณิชย์และสวนพวง\nแบบ C2\n(Pneumatic tyres for commercial\nvehicles and their trailers type 2)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ประสิทธิภาพความทนทานของยาง\n(Endurance test)",
+     "method": "- FMVSS No.119\n- FMVSS No.139\n- Inmetro Ordinance No.379\n- PNS 25:1994\n- MS 1394:2017\n- GSO 646/1996\n- GSO 647/1996",
+     "standards": [
+      {
+       "raw": "FMVSS No.119",
+       "key": "FMVSS 119",
+       "family": "FMVSS 119",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.139",
+       "key": "FMVSS 139",
+       "family": "FMVSS 139",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Inmetro Ordinance No.379",
+       "key": "INMETRO 379",
+       "family": "INMETRO 379",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PNS 25:1994",
+       "key": "PNS 25",
+       "family": "PNS 25",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS 1394:2017",
+       "key": "MS 1394",
+       "family": "MS 1394",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 646",
+       "key": "GSO 646",
+       "family": "GSO 646",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 647",
+       "key": "GSO 647",
+       "family": "GSO 647",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FMVSS 119",
+     "family": "FMVSS 119",
+     "role": "หลัก"
+    },
+    {
+     "key": "FMVSS 139",
+     "family": "FMVSS 139",
+     "role": "หลัก"
+    },
+    {
+     "key": "INMETRO 379",
+     "family": "INMETRO 379",
+     "role": "หลัก"
+    },
+    {
+     "key": "PNS 25",
+     "family": "PNS 25",
+     "role": "หลัก"
+    },
+    {
+     "key": "MS 1394",
+     "family": "MS 1394",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 646",
+     "family": "GSO 646",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 647",
+     "family": "GSO 647",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "2. ยางลอแบบสูบลมสำหรับ\nรถยนต์เชิงพาณิชย์และสวนพวง\nแบบ C2 (Pneumatic tyres for commercial\nvehicles and their trailers type 2)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ประสิทธิภาพแรงดันต่ำ\n(Low inflation pressure performance)\n- สมรรถนะความเร็วสูง\n(Speed Performance test)\n- ขนาดยาง\n(Dimensions of tyres)",
+     "method": "- FMVSS No.139\n- GB/T 4501-2023\n- UN Regulation No.54\n- FMVSS No.119\n- FMVSS No.139\n- Inmetro Ordinance No.379\n- PNS 25:1994\n- MS 1394:2017\n- มอก. 2719-2560\n(TIS 2719-2560 (2017))\n- GB/T 521-2023\n- UN Regulation No.54\n- FMVSS No.139\n- Inmetro Ordinance No.379\n- PNS 25:1994\n- MS 1394:2017\n- มอก. 2719-2560\n(TIS 2719-2560 (2017))\n- GSO 645/2005\n- GSO 646/1996",
+     "standards": [
+      {
+       "raw": "FMVSS No.139",
+       "key": "FMVSS 139",
+       "family": "FMVSS 139",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB/T 4501-2023",
+       "key": "GB/T 4501",
+       "family": "GB/T 4501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.54",
+       "key": "UN R54",
+       "family": "UN R54",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.119",
+       "key": "FMVSS 119",
+       "family": "FMVSS 119",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Inmetro Ordinance No.379",
+       "key": "INMETRO 379",
+       "family": "INMETRO 379",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PNS 25:1994",
+       "key": "PNS 25",
+       "family": "PNS 25",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS 1394:2017",
+       "key": "MS 1394",
+       "family": "MS 1394",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2719-2560 | TIS 2719-2560 (2017)",
+       "key": "TIS 2719",
+       "family": "TIS 2719",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB/T 521-2023",
+       "key": "GB/T 521",
+       "family": "GB/T 521",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 645",
+       "key": "GSO 645",
+       "family": "GSO 645",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 646",
+       "key": "GSO 646",
+       "family": "GSO 646",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- ตัวชี้วัดการสึกหรอของดอกยาง\n(Tread wear indicator)\n- เครื่องหมาย\n(Markings)\n- การรับแรงกด การหลุดของขอบยาง\n(Plunger test)",
+     "method": "- FMVSS No.119\n- FMVSS No.139\n- GB/T 521-2023\n- Inmetro Ordinance No.379\n- MS 1394:2017\n- มอก. 2719-2560\n(TIS 2719-2560 (2017))\n- GB 9744-2015\n- FMVSS No.119\n- FMVSS No.139\n- UN Regulation No.54\n- Inmetro Ordinance No.379\n- PNS 25:1994\n- MS 1394:2017\n- มอก. 2719-2560\n(TIS 2719-2560 (2017))\n- GSO 645/2005\n- GB/T 4501-2023\n- FMVSS No.119\n- FMVSS No.139\n- PNS 25:1994\n- MS 1394:2017\n- GSO 646/1996\n- GSO 647/1996",
+     "standards": [
+      {
+       "raw": "FMVSS No.119",
+       "key": "FMVSS 119",
+       "family": "FMVSS 119",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.139",
+       "key": "FMVSS 139",
+       "family": "FMVSS 139",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB/T 521-2023",
+       "key": "GB/T 521",
+       "family": "GB/T 521",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Inmetro Ordinance No.379",
+       "key": "INMETRO 379",
+       "family": "INMETRO 379",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS 1394:2017",
+       "key": "MS 1394",
+       "family": "MS 1394",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2719-2560 | TIS 2719-2560 (2017)",
+       "key": "TIS 2719",
+       "family": "TIS 2719",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB 9744-2015",
+       "key": "GB 9744",
+       "family": "GB 9744",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.54",
+       "key": "UN R54",
+       "family": "UN R54",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PNS 25:1994",
+       "key": "PNS 25",
+       "family": "PNS 25",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 645",
+       "key": "GSO 645",
+       "family": "GSO 645",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB/T 4501-2023",
+       "key": "GB/T 4501",
+       "family": "GB/T 4501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 646",
+       "key": "GSO 646",
+       "family": "GSO 646",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 647",
+       "key": "GSO 647",
+       "family": "GSO 647",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FMVSS 139",
+     "family": "FMVSS 139",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB/T 4501",
+     "family": "GB/T 4501",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R54",
+     "family": "UN R54",
+     "role": "หลัก"
+    },
+    {
+     "key": "FMVSS 119",
+     "family": "FMVSS 119",
+     "role": "หลัก"
+    },
+    {
+     "key": "INMETRO 379",
+     "family": "INMETRO 379",
+     "role": "หลัก"
+    },
+    {
+     "key": "PNS 25",
+     "family": "PNS 25",
+     "role": "หลัก"
+    },
+    {
+     "key": "MS 1394",
+     "family": "MS 1394",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2719",
+     "family": "TIS 2719",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB/T 521",
+     "family": "GB/T 521",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 645",
+     "family": "GSO 645",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 646",
+     "family": "GSO 646",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB 9744",
+     "family": "GB 9744",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 647",
+     "family": "GSO 647",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "2. ยางลอแบบสูบลมสำหรับ\nรถยนต์เชิงพาณิชย์และสวนพวง\nแบบ C2 (Pneumatic tyres for commercial\nvehicles and their trailers type 2) 3. ยางลอแบบสูบลมสำหรับ\nรถยนต์เชิงพาณิชย์และสวนพวง\nแบบ C3\n(Pneumatic tyres for commercial\nvehicles and their trailers type 3)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- การหลุดของขอบลวด\n(Bead unseating)\n- ประสิทธิภาพความทนทานของยาง\n(Endurance test)\n- สมรรถนะความเร็วสูง\n(Speed performance test)",
+     "method": "- FMVSS No.139\n- GB/T 4501-2023\n- UN Regulation No.54\n- FMVSS No.119\n- Inmetro Ordinance No.379\n- PNS 25:1994\n- MS 1394:2017\n- มอก. 2719-2560\n(TIS 2719-2560 (2017))\n- GSO 646/1996\n- GSO 647/1996\n- GB/T 4501-2023\n- UN Regulation No.54\n- FMVSS No.119\n- Inmetro Ordinance No.379\n- PNS 25:1994\n- MS 1394:2017\n- มอก. 2719-2560\n(TIS 2719-2560 (2017))",
+     "standards": [
+      {
+       "raw": "FMVSS No.139",
+       "key": "FMVSS 139",
+       "family": "FMVSS 139",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB/T 4501-2023",
+       "key": "GB/T 4501",
+       "family": "GB/T 4501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.54",
+       "key": "UN R54",
+       "family": "UN R54",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.119",
+       "key": "FMVSS 119",
+       "family": "FMVSS 119",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Inmetro Ordinance No.379",
+       "key": "INMETRO 379",
+       "family": "INMETRO 379",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PNS 25:1994",
+       "key": "PNS 25",
+       "family": "PNS 25",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS 1394:2017",
+       "key": "MS 1394",
+       "family": "MS 1394",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2719-2560 | TIS 2719-2560 (2017)",
+       "key": "TIS 2719",
+       "family": "TIS 2719",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 646",
+       "key": "GSO 646",
+       "family": "GSO 646",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 647",
+       "key": "GSO 647",
+       "family": "GSO 647",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "FMVSS 139",
+     "family": "FMVSS 139",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB/T 4501",
+     "family": "GB/T 4501",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R54",
+     "family": "UN R54",
+     "role": "หลัก"
+    },
+    {
+     "key": "FMVSS 119",
+     "family": "FMVSS 119",
+     "role": "หลัก"
+    },
+    {
+     "key": "INMETRO 379",
+     "family": "INMETRO 379",
+     "role": "หลัก"
+    },
+    {
+     "key": "PNS 25",
+     "family": "PNS 25",
+     "role": "หลัก"
+    },
+    {
+     "key": "MS 1394",
+     "family": "MS 1394",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2719",
+     "family": "TIS 2719",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 646",
+     "family": "GSO 646",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 647",
+     "family": "GSO 647",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "3. ยางลอแบบสูบลมสำหรับ\nรถยนต์เชิงพาณิชย์และสวนพวง\nแบบ C3 (Pneumatic tyres for commercial\nvehicles and their trailers type 3)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- ขนาดยาง\n(Dimensions of tyres)\n- ตัวชี้วัดการสึกหรอของดอกยาง\n(Tread wear Indicator)\n- เครื่องหมาย\n(Markings)",
+     "method": "- GB/T 521-2023\n- UN Regulation No.54\n- FMVSS No.119\n- Inmetro Ordinance No.379\n- PNS 25:1994\n- MS 1394:2017\n- มอก. 2719-2560\n(TIS 2719-2560 (2017))\n- GSO 645/2005\n- GSO 646/1996\n- FMVSS No.119\n- GB/T 521-2023\n- Inmetro Ordinance No.379\n- MS 1394:2017\n- GB 9744-2015\n- FMVSS No.119\n- UN Regulation No.54\n- Inmetro Ordinance No.379\n- PNS 25:1994\n- MS 1394:2017\n- มอก. 2719-2560\n(TIS 2719-2560 (2017))\n- GSO 645/2005",
+     "standards": [
+      {
+       "raw": "GB/T 521-2023",
+       "key": "GB/T 521",
+       "family": "GB/T 521",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.54",
+       "key": "UN R54",
+       "family": "UN R54",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.119",
+       "key": "FMVSS 119",
+       "family": "FMVSS 119",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Inmetro Ordinance No.379",
+       "key": "INMETRO 379",
+       "family": "INMETRO 379",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PNS 25:1994",
+       "key": "PNS 25",
+       "family": "PNS 25",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS 1394:2017",
+       "key": "MS 1394",
+       "family": "MS 1394",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2719-2560 | TIS 2719-2560 (2017)",
+       "key": "TIS 2719",
+       "family": "TIS 2719",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 645",
+       "key": "GSO 645",
+       "family": "GSO 645",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 646",
+       "key": "GSO 646",
+       "family": "GSO 646",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GB 9744-2015",
+       "key": "GB 9744",
+       "family": "GB 9744",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- การรับแรงกด การหลุดของขอบยาง\n(Plunger test)",
+     "method": "- GB/T 4501-2023\n- FMVSS No.119\n- PNS 25:1994\n- MS 1394:2017\n- GSO 646/1996\n- GSO 647/1996",
+     "standards": [
+      {
+       "raw": "GB/T 4501-2023",
+       "key": "GB/T 4501",
+       "family": "GB/T 4501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FMVSS No.119",
+       "key": "FMVSS 119",
+       "family": "FMVSS 119",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PNS 25:1994",
+       "key": "PNS 25",
+       "family": "PNS 25",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS 1394:2017",
+       "key": "MS 1394",
+       "family": "MS 1394",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 646",
+       "key": "GSO 646",
+       "family": "GSO 646",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 647",
+       "key": "GSO 647",
+       "family": "GSO 647",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GB/T 521",
+     "family": "GB/T 521",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R54",
+     "family": "UN R54",
+     "role": "หลัก"
+    },
+    {
+     "key": "FMVSS 119",
+     "family": "FMVSS 119",
+     "role": "หลัก"
+    },
+    {
+     "key": "INMETRO 379",
+     "family": "INMETRO 379",
+     "role": "หลัก"
+    },
+    {
+     "key": "PNS 25",
+     "family": "PNS 25",
+     "role": "หลัก"
+    },
+    {
+     "key": "MS 1394",
+     "family": "MS 1394",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2719",
+     "family": "TIS 2719",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 645",
+     "family": "GSO 645",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 646",
+     "family": "GSO 646",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB 9744",
+     "family": "GB 9744",
+     "role": "หลัก"
+    },
+    {
+     "key": "GB/T 4501",
+     "family": "GB/T 4501",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 647",
+     "family": "GSO 647",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

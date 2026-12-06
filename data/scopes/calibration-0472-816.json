@@ -1,0 +1,364 @@
+{
+ "id": 816,
+ "type": "calibration",
+ "accreditation_no": "0472",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-681/AIaBtOlQ6F-date_time20251111_081149.pdf/Scope_E-acc_Issued2_Cargill_Surlab-68-681_11Nov2025.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-681/AIaBtOlQ6F-date_time20251111_081149.pdf/Scope_E-acc_Issued2_Cargill_Surlab-68-681_11Nov2025.pdf",
+  "sha256": "f0607cf89e775d3ac38c93b212e95c5798462e81aa0cc76e79a6c34c6b883f6b",
+  "bytes": 160446
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0068",
+  "accreditation_no": "0472",
+  "issue_no": "2",
+  "valid_from": "31 ตุลาคม พ.ศ. 2568",
+  "valid_to": "14 ธันวาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "อุณหภูมิ (Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature indicator with\nsensor\nResistance thermometer\n-35 ºC to 100 ºC\n> 100 ºC to 200 ºC\nThermocouple sensor\nType T\n-40 ºC to 150 ºC\n> 150 ºC to 250 ºC\nType K and J\n-40 ºC to 100 ºC\n> 100 ºC to 150 ºC\n> 150 ºC to 200 ºC\nTemperature logger with\nsensor\nResistance thermometer\n0 ºC to 130 ºC",
+     "cmc": "0.083 ºC\n0.14 ºC\n0.55 ºC\n0.79 ºC\n0.53 ºC\n0.55 ºC\n0.72 ºC\n0.14 ºC",
+     "method": "Comparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-35 ºC to 100 ºC",
+       "0.083 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 200 ºC",
+       "0.14 ºC",
+       ""
+      ],
+      [
+       "Thermocouple sensor",
+       "",
+       ""
+      ],
+      [
+       "Type T",
+       "",
+       ""
+      ],
+      [
+       "-40 ºC to 150 ºC",
+       "0.55 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 250 ºC",
+       "0.79 ºC",
+       ""
+      ],
+      [
+       "Type K and J",
+       "",
+       ""
+      ],
+      [
+       "-40 ºC to 100 ºC",
+       "0.53 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 150 ºC",
+       "0.55 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "0.72 ºC",
+       ""
+      ],
+      [
+       "Temperature logger with",
+       "",
+       ""
+      ],
+      [
+       "sensor",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "0 ºC to 130 ºC",
+       "0.14 ºC",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nstandard thermometer",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Temperature indicator with\nsensor\nResistance thermometer\n-35 ºC to 100 ºC\n> 100 ºC to 200 ºC\nThermocouple sensor\nType T\nType T\n-40 ºC to 150 ºC\n> 150 ºC to 250 ºC\nType K and J\n-40 ºC to 100 ºC\n> 100 ºC to 150 ºC\n> 150 ºC to 200 ºC\nTemperature logger with\nsensor\nResistance thermometer\n0 ºC to 130 ºC",
+     "cmc": "0.083 ºC\n0.14 ºC\n0.55 ºC\n0.79 ºC\n0.53 ºC\n0.55 ºC\n0.72 ºC\n0.14 ºC",
+     "method": "Comparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-35 ºC to 100 ºC",
+       "0.083 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 200 ºC",
+       "0.14 ºC",
+       ""
+      ],
+      [
+       "Thermocouple sensor",
+       "",
+       ""
+      ],
+      [
+       "Type T",
+       "",
+       ""
+      ],
+      [
+       "Type T",
+       "",
+       ""
+      ],
+      [
+       "-40 ºC to 150 ºC",
+       "0.55 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 250 ºC",
+       "0.79 ºC",
+       ""
+      ],
+      [
+       "Type K and J",
+       "",
+       ""
+      ],
+      [
+       "-40 ºC to 100 ºC",
+       "0.53 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 150 ºC",
+       "0.55 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 200 ºC",
+       "0.72 ºC",
+       ""
+      ],
+      [
+       "Temperature logger with",
+       "",
+       ""
+      ],
+      [
+       "sensor",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "0 ºC to 130 ºC",
+       "0.14 ºC",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nstandard thermometer",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Temperature controlled\nenclosure\n-24 ºC to 1 ºC\n> 1 ºC to 5 ºC\n> 5 ºC to 25 ºC\n> 25 ºC to 50 ºC\n> 50 ºC to 100 ºC\n> 100 ºC to 190 ºC\nLiquid bath\n30 ºC to 65 ºC\n> 65 ºC to 100 ºC\nAutoclave\n105 ºC to 125 ºC",
+     "cmc": "1.6 ºC\n0.83 ºC\n0.35 ºC\n0.32 ºC\n0.45 ºC\n0.99 ºC\n0.18 ºC\n0.33 ºC\n0.78 ºC",
+     "method": "TLAS G-20-1/02-08 (E)\nASTM E175-80 (2022)\nBS 2646-1 : 2021",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20-1/02-08 (E)"
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "-24 ºC to 1 ºC",
+       "1.6 ºC",
+       ""
+      ],
+      [
+       "> 1 ºC to 5 ºC",
+       "0.83 ºC",
+       ""
+      ],
+      [
+       "> 5 ºC to 25 ºC",
+       "0.35 ºC",
+       ""
+      ],
+      [
+       "> 25 ºC to 50 ºC",
+       "0.32 ºC",
+       ""
+      ],
+      [
+       "> 50 ºC to 100 ºC",
+       "0.45 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 190 ºC",
+       "0.99 ºC",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "ASTM E175-80 (2022)"
+      ],
+      [
+       "30 ºC to 65 ºC",
+       "0.18 ºC",
+       ""
+      ],
+      [
+       "> 65 ºC to 100 ºC",
+       "0.33 ºC",
+       ""
+      ],
+      [
+       "Autoclave",
+       "",
+       ""
+      ],
+      [
+       "105 ºC to 125 ºC",
+       "0.78 ºC",
+       "BS 2646-1 : 2021"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E175-80 (2022)",
+       "key": "ASTM E175",
+       "family": "ASTM E175",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS 2646-1 : 2021",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E175",
+     "family": "ASTM E175",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

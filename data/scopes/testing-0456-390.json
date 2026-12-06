@@ -1,0 +1,53 @@
+{
+ "id": 390,
+ "type": "testing",
+ "accreditation_no": "0456",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_039/wNXFqHNvGd-date_time20261014_011015.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_039/wNXFqHNvGd-date_time20261014_011015.pdf",
+  "sha256": "23a1ad7c84ad19e9854092d1ef6236237474296ec7dc89c2702fb85819781307",
+  "bytes": 163817
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0261",
+  "accreditation_no": "0456",
+  "issue_no": "3",
+  "valid_from": "24 สิงหาคม พ.ศ. 2569",
+  "valid_to": "12 กันยายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "Tap water",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Total dissolved solids (TDS)\n25 mg/L to 800 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

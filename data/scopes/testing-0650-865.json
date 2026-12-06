@@ -1,0 +1,149 @@
+{
+ "id": 865,
+ "type": "testing",
+ "accreditation_no": "0650",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_024/0cMootiVgZ-date_time20250702_080758.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_024/0cMootiVgZ-date_time20250702_080758.pdf",
+  "sha256": "4187bd8c96fd8826acd5627e0e0c6dcfb56f08bcb1b0748e6bb6084dbdb966ba",
+  "bytes": 170256
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0108",
+  "accreditation_no": "0650",
+  "issue_no": "4",
+  "valid_from": "26 มิถุนายน พ.ศ. 2568",
+  "valid_to": "11 ตุลาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กกล้าคาร์บอน และ\nเหล็กกล้าผสมต่ำ\n(Carbon and low alloy steel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tension test\n• Tensile strength\n• Yield strength\n• Elongation\nLoad 2 kN to 300 kN",
+     "method": "- AS 1391-2007",
+     "standards": [
+      {
+       "raw": "AS 1391-2007",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Impact test\n• Charpy impact test (V-notch)\nEnergy 1 J to 240 J\nTemperature -30 °C to 20 °C",
+     "method": "- ISO 148-1 : 2016\n- AS 1544.2 : 2003",
+     "standards": [
+      {
+       "raw": "ISO 148-1 : 2016",
+       "key": "ISO 148-1",
+       "family": "ISO 148",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1544.2 : 2003",
+       "key": "AS 1544.2",
+       "family": "AS 1544.2",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Chemical test\n• Carbon\n0.174% to 0.935% by weight\n• Silicon\n0.198% to 1.121% by weight\n• Manganese\n0.195% to 1.912% by weight",
+     "method": "- ASTM E 415-2017\n- JIS G 1253-2002",
+     "standards": [
+      {
+       "raw": "ASTM E 415-2017",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253-2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AS 1391",
+     "family": "AS 1391",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 148-1",
+     "family": "ISO 148",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1544.2",
+     "family": "AS 1544.2",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1.เหล็กกล้าคาร์บอน และ\nเหล็กกล้าผสมต่ำ (Carbon and low alloy steel)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Chemical test (Cont.)\n• Phosphorous\n0.0103% to 0.0479% by weight\n• Sulfur\n0.0078% to 0.0461% by weight\n• Chromium\n0.0781% to 3.03% by weight\n• Molybdenum\n0.0166% to 0.83% by weight\n• Aluminium\n0.017% to 0.074% by weight\n• Titanium\n0.0952% to 0.313% by weight",
+     "method": "- ASTM E 415-2017\n- JIS G 1253-2002",
+     "standards": [
+      {
+       "raw": "ASTM E 415-2017",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G 1253-2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

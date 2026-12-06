@@ -1,0 +1,53 @@
+{
+ "id": 663,
+ "type": "testing",
+ "accreditation_no": "1707",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_398/Kr8pvVX1Bg-date_time20250610_100614.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_398/Kr8pvVX1Bg-date_time20250610_100614.pdf",
+  "sha256": "8e0c7058d72cfa27f60a0b3bf0aca38b9d77ef09d2475f9d138b853e45cc2c3c",
+  "bytes": 76338
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0235",
+  "accreditation_no": "1707",
+  "issue_no": "2",
+  "valid_from": "26 พฤษภาคม พ.ศ. 2568",
+  "valid_to": "25 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "น้ำมันหล่อลื่นพื้นฐาน\nน้ำมันหล่อลื่นยานยนต์ และ\nน้ำมันหล่อลื่นอุตสาหกรรม\n(Lube base oil, engine lube oil,\nautomotive gear oil and industrial\nlube oil))",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Kinematic viscosity at 100 oC\n2.000 mm2/s to 33.00 mm2/s\n(2.000 cSt to 33.00 cSt)",
+     "method": "- ASTM D445-24",
+     "standards": [
+      {
+       "raw": "ASTM D445-24",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

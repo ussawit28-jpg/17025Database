@@ -1,0 +1,143 @@
+{
+ "id": 963,
+ "type": "testing",
+ "accreditation_no": "0677",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-861/SFsINptuCi-date_time20260921_090942.pdf/FxmQSxMUFM-date_time20240709_090715.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-861/SFsINptuCi-date_time20260921_090942.pdf/FxmQSxMUFM-date_time20240709_090715.pdf",
+  "sha256": "c3e39af904e1c7f19a3382e1a93799cb85d199cc3c860d065c4cdbb4f6897ad1",
+  "bytes": 91381
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0196",
+  "accreditation_no": "0677",
+  "issue_no": "3",
+  "valid_from": "28 มิถุนายน พ.ศ. 2567",
+  "valid_to": "23 พฤษภาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Exterior window,\ncurtain wall and doors",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Determining rate of air leakage",
+     "method": "- ASTM E283M-2019",
+     "standards": [
+      {
+       "raw": "ASTM E283M-2019",
+       "key": "ASTM E283M",
+       "family": "ASTM E283M",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Water penetration test",
+     "method": "- ASTM E331-00\n(Reapprove 2016)",
+     "standards": [
+      {
+       "raw": "ASTM E331-00",
+       "key": "ASTM E331",
+       "family": "ASTM E331",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Structural performance",
+     "method": "- ASTM E330/E330M-14",
+     "standards": [
+      {
+       "raw": "ASTM E330/E330M-14",
+       "key": "ASTM E330",
+       "family": "ASTM E330",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E283M",
+     "family": "ASTM E283M",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E331",
+     "family": "ASTM E331",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E330",
+     "family": "ASTM E330",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. วงกบและกรอบบานโลหะ\nสำหรับประตูและหน้าต่าง :\nหน้าต่างอะลูมิเนียม\n(Metal frames and panel frames for\ndoors and windows : Aluminium\nwindows)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- แรงที่ใช้เปิดหน้าต่าง\n(Operating force of windows test)\n- การรั่วซึมของน้ำ\n(Water penetration of windows test)\n- การรั่วซึมของอากาศ\n(Air infiltration of windows test)\n- ความต้านทานแรงลม\n(Wind loading of windows test)\n- การรับแรงพิสูจน์\n(Proof load of windows test)",
+     "method": "- มอก. 744-2563\n(TIS 744-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 744-2563 | TIS 744-2563 (2020)",
+       "key": "TIS 744",
+       "family": "TIS 744",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 744",
+     "family": "TIS 744",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. วงกบและกรอบบานโลหะ\nสำหรับประตูและหน้าต่าง :\nประตูอะลูมิเนียม\n(Metal frames and panel frames for\ndoors and windows : Aluminium doors)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- แรงที่ใช้เปิดประตู\n(Operating force of doors test)\n- การรั่วซึมของน้ำ\n(Water penetration of doors test)\n- การรั่วซึมของอากาศ\n(Air infiltration of doors test)\n- ความต้านทานแรงลม\n(Wind loading of doors test)\n- การรับแรงพิสูจน์\n(Proof load of doors test)",
+     "method": "- มอก. 829-2563\n(TIS 829-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
+       "key": "TIS 829",
+       "family": "TIS 829",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 829",
+     "family": "TIS 829",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "id": 1095,
+ "type": "testing",
+ "accreditation_no": "1833",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-089/W5IWEsTPmq-date_time20251208_031216..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-089/W5IWEsTPmq-date_time20251208_031216..pdf",
+  "sha256": "6a22c1e5ef6311c3dfc56447685ea925f6ed9d23564b51869d4b3c78edb2b69f",
+  "bytes": 109045
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0011",
+  "accreditation_no": "1833",
+  "issue_no": "1",
+  "valid_from": "27 ตุลาคม พ.ศ. 2568",
+  "valid_to": "26 ตุลาคม พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (civil field)",
+   "product": "1.เหล็กเส้นเสริมคอนกรีต:\nเหล็กเส้นกลม\n(steel bars for reinforced concrete :\nround bars)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- แรงดึง\n(tensile test)\n• ความต้านแรงดึง\n(tensile strength)\n• ความเค้นคราก\n(yield strength)\n• ความยืด\n(elongation)",
+     "method": "- มอก. 20-2559 อ้างถึง มอก. 244\nเล่ม 4-2525\n(TIS 20-2559 (2016) refer to TIS 244\npart 4-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244\nเล่ม 4-2525 | TIS 244\npart 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 20",
+     "family": "TIS 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (civil field)",
+   "product": "2.เหล็กเส้นเสริมคอนกรีต:\nเหล็กข้ออ้อย\n(steel bars for reinforced concrete :\ndeformed bars)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- แรงดึง\n(tensile test)\n• ความต้านแรงดึง\n(tensile strength)\n• ความเค้นคราก\n(yield strength)\n• ความยืด\n(elongation)",
+     "method": "- มอก. 24-2559 อ้างถึง มอก. 244\nเล่ม 4-2525\n(TIS 24-2559 (2016) refer to TIS 244\npart 4-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244\nเล่ม 4-2525 | TIS 244\npart 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 24",
+     "family": "TIS 24",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (civil field)",
+   "product": "3.แท่งทดสอบคอนกรีต\n(concrete specimens)\n• รูปทรงลูกบาศก์\n(cube)\n• รูปทรงกระบอก\n(cylinder)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงอัด\n(compressive strength)\nยกเว้นข้อ 2.1, 3.2 และ 3.3\n(except clause 2.1, 3.2 and 3.3)",
+     "method": "- มอก. 409-2562\n(TIS 409-2562 (2019))",
+     "standards": [
+      {
+       "raw": "มอก. 409-2562 | TIS 409-2562 (2019)",
+       "key": "TIS 409",
+       "family": "TIS 409",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 409",
+     "family": "TIS 409",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (civil field)",
+   "product": "4.cube concrete specimens",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- compressive strength",
+     "method": "- BS EN 12390-3:2019",
+     "standards": [
+      {
+       "raw": "BS EN 12390-3:2019",
+       "key": "BS EN 12390-3",
+       "family": "BS EN 12390",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12390-3"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 12390-3",
+     "family": "BS EN 12390",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12390-3"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (civil field)",
+   "product": "5.cylindrical concrete\nspecimens",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- compressive strength",
+     "method": "- ASTM C39/C39M-21",
+     "standards": [
+      {
+       "raw": "ASTM C39/C39M-21",
+       "key": "ASTM C39",
+       "family": "ASTM C39",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM C39",
+     "family": "ASTM C39",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "น้ำและน้ำเสีย\n(water and wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- สารแขวนลอยทั้งหมด\n(total suspended solids : TSS)\n5 มิลลิกรัมต่อลิตร ถึง\n5 000 มิลลิกรัมต่อลิตร\n(5 mg/L to 5 000 mg/L)\n- ของแข็งที่ละลายได้ทั้งหมด\n(total dissolved solids : TDS)\n50 มิลลิกรัมต่อลิตร ถึง\n6 000 มิลลิกรัมต่อลิตร\n(50 mg/L to 6 000 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 D\n- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "น้ำประปา\n(tap water)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ของแข็งที่ละลายได้ทั้งหมด\n(total dissolved solids : TDS)\n50 มิลลิกรัมต่อลิตร ถึง\n2 000 มิลลิกรัมต่อลิตร\n(50 mg/L to 2 000 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

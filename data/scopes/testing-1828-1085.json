@@ -1,0 +1,189 @@
+{
+ "id": 1085,
+ "type": "testing",
+ "accreditation_no": "1828",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-086/Stux3DlbaQ-date_time20251029_031046..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-086/Stux3DlbaQ-date_time20251029_031046..pdf",
+  "sha256": "5e35aca289517faf96b4c1cf3682fea8d2bc432679d140f7c4342afbc84eff20",
+  "bytes": 142886
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0004",
+  "accreditation_no": "1828",
+  "issue_no": "1",
+  "valid_from": "27 ตุลาคม พ.ศ. 2568",
+  "valid_to": "26 ตุลาคม พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "1. กัญชง\n(hemp)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Cannabinoids\n• d9-Tetrahydrocannabinol\n(d9-THC)\n0.01 %w/w to 3.00 %w/w\n(100 mg/kg sample to\n30 000 mg/kg sample",
+     "method": "- WI-7.2-07 based on\nAOAC Official Method\nEdition 22nd (2023) 2018.11\nby HPLC",
+     "standards": [
+      {
+       "raw": "WI-7",
+       "key": "IN-HOUSE WI-7",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC Official Method\nEdition 22nd (2023) 2018.11",
+       "key": "AOAC 2018.11",
+       "family": "AOAC 2018.11",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Cannabidiol (CBD)\n0.01 %w/w to 3.00 %w/w\n(100 mg/kg sample to\n30 000 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Cannabidiolic Acids (CBDA)\n0.01 %w/w to 3.00 %w/w\n(100 mg/kg sample to\n30 000 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-7",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 2018.11",
+     "family": "AOAC 2018.11",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "1. กัญชง (hemp)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Cannabinoids\n• D8-Tetrahydrocannabinol\n(d8-THC)\n0.01 %w/w to 3.00 %w/w\n(100 mg/kg sample to\n30 000 mg/kg sample",
+     "method": "- WI-7.2-07 based on\nAOAC Official Method Edition\n22nd (2023) 2018.11\nby HPLC",
+     "standards": [
+      {
+       "raw": "WI-7",
+       "key": "IN-HOUSE WI-7",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC Official Method Edition\n22nd (2023) 2018.11",
+       "key": "AOAC 2018.11",
+       "family": "AOAC 2018.11",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Tetrahydrocannabinol Acids\n(THCA-A)\n0.01 %w/w to 3.00 %w/w\n(100 mg/kg sample to\n30 000 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-7",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 2018.11",
+     "family": "AOAC 2018.11",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field)",
+   "product": "2. สารสกัดกัญชง\n(hemp extract)\n- ของเหลว (liquid form)\n- ผง (powder form)\nใช้นำมันมะพร้าวเป็น matrix แล้ว spike THC กับCBD ไป เพื่อหา\nปริมาณที่พิสูจน์ เลยได้ทั้งน้ำมันกัญชาและกัญชง",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Cannabinoids\n• d9-Tetrahydrocannabinol\n(d9-THC)\n0.025 %w/w to 3.00 %w/w\n(250 mg/kg sample to\n30 000 mg/kg sample",
+     "method": "- WI-7.2-07 based on\nAOAC Official Method Edition\n22nd (2023) 2018.11\nby HPLC",
+     "standards": [
+      {
+       "raw": "WI-7",
+       "key": "IN-HOUSE WI-7",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC Official Method Edition\n22nd (2023) 2018.11",
+       "key": "AOAC 2018.11",
+       "family": "AOAC 2018.11",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Cannabidiol (CBD)\n0.025 %w/w to 3.00 %w/w\n(250 mg/kg sample to\n30 000 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Cannabidiolic Acids (CBDA)\n0.025 %w/w to 3.00 %w/w\n(250 mg/kg sample to\n30 000 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• D8-Tetrahydrocannabinol\n(d8-THC)\n0.025 %w/w to 3.00 %w/w\n(250 mg/kg sample to\n30 000 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "• Tetrahydrocannabinol Acids\n(THCA-A)\n0.025 %w/w to 3.00 %w/w\n(250 mg/kg sample to\n30 000 mg/kg sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-7",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 2018.11",
+     "family": "AOAC 2018.11",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

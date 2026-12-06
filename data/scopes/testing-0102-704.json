@@ -1,0 +1,174 @@
+{
+ "id": 704,
+ "type": "testing",
+ "accreditation_no": "0102",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-006/hqlBfm6DOl-date_time20230830_070858..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-006/hqlBfm6DOl-date_time20230830_070858..pdf",
+  "sha256": "c3cfca396b643d73ec3a9e373d749d719cdddd46d1fb31fc60c602f6eacb5f1d",
+  "bytes": 104810
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0257",
+  "accreditation_no": "0102",
+  "issue_no": "2",
+  "valid_from": "26 มิถุนายน พ.ศ. 2566",
+  "valid_to": "7 พฤษภาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "1. แอมโมเนียมไนเตรท\n(ammonium Nitrate)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Bulk density",
+     "method": "- ISO 3944 : 1992",
+     "standards": [
+      {
+       "raw": "ISO 3944 : 1992",
+       "key": "ISO 3944",
+       "family": "ISO 3944",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- water\n0.010% by weight to\n1.000% by weight",
+     "method": "- ASTM E203-16",
+     "standards": [
+      {
+       "raw": "ASTM E203-16",
+       "key": "ASTM E203",
+       "family": "ASTM E203",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- pH (at 10% weight by volume)\n4.0 to 9.0",
+     "method": "- IQC.004/G based on\nISO 2365 : 1972",
+     "standards": [
+      {
+       "raw": "IQC.004/G",
+       "key": "IN-HOUSE IQC.004/G",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 2365 : 1972",
+       "key": "ISO 2365",
+       "family": "ISO 2365",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Oil retention (% by mass)",
+     "method": "- ISO 5313 : 1986",
+     "standards": [
+      {
+       "raw": "ISO 5313 : 1986",
+       "key": "ISO 5313",
+       "family": "ISO 5313",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 3944",
+     "family": "ISO 3944",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E203",
+     "family": "ASTM E203",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE IQC.004/G",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 2365",
+     "family": "ISO 2365",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 5313",
+     "family": "ISO 5313",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "2. กรดไนทริก\n(nitric Acid)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Concentration\n50.0% to 69.0% by weight",
+     "method": "- IQC.006/G based on\nASTM E1584-17",
+     "standards": [
+      {
+       "raw": "IQC.006/G",
+       "key": "IN-HOUSE IQC.006/G",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E1584-17",
+       "key": "ASTM E1584",
+       "family": "ASTM E1584",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- กรดไนทรัส\nLimit of Quantitation :\n2 mg/kg sample",
+     "method": "- มอก. 2369 – 2551 ข้อ 2.2",
+     "standards": [
+      {
+       "raw": "มอก. 2369 – 2551",
+       "key": "TIS 2369",
+       "family": "TIS 2369",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE IQC.006/G",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1584",
+     "family": "ASTM E1584",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2369",
+     "family": "TIS 2369",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

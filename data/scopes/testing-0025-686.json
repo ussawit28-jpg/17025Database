@@ -1,0 +1,136 @@
+{
+ "id": 686,
+ "type": "testing",
+ "accreditation_no": "0025",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-453/Mp54UoRX7O-date_time20250918_100926.pdf/วาระที่ 59-2 บริษัท ไทยโพลิเอททีลีน จำกัด-signed.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-453/Mp54UoRX7O-date_time20250918_100926.pdf/วาระที่ 59-2 บริษัท ไทยโพลิเอททีลีน จำกัด-signed.pdf",
+  "sha256": "5274ef808dcd149cd6cb457ce495eba98bc7bfbd1ff2e38b4166445f4a0be035",
+  "bytes": 84621
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0248",
+  "accreditation_no": "0025",
+  "issue_no": "4",
+  "valid_from": "15 กันยายน พ.ศ. 2568",
+  "valid_to": "2 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "1. ผลิตภัณฑ์พอลิเอทิลีน :\nเรซิน และ สารประกอบ\n(Polyethylene products : resin\nand compounds)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Melt Flow Rate at 190 ˚C/2.16 kg\n0.500 g/10 minutes to\n10.0 g/10 minutes",
+     "method": "- ASTM D1238-23\nProcedure B",
+     "standards": [
+      {
+       "raw": "ASTM D1238-23",
+       "key": "ASTM D1238",
+       "family": "ASTM D1238",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Melt Mass Flow Rate\nat 190 ˚C/5.00 kg\n0.10 g/10 minutes to\n10.0 g/10 minutes",
+     "method": "- ISO 1133-1 : 2022\nProcedure A",
+     "standards": [
+      {
+       "raw": "ISO 1133-1 : 2022",
+       "key": "ISO 1133-1",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Density at 23 ˚C\n0.915 g/cm3 to 0.970 g/cm3",
+     "method": "- ASTM D1505-18\n- ISO 1183-2 : 2019",
+     "standards": [
+      {
+       "raw": "ASTM D1505-18",
+       "key": "ASTM D1505",
+       "family": "ASTM D1505",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1183-2 : 2019",
+       "key": "ISO 1183-2",
+       "family": "ISO 1183",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Carbon Black Content\n2.0% by mass to 3.0% by mass",
+     "method": "- ISO 6964 : 2019\nMethod A",
+     "standards": [
+      {
+       "raw": "ISO 6964 : 2019",
+       "key": "ISO 6964",
+       "family": "ISO 6964",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Oxidation Induction Time\nat 200 ˚C and 210 ˚C\n10 minutes to 150 minutes",
+     "method": "- ISO 11357-6 : 2018",
+     "standards": [
+      {
+       "raw": "ISO 11357-6 : 2018",
+       "key": "ISO 11357-6",
+       "family": "ISO 11357",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1238",
+     "family": "ASTM D1238",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1133-1",
+     "family": "ISO 1133",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1505",
+     "family": "ASTM D1505",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1183-2",
+     "family": "ISO 1183",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6964",
+     "family": "ISO 6964",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 11357-6",
+     "family": "ISO 11357",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": 87,
+ "type": "testing",
+ "accreditation_no": "1164",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_106/2szQyylypO-date_time20261204_021233.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_106/2szQyylypO-date_time20261204_021233.pdf",
+  "sha256": "7c4acff97b667371f208210a4131fa8c3ed8a328ca23ae481d1514c03fb25879",
+  "bytes": 113803
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0038",
+  "accreditation_no": "1164",
+  "issue_no": "3",
+  "valid_from": "30 ตุลาคม พ.ศ. 2569",
+  "valid_to": "24 ตุลาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Metallic materials",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)",
+     "method": "- JIS Z 2241 : 2022\n- ASTM E8/E8M-22",
+     "standards": [
+      {
+       "raw": "JIS Z 2241 : 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M-22",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงดึงที่จุดคราก\n(Yield strength)",
+     "method": "- ISO 6892-1 : 2019",
+     "standards": [
+      {
+       "raw": "ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความเค้นพิสูจน์\n(Proof strength)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความยืด\n(Elongation)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การลดทอนพื้นที่\n(Reduction of area)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Vulcanized rubber",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)",
+     "method": "- ISO 37 : 2017\n- ASTM D412-16",
+     "standards": [
+      {
+       "raw": "ISO 37 : 2017",
+       "key": "ISO 37",
+       "family": "ISO 37",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D412-16",
+       "key": "ASTM D412",
+       "family": "ASTM D412",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความยืด\n(Elongation)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Hardness, Type A",
+     "method": "- ASTM D2240 - 15ᵋ1\n- ISO 48-4 : 2018",
+     "standards": [
+      {
+       "raw": "ASTM D2240",
+       "key": "ASTM D2240",
+       "family": "ASTM D2240",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 48-4 : 2018",
+       "key": "ISO 48-4",
+       "family": "ISO 48",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 37",
+     "family": "ISO 37",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D412",
+     "family": "ASTM D412",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2240",
+     "family": "ASTM D2240",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 48-4",
+     "family": "ISO 48",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

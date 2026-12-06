@@ -1,0 +1,64 @@
+{
+ "id": 1042,
+ "type": "testing",
+ "accreditation_no": "1812",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-364/ekaqCd7yYG-date_time20250424_120414..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-364/ekaqCd7yYG-date_time20250424_120414..pdf",
+  "sha256": "73238e15a24f6dc4bac913595df21a96d0f659fc481c27af82674a8b3fdcdf64",
+  "bytes": 86281
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0059",
+  "accreditation_no": "1812",
+  "issue_no": "1",
+  "valid_from": "21 เมษายน พ.ศ. 2568",
+  "valid_to": "20 เมษายน พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (Agriculture and agricultural products field)",
+   "product": "น้ำมันกัญชา\n(cannabis oils)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Cannabinoids\n• Cannabidiol (CBD)\n0.02 %w/w to 2.00 %w/w",
+     "method": "TM-009 based on AOAC\nofficial Method 2018.11 by\nRP-HPLC",
+     "standards": [
+      {
+       "raw": "TM-009",
+       "key": "IN-HOUSE TM-009",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC\nofficial Method 2018.11",
+       "key": "AOAC 2018.11",
+       "family": "AOAC 2018.11",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TM-009",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 2018.11",
+     "family": "AOAC 2018.11",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

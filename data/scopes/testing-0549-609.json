@@ -1,0 +1,113 @@
+{
+ "id": 609,
+ "type": "testing",
+ "accreditation_no": "0549",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_65_482/aJoqIsyqwB-date_time20250513_010522.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_65_482/aJoqIsyqwB-date_time20250513_010522.pdf",
+  "sha256": "f016276a47d5d61f596e9b14aa3641214440d3945025960fbd482e080e50298a",
+  "bytes": 123266
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0180",
+  "accreditation_no": "0549",
+  "issue_no": "4",
+  "valid_from": "25 เมษายน พ.ศ. 2568",
+  "valid_to": "6 เมษายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. แบตเตอรี่ตะกั่วกรด สำหรับรถยนต์\n4 ล้อ\n(Lead-acid starter batteries for\nautomobile)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- 5 h rate capacity test\n- High rate discharge\ncharacteristics test\n- Reserve capacity test\n- Cold cranking ampere test\n- Charge acceptance test\n- Vibration resistance test",
+     "method": "- JIS D 5301 : 2006",
+     "standards": [
+      {
+       "raw": "JIS D 5301 : 2006",
+       "key": "JIS D5301",
+       "family": "JIS D5301",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- 5 h rate capacity test",
+     "method": "- JIS D 5301 : 2019",
+     "standards": [
+      {
+       "raw": "JIS D 5301 : 2019",
+       "key": "JIS D5301",
+       "family": "JIS D5301",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "20 h rate capacity test\n- High rate discharge\ncharacteristics test\n- Reserve capacity test\n- Cold cranking ampere test\n- Charge acceptance test\n- Vibration resistance test\n- Light load endurance test\n- Heavy load endurance test\n- Inspection",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS D5301",
+     "family": "JIS D5301",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. แบตเตอรี่ตะกั่วกรด สำหรับ\nจักรยานยนต์ 2 ล้อ\n(Lead-acid starter batteries for\nmotorcycles)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- 10 h rate capacity test\n- High rate discharge\ncharacteristics test\n- Vibration resistance test\n- Dimensions",
+     "method": "- JIS D 5302 : 2004",
+     "standards": [
+      {
+       "raw": "JIS D 5302 : 2004",
+       "key": "JIS D5302",
+       "family": "JIS D5302",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- 10 h rate capacity test\n- Cranking performance test\n- Cranking performance test\nfor dry-charged batteries\n- Charge acceptance test\n- Vibration resistance test",
+     "method": "- JIS D 5302 : 2022",
+     "standards": [
+      {
+       "raw": "JIS D 5302 : 2022",
+       "key": "JIS D5302",
+       "family": "JIS D5302",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS D5302",
+     "family": "JIS D5302",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

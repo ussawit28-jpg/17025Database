@@ -1,0 +1,53 @@
+{
+ "id": 1128,
+ "type": "testing",
+ "accreditation_no": "1850",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-263/SG6KkFCIiQ-date_time20260611_090641..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-263/SG6KkFCIiQ-date_time20260611_090641..pdf",
+  "sha256": "aefaa7905a77b83351d5bbb09ec4cdde0b97495220496b56fc78b86bf7235448",
+  "bytes": 215264
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0042",
+  "accreditation_no": "1850",
+  "issue_no": "1",
+  "valid_from": "25 พฤษภาคม พ.ศ. 2569",
+  "valid_to": "24 พฤษภาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "Tap water",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- pH\n4.0 to 10.0",
+     "method": "- ASTM D1293-18 (method B)",
+     "standards": [
+      {
+       "raw": "ASTM D1293-18",
+       "key": "ASTM D1293",
+       "family": "ASTM D1293",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1293",
+     "family": "ASTM D1293",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

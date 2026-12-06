@@ -1,0 +1,107 @@
+{
+ "id": 77,
+ "type": "calibration",
+ "accreditation_no": "0403",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-591/i08iOSiNPW-date_time20250918_010936.pdf/Calibration 0403 Issue no 1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-591/i08iOSiNPW-date_time20250918_010936.pdf/Calibration 0403 Issue no 1.pdf",
+  "sha256": "1f7ee4188c67dfcb3ac18da9079efbac5d15161349f7ef73b4dc11cd7f9789c9",
+  "bytes": 174771
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0012",
+  "accreditation_no": "0403",
+  "issue_no": "1",
+  "valid_from": "7 ตุลาคม พ.ศ. 2564",
+  "valid_to": "6 ตุลาคม พ.ศ. 2569",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "อุณหภูมิ (Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Melt flow tester\nTemp control system of\nextrusion plastometer\n125 ºC to 250 ºC\n> 250ºC to 300ºC",
+     "cmc": "0.075 ºC\n0.12 ºC",
+     "method": "- ASTM D 1238-20\nclause 5.5\n- ISO 1133-1-2011 and\nISO 1133-2-2011\nclause 7.1",
+     "lines": [
+      [
+       "Melt flow tester",
+       "",
+       "- ASTM D 1238-20"
+      ],
+      [
+       "Temp control system of",
+       "",
+       "clause 5.5"
+      ],
+      [
+       "extrusion plastometer",
+       "",
+       "- ISO 1133-1-2011 and"
+      ],
+      [
+       "125 ºC to 250 ºC",
+       "0.075 ºC",
+       "ISO 1133-2-2011"
+      ],
+      [
+       "> 250ºC to 300ºC",
+       "0.12 ºC",
+       "clause 7.1"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM D 1238-20",
+       "key": "ASTM D1238",
+       "family": "ASTM D1238",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1133-1-2011",
+       "key": "ISO 1133-1",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1133-2-2011",
+       "key": "ISO 1133-2",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1238",
+     "family": "ASTM D1238",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1133-1",
+     "family": "ISO 1133",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1133-2",
+     "family": "ISO 1133",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "id": 1040,
+ "type": "testing",
+ "accreditation_no": "1811",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-275/v3JukRNmiB-date_time20250421_110406..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-275/v3JukRNmiB-date_time20250421_110406..pdf",
+  "sha256": "876fe16276c2e8d7e15247fc579b929dfaaa7383aaf048ef8f29da1af9c2205b",
+  "bytes": 128754
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0057",
+  "accreditation_no": "1811",
+  "issue_no": "1",
+  "valid_from": "25 มีนาคม พ.ศ. 2568",
+  "valid_to": "24 มีนาคม พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. ผลิตภัณฑ์ชิ้นส่วนใบพัดอัด\nอากาศที่ประกอบอยู่ใน\nเครื่องยนต์ของเครื่องบิน\nโดยสาร ซึ่งผลิตจากวัสดุโลหะ\nเหล็ก โลหะไทเทเนียม และ\nโลหะนิกเกิล\n(Compressor blades and vanes in\naircraft engines and is made from\nferrous, titanium and nickel metals)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Hardness tests\n• Brinell\nLoad 2.49 – 2452.5 N\n• Microindentation hardness\nLoad 2.49 – 2452.5 N",
+     "method": "- DIN EN ISO 6506-1:2015-02\n- ASTM E10 - 23\n- ASTM E384 – 22",
+     "standards": [
+      {
+       "raw": "DIN EN ISO 6506-1:2015-02",
+       "key": "DIN EN ISO 6506-1",
+       "family": "DIN EN ISO 6506",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6506-1",
+        "ISO 6506-1"
+       ]
+      },
+      {
+       "raw": "ASTM E10",
+       "key": "ASTM E10",
+       "family": "ASTM E10",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E384",
+       "key": "ASTM E384",
+       "family": "ASTM E384",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tensile tests\n• At room temperature\n• At elevated temperature\n• At ambient temperature\nLoad 50 N – 50 kN",
+     "method": "- DIN EN ISO 6892-1:2020-06\n- DIN EN ISO 6892-2:2018-09\n- DIN EN 2002-001:2006-11\n- DIN EN 2002-002:2006-11\n- ASTM E8/E8M - 24\n- ASTM E21 - 20",
+     "standards": [
+      {
+       "raw": "DIN EN ISO 6892-1:2020-06",
+       "key": "DIN EN ISO 6892-1",
+       "family": "DIN EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "DIN EN ISO 6892-2:2018-09",
+       "key": "DIN EN ISO 6892-2",
+       "family": "DIN EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-2",
+        "ISO 6892-2"
+       ]
+      },
+      {
+       "raw": "DIN EN 2002-001:2006-11",
+       "key": "DIN EN 2002-001",
+       "family": "DIN EN 2002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 2002-001"
+       ]
+      },
+      {
+       "raw": "DIN EN 2002-002:2006-11",
+       "key": "DIN EN 2002-002",
+       "family": "DIN EN 2002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 2002-002"
+       ]
+      },
+      {
+       "raw": "ASTM E8/E8M",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E21",
+       "key": "ASTM E21",
+       "family": "ASTM E21",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DIN EN ISO 6506-1",
+     "family": "DIN EN ISO 6506",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6506-1",
+      "ISO 6506-1"
+     ]
+    },
+    {
+     "key": "ASTM E10",
+     "family": "ASTM E10",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E384",
+     "family": "ASTM E384",
+     "role": "หลัก"
+    },
+    {
+     "key": "DIN EN ISO 6892-1",
+     "family": "DIN EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6892-1",
+      "ISO 6892-1"
+     ]
+    },
+    {
+     "key": "DIN EN ISO 6892-2",
+     "family": "DIN EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6892-2",
+      "ISO 6892-2"
+     ]
+    },
+    {
+     "key": "DIN EN 2002-001",
+     "family": "DIN EN 2002",
+     "role": "หลัก",
+     "aliases": [
+      "EN 2002-001"
+     ]
+    },
+    {
+     "key": "DIN EN 2002-002",
+     "family": "DIN EN 2002",
+     "role": "หลัก",
+     "aliases": [
+      "EN 2002-002"
+     ]
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E21",
+     "family": "ASTM E21",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. ผลิตภัณฑ์ชิ้นส่วนใบพัดอัด\nอากาศที่ประกอบอยู่ใน\nเครื่องยนต์ของเครื่องบิน\nโดยสาร ซึ่งผลิตจากวัสดุโลหะ\nเหล็ก โลหะไทเทเนียม และ\nโลหะนิกเกิล (Compressor blades and vanes in\naircraft engines and is made from\nferrous, titanium and nickel\nmetals)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Bend tests\n- Metallographic tests\nDetermining Average Grain Size\n(Section 10: Comparison\nProcedure)",
+     "method": "- DIN EN ISO 7438:2021\n- ASTM E290 – 22\n- ASTM E112 - 24",
+     "standards": [
+      {
+       "raw": "DIN EN ISO 7438:2021",
+       "key": "DIN EN ISO 7438",
+       "family": "DIN EN ISO 7438",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 7438",
+        "ISO 7438"
+       ]
+      },
+      {
+       "raw": "ASTM E290",
+       "key": "ASTM E290",
+       "family": "ASTM E290",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E112",
+       "key": "ASTM E112",
+       "family": "ASTM E112",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Spectrographic tests\nDetermination of Hydrogen in\nTitanium and Titanium Alloys",
+     "method": "- ASTM E1447 - 22",
+     "standards": [
+      {
+       "raw": "ASTM E1447",
+       "key": "ASTM E1447",
+       "family": "ASTM E1447",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DIN EN ISO 7438",
+     "family": "DIN EN ISO 7438",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 7438",
+      "ISO 7438"
+     ]
+    },
+    {
+     "key": "ASTM E290",
+     "family": "ASTM E290",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E112",
+     "family": "ASTM E112",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1447",
+     "family": "ASTM E1447",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

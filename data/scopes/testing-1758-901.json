@@ -1,0 +1,174 @@
+{
+ "id": 901,
+ "type": "testing",
+ "accreditation_no": "1758",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-736/R4ulS0UapW-date_time20260508_110549.pdf/ขอบข่าย สอน. ภาคที่ 3 ชลบุรี.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-736/R4ulS0UapW-date_time20260508_110549.pdf/ขอบข่าย สอน. ภาคที่ 3 ชลบุรี.pdf",
+  "sha256": "461ac9ff70caee2d7b88a4d89e96b5dfb917fda6bbde3795ab28cef8e15e115e",
+  "bytes": 123310
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0140",
+  "accreditation_no": "1758",
+  "issue_no": "1",
+  "valid_from": "22 เมษายน พ.ศ. 2567",
+  "valid_to": "21 เมษายน พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (Agricultural and agricultural products field)",
+   "product": "1. น้ำตาลทรายดิบ และ\nน้ำตาลทรายขาวเกรด 3\n(Raw sugar and\nwhite sugar grade 3)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- สี\n(Colour)\nมากกว่า 250 IU7.0\n(greater than 250 IU7.0)\n- โพลาไรเซชัน\n(Polarisation)\no o\n95.00 Z ถึง 100.00 Z\n(95.00 °Z to 100.00 °Z)",
+     "method": "- ICUMSA GS1/3-7 (2011)\n- ICUMSA GS1-1 (2022)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS1/3-7 (2011)",
+       "key": "ICUMSA GS-1/3-7",
+       "family": "ICUMSA GS-1/3-7",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ICUMSA GS1-1 (2022)",
+       "key": "ICUMSA GS-1-1",
+       "family": "ICUMSA GS-1-1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-1/3-7",
+     "family": "ICUMSA GS-1/3-7",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-1-1",
+     "family": "ICUMSA GS-1-1",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (Agricultural and agricultural products field)",
+   "product": "2. กากน้ำตาลสุดท้าย\n(Final molasses)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ค่าปริมาณน้ำตาลรีดิวส์รวม (% TSAI)\n(Total reducing sugars (as invert sugar))\n40% โดยน้ำหนัก ถึง 80% โดยน้ำหนัก\n(40% by weight to 80% by weight)",
+     "method": "- ICUMSA GS4/3-7 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS4/3-7 (2011)",
+       "key": "ICUMSA GS-4/3-7",
+       "family": "ICUMSA GS-4/3-7",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-4/3-7",
+     "family": "ICUMSA GS-4/3-7",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "1. น้ำตาลทรายขาวเกรด 1\n(White sugar grade 1)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- สี\n(Colour)\nไม่เกิน 600 IU7.0\n(up to 600 IU7.0)\n- โพลาไรเซชัน\n(Polarisation)\no o\n95.00 Z ถึง 100.00 Z\n(95.00 °Z to 100.00 °Z)",
+     "method": "- ICUMSA GS2/3-9 (2005)\n- ICUMSA GS2-1 (2022)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS2/3-9 (2005)",
+       "key": "ICUMSA GS-2/3-9",
+       "family": "ICUMSA GS-2/3-9",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ICUMSA GS2-1 (2022)",
+       "key": "ICUMSA GS-2-1",
+       "family": "ICUMSA GS-2-1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2/3-9",
+     "family": "ICUMSA GS-2/3-9",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2-1",
+     "family": "ICUMSA GS-2-1",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "2. น้ำตาลทรายขาวบริสุทธิ์\n(Refined sugar)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- สี\n(Colour)\nไม่เกิน 50 IU\n(not exceeding 50 IU)",
+     "method": "- ICUMSA GS2/3-10 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS2/3-10 (2011)",
+       "key": "ICUMSA GS-2/3-10",
+       "family": "ICUMSA GS-2/3-10",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- โพลาไรเซชัน\n(Polarisation)\no o\n95.00 Z ถึง 100.00 Z\n(95.00 °Z to 100.00 °Z)",
+     "method": "- ICUMSA GS2-1 (2022)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS2-1 (2022)",
+       "key": "ICUMSA GS-2-1",
+       "family": "ICUMSA GS-2-1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2/3-10",
+     "family": "ICUMSA GS-2/3-10",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2-1",
+     "family": "ICUMSA GS-2-1",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

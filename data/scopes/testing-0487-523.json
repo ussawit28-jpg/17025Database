@@ -1,0 +1,116 @@
+{
+ "id": 523,
+ "type": "testing",
+ "accreditation_no": "0487",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_303/gapF2zCs0E-date_time20231214_021205.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_303/gapF2zCs0E-date_time20231214_021205.pdf",
+  "sha256": "7e1e07bfbc73f8735e9d37b51bdd4689bbe3fb18af958bff6b04596323d328cb",
+  "bytes": 188715
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0108",
+  "accreditation_no": "0487",
+  "issue_no": "4",
+  "valid_from": "28 พฤศจิกายน พ.ศ. 2566",
+  "valid_to": "11 ตุลาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "1. หมวกนิรภัยสำหรับผู้ใช้\nรถจักรยานยนต์\n(Protective helmets for motorcycle\nusers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- แบบและชนิด\n(Type)\n- ขนาด\n(Size)\n- ลักษณะทั่วไป\n(General specification)\n- มวล\n(Mass)\n- การดูดกลืนแรงกระแทก (Impact\nabsorption)\n• เฉพาะแบบเต็มใบ\n(Full face)\n• เฉพาะแบบครึ่งใบ\n(Half face)\n- สวนที่ยื่นออกจากเปลือกหมวก\nและ ผิวเปลือกหมวก\n(External projection of shell and\nsurface shell)\n- ความคงรูป\n(Rigidity)\n- สายรัดคาง\n(Dynamic test of the retention system)\n- การคงตำแหน่งบนศีรษะ\n(Retention (detaching)",
+     "method": "- มอก. 369-2557\n(TIS369-2557(2014))",
+     "standards": [
+      {
+       "raw": "มอก. 369-2557 | TIS369-2557(2014)",
+       "key": "TIS 369",
+       "family": "TIS 369",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 369",
+     "family": "TIS 369",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขายานยนต์ (Automotive field)",
+   "product": "1. หมวกนิรภัยสำหรับผู้ใช้\nรถจักรยานยนต์ (Protective helmets for motorcycle\nusers)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- คุณลักษณะแผ่นบังลม\n(Visor)\n• ค่าการส่งผ่านแสง\n(Luminous transmittance)\n• คุณสมบัติทางกล\n(Mechanical characteristic)\n- เครื่องหมายและฉลาก\n(Label)",
+     "method": "- มอก. 369-2557\n(TIS369-2557(2014))",
+     "standards": [
+      {
+       "raw": "มอก. 369-2557 | TIS369-2557(2014)",
+       "key": "TIS 369",
+       "family": "TIS 369",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Impact absorption\n- Impact absorption extra point\n- Hi/low energy impact\n- Rotational\n- Projection and surface friction\n- Rigidity\n- Dynamic test of the retention\nsystem\n- Detaching test\n- Mechanical characteristics\n- High speed particle test\n- Optical qualities and scratch\nresistance\n- Luminous transmittance\n- Refractive powers\n- Quick-release mechanisms\n- Micro-slip test of the chin\nstrap\n- Abrasion of the chin strap\n- Field of vision",
+     "method": "- UN Regulation No.22\nRev.5-06 series\nE/ECE/324/\nRev.1/Add.21/Rev.5\nE/ECE/TRANS/505/Rev.1/\nAdd.21/Rev.5 Addendum\n21, 24 August 2021",
+     "standards": [
+      {
+       "raw": "UN Regulation No.22\nRev.5-06 series",
+       "key": "UN R22",
+       "family": "UN R22",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Impact attenuation\n- Penetration\n- Retention\n- Configuration\n- Peripheral vision /brow\nopening\n- Projection\n- Labeling",
+     "method": "- U.S. DEPARTMENT OF\nTRANSPORTATION,\nNATIONAL HIGHWAY\nTRAFFIC SAFETY\nADMINISTRATION,\nLABORATORY TEST\nPROCEDURE FOR FMVSS\nNo. 218 Motorcycle\nHelmets FMVSS No.218\n(TP-218-07) MAY 13, 2011",
+     "standards": [
+      {
+       "raw": "FMVSS\nNo. 218 | FMVSS No.218",
+       "key": "FMVSS 218",
+       "family": "FMVSS 218",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 369",
+     "family": "TIS 369",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R22",
+     "family": "UN R22",
+     "role": "หลัก"
+    },
+    {
+     "key": "FMVSS 218",
+     "family": "FMVSS 218",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

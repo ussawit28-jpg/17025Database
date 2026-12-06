@@ -1,0 +1,160 @@
+{
+ "id": 518,
+ "type": "testing",
+ "accreditation_no": "0600",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_065/ZDLKrGrpVm-date_time20250805_070802.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_065/ZDLKrGrpVm-date_time20250805_070802.pdf",
+  "sha256": "6a2fac627dcf4b27715a6298f8edb3fe318850ad7a4fe7cb1a6dbb99aa168b65",
+  "bytes": 135246
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0109",
+  "accreditation_no": "0600",
+  "issue_no": "2",
+  "valid_from": "25 กรกฎาคม พ.ศ. 2568",
+  "valid_to": "29 มกราคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้ากำลังแบบน้ำมัน\nแรงดันไฟฟ้าสูงสุดไม่เกิน 36 kV\n(Power transformer :\nOil immersed type Transformers rated\nVoltage up to and Including 36 kV)\n- หม้อแปลง 1 เฟสขนาดพิกัดกำลัง\nตั้งแต่ 1 kVA ถึง 100 kVA\n(1 phase transformer with rated\npower 1 kVA up to and including 100\nkVA)\n- หม้อแปลง 3 เฟสขนาดพิกัดกำลัง\nตั้งแต่ 1 kVA ถึง 2500 kVA\n(3 phase transformer with rated\npower 1 kVA up to and including\n2500 kVA)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Measurement of winding\nresistance\n- Measurement of voltage ratio\nand check of phase displacement\n- Measurement of short-circuit\nimpedance and load loss\n- Measurement of no-load loss and\ncurrent\n- Leak testing with pressure for\nliquid immersed transformers\n(tightness test)\n- Check of core and frame\ninsulation",
+     "method": "- มอก. 384 เล่ม 1-2567\n(TIS 384 Part 1-2567 (2024))\n- IEC 60076-1 Edition 3.0\n2011-04",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1-2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-1 Edition 3.0\n2011-04",
+       "key": "IEC 60076-1",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "method": "-",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-1",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-1",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้ากำลังแบบน้ำมัน\nแรงดันไฟฟ้าสูงสุดไม่เกิน 36 kV (Power transformer :\nOil immersed type Transformers rated\nVoltage up to and Including 36 kV) - หม้อแปลง 1 เฟสขนาดพิกัด\nกำลังตั้งแต่ 1 kVA ถึง 100 kVA\n(1 phase transformer with rated\npower 1 kVA up to and including\n100 kVA)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Temperature rise test",
+     "method": "- มอก. 384 เล่ม 2-2567\n(TIS 384 Part 2-2567 (2024))\n- IEC 60076-2 Edition 3.0\n2011-02",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 2-2567 | TIS 384 Part 2-2567 (2024)",
+       "key": "TIS 384-2",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-2 Edition 3.0\n2011-02",
+       "key": "IEC 60076-2",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Applied voltage test\n- Induced voltage withstand\ntest",
+     "method": "- มอก. 384 เล่ม 3-2567\n(TIS 384 Part 3-2567 (2024))\n- IEC 60076-3 Edition 3.1\n2018-03",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 3-2567 | TIS 384 Part 3-2567 (2024)",
+       "key": "TIS 384-3",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-3 Edition 3.1\n2018-03",
+       "key": "IEC 60076-3",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-2",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-2",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-3",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-3",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- หม้อแปลง 3 เฟสขนาดพิกัด\nกำลังตั้งแต่ 1 kVA ถึง 2500 kVA\n(3 phase transformer with rated\npower 1 kVA up to and including\n2500 kVA)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Insulation resistance test",
+     "method": "- IEEE C.57.12.90 : 2015",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "IEEE C.57.12.90 : 2015",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

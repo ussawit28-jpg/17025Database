@@ -1,0 +1,197 @@
+{
+ "id": 1025,
+ "type": "calibration",
+ "accreditation_no": "0500",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-204/LpwO88oRou-date_time20250213_070203..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-204/LpwO88oRou-date_time20250213_070203..pdf",
+  "sha256": "982c8536a4fc88af02f1498bbd4ea3263ebeea6bdaebc330707a23c591ff6341",
+  "bytes": 153838
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0041",
+  "accreditation_no": "0500",
+  "issue_no": "1",
+  "valid_from": "5 กุมภาพันธ์ พ.ศ. 2568",
+  "valid_to": "4 กุมภาพันธ์ พ.ศ. 2573",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "เครื่องมือแพทย์ (Medical device)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Non-invasive Sphygmomanometer\nStatic pressure\n0 kPa to 40 kPa\nPulse rate\n40 BPM to 150 BPM\nVolumetric infusion pump\nFlow Rate\n0 ml/h to 200 ml/h",
+     "cmc": "0.30 kPa\n2.5 BPM\n3.0 %",
+     "method": "SMM 02-1:2024\nPart 1: The calibration\nmethod for non-invasive\nsphygmomanometer\nSMM 03-1: 2024\nPart 1: The Calibration\nMethod for Volumetric\nInfusion Pumps and Drop\ncontroller",
+     "lines": [
+      [
+       "Non-invasive Sphygmomanometer",
+       "",
+       "SMM 02-1:2024"
+      ],
+      [
+       "Static pressure",
+       "",
+       "Part 1: The calibration"
+      ],
+      [
+       "0 kPa to 40 kPa",
+       "0.30 kPa",
+       "method for non-invasive"
+      ],
+      [
+       "Pulse rate",
+       "",
+       "sphygmomanometer"
+      ],
+      [
+       "40 BPM to 150 BPM",
+       "2.5 BPM",
+       ""
+      ],
+      [
+       "Volumetric infusion pump",
+       "",
+       "SMM 03-1: 2024"
+      ],
+      [
+       "Flow Rate",
+       "",
+       "Part 1: The Calibration"
+      ],
+      [
+       "0 ml/h to 200 ml/h",
+       "3.0 %",
+       "Method for Volumetric"
+      ],
+      [
+       "",
+       "",
+       "Infusion Pumps and Drop"
+      ],
+      [
+       "",
+       "",
+       "controller"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "SMM 02-1:2024",
+       "key": "SMM 02-1",
+       "family": "SMM 02-1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SMM 03-1: 2024",
+       "key": "SMM 03-1",
+       "family": "SMM 03-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Non-invasive Sphygmomanometer\nStatic pressure\n0 kPa to 40 kPa\nPulse rate\n40 BPM to 150 BPM\nVolumetric infusion pump\nFlow Rate\n0 ml/h to 200 ml/h",
+     "cmc": "0.30 kPa\n2.5 BPM\n3.0 %",
+     "method": "SMM 02-1:2024\nPart 1: The calibration\nmethod for non-invasive\nsphygmomanometer\nSMM 03-1: 2024\nPart 1: The Calibration\nMethod for Volumetric\nInfusion Pumps and Drop\ncontroller",
+     "lines": [
+      [
+       "Non-invasive Sphygmomanometer",
+       "",
+       "SMM 02-1:2024"
+      ],
+      [
+       "Static pressure",
+       "",
+       "Part 1: The calibration"
+      ],
+      [
+       "0 kPa to 40 kPa",
+       "0.30 kPa",
+       "method for non-invasive"
+      ],
+      [
+       "Pulse rate",
+       "",
+       "sphygmomanometer"
+      ],
+      [
+       "40 BPM to 150 BPM",
+       "2.5 BPM",
+       ""
+      ],
+      [
+       "Volumetric infusion pump",
+       "",
+       "SMM 03-1: 2024"
+      ],
+      [
+       "Flow Rate",
+       "",
+       "Part 1: The Calibration"
+      ],
+      [
+       "0 ml/h to 200 ml/h",
+       "3.0 %",
+       "Method for Volumetric"
+      ],
+      [
+       "",
+       "",
+       "Infusion Pumps and Drop"
+      ],
+      [
+       "",
+       "",
+       "controller"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "SMM 02-1:2024",
+       "key": "SMM 02-1",
+       "family": "SMM 02-1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SMM 03-1: 2024",
+       "key": "SMM 03-1",
+       "family": "SMM 03-1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "SMM 02-1",
+     "family": "SMM 02-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "SMM 03-1",
+     "family": "SMM 03-1",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

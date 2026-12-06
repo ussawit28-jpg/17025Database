@@ -1,0 +1,1344 @@
+{
+ "id": 124,
+ "type": "testing",
+ "accreditation_no": "0238",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-64-120/ddRUhwYw0U-date_time20260306_020358..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-64-120/ddRUhwYw0U-date_time20260306_020358..pdf",
+  "sha256": "ab92dd78ae97da3f5997c3099600fcb03f916d41fbf67e4cc4c03eb883014f06",
+  "bytes": 950777
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 15,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0070",
+  "accreditation_no": "0238",
+  "issue_no": "5",
+  "valid_from": "24 กุมภาพันธ์ พ.ศ. 2569",
+  "valid_to": "21 กรกฎาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. สายไฟฟ้าหุ้มฉนวนพอลิไวนิล\nคลอไรด์ แรงดันไฟฟ้าที่กำหนด\nไม่เกิน 450/750 โวลต์\n(Polyvinyl chloride insulated cables\nof rated voltages up to and\nincluding 450/750 V)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ ยกเว้นรายการ\n(Full test except)\n• สภาพอ่อนตัวสถิต\n(Static flexibility test)\n• ความแข็งแรงทางกลของสายไฟฟ้าอ่อน\n(Mechanical properties of flexible cables)\n• ความต้านแรงดึงของใจกลางของสายลิฟต์\n(Tensile strength of the central heart of lift\ncable)\n• เสถียรภาพทางอุณหภูมิของฉนวน\nและเปลือก\n(Thermal stabilitytest)\n• การเร่งอายุใช้งานของเปลือกโดย\nการจุ่มในน้ำมันแร่\n(Mechanical properties after immersion in\nmineral oil)",
+     "method": "- มอก. 11 เล่ม 1-2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 1-2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- สายไฟฟ้าไม่มีเปลือกสำหรับ\nติดตั้งยึดกับที่\n(Non-sheathed cables for fixed\nwiring)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ ยกเว้นรายการ\n(Full test except)\n• เสถียรภาพทางอุณหภูมิ\n(Thermal stability)",
+     "method": "- มอก. 11 เล่ม 1-2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n- มอก. 11 เล่ม 3-2553\n(TIS 11 Part 3-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 1-2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 3-2553 | TIS 11 Part 3-2553 (2010)",
+       "key": "TIS 11-3",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-3",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1.สายไฟฟ้าหุ้มฉนวนพอลิไวนิล\nคลอไรด์ แรงดันไฟฟ้าที่กำหนด\nไม่เกิน 450/750 โวลต์ (Polyvinyl chloride insulated cables\nof rated voltages up to and\nincluding 450/750 V)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- สายไฟฟ้ามีเปลือกสำหรับ\nติดตั้งยึดกับที่\n(Sheathed cables for fixed wiring)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 11 เล่ม 1-2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n- มอก. 11 เล่ม 4-2553\n(TIS 11 Part 4-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 1-2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 4-2553 | TIS 11 Part 4-2553 (2010)",
+       "key": "TIS 11-4",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-4",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- สายอ่อน\n(Flexible cables)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ ยกเว้นรายการ\n(Full test except)\n• เสถียรภาพทางอุณหภูมิ\n(Thermal stability)\n• ความแข็งแรงทางกลของสายไฟฟ้าอ่อน\n(Mechanical properties of flexible cables)",
+     "method": "- มอก. 11 เล่ม 1-2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n- มอก. 11 เล่ม 5-2553\n(TIS 11 Part 5-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 1-2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 5-2553 | TIS 11 Part 5-2553 (2010)",
+       "key": "TIS 11-5",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-5",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- สายไฟฟ้ามีเปลือกสำหรับ\nงานทั่วไป\n(Sheathed cables for general\npurpose)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 11 เล่ม 1-2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n- มอก. 11 เล่ม 101-2559\n(TIS 11 Part 101-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 1-2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 101-2559 | TIS 11 Part 101-2559 (2016)",
+       "key": "TIS 11-101",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-101",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Polyvinyl chloride\ninsulated cables of rated\nvoltages up to and\nincluding 450/750 V",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Full test except\n• Static flexibility test\n• Tensile strength of the central\nheart of lift cable\n• Bending test at low temperature\n• Elongation test at low\ntemperature\n• Impact test at low temperature\n• Thermal stability test\n• Mechanical properties after\nimmersion in mineral oil\n• Mechanical properties of\nflexible cables",
+     "method": "- IEC 60227-1 Edition 3.0:\n2007-10\n- IEC 60227-2 Edition 2.1:\n2003-04",
+     "standards": [
+      {
+       "raw": "IEC 60227-1 Edition 3.0:\n2007-10",
+       "key": "IEC 60227-1",
+       "family": "IEC 60227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60227-2 Edition 2.1:\n2003-04",
+       "key": "IEC 60227-2",
+       "family": "IEC 60227",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60227-1",
+     "family": "IEC 60227",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60227-2",
+     "family": "IEC 60227",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- Non-sheathed cables for\nfixed wiring",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Full test except\n• Elasticity and impact strength at\nlow temperature\n• Thermal stability",
+     "method": "- IEC 60227-1 Edition 3.0:\n2007-10\n- IEC 60227-2 Edition 2.1:\n2003-04\n- IEC 60227-3 Edition 2.1:\n1997-11",
+     "standards": [
+      {
+       "raw": "IEC 60227-1 Edition 3.0:\n2007-10",
+       "key": "IEC 60227-1",
+       "family": "IEC 60227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60227-2 Edition 2.1:\n2003-04",
+       "key": "IEC 60227-2",
+       "family": "IEC 60227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60227-3 Edition 2.1:\n1997-11",
+       "key": "IEC 60227-3",
+       "family": "IEC 60227",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60227-1",
+     "family": "IEC 60227",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60227-2",
+     "family": "IEC 60227",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60227-3",
+     "family": "IEC 60227",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2.Polyvinyl chloride insulated\ncables of rated voltages up\nto and including 450/750 V",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- Sheathed cables for fixed\nwiring",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Full test except\n• Elasticity and impact strength at\nlow temperature",
+     "method": "- IEC 60227-1 Edition 3.0:\n2007-10\n- IEC 60227-2 Edition 2.1:\n2003-04\n- IEC 60227-4 Edition 2.1:\n1997-12",
+     "standards": [
+      {
+       "raw": "IEC 60227-1 Edition 3.0:\n2007-10",
+       "key": "IEC 60227-1",
+       "family": "IEC 60227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60227-2 Edition 2.1:\n2003-04",
+       "key": "IEC 60227-2",
+       "family": "IEC 60227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60227-4 Edition 2.1:\n1997-12",
+       "key": "IEC 60227-4",
+       "family": "IEC 60227",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60227-1",
+     "family": "IEC 60227",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60227-2",
+     "family": "IEC 60227",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60227-4",
+     "family": "IEC 60227",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- Flexible cables",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Full test except\n• Elasticity and impact strength at\nlow temperature\n• Thermal stability test\n• Mechanical properties of\nflexible cables",
+     "method": "- IEC 60227-1 Edition 3.0:\n2007-10\n- IEC 60227-2 Edition 2.1:\n2003-04\n- IEC 60227-5 Edition 2.2:\n2003-07",
+     "standards": [
+      {
+       "raw": "IEC 60227-1 Edition 3.0:\n2007-10",
+       "key": "IEC 60227-1",
+       "family": "IEC 60227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60227-2 Edition 2.1:\n2003-04",
+       "key": "IEC 60227-2",
+       "family": "IEC 60227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60227-5 Edition 2.2:\n2003-07",
+       "key": "IEC 60227-5",
+       "family": "IEC 60227",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60227-1",
+     "family": "IEC 60227",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60227-2",
+     "family": "IEC 60227",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60227-5",
+     "family": "IEC 60227",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. สายไฟฟ้าอะลูมิเนียมหุ้มด้วย\nฉนวนโพลิไวนิลคลอไรด์\n(PVC-insulated aluminium cables)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ขนาด\n(Construction of cables)\n- ตัวนำ\n(Conductors)\n- ฉนวน\n(Insulation)\n- ความคงทนของเครื่องหมาย\n(Durability of markings)",
+     "method": "- มอก. 293-2541\n(TIS 293-2541 (1998))",
+     "standards": [
+      {
+       "raw": "มอก. 293-2541 | TIS 293-2541 (1998)",
+       "key": "TIS 293",
+       "family": "TIS 293",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 293",
+     "family": "TIS 293",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3.สายไฟฟ้าอะลูมิเนียมหุ้มด้วย\nฉนวนโพลิไวนิลคลอไรด์ (PVC-insulated aluminium cables)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- คุณสมบัติทางกลของลวด\n(Mechanical strength of wires)\n- สภาพต้านทานของลวดอะลูมิเนียม\n(Resistivity of aluminium wires)\n- ความทนทางไฟฟ้าของสายไฟฟ้า\n(Electrical strength of cables)\n- ความต้านแรงดึงและความยืดของฉนวน\n(Tensile strength and elongation of insulation)\n- การสูญเสียมวลของฉนวน\n(Loss of mass test on insulations)\n- ความคงทนของฉนวนต่อการช็อกด้วย\nความร้อน\n(Heat shock test on insulations)\n- การเปลี่ยนรูปของฉนวนขณะที่มีแรงกดที่\nอุณหภูมิสูง\n(Pressure test at high temperature on\ninsulations)\n- เครื่องหมายและฉลาก\n(Marking)",
+     "method": "- มอก. 293-2541\n(TIS 293-2541 (1998))",
+     "standards": [
+      {
+       "raw": "มอก. 293-2541 | TIS 293-2541 (1998)",
+       "key": "TIS 293",
+       "family": "TIS 293",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 293",
+     "family": "TIS 293",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. ตัวนำลวดกลมตีเกลียวร่วม\nศูนย์กลางสำหรับสายไฟฟ้า\nเหนือดิน\n(Round wire concentric lay\noverhead electrical stranded\nconductors)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ขนาดตัวนำ\n(Conductor sizes)\n- สภาพผิว\n(Surface)\n- การตีเกลียว\n(Lay ratio)\n- รอยต่อ\n(Joint)",
+     "method": "- มอก. 85-2548\n(TIS 85-2548 (2005))",
+     "standards": [
+      {
+       "raw": "มอก. 85-2548 | TIS 85-2548 (2005)",
+       "key": "TIS 85",
+       "family": "TIS 85",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 85",
+     "family": "TIS 85",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4.ตัวนำลวดกลมตีเกลียวร่วม\nศูนย์กลางสำหรับสายไฟฟ้าเหนือ\nดิน (Round wire concentric lay overhead\nelectrical stranded conductors)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- ความหนาแน่นเชิงเส้น (มวลต่อหน่วย\nความยาว)\n(Linear density)\n- ความต้านแรงของตัวนำ\n(Tensile strength of conductor)\n- แรงดึงขาดของลวด\n(Breaking strength of wires)\n- แรงดึงขาดของตัวนำ\n(Breaking strength of conductor)\n- สภาพนำไฟฟ้า\n(Conductivity)\n- เส้นโค้งความเค้น-ความเครียด rate tensile\nstrength 2.94 kN ถึง 392.24 kN\n(Stress-strain curves : rate tensile strength 2.94 kN\nto 392.24 kN)\n- การทำเครื่องหมายและฉลาก\n(Marking)",
+     "method": "- มอก. 85-2548\n(TIS 85-2548 (2005))",
+     "standards": [
+      {
+       "raw": "มอก. 85-2548 | TIS 85-2548 (2005)",
+       "key": "TIS 85",
+       "family": "TIS 85",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 85",
+     "family": "TIS 85",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. บัลลาสต์สำหรับโคมไฟถนน\n(Ballasts for street lamp)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- การเกิดความร้อนของบัลลาสต์\n(Heating of ballast)\n- ความทนทานไฟฟ้า\n(Electric strength)",
+     "method": "- มอก. 673 เล่ม 1-2553\n(TIS 673 Part 1-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 673 เล่ม 1-2553 | TIS 673 Part 1-2553 (2010)",
+       "key": "TIS 673-1",
+       "family": "TIS 673",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- คุณลักษณะทางไฟฟ้า\n(Electrical characteristics)",
+     "method": "- มอก. 673 เล่ม 2-2553\n(TIS 673 Part 2-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 673 เล่ม 2-2553 | TIS 673 Part 2-2553 (2010)",
+       "key": "TIS 673-2",
+       "family": "TIS 673",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 673-1",
+     "family": "TIS 673",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 673-2",
+     "family": "TIS 673",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. LED Luminaire",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Input power\n- Luminous flux\n- Luminous efficacy\n- Choromaticity coordinates\n- Correlated colour temperature\n- Colour rendering index",
+     "method": "- IEC 62722-2-1 edition 1.0:\n2014-11",
+     "standards": [
+      {
+       "raw": "IEC 62722-2-1 edition 1.0:\n2014-11",
+       "key": "IEC 62722-2-1",
+       "family": "IEC 62722",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62722-2-1",
+     "family": "IEC 62722",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7. ดวงโคมไฟฟ้า\n(Luminaires)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- ความต้านทานฉนวน\n(Insulation resistance)\n- ความทนทานไฟฟ้า\n(Electric strength)\n- กระแสไฟฟ้าสัมผัสและกระแสไฟฟ้าตัวนำ\nป้องกัน\n(Touch current, Protective conductor current)\n- การเตรียมสำหรับการต่อลงดิน\n(Provision for earthing)",
+     "method": "- มอก. 902 เล่ม 1-2557\n(TIS 902 Part 1-2557 (2014))\n- มอก. 902 เล่ม 1-2563\n(TIS 902 Part 1-2563 (2020))\n- IEC 60598-1 edition 8.0:\n2014-05\nIEC 60598-1 edition 9.0:\n2020-08\n- IEC 60598-1 edition 10.0:\n2024-11",
+     "standards": [
+      {
+       "raw": "มอก. 902 เล่ม 1-2557 | TIS 902 Part 1-2557 (2014) | มอก. 902 เล่ม 1-2563 | TIS 902 Part 1-2563 (2020)",
+       "key": "TIS 902-1",
+       "family": "TIS 902",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60598-1 edition 8.0:\n2014-05 | IEC 60598-1 edition 9.0:\n2020-08 | IEC 60598-1 edition 10.0:\n2024-11",
+       "key": "IEC 60598-1",
+       "family": "IEC 60598",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 902-1",
+     "family": "TIS 902",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60598-1",
+     "family": "IEC 60598",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8. ดวงโคมไฟฟ้าสำหรับให้แสง\nสว่างบนถนน\n(Luminaires for road and street\nlighting)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- ความต้านทานฉนวน\n(Insulation resistance)\n- ความทนทานไฟฟ้า\n(Electric strength)\n- กระแสไฟฟ้าสัมผัสและกระแสไฟฟ้า\nตัวนำป้องกัน\n(Touch current, Protective conductor current)\n- การเตรียมสำหรับการต่อลงดิน\n(Provision for earthing)",
+     "method": "- มอก. 902 เล่ม 2(3)-2557\n(TIS 902 Part 2(3)-2557 (2014))\n- IEC 60598-2-3 edition 3.1:\n2011-11",
+     "standards": [
+      {
+       "raw": "มอก. 902 เล่ม 2(3)-2557 | TIS 902 Part 2(3)-2557 (2014)",
+       "key": "TIS 902-2(3)",
+       "family": "TIS 902",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60598-2-3 edition 3.1:\n2011-11",
+       "key": "IEC 60598-2-3",
+       "family": "IEC 60598",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 902-2(3)",
+     "family": "TIS 902",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60598-2-3",
+     "family": "IEC 60598",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "9. Solid-stage lighting",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Total luminous flux\n- Luminous efficacy\n- Choromaticity coordinated\n- Correlated color temperature\n- Color rendering index",
+     "method": "- IES LM-79-08: 2008\n- ANSI/IES LM-79-19\n- ANSI/IES LM-79-24",
+     "standards": [
+      {
+       "raw": "IES LM-79-08: 2008 | ANSI/IES LM-79-19 | ANSI/IES LM-79-24",
+       "key": "IES LM-79",
+       "family": "IES LM-79",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IES LM-79",
+     "family": "IES LM-79",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "10. LED Lamps,\nLED Luminares,\nLED Modules",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Total luminous flux\n- Luminous efficacy\n- Choromatictiy coordinated\n- Correlated colour temperature\n- Colour rendering indices",
+     "method": "- CIE S 025/E: 2015",
+     "standards": [
+      {
+       "raw": "CIE S 025",
+       "key": "CIE S025",
+       "family": "CIE S025",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CIE S025",
+     "family": "CIE S025",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "11. High-pressure mercury\nvapour lamp",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Starting and warm-up characteristics\n- Electrical characteristics\n- Photometric characteristics\n- Lamp stability with rapidly reduced\nsupply voltage",
+     "method": "- IEC 60188 Edition 3.0:\n2001-05",
+     "standards": [
+      {
+       "raw": "IEC 60188 Edition 3.0:\n2001-05",
+       "key": "IEC 60188",
+       "family": "IEC 60188",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60188",
+     "family": "IEC 60188",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "12. บริภัณฑ์ส่องสว่างและบริภัณฑ์\nที่คล้ายกัน : ขีดจำกัดสัญญาณ\nรบกวนวิทยุ\n(Lighting and similar equipment :\nradio disturbance limits)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้น\n(Full test (except))\n• ความสูญเสียเนื่องจากการใส่แทรก\n(Insertion loss)\n• แรงดันไฟฟ้ารบกวนที่ขั้วควบคุม\n(Control terminal voltage measurement)\n- สัญญาณรบกวนที่แผ่ออกในพิสัยความถี่\n30 เมกะเฮิรตซ์ ถึง 300 เมกะเฮิรตซ์ ที่\nระยะวัด 10 เมตร (Radiated disturbance in\nthe frequency range 30 MHz to 300 MHz at a\nmeasuring distance of 10 m)",
+     "method": "- มอก. 1955-2551\n(TIS 1955-2551 (2008))\n- CISPR 15 Edition 7.2: 2009-01\n- CISPR 15 Edition 8.0: 2013-05\n- CISPR 15 Edition 8.0/AMD1 :\n2015-03\n- EN 55015 : 2006+A2 : 2009\n- EN 55015 : 2013\n- EN 55015 : 2013/A1 : 2015",
+     "standards": [
+      {
+       "raw": "มอก. 1955-2551 | TIS 1955-2551 (2008)",
+       "key": "TIS 1955",
+       "family": "TIS 1955",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CISPR 15 Edition 7.2: 2009-01 | CISPR 15 Edition 8.0: 2013-05 | CISPR 15 Edition 8.0/AMD1 :\n2015-03",
+       "key": "CISPR 15",
+       "family": "CISPR 15",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 55015 : 2006+A2 : 2009 | EN 55015 : 2013 | EN 55015 : 2013/A1 : 2015",
+       "key": "EN 55015",
+       "family": "EN 55015",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1955",
+     "family": "TIS 1955",
+     "role": "หลัก"
+    },
+    {
+     "key": "CISPR 15",
+     "family": "CISPR 15",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 55015",
+     "family": "EN 55015",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "13. ลวดเหล็กกล้าเคลือบสังกะสี\nสำหรับตัวนำตีเกลียว\n(Zinc-coated steel wires for\nstandard conductors)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- ความปราศจากข้อบกพร่อง\n(Freedom from defects)\n- เส้นผ่านศูนย์กลาง\n(Diameter)\n- รอยต่อ\n(Joints)\n- ความเค้นขณะยืดร้อยละ 1\n(Stress at 1% extension)\n- ความเค้นดึงอันติมะ\n(Stress at break)\n- ความยืดอันติมะ\n(Elongation at break)\n- การพัน\n(Wrapping test)\n- มวลสังกะสีเคลือบ\n(Mass of zinc coating)\n- การติดแน่นของสังกะสีเคลือบ\n(Adherence of zinc coating)\n- ความสม่ำเสมอของสังกะสีเคลือบ\n(Continuity of zinc coating)",
+     "method": "- มอก. 2221-2548\n(TIS 2221-2548 (2005))",
+     "standards": [
+      {
+       "raw": "มอก. 2221-2548 | TIS 2221-2548 (2005)",
+       "key": "TIS 2221",
+       "family": "TIS 2221",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2221",
+     "family": "TIS 2221",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "14. เทปใช้ในงานไฟฟ้า : พลาสติไซซ์\nโพลิไวนิลคลอไรด์\n(Pressure-sensitive adhesive tape\nfor electrical purposes : plasticized\npolyvinyl chloride)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- มิติ\n(Dimension)\n- ลักษณะทั่วไป\n(General requirement)\n- ความต้านแรงดึง\n(Tensile strength)",
+     "method": "- มอก. 386-2531\n(TIS 386-2531 (1988))",
+     "standards": [
+      {
+       "raw": "มอก. 386-2531 | TIS 386-2531 (1988)",
+       "key": "TIS 386",
+       "family": "TIS 386",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 386",
+     "family": "TIS 386",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "14. เทปใช้ในงานไฟฟ้า : พลาสติไซซ์\nโพลิไวนิลคลอไรด์ (Pressure-sensitive adhesive tape\nfor electrical purposes : plasticized\npolyvinyl chloride)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- การติดแน่นบนแผ่นเหล็ก\n(Adhesion strength to steel)\n- การติดแน่นบนด้านที่ไม่มีกาวเหนียวของเทป\n(Adhesion strength to backing)",
+     "method": "- มอก. 386-2531\n(TIS 386-2531 (1988))",
+     "standards": [
+      {
+       "raw": "มอก. 386-2531 | TIS 386-2531 (1988)",
+       "key": "TIS 386",
+       "family": "TIS 386",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 386",
+     "family": "TIS 386",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "15. ลูกถ้วยแขวนในระบบจำหน่าย\nไฟฟ้า : พอร์ซเลน\n(Distribution suspension type\nporcelain insulators)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- การตรวจพินิจ และมิติ\n(Visual and dimensional tests)\n- การทดสอบการชุบสังกะสี\n(Galvanizing test)",
+     "method": "- มอก. 2623 เล่ม 2(1)-2560\n(TIS 2623 Part 2(1)-2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก. 2623 เล่ม 2(1)-2560 | TIS 2623 Part 2(1)-2560 (2017)",
+       "key": "TIS 2623-2(1)",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2623-2(1)",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "16. ลูกถ้วยแขวนในระบบส่งไฟฟ้า :\nพอร์ซเลน\n(Transmission suspension type\nporcelain insulators)\n- แบบ 52-4-L\n(Class 52-4-L)\n- แบบ 52-4-H\n(Class 52-4-H)\n- แบบ 52-6-L\n(Class 52-6-L)\n- แบบ 52-6-H\n(Class 52-6-H)\n- แบบ 52-10-L\n(Class 52-10-L)\n- แบบ 52-10-H\n(Class 52-10-H)\n- แบบ 52-12\n(Class 52-12)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- การตรวจพินิจ และมิติ\n(Visual and dimensional tests)\n- การทดสอบการชุบสังกะสี\n(Galvanizing test)",
+     "method": "- มอก. 2623 เล่ม 2(2)-2560\n(TIS 2623 Part 2(2)-2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก. 2623 เล่ม 2(2)-2560 | TIS 2623 Part 2(2)-2560 (2017)",
+       "key": "TIS 2623-2(2)",
+       "family": "TIS 2623",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2623-2(2)",
+     "family": "TIS 2623",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "17. เครื่องใช้ไฟฟ้าและ\nอิเล็กทรอนิกส์\n(Electrical and electronic\nequipment)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- Full test",
+     "method": "- IEC 61000-3-2 Edition 5.0:\n2018-01\n- IEC 61000-3-2 Edition 5.1:\n2020-07",
+     "standards": [
+      {
+       "raw": "IEC 61000-3-2 Edition 5.0:\n2018-01 | IEC 61000-3-2 Edition 5.1:\n2020-07",
+       "key": "IEC 61000-3-2",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Full test",
+     "method": "- IEC 61000-3-3 Edition 3.0:\n2013-05\n- IEC 61000-3-3 Edition 3.1:\n2017-05\n- IEC 61000-3-3 Edition 3.2:\n2021-03",
+     "standards": [
+      {
+       "raw": "IEC 61000-3-3 Edition 3.0:\n2013-05 | IEC 61000-3-3 Edition 3.1:\n2017-05 | IEC 61000-3-3 Edition 3.2:\n2021-03",
+       "key": "IEC 61000-3-3",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Full test",
+     "method": "- IEC/TS 61000-3-5 Edition 2.0:\n2009-07",
+     "standards": [
+      {
+       "raw": "IEC/TS 61000-3-5 Edition 2.0:\n2009-07",
+       "key": "IEC 61000-3-5",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Full test",
+     "method": "- IEC 61000-3-11 Edition 2.0:\n2017-04",
+     "standards": [
+      {
+       "raw": "IEC 61000-3-11 Edition 2.0:\n2017-04",
+       "key": "IEC 61000-3-11",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Full test",
+     "method": "- IEC 61000-3-12 Edition 2.0:\n2011-05\n- IEC 61000-3-12 Edition 2.1:\n2021-06",
+     "standards": [
+      {
+       "raw": "IEC 61000-3-12 Edition 2.0:\n2011-05 | IEC 61000-3-12 Edition 2.1:\n2021-06",
+       "key": "IEC 61000-3-12",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61000-3-2",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-3-3",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-3-5",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-3-11",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-3-12",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "17. เครื่องใช้ไฟฟ้าและ\nอิเล็กทรอนิกส์ (Electrical and electronic\nequipment)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- Full test",
+     "method": "- มอก. 1454-2562\n(TIS 1454-2562 (2019))\n- IEC 61000-4-4 Edition 3.0:\n2012-04",
+     "standards": [
+      {
+       "raw": "มอก. 1454-2562 | TIS 1454-2562 (2019)",
+       "key": "TIS 1454",
+       "family": "TIS 1454",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61000-4-4 Edition 3.0:\n2012-04",
+       "key": "IEC 61000-4-4",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Full test",
+     "method": "- มอก. 1455-2562\n(TIS 1455-2562 (2019))\n- IEC 61000-4-5 Edition 3.1:\n2017-08",
+     "standards": [
+      {
+       "raw": "มอก. 1455-2562 | TIS 1455-2562 (2019)",
+       "key": "TIS 1455",
+       "family": "TIS 1455",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61000-4-5 Edition 3.1:\n2017-08",
+       "key": "IEC 61000-4-5",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Full test",
+     "method": "- มอก. 61000 เล่ม 4(11)-2563\n(TIS 61000 Part 4(11)-2563 (2020))\n- IEC 61000-4-11 Edition 3.0:\n2020-01",
+     "standards": [
+      {
+       "raw": "มอก. 61000 เล่ม 4(11)-2563 | TIS 61000 Part 4(11)-2563 (2020)",
+       "key": "TIS 61000-4(11)",
+       "family": "TIS 61000",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61000-4-11 Edition 3.0:\n2020-01",
+       "key": "IEC 61000-4-11",
+       "family": "IEC 61000",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1454",
+     "family": "TIS 1454",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-4-4",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1455",
+     "family": "TIS 1455",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-4-5",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 61000-4(11)",
+     "family": "TIS 61000",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61000-4-11",
+     "family": "IEC 61000",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "18. Grid Inverter",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- ข้อกำหนดการเชื่อมต่อระบบ\nโครงข่ายไฟฟ้าของการไฟฟ้า\nส่วนภูมิภาค (กฟภ.) 2559\n(Provincial Electricity Authority’s\nRegulation on the Power Network\nSystem Interconnection Code\nB.E.2559 (2016))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ข้อกำหนดการเชื่อมต่อระบบ\nโครงข่ายไฟฟ้าของการไฟฟ้า\nส่วนภูมิภาค (กฟภ.) 2559\n(Provincial Electricity Authority’s\nRegulation on the Power Network\nSystem Interconnection Code\nB.E.2559 (2016))",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- ข้อกำหนดการเชื่อมต่อระบบ\nโครงข่ายไฟฟ้าของการไฟฟ้า\nนครหลวง (กฟน.) 2558\n(Metropolitan Electricity Authority’s\nRegulation on the Power Network\nSystem Interconnection Code\nB.E.2558 (2015))",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ข้อกำหนดการเชื่อมต่อระบบ\nโครงข่ายไฟฟ้าของการไฟฟ้า\nนครหลวง (กฟน.) 2558\n(Metropolitan Electricity Authority’s\nRegulation on the Power Network\nSystem Interconnection Code\nB.E.2558 (2015))",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "19. Utility-interconnected\nphotovoltaic inverters",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- Full test",
+     "method": "- IEC 62116 Edition 1.0:\n2008-09\n- IEC 62116 Edition 2.0:\n2014-02",
+     "standards": [
+      {
+       "raw": "IEC 62116 Edition 1.0:\n2008-09 | IEC 62116 Edition 2.0:\n2014-02",
+       "key": "IEC 62116",
+       "family": "IEC 62116",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62116",
+     "family": "IEC 62116",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "20. Photovoltaic (PV) systems\n- Characteristics of the\nutility interface",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- Full test\nexcept clause 5.5, 5.6, 5.7",
+     "method": "- IEC 61727 Edition 2.0:\n2004-12",
+     "standards": [
+      {
+       "raw": "IEC 61727 Edition 2.0:\n2004-12",
+       "key": "IEC 61727",
+       "family": "IEC 61727",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 61727",
+     "family": "IEC 61727",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "21. บริภัณฑ์ไฟฟ้าส่องสว่างทั่วไป\n(Equipment for general lighting\npurposes)",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- Fast transients\n- Surges\n- Voltage dips and short interruptions",
+     "method": "- มอก. 3132-2563\n(TIS 3132-2563 (2020))\n- IEC 61547 Edition 3.0:\n2020-03",
+     "standards": [
+      {
+       "raw": "มอก. 3132-2563 | TIS 3132-2563 (2020)",
+       "key": "TIS 3132",
+       "family": "TIS 3132",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61547 Edition 3.0:\n2020-03",
+       "key": "IEC 61547",
+       "family": "IEC 61547",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3132",
+     "family": "TIS 3132",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61547",
+     "family": "IEC 61547",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "22. ลวดอะลูมิเนียมดึงรีดแข็ง\nสำหรับตัวนำสายไฟฟ้า\nเหนือดิน\n(Hard-drawn aluminium wires for\noverhead line conductors)",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "- ความปราศจากข้อบกพร่อง\n(Freedom from defects)\n- เส้นผ่านศูนย์กลาง\n(Diameter)\n- รอยต่อ\n(Joints)\n- แรงดึงขาดของลวด\n(Breaking strength of wires)\n- การพัน\n(Wrapping test)\n- สภาพต้านทานของลวดอะลูมิเนียม\n(Resistivity of aluminium wires)",
+     "method": "- มอก. 2222-2548\n(TIS 2222-2548 (2005))",
+     "standards": [
+      {
+       "raw": "มอก. 2222-2548 | TIS 2222-2548 (2005)",
+       "key": "TIS 2222",
+       "family": "TIS 2222",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2222",
+     "family": "TIS 2222",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

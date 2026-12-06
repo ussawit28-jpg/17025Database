@@ -1,0 +1,451 @@
+{
+ "id": 690,
+ "type": "calibration",
+ "accreditation_no": "0153",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_65_338/tCBSuxmUed-date_time20230821_080829.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_65_338/tCBSuxmUed-date_time20230821_080829.pdf",
+  "sha256": "8937f32e1a522fb9dd580f2e3649cbbf7121e90dd0dbcc5fde5e51eb944a1d25",
+  "bytes": 153675
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0231",
+  "accreditation_no": "0153",
+  "issue_no": "3",
+  "valid_from": "15 มิถุนายน พ.ศ. 2566",
+  "valid_to": "20 พฤษภาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.อุณหภูมิ (1. Temperature) 2. ความชื้น (2. Humidity)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature Controlled\nEnclosure\n-40 °C to 0 °C\n> 0 °C to 50°C\n> 50 °C to 100 °C\n> 100 °C to 150 °C\n> 150 °C to 200 °C\nClimatic chamber\nRelative humidity\n@ 25 °C to 50 °C\n30 %\n> 30 % to 50 %\n> 50 % to 95 %",
+     "cmc": "1.0 °C\n0.95 °C\n1.1 °C\n1.4 °C\n1.6 °C\n2.4 %\n3.3 %\n4.8 %",
+     "method": "Based on\nTLAS G-20-1/ 02-08 (E)\nand AS 2853:1986\nDKD-R 5-7",
+     "lines": [
+      [
+       "Temperature Controlled",
+       "",
+       "Based on"
+      ],
+      [
+       "Enclosure",
+       "",
+       "TLAS G-20-1/ 02-08 (E)"
+      ],
+      [
+       "-40 °C to 0 °C",
+       "1.0 °C",
+       "and AS 2853:1986"
+      ],
+      [
+       "> 0 °C to 50°C",
+       "0.95 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "1.1 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 150 °C",
+       "1.4 °C",
+       ""
+      ],
+      [
+       "> 150 °C to 200 °C",
+       "1.6 °C",
+       ""
+      ],
+      [
+       "Climatic chamber",
+       "",
+       "DKD-R 5-7"
+      ],
+      [
+       "Relative humidity",
+       "",
+       ""
+      ],
+      [
+       "@ 25 °C to 50 °C",
+       "",
+       ""
+      ],
+      [
+       "30 %",
+       "2.4 %",
+       ""
+      ],
+      [
+       "> 30 % to 50 %",
+       "3.3 %",
+       ""
+      ],
+      [
+       "> 50 % to 95 %",
+       "4.8 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "AS 2853:1986",
+       "key": "AS 2853",
+       "family": "AS 2853",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "DKD-R 5-7",
+       "key": "DKD-R 5-7",
+       "family": "DKD-R 5",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "AS 2853",
+     "family": "AS 2853",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "DKD-R 5-7",
+     "family": "DKD-R 5",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "3. แรง (3. Force) 4.การสั่นสะเทือน (4. Vibration) 5. มิติ (5. Dimension)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Force measuring system\nCompression\n1 kN to 5 kN\n> 5 kN to 20 kN\n> 20 kN to 50 kN\nTension\n1 kN to 20 kN\n> 20 kN to 50 kN\nVibration machine\nFrequency response\n@ 50 Hz, 100 Hz, 300 Hz,\n500 Hz, 1 000 Hz,\n1 500 Hz and 2 000 Hz\n10.0 m/s2 (RMS)\nMeasuring microscope\nX axis and Y axis\n0 mm to 200 mm\n> 200 mm to 250 mm\n> 250 mm to 300 mm",
+     "cmc": "0.29 %\n0.31 %\n0.25 %\n0.30 %\n0.25 %\n1.9 %\n2.5 µm\n2.9 µm\n3.3 µm",
+     "method": "ISO 7500-1 : 2018\nBased on\nISO 16063-21 : 2003 and\nISO 16063-44 : 2018\nBased on\nJIS B 7153-1995",
+     "lines": [
+      [
+       "Force measuring system",
+       "",
+       "ISO 7500-1 : 2018"
+      ],
+      [
+       "Compression",
+       "",
+       ""
+      ],
+      [
+       "1 kN to 5 kN",
+       "0.29 %",
+       ""
+      ],
+      [
+       "> 5 kN to 20 kN",
+       "0.31 %",
+       ""
+      ],
+      [
+       "> 20 kN to 50 kN",
+       "0.25 %",
+       ""
+      ],
+      [
+       "Tension",
+       "",
+       ""
+      ],
+      [
+       "1 kN to 20 kN",
+       "0.30 %",
+       ""
+      ],
+      [
+       "> 20 kN to 50 kN",
+       "0.25 %",
+       ""
+      ],
+      [
+       "Vibration machine",
+       "",
+       "Based on"
+      ],
+      [
+       "Frequency response",
+       "",
+       "ISO 16063-21 : 2003 and"
+      ],
+      [
+       "@ 50 Hz, 100 Hz, 300 Hz,",
+       "",
+       "ISO 16063-44 : 2018"
+      ],
+      [
+       "500 Hz, 1 000 Hz,",
+       "",
+       ""
+      ],
+      [
+       "1 500 Hz and 2 000 Hz",
+       "",
+       ""
+      ],
+      [
+       "10.0 m/s2 (RMS)",
+       "1.9 %",
+       ""
+      ],
+      [
+       "Measuring microscope",
+       "",
+       "Based on"
+      ],
+      [
+       "X axis and Y axis",
+       "",
+       "JIS B 7153-1995"
+      ],
+      [
+       "0 mm to 200 mm",
+       "2.5 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 250 mm",
+       "2.9 µm",
+       ""
+      ],
+      [
+       "> 250 mm to 300 mm",
+       "3.3 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 7500-1 : 2018",
+       "key": "ISO 7500-1",
+       "family": "ISO 7500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16063-21 : 2003",
+       "key": "ISO 16063-21",
+       "family": "ISO 16063",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 16063-44 : 2018",
+       "key": "ISO 16063-44",
+       "family": "ISO 16063",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7153-1995",
+       "key": "JIS B7153",
+       "family": "JIS B7153",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 7500-1",
+     "family": "ISO 7500",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16063-21",
+     "family": "ISO 16063",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 16063-44",
+     "family": "ISO 16063",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7153",
+     "family": "JIS B7153",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "5.มิติ (5. Dimension)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Measuring microscope (cont.)\nZ axis\n10X\n0 mm to 100 mm\n20X\n0 mm to 100 mm\n50X\n0 mm to 100 mm\n100X\n0 mm to 100 mm\nDigital Microscope\n2.5X\n0 µm to 5000 µm\n5X\n0 µm to 2000 µm\n10X\n0 µm to 1250 µm\n20X\n0 µm to 500 µm\n50X\n0 µm to 250 µm\n100X\n0 µm to 120 µm",
+     "cmc": "4.3 µm\n2.9 µm\n1.9 µm\n1.9 µm\n3.6 µm\n2.4 µm\n1.5 µm\n1.2 µm\n0.80 µm\n0.60 µm",
+     "method": "Direct measurement by\nusing gauge blocks or\nstep gauge\nBy direct measurement\nwith standard scale",
+     "lines": [
+      [
+       "Measuring microscope (cont.)",
+       "",
+       "Direct measurement by"
+      ],
+      [
+       "Z axis",
+       "",
+       "using gauge blocks or"
+      ],
+      [
+       "10X",
+       "",
+       "step gauge"
+      ],
+      [
+       "0 mm to 100 mm",
+       "4.3 µm",
+       ""
+      ],
+      [
+       "20X",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 100 mm",
+       "2.9 µm",
+       ""
+      ],
+      [
+       "50X",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 100 mm",
+       "1.9 µm",
+       ""
+      ],
+      [
+       "100X",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 100 mm",
+       "1.9 µm",
+       ""
+      ],
+      [
+       "Digital Microscope",
+       "",
+       "By direct measurement"
+      ],
+      [
+       "2.5X",
+       "",
+       "with standard scale"
+      ],
+      [
+       "0 µm to 5000 µm",
+       "3.6 µm",
+       ""
+      ],
+      [
+       "5X",
+       "",
+       ""
+      ],
+      [
+       "0 µm to 2000 µm",
+       "2.4 µm",
+       ""
+      ],
+      [
+       "10X",
+       "",
+       ""
+      ],
+      [
+       "0 µm to 1250 µm",
+       "1.5 µm",
+       ""
+      ],
+      [
+       "20X",
+       "",
+       ""
+      ],
+      [
+       "0 µm to 500 µm",
+       "1.2 µm",
+       ""
+      ],
+      [
+       "50X",
+       "",
+       ""
+      ],
+      [
+       "0 µm to 250 µm",
+       "0.80 µm",
+       ""
+      ],
+      [
+       "100X",
+       "",
+       ""
+      ],
+      [
+       "0 µm to 120 µm",
+       "0.60 µm",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement by\nusing gauge blocks or\nstep gauge\nBy direct measurement\nwith standard scale",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

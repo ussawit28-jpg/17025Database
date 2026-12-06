@@ -1,0 +1,411 @@
+{
+ "id": 196,
+ "type": "testing",
+ "accreditation_no": "0283",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_107/OImlgll6tI-date_time20251009_041028.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_107/OImlgll6tI-date_time20251009_041028.pdf",
+  "sha256": "26cc74a1e6dc2c6465fe330ee8379c0431082815a529e1ecda6094295696c530",
+  "bytes": 187883
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0117",
+  "accreditation_no": "0283",
+  "issue_no": "7",
+  "valid_from": "17 กันยายน พ.ศ. 2568",
+  "valid_to": "1 มีนาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Low-voltage cables for\nautomobiles",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tensile strength",
+     "method": "- JIS C 3406:1993 refer to\nJIS C 3005:2000",
+     "standards": [
+      {
+       "raw": "JIS C 3406:1993",
+       "key": "JIS C3406",
+       "family": "JIS C3406",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS C 3005:2000",
+       "key": "JIS C3005",
+       "family": "JIS C3005",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS C3406",
+     "family": "JIS C3406",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS C3005",
+     "family": "JIS C3005",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Test methods for rubber or\nplastic insulated wires and\ncables",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tensile strength",
+     "method": "- JIS C 3005:2000",
+     "standards": [
+      {
+       "raw": "JIS C 3005:2000",
+       "key": "JIS C3005",
+       "family": "JIS C3005",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS C3005",
+     "family": "JIS C3005",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. Low-tension cables with thin\nwall insulation for\nautomobiles",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tensile strength",
+     "method": "- JASO D 611-94",
+     "standards": [
+      {
+       "raw": "JASO D 611-94",
+       "key": "JASO D611",
+       "family": "JASO D611",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JASO D611",
+     "family": "JASO D611",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. Automotive parts - Test\nmethods and general\nperformance requirements for\nwiring harness connectors",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Leakage current\n- Insulation resistance\n- Withstand voltage\n- Terminal insertion force\n- Terminal retention in housing\n- Tensile strength for crimped\nconnection",
+     "method": "- JASO D 616:2016",
+     "standards": [
+      {
+       "raw": "JASO D 616:2016",
+       "key": "JASO D616",
+       "family": "JASO D616",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JASO D616",
+     "family": "JASO D616",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. Crimped part of terminal",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Crimped section tensile\nstrength\n- Crimp height measurement\n- Cross sectional observation\nof crimped part",
+     "method": "- Denso: Manual for detail\ncheck of crimped part of\nterminal, Issued date:\n2007 Jul-15",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Denso: Manual for detail\ncheck of crimped part of\nterminal, Issued date:\n2007 Jul-15",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. General connectors",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Wiring cables holding force\n- Insulation resistance\n- Leak current\n- Proof Voltage\n- Connector insertion &\nextraction force\n- Terminal holding Force",
+     "method": "- ES-X41004\nREV.SYMD’17.01.25",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ES-X41004\nREV.SYMD’17.01.25",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7. Quality and test methods for\nconnectors",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Strength for crimped\nconnection\n- Leak current\n- Insulation resistance\n- Withstand voltage\n- Inserting and separating force\nof connector\n- Inserting force of terminal\nand housing\n- Holding force of terminal",
+     "method": "- HES D 3217-15 B Rev.6",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "HES D 3217-15 B Rev.6",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Inserting force of terminal\nunit\n- Inserting force of housing\nunit\n- Holding force of connector\n- Reverse insertion of\nconnector\n- Reverse insertion of terminal",
+     "method": "- HES D 3217-15 B Rev.6",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "HES D 3217-15 B Rev.6",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8. Connector specification for\nwire harness",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Leakage current\n- Insulation resistance\n- Voltage resistance\n- Connector insertion &\nseparating force\n- Terminal and housing\ninsertion force\n- Terminal holding strength\n- Housing unit insertion force\n- Connectors holding strength\n- Terminal unit insertion force",
+     "method": "- 3211Z-GHA-\n6000:REVISION\nRECORD:21-2-443,\nDATE : 4 JUL 01",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "3211Z-GHA-\n6000:REVISION\nRECORD:21-2-443,\nDATE : 4 JUL 01",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "9. Wiring harnesses",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Crimping of terminal : crimp\nheight and crimp width\n- Cable adherence",
+     "method": "- MES PA 67010B : Date :\nEffective July 31,1992",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "MES PA 67010B : Date :\nEffective July 31,1992",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "10. Wiring harness for automotive\nvehicle",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Voltage drop (Connection\nresistance)",
+     "method": "- ES-X40071 : REV.SYM C,\n2014.9.5",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ES-X40071 : REV.SYM C,\n2014.9.5",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "11. Connector test and validation\nspecification (Low-voltage\nautomotive single and\nmultiple-pole electrical\nconnectors, terminals and\nrelated components)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Terminal wire attachment\ntensile strength\n- Crimp integrity",
+     "method": "- GMW 3191, December\n2007",
+     "standards": [
+      {
+       "raw": "GMW 3191",
+       "key": "GMW 3191",
+       "family": "GMW 3191",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GMW 3191",
+     "family": "GMW 3191",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "12. Wire terminal crimps",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Crimp height (C/H),Crimp\nwidth (C/W)\n- Tensile strength\n- Compression Rate\n- Contact resistance of\ncrimped portions",
+     "method": "- YGK-3-302:Ver 4.0, Issuing\n2020-01-01",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "YGK-3-302:Ver 4.0, Issuing\n2020-01-01",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "13. Solderless connections-Part 2\n: Crimp connections-General\nrequirements, test methods\nand practical guidance",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Measuring of crimp\nheight/depth",
+     "method": "- IEC 60352-2 : Second\nedition : 2006-02",
+     "standards": [
+      {
+       "raw": "IEC 60352-2",
+       "key": "IEC 60352-2",
+       "family": "IEC 60352",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60352-2",
+     "family": "IEC 60352",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "14. Performance specification for\ncable-to-terminal electrical\ncrimps",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Dimensional characteristics\n- Conductor crimp pull-out\nforce\n- Cross-section analysis\n- Dry circuit termination\nresistance of static contacts\n- Thermal shock conditioning\nprocedure\n- Applied cable seal retention\n- Accelerated\ntemperature/humidity cycle\nconditioning - 24-hour cycle\ntest procedure\n- Accelerated environmental\nexposure test (ENV)",
+     "method": "- SAE/USCAR-21 Revision 4\nJanuary 2020",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "SAE/USCAR-21 Revision 4\nJanuary 2020",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "15. Performance specification for\nwelded wire to wire splices",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Cross-section analysis\n- Weld bond tensile strength",
+     "method": "- SAE / USCAR-45 Issued :\n2018-06",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "SAE / USCAR-45 Issued :\n2018-06",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

@@ -1,0 +1,835 @@
+{
+ "id": 463,
+ "type": "calibration",
+ "accreditation_no": "0379",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_270/F2hZ03YPQP-date_time20240229_010228.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_270/F2hZ03YPQP-date_time20240229_010228.pdf",
+  "sha256": "91d6e2ffc3688a690596f5700aa25b5327bb4b7657f9b961c4d7692dbf513acf",
+  "bytes": 202272
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 7,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0042",
+  "accreditation_no": "0379",
+  "issue_no": "2",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 7,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.อุณหภูมิ (1.Temperture)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature sensor\nResistance thermometer\n-30 °C to 160 °C\n> 160 °C to 400 °C\nThermocouple Type J, K, T\n-30 °C to 0 °C\n> 0 °C to 160 °C\n> 160 °C to 400 °C\nTemperature indicator with\nsensor\nResistance thermometer\n-30 °C to 160 °C\n> 160 °C to 400 °C\nThermocouple Type J, K, T\n-30 °C to 160 °C\n> 160 °C to 400 °C",
+     "cmc": "0.22 °C\n0.25 °C\n1.1 °C\n0.82 °C\n0.83 °C\n0.21 °C\n0.25 °C\n0.77 °C\n0.78 °C",
+     "method": "DKD-R 5-1 : 2009\nBased on EURAMET cg-8:\n2019\nBased on DKD-R 5-1: 2009\nBased on EURAMET cg-8:\n2019",
+     "lines": [
+      [
+       "Temperature sensor",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "DKD-R 5-1 : 2009"
+      ],
+      [
+       "-30 °C to 160 °C",
+       "0.22 °C",
+       ""
+      ],
+      [
+       "> 160 °C to 400 °C",
+       "0.25 °C",
+       ""
+      ],
+      [
+       "Thermocouple Type J, K, T",
+       "",
+       "Based on EURAMET cg-8:"
+      ],
+      [
+       "-30 °C to 0 °C",
+       "1.1 °C",
+       "2019"
+      ],
+      [
+       "> 0 °C to 160 °C",
+       "0.82 °C",
+       ""
+      ],
+      [
+       "> 160 °C to 400 °C",
+       "0.83 °C",
+       ""
+      ],
+      [
+       "Temperature indicator with",
+       "",
+       ""
+      ],
+      [
+       "sensor",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "Based on DKD-R 5-1: 2009"
+      ],
+      [
+       "-30 °C to 160 °C",
+       "0.21 °C",
+       ""
+      ],
+      [
+       "> 160 °C to 400 °C",
+       "0.25 °C",
+       ""
+      ],
+      [
+       "Thermocouple Type J, K, T",
+       "",
+       "Based on EURAMET cg-8:"
+      ],
+      [
+       "-30 °C to 160 °C",
+       "0.77 °C",
+       "2019"
+      ],
+      [
+       "> 160 °C to 400 °C",
+       "0.78 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 5-1 : 2009 | DKD-R 5-1: 2009",
+       "key": "DKD-R 5-1",
+       "family": "DKD-R 5",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EURAMET cg-8:\n2019",
+       "key": "EURAMET cg-8",
+       "family": "EURAMET cg-8",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 5-1",
+     "family": "DKD-R 5",
+     "role": "หลัก"
+    },
+    {
+     "key": "EURAMET cg-8",
+     "family": "EURAMET cg-8",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1.อุณหภูมิ (1.Temperature)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Temperature transmitter with\nsensor\nResistance thermometer\n-30 °C to 160 °C\n> 160 °C to 400 °C\nThermocouple Type J, K, T\n-30 °C to 160 °C\n> 160 °C to 400 °C\nDial thermometer\n(Mechanical type)\n0 °C to 160 °C\n> 160 °C to 400 °C",
+     "cmc": "0.45 °C\n0.47 °C\n0.83 °C\n0.84 °C\n1.3 °C\n3.3 °C",
+     "method": "Based on DKD-R 5-1: 2009\nBased on EURAMET cg-8:\n2019\nComparison with\nstandard thermometer\nin dry block",
+     "lines": [
+      [
+       "Temperature transmitter with",
+       "",
+       ""
+      ],
+      [
+       "sensor",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "Based on DKD-R 5-1: 2009"
+      ],
+      [
+       "-30 °C to 160 °C",
+       "0.45 °C",
+       ""
+      ],
+      [
+       "> 160 °C to 400 °C",
+       "0.47 °C",
+       ""
+      ],
+      [
+       "Thermocouple Type J, K, T",
+       "",
+       "Based on EURAMET cg-8:"
+      ],
+      [
+       "-30 °C to 160 °C",
+       "0.83 °C",
+       "2019"
+      ],
+      [
+       "> 160 °C to 400 °C",
+       "0.84 °C",
+       ""
+      ],
+      [
+       "Dial thermometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "(Mechanical type)",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "0 °C to 160 °C",
+       "1.3 °C",
+       "in dry block"
+      ],
+      [
+       "> 160 °C to 400 °C",
+       "3.3 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 5-1: 2009",
+       "key": "DKD-R 5-1",
+       "family": "DKD-R 5",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "EURAMET cg-8:\n2019",
+       "key": "EURAMET cg-8",
+       "family": "EURAMET cg-8",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 5-1",
+     "family": "DKD-R 5",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "EURAMET cg-8",
+     "family": "EURAMET cg-8",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. ความชื้น (2. Humidity) 3.ความดัน (3. Pressure)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Relative Humidity indicator\nwith sensor\n@ 20 °C to 26 °C\n15 % to 45 %\n> 45 % to 90 %\nRelative Humidity transmitter\nwith sensor\n@ 20 °C to 26 °C\n15 % to 45 %\n> 45 % to 90 %\nPressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n0 kPa to 2 000 kPa\n0 MPa to 34.4 MPa\n> 34.4 MPa to 100 MPa",
+     "cmc": "0.77 %\n1.1 %\n0.77 %\n1.1 %\n6.0 kPa\n0.22 MPa\n0.57 MPa",
+     "method": "Comparison with standard\nhumidity\nComparison with standard\nhumidity\nDKD-R 6-1\nPressure medium : N2\nPressure medium :\ndistilled water",
+     "lines": [
+      [
+       "Relative Humidity indicator",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "with sensor",
+       "",
+       "humidity"
+      ],
+      [
+       "@ 20 °C to 26 °C",
+       "",
+       ""
+      ],
+      [
+       "15 % to 45 %",
+       "0.77 %",
+       ""
+      ],
+      [
+       "> 45 % to 90 %",
+       "1.1 %",
+       ""
+      ],
+      [
+       "Relative Humidity transmitter",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "with sensor",
+       "",
+       "humidity"
+      ],
+      [
+       "@ 20 °C to 26 °C",
+       "",
+       ""
+      ],
+      [
+       "15 % to 45 %",
+       "0.77 %",
+       ""
+      ],
+      [
+       "> 45 % to 90 %",
+       "1.1 %",
+       ""
+      ],
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD-R 6-1"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       ""
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "0 kPa to 2 000 kPa",
+       "6.0 kPa",
+       "Pressure medium : N2"
+      ],
+      [
+       "0 MPa to 34.4 MPa",
+       "0.22 MPa",
+       "Pressure medium :"
+      ],
+      [
+       "> 34.4 MPa to 100 MPa",
+       "0.57 MPa",
+       "distilled water"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with standard\nhumidity\nComparison with standard\nhumidity",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "4. เคมี (4. Chemical)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Conductivity meter\nNominal 147 µS/cm\nNominal 1 413 µS/cm\nNominal 12.88 µS/cm\npH meter\nNominal pH\n4.0\n7.0\n10.0\nDC Voltage\n-414.12 mV to 414.12 mV",
+     "cmc": "1.2 µS/cm\n11 µS/cm\n0.10 µS/cm\n0.006 4\n0.007 4\n0.012 4\n0.082 mV",
+     "method": "Direct measurement with\ncertified reference material\n(CRM)\nDirect measurement with\ncertified reference material\n(CRM)\nDirect measurement with\nStandard Voltage calibrator",
+     "lines": [
+      [
+       "Conductivity meter",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "Nominal 147 µS/cm",
+       "1.2 µS/cm",
+       "certified reference material"
+      ],
+      [
+       "Nominal 1 413 µS/cm",
+       "11 µS/cm",
+       "(CRM)"
+      ],
+      [
+       "Nominal 12.88 µS/cm",
+       "0.10 µS/cm",
+       ""
+      ],
+      [
+       "pH meter",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "Nominal pH",
+       "",
+       "certified reference material"
+      ],
+      [
+       "4.0",
+       "0.006 4",
+       "(CRM)"
+      ],
+      [
+       "7.0",
+       "0.007 4",
+       ""
+      ],
+      [
+       "10.0",
+       "0.012 4",
+       ""
+      ],
+      [
+       "DC Voltage",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "-414.12 mV to 414.12 mV",
+       "0.082 mV",
+       "Standard Voltage calibrator"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\ncertified reference material\n(CRM)\nDirect measurement with\ncertified reference material\n(CRM)\nDirect measurement with\nStandard Voltage calibrator",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1.อุณหภูมิ (1.Temperture)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Temperature sensor\nResistance thermometer\n-30 °C to 160 °C\n> 160 °C to 400 °C\nThermocouple Type J, K, T\n-30 °C to 0 °C\n> 0 °C to 160 °C\n> 160 °C to 400 °C\nTemperature indicator with\nsensor\nResistance thermometer\n-30 °C to 160 °C\n> 160 °C to 400 °C\nThermocouple Type J, K, T\n-30 °C to 160 °C\n> 160 °C to 400 °C",
+     "cmc": "0.22 °C\n0.26 °C\n1.1 °C\n0.82 °C\n0.83 °C\n0.21 °C\n0.25 °C\n0.77 °C\n0.78 °C",
+     "method": "DKD-R 5-1\nBased on EURAMET cg-8:\n2019\nBased on DKD-R 5-1: 2009\nBased on EURAMET cg-8:\n2019",
+     "lines": [
+      [
+       "Temperature sensor",
+       "",
+       "DKD-R 5-1"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-30 °C to 160 °C",
+       "0.22 °C",
+       ""
+      ],
+      [
+       "> 160 °C to 400 °C",
+       "0.26 °C",
+       ""
+      ],
+      [
+       "Thermocouple Type J, K, T",
+       "",
+       "Based on EURAMET cg-8:"
+      ],
+      [
+       "-30 °C to 0 °C",
+       "1.1 °C",
+       "2019"
+      ],
+      [
+       "> 0 °C to 160 °C",
+       "0.82 °C",
+       ""
+      ],
+      [
+       "> 160 °C to 400 °C",
+       "0.83 °C",
+       ""
+      ],
+      [
+       "Temperature indicator with",
+       "",
+       ""
+      ],
+      [
+       "sensor",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "Based on DKD-R 5-1: 2009"
+      ],
+      [
+       "-30 °C to 160 °C",
+       "0.21 °C",
+       ""
+      ],
+      [
+       "> 160 °C to 400 °C",
+       "0.25 °C",
+       ""
+      ],
+      [
+       "Thermocouple Type J, K, T",
+       "",
+       "Based on EURAMET cg-8:"
+      ],
+      [
+       "-30 °C to 160 °C",
+       "0.77 °C",
+       "2019"
+      ],
+      [
+       "> 160 °C to 400 °C",
+       "0.78 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 5-1 | DKD-R 5-1: 2009",
+       "key": "DKD-R 5-1",
+       "family": "DKD-R 5",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EURAMET cg-8:\n2019",
+       "key": "EURAMET cg-8",
+       "family": "EURAMET cg-8",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 5-1",
+     "family": "DKD-R 5",
+     "role": "หลัก"
+    },
+    {
+     "key": "EURAMET cg-8",
+     "family": "EURAMET cg-8",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1.อุณหภูมิ (1.Temperture) 2.ความชื้น (2. Humidity)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Temperature transmitter with\nsensor\nResistance thermometer\n-30 °C to 160 °C\n> 160 °C to 400 °C\nThermocouple Type J, K, T\n-30 °C to 160 °C\n> 160 °C to 400 °C\nDial thermometer\n(Mechanical type)\n0 °C to 160 °C\n> 160 °C to 400 °C\nRelative Humidity indicator\nwith sensor\n@ 22 °C to 32 °C\n15 % to 45 %\n> 45 % to 90 %\nRelative Humidity transmitter\nwith sensor\n@ 22 °C to 32 °C\n15 % to 45 %\n> 45 % to 90 %",
+     "cmc": "0.45 °C\n0.47 °C\n0.83 °C\n0.84 °C\n1.3 °C\n3.3 °C\n0.83 %\n1.2 %\n0.83 %\n1.2 %",
+     "method": "Based on DKD-R 5-1: 2009\nBased on DKD-R 5-1: 2009\nComparison with standard\nthermometer in dry block\nComparison with standard\nhumidity\nComparison with standard\nhumidity",
+     "lines": [
+      [
+       "Temperature transmitter with",
+       "",
+       "Based on DKD-R 5-1: 2009"
+      ],
+      [
+       "sensor",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-30 °C to 160 °C",
+       "0.45 °C",
+       ""
+      ],
+      [
+       "> 160 °C to 400 °C",
+       "0.47 °C",
+       ""
+      ],
+      [
+       "Thermocouple Type J, K, T",
+       "",
+       "Based on DKD-R 5-1: 2009"
+      ],
+      [
+       "-30 °C to 160 °C",
+       "0.83 °C",
+       ""
+      ],
+      [
+       "> 160 °C to 400 °C",
+       "0.84 °C",
+       ""
+      ],
+      [
+       "Dial thermometer",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "(Mechanical type)",
+       "",
+       "thermometer in dry block"
+      ],
+      [
+       "0 °C to 160 °C",
+       "1.3 °C",
+       ""
+      ],
+      [
+       "> 160 °C to 400 °C",
+       "3.3 °C",
+       ""
+      ],
+      [
+       "Relative Humidity indicator",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "with sensor",
+       "",
+       "humidity"
+      ],
+      [
+       "@ 22 °C to 32 °C",
+       "",
+       ""
+      ],
+      [
+       "15 % to 45 %",
+       "0.83 %",
+       ""
+      ],
+      [
+       "> 45 % to 90 %",
+       "1.2 %",
+       ""
+      ],
+      [
+       "Relative Humidity transmitter",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "with sensor",
+       "",
+       "humidity"
+      ],
+      [
+       "@ 22 °C to 32 °C",
+       "",
+       ""
+      ],
+      [
+       "15 % to 45 %",
+       "0.83 %",
+       ""
+      ],
+      [
+       "> 45 % to 90 %",
+       "1.2 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 5-1: 2009",
+       "key": "DKD-R 5-1",
+       "family": "DKD-R 5",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 5-1",
+     "family": "DKD-R 5",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "3. ความดัน (3. Pressure) 4. เคมี (4. Chemical)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "Pressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n0 MPa to 34.4 MPa\n> 34.4 MPa to 100 MPa\nConductivity meter\nNominal 147 µS/cm\nNominal 1 413 µS/cm\nNominal 12.88 µS/cm\npH meter\nNominal pH\n4.0\n7.0\n10.0\nDC Voltage\n-414.12 mV to 414.12 mV",
+     "cmc": "0.22 MPa\n0.57 MPa\n1.2 µS/cm\n11 µS/cm\n0.10 µS/cm\n0.006 4\n0.007 4\n0.012 4\n0.082 mV",
+     "method": "DKD-R 6-1\nPressure medium :\nDistilled water\nDirect measurement with\ncertified reference material\n(CRM)\nDirect measurement with\ncertified reference material\n(CRM)\nDirect measurement with\nstandard voltage calibrator",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD-R 6-1"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       ""
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "0 MPa to 34.4 MPa",
+       "0.22 MPa",
+       "Pressure medium :"
+      ],
+      [
+       "> 34.4 MPa to 100 MPa",
+       "0.57 MPa",
+       "Distilled water"
+      ],
+      [
+       "Conductivity meter",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "Nominal 147 µS/cm",
+       "1.2 µS/cm",
+       "certified reference material"
+      ],
+      [
+       "Nominal 1 413 µS/cm",
+       "11 µS/cm",
+       "(CRM)"
+      ],
+      [
+       "Nominal 12.88 µS/cm",
+       "0.10 µS/cm",
+       ""
+      ],
+      [
+       "pH meter",
+       "",
+       ""
+      ],
+      [
+       "Nominal pH",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "4.0",
+       "0.006 4",
+       "certified reference material"
+      ],
+      [
+       "7.0",
+       "0.007 4",
+       "(CRM)"
+      ],
+      [
+       "10.0",
+       "0.012 4",
+       ""
+      ],
+      [
+       "DC Voltage",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "-414.12 mV to 414.12 mV",
+       "0.082 mV",
+       "standard voltage calibrator"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

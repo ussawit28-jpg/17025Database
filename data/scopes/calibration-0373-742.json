@@ -1,0 +1,126 @@
+{
+ "id": 742,
+ "type": "calibration",
+ "accreditation_no": "0373",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-66-141/8VVY56vcde-date_time20230922_070934..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-66-141/8VVY56vcde-date_time20230922_070934..pdf",
+  "sha256": "dd81a3693594980cd70aa5b577a44ef2871382065248dd5ca7f989c8688a9e4f",
+  "bytes": 159185
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0293",
+  "accreditation_no": "0373",
+  "issue_no": "2",
+  "valid_from": "30 สิงหาคม พ.ศ. 2566",
+  "valid_to": "8 กันยายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Coordinate Measuring Machine\nMeasuring volume (mm3)\nXYZ up to (900 x 1000 x 600)\nLength measurement error with\nzero ram axis stylus offset ; E0\nLength measurement error with\nram axis stylus offset of 150 mm\n; E150\nSingle stylus-form error ; PFTU",
+     "cmc": "(0.44 + 0.000 8 • L) µm\nL : length in unit mm\n(0.57 + 0.000 9 • L) µm\nL : length in unit mm\n0.09 µm",
+     "method": "ISO 10360-2 : 2009\nISO 10360-5 : 2020 , clause\n6.3 single-stylus probing\ntest",
+     "lines": [
+      [
+       "Coordinate Measuring Machine",
+       "",
+       "ISO 10360-2 : 2009"
+      ],
+      [
+       "Measuring volume (mm3)",
+       "",
+       ""
+      ],
+      [
+       "XYZ up to (900 x 1000 x 600)",
+       "",
+       ""
+      ],
+      [
+       "Length measurement error with",
+       "(0.44 + 0.000 8 • L) µm",
+       ""
+      ],
+      [
+       "zero ram axis stylus offset ; E0",
+       "L : length in unit mm",
+       ""
+      ],
+      [
+       "Length measurement error with",
+       "(0.57 + 0.000 9 • L) µm",
+       ""
+      ],
+      [
+       "ram axis stylus offset of 150 mm",
+       "L : length in unit mm",
+       ""
+      ],
+      [
+       "; E150",
+       "",
+       ""
+      ],
+      [
+       "Single stylus-form error ; PFTU",
+       "0.09 µm",
+       "ISO 10360-5 : 2020 , clause"
+      ],
+      [
+       "",
+       "",
+       "6.3 single-stylus probing"
+      ],
+      [
+       "",
+       "",
+       "test"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 10360-2 : 2009",
+       "key": "ISO 10360-2",
+       "family": "ISO 10360",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10360-5 : 2020",
+       "key": "ISO 10360-5",
+       "family": "ISO 10360",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 10360-2",
+     "family": "ISO 10360",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 10360-5",
+     "family": "ISO 10360",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": 1048,
+ "type": "testing",
+ "accreditation_no": "1816",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-554/kSwgXhkvB6-date_time20250516_110513..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-554/kSwgXhkvB6-date_time20250516_110513..pdf",
+  "sha256": "04d7e0115f76291302c62178167285743530fe5a147662988363dc752bfff8fe",
+  "bytes": 89609
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0066",
+  "accreditation_no": "1816",
+  "issue_no": "1",
+  "valid_from": "24 มีนาคม พ.ศ. 2568",
+  "valid_to": "23 มีนาคม พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (gems and jewelry field)",
+   "product": "1. ก้อนโลหะทอง แท่งโลหะทอง\nเครื่องประดับทอง โลหะผสม\nทอง และผงโลหะทอง\n(gold nuggets, gold bars, gold\njewelry, gold alloys and gold\npowder)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Gold (Au)\n33.62% – 99.52%",
+     "method": "- ISO 11426 : 2021",
+     "standards": [
+      {
+       "raw": "ISO 11426 : 2021",
+       "key": "ISO 11426",
+       "family": "ISO 11426",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 11426",
+     "family": "ISO 11426",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (gems and jewelry field)",
+   "product": "2. โลหะมีค่าที่มีส่วนผสมของ ทอง\nเงิน ทองแดง สังกะสี แคดเมียม\nและ โรเดียม\n(precious metals comprising of\ngold, silver, copper, zinc, cadmium\nand rhodium)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Silver (Ag)\n10.10% – 99.96%",
+     "method": "- ISO 11427 : 2024",
+     "standards": [
+      {
+       "raw": "ISO 11427 : 2024",
+       "key": "ISO 11427",
+       "family": "ISO 11427",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 11427",
+     "family": "ISO 11427",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

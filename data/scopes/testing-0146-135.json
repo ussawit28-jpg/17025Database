@@ -1,0 +1,167 @@
+{
+ "id": 135,
+ "type": "testing",
+ "accreditation_no": "0146",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_226/tPxPTVV7t3-date_time20250116_110158.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_226/tPxPTVV7t3-date_time20250116_110158.pdf",
+  "sha256": "327531e5e26f189ff3aaf0adedf5b7cf54b54baf1f4d515918bd940e00049924",
+  "bytes": 100495
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0075",
+  "accreditation_no": "0146",
+  "issue_no": "5",
+  "valid_from": "23 ธันวาคม พ.ศ. 2567",
+  "valid_to": "19 ธันวาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. ก๊าซเอทิลีน\n(Ethylene gas)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Methane\n2 mol ppm to 100 mol ppm\n- Ethane\n2 mol ppm to 500 mol ppm",
+     "method": "- LB-W-1003 based on\nASTM D6159-23",
+     "standards": [
+      {
+       "raw": "LB-W-1003",
+       "key": "IN-HOUSE LB-W-1003",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D6159-23",
+       "key": "ASTM D6159",
+       "family": "ASTM D6159",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE LB-W-1003",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6159",
+     "family": "ASTM D6159",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "2. แนฟทา เบนซีน โทลูอีน เพนเทน\nและไพโรไลซีส แก๊สโซลีน\n(naphtha, benzene, toluene,\npentane, and pyrolysis gasoline)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Density at 15 oC\n0.600 0 g/mL to\n0.9909 g/mL\n(0.600 0 g/cm3 to\n0.9909 g/cm3)\n- Relative density (specific gravity)\nat 15.6/15.6 oC (60/60 oF)\n0.6000 to 0.9909",
+     "method": "- ASTM D4052-22\n- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "3. แครกเกอร์บอททอม และน้ำมันเตา\n(cracker bottom and fuel oil)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Density at 15 oC\n0.600 0 g/mL to 1.250 g/mL\n(0.600 0 g/cm3 to 1.250 g/cm3)\n- Relative density (specific gravity)\nat 15.6/15.6 oC (60/60 oF)\n0.600 0 to 1.250\n- Kinematic viscosity at 100oC\n2.600 mm2/s to 7.600 mm2/s\n- Flash point\n60.0 oC to 120.0 oC",
+     "method": "- ASTM D4052-22\n- ASTM D4052-22\n- ASTM D445-23\n- ASTM D93-20 (Procedure B)",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D445-23",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D93-20",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "4. โทลูอีน และ มิกซ์ไซลีน\n(toluene and mixed xylene)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Density at 20 oC\n0.600 0 g/mL to\n0.9909 g/mL\n(0.600 0 g/ cm3 to\n0.9909 g/cm3)",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

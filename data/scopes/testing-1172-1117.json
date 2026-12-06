@@ -1,0 +1,573 @@
+{
+ "id": 1117,
+ "type": "testing",
+ "accreditation_no": "1172",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_124/sv7Uq33Q46-date_time20260714_090709.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_124/sv7Uq33Q46-date_time20260714_090709.pdf",
+  "sha256": "feb3058d8addbbd93e02ababbf0351fa5f5446cd9c2098984fb581e66e379fcf",
+  "bytes": 324587
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0028",
+  "accreditation_no": "1172",
+  "issue_no": "5",
+  "valid_from": "26 มิถุนายน พ.ศ. 2569",
+  "valid_to": "27 ธันวาคม พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เครื่องปรับอากาศและ\nปั๊มความร้อนแบบไม่มีท่อส่งลม\n– การทดสอบและการระบุ\nสำหรับสมรรถนะ\n(Non-ducted air conditioners and\nheat pumps – Testing and rating for\nperformance)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2710-2558\n(TIS 2710-2558 (2015))\n- ISO 5151 : 2017\n- ISO 5151 : 2017; Amd 1 : 2020\n- UAE.S ISO 5151 : 2017\n- GSO ISO 5151 : 2014\n- GSO ISO 5151 : 2021\n- QS ISO 5151 : 2014\n- SASO GSO ISO 5151 : 2010",
+     "standards": [
+      {
+       "raw": "มอก. 2710-2558 | TIS 2710-2558 (2015)",
+       "key": "TIS 2710",
+       "family": "TIS 2710",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 5151 : 2017 | ISO 5151 : 2014",
+       "key": "ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UAE.S ISO 5151 : 2017",
+       "key": "UAE.S ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 5151"
+       ]
+      },
+      {
+       "raw": "GSO ISO 5151 : 2014 | GSO ISO 5151 : 2021",
+       "key": "GSO ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 5151"
+       ]
+      },
+      {
+       "raw": "SASO GSO ISO 5151 : 2010",
+       "key": "SASO GSO ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 5151"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Energy labelling and minimum\nenergy performance requirements",
+     "method": "- IS 1391-1 : 2017\n- IS 1391-1 : 2017; Amd 1 : 2018\n- IS 1391-1 : 2017; Amd 2 : 2019\n- IS 1391-1 : 2017; Amd 3 : 2020\n- IS 1391-1 : 2017; Amd 4 : 2021\n- IS 1391-1 : 2023",
+     "standards": [
+      {
+       "raw": "IS 1391",
+       "key": "IS 1391",
+       "family": "IS 1391",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2710",
+     "family": "TIS 2710",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก"
+    },
+    {
+     "key": "UAE.S ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 5151"
+     ]
+    },
+    {
+     "key": "GSO ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 5151"
+     ]
+    },
+    {
+     "key": "SASO GSO ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 5151"
+     ]
+    },
+    {
+     "key": "IS 1391",
+     "family": "IS 1391",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เครื่องปรับอากาศและ\nปั๊มความร้อนแบบไม่มีท่อส่งลม\n– การทดสอบและการระบุ\nสำหรับสมรรถนะ (Non-ducted air conditioners and\nheat pumps – Testing and rating for\nperformance)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Energy labelling and minimum\nenergy performance requirements\n- Energy labelling and minimum\nenergy performance requirements\nup to 65,000 Btu/h",
+     "method": "- IS 1391-2 : 2018\n- IS 1391-2 : 2018; Amd 1 : 2018\n- IS 1391-2 : 2018; Amd 2 : 2019\n- IS 1391-2 : 2018; Amd 3 : 2020\n- IS 1391-2 : 2018; Amd 4 : 2021\n- IS 1391-2 : 2023\n- UAE.S 5010-1 : 2019\n- UAE.S 5010-1 : 2025",
+     "standards": [
+      {
+       "raw": "IS 1391",
+       "key": "IS 1391",
+       "family": "IS 1391",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UAE.S 5010-1 : 2019 | UAE.S 5010-1 : 2025",
+       "key": "UAE.S 5010-1",
+       "family": "UAE.S 5010",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IS 1391",
+     "family": "IS 1391",
+     "role": "หลัก"
+    },
+    {
+     "key": "UAE.S 5010-1",
+     "family": "UAE.S 5010",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. เครื่องปรับอากาศและปั๊มความ\nร้อนแบบมีท่อส่งลม\n– การทดสอบและการระบุ\nสำหรับสมรรถนะ\n(Ducted air-conditioners and air-to-\nair heat pumps – Testing and rating\nfor performance)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2711-2558\n(TIS 2711-2558 (2015))\n- ISO 13253 : 2017\n- ISO 13253 : 2017; Amd 1 :\n2020\n- UAE.S ISO 13253 : 2011\n- GSO ISO 13253 : 2009\n- GSO ISO 13253 : 2021\n- QS ISO 13253 : 2009\n- SASO GSO ISO 13253 : 2011",
+     "standards": [
+      {
+       "raw": "มอก. 2711-2558 | TIS 2711-2558 (2015)",
+       "key": "TIS 2711",
+       "family": "TIS 2711",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 13253 : 2017 | ISO 13253 : 2009",
+       "key": "ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UAE.S ISO 13253 : 2011",
+       "key": "UAE.S ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 13253"
+       ]
+      },
+      {
+       "raw": "GSO ISO 13253 : 2009 | GSO ISO 13253 : 2021",
+       "key": "GSO ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 13253"
+       ]
+      },
+      {
+       "raw": "SASO GSO ISO 13253 : 2011",
+       "key": "SASO GSO ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 13253"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2711",
+     "family": "TIS 2711",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก"
+    },
+    {
+     "key": "UAE.S ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 13253"
+     ]
+    },
+    {
+     "key": "GSO ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 13253"
+     ]
+    },
+    {
+     "key": "SASO GSO ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 13253"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. เครื่องปรับอากาศและปั๊มความ\nร้อนแบบมีท่อส่งลม\n– การทดสอบและการระบุ\nสำหรับสมรรถนะ (Ducted air-conditioners and air-to-\nair heat pumps – Testing and rating\nfor performance)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Energy Labelling and minimum\nenergy performance requirements\n- Energy labelling and minimum\nenergy performance requirements\nup to 65,000 Btu/h",
+     "method": "- UAE.S 5010-5 : 2019\n- UAE.S 5010-5 : 2025\n- IS 8148 : 2003\n- IS 8148 : 2003; Amd 1 : 2014\n- IS 8148 : 2018\n- IS 8148 : 2018; Amd 1 : 2021\n- UAE.S 5010-1 : 2025",
+     "standards": [
+      {
+       "raw": "UAE.S 5010-5 : 2019 | UAE.S 5010-5 : 2025",
+       "key": "UAE.S 5010-5",
+       "family": "UAE.S 5010",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IS 8148 : 2003 | IS 8148 : 2018",
+       "key": "IS 8148",
+       "family": "IS 8148",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UAE.S 5010-1 : 2025",
+       "key": "UAE.S 5010-1",
+       "family": "UAE.S 5010",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UAE.S 5010-5",
+     "family": "UAE.S 5010",
+     "role": "หลัก"
+    },
+    {
+     "key": "IS 8148",
+     "family": "IS 8148",
+     "role": "หลัก"
+    },
+    {
+     "key": "UAE.S 5010-1",
+     "family": "UAE.S 5010",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. เครื่องปรับอากาศแบบระบาย\nความ ร้อนด้วยอากาศ และปั๊ม\nความร้อน แบบอากาศสู่อากาศ\n(Air-cooled air conditioners and air-\nto-air heat pumps)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2714 เล่ม 1-2558\n(TIS 2714 Part 1-2558 (2015))\n- มอก. 2714 เล่ม 2-2558\n(TIS 2714 Part 2-2558 (2015))\n- ISO 16358-1 : 2013\n- ISO 16358-1 : 2013; Amd 1 :\n2019\n- ISO 16358-1 : 2013; Amd 2 :\n2024\n- ISO 16358-2 : 2013\n- UAE.S ISO 16358-2013; Amd\n1 : 2019",
+     "standards": [
+      {
+       "raw": "มอก. 2714 เล่ม 1-2558 | TIS 2714 Part 1-2558 (2015)",
+       "key": "TIS 2714-1",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2714 เล่ม 2-2558 | TIS 2714 Part 2-2558 (2015)",
+       "key": "TIS 2714-2",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16358-1 : 2013",
+       "key": "ISO 16358-1",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16358-2 : 2013",
+       "key": "ISO 16358-2",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UAE.S ISO 16358-2013",
+       "key": "UAE.S ISO 16358",
+       "family": "ISO 16358",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 16358"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2714-1",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2714-2",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16358-1",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16358-2",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    },
+    {
+     "key": "UAE.S ISO 16358",
+     "family": "ISO 16358",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 16358"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. เครื่องปรับอากาศระบบแบบ\nแยกส่วนหลายชุดและปั๊มความ\nร้อนแบบอากาศสู่อากาศระบบ\nแยกส่วนหลายชุด – การ\nทดสอบและการระบุสมรรถนะ\n(Multiple split-system air-\nconditioners and air-to-air heat\npumps – Testing and rating for\nperformance)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2712-2558\n(TIS 2712-2558 (2015))\n- ISO 15042 : 2017\n- ISO 15042 : 2017; Amd 1 :\n2020\n- UAE.S ISO 15042 : 2011",
+     "standards": [
+      {
+       "raw": "มอก. 2712-2558 | TIS 2712-2558 (2015)",
+       "key": "TIS 2712",
+       "family": "TIS 2712",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15042 : 2017",
+       "key": "ISO 15042",
+       "family": "ISO 15042",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UAE.S ISO 15042 : 2011",
+       "key": "UAE.S ISO 15042",
+       "family": "ISO 15042",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 15042"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2712",
+     "family": "TIS 2712",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 15042",
+     "family": "ISO 15042",
+     "role": "หลัก"
+    },
+    {
+     "key": "UAE.S ISO 15042",
+     "family": "ISO 15042",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 15042"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. Air conditioners",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Energy Labelling and minimum\nenergy performance requirements",
+     "method": "- QCC-PCS-ASP 017.01\n- QCC-RQ25-02 : 2023\n- QS 2663 : 2020\n- KWS 1893 : 2018\n- MEW/R-6/2018\n- SASO 2663 : 2018\n- SASO 2663 : 2021\n- SASO 2663 : 2021; Amd 1 :\n2023\n- SASO 2663 : 2025\n- GSO 2530 : 2016",
+     "standards": [
+      {
+       "raw": "KWS 1893 : 2018",
+       "key": "KWS 1893",
+       "family": "KWS 1893",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SASO 2663 : 2018 | SASO 2663 : 2021 | SASO 2663 : 2025",
+       "key": "SASO 2663",
+       "family": "SASO 2663",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO 2530 : 2016",
+       "key": "GSO 2530",
+       "family": "GSO 2530",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "QCC-PCS-ASP 017.01",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "QCC-RQ25-02 : 2023",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "QS 2663 : 2020",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "MEW/R-6/2018",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Energy Labelling and minimum\nenergy performance requirements",
+     "method": "- Regulations on Energy\nLabelling and Minimum\nEnergy Performance\nRequirements for small Air-\nConditioners No. 3709-\nThursday 9th November 2023\n(Bahrain)\n- ข้อกำหนดโครงการฉลาก ประหยัด\nไฟฟ้าเบอร์ 5 เครื่องปรับอากาศ,\nEGAT AC ed.3/08-2022\n(EGAT's Energy efficiency label No.5\nprogram regulations : Air conditioners,\nEGAT AC ed.3/08-2022)\n- ข้อกำหนดโครงการฉลาก ประหยัด\nไฟฟ้าเบอร์ 5 เครื่องปรับอากาศ,\nEGAT AC ed.4/11-2023\n(EGAT's Energy efficiency label No.5\nprogram regulations: Air conditioners,\nEGAT AC ed.4/11-2023)\n- AHRI 1230 : 2023",
+     "standards": [
+      {
+       "raw": "EGAT AC ed.3 | EGAT AC ed.4",
+       "key": "EGAT AC",
+       "family": "EGAT AC",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AHRI 1230 : 2023",
+       "key": "AHRI 1230",
+       "family": "AHRI 1230",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Regulations on Energy\nLabelling and Minimum\nEnergy Performance\nRequirements for small Air-\nConditioners No. 3709-\nThursday 9th November 2023\n(Bahrain)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "KWS 1893",
+     "family": "KWS 1893",
+     "role": "หลัก"
+    },
+    {
+     "key": "SASO 2663",
+     "family": "SASO 2663",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO 2530",
+     "family": "GSO 2530",
+     "role": "หลัก"
+    },
+    {
+     "key": "EGAT AC",
+     "family": "EGAT AC",
+     "role": "หลัก"
+    },
+    {
+     "key": "AHRI 1230",
+     "family": "AHRI 1230",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. เครื่องปรับอากาศสำหรับห้อง\nด้านประสิทธิภาพพลังงาน\n(Room air conditioner :\nEnergy efficiency)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2134-2565\n(TIS 2134-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 2134-2565 | TIS 2134-2565 (2022)",
+       "key": "TIS 2134",
+       "family": "TIS 2134",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2134",
+     "family": "TIS 2134",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

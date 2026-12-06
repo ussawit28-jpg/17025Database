@@ -1,0 +1,207 @@
+{
+ "id": 102,
+ "type": "calibration",
+ "accreditation_no": "0412",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-617/2YhHAdYD5G-date_time20251027_021026.pdf/Calibration 0412 Issue no 1 (2).pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-617/2YhHAdYD5G-date_time20251027_021026.pdf/Calibration 0412 Issue no 1 (2).pdf",
+  "sha256": "bed7abc290ba48cf8c42eadd0400bf5b6514bb7af5fd63c270934a09fddf9315",
+  "bytes": 191193
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0057",
+  "accreditation_no": "0412",
+  "issue_no": "1",
+  "valid_from": "8 พฤศจิกายน พ.ศ. 2564",
+  "valid_to": "7 พฤศจิกายน พ.ศ. 2569",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มิติ (1. Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, Dial and Digital caliper\n(for external measurement)\n0 mm to 200 mm\nMicrometer caliper for external\nmeasurement\n0 mm to 25 mm",
+     "cmc": "14 µm\n1.0 µm",
+     "method": "In-house method :\nCM-01 base on\nJIS B 7507 : 2016\nIn-house method :\nCM-02 base on\nJIS B 7502 : 2016",
+     "lines": [
+      [
+       "Vernier, Dial and Digital caliper",
+       "",
+       "In-house method :"
+      ],
+      [
+       "(for external measurement)",
+       "14 µm",
+       "CM-01 base on"
+      ],
+      [
+       "0 mm to 200 mm",
+       "",
+       "JIS B 7507 : 2016"
+      ],
+      [
+       "Micrometer caliper for external",
+       "",
+       "In-house method :"
+      ],
+      [
+       "measurement",
+       "",
+       "CM-02 base on"
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.0 µm",
+       "JIS B 7502 : 2016"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In-house method :\nCM-01",
+       "key": "IN-HOUSE CM-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "In-house method :\nCM-02",
+       "key": "IN-HOUSE CM-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7502 : 2016",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE CM-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE CM-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1.อุณหภูมิ (1. Temperature) 2. ความดัน (2. Pressure)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Temperature Enclosure Controller\n50 °C\n> 50 °C to 100 °C\n> 100 °C to 200 °C\nPressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n0 kPa to 2 000 kPa",
+     "cmc": "0.93 °C\n1.1 °C\n1.4 °C\n1.0 kPa",
+     "method": "In-house method :\nCM-07 based on\nGLA-20-00 : 2564\nIn-house method :\nCM-08 based on\nDKD R6-1 : 2014\npressure medium : air",
+     "lines": [
+      [
+       "Temperature Enclosure Controller",
+       "",
+       "In-house method :"
+      ],
+      [
+       "50 °C",
+       "0.93 °C",
+       "CM-07 based on"
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "1.1 °C",
+       "GLA-20-00 : 2564"
+      ],
+      [
+       "> 100 °C to 200 °C",
+       "1.4 °C",
+       ""
+      ],
+      [
+       "Pressure measuring instrument",
+       "",
+       "In-house method :"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "CM-08 based on"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       "DKD R6-1 : 2014"
+      ],
+      [
+       "0 kPa to 2 000 kPa",
+       "1.0 kPa",
+       "pressure medium : air"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In-house method :\nCM-08",
+       "key": "IN-HOUSE CM-08",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DKD R6-1 : 2014",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE CM-08",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

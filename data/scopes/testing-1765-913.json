@@ -1,0 +1,53 @@
+{
+ "id": 913,
+ "type": "testing",
+ "accreditation_no": "1765",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-559/dFiz0l3lEB-date_time20240520_090533..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-559/dFiz0l3lEB-date_time20240520_090533..pdf",
+  "sha256": "58767317682ca1e30b20d8f4c7044bce219626179b2bd5083e81aa47549fafcc",
+  "bytes": 367580
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0151",
+  "accreditation_no": "1765",
+  "issue_no": "1",
+  "valid_from": "16 พฤษภาคม พ.ศ. 2567",
+  "valid_to": "15 พฤษภาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "มาตรอิเล็กทรอนิกส์สำหรับพลังงาน\nไฟฟ้าใช้งาน (ชั้น 1 และ ชั้น 2)\nแบบต่อตรง\n(Static meters for active energy (Classes 1\nand 2) direct connection)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบแรงดันไฟฟ้า\nกระแสสลับ\n(AC voltage test)\n- ขีดจำกัดของค่าผิดพลาดที่เกิดจาก\nความแปรผันของกระแสไฟฟ้า\n(Limit of error due to variation of the\ncurrent)\n- การทดสอบภาวะเริ่มต้นทำงาน\nและภาวะที่ไม่มีโหลด\n(Test of no-load condition)\n- การเริ่มต้นทำงานของมาตร\n(Initial start-up of the meter)\n- การเริ่มต้นทำงาน\n(Starting)\n- ค่าคงตัวของมาตร\n(Meter constant)\n- การตีความผลการทดสอบ\n(Interpretation of test result)",
+     "method": "- มอก. 2543-2555\n(TIS 2543-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 2543-2555 | TIS 2543-2555 (2012)",
+       "key": "TIS 2543",
+       "family": "TIS 2543",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2543",
+     "family": "TIS 2543",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

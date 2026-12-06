@@ -1,0 +1,479 @@
+{
+ "id": 775,
+ "type": "testing",
+ "accreditation_no": "0394",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_076/PwVf2yu3hi-date_time20251009_021045.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_076/PwVf2yu3hi-date_time20251009_021045.pdf",
+  "sha256": "c2230f753af1853781ca93597c6b7586e15cbf3254af7466e52f06a81d4cbec5",
+  "bytes": 217118
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 7,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0026",
+  "accreditation_no": "0394",
+  "issue_no": "3",
+  "valid_from": "15 กันยายน พ.ศ. 2568",
+  "valid_to": "8 กันยายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำและน้ำเสีย\n(Water and wastewater)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Heavy metals\n• Arsenic (As)\n0.000 5 mg/L\nto 0.090 0 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\nPart 3030 F and Part 3114 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\nPart 3030 F a",
+       "key": "APHA 3030FA",
+       "family": "APHA 3030",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Arsenic (As)\n0.05 mg/L to 4.50 mg/L\n• Barium (Ba)\n0.02 mg/L to 4.50 mg/L\n• Cadmium (Cd)\n0.01 mg/L to 4.50 mg/L\n• Chromium (Cr)\n0.01 mg/L to 4.50 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\nPart 3030 E and Part 3120 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\nPart 3030 E a",
+       "key": "APHA 3030EA",
+       "family": "APHA 3030",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 3030FA",
+     "family": "APHA 3030",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 3030EA",
+     "family": "APHA 3030",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำและน้ำเสีย (Water and wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Heavy metals\n• Copper (Cu)\n0.02 mg/L to 4.50 mg/L\n• Iron (Fe)\n0.05 mg/L to 9.00 mg/L\n• Lead (Pb)\n0.03 mg/L to 4.50 mg/L\n• Manganese (Mn)\n0.01 mg/L to 9.00 mg/L\n• Nickel (Ni)\n0.01 mg/L to 4.50 mg/L\n• Zinc (Zn)\n0.02 mg/L to 9.00 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\nPart 3030 E and Part 3120 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\nPart 3030 E a",
+       "key": "APHA 3030EA",
+       "family": "APHA 3030",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Chemical oxygen demand\n(COD)\n10.00 mg/L to 9 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\nPart 5220 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition, 2023,\nPart 5220 D",
+       "key": "APHA 5220D",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 3030EA",
+     "family": "APHA 3030",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5220D",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "2. บริเวณทำงาน\n(Workplace)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Total dust\n0.10 mg/filter to 2.00 mg/filter",
+     "method": "- NIOSH Manual of Analytical\nMethods (NMAM), Method\n0500, 4th edition, 15th\nAugust 1994 (Exclude\nSampling)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "NIOSH Manual of Analytical\nMethods (NMAM), Method\n0500, 4th edition, 15th\nAugust 1994 (Exclude\nSampling)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Respirable dust\n0.10 mg/filter to 2.00 mg/filter",
+     "method": "- NIOSH Manual of Analytical\nMethods (NMAM), Method\n0600, 4th edition, 15th\nJanuary 1998 (Exclude\nSampling)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "NIOSH Manual of Analytical\nMethods (NMAM), Method\n0600, 4th edition, 15th\nJanuary 1998 (Exclude\nSampling)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Benzene\n0.70 µg/tube to 420 µg/tube\n- Toluene\n0.70 µg/tube to 420 µg/tube",
+     "method": "- NIOSH Manual of Analytical\nMethods (NMAM), Method\n1501, 4th edition, 15th March\n2003 (Exclude Sampling)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "NIOSH Manual of Analytical\nMethods (NMAM), Method\n1501, 4th edition, 15th March\n2003 (Exclude Sampling)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Total xylenes\n1.40 µg/tube to 840 µg/tube",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- m, p-Xylene\n0.70 µg/tube to 420 µg/tube",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "2. บริเวณทำงาน (Workplace)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- o-Xylene\n0.70 µg/tube to 420 µg/tube",
+     "method": "- NIOSH Manual of Analytical\nMethods (NMAM), Method\n1501, 4th edition, 15th\nMarch 2003 (Exclude\nSampling)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "NIOSH Manual of Analytical\nMethods (NMAM), Method\n1501, 4th edition, 15th\nMarch 2003 (Exclude\nSampling)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "3. ปล่องระบายอากาศ\n(Stack)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Sulfur dioxide\n1.00 mg/L to 16 000 mg/L",
+     "method": "- US.EPA, Code of Federal\nRegulations, 40 CFR 60\nappendix A, Method 6, July\n2024 (Exclude Sampling)",
+     "standards": [
+      {
+       "raw": "40 CFR 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Hydrogen fluoride\n5 µg/sample to 400 µg/sample",
+     "method": "- WI-7.2-1-22 based on\nUS.EPA, Code of Federal\nRegulations, 40 CFR 60\nappendix A, Method 26,\n26A, 2024",
+     "standards": [
+      {
+       "raw": "WI-7",
+       "key": "IN-HOUSE WI-7",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "40 CFR 60",
+       "key": "CFR 60",
+       "family": "CFR 60",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Hydrogen chloride\n5 µg/sample to 400 µg/sample",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CFR 60",
+     "family": "CFR 60",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-7",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "4. บรรยากาศทั่วไป\n(Ambient air)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Volatile organic compounds\n(VOCs)\n• Chloroethene\n0.05 µg/m3 to 51.00 µg/m3\n(0.02 ppbv to 20.00 ppbv)",
+     "method": "- WI-7.2-1-24 based on US\nEPA, Compendium Method\nTO-15, EPA/625/R-96/010b,\nSecond edition, January\n1999",
+     "standards": [
+      {
+       "raw": "WI-7",
+       "key": "IN-HOUSE WI-7",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US\nEPA, Compendium Method\nTO-15",
+       "key": "US EPA TO-15",
+       "family": "US EPA TO-15",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• 1,3-butadiene\n0.04 µg/m3 to 44.00 µg/m3\n(0.02 ppbv to 20.00 ppbv)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Bromomethane\n0.08 µg/m3 to 77.00 µg/m3\n(0.02 ppbv to 20.00 ppbv)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Acrolein\n0.05 µg/m3 to 45.00 µg/m3\n(0.02 ppbv to 20.00 ppbv)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Acrylonitrile\n0.04 µg/m3 to 43.00 µg/m3\n(0.02 ppbv to 20.00 ppbv)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Dichloromethane\n0.14 µg/m3 to 69.00 µg/m3\n0.04 ppbv to 20.00 ppbv)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-7",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "US EPA TO-15",
+     "family": "US EPA TO-15",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "4. บรรยากาศทั่วไป (Ambient air)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Volatile organic compounds\n(VOCs)\n• Carbon disulfide\n0.06 µg/m3 to 62.00 µg/m3\n(0.02 ppbv to 20.00 ppbv)",
+     "method": "- WI-7.2-1-24 based on US\nEPA, Compendium Method\nTO-15, EPA/625/R-96/010b,\nSecond edition, January\n1999",
+     "standards": [
+      {
+       "raw": "WI-7",
+       "key": "IN-HOUSE WI-7",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US\nEPA, Compendium Method\nTO-15",
+       "key": "US EPA TO-15",
+       "family": "US EPA TO-15",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Trichloromethane\n0.20 µg/m3 to 97.00 µg/m3\n(0.04 ppbv to 20.00 ppbv)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• 1,2–dichloroethane\n0.08 µg/m3 to 80.00 µg/m3\n(0.02 ppbv to 20.00 ppbv)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Benzene\n0.06 µg/m3 to 63.00 µg/m3\n(0.02 ppbv to 20.00 ppbv)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Carbon tetrachloride\n0.25 µg/m3 to 125 µg/m3\n(0.04 ppbv to 20.00 ppbv)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "• Trichloroethylene\n0.21 µg/m3 to 107 µg/m3\n(0.04 ppbv to 20.00 ppbv)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-7",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "US EPA TO-15",
+     "family": "US EPA TO-15",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "4. บรรยากาศทั่วไป (Ambient air)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Volatile organic compounds\n(VOCs)\n• 1,2–dichloropropane\n0.18 µg/m3 to 92.00 µg/m3\n(0.04 ppbv to 20.00 ppbv)",
+     "method": "- WI-7.2-1-24 based on US\nEPA, Compendium Method\nTO-15, EPA/625/\nR-96/010b, Second edition,\nJanuary 1999",
+     "standards": [
+      {
+       "raw": "WI-7",
+       "key": "IN-HOUSE WI-7",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US\nEPA, Compendium Method\nTO-15",
+       "key": "US EPA TO-15",
+       "family": "US EPA TO-15",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Tetrachloroethylene\n0.27 µg/m3 to 135 µg/m3\n(0.04 ppbv to 20.00 ppbv)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• 1,2–dibromoethane\n0.31 µg/m3 to 153 µg/m3\n(0.04 ppbv to 20.00 ppbv)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• 1,1,2,2–tetrachloroethane\n0.69 µg/m3 to 137 µg/m3\n(0.10 ppbv to 20.00 ppbv)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Benzyl chloride\n0.52 µg/m3 to 103 µg/m3\n(0.10 ppbv to 20.00 ppbv)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• 1,4–dichlorobenzene\n0.24 µg/m3 to 120 µg/m3\n(0.04 ppbv to 20.00 ppbv)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-7",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "US EPA TO-15",
+     "family": "US EPA TO-15",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": 1130,
+ "type": "testing",
+ "accreditation_no": "1852",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-235/Io6JD4f8nb-date_time20260619_010656..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-235/Io6JD4f8nb-date_time20260619_010656..pdf",
+  "sha256": "5e1d546220b6a09f8e02b0d53b77f93b36c949208d02f0b272cb1fc9e12205b8",
+  "bytes": 186490
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0044",
+  "accreditation_no": "1852",
+  "issue_no": "1",
+  "valid_from": "30 เมษายน พ.ศ. 2569",
+  "valid_to": "29 เมษายน พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (chemical field)",
+   "product": "zinc oxide",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Metals\n• Lead content\n4.00 mg/kg to 150.00 mg/kg\n(0.000400 % to 0.015000 %)",
+     "method": "- OP-QC-002 Based on\nASTM D4075-06\n(Reapproved 2021)",
+     "standards": [
+      {
+       "raw": "OP-QC-002",
+       "key": "IN-HOUSE OP-QC-002",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4075-06\n(Reapproved 2021)",
+       "key": "ASTM D4075",
+       "family": "ASTM D4075",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Cadmium content\n0.40 mg/kg to 15.00 mg/kg\n(0.000040% to 0.001500 %)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE OP-QC-002",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4075",
+     "family": "ASTM D4075",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

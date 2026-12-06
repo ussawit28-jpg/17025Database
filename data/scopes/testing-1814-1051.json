@@ -1,0 +1,106 @@
+{
+ "id": 1051,
+ "type": "testing",
+ "accreditation_no": "1814",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-158/2mJoubWGBJ-date_time20250528_020522..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-158/2mJoubWGBJ-date_time20250528_020522..pdf",
+  "sha256": "50afec89fd06d886f080f919a10ba6ed7549245c537d3ad2336574b80a05195f",
+  "bytes": 126814
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0061",
+  "accreditation_no": "1814",
+  "issue_no": "1",
+  "valid_from": "25 เมษายน พ.ศ. 2568",
+  "valid_to": "24 เมษายน พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1.ทองเหลือง และเหล็กกล้าไร้สนิม\n(Brass and Stainless steel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การวิเคราะห์หาองค์ประกอบโดยประมาณ\nของวัสดุทองเหลืองและเหล็กกล้าไร้สนิม\nตามระดับพลังงานธาตุโดยเทคนิค Energy-\nDispersive Spectroscopy (EDS)\n(The approximate elemental composition analysis\nof brass and stainless steel based on elemental\nenergy levels using the Energy-Dispersive\nSpectroscopy (EDS) technique)",
+     "method": "- Standard Guide for\nQuantitative Analysis by\nEnergy-Dispersive\nSpectroscopy\nASTM E1508-12a\n(Reapproved 2019)",
+     "standards": [
+      {
+       "raw": "ASTM E1508-12a\n(Reapproved 2019)",
+       "key": "ASTM E1508",
+       "family": "ASTM E1508",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Guide for\nQuantitative Analysis by\nEnergy-Dispersive\nSpectroscopy",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- รายงานผลในรูปแบบปริมาณวิเคราะห์\nสำหรับธาตุที่มีปริมาณมากกว่าร้อยละ 1\n(Reported quantitatively for the amount of\nelements greater than 1 %weight)\n• Silicon (Si) 1.74 keV\n• Titanium (Ti) 4.51 keV\n• Chromium (Cr) 5.41 keV\n• Manganese (Mn) 5.99 keV\n• Iron (Fe) 6.40 keV\n• Copper (Cu) 6.92 keV\n• Cobalt (Co) 6.93 keV\n• Nickel (Ni) 7.47 keV\n• Zinc (Zn) 8.63 keV\n• Arsenic (As) 10.53 keV\n• Lead (Pb) 10.55 keV\n• Tin (Sn) 25.27 keV\n• Carbon (C) 0.277 keV\n• Oxygen (O) 0.523 keV",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1508",
+     "family": "ASTM E1508",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ทองเหลือง และเหล็กกล้าไร้สนิม (Brass and Stainless steel)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การวิเคราะห์หาองค์ประกอบโดยประมาณ\nของวัสดุทองเหลืองและเหล็กกล้าไร้สนิม\nตามระดับพลังงานธาตุโดยเทคนิค Energy-\nDispersive Spectroscopy (EDS) (ต่อ)\n(The approximate elemental composition\nanalysis of brass and stainless steel based on\nelemental energy levels using the Energy-\nDispersive Spectroscopy (EDS) technique) (Cont.)",
+     "method": "- Standard Guide for\nQuantitative Analysis by\nEnergy-Dispersive\nSpectroscopy\nASTM E1508-12a\n(Reapproved 2019)",
+     "standards": [
+      {
+       "raw": "ASTM E1508-12a\n(Reapproved 2019)",
+       "key": "ASTM E1508",
+       "family": "ASTM E1508",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Standard Guide for\nQuantitative Analysis by\nEnergy-Dispersive\nSpectroscopy",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- รายงานผลในรูปแบบคุณภาพวิเคราะห์\nสำหรับธาตุคาร์บอนและออกซิเจน รวมถึง\nธาตุที่มีปริมาณน้อยกว่าร้อยละ 1\n(Reported qualitatively for carbon, oxygen, and\namount of elements less than 1 %weight)\n• Silicon (Si) 1.74 keV\n• Titanium (Ti) 4.51 keV\n• Chromium (Cr) 5.41 keV\n• Manganese (Mn) 5.99 keV\n• Iron (Fe) 6.40 keV\n• Copper (Cu) 6.92 keV\n• Cobalt (Co) 6.93 keV\n• Nickel (Ni) 7.47 keV\n• Zinc (Zn) 8.63 keV\n• Arsenic (As) 10.53 keV\n• Lead (Pb) 10.55 keV\n• Tin (Sn) 25.27 keV\n• Carbon (C) 0.277 keV\n• Oxygen (O) 0.523 keV",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1508",
+     "family": "ASTM E1508",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

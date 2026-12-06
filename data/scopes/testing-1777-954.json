@@ -1,0 +1,134 @@
+{
+ "id": 954,
+ "type": "testing",
+ "accreditation_no": "1777",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-546/yVyHhvA0Sa-date_time20240702_030732..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-546/yVyHhvA0Sa-date_time20240702_030732..pdf",
+  "sha256": "ccd56cc330a6184574d7a5685a532f84694058f67305317ef14d44a79cfa70b1",
+  "bytes": 81952
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0191",
+  "accreditation_no": "1777",
+  "issue_no": "1",
+  "valid_from": "24 มิถุนายน พ.ศ. 2567",
+  "valid_to": "23 มิถุนายน พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "1. น้ำตาลทรายขาวบริสุทธิ์\n(Refined sugar)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Colour\nnot exceeding 50 IU",
+     "method": "- ICUMSA GS2/3-10 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS2/3-10 (2011)",
+       "key": "ICUMSA GS-2/3-10",
+       "family": "ICUMSA GS-2/3-10",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Polarisation\n99.80 oZ to 100.00 oZ",
+     "method": "- ICUMSA GS2/3-1 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS2/3-1 (2011)",
+       "key": "ICUMSA GS-2/3-1",
+       "family": "ICUMSA GS-2/3-1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2/3-10",
+     "family": "ICUMSA GS-2/3-10",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-1",
+     "family": "ICUMSA GS-2/3-1",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "2. น้ำตาลทรายขาว\n(White sugar)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Colour\nnot exceeding 50 IU",
+     "method": "- ICUMSA GS2/3-10 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS2/3-10 (2011)",
+       "key": "ICUMSA GS-2/3-10",
+       "family": "ICUMSA GS-2/3-10",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Colour\nup to 600 IU7.0",
+     "method": "- ICUMSA GS2/3-9 (2005)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS2/3-9 (2005)",
+       "key": "ICUMSA GS-2/3-9",
+       "family": "ICUMSA GS-2/3-9",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Polarisation\n99.80 oZ to 100.00 oZ",
+     "method": "- ICUMSA GS2/3-1 (2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA GS2/3-1 (2011)",
+       "key": "ICUMSA GS-2/3-1",
+       "family": "ICUMSA GS-2/3-1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2/3-10",
+     "family": "ICUMSA GS-2/3-10",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-9",
+     "family": "ICUMSA GS-2/3-9",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2/3-1",
+     "family": "ICUMSA GS-2/3-1",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

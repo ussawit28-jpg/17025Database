@@ -1,0 +1,53 @@
+{
+ "id": 837,
+ "type": "testing",
+ "accreditation_no": "1737",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_009/ZzftXdOF18-date_time20250625_020612.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_009/ZzftXdOF18-date_time20250625_020612.pdf",
+  "sha256": "b608c04a094a51a57ad64a2d5c8c391c9bfeacf3404ab95de0b37978b6d1092c",
+  "bytes": 109911
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0078",
+  "accreditation_no": "1737",
+  "issue_no": "2",
+  "valid_from": "26 พฤษภาคม พ.ศ. 2568",
+  "valid_to": "20 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาวัสดุ และอุปกรณ์ทางการแพทย์ (medical materials and medical devices field)",
+   "product": "หมุดเกลียวโลหะยึดกระดูก\n(metallic medical bone screws)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Axial pullout load\n768 N – 954 N",
+     "method": "- ASTM F543-23 Annex 3",
+     "standards": [
+      {
+       "raw": "ASTM F543-23",
+       "key": "ASTM F543",
+       "family": "ASTM F543",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM F543",
+     "family": "ASTM F543",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

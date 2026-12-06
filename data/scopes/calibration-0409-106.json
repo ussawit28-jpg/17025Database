@@ -1,0 +1,248 @@
+{
+ "id": 106,
+ "type": "calibration",
+ "accreditation_no": "0409",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_187/MGqdwTJeG0-date_time20260917_030916.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_187/MGqdwTJeG0-date_time20260917_030916.pdf",
+  "sha256": "86f8b70627c7445332a9fd924deaf8ee2812dbf13b5b4989029824e7fc35c3e4",
+  "bytes": 161288
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0047",
+  "accreditation_no": "0409",
+  "issue_no": "2",
+  "valid_from": "7 ตุลาคม พ.ศ. 2569",
+  "valid_to": "6 ตุลาคม พ.ศ. 2574",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ไฟฟ้า (Electrical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Three phase reference standard\nenergy meter\nVoltage range 57 V to 240 V\nCurrent range 100 mA to 50 A\nFrequency 50 Hz\nActive energy\n0.095 Wh to 400 Wh\ncos φ = 1.0\ncos φ = 0.8 lagging\ncos φ = 0.5 lagging\nReactive energy\n0.095 varh to 400 varh\nsin φ = 1.0\nsin φ = 0.8 lagging\nsin φ = 0.5 lagging",
+     "cmc": "0.21 mWh/Wh\n0.23 mWh/Wh\n0.31 mWh/Wh\n0.21 mvarh/varh\n0.23 mvarh/varh\n0.31 mvarh/varh",
+     "method": "Comparison technique",
+     "lines": [
+      [
+       "Three phase reference standard",
+       "",
+       "Comparison technique"
+      ],
+      [
+       "energy meter",
+       "",
+       ""
+      ],
+      [
+       "Voltage range 57 V to 240 V",
+       "",
+       ""
+      ],
+      [
+       "Current range 100 mA to 50 A",
+       "",
+       ""
+      ],
+      [
+       "Frequency 50 Hz",
+       "",
+       ""
+      ],
+      [
+       "Active energy",
+       "",
+       ""
+      ],
+      [
+       "0.095 Wh to 400 Wh",
+       "",
+       ""
+      ],
+      [
+       "cos φ = 1.0",
+       "0.21 mWh/Wh",
+       ""
+      ],
+      [
+       "cos φ = 0.8 lagging",
+       "0.23 mWh/Wh",
+       ""
+      ],
+      [
+       "cos φ = 0.5 lagging",
+       "0.31 mWh/Wh",
+       ""
+      ],
+      [
+       "Reactive energy",
+       "",
+       ""
+      ],
+      [
+       "0.095 varh to 400 varh",
+       "",
+       ""
+      ],
+      [
+       "sin φ = 1.0",
+       "0.21 mvarh/varh",
+       ""
+      ],
+      [
+       "sin φ = 0.8 lagging",
+       "0.23 mvarh/varh",
+       ""
+      ],
+      [
+       "sin φ = 0.5 lagging",
+       "0.31 mvarh/varh",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison technique",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Three phase energy meter\nVoltage range 57.7 V to 230 V\nCurrent range 100 mA to 5 A\nFrequency 50 Hz\nActive energy\n0.096 Wh to 38.33 Wh\ncos φ = 1.0\ncos φ = 0.8 lagging\ncos φ = 0.5 lagging\nReactive energy\n0.096 varh to 38.33 varh\nsin φ = 1.0\nsin φ = 0.8 lagging\nsin φ = 0.5 lagging",
+     "cmc": "0.21 mWh/Wh\n0.23 mWh/Wh\n0.31 mWh/Wh\n0.21 mvarh/varh\n0.23 mvarh/varh\n0.31 mvarh/varh",
+     "method": "Based on\nIEC 62052-11 : 2020,\nIEC 62053-22 : 2020,\nIEC 62053-24 : 2020",
+     "lines": [
+      [
+       "Three phase energy meter",
+       "",
+       "Based on"
+      ],
+      [
+       "Voltage range 57.7 V to 230 V",
+       "",
+       "IEC 62052-11 : 2020,"
+      ],
+      [
+       "Current range 100 mA to 5 A",
+       "",
+       "IEC 62053-22 : 2020,"
+      ],
+      [
+       "Frequency 50 Hz",
+       "",
+       "IEC 62053-24 : 2020"
+      ],
+      [
+       "Active energy",
+       "",
+       ""
+      ],
+      [
+       "0.096 Wh to 38.33 Wh",
+       "",
+       ""
+      ],
+      [
+       "cos φ = 1.0",
+       "0.21 mWh/Wh",
+       ""
+      ],
+      [
+       "cos φ = 0.8 lagging",
+       "0.23 mWh/Wh",
+       ""
+      ],
+      [
+       "cos φ = 0.5 lagging",
+       "0.31 mWh/Wh",
+       ""
+      ],
+      [
+       "Reactive energy",
+       "",
+       ""
+      ],
+      [
+       "0.096 varh to 38.33 varh",
+       "",
+       ""
+      ],
+      [
+       "sin φ = 1.0",
+       "0.21 mvarh/varh",
+       ""
+      ],
+      [
+       "sin φ = 0.8 lagging",
+       "0.23 mvarh/varh",
+       ""
+      ],
+      [
+       "sin φ = 0.5 lagging",
+       "0.31 mvarh/varh",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "IEC 62052-11 : 2020",
+       "key": "IEC 62052-11",
+       "family": "IEC 62052",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC 62053-22 : 2020",
+       "key": "IEC 62053-22",
+       "family": "IEC 62053",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "IEC 62053-24 : 2020",
+       "key": "IEC 62053-24",
+       "family": "IEC 62053",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62052-11",
+     "family": "IEC 62052",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 62053-22",
+     "family": "IEC 62053",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 62053-24",
+     "family": "IEC 62053",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

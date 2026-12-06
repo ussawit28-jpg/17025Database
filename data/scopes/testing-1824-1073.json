@@ -1,0 +1,328 @@
+{
+ "id": 1073,
+ "type": "testing",
+ "accreditation_no": "1824",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_208/Bih2te5E6r-date_time20261117_101139.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_208/Bih2te5E6r-date_time20261117_101139.pdf",
+  "sha256": "8d96dbba0e03babef0a0655a00c49f72f2d7e57ad59b260fe9274409af199c67",
+  "bytes": 156069
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0089",
+  "accreditation_no": "1824",
+  "issue_no": "2",
+  "valid_from": "30 ตุลาคม พ.ศ. 2569",
+  "valid_to": "24 กรกฎาคม พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เซลล์และแบตเตอรี่ทุติยภูมิที่มี\nอิเล็กโทรไลต์แอลคาไลน์ หรือ\nอิเล็กโทรไลต์อื่นที่ไม่ใช่กรดสำหรับ\nการใช้งานแบบพกพา\n(Secondary cells and batteries containing\nalkaline or other non-acid electrolytes\nfor use in portable applications)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้น ข้อ 4.3.6\n(Full test except clause 4.3.6)",
+     "method": "- มอก. 2217-2548\n(TIS 2217-2548 (2005))",
+     "standards": [
+      {
+       "raw": "มอก. 2217-2548 | TIS 2217-2548 (2005)",
+       "key": "TIS 2217",
+       "family": "TIS 2217",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2217",
+     "family": "TIS 2217",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- ระบบนิเกิล\n(Nickel systems)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ -\nยกเว้น ข้อ 7.3.6\n(Full test except clause 7.3.6)",
+     "method": "- มอก. 62133 เล่ม 1-2565\n(TIS 62133 Part 1-2565 (2022))\n- IEC 62133-1:2017 (Ed.1.0)",
+     "standards": [
+      {
+       "raw": "มอก. 62133 เล่ม 1-2565 | TIS 62133 Part 1-2565 (2022)",
+       "key": "TIS 62133-1",
+       "family": "TIS 62133",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62133-1:2017",
+       "key": "IEC 62133-1",
+       "family": "IEC 62133",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 62133-1",
+     "family": "TIS 62133",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62133-1",
+     "family": "IEC 62133",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- ระบบลิเทียม\n(Lithium systems)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้น ข้อ 7.3.5, 7.3.9, Annex\nD.2\n(Full test except clause 7.3.5, 7.3.9,\nAnnex D.2)",
+     "method": "- มอก. 62133 เล่ม 2-2565\n(TIS 62133 Part 2-2565 (2022))\n- IEC 62133-2:2017 (Ed.1.0)\n- IEC 62133-2:2017/AMD1:2021",
+     "standards": [
+      {
+       "raw": "มอก. 62133 เล่ม 2-2565 | TIS 62133 Part 2-2565 (2022)",
+       "key": "TIS 62133-2",
+       "family": "TIS 62133",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62133-2:2017 | IEC 62133-2:2017/AMD1:2021",
+       "key": "IEC 62133-2",
+       "family": "IEC 62133",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 62133-2",
+     "family": "TIS 62133",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62133-2",
+     "family": "IEC 62133",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. แบตเตอรี่สำรองไฟฟ้า สำหรับการ\nใช้งานแบบพกพา\n(Power Bank)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ -\n(Full test) -",
+     "method": "- มอก. 2879-2560\n(TIS 2879-2560 (2017))\n- มอก. 2879-2567\n(TIS 2879-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 2879-2560 | TIS 2879-2560 (2017) | มอก. 2879-2567 | TIS 2879-2567 (2024)",
+       "key": "TIS 2879",
+       "family": "TIS 2879",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2879",
+     "family": "TIS 2879",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. บริภัณฑ์เสียง วีดิทัศน์ บริภัณฑ์\nเทคโนโลยีสารสนเทศและการ\nสื่อสาร ยกเว้น เครื่อง Multi\nfunction device หรือ All-in-\none printer, document\nshredding machine, paper\ntrimmer และ paper jogging\nmachine\n(Audio/Video, information and\ncommunication technology equipment\nexcept Multi function device or All-in-\none printer, document shredding\nmachine, paper trimmer and paper\njogging machine)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ ยกเว้น ข้อ\n5.4.1.10.2, 5.4.10.2.2,\n5.4.4.6.5, 5.4.5.2, 5.4.12, 5.5.8,\n5.6.4.1, 5.5.5.2, 8.6.2, 8.6.4, 8.7,\n8.8, 8.9, 8.10, 8.11, 8.12, 10,\nAnnex C, Annex D, Annex E,\nAnnex G.5.3.4, Annex G.7,\nAnnex G.9, Annex G.10, Annex\nG.13.6.2, Annex G.15, Annex\nG.16.2, Annex M.7, Annex\nM.8.2, Annex R, Annex S.3,\nAnnex S.4, Annex T.10, Annex\nU, Annex V\n(Full test except clause 5.4.1.10.2,\n5.4.10.2.2, 5.4.4.6.5, 5.4.5.2, 5.4.12,\n5.5.8, 5.6.4.1, 5.5.5.2, 8.6.2, 8.6.4, 8.7,\n8.8, 8.9, 8.10, 8.11, 8.12, 10,\nAnnex C, Annex D, Annex E, Annex\nG.5.3.4, Annex G.7, Annex G.9, Annex\nG.10, Annex G.13.6.2, Annex G.15,\nAnnex G.16.2, Annex M.7, Annex M.8.2,\nAnnex R, Annex S.3, Annex S.4, Annex\nT.10, Annex U, Annex V)",
+     "method": "- มอก. 62368 เล่ม 1-2563\n(TIS 62368 Part 1-2563 (2020))\n- IEC 62368-1:2018 (Ed.3.0)",
+     "standards": [
+      {
+       "raw": "มอก. 62368 เล่ม 1-2563 | TIS 62368 Part 1-2563 (2020)",
+       "key": "TIS 62368-1",
+       "family": "TIS 62368",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62368-1:2018",
+       "key": "IEC 62368-1",
+       "family": "IEC 62368",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 62368-1",
+     "family": "TIS 62368",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62368-1",
+     "family": "IEC 62368",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. เต้าเสียบและเต้ารับสำหรับใช้ในที่\nอยู่อาศัยและงานทั่วไปที่มี\nจุดประสงค์คล้ายกัน: เต้าเสียบและ\nเต้ารับที่มีแรงดันไฟฟ้าที่กำหนดไม่\nเกิน 250 โวลต์\n(Plugs and socket-outlets for household\nand similar purposes: plugs and socket-\noutlets with rated voltage not\nexceeding 250 V)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ขนาดและมิติ\n(Size and Dimension)",
+     "method": "- มอก. 166-2549\n(TIS 166-2549 (2006))",
+     "standards": [
+      {
+       "raw": "มอก. 166-2549 | TIS 166-2549 (2006)",
+       "key": "TIS 166",
+       "family": "TIS 166",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 166",
+     "family": "TIS 166",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. Solid electrical insulating\nmaterials or other solid\ncombustible material",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Glow wire test",
+     "method": "- IEC 60695-2-10: 2021 (ed.3.0)\n- IEC 60695-2-11: 2021 (ed.3.0)\n- IEC 60695-2-12: 2021 (ed.3.0)",
+     "standards": [
+      {
+       "raw": "IEC 60695-2-10: 2021",
+       "key": "IEC 60695-2-10",
+       "family": "IEC 60695",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60695-2-11: 2021",
+       "key": "IEC 60695-2-11",
+       "family": "IEC 60695",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60695-2-12: 2021",
+       "key": "IEC 60695-2-12",
+       "family": "IEC 60695",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Needle flame combustion\ntest",
+     "method": "- IEC 60695-11-5: 2016\n(ed.2.0)",
+     "standards": [
+      {
+       "raw": "IEC 60695-11-5: 2016",
+       "key": "IEC 60695-11-5",
+       "family": "IEC 60695",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Tracking indices",
+     "method": "- IEC 60112: 2020 (ed.5.0)",
+     "standards": [
+      {
+       "raw": "IEC 60112: 2020",
+       "key": "IEC 60112",
+       "family": "IEC 60112",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60695-2-10",
+     "family": "IEC 60695",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60695-2-11",
+     "family": "IEC 60695",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60695-2-12",
+     "family": "IEC 60695",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60695-11-5",
+     "family": "IEC 60695",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60112",
+     "family": "IEC 60112",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. Lithium metal and lithium ion\nbatteries",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Full test\nexcept clause T.6",
+     "method": "- ST/SG/AC.10/11/Rev.7\nSection 38.3 : 2019",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ST/SG/AC.10/11/Rev.7\nSection 38.3 : 2019",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

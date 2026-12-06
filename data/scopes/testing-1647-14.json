@@ -1,0 +1,115 @@
+{
+ "id": 14,
+ "type": "testing",
+ "accreditation_no": "1647",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-64-078/kkkQdKKSSc-date_time20261007_081053..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-64-078/kkkQdKKSSc-date_time20261007_081053..pdf",
+  "sha256": "e6eaa86aa27baecb73909fa82f74e17dbe85fce0f4556e152793fc8041662efa",
+  "bytes": 123596
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0017",
+  "accreditation_no": "1647",
+  "issue_no": "2",
+  "valid_from": "18 กันยายน พ.ศ. 2569",
+  "valid_to": "19 กรกฎาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กกล้าคาร์บอน และ\nเหล็กกล้าเจือต่ำ\n(Carbon steel and low-alloy Steel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Carbon\n0.006% to 0.592% by weight\n- Silicon\n0.0595% to 1.41% by weight\n- Manganese\n0.067% to 1.74% by weight\n- Phosphorous\n0.002% to 0.0479% by weight\n- Sulfur\n0.0024% to 0.058% by weight\n- Copper\n0.022% to 0.101% by weight\n- Vanadium\n0.009% to 0.496% by weight\n- Nickel\n0.019% to 0.5075% by weight",
+     "method": "- JIS G 1253: 2013 (Amendment)",
+     "standards": [
+      {
+       "raw": "JIS G 1253: 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Chromium\n0.024% to 0.652% by weight\n- Molybdenum\n0.0035% to 0.495% by weight\n- Aluminium\n0.004% to 0.074% by weight\n- Cobalt\n0.0050% to 0.09248% by weight\n- Titanium\n0.011% to 0.0952% by weight\n- Niobium\n0.005% to 0.0998% by weight\n- Boron\n0.0010% to 0.00535% by weight",
+     "method": "- JIS G 1253: 2013 (Amendment)",
+     "standards": [
+      {
+       "raw": "JIS G 1253: 2013",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กกล้าคาร์บอน รีดร้อน\nแผ่นม้วน ท่อเหล็ก และเหล็ก\nโครงสร้างรูปพรรณกลวง\n(Hot rolled carbon steel coil,\nsteel pipes and hollow structural\nsteel sections)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Tension test\n• Tensile strength\n• Upper yield strength by\nautographic diagram method\n• Elongation\nLoad 5 kN to 176 kN\n- Tension test\n• Tensile strength\n• Lower yield strength by\nautographic diagram method\n• Elongation\nLoad 5 kN to 176 kN\n- Impact test\n• Charpy V notch\nEnergy 1 J to 240 J\nat temperature 0 ºC and\nambient temperature",
+     "method": "- ASTM A370-2019\n- AS 1391-2007\n- AS 1544.2-2003",
+     "standards": [
+      {
+       "raw": "ASTM A370-2019",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1391-2007",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1544.2-2003",
+       "key": "AS 1544.2",
+       "family": "AS 1544.2",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1391",
+     "family": "AS 1391",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1544.2",
+     "family": "AS 1544.2",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

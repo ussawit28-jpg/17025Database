@@ -1,0 +1,122 @@
+{
+ "id": 281,
+ "type": "testing",
+ "accreditation_no": "1194",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_200/RpgCSip43e-date_time20220708_030700.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_200/RpgCSip43e-date_time20220708_030700.pdf",
+  "sha256": "1d02a0f238dfcde74aa672a76097b245d560b355fef79b6cb7885e9205f60473",
+  "bytes": 136288
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0194",
+  "accreditation_no": "1194",
+  "issue_no": "1",
+  "valid_from": "29 เดือนมิถุนายน พ.ศ. 2565",
+  "valid_to": "28 เดือนมิถุนายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Commercial and industrial\nventilation fans",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Aerodynamic performance rating",
+     "method": "- ANSI/AMCA Standard 210-16\n- ASHARE Standard 51-16",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ANSI/AMCA Standard 210-16",
+       "kind": "description"
+      },
+      {
+       "text": "ASHARE Standard 51-16",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Sound testing",
+     "method": "- ANSI/AMCA Standard 300-14",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ANSI/AMCA Standard 300-14",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Balance quality and vibration\nlevels",
+     "method": "- ANSI/AMCA Standard 204-05",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "ANSI/AMCA Standard 204-05",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Performance of powered\nventilators at high temperature\n• Class F 200\n• Class F 300\n• Class F 400",
+     "method": "- BS ISO 21927-3: 2006+A1: 2010\nAnnex C\n- BS EN 12101-3: 2015 Annex C",
+     "standards": [
+      {
+       "raw": "BS ISO 21927-3: 2006+A1: 2010",
+       "key": "BS ISO 21927-3",
+       "family": "ISO 21927",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 21927-3"
+       ]
+      },
+      {
+       "raw": "BS EN 12101-3: 2015",
+       "key": "BS EN 12101-3",
+       "family": "BS EN 12101",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12101-3"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS ISO 21927-3",
+     "family": "ISO 21927",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 21927-3"
+     ]
+    },
+    {
+     "key": "BS EN 12101-3",
+     "family": "BS EN 12101",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12101-3"
+     ]
+    }
+   ]
+  }
+ ]
+}

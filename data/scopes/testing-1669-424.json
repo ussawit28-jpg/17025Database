@@ -1,0 +1,857 @@
+{
+ "id": 424,
+ "type": "testing",
+ "accreditation_no": "1669",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_331/PhT1r7XiTZ-date_time20260910_030953.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_331/PhT1r7XiTZ-date_time20260910_030953.pdf",
+  "sha256": "dc684fc56b9066578c1cc6d64eebf25c14a631b090f846b7cd5cd4c3239e0509",
+  "bytes": 202038
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0032",
+  "accreditation_no": "1669",
+  "issue_no": "5",
+  "valid_from": "18 มิถุนายน พ.ศ. 2569",
+  "valid_to": "24 ตุลาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (material and medical device field)",
+   "product": "1. หน้ากากอนามัยใช้ครั้งเดียว\n(single-use hygienic face mask)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความแตกต่างของความดัน (ΔP)\n(differential pressure)",
+     "method": "– มอก. 2424-2565 ข้อ 4.6 รายการที่ 2\n(TIS 2424-2565 (2022) Clauses 4.6 Item 2)\n- ASTM F2100-21 Clauses 9.2\n- BS EN 14683 : 2019 Annex C",
+     "standards": [
+      {
+       "raw": "มอก. 2424-2565 | TIS 2424-2565 (2022)",
+       "key": "TIS 2424",
+       "family": "TIS 2424",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-21",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 14683 : 2019",
+       "key": "BS EN 14683",
+       "family": "BS EN 14683",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14683"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ประสิทธิภาพการกรองแบคทีเรีย\n(bacterial filtration efficiency)",
+     "method": "– มอก. 2424-2565 ข้อ 4.6 รายการที่ 1\n(TIS 2424-2565 (2022) Clauses 4.6 Item 1)\n- ASTM F2100-21 Clauses 9.1\n- ASTM F2101-23\n- BS EN 14683 : 2019 Annex B",
+     "standards": [
+      {
+       "raw": "มอก. 2424-2565 | TIS 2424-2565 (2022)",
+       "key": "TIS 2424",
+       "family": "TIS 2424",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-21",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2101-23",
+       "key": "ASTM F2101",
+       "family": "ASTM F2101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 14683 : 2019",
+       "key": "BS EN 14683",
+       "family": "BS EN 14683",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14683"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความต้านของเหลวซึมผ่าน\nความดันต่ำสุด\n(resistance to liquid penetration at\nminimum pressure)\n- Resistance to penetration by\nsynthetic blood",
+     "method": "- มอก. 2424-2565 ขอ 4.6 รายการที่ 4\n(TIS 2424-2565 (2022) Clauses 4.6 Item 4)\n- ASTM F2100-21 Clauses 9.4\n- ASTM F1862/F1862M−24",
+     "standards": [
+      {
+       "raw": "มอก. 2424-2565 | TIS 2424-2565 (2022)",
+       "key": "TIS 2424",
+       "family": "TIS 2424",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-21",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F1862/F1862M",
+       "key": "ASTM F1862",
+       "family": "ASTM F1862",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การลามไฟ\n(flammability)",
+     "method": "- มอก. 2424-2565 ขอ 4.6 รายการที่ 5\n(TIS 2424-2565 (2022) Clauses 4.6 Item 5)\n- ASTM F2100-21 Clauses 9.5\n- Code of Federal Regulations, 16\nCFR part 1610, section 1610.6,\nOctober 2008 (original state)",
+     "standards": [
+      {
+       "raw": "มอก. 2424-2565 | TIS 2424-2565 (2022)",
+       "key": "TIS 2424",
+       "family": "TIS 2424",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-21",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CFR part 1610",
+       "key": "CFR 1610",
+       "family": "CFR 1610",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Code of Federal Regulations, 16",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2424",
+     "family": "TIS 2424",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F2100",
+     "family": "ASTM F2100",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 14683",
+     "family": "BS EN 14683",
+     "role": "หลัก",
+     "aliases": [
+      "EN 14683"
+     ]
+    },
+    {
+     "key": "ASTM F2101",
+     "family": "ASTM F2101",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F1862",
+     "family": "ASTM F1862",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1610",
+     "family": "CFR 1610",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Material and medical device field)",
+   "product": "1. หน้ากากอนามัยใช้ครั้งเดียว (single-use hygienic face mask)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ประสิทธิภาพการกรองอนุภาค\nขนาด 0.1 ไมครอน\n(particle filtration efficiency at 0.1 micron)",
+     "method": "– มอก. 2424-2565 ข้อ 4.6 รายการที่ 3\n(TIS 2424-2565 (2022) Clauses 4.6 Item 3)\n- ASTM F2100-21 Clauses 9.3\n- ASTM F2299/F2299M-03\n(Reapproved 2017)",
+     "standards": [
+      {
+       "raw": "มอก. 2424-2565 | TIS 2424-2565 (2022)",
+       "key": "TIS 2424",
+       "family": "TIS 2424",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-21",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2299/F2299M-03\n(Reapproved 2017)",
+       "key": "ASTM F2299",
+       "family": "ASTM F2299",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2424",
+     "family": "TIS 2424",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F2100",
+     "family": "ASTM F2100",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F2299",
+     "family": "ASTM F2299",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Material and medical device field)",
+   "product": "2. หน้ากากใช้ครั้งเดียวชนิด N95 ลด\nความเสี่ยงการติดเชื้อทางการแพทย์\n(แบบไม่มีลิ้นระบายอากาศ)\n(single-use N95 mask for decreasing\nthe risk of air-borne transmitted\ninfection) ((without exhalation valve))",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ประสิทธิภาพการกรองอนุภาค\nขนาด 0.3 ไมครอน\n(particle filtration efficiency at 0.3 micron)",
+     "method": "- มอก. 2480-2562 ขอ 4.3 รายการที่ 1\n(TIS 2480-2562 (2019) Clauses 4.3 Item 1)\n- Code of Federal Regulations, 42\nCFR part 84, section 84.174,\nRevised as of October 1, 2022",
+     "standards": [
+      {
+       "raw": "มอก. 2480-2562 | TIS 2480-2562 (2019)",
+       "key": "TIS 2480",
+       "family": "TIS 2480",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CFR part 84",
+       "key": "CFR 84",
+       "family": "CFR 84",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Code of Federal Regulations, 42",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ความต้านการหายใจ\n(breathing resistance)\n- Air flow resistance",
+     "method": "- มอก. 2480-2562 ขอ 4.3 รายการที่ 2\n(TIS 2480-2562 (2019) Clauses 4.3 Item 2)\n- Code of Federal Regulations, 42\nCFR part 84, section 84.172,\nRevised as of October 1, 2022",
+     "standards": [
+      {
+       "raw": "มอก. 2480-2562 | TIS 2480-2562 (2019)",
+       "key": "TIS 2480",
+       "family": "TIS 2480",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CFR part 84",
+       "key": "CFR 84",
+       "family": "CFR 84",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Code of Federal Regulations, 42",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ความต้านของเหลวซึมผ่าน\nความดันต่ำสุด\n(resistance to liquid penetration at\nminimum pressure)\n- Resistance to penetration by\nsynthetic blood",
+     "method": "- มอก. 2480-2562 ขอ 4.3 รายการที่ 3\n(TIS 2480-2562 (2019) Clauses 4.3 Item 3)\n- ASTM F2100-21 Clauses 9.4\n- ASTM F1862/F1862M-24",
+     "standards": [
+      {
+       "raw": "มอก. 2480-2562 | TIS 2480-2562 (2019)",
+       "key": "TIS 2480",
+       "family": "TIS 2480",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-21",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F1862/F1862M-24",
+       "key": "ASTM F1862",
+       "family": "ASTM F1862",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2480",
+     "family": "TIS 2480",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 84",
+     "family": "CFR 84",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F2100",
+     "family": "ASTM F2100",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F1862",
+     "family": "ASTM F1862",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Material and medical device field)",
+   "product": "2. หน้ากากใช้ครั้งเดียวชนิด N95 ลด\nความเสี่ยงการติดเชื้อทางการแพทย์\n(แบบไม่มีลิ้นระบายอากาศ) (single-use N95 mask for decreasing\nthe risk of air-borne transmitted\ninfection) ((without exhalation valve))",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- การลามไฟ\n(flammability)",
+     "method": "- มอก. 2480-2562 ขอ 4.3 รายการที่ 4\n(TIS 2480-2562 (2019) Clauses 4.3 Item 4)\n- ASTM F2100-21 Clauses 9.5\n- Code of Federal Regulations, 16\nCFR part 1610, section 1610.6,\nOctober 2008 (original state)",
+     "standards": [
+      {
+       "raw": "มอก. 2480-2562 | TIS 2480-2562 (2019)",
+       "key": "TIS 2480",
+       "family": "TIS 2480",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F2100-21",
+       "key": "ASTM F2100",
+       "family": "ASTM F2100",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CFR part 1610",
+       "key": "CFR 1610",
+       "family": "CFR 1610",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Code of Federal Regulations, 16",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2480",
+     "family": "TIS 2480",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F2100",
+     "family": "ASTM F2100",
+     "role": "หลัก"
+    },
+    {
+     "key": "CFR 1610",
+     "family": "CFR 1610",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Material and medical device field)",
+   "product": "3. เสื้อกาวน์\n(surgical gowns)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- การซึมผานของจุลินทรียในสภาพแห้ง\n(resistance to dry microbial penetration)",
+     "method": "- มอก. 3071-2563 ข้อ 4.1 รายการที่ 1\n(TIS 3071-2563 (2020) clauses 4.1 Item 1)\n-ISO 22612:2005",
+     "standards": [
+      {
+       "raw": "มอก. 3071-2563 | TIS 3071-2563 (2020)",
+       "key": "TIS 3071",
+       "family": "TIS 3071",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 22612:2005",
+       "key": "ISO 22612",
+       "family": "ISO 22612",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- การซึมผานของจุลินทรียในสภาพเปียก\n(resistance to wet bacterial penetration)",
+     "method": "- มอก. 3071-2563 ข้อ 4.1 รายการที่ 2\n(TIS 3071-2563 (2020) clauses 4.1 Item 2)\n- ISO 22610:2018",
+     "standards": [
+      {
+       "raw": "มอก. 3071-2563 | TIS 3071-2563 (2020)",
+       "key": "TIS 3071",
+       "family": "TIS 3071",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 22610:2018",
+       "key": "ISO 22610",
+       "family": "ISO 22610",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- การปลดปล่อยฝุ่น\n(particle release)",
+     "method": "- มอก. 3071-2563 ข้อ 4.1 ลำดับที่ 4\n(TIS 3071-2563 (2020) Clauses 4.1 Item 4)\n- ISO 9073-10:2003",
+     "standards": [
+      {
+       "raw": "มอก. 3071-2563 | TIS 3071-2563 (2020)",
+       "key": "TIS 3071",
+       "family": "TIS 3071",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 9073-10:2003",
+       "key": "ISO 9073-10",
+       "family": "ISO 9073",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- การซึมผ่านของของเหลว\n(hydrostatic pressure)",
+     "method": "- มอก. 3071-2563 ข้อ 4.1 ลำดับที่ 5\n(TIS 3071-2563 (2020) Clauses 4.1 Item 5)\n- ISO 811:2018",
+     "standards": [
+      {
+       "raw": "มอก. 3071-2563 | TIS 3071-2563 (2020)",
+       "key": "TIS 3071",
+       "family": "TIS 3071",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 811:2018",
+       "key": "ISO 811",
+       "family": "ISO 811",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- การทนแรงระเบิดในสภาพแห้ง\n(bursting strength: dry specimens)",
+     "method": "- มอก. 3071-2563 ข้อ 4.1 รายการที่ 6\n(TIS 3071-2563 (2020) clauses 4.1 Item 6)\n- BS EN ISO 13938-1:2019",
+     "standards": [
+      {
+       "raw": "มอก. 3071-2563 | TIS 3071-2563 (2020)",
+       "key": "TIS 3071",
+       "family": "TIS 3071",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 13938-1:2019",
+       "key": "BS EN ISO 13938-1",
+       "family": "BS EN ISO 13938",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13938-1",
+        "ISO 13938-1"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3071",
+     "family": "TIS 3071",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 22612",
+     "family": "ISO 22612",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 22610",
+     "family": "ISO 22610",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 9073-10",
+     "family": "ISO 9073",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 811",
+     "family": "ISO 811",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13938-1",
+     "family": "BS EN ISO 13938",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13938-1",
+      "ISO 13938-1"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Material and medical device field)",
+   "product": "3. เสื้อกาวน์ (surgical gowns)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- การทนแรงระเบิดในสภาพเปียก\n(bursting strength: wet specimens)",
+     "method": "- มอก. 3071-2563 ข้อ 4.1 รายการที่ 7\n(TIS 3071-2563 (2020) clauses 4.1 Item 7)\n- BS EN ISO 13938-1:2019",
+     "standards": [
+      {
+       "raw": "มอก. 3071-2563 | TIS 3071-2563 (2020)",
+       "key": "TIS 3071",
+       "family": "TIS 3071",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 13938-1:2019",
+       "key": "BS EN ISO 13938-1",
+       "family": "BS EN ISO 13938",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 13938-1",
+        "ISO 13938-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความต้านแรงดึงในสภาพแห้ง\n(tensile strength and elongation:\ndry specimens)",
+     "method": "- มอก. 3071-2563 ข้อ 4.1 ลำดับที่ 8\n(TIS 3071-2563 (2020) Clauses 4.1 Item 8)\n- BS EN 29073-3:1992\n- BS EN ISO 9073-3:2023",
+     "standards": [
+      {
+       "raw": "มอก. 3071-2563 | TIS 3071-2563 (2020)",
+       "key": "TIS 3071",
+       "family": "TIS 3071",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 29073-3:1992",
+       "key": "BS EN 29073-3",
+       "family": "BS EN 29073",
+       "role": "หลัก",
+       "aliases": [
+        "EN 29073-3"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 9073-3:2023",
+       "key": "BS EN ISO 9073-3",
+       "family": "BS EN ISO 9073",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 9073-3",
+        "ISO 9073-3"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความต้านแรงดึงในสภาพเปียก\n(tensile strength and elongation:\nwet specimens)",
+     "method": "- มอก. 3071-2563 ข้อ 4.1 ลำดับที่ 9\n(TIS 3071-2563 (2020) Clauses 4.1 Item 9)\n- BS EN 29073-3:1992\n- BS EN ISO 9073-3:2023",
+     "standards": [
+      {
+       "raw": "มอก. 3071-2563 | TIS 3071-2563 (2020)",
+       "key": "TIS 3071",
+       "family": "TIS 3071",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 29073-3:1992",
+       "key": "BS EN 29073-3",
+       "family": "BS EN 29073",
+       "role": "หลัก",
+       "aliases": [
+        "EN 29073-3"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 9073-3:2023",
+       "key": "BS EN ISO 9073-3",
+       "family": "BS EN ISO 9073",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 9073-3",
+        "ISO 9073-3"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความสามารถในการทะลุผ่านของน้ำ\n(impact penetration)",
+     "method": "- มอก. 3071-2563 ข้อ 5.2 ลำดับที่ 1\n(TIS 3071-2563 (2020) Clauses 5.2 Item 1)\n- AATCC TM42-2017e",
+     "standards": [
+      {
+       "raw": "มอก. 3071-2563 | TIS 3071-2563 (2020)",
+       "key": "TIS 3071",
+       "family": "TIS 3071",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AATCC TM42-2017e",
+       "key": "AATCC 42",
+       "family": "AATCC 42",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความสามารถต้านแรงดันน้ำ\nทะลุผ่าน\n(water resistance: hydrostatic pressure)",
+     "method": "- มอก. 3071-2563 ข้อ 5.2 ลำดับที่ 2\n(TIS 3071-2563 (2020) Clauses 5.2 Item 2)\n- AATCC TM127-2017(2018)e",
+     "standards": [
+      {
+       "raw": "มอก. 3071-2563 | TIS 3071-2563 (2020)",
+       "key": "TIS 3071",
+       "family": "TIS 3071",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AATCC TM127-2017(2018)e",
+       "key": "AATCC 127",
+       "family": "AATCC 127",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Resistance to penetration\nsynthetic blood",
+     "method": "- ASTM F1670/F1670M-25",
+     "standards": [
+      {
+       "raw": "ASTM F1670/F1670M-25",
+       "key": "ASTM F1670",
+       "family": "ASTM F1670",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3071",
+     "family": "TIS 3071",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 13938-1",
+     "family": "BS EN ISO 13938",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 13938-1",
+      "ISO 13938-1"
+     ]
+    },
+    {
+     "key": "BS EN 29073-3",
+     "family": "BS EN 29073",
+     "role": "หลัก",
+     "aliases": [
+      "EN 29073-3"
+     ]
+    },
+    {
+     "key": "BS EN ISO 9073-3",
+     "family": "BS EN ISO 9073",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 9073-3",
+      "ISO 9073-3"
+     ]
+    },
+    {
+     "key": "AATCC 42",
+     "family": "AATCC 42",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 127",
+     "family": "AATCC 127",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F1670",
+     "family": "ASTM F1670",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาวัสดุและอุปกรณ์ทางการแพทย์ (Material and medical device field)",
+   "product": "4. ชุดคลุมปฏิบัติการ\n(coveralls)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "-การซึมผานของจุลินทรียในสภาพเปียก\n(resistance to wet bacterial penetration)",
+     "method": "- มอก. 3098-2563 ข้อ 4.1.2\n(TIS 3098-2563 (2020) clauses 4.1.2)\n- ISO 22610:2018",
+     "standards": [
+      {
+       "raw": "มอก. 3098-2563 | TIS 3098-2563 (2020)",
+       "key": "TIS 3098",
+       "family": "TIS 3098",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 22610:2018",
+       "key": "ISO 22610",
+       "family": "ISO 22610",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- การซึมผานของจุลินทรียในสภาพแห้ง\n(resistance to dry microbial penetration)",
+     "method": "- มอก. 3098-2563 ข้อ 4.1.3\n(TIS 3098-2563 (2020) clauses 4.1.3)\n- ISO 22612:2005",
+     "standards": [
+      {
+       "raw": "มอก. 3098-2563 | TIS 3098-2563 (2020)",
+       "key": "TIS 3098",
+       "family": "TIS 3098",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 22612:2005",
+       "key": "ISO 22612",
+       "family": "ISO 22612",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- ความสามารถในการทะลุผ่านของน้ำ\n(impact penetration)",
+     "method": "- มอก. 3098-2563 ข้อ 5.2 ลำดับที่ 1\n(TIS 3098-2563 (2020) Clauses 5.2 Item 1)\n- AATCC TM42-2017e",
+     "standards": [
+      {
+       "raw": "มอก. 3098-2563 | TIS 3098-2563 (2020)",
+       "key": "TIS 3098",
+       "family": "TIS 3098",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AATCC TM42-2017e",
+       "key": "AATCC 42",
+       "family": "AATCC 42",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- ความสามารถต้านแรงดันน้ำ\nทะลุผ่าน\n(water resistance: hydrostatic\npressure)",
+     "method": "- มอก. 3098-2563 ข้อ 5.2 ลำดับที่ 2\n(TIS 3098-2563 (2020) Clauses 5.2 Item 2)\n- AATCC TM127-2017(2018)e",
+     "standards": [
+      {
+       "raw": "มอก. 3098-2563 | TIS 3098-2563 (2020)",
+       "key": "TIS 3098",
+       "family": "TIS 3098",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AATCC TM127-2017(2018)e",
+       "key": "AATCC 127",
+       "family": "AATCC 127",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Resistance to penetration\nsynthetic blood",
+     "method": "- ASTM F1670/F1670M-25",
+     "standards": [
+      {
+       "raw": "ASTM F1670/F1670M-25",
+       "key": "ASTM F1670",
+       "family": "ASTM F1670",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3098",
+     "family": "TIS 3098",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 22610",
+     "family": "ISO 22610",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 22612",
+     "family": "ISO 22612",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 42",
+     "family": "AATCC 42",
+     "role": "หลัก"
+    },
+    {
+     "key": "AATCC 127",
+     "family": "AATCC 127",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F1670",
+     "family": "ASTM F1670",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

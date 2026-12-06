@@ -1,0 +1,203 @@
+{
+ "id": 198,
+ "type": "testing",
+ "accreditation_no": "1183",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_030/g1Z7VGR9jM-date_time20240627_120629.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_030/g1Z7VGR9jM-date_time20240627_120629.pdf",
+  "sha256": "e05a7bcecef4aeecc48ec282466d8cf42e768093503b661752c98a8ef595e33f",
+  "bytes": 172961
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0142",
+  "accreditation_no": "1183",
+  "issue_no": "2",
+  "valid_from": "24 มิถุนายน พ.ศ. 2567",
+  "valid_to": "20 มีนาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. น้ำมันหล่อลื่นพื้นฐาน\n(Lube Base Oils)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Density at 15 ◦C\n0.800 0 g/mL to 1.000 g/mL\n(800.0 kg/m3 to 1 000 kg/m3)",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Density at 30 ◦C\n0.800 0 g/mL to 1.000 g/mL\n(800.0 kg/m3 to 1 000 kg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Kinematic Viscosity at 40 ◦C\n6.000 mm2/s to 500.0 mm2/s\n(6.000 cSt to 500.0 cSt)",
+     "method": "- ASTM D445-23",
+     "standards": [
+      {
+       "raw": "ASTM D445-23",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Kinematic Viscosity at 100 ◦C\n1.000 mm2/s to 40.00 mm2/s\n(1.000 cSt to 40.00 cSt)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field) 2. น้ำมันหล่อลื่น (lubricating oils)",
+   "product": "2.1. Engine oils",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Density at 15 ◦C\n0.740 0 g/mL to 1.000 g/mL\n(740.0 kg/m3 to 1 000 kg/m3)",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Density at 30 ◦C\n0.740 0 g/mL to 1.000 g/mL\n(740.0 kg/m3 to 1 000 kg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Kinematic Viscosity at 40 ◦C\n10.00 mm2/s to 500.0 mm2/s\n(10.00 cSt to 500.0 cSt)",
+     "method": "- ASTM D445-23",
+     "standards": [
+      {
+       "raw": "ASTM D445-23",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Kinematic Viscosity at 100 ◦C\n3.000 mm2/s to 30.00 mm2/s\n(3.000 cSt to 30.00 cSt)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field) 2. น้ำมันหล่อลื่น (lubricating oils)",
+   "product": "2.2. Industrial oils",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Density at 15 ◦C\n0.740 0 g/mL to 1.200 g/mL\n(740.0 kg/m3 to 1 200 kg/m3)",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Density at 30 ◦C\n0.740 0 g/mL to 1.200 g/mL\n(740.0 kg/m3 to 1 200 kg/m3)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Kinematic Viscosity at 40 ◦C\n6.000 mm2/s to 500.0 mm2/s\n(6.000 cSt to 500.0 cSt)",
+     "method": "- ASTM D445-23",
+     "standards": [
+      {
+       "raw": "ASTM D445-23",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Kinematic Viscosity at 100 ◦C\n1.000 mm2/s to 50.00 mm2/s\n(1.000 cSt to 50.00 cSt)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

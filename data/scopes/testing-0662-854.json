@@ -1,0 +1,478 @@
+{
+ "id": 854,
+ "type": "testing",
+ "accreditation_no": "0662",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_418/foNc2FPDML-date_time20240404_110442.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_418/foNc2FPDML-date_time20240404_110442.pdf",
+  "sha256": "5e89bb21f103fff3935cd31223b27205928a3d2b07f325ef38b0aedbd2860bef",
+  "bytes": 228360
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0085",
+  "accreditation_no": "0662",
+  "issue_no": "3",
+  "valid_from": "29 มีนาคม พ.ศ. 2567",
+  "valid_to": "20 ธันวาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. สายไฟฟ้าหุ้มฉนวนพอลิไวนิล\nคลอไรด์ แรงดันไฟฟ้าที่กำหนดไม่\nเกิน 450/750 โวลต์\n(Polyvinyl chloride insulated cables of\nrated voltages up to and including\n450/750 V)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านทานไฟฟ้าของตัวนำ\n(Electrical resistance of conductors)\n- ความทนแรงดันไฟฟ้าของ\nสายไฟฟ้า\n(Voltage test carried out on completed\ncable)\n- ความทนแรงดันไฟฟ้าของแกน\n(Voltage test on core)\n- ความต้านทานของฉนวน\n(Insulation resistance)\n-",
+     "method": "- มอก. 11 เล่ม 1 – 2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2 – 2553\n(TIS 11 Part 2-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 1 – 2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2 – 2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- สายไฟฟ้าไม่มีเปลือกสำหรับ\nงานติดตั้งยึดกับที่\n(Non-sheathed cables for fixed\nwiring)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านทานไฟฟ้าของตัวนำ\n(Electrical resistance of conductors)\n- ความทนแรงดันไฟฟ้าของ\nสายไฟฟ้า\n(Voltage test carried out on completed\ncable)\n- ความต้านทานของฉนวน\n(Insulation resistance)",
+     "method": "- มอก. 11 เล่ม 1 – 2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2 – 2553\n(TIS 11 Part 2-2553 (2010))\n- มอก. 11 เล่ม 3 – 2553\n(TIS 11 Part 3-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 1 – 2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2 – 2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 3 – 2553 | TIS 11 Part 3-2553 (2010)",
+       "key": "TIS 11-3",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-3",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. สายไฟฟ้าหุ้มฉนวนพอลิไวนิล\nคลอไรด์แรงดันไฟฟ้าที่กำหนดไม่\nเกิน 450/750 โวลต์ (Polyvinyl chloride insulated cables of\nrated voltages up to and including\n450/750 V)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- สายไฟฟ้ามีเปลือกสำหรับงาน\nติดตั้งยึดกับที่\n(Sheathed cables for fixed wiring)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความต้านทานไฟฟ้าของตัวนำ\n(Electrical resistance of conductors)\n- ความทนแรงดันไฟฟ้าของ\nสายไฟฟ้า\n(Voltage test carried out on completed\ncable)\n- ความต้านทานของฉนวน\n(Insulation resistance)",
+     "method": "- มอก. 11 เล่ม 1 – 2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2 – 2553\n(TIS 11 Part 2-2553 (2010))\n- มอก. 11 เล่ม 4 – 2553\n(TIS 11 Part 3-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 1 – 2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2 – 2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 4 – 2553",
+       "key": "TIS 11-4",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TIS 11 Part 3-2553 (2010)",
+       "key": "TIS 11-3",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-4",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-3",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- สายอ่อน\n(Flexible cables (CORDS)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความต้านทานไฟฟ้าของตัวนำ\n(Electrical resistance of conductors)\n- ความทนแรงดันไฟฟ้าของ\nสายไฟฟ้า\n(Voltage test carried out on completed\ncable)\n- ความทนแรงดันไฟฟ้าของแกน\n(Voltage test on core)\n- ความต้านทานของฉนวน\n(Insulation resistance)",
+     "method": "- มอก. 11 เล่ม 1 – 2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2 – 2553\n(TIS 11 Part 2-2553 (2010))\n- มอก. 11 เล่ม 5 – 2553\n(TIS 11 Part 5-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 1 – 2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2 – 2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 5 – 2553 | TIS 11 Part 5-2553 (2010)",
+       "key": "TIS 11-5",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-5",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. สายไฟฟ้าหุ้มฉนวนพอลิไวนิล\nคลอไรด์ แรงดันไฟฟ้าที่กำหนดไม่\nเกิน 450/750 โวลต์ (Polyvinyl chloride insulated cables of\nrated voltages up to and including\n450/750 V)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "- สายไฟฟ้ามีเปลือกสำหรับงาน\nทั่วไป\n(Sheathed cables for general\npurposes)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ความต้านทานไฟฟ้าของตัวนำ\n(Electrical resistance of conductors)\n- ความทนแรงดันไฟฟ้าของ\nสายไฟฟ้า\n(Voltage test carried out on completed\ncable)\n- ความทนแรงดันไฟฟ้าของแกน\n(Voltage test on core)\n- ความต้านทานของฉนวน\n(Insulation resistance)",
+     "method": "- มอก. 11 เล่ม 1 – 2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2 – 2553\n(TIS 11 Part 2-2553 (2010))\n- มอก. 11 เล่ม 101 – 2559\n(TIS 11 Part 101-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 1 – 2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2 – 2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 101 – 2559 | TIS 11 Part 101-2559 (2016)",
+       "key": "TIS 11-101",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-101",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Power Cables Rated 2000\nVolts or Less for the\nDistribution of Electrical\nEnergy",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Conductor DC Resistance Per\nUnit Length\n- AC Voltage Tests\n- Insulation Resistance",
+     "method": "- ANSI/NEMA WC70-2009 /\nICEA S-95-658-2009",
+     "standards": [
+      {
+       "raw": "ANSI/NEMA WC70-2009",
+       "key": "ANSI/NEMA WC70",
+       "family": "ANSI/NEMA WC70",
+       "role": "หลัก",
+       "aliases": [
+        "NEMA WC70"
+       ]
+      },
+      {
+       "raw": "ICEA S-95-658-2009",
+       "key": "ICEA S-95-658",
+       "family": "ICEA S-95-658",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ANSI/NEMA WC70",
+     "family": "ANSI/NEMA WC70",
+     "role": "หลัก",
+     "aliases": [
+      "NEMA WC70"
+     ]
+    },
+    {
+     "key": "ICEA S-95-658",
+     "family": "ICEA S-95-658",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. LV Cables with copper\nconductor, XLPE insulation,\nand PVC jacket, for service\ndrop",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Maximum DC resistance of\nconductor at 20°C\n- Electrical tests on completed\ncables: withstand the\nalternating current test\nvoltage of 4.5 kV\n- Minimum insulation\nresistance at 15.6°C",
+     "method": "- PEA Specification No.\nRCBL-032/2554 Rev. No.:\n1",
+     "standards": [
+      {
+       "raw": "PEA Specification No.\nRCBL-032",
+       "key": "PEA RCBL-032",
+       "family": "PEA RCBL-032",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RCBL-032",
+     "family": "PEA RCBL-032",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. สายไฟฟ้าแรงดันสูงหุ้มด้วยฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่ 1 กิโล\nโวลต์ถึงไม่เกิน 30 กิโลโวลต์\n(Power cables with extruded insulation\nand their accessories for rated voltage\nfrom 1 kV (Um = 1.2 kV) up to 30 kV (Um\n= 36 kV))\n- Part 1 Cables for rated\nvoltage of 1 kV (Um = 1,2\nkV)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Electrical resistance of\nconductors\n- Voltage test\n- Insulation resistance\nmeasurement at ambient\ntemperature\n- Insulation resistance\nmeasurement at maximum\nconductor temperature in\nnormal operation",
+     "method": "- มอก. 2143-2546\n(TIS 2143-2546 (2003))",
+     "standards": [
+      {
+       "raw": "มอก. 2143-2546 | TIS 2143-2546 (2003)",
+       "key": "TIS 2143",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2143",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. สายไฟฟ้าอะลูมิเนียมหุ้มด้วยฉนวน\nโพลิไวนิลคลอไรด์\n(PVC-insulated aluminium cables)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ความต้านทานของตัวนำ\n(Electrical resistance of conductors)\n- ความทนทางไฟฟ้าของสายไฟฟ้า\n(Voltage test carried out on completed\ncable)",
+     "method": "- มอก. 293-2541\n(TIS 293-2541 (1998))",
+     "standards": [
+      {
+       "raw": "มอก. 293-2541 | TIS 293-2541 (1998)",
+       "key": "TIS 293",
+       "family": "TIS 293",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 293",
+     "family": "TIS 293",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. สายไฟฟ้าสำหรับวงจรควบคุม\n(Control Cables)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ความต้านทานของตัวนำ\n(Electrical resistance of conductors)\n- ความทนทางไฟฟ้าของสายควบคุม\n(Voltage test on control cable)\n- ความทนทางไฟฟ้าของแกน\n(Voltage test on cores)\n- ความต้านทานของฉนวน\n(Insulation resistance)",
+     "method": "- มอก. 838-2531\n(TIS 838-2531 (1988))",
+     "standards": [
+      {
+       "raw": "มอก. 838-2531 | TIS 838-2531 (1988)",
+       "key": "TIS 838",
+       "family": "TIS 838",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 838",
+     "family": "TIS 838",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7. LV Cables with copper\nconductor, XLPE insulation\nand PVC jacket, for service\ndrop",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Maximum DC resistance of\nconductor at 20°C\n- Electrical tests on completed\ncables: withstand the\nalternating current test\nvoltage of 4.5 kV\n- Minimum insulation\nresistance at 15.6°C",
+     "method": "- PEA Specification No.\nRCBL-032/2563 Rev. No.:\n2",
+     "standards": [
+      {
+       "raw": "PEA Specification No.\nRCBL-032",
+       "key": "PEA RCBL-032",
+       "family": "PEA RCBL-032",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RCBL-032",
+     "family": "PEA RCBL-032",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

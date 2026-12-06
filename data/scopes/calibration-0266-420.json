@@ -1,0 +1,124 @@
+{
+ "id": 420,
+ "type": "calibration",
+ "accreditation_no": "0266",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_65_060/HBxi4GR5BH-date_time20221108_021102.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_65_060/HBxi4GR5BH-date_time20221108_021102.pdf",
+  "sha256": "9a2c7d45fc107168e562cd09b93365dcd7499c04a5feea1aec09f9df0ad1e734",
+  "bytes": 145410
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0010",
+  "accreditation_no": "0266",
+  "issue_no": "2",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มิติ (1. Dimension) 2. การสั่นสะเทือน (2. Vibration)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Dial Gauge\n0 mm to 50 mm\nVibration Meter\nLinearity test\n@ 32 Hz\n10 mm/s to < 20 mm/s\n20 mm/s to < 30 mm/s\n30 mm/s\nFrequency response\n@ 32 Hz to 80 Hz\n10 mm/s",
+     "cmc": "7.0 µm\n0.28 mm/s\n0.46 mm/s\n0.66 mm/s\n0.28 mm/s",
+     "method": "Based on\nJIS B 7503 : 1997\nBased on\nISO 16063-21 : 2003 (E)",
+     "lines": [
+      [
+       "Dial Gauge",
+       "",
+       "Based on"
+      ],
+      [
+       "0 mm to 50 mm",
+       "7.0 µm",
+       "JIS B 7503 : 1997"
+      ],
+      [
+       "Vibration Meter",
+       "",
+       "Based on"
+      ],
+      [
+       "Linearity test",
+       "",
+       "ISO 16063-21 : 2003 (E)"
+      ],
+      [
+       "@ 32 Hz",
+       "",
+       ""
+      ],
+      [
+       "10 mm/s to < 20 mm/s",
+       "0.28 mm/s",
+       ""
+      ],
+      [
+       "20 mm/s to < 30 mm/s",
+       "0.46 mm/s",
+       ""
+      ],
+      [
+       "30 mm/s",
+       "0.66 mm/s",
+       ""
+      ],
+      [
+       "Frequency response",
+       "",
+       ""
+      ],
+      [
+       "@ 32 Hz to 80 Hz",
+       "",
+       ""
+      ],
+      [
+       "10 mm/s",
+       "0.28 mm/s",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7503 : 1997",
+       "key": "JIS B7503",
+       "family": "JIS B7503",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 16063-21 : 2003",
+       "key": "ISO 16063-21",
+       "family": "ISO 16063",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7503",
+     "family": "JIS B7503",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 16063-21",
+     "family": "ISO 16063",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1666 @@
+{
+ "id": 848,
+ "type": "testing",
+ "accreditation_no": "0655",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_202/TZ8R83tRkG-date_time20261116_091137.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_202/TZ8R83tRkG-date_time20261116_091137.pdf",
+  "sha256": "3d84a457fe25a315e33a9f53904844117b2a8783055abb1bcbc40dee8984d91a",
+  "bytes": 369795
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 28,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0084",
+  "accreditation_no": "0655",
+  "issue_no": "3",
+  "valid_from": "30 ตุลาคม พ.ศ. 2569",
+  "valid_to": "17 พฤศจิกายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. สายไฟฟ้าแรงดันสูงหุ้มด้วย\nฉนวนครอสลิงกด์พอลิเอทิลีน\nสำหรับแรงดันไฟฟ้าที่กำหนด\nตั้งแต่ 60 กิโลโวลต์ ถึง 115\nกิโลโวลต์\n(Power cables with XLPE\ninsulated for rated voltage from\n60 kV up to 115 kV)\n2. Power cables rated 2000\nvolts or less for the\ndistribution of electrical\nenergy (Service drop)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบทางไฟฟ้า\n(Electrical tests)\n• ความทนทานไฟฟ้าของสายไฟฟ้า\n(Voltage test)\n• ความทนทานไฟฟ้าของเปลือก\n(Electrical test on oversheath of the\ncable)\n• การปล่อยประจุบางส่วน\n(Partial discharge test)\n- Conductor DC resistance\n- Voltage test\n- Insulation resistance measurement",
+     "method": "- มอก. 2202-2547\n(TIS 2202-2547 (2004))\n• IEC 60885-3 Edition 2.0\n2015-04\n- ANSI/NEMA WC 70-2009/\nICEA S-95-658-2009",
+     "standards": [
+      {
+       "raw": "มอก. 2202-2547 | TIS 2202-2547 (2004)",
+       "key": "TIS 2202",
+       "family": "TIS 2202",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60885-3 Edition 2.0\n2015-04",
+       "key": "IEC 60885-3",
+       "family": "IEC 60885",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ANSI/NEMA WC 70-2009",
+       "key": "ANSI/NEMA WC70",
+       "family": "ANSI/NEMA WC70",
+       "role": "หลัก",
+       "aliases": [
+        "NEMA WC70"
+       ]
+      },
+      {
+       "raw": "ICEA S-95-658-2009",
+       "key": "ICEA S-95-658",
+       "family": "ICEA S-95-658",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2202",
+     "family": "TIS 2202",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60885-3",
+     "family": "IEC 60885",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI/NEMA WC70",
+     "family": "ANSI/NEMA WC70",
+     "role": "หลัก",
+     "aliases": [
+      "NEMA WC70"
+     ]
+    },
+    {
+     "key": "ICEA S-95-658",
+     "family": "ICEA S-95-658",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. สายไฟฟ้าหุ้มฉนวนพอลิไวนิล\nคลอไรด์ แรงดันไฟฟ้าที่\nกำหนดไม่เกิน 450/750\nโวลต์\n(Polyvinyl chloride insulated\ncables of rated voltages up to\nand including 450/750 V)\n- เล่ม 101 สายไฟฟ้ามี\nเปลือกสำหรับงานทั่วไป",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การทดสอบทางไฟฟ้า\n(Electrical tests)\n• ความต้านทานไฟฟ้าของตัวนำ\n(Electrical resistance of conductors)\n• ความทนแรงดันไฟฟ้าของแกน\n(Voltage test on core)\n• ความทนแรงดันไฟฟ้าของ\nสายไฟฟ้า\n(Voltage test carried out on completed\ncable)\n• ความต้านทานของฉนวน\n(Insulation resistance)\n- ข้อกำหนดทางโครงสร้างและขนาด\n(Construction and dimensions)\n• การตรวจสอบส่วนประกอบของ\nโครงสร้าง\n(Check on construction)\n• การวัดความหนาของฉนวน\n(Measurement of insulation thickness)\n• การวัดความหนาของเปลือกหรือ\nเปลือกนอก\n(Measurement of sheath thickness)",
+     "method": "- มอก. 11 เล่ม 101-2559 อ้างถึง\n(TIS 11 Part 101-2559 (2016) refer to)\n• มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n• มอก. 11 เล่ม 1-2553\n(TIS 11 Part 1-2553 (2010))\n• มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 101-2559 | TIS 11 Part 101-2559 (2016)",
+       "key": "TIS 11-101",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 1-2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-101",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. สายไฟฟ้าหุ้มฉนวนพอลิไวนิล\nคลอไรด์ แรงดันไฟฟ้าที่กำหนด\nไม่เกิน 450/750 โวลต์ (Polyvinyl chloride insulated\ncables of rated voltages up to and\nincluding 450/750 V) - เล่ม 101 สายไฟฟ้ามี\nเปลือกสำหรับงานทั่วไป",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "• การวัดมิติเบ็ดเสร็จของสายไฟฟ้า\nและวัดความรี\n(Overall dimension and ovality)\n• การวัดเส้นผ่านศูนย์กลางเบ็ดเสร็จ\nของสายไฟฟ้า\n(Overall dimension)\n- การระบุแกนของสายไฟฟ้า\n- การบรรจุ การทำเครื่องหมายและฉลาก\n• การระบุผู้ทำและรหัสชนิดของ\nสายไฟฟ้า\n• ความต่อเนื่องของเครื่องหมาย\n• ความคงทนของสีและเครื่องหมาย\n• ความชัดเจน\n• การบรรจุ\n- สมบัติทางกลของฉนวนและเปลือก\n(Tests for determining the mechanical\nproperties of insulation and sheath)\n• ความต้านแรงดึงก่อนการเร่งอายุใช้\nงาน\n(Tensile strength and elongation before\nageing)",
+     "method": "- มอก. 11 เล่ม 101-2559 อ้างถึง\n(TIS 11 Part 101-2559 (2016) refer to)\n• มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n• มอก. 11 เล่ม 1-2553\n(TIS 11 Part 1-2553 (2010))\n• มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n• มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 101-2559 | TIS 11 Part 101-2559 (2016)",
+       "key": "TIS 11-101",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 1-2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• ความต้านแรงดึงหลังการเร่งอายุใช้\nงาน\n(Tensile strength and elongation after\nageing)\n• ค่าการสูญเสียของมวล\n(Loss of mass test)\n- การทดสอบความเข้ากันได้\n(Additional ageing test on pieces of completed\ncables)\n- การเปลี่ยนรูปจากแรงกดที่อุณหภูมิสูงของ\nฉนวนและเปลือก\n(Pressure test at high temperature)\n- ความทนต่อการช็อกด้วยความร้อนของ\nฉนวนและเปลือก\n(Heat shock test)\n- การทดสอบความอ่อนตัว\n(Flexing test)\n- การเร่งอายุใช้งานชิ้นทดสอบของแกนที่มี\nตัวนำเดิม\n(Original conductor)",
+     "method": "- มอก. 11 เล่ม 101-2559 อ้างถึง\n(TIS 11 Part 101-2559 (2016) refer to)\n• มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 101-2559 | TIS 11 Part 101-2559 (2016)",
+       "key": "TIS 11-101",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-101",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. สายไฟฟ้าหุ้มฉนวนพอลิไวนิล\nคลอไรด์ แรงดันไฟฟ้าที่กำหนด\nไม่เกิน 450/750 โวลต์\n(Polyvinyl chloride insulated cables\nof rated voltages up to and\nincluding 450/750 V)\n- เล่ม 3 สายไฟฟ้าไม่มี\nเปลือกสำหรับงานติดตั้ง\nยึดกับที่\n(Part 3: Non-sheathed cables\nfor fixed wiring)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- การทดสอบทางไฟฟ้า\n(Electrical tests)\n• ความต้านทานไฟฟ้าของตัวนำ\n(Electrical resistance of conductors)\n• ความทนแรงดันไฟฟ้าของ\nสายไฟฟ้า\n(Voltage test carried out on completed\ncable)\n• ความต้านทานของฉนวน\n(Insulation resistance)\n- ข้อกำหนดทางโครงสร้างและขนาด\n(Construction and dimensions)\n• การตรวจสอบส่วนประกอบของ\nโครงสร้าง\n(Check on construction)\n• การวัดความหนาของฉนวน\n(Measurement of insulation thickness)\n• การวัดเส้นผ่านศูนย์กลางเบ็ดเสร็จ\nของสายไฟฟ้า\n(Overall dimensions)",
+     "method": "- มอก. 11 เล่ม 3-2553 อ้างถึง\n(TIS 11 Part 3-2553 (2010) refer to)\n• มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n• มอก. 11 เล่ม 1-2553\n(TIS 11 Part 1-2553 (2010))\n• มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 3-2553 | TIS 11 Part 3-2553 (2010)",
+       "key": "TIS 11-3",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 1-2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-3",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. สายไฟฟ้าหุ้มฉนวนพอลิไวนิล\nคลอไรด์ แรงดันไฟฟ้าที่กำหนด\nไม่เกิน 450/750 โวลต์ (Polyvinyl chloride insulated cables\nof rated voltages up to and\nincluding 450/750 V) - เล่ม 3 สายไฟฟ้าไม่มี\nเปลือกสำหรับงานติดตั้ง\nยึดกับที่\n(Part 3: Non-sheathed cables\nfor fixed wiring)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- การระบุแกนของสายไฟฟ้า\n- การบรรจุ การทำเครื่องหมายและฉลาก\n• การระบุผู้ทำและรหัสชนิดของ\nสายไฟฟ้า\n• ความต่อเนื่องของเครื่องหมาย\n• ความคงทนของสีและเครื่องหมาย\n• ความชัดเจน\n• การบรรจุ\n- สมบัติทางกลของฉนวน\n(Tests for determining the mechanical\nproperties of insulation)\n• ความต้านแรงดึงก่อนการเร่งอายุ\nใช้งาน\n(Tensile strength and elongation before\nageing)\n• ความต้านแรงดึงหลังการเร่งอายุใช้\nงาน\n(Tensile strength and elongation after\nageing)\n• ค่าการสูญเสียของมวล\n(Loss of mass test)",
+     "method": "- มอก. 11 เล่ม 3-2553 อ้างถึง\n(TIS 11 Part 3-2553 (2010) refer to)\n• มอก. 11 เล่ม 1-2553\n(TIS 11 Part 1-2553 (2010))\n• มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n• มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 3-2553 | TIS 11 Part 3-2553 (2010)",
+       "key": "TIS 11-3",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 1-2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- การเปลี่ยนรูปจากแรงกดที่อุณหภูมิสูง\n(Pressure test at high temperature)\n- ความทนต่อการช็อกด้วยความร้อน\n(Heat shock test)\n- เสถียรภาพทางความร้อน\n(Thermal stability)",
+     "method": "- มอก. 11 เล่ม 3-2553 อ้างถึง\n(TIS 11 Part 3-2553 (2010) refer to)\n• มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 11 เล่ม 3-2553 | TIS 11 Part 3-2553 (2010)",
+       "key": "TIS 11-3",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 11-3",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. สายไฟฟ้าสำหรับวงจรควบคุม",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- การทดสอบทางไฟฟ้า\n(Electrical tests)\n• ความต้านทานไฟฟ้าของตัวนำ\n(Electrical resistance of conductors)\n• ความทนแรงดันไฟฟ้าของ\nสายไฟฟ้า\n(Voltage test carried out on completed\ncable)\n• ความทนทางไฟฟ้าของแกน\n(Voltage test on core)\n• ความต้านทานของฉนวน\n(Insulation resistance)\n- ข้อกำหนดทางโครงสร้างและขนาด\n(Construction and dimensions)\n• การตรวจสอบส่วนประกอบของ\nโครงสร้าง (วัสดุและการทำ)\n(Check on construction)\n• จำนวนเส้นลวด\n(Number of wire)\n• การวัดเส้นผ่านศูนย์กลางของตัวนำ\n(Diameter of conductor)\n• การวัดความยาวเลย์ของตัวนำ\nตีเกลียวและชั้นของเกลียว\n(Lay ratio and direction of lay)",
+     "method": "- มอก. 838-2531 อ้างถึง\n(TIS 838-2531 (1988) refer to)\n• มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n- มอก. 838-2531\n(TIS 838-2531 (1988)",
+     "standards": [
+      {
+       "raw": "มอก. 838-2531 | TIS 838-2531 (1988)",
+       "key": "TIS 838",
+       "family": "TIS 838",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• ทิศทางการตีเกลียวแกน\n(Lay direction of cores)\n• ความยาวเลย์ของการตีเกลียวแกน\n(Lay ratio of cores)\n• ความคงทนของเครื่องหมาย\n(Durability of marking)\n• การวัดความหนาของฉนวน\n(Measurement of insulation thickness)\n• การวัดความหนาของเปลือก\n(Measurement of sheath thickness)\n• การวัดเส้นผ่านศูนย์กลางเบ็ดเสร็จ\nของสายไฟฟ้า\n(Overall dimension)\n- สมบัติทางกลของฉนวนและเปลือก\n(Tests for determining the mechanical\nproperties of insulation and sheath)\n• ความต้านแรงดึงและความยืดก่อน\nการเร่งอายุใช้งาน\n(Tensile strength and elongation before\nageing)",
+     "method": "- มอก. 838-2531\n(TIS 838-2531 (1988)\n- มอก. 838-2531 อ้างถึง\n(TIS 838-2531 (1988) refer to)\n• มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n• มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 838-2531 | TIS 838-2531 (1988)",
+       "key": "TIS 838",
+       "family": "TIS 838",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "• ความต้านแรงดึงและความยืดหลัง\nการเร่งอายุใช้งาน\n(Tensile strength and elongation after\nageing)\n• ค่าการสูญเสียของมวล\n(Loss of mass test)\n- การเปลี่ยนรูปจากแรงกดที่อุณหภูมิสูง\n(Pressure test at high temperature)\n- ความทนต่อการช็อกด้วยความร้อน\n(Heat shock test)\n- การดูดซึมน้ำ\n(Water absorption test)\n- การบรรจุ\n(Packaging)\n- เครื่องหมายและฉลาก\n(Marking and label)",
+     "method": "- มอก. 838-2531 อ้างถึง\n(TIS 838-2531 (1988) refer to)\n• มอก. 11 เล่ม 2-2553\n(TIS 11 Part 2-2553 (2010))\n- มอก. 838-2531\n(TIS 838-2531 (1988)",
+     "standards": [
+      {
+       "raw": "มอก. 838-2531 | TIS 838-2531 (1988)",
+       "key": "TIS 838",
+       "family": "TIS 838",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2-2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 838",
+     "family": "TIS 838",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. สายไฟฟ้าสำหรับระบบเซลล์\nแสงอาทิตย์ที่มีแรงดันไฟฟ้าที่\nกำหนด 1.5 kV ไฟฟ้า\nกระแสตรง\n(Electric cables for photovoltaic\nsystems with a voltage rating of 1.5\nkV DC)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- Electrical tests\n• Measurement of the\nresistance of conductors\n• Voltage test on completed\ncable with AC or DC\n• Check for absence of faults\non the insulation (or on\ncompleted cable)\n• Measurement of insulation\nresistance\n- Cables at 20°C\n- Cables at 90°C\n• Long term resistance of\ninsulation to DC\n• Surface resistance of sheath",
+     "method": "- มอก. 62930-2564\n(TIS 62930-2564 (2021))\n- IEC 62930 Edition 1.0 2017-12\nอ้างถึง\n(Refer to)\n• IEC 60228 Edition 4.0\n2023-12\n• IEC 60245-2:1994/\nAMD2:1997-12\n• IEC 62230 Edition 1.0\n2006-05\n• IEC 60227-2 Edition 2.1\n2003-04\n• IEC 62821-2 Edition 1.0\n2015-02",
+     "standards": [
+      {
+       "raw": "มอก. 62930-2564 | TIS 62930-2564 (2021)",
+       "key": "TIS 62930",
+       "family": "TIS 62930",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62930 Edition 1.0 2017-12",
+       "key": "IEC 62930",
+       "family": "IEC 62930",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60228 Edition 4.0\n2023-12",
+       "key": "IEC 60228",
+       "family": "IEC 60228",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60245-2:1994/\nAMD2:1997-12",
+       "key": "IEC 60245-2",
+       "family": "IEC 60245",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62230 Edition 1.0\n2006-05",
+       "key": "IEC 62230",
+       "family": "IEC 62230",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60227-2 Edition 2.1\n2003-04",
+       "key": "IEC 60227-2",
+       "family": "IEC 60227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62821-2 Edition 1.0\n2015-02",
+       "key": "IEC 62821-2",
+       "family": "IEC 62821",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 62930",
+     "family": "TIS 62930",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62930",
+     "family": "IEC 62930",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60228",
+     "family": "IEC 60228",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60245-2",
+     "family": "IEC 60245",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62230",
+     "family": "IEC 62230",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60227-2",
+     "family": "IEC 60227",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62821-2",
+     "family": "IEC 62821",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. สายไฟฟ้าสำหรับระบบเซลล์\nแสงอาทิตย์ที่มีแรงดันไฟฟ้าที่\nกำหนด 1.5 kV ไฟฟ้า\nกระแสตรง (Electric cables for photovoltaic\nsystems with a voltage rating of 1.5\nkV DC)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- Constructional and dimension tests\n• Construction of conductor\n• Insulation thickness\n• Sheath thickness\n• Ovality\n• Checking continuity of tin\n• Sheath colour\n• Sheath marking\n• Insulation material\n• Sheath material\n- Compatibility test\n- Dynamic penetration test",
+     "method": "- มอก. 62930-2564\n(TIS 62930-2564 (2021))\n- IEC 62930 Edition 1.0 2017-12\nอ้างถึง\n(Refer to)\n• IEC 60228 Edition 4.0\n2023-12\n• IEC 60245-2:1994/\nAMD2:1997-12\n• IEC 62930 Edition 1.0\n2017-12\n• IEC 60811-401 Edition\n1.0 2017-07\n• IEC 62930 Edition 1.0\n2017-12",
+     "standards": [
+      {
+       "raw": "มอก. 62930-2564 | TIS 62930-2564 (2021)",
+       "key": "TIS 62930",
+       "family": "TIS 62930",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62930 Edition 1.0 2017-12 | IEC 62930 Edition 1.0\n2017-12",
+       "key": "IEC 62930",
+       "family": "IEC 62930",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60228 Edition 4.0\n2023-12",
+       "key": "IEC 60228",
+       "family": "IEC 60228",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60245-2:1994/\nAMD2:1997-12",
+       "key": "IEC 60245-2",
+       "family": "IEC 60245",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-401 Edition\n1.0 2017-07",
+       "key": "IEC 60811-401",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Shrinkage test on sheath\n- Mechanical characteristics\n(Insulation and sheath material)\n• Properties before ageing\n• Properties after ageing in\noven\n• Hot set test\n• Thermal endurance",
+     "method": "- มอก. 62930-2564\n(TIS 62930-2564 (2021))\n- IEC 62930 Edition 1.0 2017-12\nอ้างถึง\n(Refer to)\n• IEC 60811-503 Edition\n1.1 2023-11\n• IEC 60811-501 Edition\n1.2 2023-11\n• IEC 60811-401 Edition\n1.0 2017-07\n• IEC 60811-507 Edition\n1.0 2012-03\n• IEC 60216-1 Edition 6.0\n2013-03\n• IEC 60216-2 Edition 4.0\n2005-08",
+     "standards": [
+      {
+       "raw": "มอก. 62930-2564 | TIS 62930-2564 (2021)",
+       "key": "TIS 62930",
+       "family": "TIS 62930",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62930 Edition 1.0 2017-12",
+       "key": "IEC 62930",
+       "family": "IEC 62930",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-503 Edition\n1.1 2023-11",
+       "key": "IEC 60811-503",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-501 Edition\n1.2 2023-11",
+       "key": "IEC 60811-501",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-401 Edition\n1.0 2017-07",
+       "key": "IEC 60811-401",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-507 Edition\n1.0 2012-03",
+       "key": "IEC 60811-507",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60216-1 Edition 6.0\n2013-03",
+       "key": "IEC 60216-1",
+       "family": "IEC 60216",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60216-2 Edition 4.0\n2005-08",
+       "key": "IEC 60216-2",
+       "family": "IEC 60216",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 62930",
+     "family": "TIS 62930",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62930",
+     "family": "IEC 62930",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60228",
+     "family": "IEC 60228",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60245-2",
+     "family": "IEC 60245",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-401",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-503",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-501",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-507",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60216-1",
+     "family": "IEC 60216",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60216-2",
+     "family": "IEC 60216",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7. Electric cables - Low\nvoltage energy cables of\nrated voltages up to and\nincluding 450/750 V (U0/U)\n- Part 3-41: Cables with\nspecial fire performance\n- Single core non-\nsheathed cables with\nhalogen-free crosslinked\ninsulation, and low\nemission of smoke",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- Electrical tests\n• Resistance of conductors\n• Voltage test\n• Insulation resistance at 90°C\n• Absence of faults in\ninsulation\n- Constructional and dimensional\ntests\n• Checking of compliance with\nconstructional provisions\n• Measurement of thickness of\ninsulation\n• Measurement of overall\ndiameter\n- Insulation material tests (Type EI5)\n• Properties before ageing\n• Properties after ageing in air oven\n• Hot set test\n• Pressure test at high\ntemperature\n- Core identification\n- Marking",
+     "method": "- BS EN 50525-3-41:2011\nrefer to\n• BS EN 50395:\n2005+A1:2011\n• BS EN 50525-1:2011\n• BS EN 50396:\n2005+A1:2011\n• BS EN 50363-5:\n2005+A1:2011\n• BS EN 50525-1:2011",
+     "standards": [
+      {
+       "raw": "BS EN 50525-3-41:2011",
+       "key": "BS EN 50525-3-41",
+       "family": "BS EN 50525",
+       "role": "หลัก",
+       "aliases": [
+        "EN 50525-3-41"
+       ]
+      },
+      {
+       "raw": "BS EN 50395:\n2005+A1:2011",
+       "key": "BS EN 50395",
+       "family": "BS EN 50395",
+       "role": "หลัก",
+       "aliases": [
+        "EN 50395"
+       ]
+      },
+      {
+       "raw": "BS EN 50525-1:2011",
+       "key": "BS EN 50525-1",
+       "family": "BS EN 50525",
+       "role": "หลัก",
+       "aliases": [
+        "EN 50525-1"
+       ]
+      },
+      {
+       "raw": "BS EN 50396:\n2005+A1:2011",
+       "key": "BS EN 50396",
+       "family": "BS EN 50396",
+       "role": "หลัก",
+       "aliases": [
+        "EN 50396"
+       ]
+      },
+      {
+       "raw": "BS EN 50363-5:\n2005+A1:2011",
+       "key": "BS EN 50363-5",
+       "family": "BS EN 50363",
+       "role": "หลัก",
+       "aliases": [
+        "EN 50363-5"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 50525-3-41",
+     "family": "BS EN 50525",
+     "role": "หลัก",
+     "aliases": [
+      "EN 50525-3-41"
+     ]
+    },
+    {
+     "key": "BS EN 50395",
+     "family": "BS EN 50395",
+     "role": "หลัก",
+     "aliases": [
+      "EN 50395"
+     ]
+    },
+    {
+     "key": "BS EN 50525-1",
+     "family": "BS EN 50525",
+     "role": "หลัก",
+     "aliases": [
+      "EN 50525-1"
+     ]
+    },
+    {
+     "key": "BS EN 50396",
+     "family": "BS EN 50396",
+     "role": "หลัก",
+     "aliases": [
+      "EN 50396"
+     ]
+    },
+    {
+     "key": "BS EN 50363-5",
+     "family": "BS EN 50363",
+     "role": "หลัก",
+     "aliases": [
+      "EN 50363-5"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8. สายไฟฟ้าแรงดันสูงหุ้มฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่\n1 kV ถึงไม่เกิน 30 kV\n(Power cables with extruded\ninsulation and their accessories for\nrated voltages from 1 kV (Um\n=1,2 kV) up to 30 kV (Um =36 kV))\n- เล่ม 1 สายไฟฟ้าใช้กับ\nแรงดันไฟฟ้าที่กำหนด\n1 kV และ 3 kV\n(Part 1 : Cables for rated\nvoltages of 1 kV (Um =1,2 kV)\nand 3 kV (Um = 3,6 kV))",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "- Electrical tests\n• AC voltage test\n• Spark test\n• Electrical resistance of\nconductors\n• Insulation resistance\nmeasurement at ambient\ntemperature\n• Insulation resistance\nmeasurement at maximum\nconductor temperature\n• Voltage test for 4 h",
+     "method": "- มอก. 2143 เล่ม 1-2567\n(TIS 2143 Part 1-2567 (2024))\n- IEC 60502-1 Edition 3.0\n2021-02\nอ้างถึง\n(Refer to)\n• IEC 62230 Edition 1.0\n2006-05\n• IEC 60228 Edition 4.0\n2023-12\n- IEC 60502-1 Edition 3.0\n2021-02",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 1-2567 | TIS 2143 Part 1-2567 (2024)",
+       "key": "TIS 2143-1",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-1 Edition 3.0\n2021-02",
+       "key": "IEC 60502-1",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62230 Edition 1.0\n2006-05",
+       "key": "IEC 62230",
+       "family": "IEC 62230",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60228 Edition 4.0\n2023-12",
+       "key": "IEC 60228",
+       "family": "IEC 60228",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2143-1",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60502-1",
+     "family": "IEC 60502",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62230",
+     "family": "IEC 62230",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60228",
+     "family": "IEC 60228",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8. สายไฟฟ้าแรงดันสูงหุ้มฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่\n1 kV ถึงไม่เกิน 30 kV (Power cables with extruded\ninsulation and their accessories for\nrated voltages from 1 kV (Um\n=1,2 kV) up to 30 kV (Um =36 kV)) - เล่ม 1 สายไฟฟ้าใช้กับ\nแรงดันไฟฟ้าที่กำหนด\n1 kV และ 3 kV\n(Part 1 : Cables for rated\nvoltages of 1 kV (Um =1,2 kV)\nand 3 kV (Um = 3,6 kV))",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "- Conductor examination\n- Check of dimensions\n• Measurement of thickness of\ninsulation and of non-\nmetallic sheaths\n(Including extruded separation sheaths,\nbut excluding inner extruded\ncoverings)\n• Measurement of thickness of\nlead sheath\n• Measurement of armour\nwires and tapes\n• Measurement of external\ndiameter\n- Marking",
+     "method": "- มอก. 2143 เล่ม 1-2567\n(TIS 2143 Part 1-2567 (2024))\n- IEC 60502-1 Edition 3.0\n2021-02\nอ้างถึง\n(Refer to)\n• IEC 60228 Edition 4.0\n2023-12\n• IEC 60811-201 Edition\n1.2 2023-11\n• IEC 60811-202 Edition\n1.2 2023-11\n• IEC 60811-203 Edition\n1.0 2012-03\n- IEC 60502-1 Edition 3.0 2021-\n02",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 1-2567 | TIS 2143 Part 1-2567 (2024)",
+       "key": "TIS 2143-1",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-1 Edition 3.0\n2021-02 | IEC 60502-1 Edition 3.0 2021",
+       "key": "IEC 60502-1",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60228 Edition 4.0\n2023-12",
+       "key": "IEC 60228",
+       "family": "IEC 60228",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-201 Edition\n1.2 2023-11",
+       "key": "IEC 60811-201",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-202 Edition\n1.2 2023-11",
+       "key": "IEC 60811-202",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-203 Edition\n1.0 2012-03",
+       "key": "IEC 60811-203",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- Hot set test for EPR, HEPR and\nXLPE insulation and elastomeric\nsheaths\n- Mechanical characteristics\n• Tests for determining the\nmechanical properties of\ninsulation before and after\nageing\n• Tests for determining the\nmechanical properties of\nnon-metallic sheaths before\nand after ageing\n• After ageing with copper\nconductor followed by the\ntensile test\n• Additional ageing test on\npieces of completed cables",
+     "method": "- มอก. 2143 เล่ม 1-2567\n(TIS 2143 Part 1-2567 (2024))\n- IEC 60502-1 Edition 3.0\n2021-02\nอ้างถึง\n(Refer to)\n• IEC 60811-507 Edition\n1.0 2012-03\n• IEC 60811-401 Edition\n1.0 2017-07\n• IEC 60811-501 Edition\n1.2 2023-11",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 1-2567 | TIS 2143 Part 1-2567 (2024)",
+       "key": "TIS 2143-1",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-1 Edition 3.0\n2021-02",
+       "key": "IEC 60502-1",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-507 Edition\n1.0 2012-03",
+       "key": "IEC 60811-507",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-401 Edition\n1.0 2017-07",
+       "key": "IEC 60811-401",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-501 Edition\n1.2 2023-11",
+       "key": "IEC 60811-501",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Particular characteristics\n• Water absorption test on\ninsulation\n• Water absorption test for\nhalogen free oversheaths\n• Loss of mass test on PVC\nsheaths of type ST2\n• Shrinkage test for XLPE\ninsulation\n• Shrinkage test for PE\noversheaths\n• Pressure test at high\ntemperature on insulation\nand non-metallic sheaths",
+     "method": "- มอก. 2143 เล่ม 1-2567\n(TIS 2143 Part 1-2567 (2024))\n- IEC 60502-1 Edition 3.0\n2021-02\nอ้างถึง\n(Refer to)\n• IEC 60811-402 Edition 1.0\n2012-03\n• IEC 60811-409 Edition 1.0\n2012-03\n• IEC 60811-502 Edition 1.0\n2012-03\n• IEC 60811-503 Edition 1.1\n2023-11\n• IEC 60811-508 Edition 1.2\n2023-11",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 1-2567 | TIS 2143 Part 1-2567 (2024)",
+       "key": "TIS 2143-1",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-1 Edition 3.0\n2021-02",
+       "key": "IEC 60502-1",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-402 Edition 1.0\n2012-03",
+       "key": "IEC 60811-402",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-409 Edition 1.0\n2012-03",
+       "key": "IEC 60811-409",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-502 Edition 1.0\n2012-03",
+       "key": "IEC 60811-502",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-503 Edition 1.1\n2023-11",
+       "key": "IEC 60811-503",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-508 Edition 1.2\n2023-11",
+       "key": "IEC 60811-508",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Particular characteristics\n• Test for resistance of PVC\ninsulation and sheaths to\ncracking (heat shock test)\n• Measurement of carbon\nblack content of black PE\noversheaths",
+     "method": "- มอก. 2143 เล่ม 1-2567\n(TIS 2143 Part 1-2567 (2024))\n- IEC 60502-1 Edition 3.0\n2021-02\nอ้างถึง\n(Refer to)\n• IEC 60811-509 Edition 1.0\n2017-07\n• IEC 60811-605 Edition 1.0\n2012- 03",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 1-2567 | TIS 2143 Part 1-2567 (2024)",
+       "key": "TIS 2143-1",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-1 Edition 3.0\n2021-02",
+       "key": "IEC 60502-1",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-509 Edition 1.0\n2017-07",
+       "key": "IEC 60811-509",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-605 Edition 1.0\n2012",
+       "key": "IEC 60811-605",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2143-1",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60502-1",
+     "family": "IEC 60502",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60228",
+     "family": "IEC 60228",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-201",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-202",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-203",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-507",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-401",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-501",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-402",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-409",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-502",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-503",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-508",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-509",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-605",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "9. สายไฟฟ้าแรงดันสูงหุ้มฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่\n1 kV ถึงไม่เกิน 30 kV\n(Power cables with extruded\ninsulation and their accessories for\nrated voltages from 1 kV (Um =1,2\nkV) up to 30 kV (Um =36 kV))\n- เล่ม 2 สายไฟฟ้าใช้กับ\nแรงดันไฟฟ้าที่กำหนด\nตั้งแต่ 6 kV ถึงไม่เกิน\n30 kV (Part 2 : Cables for\nrated voltages from 6 kV (Um\n=7,2 kV) up to 30 kV (Um =\n36 kV))",
+   "page": 20,
+   "rows": [
+    {
+     "page": 20,
+     "parameter": "- Electrical tests\n• Voltage test\n• Voltage test for 4 h\n• Insulation resistance\nmeasurement at ambient\ntemperature\n• Insulation resistance\nmeasurement at maximum\nconductor temperature\n• Electrical resistance of\nconductors\n• Partial discharge test\n• Electrical test on oversheath\nof the cable\n- Conductor examination",
+     "method": "- มอก. 2143 เล่ม 2-2567\n(TIS 2143 Part 2-2567 (2024))\n- IEC 60502-2 Edition 3.0\n2014-02\n- IEC 60502-2 Edition 3.1\n2024-05\nอ้างถึง\n(Refers to)\n• IEC 60228 Edition 4.0\n2023-12\n• IEC 60885-3 Edition 2.0\n2015-04\n• IEC 60229 Edition 3.0\n2007-10\n• IEC 60228 Edition 4.0\n2023-12",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 2-2567 | TIS 2143 Part 2-2567 (2024)",
+       "key": "TIS 2143-2",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-2 Edition 3.0\n2014-02 | IEC 60502-2 Edition 3.1\n2024-05",
+       "key": "IEC 60502-2",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60228 Edition 4.0\n2023-12",
+       "key": "IEC 60228",
+       "family": "IEC 60228",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60885-3 Edition 2.0\n2015-04",
+       "key": "IEC 60885-3",
+       "family": "IEC 60885",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60229 Edition 3.0\n2007-10",
+       "key": "IEC 60229",
+       "family": "IEC 60229",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2143-2",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60502-2",
+     "family": "IEC 60502",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60228",
+     "family": "IEC 60228",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60885-3",
+     "family": "IEC 60885",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60229",
+     "family": "IEC 60229",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "9. สายไฟฟ้าแรงดันสูงหุ้มฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่\n1 kV ถึงไม่เกิน 30 kV (Power cables with extruded\ninsulation and their accessories for\nrated voltages from 1 kV (Um =1,2\nkV) up to 30 kV (Um =36 kV)) - เล่ม 2 สายไฟฟ้าใช้กับ\nแรงดันไฟฟ้าที่กำหนด\nตั้งแต่ 6 kV ถึงไม่เกิน\n30 kV (Part 2 : Cables for\nrated voltages from 6 kV (Um\n=7,2 kV) up to 30 kV (Um =\n36 kV))",
+   "page": 21,
+   "rows": [
+    {
+     "page": 21,
+     "parameter": "- Check of dimensions\n• Measurement of thickness of\ninsulation and of non-\nmetallic sheaths\n(Including extruded separation sheaths,\nbut excluding inner extruded\ncoverings)\n• Measurement of thickness of\nlead sheath\n• Measurement of armour\nwires and tapes\n• Measurement of external\ndiameter\n- Marking\n- Hot set test for EPR, HEPR and\nXLPE insulation and elastomeric\nsheaths",
+     "method": "- มอก. 2143 เล่ม 2-2567\n(TIS 2143 Part 2-2567 (2024))\n- IEC 60502-2 Edition 3.0\n2014-02\n- IEC 60502-2 Edition 3.1\n2024-05\nอ้างถึง\n(Refers to)\n• IEC 60811-201 Edition\n1.2 2023-11\n• IEC 60811-202 Edition\n1.2 2023-11\n• IEC 60811-203 Edition\n1.0 2012-03\n- IEC 60502-2 Edition 3.0\n2014-02\n- IEC 60502-2 Edition 3.1\n2024-05\n• IEC 60811-507 Edition\n1.0 2012-03",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 2-2567 | TIS 2143 Part 2-2567 (2024)",
+       "key": "TIS 2143-2",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-2 Edition 3.0\n2014-02 | IEC 60502-2 Edition 3.1\n2024-05",
+       "key": "IEC 60502-2",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-201 Edition\n1.2 2023-11",
+       "key": "IEC 60811-201",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-202 Edition\n1.2 2023-11",
+       "key": "IEC 60811-202",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-203 Edition\n1.0 2012-03",
+       "key": "IEC 60811-203",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-507 Edition\n1.0 2012-03",
+       "key": "IEC 60811-507",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "- Mechanical characteristics\n• Tests for determining the\nmechanical properties of\ninsulation before and after\nageing\n• Tests for determining the\nmechanical properties of\nnon-metallic sheaths before\nand after ageing\n• Additional ageing test on\npieces of completed cables\n- Particular characteristics\n• Water absorption test on\ninsulation\n• Thermal stability test for PVC\ninsulation",
+     "method": "- มอก. 2143 เล่ม 2-2567\n(TIS 2143 Part 2-2567 (2024))\n- IEC 60502-2 Edition 3.0\n2014-02\n- IEC 60502-2 Edition 3.1\n2024-05\nอ้างถึง\n(Refers to)\n• IEC 60811-401 Edition\n1.0 2017-07\n• IEC 60811-501 Edition\n1.2 2023-11\n• IEC 60811-402 Edition 1.0\n2012-03\n• IEC 60811-405 Edition 1.0\n2012-03",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 2-2567 | TIS 2143 Part 2-2567 (2024)",
+       "key": "TIS 2143-2",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-2 Edition 3.0\n2014-02 | IEC 60502-2 Edition 3.1\n2024-05",
+       "key": "IEC 60502-2",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-401 Edition\n1.0 2017-07",
+       "key": "IEC 60811-401",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-501 Edition\n1.2 2023-11",
+       "key": "IEC 60811-501",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-402 Edition 1.0\n2012-03",
+       "key": "IEC 60811-402",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-405 Edition 1.0\n2012-03",
+       "key": "IEC 60811-405",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- Particular characteristics\n• Loss of mass test on PVC\nsheaths of type ST2\n• Shrinkage test for XLPE\ninsulation\n• Shrinkage test for PE\noversheaths\n• Pressure test at high\ntemperature on insulation\nand non-metallic sheaths\n• Test for resistance of PVC\ninsulation and sheaths to\ncracking (Heat shock test)",
+     "method": "- มอก. 2143 เล่ม 2-2567\n(TIS 2143 Part 2-2567 (2024))\n- IEC 60502-2 Edition 3.0\n2014-02\n- IEC 60502-2 Edition 3.1\n2024-05\nอ้างถึง\n(Refers to)\n• IEC 60811-409 Edition 1.0\n2012-03\n• IEC 60811-502 Edition 1.0\n2012-03\n• IEC 60811-503 Edition 1.1\n2023-11\n• IEC 60811-508 Edition 1.2\n2023-11\n• IEC 60811-509 Edition 1.0\n2017-07",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 2-2567 | TIS 2143 Part 2-2567 (2024)",
+       "key": "TIS 2143-2",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-2 Edition 3.0\n2014-02 | IEC 60502-2 Edition 3.1\n2024-05",
+       "key": "IEC 60502-2",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-409 Edition 1.0\n2012-03",
+       "key": "IEC 60811-409",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-502 Edition 1.0\n2012-03",
+       "key": "IEC 60811-502",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-503 Edition 1.1\n2023-11",
+       "key": "IEC 60811-503",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-508 Edition 1.2\n2023-11",
+       "key": "IEC 60811-508",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-509 Edition 1.0\n2017-07",
+       "key": "IEC 60811-509",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "- Particular characteristics\n• Strippability test for insulation\nscreen\n• Measurement of carbon\nblack content of black PE\noversheaths",
+     "method": "- มอก. 2143 เล่ม 2-2567\n(TIS 2143 Part 2-2567 (2024))\n- IEC 60502-2 Edition 3.0\n2014-02\n- IEC 60502-2 Edition 3.1\n2024-05\nอ้างถึง\n(Refer to)\n• IEC 60811-605 Edition 1.0\n2012-03",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 2-2567 | TIS 2143 Part 2-2567 (2024)",
+       "key": "TIS 2143-2",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60502-2 Edition 3.0\n2014-02 | IEC 60502-2 Edition 3.1\n2024-05",
+       "key": "IEC 60502-2",
+       "family": "IEC 60502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-605 Edition 1.0\n2012-03",
+       "key": "IEC 60811-605",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2143-2",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60502-2",
+     "family": "IEC 60502",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-201",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-202",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-203",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-507",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-401",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-501",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-402",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-405",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-409",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-502",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-503",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-508",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-509",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-605",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "10. สายไฟฟ้าแรงดันสูงหุ้มด้วย\nฉนวนและอุปกรณ์ส่วนควบใช้\nกับแรงดันไฟฟ้าที่กำหนด\nมากกว่า 30 kV ถึงไม่เกิน 150\nkV\n(Power cables with extruded\ninsulation and their accessories for\nrated voltages above 30 kV (Um =\n36 kV) up to 150 kV (Um = 170\nkV))",
+   "page": 25,
+   "rows": [
+    {
+     "page": 25,
+     "parameter": "- Electrical tests\n• Voltage test\n• Measurement of capacitance\n• Partial discharge test\n• Electrical test on oversheath\nof the cable\n• Measurement of electrical\nresistance of conductor and\nof metal screen\n- Conductor examination\n- Hot set test for EPR, HEPR and\nXLPE insulation",
+     "method": "- มอก. 2144-2567\n(TIS 2144-2567 (2024))\n- IEC 60840 Edition 5.1 2023-06\nอ้างถึง\n(Refer to)\n• IEC 60885-3 Edition 2.0\n2015-04\n• IEC 60229 Edition 3.0\n2007-10\n• IEC 60228 Edition 4.0\n2023-12\n• IEC 60287-1-1 Edition 2.0\n2014-11\n• IEC 60228 Edition 4.0\n2023-12\n• IEC 60811-507 Edition\n1.0 2012-03",
+     "standards": [
+      {
+       "raw": "มอก. 2144-2567 | TIS 2144-2567 (2024)",
+       "key": "TIS 2144",
+       "family": "TIS 2144",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60840 Edition 5.1 2023-06",
+       "key": "IEC 60840",
+       "family": "IEC 60840",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60885-3 Edition 2.0\n2015-04",
+       "key": "IEC 60885-3",
+       "family": "IEC 60885",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60229 Edition 3.0\n2007-10",
+       "key": "IEC 60229",
+       "family": "IEC 60229",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60228 Edition 4.0\n2023-12",
+       "key": "IEC 60228",
+       "family": "IEC 60228",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60287-1-1 Edition 2.0\n2014-11",
+       "key": "IEC 60287-1-1",
+       "family": "IEC 60287",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-507 Edition\n1.0 2012-03",
+       "key": "IEC 60811-507",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2144",
+     "family": "TIS 2144",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60840",
+     "family": "IEC 60840",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60885-3",
+     "family": "IEC 60885",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60229",
+     "family": "IEC 60229",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60228",
+     "family": "IEC 60228",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60287-1-1",
+     "family": "IEC 60287",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-507",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "10. สายไฟฟ้าแรงดันสูงหุ้มด้วย\nฉนวนและอุปกรณ์ส่วนควบใช้\nกับแรงดันไฟฟ้าที่กำหนด\nมากกว่า 30 kV ถึงไม่เกิน 150\nkV (Power cables with extruded\ninsulation and their accessories for\nrated voltages above 30 kV (Um =\n36 kV) up to 150 kV (Um = 170\nkV))",
+   "page": 26,
+   "rows": [
+    {
+     "page": 26,
+     "parameter": "- Check of dimensions\n• Check of cable construction\n• Measurement of thickness of\ninsulation and oversheath\n• Measurement of thickness of\nmetal sheath\n• Measurement of diameter\n- Mechanical characteristics\n• Tests for determining the\nmechanical properties of\ninsulation before and after\nageing\n• Tests for determining the\nmechanical properties of\noversheaths before and after\nageing\n• Ageing tests on pieces of\ncomplete cable to check\ncompatibility of materials",
+     "method": "- มอก. 2144-2567\n(TIS 2144-2567 (2024))\n- IEC 60840 Edition 5.1 2023-06\nอ้างถึง\n(Refer to)\n• IEC 60811-201 Edition\n1.2 2023-11\n• IEC 60811-202 Edition\n1.2 2023-11\n• IEC 60811-203 Edition\n1.0 2012-03\n• IEC 60811-401 Edition 1.0\n2017-07\n• IEC 60811-501 Edition 1.2\n2023-11",
+     "standards": [
+      {
+       "raw": "มอก. 2144-2567 | TIS 2144-2567 (2024)",
+       "key": "TIS 2144",
+       "family": "TIS 2144",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60840 Edition 5.1 2023-06",
+       "key": "IEC 60840",
+       "family": "IEC 60840",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-201 Edition\n1.2 2023-11",
+       "key": "IEC 60811-201",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-202 Edition\n1.2 2023-11",
+       "key": "IEC 60811-202",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-203 Edition\n1.0 2012-03",
+       "key": "IEC 60811-203",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-401 Edition 1.0\n2017-07",
+       "key": "IEC 60811-401",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-501 Edition 1.2\n2023-11",
+       "key": "IEC 60811-501",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "- Particular characteristics\n• Loss of mass test on PVC\noversheaths of type ST2\n• Shrinkage test for PE, HDPE\nand XLPE insulations\n• Shrinkage test for PE\noversheaths (ST3, ST7) and\nLSHF oversheaths (ST12)\n• Pressure test at high\ntemperature for oversheaths\n• Heat shock test for PVC\noversheaths (ST1 and ST2)",
+     "method": "- มอก. 2144-2567\n(TIS 2144-2567 (2024))\n- IEC 60840 Edition 5.1 2023-06\nอ้างถึง\n(Refer to)\n• IEC 60811-409 Edition 1.0\n2012-03\n• IEC 60811-502 Edition 1.0\n2012-03\n• IEC 60811-503 Edition 1.1\n2023-11\n• IEC 60811-508 Edition 1.2\n2023-11\n• IEC 60811-509 Edition 1.0\n2017-07",
+     "standards": [
+      {
+       "raw": "มอก. 2144-2567 | TIS 2144-2567 (2024)",
+       "key": "TIS 2144",
+       "family": "TIS 2144",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60840 Edition 5.1 2023-06",
+       "key": "IEC 60840",
+       "family": "IEC 60840",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-409 Edition 1.0\n2012-03",
+       "key": "IEC 60811-409",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-502 Edition 1.0\n2012-03",
+       "key": "IEC 60811-502",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-503 Edition 1.1\n2023-11",
+       "key": "IEC 60811-503",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-508 Edition 1.2\n2023-11",
+       "key": "IEC 60811-508",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-509 Edition 1.0\n2017-07",
+       "key": "IEC 60811-509",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 28,
+     "parameter": "- Particular characteristics\n• Tests on components of\ncables with a longitudinally\napplied metal tape or foil,\nbonded to the oversheath\n• Measurement of carbon\nblack content for black PE\noversheaths (ST3 and ST7)",
+     "method": "- มอก. 2144-2567\n(TIS 2144-2567 (2024))\n- IEC 60840 Edition 5.1 2023-06\nอ้างถึง\n(Refer to)\n• IEC 60811-605 Edition 1.0\n2012-03",
+     "standards": [
+      {
+       "raw": "มอก. 2144-2567 | TIS 2144-2567 (2024)",
+       "key": "TIS 2144",
+       "family": "TIS 2144",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60840 Edition 5.1 2023-06",
+       "key": "IEC 60840",
+       "family": "IEC 60840",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60811-605 Edition 1.0\n2012-03",
+       "key": "IEC 60811-605",
+       "family": "IEC 60811",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2144",
+     "family": "TIS 2144",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60840",
+     "family": "IEC 60840",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-201",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-202",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-203",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-401",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-501",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-409",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-502",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-503",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-508",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-509",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60811-605",
+     "family": "IEC 60811",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

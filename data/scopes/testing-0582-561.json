@@ -1,0 +1,206 @@
+{
+ "id": 561,
+ "type": "testing",
+ "accreditation_no": "0582",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_001/MultrpYvTk-date_time20240806_020829.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_001/MultrpYvTk-date_time20240806_020829.pdf",
+  "sha256": "8b21c90d7ba17f2c05ce9b4a30c856b91af77a80972f1ba95ee24956b9c07bd3",
+  "bytes": 106443
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0133",
+  "accreditation_no": "0582",
+  "issue_no": "2",
+  "valid_from": "26 กรกฎาคม พ.ศ. 2567",
+  "valid_to": "23 กุมภาพันธ์ พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1.Dry-set cement mortar\n(Tile adhesive)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Shear strength\nexcept freeze-thaw condition\n− Open time\n− Sag resistance",
+     "method": "−ANSI A118.1-2019\n−ANSI A118.4-2019\n−ANSI A118.15-2019",
+     "standards": [
+      {
+       "raw": "ANSI A118.1-2019",
+       "key": "ANSI A118.1",
+       "family": "ANSI A118",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ANSI A118.4-2019",
+       "key": "ANSI A118.4",
+       "family": "ANSI A118",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ANSI A118.15-2019",
+       "key": "ANSI A118.15",
+       "family": "ANSI A118",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ANSI A118.1",
+     "family": "ANSI A118",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI A118.4",
+     "family": "ANSI A118",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI A118.15",
+     "family": "ANSI A118",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2.Ceramic tile - adhesives",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Tensile adhesion strength\n− Open time: Tensile adhesion\nstrength\n− Slip testing",
+     "method": "−ISO13007-2:2013(E)\n−BS EN12004-2:2017(E)\n−มอก. 3533 เล่ม 1-2565\n(TIS 3533 Part 1-2565 (2022))",
+     "standards": [
+      {
+       "raw": "ISO13007-2:2013",
+       "key": "ISO 13007-2",
+       "family": "ISO 13007",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN12004-2:2017",
+       "key": "BS EN 12004-2",
+       "family": "BS EN 12004",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12004-2"
+       ]
+      },
+      {
+       "raw": "มอก. 3533 เล่ม 1-2565 | TIS 3533 Part 1-2565 (2022)",
+       "key": "TIS 3533-1",
+       "family": "TIS 3533",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 13007-2",
+     "family": "ISO 13007",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 12004-2",
+     "family": "BS EN 12004",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12004-2"
+     ]
+    },
+    {
+     "key": "TIS 3533-1",
+     "family": "TIS 3533",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3.Ceramic tile – Cement\ngrout",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Linear Shrinkage\n− Water Absorption\n− Compressive Strength\n− Tensile Strength\n− Flexural Strength",
+     "method": "−ANSI A118.6:2019\n−มอก. 2892-2563\n(TIS 2892-2563 (2020))\n−ANSI A118.7:2019",
+     "standards": [
+      {
+       "raw": "ANSI A118.6:2019",
+       "key": "ANSI A118.6",
+       "family": "ANSI A118",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2892-2563 | TIS 2892-2563 (2020)",
+       "key": "TIS 2892",
+       "family": "TIS 2892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ANSI A118.7:2019",
+       "key": "ANSI A118.7",
+       "family": "ANSI A118",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ANSI A118.6",
+     "family": "ANSI A118",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2892",
+     "family": "TIS 2892",
+     "role": "หลัก"
+    },
+    {
+     "key": "ANSI A118.7",
+     "family": "ANSI A118",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4.กาวซีเมนต์\n(Cement adhesive)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− กำลังการยึดเกาะภายใต้แรงดึง\n(Tensile adhesion strength)\n− ระยะเวลาใช้งานหลังปาด\n(Open time)\n− การตก\n(Sag or slip)\n− กำลังการยึดเกาะภายใต้แรงเฉือน\n(Shear adhesion strength)",
+     "method": "−มอก. 2703-2566\n(TIS 2703-2566 (2023))",
+     "standards": [
+      {
+       "raw": "มอก. 2703-2566 | TIS 2703-2566 (2023)",
+       "key": "TIS 2703",
+       "family": "TIS 2703",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2703",
+     "family": "TIS 2703",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

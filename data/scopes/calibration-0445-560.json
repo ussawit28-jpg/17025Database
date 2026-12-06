@@ -1,0 +1,124 @@
+{
+ "id": 560,
+ "type": "calibration",
+ "accreditation_no": "0445",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_334/pyU6m7ygSz-date_time20250502_110516.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_334/pyU6m7ygSz-date_time20250502_110516.pdf",
+  "sha256": "e8743b289169734520fa9e05b3555be68f51b98470da2bd8ef6c2001b3733f84",
+  "bytes": 145039
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0124",
+  "accreditation_no": "0445",
+  "issue_no": "2",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "อุณหภูมิ (Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature controlled\nenclosure\n-80 °C to < 0°C\n0 °C to 25 °C\n> 25 °C to 50 °C\n> 50 °C to 105 °C\n> 105 °C to 150 °C\n> 150 °C to 200 °C\nLiquid bath\n0 °C to 44.5 °C\n> 44.5 °C to 100 °C",
+     "cmc": "2.3 °C\n0.41 °C\n0.32 °C\n0.35 °C\n0.42 °C\n0.56 °C\n0.14 °C\n0.13 °C",
+     "method": "TLAS G-20\nBased on ASTM E715-80",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20"
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "-80 °C to < 0°C",
+       "2.3 °C",
+       ""
+      ],
+      [
+       "0 °C to 25 °C",
+       "0.41 °C",
+       ""
+      ],
+      [
+       "> 25 °C to 50 °C",
+       "0.32 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 105 °C",
+       "0.35 °C",
+       ""
+      ],
+      [
+       "> 105 °C to 150 °C",
+       "0.42 °C",
+       ""
+      ],
+      [
+       "> 150 °C to 200 °C",
+       "0.56 °C",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "Based on ASTM E715-80"
+      ],
+      [
+       "0 °C to 44.5 °C",
+       "0.14 °C",
+       ""
+      ],
+      [
+       "> 44.5 °C to 100 °C",
+       "0.13 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E715-80",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "id": 252,
+ "type": "testing",
+ "accreditation_no": "1190",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_023/Fzm0eYHbtG-date_time20240521_030547.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_023/Fzm0eYHbtG-date_time20240521_030547.pdf",
+  "sha256": "93f2696985f0774f31bf979309541743b6c8cb99b787bcd5aefc9c839afe1d4b",
+  "bytes": 206010
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0170",
+  "accreditation_no": "1190",
+  "issue_no": "2",
+  "valid_from": "16 พฤษภาคม พ.ศ. 2567",
+  "valid_to": "16 พฤษภาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโทรคมนาคม (Telecommunications field)",
+   "product": "1. Radiocommunication\nequipment in land mobile\nservice\n(Modulation : FM or PM,\nOperating frequency : 30\nMHz to 1 GHz Transmission\npower : 10 mW to 60 W\nand Channel spacing : 25.0\nkHz, 12.5 kHz and/or below\n10 kHz) (Normal test\ncondition)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Rated carrier power\n- Frequency error\n- Frequency deviation\n- Adjacent channel power\n- Conducted spurious emissions\n- Maximum usable sensitivity\n- Adjacent channel selectivity\n- Reference sensitivity\n- Adjacent channel rejection",
+     "method": "- ETSI EN 300 086-1 V1.4.1\n(2010-06)\n- ETSI EN 300 086 V2.1.2\n(2016-08)\n- ETSI EN 301 166 V2.1.1\n(2016-11)\n- ANSI/TIA-603-E-2016\n(2016-03)",
+     "standards": [
+      {
+       "raw": "ETSI EN 300 086-1",
+       "key": "ETSI 300 086-1",
+       "family": "ETSI 300 086-1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ETSI EN 300 086",
+       "key": "ETSI 300 086",
+       "family": "ETSI 300 086",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ETSI EN 301 166",
+       "key": "ETSI 301 166",
+       "family": "ETSI 301 166",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ANSI/TIA-603-E-2016\n(2016-03)",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ETSI 300 086-1",
+     "family": "ETSI 300 086-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ETSI 300 086",
+     "family": "ETSI 300 086",
+     "role": "หลัก"
+    },
+    {
+     "key": "ETSI 301 166",
+     "family": "ETSI 301 166",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโทรคมนาคม (Telecommunications field)",
+   "product": "2. Radiocommunication\nequipment in maritime\nmobile service\n(Modulation : FM or PM,\nOperating frequency : 156\nMHz to 163 MHz\nTransmission power : 10\nmW to 60 W and Channel\nspacing : 25.0 kHz And/or\n12.5 kHz) (Normal test\ncondition)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Rated carrier power\n- Frequency error\n- Frequency deviation\n- Adjacent channel power\n- Conducted spurious emissions\n- Maximum usable sensitivity\n- Adjacent channel selectivity",
+     "method": "- ETSI EN 300 162-1 V1.4.1\n(2006-05)",
+     "standards": [
+      {
+       "raw": "ETSI EN 300 162-1",
+       "key": "ETSI 300 162-1",
+       "family": "ETSI 300 162-1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ETSI 300 162-1",
+     "family": "ETSI 300 162-1",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโทรคมนาคม (Telecommunications field)",
+   "product": "3. Wireless communication\ndevice (Hand-held or body\nworn)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Peak spatial-average specific\nabsorption rate in the human head\nand body",
+     "method": "- IEC 62209-1 First edition\n2005-02\n- IEC 62209-2 Edition 1.0\n2010-03\n- IEEE Std 1528-2013",
+     "standards": [
+      {
+       "raw": "IEC 62209-1",
+       "key": "IEC 62209-1",
+       "family": "IEC 62209",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62209-2 Edition 1.0\n2010-03",
+       "key": "IEC 62209-2",
+       "family": "IEC 62209",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEEE Std 1528-2013",
+       "key": "IEEE 1528",
+       "family": "IEEE 1528",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62209-1",
+     "family": "IEC 62209",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62209-2",
+     "family": "IEC 62209",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE 1528",
+     "family": "IEEE 1528",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

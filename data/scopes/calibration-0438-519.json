@@ -1,0 +1,289 @@
+{
+ "id": 519,
+ "type": "calibration",
+ "accreditation_no": "0438",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_261/JnviGpASGA-date_time20260924_020912.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_261/JnviGpASGA-date_time20260924_020912.pdf",
+  "sha256": "d1033ae028a0b797f03bc27230e1bc889198475856bc2820889fbf786ba0db5a",
+  "bytes": 163971
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0090",
+  "accreditation_no": "0438",
+  "issue_no": "2",
+  "valid_from": "2 กรกฎาคม พ.ศ. 2569",
+  "valid_to": "11 มกราคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. ไฟฟ้า (1. Electrical) 2. อุณหภูมิ (2. Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Centrifuge\nSpeed\n200 r/min to 900 r/min\n> 900 r/min to 13000 r/min\nTemperature\n4 °C to 20 °C\nTemperature controlled\nenclousures\n-80 °C\n> -80 °C to -30 °C\n> -30 °C to -20 °C\n> -20 °C to 4 °C\n> 4 °C to 50 °C\n> 50 °C to 100 °C\n> 100 °C to 200 °C\nLiquid bath\n0 °C\n> 0 °C to 100 °C",
+     "cmc": "1.7 r/min\n2.1 r/min\n1.2 °C\n4.9 °C\n4.9 °C\n2.8 °C\n2.3 °C\n2.2 °C\n1.6 °C\n2.4 °C\n0.34 °C\n0.55 °C",
+     "method": "Direct measurement with\ndigital tachometer\nComparison with standard\nthermometer\nTLAS G20\nBased on ASTM E 715-80\n(reapproved 2022)",
+     "lines": [
+      [
+       "Centrifuge",
+       "",
+       ""
+      ],
+      [
+       "Speed",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "200 r/min to 900 r/min",
+       "1.7 r/min",
+       "digital tachometer"
+      ],
+      [
+       "> 900 r/min to 13000 r/min",
+       "2.1 r/min",
+       ""
+      ],
+      [
+       "Temperature",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "4 °C to 20 °C",
+       "1.2 °C",
+       "thermometer"
+      ],
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G20"
+      ],
+      [
+       "enclousures",
+       "",
+       ""
+      ],
+      [
+       "-80 °C",
+       "4.9 °C",
+       ""
+      ],
+      [
+       "> -80 °C to -30 °C",
+       "4.9 °C",
+       ""
+      ],
+      [
+       "> -30 °C to -20 °C",
+       "2.8 °C",
+       ""
+      ],
+      [
+       "> -20 °C to 4 °C",
+       "2.3 °C",
+       ""
+      ],
+      [
+       "> 4 °C to 50 °C",
+       "2.2 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "1.6 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 200 °C",
+       "2.4 °C",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "Based on ASTM E 715-80"
+      ],
+      [
+       "0 °C",
+       "0.34 °C",
+       "(reapproved 2022)"
+      ],
+      [
+       "> 0 °C to 100 °C",
+       "0.55 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 715-80\n(reapproved 2022)",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\ndigital tachometer\nComparison with standard\nthermometer",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Centrifuge\nSpeed\n200 r/min to 900 r/min\n> 900 r/min to 13000 r/min\nTemperature\n4 °C to 20 °C\nTemperature controlled\nenclousures\n-80 °C\n> -80 °C to -30 °C\n> -30 °C to -20 °C\n> -20 °C to 4 °C\n> 4 °C to 50 °C\n> 50 °C to 100 °C\n> 100 °C to 200 °C\nLiquid bath\n0 °C\n> 0 °C to 100 °C",
+     "cmc": "1.7 r/min\n2.1 r/min\n1.2 °C\n4.9 °C\n4.9 °C\n2.8 °C\n2.3 °C\n2.2 °C\n1.6 °C\n2.4 °C\n0.34 °C\n0.55 °C",
+     "method": "Direct measurement with\ndigital tachometer\nComparison with standard\nthermometer\nTLAS G20\nBased on ASTM E 715-80\n(reapproved 2022)",
+     "lines": [
+      [
+       "Centrifuge",
+       "",
+       ""
+      ],
+      [
+       "Speed",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "200 r/min to 900 r/min",
+       "1.7 r/min",
+       "digital tachometer"
+      ],
+      [
+       "> 900 r/min to 13000 r/min",
+       "2.1 r/min",
+       ""
+      ],
+      [
+       "Temperature",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "4 °C to 20 °C",
+       "1.2 °C",
+       "thermometer"
+      ],
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G20"
+      ],
+      [
+       "enclousures",
+       "",
+       ""
+      ],
+      [
+       "-80 °C",
+       "4.9 °C",
+       ""
+      ],
+      [
+       "> -80 °C to -30 °C",
+       "4.9 °C",
+       ""
+      ],
+      [
+       "> -30 °C to -20 °C",
+       "2.8 °C",
+       ""
+      ],
+      [
+       "> -20 °C to 4 °C",
+       "2.3 °C",
+       ""
+      ],
+      [
+       "> 4 °C to 50 °C",
+       "2.2 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "1.6 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 200 °C",
+       "2.4 °C",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "Based on ASTM E 715-80"
+      ],
+      [
+       "0 °C",
+       "0.34 °C",
+       "(reapproved 2022)"
+      ],
+      [
+       "> 0 °C to 100 °C",
+       "0.55 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 715-80\n(reapproved 2022)",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\ndigital tachometer\nComparison with standard\nthermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

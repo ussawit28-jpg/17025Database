@@ -1,0 +1,215 @@
+{
+ "id": 389,
+ "type": "calibration",
+ "accreditation_no": "0434",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-291/F8FzlQNYGx-date_time20241225_101212.pdf/Calibration 0434 Issue no 1 (1).pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-291/F8FzlQNYGx-date_time20241225_101212.pdf/Calibration 0434 Issue no 1 (1).pdf",
+  "sha256": "1cf6df593b10473c6065eaf2531ccbc4fc8e66751c59d3d0773d016f3ab67d52",
+  "bytes": 161740
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0247",
+  "accreditation_no": "0434",
+  "issue_no": "1",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "อุณหภูมิ (Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature indicator with\nsensor\nResistance thermometer\n-10 •C to 200 •C\nThermocouple type K\n-10 •C to 50 •C\n> 50 •C to 135 •C\n> 135 •C to 200 •C\nLiquid in glass thermometer\nTotal immersion\n-10 •C to 100 •C\nPartial immersion\n-10 •C to 100 •C",
+     "cmc": "0.11 •C\n0.21 •C\n0.49 •C\n0.71 •C\n0.12 •C\n0.12 •C",
+     "method": "Comparison with standard\nthermometer\nBased on ASTM E77-14 :\n2021",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "sensor",
+       "",
+       "thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-10 •C to 200 •C",
+       "0.11 •C",
+       ""
+      ],
+      [
+       "Thermocouple type K",
+       "",
+       ""
+      ],
+      [
+       "-10 •C to 50 •C",
+       "0.21 •C",
+       ""
+      ],
+      [
+       "> 50 •C to 135 •C",
+       "0.49 •C",
+       ""
+      ],
+      [
+       "> 135 •C to 200 •C",
+       "0.71 •C",
+       ""
+      ],
+      [
+       "Liquid in glass thermometer",
+       "",
+       "Based on ASTM E77-14 :"
+      ],
+      [
+       "Total immersion",
+       "",
+       "2021"
+      ],
+      [
+       "-10 •C to 100 •C",
+       "0.12 •C",
+       ""
+      ],
+      [
+       "Partial immersion",
+       "",
+       ""
+      ],
+      [
+       "-10 •C to 100 •C",
+       "0.12 •C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E77-14 :\n2021",
+       "key": "ASTM E77",
+       "family": "ASTM E77",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Autoclave\n105 •C to 135 •C\nWater bath\n40 •C to 95 •C\nTemperature controlled\nenclosures\n20 •C to 50 •C\n> 50 •C to 150 •C\n> 150 •C to 190 •C",
+     "cmc": "1.1 •C\n0.28 •C\n0.27 •C\n0.46 •C\n0.50 •C",
+     "method": "Based on BS 2646-1 :\n2021\nASTM E715-80 :\n(Reapproved 2022)\nTLAS G-20",
+     "lines": [
+      [
+       "Autoclave",
+       "",
+       "Based on BS 2646-1 :"
+      ],
+      [
+       "105 •C to 135 •C",
+       "1.1 •C",
+       "2021"
+      ],
+      [
+       "Water bath",
+       "",
+       "ASTM E715-80 :"
+      ],
+      [
+       "40 •C to 95 •C",
+       "0.28 •C",
+       "(Reapproved 2022)"
+      ],
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20"
+      ],
+      [
+       "enclosures",
+       "",
+       ""
+      ],
+      [
+       "20 •C to 50 •C",
+       "0.27 •C",
+       ""
+      ],
+      [
+       "> 50 •C to 150 •C",
+       "0.46 •C",
+       ""
+      ],
+      [
+       "> 150 •C to 190 •C",
+       "0.50 •C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "BS 2646-1 :\n2021",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM E715-80",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E77",
+     "family": "ASTM E77",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "หลัก"
+    },
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

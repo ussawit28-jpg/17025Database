@@ -1,0 +1,634 @@
+{
+ "id": 885,
+ "type": "testing",
+ "accreditation_no": "1755",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_134/Llq41jt1JY-date_time20260109_010127.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_134/Llq41jt1JY-date_time20260109_010127.pdf",
+  "sha256": "6d4b3827e74af739c724fbdb8c4e78db4a9f5462455b126c1e0a2225aa35a92b",
+  "bytes": 210366
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0123",
+  "accreditation_no": "1755",
+  "issue_no": "2",
+  "valid_from": "24 ธันวาคม พ.ศ. 2568",
+  "valid_to": "28 มีนาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เครื่องใช้ไฟฟ้า สำหรับที่อยู่อาศัย\nและเครื่องใช้ไฟฟ้าอื่นที่คล้ายกัน\n(Household and similar electrical\nappliances)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 15.1, 19.11.4, 21.2,\n22.32, 22.46, 22.48 และ 27.4\n(Full test\nexcept clause 15.1, 19.11.4, 21.2,\n22.32, 22.46, 22.48, and 27.4)",
+     "method": "- มอก. 1375-2563\n(TIS 1375-2563 (2020))\n- IEC 60335-1 Edition 5.2 :\n2016-05",
+     "standards": [
+      {
+       "raw": "มอก. 1375-2563 | TIS 1375-2563 (2020)",
+       "key": "TIS 1375",
+       "family": "TIS 1375",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-1 Edition 5.2 :\n2016-05",
+       "key": "IEC 60335-1",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1375",
+     "family": "TIS 1375",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-1",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. พัดลมไฟฟ้ากระแสสลับ\n(A.C electrical fans)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 20.101\n(Full test\nexcept clause 20.101)",
+     "method": "- มอก. 934-2558\n(TIS 934-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 934-2558 | TIS 934-2558 (2015)",
+       "key": "TIS 934",
+       "family": "TIS 934",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 934",
+     "family": "TIS 934",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. หม้อหุงข้าวไฟฟ้า\n(Electric rice-cookers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 1039-2547\n(TIS 1039-2547 (2004))",
+     "standards": [
+      {
+       "raw": "มอก. 1039-2547 | TIS 1039-2547 (2004)",
+       "key": "TIS 1039",
+       "family": "TIS 1039",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1039",
+     "family": "TIS 1039",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. กระทะไฟฟ้า\n(Electric fryers)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 1509-2547\n(TIS 1509-2547 (2004))",
+     "standards": [
+      {
+       "raw": "มอก. 1509-2547 | TIS 1509-2547 (2004)",
+       "key": "TIS 1509",
+       "family": "TIS 1509",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1509",
+     "family": "TIS 1509",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. กระติกน้ำร้อนไฟฟ้า\n(Electric thermo pots)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "‐ ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2062-2558\n(TIS 2062-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 2062-2558 | TIS 2062-2558 (2015)",
+       "key": "TIS 2062",
+       "family": "TIS 2062",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2062",
+     "family": "TIS 2062",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. เตาปิ้ง เตาย่าง และเครื่องทำอาหาร\nเคลื่อนย้ายได้ที่คล้ายกัน\n(Grills, toasters and similar portable\ncooking appliances)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้น 24.101 และ 31\n(Full test\nexcept clause 24.101 and 31)",
+     "method": "- มอก. 1641-2552\n(TIS 1641-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 1641-2552 | TIS 1641-2552 (2009)",
+       "key": "TIS 1641",
+       "family": "TIS 1641",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1641",
+     "family": "TIS 1641",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "7. เตารีดไฟฟ้า\n(Electric irons)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 366-2547\n(TIS 366-2547 (2004))\n- IEC 60335-2-3 :\n2012+AMD1:2015\nEd.6.1:2015\n- มอก. 60335 เล่ม 2(3)-2567\n(TIS 60335 Part 2(3)–2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 366-2547 | TIS 366-2547 (2004)",
+       "key": "TIS 366",
+       "family": "TIS 366",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60335-2-3 :\n2012+AMD1:2015\nEd.6.1:2015",
+       "key": "IEC 60335-2-3",
+       "family": "IEC 60335",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 60335 เล่ม 2(3)-2567 | TIS 60335 Part 2(3)–2567 (2024)",
+       "key": "TIS 60335-2(3)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 366",
+     "family": "TIS 366",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60335-2-3",
+     "family": "IEC 60335",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60335-2(3)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "8. เครื่องใช้ไฟฟ้าสำหรับการดูแลผิว\nและผม\n(Appliances for skin or hair care)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 1985-2549\n(TIS 1985-2549 (2006))\n- มอก. 60335 เล่ม 2(23)-2564\n(TIS 60335 Part 2(23)–2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 1985-2549 | TIS 1985-2549 (2006)",
+       "key": "TIS 1985",
+       "family": "TIS 1985",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 60335 เล่ม 2(23)-2564 | TIS 60335 Part 2(23)–2564 (2021)",
+       "key": "TIS 60335-2(23)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1985",
+     "family": "TIS 1985",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60335-2(23)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "9. เตาอบไมโครเวฟสำหรับใช้ในที่อยู่\nอาศัย\n(Microwave ovens)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 22.105 และ 22.106\n(Full test\nexcept clause 22.105 and 22.106)",
+     "method": "- มอก. 1773-2548\n(TIS 1773-2548 (2005))",
+     "standards": [
+      {
+       "raw": "มอก. 1773-2548 | TIS 1773-2548 (2005)",
+       "key": "TIS 1773",
+       "family": "TIS 1773",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1773",
+     "family": "TIS 1773",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "10. เครื่องใช้ไฟฟ้าสำหรับทำให้\nของเหลวร้อน\n(Appliances for heating liquids)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "‐ ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2439-2559\n(TIS 2439-2559 (2016))\n- มอก. 60335 เล่ม 2(15)-2567\n(TIS 60335 Part 2(15)–2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 2439-2559 | TIS 2439-2559 (2016)",
+       "key": "TIS 2439",
+       "family": "TIS 2439",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 60335 เล่ม 2(15)-2567 | TIS 60335 Part 2(15)–2567 (2024)",
+       "key": "TIS 60335-2(15)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2439",
+     "family": "TIS 2439",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 60335-2(15)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "11. บริภัณฑ์เสียง วีดิทัศน์ บริภัณฑ์\nเทคโนโลยีสารสนเทศและการ\nสื่อสาร\n(Audio/video information and\ncommunication technology equipment)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 5.4.1.5.2, 5.4.1.5.3,\n5.4.1.10.2, 5.4.4.6.5, 10.3,\n10.4, 10.5, 10.6, Annex U และ\nAnnex Y\n(Full test\nexcept clause 5.4.1.5.2, 5.4.1.5.3,\n5.4.1.102, 5.4.4.6.5, 10.3, 10.4, 10.5,\n10.6, Annex U and Annex Y)",
+     "method": "- มอก. 62368 เล่ม 1-2563\n(TIS 62368 Part 1-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 62368 เล่ม 1-2563 | TIS 62368 Part 1-2563 (2020)",
+       "key": "TIS 62368-1",
+       "family": "TIS 62368",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 62368-1",
+     "family": "TIS 62368",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "12. เครื่องทอดน้ำมันท่วม กระทะทอด\nและเครื่องใช้ไฟฟ้าอื่นที่คล้ายกัน\n(Deep fat fryers, frying pans and similar\nappliances)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 60335 เล่ม 2(13)-\n2564\n(TIS 60335 Part 2(13)–2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 60335 เล่ม 2(13)-\n2564 | TIS 60335 Part 2(13)–2564 (2021)",
+       "key": "TIS 60335-2(13)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 60335-2(13)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "13. เครื่องฟอกอากาศ\n(Air-cleaning appliances)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 32 และ 23.101\n(Full test\nexcept clause 32 and 23.101)",
+     "method": "- มอก. 60335 เล่ม 2(65)-2564\n(TIS 60335 Part 2(65)-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 60335 เล่ม 2(65)-2564 | TIS 60335 Part 2(65)-2564 (2021)",
+       "key": "TIS 60335-2(65)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 60335-2(65)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "14. เครื่องนวดร่างกาย\n(Massage appliances)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 60335 เล่ม 2(32)-\n2564\n(TIS 60335 Part 2(32)-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 60335 เล่ม 2(32)-\n2564 | TIS 60335 Part 2(32)-2564 (2021)",
+       "key": "TIS 60335-2(32)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 60335-2(32)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "15. แบตเตอรี่สำรองไฟฟ้าสำหรับการใช้\nงานแบบพกพา\n(Portable power bank)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 4.1\n(Full test\nexcept clause 4.1)",
+     "method": "- มอก. 2879-2560\n(TIS 2879-2560 (2017))",
+     "standards": [
+      {
+       "raw": "มอก. 2879-2560 | TIS 2879-2560 (2017)",
+       "key": "TIS 2879",
+       "family": "TIS 2879",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 3.1\n(Full test\nexcept clause 3.1)",
+     "method": "- มอก. 2879-2567\n(TIS 2879-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 2879-2567 | TIS 2879-2567 (2024)",
+       "key": "TIS 2879",
+       "family": "TIS 2879",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2879",
+     "family": "TIS 2879",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "16. บริภัณฑ์เทคโนโลยีสารสนเทศ\n(information technology equipment)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 3.5.1, 4.2.8, 4.3.13, 6\nและ 7\n(Full test\nexcept clause 3.5.1, 4.2.8, 4.3.13, 6\nand 7)",
+     "method": "- มอก. 1561-2556\n(TIS 1561-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 1561-2556 | TIS 1561-2556 (2013)",
+       "key": "TIS 1561",
+       "family": "TIS 1561",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1561",
+     "family": "TIS 1561",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "17. ตู้น้ำร้อนน้ำเย็นบริโภคและตู้น้ำเย็นบริโภค)\n(Hot and cool water dispenser and cool\nwater dispenser)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 2461-2565\n(TIS 2461-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 2461-2565 | TIS 2461-2565 (2022)",
+       "key": "TIS 2461",
+       "family": "TIS 2461",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2461",
+     "family": "TIS 2461",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "18. เตาอบไมโครเวฟ รวมถึงเตาอบ\nไมโครเวฟร่วม\n(Microwave ovens including combination\nmicrowave ovens)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 15.102, 15.103,\n22.105, 22.106, 22.116,\n22.119.3 และ ภาคผนวก ขข\n(Full test\nexcept clause 15.102, 15.103, 22.105,\n22.106, 22.116 and 22.119.3 and\nAnnex BB)",
+     "method": "- มอก. 60335 เล่ม 2(25)-2565\n(TIS 60335 Part 2(25)–2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 60335 เล่ม 2(25)-2565 | TIS 60335 Part 2(25)–2565 (2022)",
+       "key": "TIS 60335-2(25)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 60335-2(25)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "19. ตัวทำให้ร้อนด้วยการแช่ยกหิ้วได้\n(Portable immersion heaters)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
+     "method": "- มอก. 60335 เล่ม 2(74)-2565\n(TIS 60335 Part 2(74)-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 60335 เล่ม 2(74)-2565 | TIS 60335 Part 2(74)-2565 (2022)",
+       "key": "TIS 60335-2(74)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 60335-2(74)",
+     "family": "TIS 60335",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "20. เต้าเสียบและเต้ารับสำหรับใช้ในที่อยู่\nอาศัยและงานทั่วไปที่มีจุดประสงค์\nคล้ายกัน: เต้าเสียบและเต้ารับที่มี\nแรงดันไฟฟ้าที่กำหนดไม่เกิน 250 โวลต์\n(Plugs and socket-outlets for household\nand similar purposes : Plugs and socket-\noutlets with rated voltage not exceeding\n250 V)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- มิติ\n(Dimension)",
+     "method": "- มอก. 166-2549\n(TIS 166-2549 (2006))",
+     "standards": [
+      {
+       "raw": "มอก. 166-2549 | TIS 166-2549 (2006)",
+       "key": "TIS 166",
+       "family": "TIS 166",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 166",
+     "family": "TIS 166",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

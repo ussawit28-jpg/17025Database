@@ -1,0 +1,602 @@
+{
+ "id": 1045,
+ "type": "calibration",
+ "accreditation_no": "0357",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-013/msf1TwfCQe-date_time20250515_110555..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-013/msf1TwfCQe-date_time20250515_110555..pdf",
+  "sha256": "78eb16d0b986b90c877e36475985d0212c9d800bc8234c99e7a508aad0ed8505",
+  "bytes": 193429
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0063",
+  "accreditation_no": "0357",
+  "issue_no": "3",
+  "valid_from": "25 เมษายน พ.ศ. 2568",
+  "valid_to": "12 มีนาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.มวล (1. Mass)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Electronic balance\n1 g\n2 g\n5 g\n10 g\n20 g\n> 20 g to 50 g\n> 50 g to 100 g\n> 100 g to 120 g\n> 120 g to 150 g\n> 150 g to 200 g\n> 200 g to 250 g\n> 250 g to 300 g\n> 300 g to 400 g\n> 400 g to 500 g\n> 500 g to 1 000 g",
+     "cmc": "0.018 mg\n0.021 mg\n0.027 mg\n0.034 mg\n0.045 mg\n0.075 mg\n0.14 mg\n0.18 mg\n0.22 mg\n0.28 mg\n0.36 mg\n0.42 mg\n0.56 mg\n0.70 mg\n3.0 mg",
+     "method": "Based on UKAS LAB 14\n: 2019",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "Based on UKAS LAB 14"
+      ],
+      [
+       "1 g",
+       "0.018 mg",
+       ": 2019"
+      ],
+      [
+       "2 g",
+       "0.021 mg",
+       ""
+      ],
+      [
+       "5 g",
+       "0.027 mg",
+       ""
+      ],
+      [
+       "10 g",
+       "0.034 mg",
+       ""
+      ],
+      [
+       "20 g",
+       "0.045 mg",
+       ""
+      ],
+      [
+       "> 20 g to 50 g",
+       "0.075 mg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.14 mg",
+       ""
+      ],
+      [
+       "> 100 g to 120 g",
+       "0.18 mg",
+       ""
+      ],
+      [
+       "> 120 g to 150 g",
+       "0.22 mg",
+       ""
+      ],
+      [
+       "> 150 g to 200 g",
+       "0.28 mg",
+       ""
+      ],
+      [
+       "> 200 g to 250 g",
+       "0.36 mg",
+       ""
+      ],
+      [
+       "> 250 g to 300 g",
+       "0.42 mg",
+       ""
+      ],
+      [
+       "> 300 g to 400 g",
+       "0.56 mg",
+       ""
+      ],
+      [
+       "> 400 g to 500 g",
+       "0.70 mg",
+       ""
+      ],
+      [
+       "> 500 g to 1 000 g",
+       "3.0 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14\n: 2019",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Electronic balance (cont.)\n> 1 kg to 1.5 kg\n> 1.5 kg to 4 kg\n> 4 kg to 5 kg\n> 5 kg to 6 kg\n> 6 kg to 30 kg\n> 30 kg to 60 kg\n> 60 kg to 150 kg\n> 150 kg to 300 kg\n> 300 kg to 500 kg\nConventional mass\nClass M1\n20 kg",
+     "cmc": "9.0 mg\n11 mg\n12 mg\n14 mg\n0.10 g\n4.3 g\n8.7 g\n18 g\n42 g\n0.30 g",
+     "method": "Based on UKAS LAB 14\n: 2019\nBased on OIML R 111-1\n: 2004",
+     "lines": [
+      [
+       "Electronic balance (cont.)",
+       "",
+       "Based on UKAS LAB 14"
+      ],
+      [
+       "> 1 kg to 1.5 kg",
+       "9.0 mg",
+       ": 2019"
+      ],
+      [
+       "> 1.5 kg to 4 kg",
+       "11 mg",
+       ""
+      ],
+      [
+       "> 4 kg to 5 kg",
+       "12 mg",
+       ""
+      ],
+      [
+       "> 5 kg to 6 kg",
+       "14 mg",
+       ""
+      ],
+      [
+       "> 6 kg to 30 kg",
+       "0.10 g",
+       ""
+      ],
+      [
+       "> 30 kg to 60 kg",
+       "4.3 g",
+       ""
+      ],
+      [
+       "> 60 kg to 150 kg",
+       "8.7 g",
+       ""
+      ],
+      [
+       "> 150 kg to 300 kg",
+       "18 g",
+       ""
+      ],
+      [
+       "> 300 kg to 500 kg",
+       "42 g",
+       ""
+      ],
+      [
+       "Conventional mass",
+       "",
+       "Based on OIML R 111-1"
+      ],
+      [
+       "Class M1",
+       "",
+       ": 2004"
+      ],
+      [
+       "20 kg",
+       "0.30 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14\n: 2019",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "OIML R 111-1\n: 2004",
+       "key": "OIML R111-1",
+       "family": "OIML R111",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "OIML R111-1",
+     "family": "OIML R111",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. มิติ (2. Dimension)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Vernier, dial and digital\nheight gauge\n0 mm to 300 mm\n> 300 mm to 450 mm\n> 450 mm to 600 mm\nVernier, dial and digital caliper\nfor external measurement\n0 mm to 200 mm\n> 200 mm to 300 mm\n> 300 mm to 450 mm\n> 450 mm to 600 mm\nMicrometer caliper\nfor external measurement\n0 mm to 25 mm\n> 25 mm to 50 mm\n> 50 mm to 75 mm\n> 75 mm to 100 mm\n> 100 mm to 125 mm\n> 125 mm to 150 mm\n> 150 mm to 175 mm\n> 175 mm to 200 mm",
+     "cmc": "16 µm\n18 µm\n22 µm\n14 µm\n16 µm\n18 µm\n21 µm\n0.90 µm\n1.5 µm\n2.2 µm\n2.8 µm\n3.4 µm\n4.2 µm\n4.8 µm\n5.5 µm",
+     "method": "JIS B 7517 : 2018\nJIS B 7507 : 2022\nJIS B 7502 : 2016",
+     "lines": [
+      [
+       "Vernier, dial and digital",
+       "",
+       "JIS B 7517 : 2018"
+      ],
+      [
+       "height gauge",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "> 300 mm to 450 mm",
+       "18 µm",
+       ""
+      ],
+      [
+       "> 450 mm to 600 mm",
+       "22 µm",
+       ""
+      ],
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "JIS B 7507 : 2022"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 200 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "> 300 mm to 450 mm",
+       "18 µm",
+       ""
+      ],
+      [
+       "> 450 mm to 600 mm",
+       "21 µm",
+       ""
+      ],
+      [
+       "Micrometer caliper",
+       "",
+       "JIS B 7502 : 2016"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "0.90 µm",
+       ""
+      ],
+      [
+       "> 25 mm to 50 mm",
+       "1.5 µm",
+       ""
+      ],
+      [
+       "> 50 mm to 75 mm",
+       "2.2 µm",
+       ""
+      ],
+      [
+       "> 75 mm to 100 mm",
+       "2.8 µm",
+       ""
+      ],
+      [
+       "> 100 mm to 125 mm",
+       "3.4 µm",
+       ""
+      ],
+      [
+       "> 125 mm to 150 mm",
+       "4.2 µm",
+       ""
+      ],
+      [
+       "> 150 mm to 175 mm",
+       "4.8 µm",
+       ""
+      ],
+      [
+       "> 175 mm to 200 mm",
+       "5.5 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7517 : 2018",
+       "key": "JIS B7517",
+       "family": "JIS B7517",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7507 : 2022",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7502 : 2016",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7517",
+     "family": "JIS B7517",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "มวล (Mass)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Electronic balance\n1 g\n2 g\n5 g\n10 g\n20 g\n> 20 g to 50 g\n> 50 g to 100 g\n> 100 g to 120 g\n> 120 g to 150 g\n> 150 g to 200 g\n> 200 g to 250 g\n> 250 g to 300 g\n> 300 g to 400 g\n> 400 g to 500 g\n> 500 g to 1 000 g",
+     "cmc": "0.018 mg\n0.021 mg\n0.027 mg\n0.034 mg\n0.045 mg\n0.075 mg\n0.14 mg\n0.18 mg\n0.22 mg\n0.28 mg\n0.36 mg\n0.42 mg\n0.56 mg\n0.70 mg\n3.0 mg",
+     "method": "Based on UKAS LAB 14\n: 2019",
+     "lines": [
+      [
+       "Electronic balance",
+       "",
+       "Based on UKAS LAB 14"
+      ],
+      [
+       "1 g",
+       "0.018 mg",
+       ": 2019"
+      ],
+      [
+       "2 g",
+       "0.021 mg",
+       ""
+      ],
+      [
+       "5 g",
+       "0.027 mg",
+       ""
+      ],
+      [
+       "10 g",
+       "0.034 mg",
+       ""
+      ],
+      [
+       "20 g",
+       "0.045 mg",
+       ""
+      ],
+      [
+       "> 20 g to 50 g",
+       "0.075 mg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.14 mg",
+       ""
+      ],
+      [
+       "> 100 g to 120 g",
+       "0.18 mg",
+       ""
+      ],
+      [
+       "> 120 g to 150 g",
+       "0.22 mg",
+       ""
+      ],
+      [
+       "> 150 g to 200 g",
+       "0.28 mg",
+       ""
+      ],
+      [
+       "> 200 g to 250 g",
+       "0.36 mg",
+       ""
+      ],
+      [
+       "> 250 g to 300 g",
+       "0.42 mg",
+       ""
+      ],
+      [
+       "> 300 g to 400 g",
+       "0.56 mg",
+       ""
+      ],
+      [
+       "> 400 g to 500 g",
+       "0.70 mg",
+       ""
+      ],
+      [
+       "> 500 g to 1 000 g",
+       "3.0 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14\n: 2019",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "มวล Mass",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Electronic balance (cont.)\n> 1 kg to 1.5 kg\n> 1.5 kg to 4 kg\n> 4 kg to 5 kg\n> 5 kg to 6 kg\n> 6 kg to 30 kg\n> 30 kg to 60 kg\n> 60 kg to 150 kg\n> 150 kg to 300 kg\n> 300 kg to 500 kg\n> 500 kg to 1 000 kg\n> 1 000 kg to 2 000 kg",
+     "cmc": "9.0 mg\n11 mg\n12 mg\n14 mg\n0.10 g\n4.3 g\n8.7 g\n18 g\n42 g\n85 g\n0.17 kg",
+     "method": "Based on UKAS LAB 14\n: 2019",
+     "lines": [
+      [
+       "Electronic balance (cont.)",
+       "",
+       "Based on UKAS LAB 14"
+      ],
+      [
+       "> 1 kg to 1.5 kg",
+       "9.0 mg",
+       ": 2019"
+      ],
+      [
+       "> 1.5 kg to 4 kg",
+       "11 mg",
+       ""
+      ],
+      [
+       "> 4 kg to 5 kg",
+       "12 mg",
+       ""
+      ],
+      [
+       "> 5 kg to 6 kg",
+       "14 mg",
+       ""
+      ],
+      [
+       "> 6 kg to 30 kg",
+       "0.10 g",
+       ""
+      ],
+      [
+       "> 30 kg to 60 kg",
+       "4.3 g",
+       ""
+      ],
+      [
+       "> 60 kg to 150 kg",
+       "8.7 g",
+       ""
+      ],
+      [
+       "> 150 kg to 300 kg",
+       "18 g",
+       ""
+      ],
+      [
+       "> 300 kg to 500 kg",
+       "42 g",
+       ""
+      ],
+      [
+       "> 500 kg to 1 000 kg",
+       "85 g",
+       ""
+      ],
+      [
+       "> 1 000 kg to 2 000 kg",
+       "0.17 kg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14\n: 2019",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

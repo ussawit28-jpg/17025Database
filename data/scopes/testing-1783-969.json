@@ -1,0 +1,53 @@
+{
+ "id": 969,
+ "type": "testing",
+ "accreditation_no": "1783",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-493/ZkzfON9CHt-date_time20240819_020833..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-493/ZkzfON9CHt-date_time20240819_020833..pdf",
+  "sha256": "5df14d1878b5fed28b54e807d93857d16a26f4d6e1ba83f8cf4857884c955f65",
+  "bytes": 90826
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0205",
+  "accreditation_no": "1783",
+  "issue_no": "1",
+  "valid_from": "30 กรกฎาคม พ.ศ. 2567",
+  "valid_to": "29 กรกฎาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "Mineral oil and synthetic oil",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Dissolved gas analysis\n• Hydrogen (H2)\n50 ppm to 5 000 ppm\n• Oxygen (O2)\n50 ppm to 5 000 ppm\n• Nitrogen (N2)\n50 ppm to 5 000 ppm\n• Carbon monoxide (CO)\n50 ppm to 5 000 ppm\n• Carbon dioxide (CO2)\n50 ppm to 5 000 ppm\n• Methane (CH4)\n50 ppm to 5 000 ppm\n• Ethane (C2H6)\n50 ppm to 5 000 ppm\n• Ethylene (C2H4)\n50 ppm to 5 000 ppm\n• Acetylene (C2H2)\n50 ppm to 5 000 ppm\n• Propane (C3H8)\n50 ppm to 5 000 ppm\n• Propylene (C3H6)\n50 ppm to 5 000 ppm",
+     "method": "- ASTM D3612-02\n(Reapproved 2017)\n(Method C)",
+     "standards": [
+      {
+       "raw": "ASTM D3612-02\n(Reapproved 2017)",
+       "key": "ASTM D3612",
+       "family": "ASTM D3612",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D3612",
+     "family": "ASTM D3612",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

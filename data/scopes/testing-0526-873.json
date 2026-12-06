@@ -1,0 +1,165 @@
+{
+ "id": 873,
+ "type": "testing",
+ "accreditation_no": "0526",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_200/ZwyftztS0a-date_time20260512_020547.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_200/ZwyftztS0a-date_time20260512_020547.pdf",
+  "sha256": "37800a0473fcfb48cd81634cfd1a0c34d3a790148d9c5f0b4c8a4d1685540eab",
+  "bytes": 181589
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านได้แต่มีข้อสังเกต",
+ "pages": 3,
+ "flags": [
+  "หน้า 3: ไม่พบหัวตาราง"
+ ],
+ "header": {
+  "certificate_no": "24-LB0112",
+  "accreditation_no": "0526",
+  "issue_no": "4",
+  "valid_from": "23 มีนาคม พ.ศ. 2569",
+  "valid_to": "22 พฤศจิกายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "น้ำและน้ำเสีย\n(water and wastewater)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- สารแขวนลอยทั้งหมด\n(Total suspended solids, TSS)\n5 mg/l to 500 mg/l",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ของแข็งละลายได้ทั้งหมด\n(Total dissolved solids, TDS)\n50 mg/l to 5 000 mg/l",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n24th edition, 2023, part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "method": "- WI-18-1-3 based on Standard\nMethods for the Examination of\nWater and Wastewater, APHA,\nAWWA, WEF, 24th edition, 2023,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "WI-18-1-3",
+       "key": "IN-HOUSE WI-18-1-3",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard\nMethods for the Examination of\nWater and Wastewater, APHA,\nAWWA, WEF, 24th edition, 2023,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE WI-18-1-3",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (environmental field)",
+   "product": "น้ำเสีย\n(wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Heavy metals\n• Cadmium (Cd)\n0.020 mg/L to 1.00 mg/L\n• Chromium (Cr)\n0.020 mg/L to 1.00 mg/L",
+     "method": "- Standard Method for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF 24th edition, 2023,\npart 3120 B and part 3030 F",
+     "standards": [
+      {
+       "raw": "APHA, AWWA,\nWEF 24th edition, 2023,\npart 3120 B a",
+       "key": "APHA 3120BA",
+       "family": "APHA 3120",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Copper (Cu)\n0.020 mg/L to 1.00 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Iron (Fe)\n0.100 mg/L to 1.00 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Lead (Pb)\n0.100 mg/L to 1.00 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Manganese (Mn)\n0.020 mg/L to 1.00 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Nickel (Ni)\n0.100 mg/L to 1.00 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "• Zinc (Zn)\n0.100 mg/L to 1.00 mg/L",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 3120BA",
+     "family": "APHA 3120",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

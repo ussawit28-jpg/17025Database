@@ -1,0 +1,373 @@
+{
+ "id": 667,
+ "type": "testing",
+ "accreditation_no": "0632",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_264/mNfaN5cCsi-date_time20260109_100149.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_264/mNfaN5cCsi-date_time20260109_100149.pdf",
+  "sha256": "2fb528822313e0d99238e3193591dc7ee3afb202a99875f3561d2798b817d650",
+  "bytes": 218201
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 8,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0215",
+  "accreditation_no": "0632",
+  "issue_no": "5",
+  "valid_from": "24 ธันวาคม พ.ศ. 2568",
+  "valid_to": "14 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้า: หม้อแปลงไฟฟ้า\nแบบน้ำมันที่มีแรงดันไฟฟ้าสูงสุด\nสำหรับบริภัณฑ์ไม่เกิน 550 kV\n- ขนาด 1 kVA ขึ้นไปถึง 333 MVA\nสำหรับหม้อแปลงไฟฟ้า 1 เฟส\n- ขนาด 5 kVA ขึ้นไปถึง 1 000 MVA\nสำหรับหม้อแปลงไฟฟ้า 3 เฟส\n(Power transformer: Oil-immersed type\ntransformer rated voltage up to and\nincluding 550 kV\n- 1 phase transformer with rated power\n1 kVA up to and including 333 MVA\n- 3 phase transformer with rated power\n5 kVA up to and including 1 000 MVA)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "-การวัดความต้านทานของขดลวด\n(Winding resistance)\n-การวัดอัตราส่วนแรงดันและการ\nตรวจสอบการกระจัดเฟส\n(Voltage ratio and check of phase\ndisplacement )\n-การวัดอิมพิแดนซ์ลัดวงจรและ\nการวัดความสูญเสียมีโหลด\n(Short-circuit impedance and load loss)\n-การวัดความสูญเสียไม่มีโหลดและ\nกระแสไม่มีโหลด\n(No-load loss and current)\n-การทดสอบความทนต่อแรงดันตาม\nความถี่กำลังไฟฟ้าของตัวจ่ายอื่น\n(Separate-source voltage withstand test)\n-การทดสอบความทนต่อแรงดัน\nเหนี่ยวนำเกิน\n(Induced overvoltage withstand test)\n-การทดสอบอิมพัลส์ฟ้าผ่า\n(Lightning impulse)\n-การทดสอบอุณหภูมิที่เพิ่มขึ้น\n(Temperature rise)",
+     "method": "- มอก. 384-2543\n(TIS 384-2543 (2000))",
+     "standards": [
+      {
+       "raw": "มอก. 384-2543 | TIS 384-2543 (2000)",
+       "key": "TIS 384",
+       "family": "TIS 384",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384",
+     "family": "TIS 384",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้า: หม้อแปลงไฟฟ้า\nแบบน้ำมันที่มีแรงดันไฟฟ้าสูงสุด\nสำหรับบริภัณฑ์ไม่เกิน 550 kV\n- ขนาด 1 kVA ขึ้นไปถึง 333 MVA\nสำหรับหม้อแปลงไฟฟ้า 1 เฟส\n- ขนาด 5 kVA ขึ้นไปถึง 1 000 MVA\nสำหรับหม้อแปลงไฟฟ้า 3 เฟส (Power transformer: Oil-immersed type\ntransformer rated voltage up to and\nincluding 550 kV\n- 1 phase transformer with rated power\n1 kVA up to and including 333 MVA\n- 3 phase transformer with rated power\n5 kVA up to and including 1 000 MVA)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "-การวัดระดับเสียง\n(Sound level)\n-การทดสอบอุปกรณปรับเปลี่ยนจุด\nต่อแยกมีโหลด\n(On-load tap-changers)",
+     "method": "-มอก. 384-2543\n(TIS 384-2543 (2000))",
+     "standards": [
+      {
+       "raw": "มอก. 384-2543 | TIS 384-2543 (2000)",
+       "key": "TIS 384",
+       "family": "TIS 384",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "-Measurement of winding\nresistance\n-Measurement of voltage ratio\nand check of phase\ndisplacement\n-Measurement of short-circuit\nimpedance and load loss\n-Measurement of no-load loss\nand Current\n-Insulation resistance test\n-Measurement of the power\ntaken by the fan and liquid\npump motors\n-Check of core and frame\ninsulation for liquid immersed\ntransformers with core or\nframe insulation\n-Test on-load tap-changers\n-Tightness test and pressure\ntest",
+     "method": "-มอก. 384 เล่ม 1 -2567\n(TIS 384 Part 1-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1 -2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "-Check of the ratio and polarity\nof built-in current transformer\n-Determination of capacitances\nwindings-to-earth and\nbetween windings\n-Measurement of dissipation\nfactor (tan δ) of the insulation\nsystem capacitances",
+     "method": "-มอก. 384 เล่ม 1 -2567\n(TIS 384 Part 1-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1 -2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "-Temperature-rise test",
+     "method": "-มอก. 384 เล่ม 2 -2567\n(TIS 384 Part 2-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 2 -2567 | TIS 384 Part 2-2567 (2024)",
+       "key": "TIS 384-2",
+       "family": "TIS 384",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "-Line terminal AC withstand test\n-Switching impulse tests\n-Lightning impulse tests\n-Applied voltage test\n-Induced voltage tests\n-Partial discharge measurement\n-Insulation of auxiliary wiring\n-Check of core and frame\ninsulation for liquid immersed\ntransformers with core or\nframe insulation\n-External clearance in air",
+     "method": "-มอก. 384 เล่ม 3 -2567\n(TIS 384 Part 3-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 3 -2567 | TIS 384 Part 3-2567 (2024)",
+       "key": "TIS 384-3",
+       "family": "TIS 384",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "-Determination of sound level",
+     "method": "-มอก. 384 เล่ม 10 -2567\n(TIS 384 Part 10-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 10 -2567 | TIS 384 Part 10-2567 (2024)",
+       "key": "TIS 384-10",
+       "family": "TIS 384",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "-Measurement of winding\nresistance\n-Measurement of voltage ratio\nand check of phase\ndisplacement\n-Measurement of short-circuit\nimpedance and load loss\n-Measurement of no-load loss\nand current\n-Insulation resistance test\n-Measurement of the power\ntaken by the fan and liquid\npump motors\n-Check of core and frame\ninsulation for liquid immersed\ntransformers with core or frame\ninsulation\n-Test on-load tap-changers\n-Tightness test and pressure test\n-Check of the ratio and polarity\nof built-in current transformer\n-Determination of capacitances\nwindings-to-earth and\nbetween windings\n-Measurement of dissipation\nfactor (tan δ) of the insulation\nsystem capacitances",
+     "method": "-IEC 60076-1 Edition 2.1\n2000-04\n-IEC 60076-1 Edition 3.0\n2011-04",
+     "standards": [
+      {
+       "raw": "IEC 60076-1 Edition 2.1\n2000-04 | IEC 60076-1 Edition 3.0\n2011-04",
+       "key": "IEC 60076-1",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "-Temperature-rise test",
+     "method": "-IEC 60076-2 Second\nedition 1993-04\n-IEC 60076-2 Edition 3.0\n2011-02",
+     "standards": [
+      {
+       "raw": "IEC 60076-2 | IEC 60076-2 Edition 3.0\n2011-02",
+       "key": "IEC 60076-2",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "-Line terminal AC withstand test\n-Check of core and frame\ninsulation for liquid immersed\ntransformers with core or frame\ninsulation",
+     "method": "-IEC 60076-3 Edition 3.0\n2013-07\n-IEC 60076-3 Edition 3.0\n2018-03",
+     "standards": [
+      {
+       "raw": "IEC 60076-3 Edition 3.0\n2013-07 | IEC 60076-3 Edition 3.0\n2018-03",
+       "key": "IEC 60076-3",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "-Switching impulse tests\n-Lightning impulse tests\n-Applied voltage test\n-Induced voltage tests\n-Partial discharge measurement\n-Insulation of auxiliary wiring\n-External clearance in air",
+     "method": "-IEC 60076-3 Second\nedition 2000-03\n-IEC 60076-3 Edition 3.0\n2013-07\n-IEC 60076-3 Edition 3.0\n2018-03",
+     "standards": [
+      {
+       "raw": "IEC 60076-3 | IEC 60076-3 Edition 3.0\n2013-07 | IEC 60076-3 Edition 3.0\n2018-03",
+       "key": "IEC 60076-3",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "-Determination of sound level",
+     "method": "-IEC 60076-10 First edition\n2001-05\n-IEC 60076-10 Edition 2.0\n2016-03",
+     "standards": [
+      {
+       "raw": "IEC 60076-10 | IEC 60076-10 Edition 2.0\n2016-03",
+       "key": "IEC 60076-10",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "-Resistance measurement\n-Ratio tests\n-Load losses and impedance\nvoltage\n-No-load losses and excitation\ncurrent\n-Switching impulse tests\n-Lightning impulse tests\n-Applied voltage test\n-Induced voltage tests\n-Temperature-rise test\n-Audible sound emissions\n-Insulation resistance test\n-Partial discharge measurement\n-Polarity and phase-relation\ntests\n-Insulation power-factor tests\n(tan δ)",
+     "method": "-IEEE Std. C57.12.90: 2010\n-IEEE Std. C57.12.90: 2015\n-IEEE Std. C57.12.90: 2021",
+     "standards": [
+      {
+       "raw": "IEEE Std. C57.12.90: 2010 | IEEE Std. C57.12.90: 2015 | IEEE Std. C57.12.90: 2021",
+       "key": "IEEE C57.12.90",
+       "family": "IEEE C57",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "-Measurement of winding\nresistance\n-Measurement of voltage ratio\nand check of polarity and phase\ndisplacement\n-Measurement of short-circuit\nimpedance and load loss\n-Measurement of no-load loss\nand current\n-Switching impulse tests\n-Lightning impulse tests\n-Applied voltage test\n-Induced voltage tests\n-Temperature-rise test\n-Determination of sound levels\n-Insulation resistance test\n-Insulation of auxiliary wiring\n-Measurement of the power\ntaken by the fan and oil pump\nmotors\n-Leak testing with pressure\n-Tests on on-load tap-changers\n-External clearance in air\n-Determination of capacitances\nwindings-to-earth and\nbetween windings\n-Measurement of dissipation\nfactor (tan δ) of the insulation\nsystem capacitances",
+     "method": "-JEC 2200:1995\n-JEC 2200:2014",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "JEC 2200:1995",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "JEC 2200:2014",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-1",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-2",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-3",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-10",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-1",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-2",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-3",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-10",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE C57.12.90",
+     "family": "IEEE C57",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. หม้อแปลงไฟฟ้า: หม้อแปลงไฟฟ้าแบบ\nน้ำมันที่มีแรงดันไฟฟ้าสูงสุดสำหรับ\nบริภัณฑ์ไม่เกิน 550 kV\n- ขนาด 5 kVA ขึ้นไปถึง 1 000 MVA\nสำหรับหม้อแปลงไฟฟ้า 3 เฟส\n(Power transformer: Oil-immersed type\ntransformer rated voltage up to and\nincluding 550 kV\n- 3 phase transformer with rated power\n5 kVA up to and including 1 000 MVA)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "-การวัดอิมพิแดนซ์ลำดับศูนย์ของ\nหม้อแปลง 3 เฟส\n(Zero-sequence impedance(s) on three-\nphase transformers)",
+     "method": "-มอก. 384-2543\n(TIS 384-2543 (2000))",
+     "standards": [
+      {
+       "raw": "มอก. 384-2543 | TIS 384-2543 (2000)",
+       "key": "TIS 384",
+       "family": "TIS 384",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "-Measurement of zero-\nsequence impedance(s) on\nthree-phase transformers",
+     "method": "-มอก. 384 เล่ม 1 -2567\n(TIS 384 Part 1-2567 (2024))\n-IEC 60076-1 Edition 2.1\n2000-04\n-IEC 60076-1 Edition 3.0\n2011-04\n-JEC 2200:1995\n-JEC 2200:2014",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1 -2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-1 Edition 2.1\n2000-04 | IEC 60076-1 Edition 3.0\n2011-04",
+       "key": "IEC 60076-1",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "JEC 2200:1995",
+       "kind": "unknown_code"
+      },
+      {
+       "text": "JEC 2200:2014",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "-Zero-phase-sequence\nimpedance",
+     "method": "-IEEE Std. C57.12.90: 2010\n-IEEE Std. C57.12.90: 2015\n-IEEE Std. C57.12.90: 2021",
+     "standards": [
+      {
+       "raw": "IEEE Std. C57.12.90: 2010 | IEEE Std. C57.12.90: 2015 | IEEE Std. C57.12.90: 2021",
+       "key": "IEEE C57.12.90",
+       "family": "IEEE C57",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-1",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-1",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE C57.12.90",
+     "family": "IEEE C57",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

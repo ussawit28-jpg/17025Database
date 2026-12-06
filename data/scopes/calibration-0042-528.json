@@ -1,0 +1,296 @@
+{
+ "id": 528,
+ "type": "calibration",
+ "accreditation_no": "0042",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-374/DcO0nTmol6-date_time20250314_030328.pdf/Calibration 0042 Issue No.1_2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-374/DcO0nTmol6-date_time20250314_030328.pdf/Calibration 0042 Issue No.1_2.pdf",
+  "sha256": "11ee6ee895963643063b292df13fcc6a104b74e913e5c43b1d13b7de46c5a68a",
+  "bytes": 163215
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0096",
+  "accreditation_no": "0042",
+  "issue_no": "1",
+  "valid_from": "13 มีนาคม พ.ศ. 2566",
+  "valid_to": "12 มีนาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, dial and digital caliper\n(for external measurement)\n0 mm to 150 mm\n> 150 mm to 200 mm\n> 200 mm to 300 mm\n> 300 mm to 450 mm\n> 450 mm to 600 mm\n(for internal measurement)\n20 mm to 100 mm\n> 100 mm to 150 mm\n> 150 mm to 250 mm\n> 250 mm to 350 mm\n> 350 mm to 450 mm\n> 450 mm to 600 mm",
+     "cmc": "14 µm\n15 µm\n16 µm\n18 µm\n21 µm\n14 µm\n15 µm\n16 µm\n17 µm\n19 µm\n22 µm",
+     "method": "Based on JIS B 7507 : 2016",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "Based on JIS B 7507 : 2016"
+      ],
+      [
+       "(for external measurement)",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 150 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "> 150 mm to 200 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "> 300 mm to 450 mm",
+       "18 µm",
+       ""
+      ],
+      [
+       "> 450 mm to 600 mm",
+       "21 µm",
+       ""
+      ],
+      [
+       "(for internal measurement)",
+       "",
+       ""
+      ],
+      [
+       "20 mm to 100 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "> 100 mm to 150 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "> 150 mm to 250 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "> 250 mm to 350 mm",
+       "17 µm",
+       ""
+      ],
+      [
+       "> 350 mm to 450 mm",
+       "19 µm",
+       ""
+      ],
+      [
+       "> 450 mm to 600 mm",
+       "22 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Micrometer caliper\nfor external measurement\n0 mm to 25 mm\n> 25 mm to 50 mm\n> 50 mm to 75 mm\n> 75 mm to 100 mm\n> 100 mm to 125 mm\n> 125 mm to 150 mm\n> 150 mm to 175 mm\n> 175 mm to 200 mm\n> 200 mm to 225 mm\n> 225 mm to 250 mm\n> 250 mm to 275 mm\n> 275 mm to 300 mm",
+     "cmc": "0.90 µm\n1.5 µm\n2.1 µm\n2.8 µm\n3.4 µm\n4.1 µm\n4.8 µm\n5.5 µm\n6.1 µm\n6.8 µm\n7.5 µm\n8.1 µm",
+     "method": "Based on JIS B 7502 : 2016",
+     "lines": [
+      [
+       "Micrometer caliper",
+       "",
+       "Based on JIS B 7502 : 2016"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "0.90 µm",
+       ""
+      ],
+      [
+       "> 25 mm to 50 mm",
+       "1.5 µm",
+       ""
+      ],
+      [
+       "> 50 mm to 75 mm",
+       "2.1 µm",
+       ""
+      ],
+      [
+       "> 75 mm to 100 mm",
+       "2.8 µm",
+       ""
+      ],
+      [
+       "> 100 mm to 125 mm",
+       "3.4 µm",
+       ""
+      ],
+      [
+       "> 125 mm to 150 mm",
+       "4.1 µm",
+       ""
+      ],
+      [
+       "> 150 mm to 175 mm",
+       "4.8 µm",
+       ""
+      ],
+      [
+       "> 175 mm to 200 mm",
+       "5.5 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 225 mm",
+       "6.1 µm",
+       ""
+      ],
+      [
+       "> 225 mm to 250 mm",
+       "6.8 µm",
+       ""
+      ],
+      [
+       "> 250 mm to 275 mm",
+       "7.5 µm",
+       ""
+      ],
+      [
+       "> 275 mm to 300 mm",
+       "8.1 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7502 : 2016",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Dial gauge\n0 mm to 5 mm\n> 5 mm to 25 mm\nDial test indicator\n0 mm to 0.14 mm\n> 0.14 mm to 0.6 mm\n> 0.6 mm to 1.6 mm",
+     "cmc": "1.0 µm\n3.1 µm\n1.0 µm\n1.1 µm\n2.5 µm",
+     "method": "Based on JIS B 7503 : 2011\nBased on JIS B 7533 : 2015",
+     "lines": [
+      [
+       "Dial gauge",
+       "",
+       "Based on JIS B 7503 : 2011"
+      ],
+      [
+       "0 mm to 5 mm",
+       "1.0 µm",
+       ""
+      ],
+      [
+       "> 5 mm to 25 mm",
+       "3.1 µm",
+       ""
+      ],
+      [
+       "Dial test indicator",
+       "",
+       "Based on JIS B 7533 : 2015"
+      ],
+      [
+       "0 mm to 0.14 mm",
+       "1.0 µm",
+       ""
+      ],
+      [
+       "> 0.14 mm to 0.6 mm",
+       "1.1 µm",
+       ""
+      ],
+      [
+       "> 0.6 mm to 1.6 mm",
+       "2.5 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7503 : 2011",
+       "key": "JIS B7503",
+       "family": "JIS B7503",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7533 : 2015",
+       "key": "JIS B7533",
+       "family": "JIS B7533",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7503",
+     "family": "JIS B7503",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7533",
+     "family": "JIS B7533",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

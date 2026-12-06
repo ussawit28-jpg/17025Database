@@ -1,0 +1,162 @@
+{
+ "id": 886,
+ "type": "testing",
+ "accreditation_no": "1750",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-307/CktYhILG9r-date_time20240409_120401..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-307/CktYhILG9r-date_time20240409_120401..pdf",
+  "sha256": "571c218d5560ab88e6cdf362abd50a819b2b33a902cc9153c6ec13477fabb47d",
+  "bytes": 217214
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0116",
+  "accreditation_no": "1750",
+  "issue_no": "1",
+  "valid_from": "29 มีนาคม พ.ศ. 2567",
+  "valid_to": "28 มีนาคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Part/products made from\nmetals and nonmetals",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Resistance to corrosion with\nsalt spray",
+     "method": "- MIL-STD-810H : 2019\n(Method 509.7 Salt fog)",
+     "standards": [
+      {
+       "raw": "MIL-STD-810H : 2019",
+       "key": "MIL-STD-810H",
+       "family": "MIL-STD-810H",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "MIL-STD-810H",
+     "family": "MIL-STD-810H",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Enclosure of products",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ระดับชั้นการป้องกัน (รหัส IP)\n(Degree of protection (IP code)\n• IP5X, IP6X\n• IPX3, IPX4, IPX5, IPX6",
+     "method": "- มอก. 513-2553\n(TIS 513-2553 (2010))\n- IEC 60529 : 2001-02",
+     "standards": [
+      {
+       "raw": "มอก. 513-2553 | TIS 513-2553 (2010)",
+       "key": "TIS 513",
+       "family": "TIS 513",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60529 : 2001-02",
+       "key": "IEC 60529",
+       "family": "IEC 60529",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 513",
+     "family": "TIS 513",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60529",
+     "family": "IEC 60529",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอุตสาหกรรมป้องกันประเทศ (National defense industry field)",
+   "product": "1. Weapons : Small arms\n- Hand and shoulder weapons\nand machine guns",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Accuracy\n- Dispersion",
+     "method": "- TOP 03-2-045A : 2016",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "TOP 03-2-045A : 2016",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอุตสาหกรรมป้องกันประเทศ (National defense industry field)",
+   "product": "2. Armors or artificial armors or\nmaterials used to fabricate\narmor",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Ballistic resistant protective\nmaterials",
+     "method": "- NIJ Standard 0108.01 : 1985",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "NIJ Standard 0108.01 : 1985",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาอุตสาหกรรมป้องกันประเทศ (National defense industry field)",
+   "product": "3. Vehicle cabin",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Air conditioning\n(Temperature within the\nvehicle cabin)",
+     "method": "- MIL-STD-1472H : 2020\n(Item 5.6.6.3 Air conditioning)",
+     "standards": [
+      {
+       "raw": "MIL-STD-1472H : 2020",
+       "key": "MIL-STD-1472H",
+       "family": "MIL-STD-1472H",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "MIL-STD-1472H",
+     "family": "MIL-STD-1472H",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

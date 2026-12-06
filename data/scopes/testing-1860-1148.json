@@ -1,0 +1,800 @@
+{
+ "id": 1148,
+ "type": "testing",
+ "accreditation_no": "1860",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-012/4avqlqQU4p-date_time20260909_010945..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-69-012/4avqlqQU4p-date_time20260909_010945..pdf",
+  "sha256": "14196aa8162fbb9b5dc32becaee54750a4914d215e145ee993e9924c34480742",
+  "bytes": 381590
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0058",
+  "accreditation_no": "1860",
+  "issue_no": "1",
+  "valid_from": "26 สิงหาคม พ.ศ. 2569",
+  "valid_to": "25 สิงหาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electric field)",
+   "product": "Hardware, substation, connectors\nand accessories for overhead lines\nand under lines\n- Guying hardware\n- Overhead line hardware\n- Overhead ground wire\n- Channel steel 150x75x6.2 mm,\n2500 Long\n- Support for concrete platform\n- Bolt\n- Grounding hardware\n- Clamp with bolt for galvanized\nsteel",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Dimension",
+     "method": "- PEA spec no. RHDW-001/2546\n- PEA spec no. RHDW-011/2556\n- PEA spec no. RHDW-013/2554\n- PEA spec no. R-599/2538\n- PEA spec no. RHDW-004/2550\n- PEA spec no. SA3-015/49008\n- PEA spec no. RHDW-022/2542\n- PEA spec no. M-1/2018\n- PEA spec no. R-324/2539\n- PEA spec no. RHDW-033/2565\nrefer to IEC 61284-1997",
+     "standards": [
+      {
+       "raw": "PEA spec no. RHDW-001",
+       "key": "PEA RHDW-001",
+       "family": "PEA RHDW-001",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-011",
+       "key": "PEA RHDW-011",
+       "family": "PEA RHDW-011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-013",
+       "key": "PEA RHDW-013",
+       "family": "PEA RHDW-013",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. R-599",
+       "key": "PEA R-599",
+       "family": "PEA R-599",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-004",
+       "key": "PEA RHDW-004",
+       "family": "PEA RHDW-004",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-022",
+       "key": "PEA RHDW-022",
+       "family": "PEA RHDW-022",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. M-1",
+       "key": "PEA M-1",
+       "family": "PEA M-1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. R-324",
+       "key": "PEA R-324",
+       "family": "PEA R-324",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-033",
+       "key": "PEA RHDW-033",
+       "family": "PEA RHDW-033",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61284-1997",
+       "key": "IEC 61284",
+       "family": "IEC 61284",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "PEA spec no. SA3-015/49008",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RHDW-001",
+     "family": "PEA RHDW-001",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-011",
+     "family": "PEA RHDW-011",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-013",
+     "family": "PEA RHDW-013",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-599",
+     "family": "PEA R-599",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-004",
+     "family": "PEA RHDW-004",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-022",
+     "family": "PEA RHDW-022",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA M-1",
+     "family": "PEA M-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-324",
+     "family": "PEA R-324",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-033",
+     "family": "PEA RHDW-033",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61284",
+     "family": "IEC 61284",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electric field)",
+   "product": "Hardware, substation, connectors\nand accessories for overhead\nlines and under lines - Preformed dead-end\n- Preformed dead-end for low\nvoltage PVC\n- H-TYPE compression tap\nconnectors\n- Compression splicing sleeve\n- Substation connectors\n- Connectors and electrical\ncontact compound\n- Aerial cable corner support\nbracket\n- Rack for horizontal spool\ninsulator installation\n- Overhead line hardware",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Dimension (cont.)",
+     "method": "- PEA spec no. RCBL-058/2563\n- PEA spec no. RCBL-070/2565\n- PEA spec no. RCBL-026/2564\n- PEA spec no. RCBL-073/2564\n- PEA spec no. RCBL-018/2564\n- PEA spec no. R-652-2538\n- PEA spec no. RHDW-032/2564\n- PEA spec no. RHDW-028/2560\n- PEA spec no. R-599/2538\nrefer to IEC 61284-1997",
+     "standards": [
+      {
+       "raw": "PEA spec no. RCBL-058",
+       "key": "PEA RCBL-058",
+       "family": "PEA RCBL-058",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RCBL-070",
+       "key": "PEA RCBL-070",
+       "family": "PEA RCBL-070",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RCBL-026",
+       "key": "PEA RCBL-026",
+       "family": "PEA RCBL-026",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RCBL-073",
+       "key": "PEA RCBL-073",
+       "family": "PEA RCBL-073",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RCBL-018",
+       "key": "PEA RCBL-018",
+       "family": "PEA RCBL-018",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. R-652-2538",
+       "key": "PEA R-652",
+       "family": "PEA R-652",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-032",
+       "key": "PEA RHDW-032",
+       "family": "PEA RHDW-032",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-028",
+       "key": "PEA RHDW-028",
+       "family": "PEA RHDW-028",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. R-599",
+       "key": "PEA R-599",
+       "family": "PEA R-599",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61284-1997",
+       "key": "IEC 61284",
+       "family": "IEC 61284",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RCBL-058",
+     "family": "PEA RCBL-058",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RCBL-070",
+     "family": "PEA RCBL-070",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RCBL-026",
+     "family": "PEA RCBL-026",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RCBL-073",
+     "family": "PEA RCBL-073",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RCBL-018",
+     "family": "PEA RCBL-018",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-652",
+     "family": "PEA R-652",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-032",
+     "family": "PEA RHDW-032",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-028",
+     "family": "PEA RHDW-028",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-599",
+     "family": "PEA R-599",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61284",
+     "family": "IEC 61284",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electric field)",
+   "product": "Hardware, substation, connectors\nand accessories for overhead\nlines and under lines - Connectors and electrical\ncontact compound\n- Strain and suspension hardware\n- Insulator pins, racks, clevises,\nand hardware fitting\n- Communication crossarm\n1000 mm.\n- Communication crossarm\n1700 mm.\n- Accessories for communication\ncrossarm",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Dimension (cont.)",
+     "method": "- PEA spec no. R-506/2546\n- PEA spec no. R-564/2547\n- PEA spec no. R-911/2546\n(RHDW-016/2546)\n- PEA spec no. CTDH-001/2558)\n- PEA spec no. RHDW-024/2557\n- PEA spec no. RHDW-025/2559\n- PEA spec no. RHDW-030/2563\nrefer to IEC 61284-1997",
+     "standards": [
+      {
+       "raw": "PEA spec no. R-506",
+       "key": "PEA R-506",
+       "family": "PEA R-506",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. R-564",
+       "key": "PEA R-564",
+       "family": "PEA R-564",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. R-911",
+       "key": "PEA R-911",
+       "family": "PEA R-911",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. CTDH-001",
+       "key": "PEA CTDH-001",
+       "family": "PEA CTDH-001",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-024",
+       "key": "PEA RHDW-024",
+       "family": "PEA RHDW-024",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-025",
+       "key": "PEA RHDW-025",
+       "family": "PEA RHDW-025",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-030",
+       "key": "PEA RHDW-030",
+       "family": "PEA RHDW-030",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 61284-1997",
+       "key": "IEC 61284",
+       "family": "IEC 61284",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA R-506",
+     "family": "PEA R-506",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-564",
+     "family": "PEA R-564",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-911",
+     "family": "PEA R-911",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA CTDH-001",
+     "family": "PEA CTDH-001",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-024",
+     "family": "PEA RHDW-024",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-025",
+     "family": "PEA RHDW-025",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-030",
+     "family": "PEA RHDW-030",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 61284",
+     "family": "IEC 61284",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electric field)",
+   "product": "Hardware, substation, connectors\nand accessories for overhead\nlines and under lines - Guying hardware\n- Overhead line Hardware\n- Grounding conduit\n- Preformed dead-end\n- Preformed dead-end for low\nvoltage\n- Compression splicing sleeve\n- Connectors and electrical\ncontact compound\n- Insulator pins, racks, clevises\nand hardware fitting\n- Strain and suspension hardware\n- Accessories for communication\ncrossarm",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Tensile test",
+     "method": "- PEA spec no. RHDW-001/2546\n- PEA spec no. RHDW-011/2556\n- PEA spec no. RHDW-013/2554\n- PEA spec no. R-324/2539\n- PEA spec no. RCBL-058/2563\n- PEA spec no. RCBL-070/2565\n- PEA spec no. RCBL-073/2564\n- PEA spec no. R-506/2546\n- PEA spec no. R-911/2546\n(RHDW-016/2546)\n- PEA spec no. R-564/2547\n- PEA spec no. RHDW-030/2563\nrefer to ASTM F606/F606M-16",
+     "standards": [
+      {
+       "raw": "PEA spec no. RHDW-001",
+       "key": "PEA RHDW-001",
+       "family": "PEA RHDW-001",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-011",
+       "key": "PEA RHDW-011",
+       "family": "PEA RHDW-011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-013",
+       "key": "PEA RHDW-013",
+       "family": "PEA RHDW-013",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. R-324",
+       "key": "PEA R-324",
+       "family": "PEA R-324",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RCBL-058",
+       "key": "PEA RCBL-058",
+       "family": "PEA RCBL-058",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RCBL-070",
+       "key": "PEA RCBL-070",
+       "family": "PEA RCBL-070",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RCBL-073",
+       "key": "PEA RCBL-073",
+       "family": "PEA RCBL-073",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. R-506",
+       "key": "PEA R-506",
+       "family": "PEA R-506",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. R-911",
+       "key": "PEA R-911",
+       "family": "PEA R-911",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. R-564",
+       "key": "PEA R-564",
+       "family": "PEA R-564",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-030",
+       "key": "PEA RHDW-030",
+       "family": "PEA RHDW-030",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM F606/F606M-16",
+       "key": "ASTM F606",
+       "family": "ASTM F606",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RHDW-001",
+     "family": "PEA RHDW-001",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-011",
+     "family": "PEA RHDW-011",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-013",
+     "family": "PEA RHDW-013",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-324",
+     "family": "PEA R-324",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RCBL-058",
+     "family": "PEA RCBL-058",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RCBL-070",
+     "family": "PEA RCBL-070",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RCBL-073",
+     "family": "PEA RCBL-073",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-506",
+     "family": "PEA R-506",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-911",
+     "family": "PEA R-911",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-564",
+     "family": "PEA R-564",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-030",
+     "family": "PEA RHDW-030",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F606",
+     "family": "ASTM F606",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electric field)",
+   "product": "Hardware, substation, connectors\nand accessories for overhead\nlines and under lines - Guying hardware\n- Overhead line hardware\n- Overhead ground wire\n- Channel steel 150x75x6.2 mm,\n2500 Long\n- Support for concrete platform\n- Bolt\n- Grounding hardware\n- Clamp with bolt for galvanized\nsteel\n- Connectors and electrical\ncontact compound\n- Aerial cable corner support\nbracket",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Zinc coating thickness",
+     "method": "- PEA spec no. RHDW-001/2546\n- PEA spec no. RHDW-011/2556\n- PEA spec no. RHDW-013/2554\n- PEA spec no. RHDW-004/2550\n- PEA spec no. SA3-015/49008\n- PEA spec no. RHDW-022/2542\n- PEA spec no. M-1/2018\n- PEA spec no. R-324/2539\n- PEA spec no. RHDW-033/2565\n- PEA spec no. R-652/2538\n- PEA spec no. RHDW-032/2564\nrefer to ASTM B499-09 (2021)",
+     "standards": [
+      {
+       "raw": "PEA spec no. RHDW-001",
+       "key": "PEA RHDW-001",
+       "family": "PEA RHDW-001",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-011",
+       "key": "PEA RHDW-011",
+       "family": "PEA RHDW-011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-013",
+       "key": "PEA RHDW-013",
+       "family": "PEA RHDW-013",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-004",
+       "key": "PEA RHDW-004",
+       "family": "PEA RHDW-004",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-022",
+       "key": "PEA RHDW-022",
+       "family": "PEA RHDW-022",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. M-1",
+       "key": "PEA M-1",
+       "family": "PEA M-1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. R-324",
+       "key": "PEA R-324",
+       "family": "PEA R-324",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-033",
+       "key": "PEA RHDW-033",
+       "family": "PEA RHDW-033",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. R-652",
+       "key": "PEA R-652",
+       "family": "PEA R-652",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-032",
+       "key": "PEA RHDW-032",
+       "family": "PEA RHDW-032",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM B499-09 (2021)",
+       "key": "ASTM B499",
+       "family": "ASTM B499",
+       "role": "ถูกอ้างถึง"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "PEA spec no. SA3-015/49008",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RHDW-001",
+     "family": "PEA RHDW-001",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-011",
+     "family": "PEA RHDW-011",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-013",
+     "family": "PEA RHDW-013",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-004",
+     "family": "PEA RHDW-004",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-022",
+     "family": "PEA RHDW-022",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA M-1",
+     "family": "PEA M-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-324",
+     "family": "PEA R-324",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-033",
+     "family": "PEA RHDW-033",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-652",
+     "family": "PEA R-652",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-032",
+     "family": "PEA RHDW-032",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM B499",
+     "family": "ASTM B499",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electric field)",
+   "product": "Hardware, substation, connectors\nand accessories for overhead\nlines and under lines - Rack for horizontal spool\n- Overhead line hardware\n- Connectors and electrical\ncontact compound\n- Insulator pins, racks, clevises,\nand hardware fitting\n- Communication crossarm\n1000 mm.\n- Communication crossarm\n1700 mm.\n- Accessories for communication\ncrossarm",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Zinc coating thickness\n(cont.)",
+     "method": "- PEA spec no. RHDW-028/2560\n- PEA spec no. R-599/2538\n- PEA spec no. R-506/2546\n- PEA spec no. R-911/2546\n(RHDW-016/2546)\n- PEA spec no. CTDH-001/2558\n- PEA spec no. RHDW-025/2559\n- PEA spec no. RHDW-024/2557\n- PEA spec no. RHDW-030/2563\nrefer to ASTM B499-09 (2021)",
+     "standards": [
+      {
+       "raw": "PEA spec no. RHDW-028",
+       "key": "PEA RHDW-028",
+       "family": "PEA RHDW-028",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. R-599",
+       "key": "PEA R-599",
+       "family": "PEA R-599",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. R-506",
+       "key": "PEA R-506",
+       "family": "PEA R-506",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. R-911",
+       "key": "PEA R-911",
+       "family": "PEA R-911",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. CTDH-001",
+       "key": "PEA CTDH-001",
+       "family": "PEA CTDH-001",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-025",
+       "key": "PEA RHDW-025",
+       "family": "PEA RHDW-025",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-024",
+       "key": "PEA RHDW-024",
+       "family": "PEA RHDW-024",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PEA spec no. RHDW-030",
+       "key": "PEA RHDW-030",
+       "family": "PEA RHDW-030",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM B499-09 (2021)",
+       "key": "ASTM B499",
+       "family": "ASTM B499",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "PEA RHDW-028",
+     "family": "PEA RHDW-028",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-599",
+     "family": "PEA R-599",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-506",
+     "family": "PEA R-506",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA R-911",
+     "family": "PEA R-911",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA CTDH-001",
+     "family": "PEA CTDH-001",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-025",
+     "family": "PEA RHDW-025",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-024",
+     "family": "PEA RHDW-024",
+     "role": "หลัก"
+    },
+    {
+     "key": "PEA RHDW-030",
+     "family": "PEA RHDW-030",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM B499",
+     "family": "ASTM B499",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": 615,
+ "type": "calibration",
+ "accreditation_no": "0450",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_085/glkRZ5yoUM-date_time20241108_111118.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_085/glkRZ5yoUM-date_time20241108_111118.pdf",
+  "sha256": "d8bd4f292e1b6227b65e568b24b06f08c4938f9f1db2b3ce9a005ac1420416b3",
+  "bytes": 143540
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0176",
+  "accreditation_no": "0450",
+  "issue_no": "2",
+  "valid_from": "24 ตุลาคม พ.ศ. 2567",
+  "valid_to": "2 เมษายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "เครื่องมือแพทย์ (Medical device)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Non-invasive Sphygmomanometer\nStatic pressure\n0 kPa to 40 kPa\nPulse rate\n30 BPM to 200 BPM\nVolumetric infusion pump\nFlow Rate\n10 ml/h to 200 ml/h",
+     "cmc": "0.32 kPa\n2.0 BPM\n2.5 %",
+     "method": "SMM 02-1\nclause 7.3.2 and 7.3.3\nSMM 03-1",
+     "lines": [
+      [
+       "Non-invasive Sphygmomanometer",
+       "",
+       "SMM 02-1"
+      ],
+      [
+       "Static pressure",
+       "",
+       "clause 7.3.2 and 7.3.3"
+      ],
+      [
+       "0 kPa to 40 kPa",
+       "0.32 kPa",
+       ""
+      ],
+      [
+       "Pulse rate",
+       "",
+       ""
+      ],
+      [
+       "30 BPM to 200 BPM",
+       "2.0 BPM",
+       ""
+      ],
+      [
+       "Volumetric infusion pump",
+       "",
+       "SMM 03-1"
+      ],
+      [
+       "Flow Rate",
+       "",
+       ""
+      ],
+      [
+       "10 ml/h to 200 ml/h",
+       "2.5 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "SMM 02-1",
+       "key": "SMM 02-1",
+       "family": "SMM 02-1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SMM 03-1",
+       "key": "SMM 03-1",
+       "family": "SMM 03-1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "SMM 02-1",
+     "family": "SMM 02-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "SMM 03-1",
+     "family": "SMM 03-1",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

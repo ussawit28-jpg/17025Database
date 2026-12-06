@@ -1,0 +1,508 @@
+{
+ "id": 494,
+ "type": "testing",
+ "accreditation_no": "1682",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-218/g7dWebh9F4-date_time20241025_101014.pdf/ftZcd0owb3-date_time20230120_090156..pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-218/g7dWebh9F4-date_time20241025_101014.pdf/ftZcd0owb3-date_time20230120_090156..pdf",
+  "sha256": "374a023eec790881e0442029cb2f8938ec708330db9f4228ed50691ed9530a16",
+  "bytes": 107415
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0064",
+  "accreditation_no": "1682",
+  "issue_no": "1",
+  "valid_from": "28 ธันวาคม พ.ศ. 2565",
+  "valid_to": "27 ธันวาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กแผ่นรีดเย็นและ\nเหล็กแผ่นคาร์บอนรีดเย็น\n(Cold rolled steel sheet and\ncold rolled carbon steel sheet)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Chemical composition\n• Carbon\n0.003% to 1.20% by weight\n• Silicon\n0.003% to 1.10% by weight\n• Manganese\n0.007% to 1.80% by weight\n• Phosphorous\n0.002% to 0.10% by weight\n• Sulfur\n0.002% to 0.050% by weight\n• Copper\n0.002% to 0.670% by weight\n• Nickel\n0.003% to 0.70% by weight\n• Chromium\n0.002% to 1.30% by weight\n• Aluminum\n0.010% to 0.30% by weight\n• Nitrogen\n0.001% to 0.010% by weight",
+     "method": "- WI: QW-TP-039 based on\nASTM E 415-2021",
+     "standards": [
+      {
+       "raw": "QW-TP-039",
+       "key": "IN-HOUSE QW-TP-039",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-2021",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE QW-TP-039",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กแผ่นรีดเย็นและ\nเหล็กแผ่นคาร์บอนรีดเย็น (Cold rolled steel sheet and\ncold rolled carbon steel sheet)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- แรงสูงสุด\n(Maximum force)\n- ความต้านทานแรงดึง\n(Tensile strength)\n- ความยืด\n(Elongation)\n- ความเค้นคราก\n(Yield strength)\n- ความเค้นพิสูจน์\n(Proof strength)\n- การยืดที่จุดครากเป็นร้อยละ\n(Percentage yield point extension)\nช่วง 1 kN ถึง 100 kN\n(Load 1 kN to 100 kN)",
+     "method": "- มอก. 2172 เล่ม 1-2556\n(TIS 2172 Part 1-2556 (2013))\n- JIS Z 2241 : 2020",
+     "standards": [
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS 2172 Part 1-2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241 : 2020",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Yield strength\n- Tensile strength\n- Yield point elongation\n- Uniform elongation\nLoad 1 kN to 100 kN",
+     "method": "- ASTM A370-2021\n- ASTM E8/E8M-21",
+     "standards": [
+      {
+       "raw": "ASTM A370-2021",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M-21",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ความแข็งรอกเวลล์\n(Rockwell hardness test)\n• HRBW\n• HR30TW",
+     "method": "- มอก. 2171 เล่ม 1-2555\n(TIS 2171 Part 1-2555 (2012))\n- ISO 6508-1 : 2016\n- ASTM E18-20\n- JIS Z 2245 : 2021",
+     "standards": [
+      {
+       "raw": "มอก. 2171 เล่ม 1-2555 | TIS 2171 Part 1-2555 (2012)",
+       "key": "TIS 2171-1",
+       "family": "TIS 2171",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6508-1 : 2016",
+       "key": "ISO 6508-1",
+       "family": "ISO 6508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E18-20",
+       "key": "ASTM E18",
+       "family": "ASTM E18",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2245 : 2021",
+       "key": "JIS Z2245",
+       "family": "JIS Z2245",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ความแข็งวิกเกอร์ส\n(Vickers hardness test)\n• HV5",
+     "method": "- มอก. 2169 เล่ม 1-2555\n(TIS 2169 Part 1-2555 (2012))\n- ISO 6507-1 : 2018\n- JIS Z 2244-1 : 2020",
+     "standards": [
+      {
+       "raw": "มอก. 2169 เล่ม 1-2555 | TIS 2169 Part 1-2555 (2012)",
+       "key": "TIS 2169-1",
+       "family": "TIS 2169",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6507-1 : 2018",
+       "key": "ISO 6507-1",
+       "family": "ISO 6507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2244-1 : 2020",
+       "key": "JIS Z2244-1",
+       "family": "JIS Z2244",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- การดัดโค้ง\n(Bending test)",
+     "method": "- มอก. 2173-2555\n(TIS 2173-2555 (2012))\n- JIS Z 2248-2014",
+     "standards": [
+      {
+       "raw": "มอก. 2173-2555 | TIS 2173-2555 (2012)",
+       "key": "TIS 2173",
+       "family": "TIS 2173",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2248-2014",
+       "key": "JIS Z2248",
+       "family": "JIS Z2248",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2171-1",
+     "family": "TIS 2171",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6508-1",
+     "family": "ISO 6508",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E18",
+     "family": "ASTM E18",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2245",
+     "family": "JIS Z2245",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2169-1",
+     "family": "TIS 2169",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6507-1",
+     "family": "ISO 6507",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2244-1",
+     "family": "JIS Z2244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2173",
+     "family": "TIS 2173",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2248",
+     "family": "JIS Z2248",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กแผ่นรีดเย็นเคลือบ\nสังกะสี\n(Zinc-coated cold rolled steel\nsheet)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความยืด\n(Elongation)\nLoad 1 kN to 100 kN",
+     "method": "- มอก. 2223-2558 อ้างอิง\nมอก. 2172 เล่ม 1-2556\n(TIS 2223-2558 (2015) Refer to\nTIS 2172 Part 1-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2223-2558 | TIS 2223-2558 (2015)",
+       "key": "TIS 2223",
+       "family": "TIS 2223",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS 2172 Part 1-2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Tensile strength\n- Yield strength\n- Elongation\nLoad 1 kN to 100 kN",
+     "method": "- JIS Z 2241 : 2020",
+     "standards": [
+      {
+       "raw": "JIS Z 2241 : 2020",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ความแข็งรอกเวลล์\n(Rockwell hardness test)\n• HRBW",
+     "method": "- มอก. 2223-2558 อ้างอิง\nมอก. 2171 เล่ม 1-2555\n(TIS 2223-2558 (2015) Refer to\nTIS 2171 Part 1-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 2223-2558 | TIS 2223-2558 (2015)",
+       "key": "TIS 2223",
+       "family": "TIS 2223",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2171 เล่ม 1-2555 | TIS 2171 Part 1-2555 (2012)",
+       "key": "TIS 2171-1",
+       "family": "TIS 2171",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ความแข็งวิกเกอร์ส\n(Vickers hardness test)\n• HV5",
+     "method": "- มอก. 2223-2558 อ้างอิง\nมอก. 2169 เล่ม 1-2555\n(TIS 2223-2558 (2015) Refer to\nTIS 2169 Part 1-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 2223-2558 | TIS 2223-2558 (2015)",
+       "key": "TIS 2223",
+       "family": "TIS 2223",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2169 เล่ม 1-2555 | TIS 2169 Part 1-2555 (2012)",
+       "key": "TIS 2169-1",
+       "family": "TIS 2169",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2223",
+     "family": "TIS 2223",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2171-1",
+     "family": "TIS 2171",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2169-1",
+     "family": "TIS 2169",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. เหล็กกล้าทรงแบนรีดเย็น\nสำหรับงานทั่วไปและงานดึง\nขึ้นรูป\n(Cold reduced flat steel of\ncommercial and drawing qualities)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 2012-2558 อ้างอิง\nมอก. 2172 เล่ม 1-2556\n(TIS 2012-2558 (2015) Refer to\nTIS 2172 Part 1-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2012-2558 | TIS 2012-2558 (2015)",
+       "key": "TIS 2012",
+       "family": "TIS 2012",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS 2172 Part 1-2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Chemical composition\n• Carbon\n0.003% to 1.20% by weight\n• Manganese\n0.007% to 1.80% by weight\n• Phosphorous\n0.002% to 0.10% by weight\n• Sulfur\n0.002% to 0.050% by weight\n• Aluminum\n0.010% to 0.30% by weight",
+     "method": "- WI: QW-TP-039 based on\nASTM E 415-2021",
+     "standards": [
+      {
+       "raw": "QW-TP-039",
+       "key": "IN-HOUSE QW-TP-039",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 415-2021",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความแข็งรอกเวลล์\n(Rockwell hardness test)\n• HRBW\n• HR30TW",
+     "method": "- มอก. 2012-2558 อ้างอิง\nมอก. 2171 เล่ม 1-2555\n(TIS 2012-2558 (2015) Refer to\nTIS 2171 Part 1-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 2012-2558 | TIS 2012-2558 (2015)",
+       "key": "TIS 2012",
+       "family": "TIS 2012",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2171 เล่ม 1-2555 | TIS 2171 Part 1-2555 (2012)",
+       "key": "TIS 2171-1",
+       "family": "TIS 2171",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความแข็งวิกเกอร์ส\n(Vickers hardness test)\n• HV5",
+     "method": "- มอก. 2012-2558 อ้างอิง\nมอก. 2169 เล่ม 1-2555\n(TIS 2012-2558 (2015) Refer to\nTIS 2169 Part 1-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 2012-2558 | TIS 2012-2558 (2015)",
+       "key": "TIS 2012",
+       "family": "TIS 2012",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2169 เล่ม 1-2555 | TIS 2169 Part 1-2555 (2012)",
+       "key": "TIS 2169-1",
+       "family": "TIS 2169",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2012",
+     "family": "TIS 2012",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE QW-TP-039",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2171-1",
+     "family": "TIS 2171",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2169-1",
+     "family": "TIS 2169",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กกล้ารีดเย็นแผ่นม้วน\nแผ่นแถบและแผ่นตัดสำหรับ\nงานรถยนต์\n(Cold rolled steel coil strip and\nsheet for automobiles uses)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความต้านทานแรงดึงที่จุดคราก\n(Yield strength)\n- ความยืด\n(Elongation)",
+     "method": "- มอก. 2140-2560 อ้างอิง\nมอก. 2172 เล่ม 1-2556\n(TIS 2140-2560 (2017) Refer to\nTIS 2172 Part 1-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2140-2560 | TIS 2140-2560 (2017)",
+       "key": "TIS 2140",
+       "family": "TIS 2140",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2556 | TIS 2172 Part 1-2556 (2013)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2140",
+     "family": "TIS 2140",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

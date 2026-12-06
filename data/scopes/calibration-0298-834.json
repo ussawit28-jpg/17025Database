@@ -1,0 +1,153 @@
+{
+ "id": 834,
+ "type": "calibration",
+ "accreditation_no": "0298",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-650/FAnffYrvrk-date_time20251111_021124.pdf/Calibration 0298 Issued no.2 (1).pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-650/FAnffYrvrk-date_time20251111_021124.pdf/Calibration 0298 Issued no.2 (1).pdf",
+  "sha256": "785533f47d234645aaacee43820a7124e012595249016703424905153d5eb051",
+  "bytes": 161599
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0056",
+  "accreditation_no": "0298",
+  "issue_no": "2",
+  "valid_from": "30 พฤศจิกายน พ.ศ. 2566",
+  "valid_to": "8 กันยายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. อุณหภูมิ (1. Temperature) 2. ความดัน (2. Pressure)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature Indicator with\nsensor\nResistance thermometer\n0 °C to 95 °C\nPressure measuring instrument\nPressure gauge\nDifferential Pressure (Pd)\n0 Pa to 5 000 Pa",
+     "cmc": "0.13 °C\n4.5 Pa",
+     "method": "Comparison with\nstandard thermometer\nBase on DKD-R6-1:03/2014\nPressure medium : air\nPline = 5000 Pa",
+     "lines": [
+      [
+       "Temperature Indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "0 °C to 95 °C",
+       "0.13 °C",
+       ""
+      ],
+      [
+       "Pressure measuring instrument",
+       "",
+       "Base on DKD-R6-1:03/2014"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "Pressure medium : air"
+      ],
+      [
+       "Differential Pressure (Pd)",
+       "",
+       "Pline = 5000 Pa"
+      ],
+      [
+       "0 Pa to 5 000 Pa",
+       "4.5 Pa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R6-1:03",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "ความดัน (Pressure)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Pressure measuring instrument\nPressure gauge\nDifferential Pressure (Pd)\n0 Pa to 5 000 Pa",
+     "cmc": "4.5 Pa",
+     "method": "Base on DKD-R6-1:03/2014\nPressure medium : air\nPline = 5000 Pa",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "Base on DKD-R6-1:03/2014"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "Pressure medium : air"
+      ],
+      [
+       "Differential Pressure (Pd)",
+       "",
+       "Pline = 5000 Pa"
+      ],
+      [
+       "0 Pa to 5 000 Pa",
+       "4.5 Pa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R6-1:03",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "id": 676,
+ "type": "testing",
+ "accreditation_no": "1704",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-314/f12qXRVqlf-date_time20230808_100845..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-314/f12qXRVqlf-date_time20230808_100845..pdf",
+  "sha256": "79258971d8588d8b1c77f063ef1b5054b9afad11808d847412433a0c248d7706",
+  "bytes": 104226
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0201",
+  "accreditation_no": "1704",
+  "issue_no": "1",
+  "valid_from": "12 กันยายน พ.ศ. 2565",
+  "valid_to": "11 กันยายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "ไบโอดีเซล\n(biodiesel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Density at 15 °C\n0.860 0 g/mL to 0.900 0 g/mL",
+     "method": "- ASTM D4052-18a",
+     "standards": [
+      {
+       "raw": "ASTM D4052-18a",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Density at 30 °C\n0.860 0 g/mL to 0.900 0 g/mL",
+     "method": "- ASTM D4052-18a",
+     "standards": [
+      {
+       "raw": "ASTM D4052-18a",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Flash point\n100 °C to 190 °C",
+     "method": "- ASTM D93-20 (Procedure C )",
+     "standards": [
+      {
+       "raw": "ASTM D93-20",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Water content\n0.010% to 0.100% by weight",
+     "method": "- EN ISO 12937-2000",
+     "standards": [
+      {
+       "raw": "EN ISO 12937-2000",
+       "key": "EN ISO 12937",
+       "family": "EN ISO 12937",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 12937"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Cloud point\n(-10) ºC to 20 ºC",
+     "method": "- ASTM D2500-17a",
+     "standards": [
+      {
+       "raw": "ASTM D2500-17a",
+       "key": "ASTM D2500",
+       "family": "ASTM D2500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Acid Number\n0.10 mg KOH/g to 0.50 mg\nKOH/g",
+     "method": "- ASTM D664-18e2\n(Test Method B)",
+     "standards": [
+      {
+       "raw": "ASTM D664-18",
+       "key": "ASTM D664",
+       "family": "ASTM D664",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Kinematic viscosity at 40 ºC\n3.000 o to 5.000 mm2/s",
+     "method": "- ASTM D445-19a",
+     "standards": [
+      {
+       "raw": "ASTM D445-19a",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN ISO 12937",
+     "family": "EN ISO 12937",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 12937"
+     ]
+    },
+    {
+     "key": "ASTM D2500",
+     "family": "ASTM D2500",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D664",
+     "family": "ASTM D664",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

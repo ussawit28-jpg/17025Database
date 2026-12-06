@@ -1,0 +1,53 @@
+{
+ "id": 962,
+ "type": "testing",
+ "accreditation_no": "1710",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-192/Z2SscfE7e1-date_time20240703_030733..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-192/Z2SscfE7e1-date_time20240703_030733..pdf",
+  "sha256": "eeaccd06133ae98cf68129f24040aa57f8d3741441b6f79bf46bfdfbc026d39f",
+  "bytes": 78434
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0195",
+  "accreditation_no": "1710",
+  "issue_no": "2",
+  "valid_from": "19 กุมภาพันธ์ พ.ศ. 2567",
+  "valid_to": "16 กรกฎาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "แอสฟัลต์ซีเมนต์\n(asphalt cement)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "º\n- Penetration at 25 C\n60 to 70",
+     "method": "- ASTM D5/D5M-20",
+     "standards": [
+      {
+       "raw": "ASTM D5/D5M-20",
+       "key": "ASTM D5",
+       "family": "ASTM D5",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D5",
+     "family": "ASTM D5",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

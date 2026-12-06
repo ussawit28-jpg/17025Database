@@ -1,0 +1,851 @@
+{
+ "id": 169,
+ "type": "calibration",
+ "accreditation_no": "0247",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_267/TFYMWMAKZ4-date_time20260515_120510.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_267/TFYMWMAKZ4-date_time20260515_120510.pdf",
+  "sha256": "f25632ca7d89ab9ef7aec95a9840991a20a1759f7daa23052d2b8c52461acc52",
+  "bytes": 202848
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0105",
+  "accreditation_no": "0247",
+  "issue_no": "7",
+  "valid_from": "30 เมษายน พ.ศ. 2569",
+  "valid_to": "8 กันยายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.มิติ (1. Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Airborne particle counter\nby light scattering technique\nBy size\n0.1 µm\n0.15 µm\n0.2 µm\n0.25 µm\n0.3 µm\n0.5 µm\n0.7 µm\n1.0 µm\n2.5 µm\n3.0 µm\n5.0 µm\n10 µm\nBy counting\n0.1 µm\n0.2 µm\n0.3 µm\n0.5 µm to 0.9 µm",
+     "cmc": "0.004 1 µm\n0.005 1 µm\n0.005 1 µm\n0.005 1 µm\n0.006 2 µm\n0.007 4 µm\n0.011 µm\n0.015 µm\n0.027 µm\n0.062 µm\n0.081 µm\n0.17 µm\n2.6 %\n3.1 %\n4.0 %\n5.6 %",
+     "method": "ISO 21501-4",
+     "lines": [
+      [
+       "Airborne particle counter",
+       "",
+       "ISO 21501-4"
+      ],
+      [
+       "by light scattering technique",
+       "",
+       ""
+      ],
+      [
+       "By size",
+       "",
+       ""
+      ],
+      [
+       "0.1 µm",
+       "0.004 1 µm",
+       ""
+      ],
+      [
+       "0.15 µm",
+       "0.005 1 µm",
+       ""
+      ],
+      [
+       "0.2 µm",
+       "0.005 1 µm",
+       ""
+      ],
+      [
+       "0.25 µm",
+       "0.005 1 µm",
+       ""
+      ],
+      [
+       "0.3 µm",
+       "0.006 2 µm",
+       ""
+      ],
+      [
+       "0.5 µm",
+       "0.007 4 µm",
+       ""
+      ],
+      [
+       "0.7 µm",
+       "0.011 µm",
+       ""
+      ],
+      [
+       "1.0 µm",
+       "0.015 µm",
+       ""
+      ],
+      [
+       "2.5 µm",
+       "0.027 µm",
+       ""
+      ],
+      [
+       "3.0 µm",
+       "0.062 µm",
+       ""
+      ],
+      [
+       "5.0 µm",
+       "0.081 µm",
+       ""
+      ],
+      [
+       "10 µm",
+       "0.17 µm",
+       ""
+      ],
+      [
+       "By counting",
+       "",
+       ""
+      ],
+      [
+       "0.1 µm",
+       "2.6 %",
+       ""
+      ],
+      [
+       "0.2 µm",
+       "3.1 %",
+       ""
+      ],
+      [
+       "0.3 µm",
+       "4.0 %",
+       ""
+      ],
+      [
+       "0.5 µm to 0.9 µm",
+       "5.6 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 21501-4",
+       "key": "ISO 21501-4",
+       "family": "ISO 21501",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Airborne particle counter\nby light scattering technique (cont.)\nBy volumetric flow rate\n2.5 l/min to 110 l/min\nBy size resolution\n0.2 µm to 0.7 µm\nLight extinction liquid -\nborne particle counter\nBy size\n2.0 µm\n5.0 µm\n7.0 µm\n10.0 µm\n15.0 µm\n25.0 µm\nBy size resolution\n2.5 µm\nBy volumetric flow rate\n20 ml/min",
+     "cmc": "2.6 %\n2.3 %\n0.033 µm\n0.055 µm\n0.058 µm\n0.081 µm\n0.12 µm\n0.26 µm\n2.9 %\n0.51 %",
+     "method": "ISO 21501-4\nISO 21501-3",
+     "lines": [
+      [
+       "Airborne particle counter",
+       "",
+       "ISO 21501-4"
+      ],
+      [
+       "by light scattering technique (cont.)",
+       "",
+       ""
+      ],
+      [
+       "By volumetric flow rate",
+       "",
+       ""
+      ],
+      [
+       "2.5 l/min to 110 l/min",
+       "2.6 %",
+       ""
+      ],
+      [
+       "By size resolution",
+       "",
+       ""
+      ],
+      [
+       "0.2 µm to 0.7 µm",
+       "2.3 %",
+       ""
+      ],
+      [
+       "Light extinction liquid -",
+       "",
+       "ISO 21501-3"
+      ],
+      [
+       "borne particle counter",
+       "",
+       ""
+      ],
+      [
+       "By size",
+       "",
+       ""
+      ],
+      [
+       "2.0 µm",
+       "0.033 µm",
+       ""
+      ],
+      [
+       "5.0 µm",
+       "0.055 µm",
+       ""
+      ],
+      [
+       "7.0 µm",
+       "0.058 µm",
+       ""
+      ],
+      [
+       "10.0 µm",
+       "0.081 µm",
+       ""
+      ],
+      [
+       "15.0 µm",
+       "0.12 µm",
+       ""
+      ],
+      [
+       "25.0 µm",
+       "0.26 µm",
+       ""
+      ],
+      [
+       "By size resolution",
+       "",
+       ""
+      ],
+      [
+       "2.5 µm",
+       "2.9 %",
+       ""
+      ],
+      [
+       "By volumetric flow rate",
+       "",
+       ""
+      ],
+      [
+       "20 ml/min",
+       "0.51 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 21501-4",
+       "key": "ISO 21501-4",
+       "family": "ISO 21501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 21501-3",
+       "key": "ISO 21501-3",
+       "family": "ISO 21501",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 21501-4",
+     "family": "ISO 21501",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 21501-3",
+     "family": "ISO 21501",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2.ความชื้น (2. Humidity) 3.ความดัน (3. Pressure)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Thermo-Hygrometer\nTemperature\n-65 ºC to < 0 ºC\n0 C to 50 ºC\n> 50 ºC to 100 ºC\nRelative Humidity\n@ 25 ºC\n25 % to 70 %\n> 70 % to 80 %\n> 80 % to 90 %\nPressure measuring instrument\nPressure gauge and pressure\ntransmitter with electrical\noutput\nDifferential pressure (Pd)\n0 Pa to -125 Pa\n0 Pa to 125 Pa",
+     "cmc": "1.5 ºC\n0.67 ºC\n2.4 ºC\n3.5 %\n3.6 %\n3.8 %\n0.88 Pa\n0.88 Pa",
+     "method": "Comparison with Standard\nThermometer in\nTemperature/Humidity\nChamber\nComparison with Standard\nThermo-Hygrometer in\nTemperature/Humidity\nChamber\nDKD-R 6-1\nPline = 0 Pa",
+     "lines": [
+      [
+       "Thermo-Hygrometer",
+       "",
+       "Comparison with Standard"
+      ],
+      [
+       "Temperature",
+       "",
+       "Thermometer in"
+      ],
+      [
+       "-65 ºC to < 0 ºC",
+       "1.5 ºC",
+       "Temperature/Humidity"
+      ],
+      [
+       "0 C to 50 ºC",
+       "0.67 ºC",
+       "Chamber"
+      ],
+      [
+       "> 50 ºC to 100 ºC",
+       "2.4 ºC",
+       ""
+      ],
+      [
+       "Relative Humidity",
+       "",
+       "Comparison with Standard"
+      ],
+      [
+       "@ 25 ºC",
+       "",
+       "Thermo-Hygrometer in"
+      ],
+      [
+       "25 % to 70 %",
+       "3.5 %",
+       "Temperature/Humidity"
+      ],
+      [
+       "> 70 % to 80 %",
+       "3.6 %",
+       "Chamber"
+      ],
+      [
+       "> 80 % to 90 %",
+       "3.8 %",
+       ""
+      ],
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD-R 6-1"
+      ],
+      [
+       "Pressure gauge and pressure",
+       "",
+       "Pline = 0 Pa"
+      ],
+      [
+       "transmitter with electrical",
+       "",
+       ""
+      ],
+      [
+       "output",
+       "",
+       ""
+      ],
+      [
+       "Differential pressure (Pd)",
+       "",
+       ""
+      ],
+      [
+       "0 Pa to -125 Pa",
+       "0.88 Pa",
+       ""
+      ],
+      [
+       "0 Pa to 125 Pa",
+       "0.88 Pa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with Standard\nThermometer in\nTemperature/Humidity\nChamber\nComparison with Standard\nThermo-Hygrometer in\nTemperature/Humidity\nChamber",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.ความดัน (1. Pressure) 2.มิติ (2. Dimension)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Pressure measuring instrument\nPressure gauge and pressure\ntransmitter with electrical\noutput\nDifferential pressure (Pd)\n0 Pa to -125 Pa\n0 Pa to 125 Pa\nLight extinction liquid -\nborne particle counter\nBy size\n2.0 µm\n5.0 µm\n7.0 µm\n10.0 µm\n15.0 µm\n25.0 µm\nBy size resolution\n2.5 µm\nBy volumetric flow rate\n20 ml/min",
+     "cmc": "1.7 Pa\n1.7 Pa\n0.033 µm\n0.055 µm\n0.058 µm\n0.081 µm\n0.12 µm\n0.26 µm\n2.9 %\n0.51 %",
+     "method": "DKD-R 6-1\nPline = 0 Pa\nISO 21501-3",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD-R 6-1"
+      ],
+      [
+       "Pressure gauge and pressure",
+       "",
+       "Pline = 0 Pa"
+      ],
+      [
+       "transmitter with electrical",
+       "",
+       ""
+      ],
+      [
+       "output",
+       "",
+       ""
+      ],
+      [
+       "Differential pressure (Pd)",
+       "",
+       ""
+      ],
+      [
+       "0 Pa to -125 Pa",
+       "1.7 Pa",
+       ""
+      ],
+      [
+       "0 Pa to 125 Pa",
+       "1.7 Pa",
+       ""
+      ],
+      [
+       "Light extinction liquid -",
+       "",
+       "ISO 21501-3"
+      ],
+      [
+       "borne particle counter",
+       "",
+       ""
+      ],
+      [
+       "By size",
+       "",
+       ""
+      ],
+      [
+       "2.0 µm",
+       "0.033 µm",
+       ""
+      ],
+      [
+       "5.0 µm",
+       "0.055 µm",
+       ""
+      ],
+      [
+       "7.0 µm",
+       "0.058 µm",
+       ""
+      ],
+      [
+       "10.0 µm",
+       "0.081 µm",
+       ""
+      ],
+      [
+       "15.0 µm",
+       "0.12 µm",
+       ""
+      ],
+      [
+       "25.0 µm",
+       "0.26 µm",
+       ""
+      ],
+      [
+       "By size resolution",
+       "",
+       ""
+      ],
+      [
+       "2.5 µm",
+       "2.9 %",
+       ""
+      ],
+      [
+       "By volumetric flow rate",
+       "",
+       ""
+      ],
+      [
+       "20 ml/min",
+       "0.51 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 21501-3",
+       "key": "ISO 21501-3",
+       "family": "ISO 21501",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 21501-3",
+     "family": "ISO 21501",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.มิติ (1. Dimension)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Airborne particle counter\nby light scattering technique\nBy size\n0.1 µm\n0.15 µm\n0.2 µm\n0.25 µm\n0.3 µm\n0.5 µm\n0.7 µm\n1.0 µm\n2.5 µm\n3.0 µm\n5.0 µm\n10 µm\nBy counting\n0.1 µm\n0.2 µm\n0.3 µm\n0.5 µm to 0.9 µm\nBy volumetric flow rate\n2.5 l/min to 110 l/min\nBy size resolution\n0.2 µm to 0.7 µm",
+     "cmc": "0.004 1 µm\n0.005 1 µm\n0.005 1 µm\n0.005 1 µm\n0.006 2 µm\n0.007 4 µm\n0.011 µm\n0.015 µm\n0.027 µm\n0.062 µm\n0.081 µm\n0.17 µm\n2.6 %\n3.1 %\n4.0 %\n5.6 %\n2.6 %\n2.3 %",
+     "method": "ISO 21501-4",
+     "lines": [
+      [
+       "Airborne particle counter",
+       "",
+       "ISO 21501-4"
+      ],
+      [
+       "by light scattering technique",
+       "",
+       ""
+      ],
+      [
+       "By size",
+       "",
+       ""
+      ],
+      [
+       "0.1 µm",
+       "0.004 1 µm",
+       ""
+      ],
+      [
+       "0.15 µm",
+       "0.005 1 µm",
+       ""
+      ],
+      [
+       "0.2 µm",
+       "0.005 1 µm",
+       ""
+      ],
+      [
+       "0.25 µm",
+       "0.005 1 µm",
+       ""
+      ],
+      [
+       "0.3 µm",
+       "0.006 2 µm",
+       ""
+      ],
+      [
+       "0.5 µm",
+       "0.007 4 µm",
+       ""
+      ],
+      [
+       "0.7 µm",
+       "0.011 µm",
+       ""
+      ],
+      [
+       "1.0 µm",
+       "0.015 µm",
+       ""
+      ],
+      [
+       "2.5 µm",
+       "0.027 µm",
+       ""
+      ],
+      [
+       "3.0 µm",
+       "0.062 µm",
+       ""
+      ],
+      [
+       "5.0 µm",
+       "0.081 µm",
+       ""
+      ],
+      [
+       "10 µm",
+       "0.17 µm",
+       ""
+      ],
+      [
+       "By counting",
+       "",
+       ""
+      ],
+      [
+       "0.1 µm",
+       "2.6 %",
+       ""
+      ],
+      [
+       "0.2 µm",
+       "3.1 %",
+       ""
+      ],
+      [
+       "0.3 µm",
+       "4.0 %",
+       ""
+      ],
+      [
+       "0.5 µm to 0.9 µm",
+       "5.6 %",
+       ""
+      ],
+      [
+       "By volumetric flow rate",
+       "",
+       ""
+      ],
+      [
+       "2.5 l/min to 110 l/min",
+       "2.6 %",
+       ""
+      ],
+      [
+       "By size resolution",
+       "",
+       ""
+      ],
+      [
+       "0.2 µm to 0.7 µm",
+       "2.3 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 21501-4",
+       "key": "ISO 21501-4",
+       "family": "ISO 21501",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 21501-4",
+     "family": "ISO 21501",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.มิติ (1. Dimension) 2.ความดัน (2. Pressure)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Light extinction liquid -\nborne particle counter\nBy size\n2.0 µm\n5.0 µm\n7.0 µm\n10.0 µm\n15.0 µm\n25.0 µm\nBy size resolution\n2.5 µm\nBy volumetric flow rate\n20 ml/min\nPressure measuring instrument\nPressure gauge and pressure\ntransmitter with electrical\noutput\nDifferential pressure (Pd)\n0 Pa to -125 Pa\n0 Pa to 125 Pa",
+     "cmc": "0.033 µm\n0.055 µm\n0.058 µm\n0.081 µm\n0.12 µm\n0.26 µm\n2.9 %\n0.51 %\n0.88 Pa\n0.88 Pa",
+     "method": "ISO 21501-3\nDKD-R 6-1\nPline = 0 Pa",
+     "lines": [
+      [
+       "Light extinction liquid -",
+       "",
+       "ISO 21501-3"
+      ],
+      [
+       "borne particle counter",
+       "",
+       ""
+      ],
+      [
+       "By size",
+       "",
+       ""
+      ],
+      [
+       "2.0 µm",
+       "0.033 µm",
+       ""
+      ],
+      [
+       "5.0 µm",
+       "0.055 µm",
+       ""
+      ],
+      [
+       "7.0 µm",
+       "0.058 µm",
+       ""
+      ],
+      [
+       "10.0 µm",
+       "0.081 µm",
+       ""
+      ],
+      [
+       "15.0 µm",
+       "0.12 µm",
+       ""
+      ],
+      [
+       "25.0 µm",
+       "0.26 µm",
+       ""
+      ],
+      [
+       "By size resolution",
+       "",
+       ""
+      ],
+      [
+       "2.5 µm",
+       "2.9 %",
+       ""
+      ],
+      [
+       "By volumetric flow rate",
+       "",
+       ""
+      ],
+      [
+       "20 ml/min",
+       "0.51 %",
+       ""
+      ],
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD-R 6-1"
+      ],
+      [
+       "Pressure gauge and pressure",
+       "",
+       "Pline = 0 Pa"
+      ],
+      [
+       "transmitter with electrical",
+       "",
+       ""
+      ],
+      [
+       "output",
+       "",
+       ""
+      ],
+      [
+       "Differential pressure (Pd)",
+       "",
+       ""
+      ],
+      [
+       "0 Pa to -125 Pa",
+       "0.88 Pa",
+       ""
+      ],
+      [
+       "0 Pa to 125 Pa",
+       "0.88 Pa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 21501-3",
+       "key": "ISO 21501-3",
+       "family": "ISO 21501",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DKD-R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 21501-3",
+     "family": "ISO 21501",
+     "role": "หลัก"
+    },
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

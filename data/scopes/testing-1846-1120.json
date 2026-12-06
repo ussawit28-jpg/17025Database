@@ -1,0 +1,161 @@
+{
+ "id": 1120,
+ "type": "testing",
+ "accreditation_no": "1846",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-272/TRLeq3N6Ix-date_time20260508_020523..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-272/TRLeq3N6Ix-date_time20260508_020523..pdf",
+  "sha256": "37dda32b18e4cb88d658668d5178d8b850a9a5318846df86a75697911d325ca6",
+  "bytes": 134697
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0035",
+  "accreditation_no": "1846",
+  "issue_no": "1",
+  "valid_from": "30 เมษายน พ.ศ. 2569",
+  "valid_to": "29 เมษายน พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Vinyl flooring",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Length\n- Width\n- Squareness\n- Width flatness\n- Length flatness",
+     "method": "- ISO 24337 Second edition 2019-11",
+     "standards": [
+      {
+       "raw": "ISO 24337",
+       "key": "ISO 24337",
+       "family": "ISO 24337",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Ledging\n- Openings",
+     "method": "- ASTM F3261-25",
+     "standards": [
+      {
+       "raw": "ASTM F3261-25",
+       "key": "ASTM F3261",
+       "family": "ASTM F3261",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Thickness",
+     "method": "- ASTM F387-17 (Reapproved 2022)",
+     "standards": [
+      {
+       "raw": "ASTM F387-17 (Reapproved 2022)",
+       "key": "ASTM F387",
+       "family": "ASTM F387",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Wear layer thickness",
+     "method": "- ASTM F410-08 (Reapproved 2022)",
+     "standards": [
+      {
+       "raw": "ASTM F410-08 (Reapproved 2022)",
+       "key": "ASTM F410",
+       "family": "ASTM F410",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Residual indentation",
+     "method": "- ASTM F1914-18 (Reapproved 2023)",
+     "standards": [
+      {
+       "raw": "ASTM F1914-18 (Reapproved 2023)",
+       "key": "ASTM F1914",
+       "family": "ASTM F1914",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Static load resistance",
+     "method": "- ASTM F970-22",
+     "standards": [
+      {
+       "raw": "ASTM F970-22",
+       "key": "ASTM F970",
+       "family": "ASTM F970",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Curling\n- Dimensional stability",
+     "method": "- ISO 23999 Third edition 2021-11",
+     "standards": [
+      {
+       "raw": "ISO 23999",
+       "key": "ISO 23999",
+       "family": "ISO 23999",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 24337",
+     "family": "ISO 24337",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F3261",
+     "family": "ASTM F3261",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F387",
+     "family": "ASTM F387",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F410",
+     "family": "ASTM F410",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F1914",
+     "family": "ASTM F1914",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM F970",
+     "family": "ASTM F970",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 23999",
+     "family": "ISO 23999",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

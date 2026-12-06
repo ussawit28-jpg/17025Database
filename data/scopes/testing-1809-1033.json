@@ -1,0 +1,80 @@
+{
+ "id": 1033,
+ "type": "testing",
+ "accreditation_no": "1809",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-900/yJDE6ZRk8L-date_time20261001_101056.pdf/ขอบข่าย อะควาทรีท.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-900/yJDE6ZRk8L-date_time20261001_101056.pdf/ขอบข่าย อะควาทรีท.pdf",
+  "sha256": "b3904b49dcd1884e8b83880f42e72fe4813f0c0c545fa9cee4679a9c4f93086f",
+  "bytes": 82582
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0054",
+  "accreditation_no": "1809",
+  "issue_no": "1",
+  "valid_from": "24 กุมภาพันธ์ พ.ศ. 2568",
+  "valid_to": "23 กุมภาพันธ์ พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "1. กรดไฮโดรคลอริก\n(Hydrochloric acid)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเข้มข้นของกรดไฮโดรคลอริก\n(Concentration of hydrochloric acid)\nร้อยละ 34.50 โดยมวล ถึง\nร้อยละ 37.00 โดยมวล\n(34.50% by mass to 37.00% by mass)\n(ร้อยละ 34.50 โดยน้ำหนัก ถึง\nร้อยละ 37.00 โดยน้ำหนัก)\n((34.50% by weight (w/w) to\n37.00% by weight (w/w)))",
+     "method": "- มอก. 217-2556 (ภาคผนวก ค.)\n(TIS 217-2556 (2013) (Appendix C))",
+     "standards": [
+      {
+       "raw": "มอก. 217-2556 | TIS 217-2556 (2013)",
+       "key": "TIS 217",
+       "family": "TIS 217",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 217",
+     "family": "TIS 217",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำและน้ำเสีย\n(Water and Wastewater)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเป็นกรดและด่าง (pH)\npH\n4.0 ถึง 10.0\n4.0 to 10.0",
+     "method": "- Standard Methods for The\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500–H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for The\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 24th edition 2023,\npart 4500",
+       "key": "APHA 4500",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

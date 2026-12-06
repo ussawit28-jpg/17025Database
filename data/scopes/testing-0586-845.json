@@ -1,0 +1,126 @@
+{
+ "id": 845,
+ "type": "testing",
+ "accreditation_no": "0586",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-301/8QkzOvDJxd-date_time20240212_030252..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-301/8QkzOvDJxd-date_time20240212_030252..pdf",
+  "sha256": "d77623e571e662ff7751ba79b7347a65b15ec5e3fd62d73f9935ed4e93aac682",
+  "bytes": 91427
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0088",
+  "accreditation_no": "0586",
+  "issue_no": "2",
+  "valid_from": "25 ธันวาคม พ.ศ. 2566",
+  "valid_to": "18 ตุลาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "เชื้อเพลิงชีวมวล\n(Biomass fuel)\n•เชื้อเพลิงชีวมวลชนิดแข็ง\n(Solid biomass fuel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Gross calorific value\n3 400 cal/g to 6 600 cal/g\n(14 240 J/g to 27 630 J/g)",
+     "method": "- WI-TMM-05 based on\nASTM D5865-13\n- ISO 18125 : 2017",
+     "standards": [
+      {
+       "raw": "WI-TMM-05",
+       "key": "IN-HOUSE WI-TMM-05",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D5865-13",
+       "key": "ASTM D5865",
+       "family": "ASTM D5865",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 18125 : 2017",
+       "key": "ISO 18125",
+       "family": "ISO 18125",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Moisture content\n% by weight",
+     "method": "- ISO 18134-1 : 2015\n- ISO 18134-2 : 2017\n- ISO 18134-3 : 2015\n- ASTM E871-82\n(Reapproved 2013)",
+     "standards": [
+      {
+       "raw": "ISO 18134-1 : 2015",
+       "key": "ISO 18134-1",
+       "family": "ISO 18134",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 18134-2 : 2017",
+       "key": "ISO 18134-2",
+       "family": "ISO 18134",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 18134-3 : 2015",
+       "key": "ISO 18134-3",
+       "family": "ISO 18134",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E871-82\n(Reapproved 2013)",
+       "key": "ASTM E871",
+       "family": "ASTM E871",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-TMM-05",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5865",
+     "family": "ASTM D5865",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 18125",
+     "family": "ISO 18125",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 18134-1",
+     "family": "ISO 18134",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 18134-2",
+     "family": "ISO 18134",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 18134-3",
+     "family": "ISO 18134",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E871",
+     "family": "ASTM E871",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,724 @@
+{
+ "id": 990,
+ "type": "calibration",
+ "accreditation_no": "0332",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-917/3HCeilEFRy-date_time20261008_091012.pdf/Scope_C0332_Azbil_issue2_CAL-67-041_ed1Nov2024.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-917/3HCeilEFRy-date_time20261008_091012.pdf/Scope_C0332_Azbil_issue2_CAL-67-041_ed1Nov2024.pdf",
+  "sha256": "f73625b60cb1638b7f56b3ab91534f6a0547e7dab1cbca10403a8df10955edb6",
+  "bytes": 191840
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0014",
+  "accreditation_no": "0332",
+  "issue_no": "2",
+  "valid_from": "17thกันยายน พ.ศ. 2567",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. ไฟฟ้า (1. Electrical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Measuring instrument\nDC voltage\n0 mV to < 150 mV\n150 mV to 12 V\nDC current\n0 mA to 25 mA\nDC resistance\n0 • to < 400 •\n400 • to 4 000 •\nGenerating instrument\nDC voltage\n0 mV to < 150 mV\n150 mV to < 1 V\n1 V to 12 V\nDC current\n0 mA to 25 mA\nDC resistance\n0 • to < 250 •\n250 • to < 2 650 •\n2 650 • to 4 000 •",
+     "cmc": "0.24 mV/V + 6.0 µV\n0.24 mV/V + 0.20 mV\n0.24 µA/mA + 2.0 µA\n0.46 m•/• + 14 m•\n0.46 m•/• + 85 m•\n0.24 mV/V + 7.0 µV\n0.24 mV/V + 20 µV\n0.24 mV/V + 0.30 mV\n0.24 µA/mA + 2.0 µA\n0.24 m•/• + 15 m•\n0.24 m•/• + 17 m•\n0.24 m•/• + 85 m•",
+     "method": "EURAMET cg-15",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "DC voltage",
+       "",
+       ""
+      ],
+      [
+       "0 mV to < 150 mV",
+       "0.24 mV/V + 6.0 µV",
+       ""
+      ],
+      [
+       "150 mV to 12 V",
+       "0.24 mV/V + 0.20 mV",
+       ""
+      ],
+      [
+       "DC current",
+       "",
+       ""
+      ],
+      [
+       "0 mA to 25 mA",
+       "0.24 µA/mA + 2.0 µA",
+       ""
+      ],
+      [
+       "DC resistance",
+       "",
+       ""
+      ],
+      [
+       "0 • to < 400 •",
+       "0.46 m•/• + 14 m•",
+       ""
+      ],
+      [
+       "400 • to 4 000 •",
+       "0.46 m•/• + 85 m•",
+       ""
+      ],
+      [
+       "Generating instrument",
+       "",
+       ""
+      ],
+      [
+       "DC voltage",
+       "",
+       ""
+      ],
+      [
+       "0 mV to < 150 mV",
+       "0.24 mV/V + 7.0 µV",
+       ""
+      ],
+      [
+       "150 mV to < 1 V",
+       "0.24 mV/V + 20 µV",
+       ""
+      ],
+      [
+       "1 V to 12 V",
+       "0.24 mV/V + 0.30 mV",
+       ""
+      ],
+      [
+       "DC current",
+       "",
+       ""
+      ],
+      [
+       "0 mA to 25 mA",
+       "0.24 µA/mA + 2.0 µA",
+       ""
+      ],
+      [
+       "DC resistance",
+       "",
+       ""
+      ],
+      [
+       "0 • to < 250 •",
+       "0.24 m•/• + 15 m•",
+       ""
+      ],
+      [
+       "250 • to < 2 650 •",
+       "0.24 m•/• + 17 m•",
+       ""
+      ],
+      [
+       "2 650 • to 4 000 •",
+       "0.24 m•/• + 85 m•",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-15",
+     "family": "EURAMET cg-15",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.ไฟฟ้า (1. Electrical)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Temperature indicator\nResistance thermometer\n3-wires and 4-wires\n-200 ๐C to < 200 ๐C\n200 ๐C to < 600 ๐C\n600 ๐C to 850 ๐C\nThermocouple type K\n(with internal reference\njunction compensation)\n-200 ๐C to < 1 000 ๐C\n1 000 ๐C to 1 300 ๐C\nTemperature simulator\nResistance thermometer\n3-wires and 4-wires\n-200 ๐C to < 200 ๐C\n200 ๐C to < 600 ๐C\n600 ๐C to 850 ๐C\nThermocouple type K\n(with internal reference\njunction compensation)\n-200 ๐C to < 1 000 ๐C\n1 000 ๐C to 1 300 ๐C",
+     "cmc": "0.18 ๐C\n0.29 ๐C\n0.41 ๐C\n0.47 ๐C\n0.57 ๐C\n0.16 ๐C\n0.27 ๐C\n0.39 ๐C\n0.47 ๐C\n0.57 ๐C",
+     "method": "EURAMET cg-11\nEURAMET cg-11",
+     "lines": [
+      [
+       "Temperature indicator",
+       "",
+       "EURAMET cg-11"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "3-wires and 4-wires",
+       "",
+       ""
+      ],
+      [
+       "-200 ๐C to < 200 ๐C",
+       "0.18 ๐C",
+       ""
+      ],
+      [
+       "200 ๐C to < 600 ๐C",
+       "0.29 ๐C",
+       ""
+      ],
+      [
+       "600 ๐C to 850 ๐C",
+       "0.41 ๐C",
+       ""
+      ],
+      [
+       "Thermocouple type K",
+       "",
+       ""
+      ],
+      [
+       "(with internal reference",
+       "",
+       ""
+      ],
+      [
+       "junction compensation)",
+       "",
+       ""
+      ],
+      [
+       "-200 ๐C to < 1 000 ๐C",
+       "0.47 ๐C",
+       ""
+      ],
+      [
+       "1 000 ๐C to 1 300 ๐C",
+       "0.57 ๐C",
+       ""
+      ],
+      [
+       "Temperature simulator",
+       "",
+       "EURAMET cg-11"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "3-wires and 4-wires",
+       "",
+       ""
+      ],
+      [
+       "-200 ๐C to < 200 ๐C",
+       "0.16 ๐C",
+       ""
+      ],
+      [
+       "200 ๐C to < 600 ๐C",
+       "0.27 ๐C",
+       ""
+      ],
+      [
+       "600 ๐C to 850 ๐C",
+       "0.39 ๐C",
+       ""
+      ],
+      [
+       "Thermocouple type K",
+       "",
+       ""
+      ],
+      [
+       "(with internal reference",
+       "",
+       ""
+      ],
+      [
+       "junction compensation)",
+       "",
+       ""
+      ],
+      [
+       "-200 ๐C to < 1 000 ๐C",
+       "0.47 ๐C",
+       ""
+      ],
+      [
+       "1 000 ๐C to 1 300 ๐C",
+       "0.57 ๐C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-11",
+       "key": "EURAMET cg-11",
+       "family": "EURAMET cg-11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-11",
+     "family": "EURAMET cg-11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. ความดัน (2. Pressure)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Pressure measuring instrument\nPressure transmitter with\nelectrical output\nGauge pressure,Pe\n-50 kPa to -20 kPa\n> -20 kPa to 20 kPa\n> 20 kPa to 100 kPa\n> 100 kPa to 1 000 kPa",
+     "cmc": "1.7 x 10-4 xPe+ 65 Pa\n0.025 kPa\n4.9 x 10-4 xPe+ 15 Pa\n1.20 kPa",
+     "method": "EURAMET cg-17\nPressure medium : Air",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "EURAMET cg-17"
+      ],
+      [
+       "Pressure transmitter with",
+       "",
+       "Pressure medium : Air"
+      ],
+      [
+       "electrical output",
+       "",
+       ""
+      ],
+      [
+       "Gauge pressure,Pe",
+       "",
+       ""
+      ],
+      [
+       "-50 kPa to -20 kPa",
+       "1.7 x 10-4 xPe+ 65 Pa",
+       ""
+      ],
+      [
+       "> -20 kPa to 20 kPa",
+       "0.025 kPa",
+       ""
+      ],
+      [
+       "> 20 kPa to 100 kPa",
+       "4.9 x 10-4 xPe+ 15 Pa",
+       ""
+      ],
+      [
+       "> 100 kPa to 1 000 kPa",
+       "1.20 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-17",
+       "key": "EURAMET cg-17",
+       "family": "EURAMET cg-17",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-17",
+     "family": "EURAMET cg-17",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1. ไฟฟ้า (1. Electrical)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Measuring instrument\nDC voltage\n0 mV to < 150 mV\n150 mV to 12 V\nDC current\n0 mA to 25 mA\nDC resistance\n0 • to < 400 •\n400 • to 4 000 •\nGenerating instrument\nDC voltage\n0 mV to < 150 mV\n150 mV to < 1 V\n1 V to 12 V\nDC current\n0 mA to 25 mA\nDC resistance\n0 • to < 250 •\n250 • to < 2 650 •\n2 650 • to 4 000 •",
+     "cmc": "0.36 mV/V + 7.0 µV\n0.36 mV/V + 0.30 mV\n0.36 µA/mA + 2.0 µA\n0.58 m•/• + 15 m•\n0.58 m•/• + 85 m•\n0.36 mV/V + 8.0 µV\n0.36 mV/V + 30 µV\n0.36 mV/V + 0.50 mV\n0.36 µA/mA + 2.0 µA\n0.36 m•/• + 15 m•\n0.36 m•/• + 17 m•\n0.36 m•/• + 85 m•",
+     "method": "EURAMET cg-15",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "DC voltage",
+       "",
+       ""
+      ],
+      [
+       "0 mV to < 150 mV",
+       "0.36 mV/V + 7.0 µV",
+       ""
+      ],
+      [
+       "150 mV to 12 V",
+       "0.36 mV/V + 0.30 mV",
+       ""
+      ],
+      [
+       "DC current",
+       "",
+       ""
+      ],
+      [
+       "0 mA to 25 mA",
+       "0.36 µA/mA + 2.0 µA",
+       ""
+      ],
+      [
+       "DC resistance",
+       "",
+       ""
+      ],
+      [
+       "0 • to < 400 •",
+       "0.58 m•/• + 15 m•",
+       ""
+      ],
+      [
+       "400 • to 4 000 •",
+       "0.58 m•/• + 85 m•",
+       ""
+      ],
+      [
+       "Generating instrument",
+       "",
+       ""
+      ],
+      [
+       "DC voltage",
+       "",
+       ""
+      ],
+      [
+       "0 mV to < 150 mV",
+       "0.36 mV/V + 8.0 µV",
+       ""
+      ],
+      [
+       "150 mV to < 1 V",
+       "0.36 mV/V + 30 µV",
+       ""
+      ],
+      [
+       "1 V to 12 V",
+       "0.36 mV/V + 0.50 mV",
+       ""
+      ],
+      [
+       "DC current",
+       "",
+       ""
+      ],
+      [
+       "0 mA to 25 mA",
+       "0.36 µA/mA + 2.0 µA",
+       ""
+      ],
+      [
+       "DC resistance",
+       "",
+       ""
+      ],
+      [
+       "0 • to < 250 •",
+       "0.36 m•/• + 15 m•",
+       ""
+      ],
+      [
+       "250 • to < 2 650 •",
+       "0.36 m•/• + 17 m•",
+       ""
+      ],
+      [
+       "2 650 • to 4 000 •",
+       "0.36 m•/• + 85 m•",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-15",
+     "family": "EURAMET cg-15",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.ไฟฟ้า (1. Electrical)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Temperature indicator\nResistance thermometer\n3-wires and 4-wires\n-200 ๐C to < 200 ๐C\n200 ๐C to < 600 ๐C\n600 ๐C to 850 ๐C\nThermocouple type K\n(with internal reference\njunction compensation)\n-200 ๐C to < 1 000 ๐C\n1 000 ๐C to 1 300 ๐C\nTemperature simulator\nResistance thermometer\n3-wires and 4-wires\n-200 ๐C to < 200 ๐C\n200 ๐C to < 600 ๐C\n600 ๐C to 850 ๐C\nThermocouple type K\n(with internal reference\njunction compensation)\n-200 ๐C to < 1 000 ๐C\n1 000 ๐C to 1 300 ๐C",
+     "cmc": "0.20 ๐C\n0.37 ๐C\n0.51 ๐C\n0.58 ๐C\n0.71 ๐C\n0.17 ๐C\n0.30 ๐C\n0.46 ๐C\n0.54 ๐C\n0.71 ๐C",
+     "method": "EURAMET cg-11\nEURAMET cg-11",
+     "lines": [
+      [
+       "Temperature indicator",
+       "",
+       "EURAMET cg-11"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "3-wires and 4-wires",
+       "",
+       ""
+      ],
+      [
+       "-200 ๐C to < 200 ๐C",
+       "0.20 ๐C",
+       ""
+      ],
+      [
+       "200 ๐C to < 600 ๐C",
+       "0.37 ๐C",
+       ""
+      ],
+      [
+       "600 ๐C to 850 ๐C",
+       "0.51 ๐C",
+       ""
+      ],
+      [
+       "Thermocouple type K",
+       "",
+       ""
+      ],
+      [
+       "(with internal reference",
+       "",
+       ""
+      ],
+      [
+       "junction compensation)",
+       "",
+       ""
+      ],
+      [
+       "-200 ๐C to < 1 000 ๐C",
+       "0.58 ๐C",
+       ""
+      ],
+      [
+       "1 000 ๐C to 1 300 ๐C",
+       "0.71 ๐C",
+       ""
+      ],
+      [
+       "Temperature simulator",
+       "",
+       "EURAMET cg-11"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "3-wires and 4-wires",
+       "",
+       ""
+      ],
+      [
+       "-200 ๐C to < 200 ๐C",
+       "0.17 ๐C",
+       ""
+      ],
+      [
+       "200 ๐C to < 600 ๐C",
+       "0.30 ๐C",
+       ""
+      ],
+      [
+       "600 ๐C to 850 ๐C",
+       "0.46 ๐C",
+       ""
+      ],
+      [
+       "Thermocouple type K",
+       "",
+       ""
+      ],
+      [
+       "(with internal reference",
+       "",
+       ""
+      ],
+      [
+       "junction compensation)",
+       "",
+       ""
+      ],
+      [
+       "-200 ๐C to < 1 000 ๐C",
+       "0.54 ๐C",
+       ""
+      ],
+      [
+       "1 000 ๐C to 1 300 ๐C",
+       "0.71 ๐C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-11",
+       "key": "EURAMET cg-11",
+       "family": "EURAMET cg-11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-11",
+     "family": "EURAMET cg-11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. ความดัน (2. Pressure)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Pressure measuring instrument\nPressure transmitter with\nelectrical output\nGauge pressure,Pe\n-50 kPa to -20 kPa\n> -20 kPa to 20 kPa\n> 20 kPa to 100 kPa\n> 100 kPa to 1 000 kPa",
+     "cmc": "2.2 x 10-4 xPe+ 60 Pa\n0.027 kPa\n6.1 x 10-4 xPe+ 15 Pa\n1.30 kPa",
+     "method": "EURAMET cg-17\nPressure medium : Air",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "EURAMET cg-17"
+      ],
+      [
+       "Pressure transmitter with",
+       "",
+       ""
+      ],
+      [
+       "electrical output",
+       "",
+       "Pressure medium : Air"
+      ],
+      [
+       "Gauge pressure,Pe",
+       "",
+       ""
+      ],
+      [
+       "-50 kPa to -20 kPa",
+       "2.2 x 10-4 xPe+ 60 Pa",
+       ""
+      ],
+      [
+       "> -20 kPa to 20 kPa",
+       "0.027 kPa",
+       ""
+      ],
+      [
+       "> 20 kPa to 100 kPa",
+       "6.1 x 10-4 xPe+ 15 Pa",
+       ""
+      ],
+      [
+       "> 100 kPa to 1 000 kPa",
+       "1.30 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-17",
+       "key": "EURAMET cg-17",
+       "family": "EURAMET cg-17",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-17",
+     "family": "EURAMET cg-17",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

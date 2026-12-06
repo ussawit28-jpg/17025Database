@@ -1,0 +1,108 @@
+{
+ "id": 251,
+ "type": "testing",
+ "accreditation_no": "1188",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-122/9GHiQPaLTX-date_time20251211_091248.pdf/scope_InterRubber Issue.01.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-122/9GHiQPaLTX-date_time20251211_091248.pdf/scope_InterRubber Issue.01.pdf",
+  "sha256": "63623cade375a737face8c8e1301114e67620a746e680829ecfec0f9195cdc21",
+  "bytes": 63405
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0166",
+  "accreditation_no": "1188",
+  "issue_no": "1",
+  "valid_from": "17 พฤษภาคม พ.ศ. 2565",
+  "valid_to": "16 พฤษภาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ยางสำหรับอุตสาหกรรม\n(Rubber for industry",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Durometer hardness Type A\n- Tensile strength\n1 000 N to 5 000 N\n- Elongation\n- Compression set\n40 oC to 175 oC",
+     "method": "- JIS K 6253-3 : 2012\n- ASTM D 2240-15\n- JIS K 6251-02 : 2017\n- ASTM D 412-16\n- JIS K 6251-02 : 2017\n- ASTM D 412-16\n- JIS K 6262 : 2013\n- ASTM D 395-18\nMethod B",
+     "standards": [
+      {
+       "raw": "JIS K 6253-3 : 2012",
+       "key": "JIS K6253-3",
+       "family": "JIS K6253",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D 2240-15",
+       "key": "ASTM D2240",
+       "family": "ASTM D2240",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS K 6251-02 : 2017",
+       "key": "JIS K6251-02",
+       "family": "JIS K6251",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D 412-16",
+       "key": "ASTM D412",
+       "family": "ASTM D412",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS K 6262 : 2013",
+       "key": "JIS K6262",
+       "family": "JIS K6262",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D 395-18",
+       "key": "ASTM D395",
+       "family": "ASTM D395",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS K6253-3",
+     "family": "JIS K6253",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2240",
+     "family": "ASTM D2240",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS K6251-02",
+     "family": "JIS K6251",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D412",
+     "family": "ASTM D412",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS K6262",
+     "family": "JIS K6262",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D395",
+     "family": "ASTM D395",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

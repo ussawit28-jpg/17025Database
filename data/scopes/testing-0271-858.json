@@ -1,0 +1,976 @@
+{
+ "id": 858,
+ "type": "testing",
+ "accreditation_no": "0271",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_210/YVSF4KG0iW-date_time20260526_020505.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_210/YVSF4KG0iW-date_time20260526_020505.pdf",
+  "sha256": "b5790e975a39225620170441fbe17cfebc0dd93c1888ee0ee33a001e5824de34",
+  "bytes": 467188
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 11,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0149",
+  "accreditation_no": "0271",
+  "issue_no": "5",
+  "valid_from": "26 มกราคม พ.ศ. 2569",
+  "valid_to": "22 พฤศจิกายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "1. Diesel oil, gas oil",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Distillation\n140 ºC to 360 ºC\n- Density at 15 ºC\n0.800 0 g/ml to 0.900 0 g/ml\n800.0 kg/m3 to 900.0 kg/m3\n- Relative density at 60/60 ºF\n0.800 0 to 0.900 0\n- Flash point\n40 ºC to 100 ºC",
+     "method": "- ASTM D86-23a ɛ2\n- ASTM D4052-22\n- ASTM D93-25\n(Procedure A)",
+     "standards": [
+      {
+       "raw": "ASTM D86-23a",
+       "key": "ASTM D86",
+       "family": "ASTM D86",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D93-25",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Kinematic viscosity at 40 ºC\n2.870 mm2/s to 10.00 mm2/s\n- Pour point\n-6 ºC to 15 ºC\n- Cloud point\n-6 ºC to 15 ºC",
+     "method": "- ASTM D445-24\n- ASTM D97-17b\n(Reapproved 2022)\n- ASTM D2500-23",
+     "standards": [
+      {
+       "raw": "ASTM D445-24",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D97-17b\n(Reapproved 2022)",
+       "key": "ASTM D97",
+       "family": "ASTM D97",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2500-23",
+       "key": "ASTM D2500",
+       "family": "ASTM D2500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D86",
+     "family": "ASTM D86",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D97",
+     "family": "ASTM D97",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2500",
+     "family": "ASTM D2500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "2. Fuel oil",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Density at 15 ºC\n0.900 0 g/ml to 1.000 g/ml\n900.0 kg/m3 to 1 000 kg/m3\n- Relative density at 60/60 ºF\n0.900 0 to 1.000\n- Flash point\n40 ºC to 150 ºC\n- Pour point\n-6 ºC to 36 ºC",
+     "method": "- ASTM D4052-22\n- ASTM D93-25\n(Procedure B)\n- ASTM D97-17b\n(Reapproved 2022)",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D93-25",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D97-17b\n(Reapproved 2022)",
+       "key": "ASTM D97",
+       "family": "ASTM D97",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D97",
+     "family": "ASTM D97",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "3. Crude oil",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Density at 15 ºC\n0.750 0 g/ml to 0.950 0 g/ml\n750.0 kg/m3 to 950.0 kg/m3",
+     "method": "- ASTM D5002-22",
+     "standards": [
+      {
+       "raw": "ASTM D5002-22",
+       "key": "ASTM D5002",
+       "family": "ASTM D5002",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D5002",
+     "family": "ASTM D5002",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "4. Lubricating oil",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Density at 15 ºC\n0.700 0 g/ml to 1.000 g/ml\n700.0 kg/m3 to 1 000 kg/m3",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "5. Biodiesel, B100",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Cloud point\n-6 ºC to 25 ºC",
+     "method": "- ASTM D2500-23",
+     "standards": [
+      {
+       "raw": "ASTM D2500-23",
+       "key": "ASTM D2500",
+       "family": "ASTM D2500",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D2500",
+     "family": "ASTM D2500",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "6. Natural gas",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Gas Composition\n• Methane\n35.78 mole % to 100.00 mole %",
+     "method": "- PR-NRL-OGC-TE-039 based on\nASTM D1945-25",
+     "standards": [
+      {
+       "raw": "PR-NRL-OGC-TE-039",
+       "key": "IN-HOUSE PR-NRL-OGC-TE-039",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-25",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Ethane\n0.30 mole % to 5.96 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Propane\n0.032 mole % to 1.50 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Isobutane\n0.0030 mole % to 0.0118 mole %\n0.0146 mole % to 0.0582 mole %\n0.0865 mole % to 0.3460 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• n-Butane\n0.005 mole % to 0.0398 mole %\n0.071 mole % to 0.284 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Isopentane\n0.0020 mole % to 0.0080 mole %\n0.0100 mole % to 0.0810 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• n-Pentane\n0.0020 mole % to 0.0080 mole %\n0.0100 mole % to 0.0406 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Hexanes\n0.0025 mole % to 0.0404 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "• Hexanes and heavier\n0.0025 mole % to 0.0404 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE PR-NRL-OGC-TE-039",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "7. Natural gas",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Gas Composition\n• Nitrogen\n0.86 mole % to 3.71 mole %\n7.55 mole % to 30.20 mole %",
+     "method": "- PR-NRL-OGC-TE-039 based on\nASTM D1945-25",
+     "standards": [
+      {
+       "raw": "PR-NRL-OGC-TE-039",
+       "key": "IN-HOUSE PR-NRL-OGC-TE-039",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1945-25",
+       "key": "ASTM D1945",
+       "family": "ASTM D1945",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "• Carbon dioxide\n0.94 mole % to 24.00 mole %",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Hydrogen Sulfide\n450 ppm (vol) to 550 ppm (vol.)\n450 ppm (mol) to 550 ppm (mol.)",
+     "method": "- UOP 9-85",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "UOP 9-85",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Calculation of\n• Calorific Value on a volumetric\nbasis (MJ/m3)\n• Wobbe Index (MJ/m3)\nat condition of\nPressure 101.325 kPa.\nCombustion / Metering\ntemperature\n15 •C / 15 •C\n25 •C / 0 •C",
+     "method": "- ISO 6976 : 2016",
+     "standards": [
+      {
+       "raw": "ISO 6976 : 2016",
+       "key": "ISO 6976",
+       "family": "ISO 6976",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Calculation of\n• density (kg/m3)\n• relative density\nat condition of\nPressure 101.325 kPa.\nCombustion / Metering\ntemperature\nat 15 •C\nat 0 •C",
+     "method": "- ISO 6976 : 2016",
+     "standards": [
+      {
+       "raw": "ISO 6976 : 2016",
+       "key": "ISO 6976",
+       "family": "ISO 6976",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Calculation of\n• heating value (Btu/scf)\n• density (lbm/1 000 ft3)\n• relative density\nat pressure 14.696 psia and\ntemperature 60 oF\nat pressure 14.73 psia and\ntemperature 60 oF",
+     "method": "- ASTM D3588-98\n(Reapproved 2024)ɛ1",
+     "standards": [
+      {
+       "raw": "ASTM D3588-98\n(Reapproved 2024)",
+       "key": "ASTM D3588",
+       "family": "ASTM D3588",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE PR-NRL-OGC-TE-039",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1945",
+     "family": "ASTM D1945",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 6976",
+     "family": "ISO 6976",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D3588",
+     "family": "ASTM D3588",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเลียม (petroleum field)",
+   "product": "8. Petroleum products :\ndiesel oil, gas oil,\ngasoline, gasohol,\nnaphtha and reformate",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- Sulfur content\n1.0 mg/kg to 100 mg/kg",
+     "method": "- ASTM D5453-25",
+     "standards": [
+      {
+       "raw": "ASTM D5453-25",
+       "key": "ASTM D5453",
+       "family": "ASTM D5453",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D5453",
+     "family": "ASTM D5453",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (petrochemical field)",
+   "product": "1. Propylene glycol",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Water content\n0.010% to 0.100% by mass\n(100 mg/kg to 1000 mg/kg)",
+     "method": "- ASTM E1064-24",
+     "standards": [
+      {
+       "raw": "ASTM E1064-24",
+       "key": "ASTM E1064",
+       "family": "ASTM E1064",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Color\n1 Pt-Co scale to 25 Pt-Co scale",
+     "method": "- ASTM D5386-24",
+     "standards": [
+      {
+       "raw": "ASTM D5386-24",
+       "key": "ASTM D5386",
+       "family": "ASTM D5386",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1064",
+     "family": "ASTM E1064",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5386",
+     "family": "ASTM D5386",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (petrochemical field)",
+   "product": "2. Dipropylene glycol",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Color\n1 Pt-Co scale to 25 Pt-Co scale",
+     "method": "- ASTM D5386-24",
+     "standards": [
+      {
+       "raw": "ASTM D5386-24",
+       "key": "ASTM D5386",
+       "family": "ASTM D5386",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D5386",
+     "family": "ASTM D5386",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (petrochemical field)",
+   "product": "3. p-Xylene",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Purity and impurities",
+     "method": "- ASTM D5917-24",
+     "standards": [
+      {
+       "raw": "ASTM D5917-24",
+       "key": "ASTM D5917",
+       "family": "ASTM D5917",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Purity\n90.00% to 99.99% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• o-Xylene\n0.001% to 1.000% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• m-Xylene\n0.001% to 1.000% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Ethylbenzene\n0.001% to 1.000% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Toluene\n0.001% to 1.000% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Total non-aromatic\n0.001% to 2.500% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "• Aromatic C9+\n0.001% to 1.000% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Color (Pt-Co)\n1 Pt-Co scale to 25 Pt-Co scale",
+     "method": "- ASTM D1209-25",
+     "standards": [
+      {
+       "raw": "ASTM D1209-25",
+       "key": "ASTM D1209",
+       "family": "ASTM D1209",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Sulfur content\n1.0 mg/kg to 10 mg/kg",
+     "method": "- ASTM D5453-24",
+     "standards": [
+      {
+       "raw": "ASTM D5453-24",
+       "key": "ASTM D5453",
+       "family": "ASTM D5453",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D5917",
+     "family": "ASTM D5917",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1209",
+     "family": "ASTM D1209",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D5453",
+     "family": "ASTM D5453",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (petrochemical field)",
+   "product": "4. Mixed xylene",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- Purity and impurities",
+     "method": "- ASTM D5917-24",
+     "standards": [
+      {
+       "raw": "ASTM D5917-24",
+       "key": "ASTM D5917",
+       "family": "ASTM D5917",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Purity\n90.00% to 99.99% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• o-Xylene\n0.001% to 1.000% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• m-Xylene\n0.001% to 1.000% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Ethylbenzene\n0.001% to 1.000% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Toluene\n0.001% to 1.000% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Total non-aromatic\n0.001% to 2.500% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "• Aromatic C9+\n0.001% to 1.000% by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Color (Pt-Co)\n1 Pt-Co scale to 25 Pt-Co scale",
+     "method": "- ASTM D1209-25",
+     "standards": [
+      {
+       "raw": "ASTM D1209-25",
+       "key": "ASTM D1209",
+       "family": "ASTM D1209",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D5917",
+     "family": "ASTM D5917",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1209",
+     "family": "ASTM D1209",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "1. Ethanol and denatured\nfuel ethanol",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- Density at 15 oC\n0.796 6 g/ml to 0.847 6 g/ml\n- Density at 20 oC\n0.789 3 g/ml to 0.859 3 g/ml",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Alcoholic strength\n80.0% to 99.9% by volume",
+     "method": "- ASTM D4052-22 and\nInternational Alcoholometric\nTables (OIML, International\nRecommendation No. 22,\n4th edition - Oct. 1972)",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Acidity as acetic acid\n0.000 5% to 0.050 0% by weight",
+     "method": "- ASTM D1613-17\n(Reapproved 2023)",
+     "standards": [
+      {
+       "raw": "ASTM D1613-17\n(Reapproved 2023)",
+       "key": "ASTM D1613",
+       "family": "ASTM D1613",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Water content\n0.100% to 1.000% by weight",
+     "method": "- ASTM E203-24",
+     "standards": [
+      {
+       "raw": "ASTM E203-24",
+       "key": "ASTM E203",
+       "family": "ASTM E203",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- pHe\n6.5 to 9.0",
+     "method": "- ASTM D6423-20a",
+     "standards": [
+      {
+       "raw": "ASTM D6423-20a",
+       "key": "ASTM D6423",
+       "family": "ASTM D6423",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1613",
+     "family": "ASTM D1613",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E203",
+     "family": "ASTM E203",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6423",
+     "family": "ASTM D6423",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเคมี (chemical field)",
+   "product": "2. Methanol",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- Purity and impurities",
+     "method": "- IMPCA 001-24",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "IMPCA 001-24",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• Purity\n99.85% to 100.00 % by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• Ethanol\n5 mg/kg to 100 mg/kg\n(0.0005% to 0.01% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "• Acetone\n5 mg/kg to 100 mg/kg\n(0.0005% to 0.01% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Chloride as Cl-\n0.25 mg/kg to 1.0 mg/kg",
+     "method": "- IMPCA 002-98",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "IMPCA 002-98",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Permanganate Time at 15 •C",
+     "method": "- ASTM D1363-25\n(Reapproved 2019)",
+     "standards": [
+      {
+       "raw": "ASTM D1363-25\n(Reapproved 2019)",
+       "key": "ASTM D1363",
+       "family": "ASTM D1363",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Water Miscibility",
+     "method": "- ASTM D1722-23\n(Reapproved 2017)",
+     "standards": [
+      {
+       "raw": "ASTM D1722-23\n(Reapproved 2017)",
+       "key": "ASTM D1722",
+       "family": "ASTM D1722",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Water content\n0.010 % to 0.100 % by mass\n(100 mg/kg to 1000 mg/kg)",
+     "method": "- ASTM E1064-24",
+     "standards": [
+      {
+       "raw": "ASTM E1064-24",
+       "key": "ASTM E1064",
+       "family": "ASTM E1064",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Relative density at 20/20 •C\n0.7900 - 0.8000\n- Specific gravity at 20/20 •C\n0.7900 - 0.8000",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D1363",
+     "family": "ASTM D1363",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1722",
+     "family": "ASTM D1722",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1064",
+     "family": "ASTM E1064",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

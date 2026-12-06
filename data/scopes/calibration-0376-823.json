@@ -1,0 +1,507 @@
+{
+ "id": 823,
+ "type": "calibration",
+ "accreditation_no": "0376",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-693/bsAWzR5xIC-date_time20260417_040419.pdf/calibration no 0376 issue 2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-693/bsAWzR5xIC-date_time20260417_040419.pdf/calibration no 0376 issue 2.pdf",
+  "sha256": "fbcffe84e7b8061b413d567e4a3fbdb11f2861252ad175e3bba8f261a3ced3ed",
+  "bytes": 193871
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0051",
+  "accreditation_no": "0376",
+  "issue_no": "2",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. ปริมาตร (1. Volume)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Automatic titrator\nPiston burettes\nVolume 5 ml\n0.5 ml\n2.5 ml\n5.0 ml\nVolume 10 ml\n1.0 ml\n5.0 ml\n10.0 ml\nVolume 20 ml\n2.0 ml\n10.0 ml\n20.0 ml\nVolume 50 ml\n5.0 ml\n25.0 ml\n50.0 ml",
+     "cmc": "0.91 µl\n0.93 µl\n1.0 µl\n1.5 µl\n1.5 µl\n1.7 µl\n4.0 µl\n4.1 µl\n4.6 µl\n7.0 µl\n7.3 µl\n8.7 µl",
+     "method": "Based on ISO-8655:2002",
+     "lines": [
+      [
+       "Automatic titrator",
+       "",
+       ""
+      ],
+      [
+       "Piston burettes",
+       "",
+       "Based on ISO-8655:2002"
+      ],
+      [
+       "Volume 5 ml",
+       "",
+       ""
+      ],
+      [
+       "0.5 ml",
+       "0.91 µl",
+       ""
+      ],
+      [
+       "2.5 ml",
+       "0.93 µl",
+       ""
+      ],
+      [
+       "5.0 ml",
+       "1.0 µl",
+       ""
+      ],
+      [
+       "Volume 10 ml",
+       "",
+       ""
+      ],
+      [
+       "1.0 ml",
+       "1.5 µl",
+       ""
+      ],
+      [
+       "5.0 ml",
+       "1.5 µl",
+       ""
+      ],
+      [
+       "10.0 ml",
+       "1.7 µl",
+       ""
+      ],
+      [
+       "Volume 20 ml",
+       "",
+       ""
+      ],
+      [
+       "2.0 ml",
+       "4.0 µl",
+       ""
+      ],
+      [
+       "10.0 ml",
+       "4.1 µl",
+       ""
+      ],
+      [
+       "20.0 ml",
+       "4.6 µl",
+       ""
+      ],
+      [
+       "Volume 50 ml",
+       "",
+       ""
+      ],
+      [
+       "5.0 ml",
+       "7.0 µl",
+       ""
+      ],
+      [
+       "25.0 ml",
+       "7.3 µl",
+       ""
+      ],
+      [
+       "50.0 ml",
+       "8.7 µl",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO-8655:2002",
+       "key": "ISO 8655",
+       "family": "ISO 8655",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Automatic titrator\nHeight of spindle stroke and\ndosing unit\n6.5 mm to 10.4 mm\n> 10.4 mm to 44.8 mm\n> 44.8 mm to 80.0 mm\nDC Voltage\n-1.9 V to < 0 V\n0 V to 0.9 V\n> 0.9 V to 1.9 V\nResistance thermometer\nPT 1 000 (2-wire)\n0 °C to 30 °C\n> 30 °C to 50 °C\n> 50 °C to 100 °C",
+     "cmc": "7.9 µm\n7.8 µm\n7.9 µm\n41 µV/V + 88 µV\n58 µV/V + 59 µV\n41 µV/V + 88 µV\n0.15 °C\n0.16 °C\n0.18 °C",
+     "method": "Direct measurement with\nlength standard\nSubstitution and direct\nmeasurement with DC\nVoltage standard\nBased on IEC 60751:2008",
+     "lines": [
+      [
+       "Automatic titrator",
+       "",
+       ""
+      ],
+      [
+       "Height of spindle stroke and",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "dosing unit",
+       "",
+       "length standard"
+      ],
+      [
+       "6.5 mm to 10.4 mm",
+       "7.9 µm",
+       ""
+      ],
+      [
+       "> 10.4 mm to 44.8 mm",
+       "7.8 µm",
+       ""
+      ],
+      [
+       "> 44.8 mm to 80.0 mm",
+       "7.9 µm",
+       ""
+      ],
+      [
+       "DC Voltage",
+       "",
+       "Substitution and direct"
+      ],
+      [
+       "-1.9 V to < 0 V",
+       "41 µV/V + 88 µV",
+       "measurement with DC"
+      ],
+      [
+       "0 V to 0.9 V",
+       "58 µV/V + 59 µV",
+       "Voltage standard"
+      ],
+      [
+       "> 0.9 V to 1.9 V",
+       "41 µV/V + 88 µV",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "PT 1 000 (2-wire)",
+       "",
+       "Based on IEC 60751:2008"
+      ],
+      [
+       "0 °C to 30 °C",
+       "0.15 °C",
+       ""
+      ],
+      [
+       "> 30 °C to 50 °C",
+       "0.16 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "0.18 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "IEC 60751:2008",
+       "key": "IEC 60751",
+       "family": "IEC 60751",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8655",
+     "family": "ISO 8655",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 60751",
+     "family": "IEC 60751",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. เคมี (2. Chemical)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "pH meter\nDC Voltage\n-1.9 V to < 0 V\n0 V to 0.9 V\n> 0.9 V to 1.9 V\nResistance thermometer\nPT 1 000 (2-wire)\n0 °C to 30 °C\n> 30 °C to 50 °C\n> 50 °C to 100 °C",
+     "cmc": "41 µV/V + 88 µV\n58 µV/V + 59 µV\n41 µV/V + 88 µV\n0.16 °C\n0.19 °C\n0.22 °C",
+     "method": "Substitution and direct\nmeasurement with DC\nVoltage standard\nBased on IEC 60751:2008",
+     "lines": [
+      [
+       "pH meter",
+       "",
+       ""
+      ],
+      [
+       "DC Voltage",
+       "",
+       "Substitution and direct"
+      ],
+      [
+       "-1.9 V to < 0 V",
+       "41 µV/V + 88 µV",
+       "measurement with DC"
+      ],
+      [
+       "0 V to 0.9 V",
+       "58 µV/V + 59 µV",
+       "Voltage standard"
+      ],
+      [
+       "> 0.9 V to 1.9 V",
+       "41 µV/V + 88 µV",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "PT 1 000 (2-wire)",
+       "",
+       "Based on IEC 60751:2008"
+      ],
+      [
+       "0 °C to 30 °C",
+       "0.16 °C",
+       ""
+      ],
+      [
+       "> 30 °C to 50 °C",
+       "0.19 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "0.22 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "IEC 60751:2008",
+       "key": "IEC 60751",
+       "family": "IEC 60751",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60751",
+     "family": "IEC 60751",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1. ปริมาตร (1. Volume)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Automatic titrator\nHeight of spindle stroke and\ndosing unit\n6.5 mm to 80.0 mm\nDC Voltage\n-1.9 V to < 0 V\n0 V to 0.9 V\n> 0.9 V to 1.9 V\nResistance thermometer\nPT 1 000 (2-wire)\n0 °C to 30 °C\n> 30 °C to 50 °C\n> 50 °C to 100 °C",
+     "cmc": "7.9 µm\n47 µV/V + 96 µV\n64 µV/V + 59 µV\n47 µV/V + 96 µV\n0.15 °C\n0.16 °C\n0.19 °C",
+     "method": "Direct measurement with\nlength standard\nSubstitution and direct\nmeasurement with DC\nVoltage standard\nBased on IEC 60751:2008",
+     "lines": [
+      [
+       "Automatic titrator",
+       "",
+       ""
+      ],
+      [
+       "Height of spindle stroke and",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "dosing unit",
+       "",
+       "length standard"
+      ],
+      [
+       "6.5 mm to 80.0 mm",
+       "7.9 µm",
+       ""
+      ],
+      [
+       "DC Voltage",
+       "",
+       "Substitution and direct"
+      ],
+      [
+       "-1.9 V to < 0 V",
+       "47 µV/V + 96 µV",
+       "measurement with DC"
+      ],
+      [
+       "0 V to 0.9 V",
+       "64 µV/V + 59 µV",
+       "Voltage standard"
+      ],
+      [
+       "> 0.9 V to 1.9 V",
+       "47 µV/V + 96 µV",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "PT 1 000 (2-wire)",
+       "",
+       ""
+      ],
+      [
+       "0 °C to 30 °C",
+       "0.15 °C",
+       "Based on IEC 60751:2008"
+      ],
+      [
+       "> 30 °C to 50 °C",
+       "0.16 °C",
+       ""
+      ],
+      [
+       "> 50 °C to 100 °C",
+       "0.19 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "IEC 60751:2008",
+       "key": "IEC 60751",
+       "family": "IEC 60751",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60751",
+     "family": "IEC 60751",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. เคมี (2. Chemical)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "pH meter\nDC Voltage\n-1.9 V to < 0 V\n0 V to 0.9 V\n> 0.9 V to 1.9 V\nResistance thermometer\nPT 1 000 (2-wire)\n0 °C to 30 °C\n> 30 °C to 100 °C",
+     "cmc": "47 µV/V + 96 µV\n64 µV/V + 92 µV\n47 µV/V + 96 µV\n0.18 °C\n0.22 °C",
+     "method": "Substitution and direct\nmeasurement with DC\nVoltage standard\nBased on IEC 60751:2008",
+     "lines": [
+      [
+       "pH meter",
+       "",
+       ""
+      ],
+      [
+       "DC Voltage",
+       "",
+       "Substitution and direct"
+      ],
+      [
+       "-1.9 V to < 0 V",
+       "47 µV/V + 96 µV",
+       "measurement with DC"
+      ],
+      [
+       "0 V to 0.9 V",
+       "64 µV/V + 92 µV",
+       "Voltage standard"
+      ],
+      [
+       "> 0.9 V to 1.9 V",
+       "47 µV/V + 96 µV",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "PT 1 000 (2-wire)",
+       "",
+       "Based on IEC 60751:2008"
+      ],
+      [
+       "0 °C to 30 °C",
+       "0.18 °C",
+       ""
+      ],
+      [
+       "> 30 °C to 100 °C",
+       "0.22 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "IEC 60751:2008",
+       "key": "IEC 60751",
+       "family": "IEC 60751",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60751",
+     "family": "IEC 60751",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

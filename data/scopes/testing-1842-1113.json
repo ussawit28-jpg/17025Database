@@ -1,0 +1,53 @@
+{
+ "id": 1113,
+ "type": "testing",
+ "accreditation_no": "1842",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-259/JNraiwJHfj-date_time20260420_080457..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-259/JNraiwJHfj-date_time20260420_080457..pdf",
+  "sha256": "0e1fa2e228976193bd157a705074c4073ee00f1fd9baf1615be95756329bcd0a",
+  "bytes": 144356
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0026",
+  "accreditation_no": "1842",
+  "issue_no": "1",
+  "valid_from": "31 มีนาคม พ.ศ. 2569",
+  "valid_to": "30 มีนาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "สายไฟฟ้าอะลูมิเนียมหุ้มด้วยฉนวน\nโพลิไวนิลคลอไรด์\n(PVC-insulated aluminium cables)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านทานของตัวนำ\n(Electrical resistance of conductors)\n- ความทนทางไฟฟ้าของสายไฟฟ้า\n(Voltage test carried out on completed\ncable)\n- เส้นผ่านศูนย์กลางของตัวนำ\n(Measurement of conductor diameter)\n- ความหนาของฉนวน\n(Measurement of insulation thickness)\n- ความคงทนของเครื่องหมาย\n(Durability of markings)\n- ความเค้นดึงอันติมะและ\nความเครียดของตัวนำ\n(Ultimate tensile stress and stress\nconductor)",
+     "method": "- มอก. 293-2541\n(TIS 293-2541 (1998))",
+     "standards": [
+      {
+       "raw": "มอก. 293-2541 | TIS 293-2541 (1998)",
+       "key": "TIS 293",
+       "family": "TIS 293",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 293",
+     "family": "TIS 293",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

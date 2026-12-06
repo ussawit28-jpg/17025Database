@@ -1,0 +1,116 @@
+{
+ "id": 1050,
+ "type": "calibration",
+ "accreditation_no": "0509",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-376/M1PBMM0bio-date_time20250527_020510..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-376/M1PBMM0bio-date_time20250527_020510..pdf",
+  "sha256": "9b23f41dda74d97d37e0df2a3f2afb792bb3a288cacf991d5d1ca752c134a583",
+  "bytes": 143670
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0068",
+  "accreditation_no": "0509",
+  "issue_no": "1",
+  "valid_from": "16 พฤษภาคม พ.ศ. 2568",
+  "valid_to": "15 พฤษภาคม พ.ศ. 2573",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Micrometer\nfor external measurement\n0 mm to 25 mm\n> 25 mm to 50 mm\n> 50 mm to 75 mm\n> 75 mm to 100 mm\nDigital caliper\n0 mm to 150 mm\n> 150 mm to 300 mm",
+     "cmc": "1.5 µm\n1.9 µm\n2.5 µm\n3.0 µm\n14 µm\n16 µm",
+     "method": "JIS B 7502\nJIS B 7507",
+     "lines": [
+      [
+       "Micrometer",
+       "",
+       "JIS B 7502"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.5 µm",
+       ""
+      ],
+      [
+       "> 25 mm to 50 mm",
+       "1.9 µm",
+       ""
+      ],
+      [
+       "> 50 mm to 75 mm",
+       "2.5 µm",
+       ""
+      ],
+      [
+       "> 75 mm to 100 mm",
+       "3.0 µm",
+       ""
+      ],
+      [
+       "Digital caliper",
+       "",
+       "JIS B 7507"
+      ],
+      [
+       "0 mm to 150 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "> 150 mm to 300 mm",
+       "16 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7502",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7507",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

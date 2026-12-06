@@ -1,0 +1,131 @@
+{
+ "id": 399,
+ "type": "testing",
+ "accreditation_no": "1664",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_364/JsZ3TW02kI-date_time20240119_020138.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_364/JsZ3TW02kI-date_time20240119_020138.pdf",
+  "sha256": "c3f2cf3c9b7a1865cd1ab21991d994cf05eece02e34b8ce12634d69bd5cb738a",
+  "bytes": 68266
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0001",
+  "accreditation_no": "1664",
+  "issue_no": "2",
+  "valid_from": "25 ธันวาคม 2566",
+  "valid_to": "11 กันยายน 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "1. สารประกอบพอลิเอทิลีน\n(Polyethylene compound)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Melt mass-flow rate 190 ˚C/5.0 kg\n(Melt index at 190 ˚C/5.0 kg)\n0.19 g/10 minutes to 1.90 g/10 minutes",
+     "method": "- ISO 1133-1 : 2011\nProcedure A\n- ISO 1133-1 : 2011\nProcedure B",
+     "standards": [
+      {
+       "raw": "ISO 1133-1 : 2011",
+       "key": "ISO 1133-1",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Carbon Black Content\n2.0 % by mass to 3.0 % by mass",
+     "method": "- ISO 6964 : 2019\nMethod A",
+     "standards": [
+      {
+       "raw": "ISO 6964 : 2019",
+       "key": "ISO 6964",
+       "family": "ISO 6964",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Volatile Content\n≤ 350 mg/kg",
+     "method": "- BS EN 12099 : 1997",
+     "standards": [
+      {
+       "raw": "BS EN 12099 : 1997",
+       "key": "BS EN 12099",
+       "family": "BS EN 12099",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12099"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Density\n0.934 g/cm3 to 0.972 g/cm3",
+     "method": "- ISO 1183-2 : 2019",
+     "standards": [
+      {
+       "raw": "ISO 1183-2 : 2019",
+       "key": "ISO 1183-2",
+       "family": "ISO 1183",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Carbon black dispersion (Grading)\n1.6 to 7",
+     "method": "- ISO 18553 : 2002",
+     "standards": [
+      {
+       "raw": "ISO 18553 : 2002",
+       "key": "ISO 18553",
+       "family": "ISO 18553",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1133-1",
+     "family": "ISO 1133",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6964",
+     "family": "ISO 6964",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 12099",
+     "family": "BS EN 12099",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12099"
+     ]
+    },
+    {
+     "key": "ISO 1183-2",
+     "family": "ISO 1183",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 18553",
+     "family": "ISO 18553",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

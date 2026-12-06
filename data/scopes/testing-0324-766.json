@@ -1,0 +1,1032 @@
+{
+ "id": 766,
+ "type": "testing",
+ "accreditation_no": "0324",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-539/s6YrU6jDkm-date_time20251225_011241.pdf/วาระ 60-4 บ. ปฏิบัติการกลาง ปรับแก้ไขตามรูปแบบ  Rev.2-signed.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-539/s6YrU6jDkm-date_time20251225_011241.pdf/วาระ 60-4 บ. ปฏิบัติการกลาง ปรับแก้ไขตามรูปแบบ  Rev.2-signed.pdf",
+  "sha256": "73d7ad01179a466173c27859477c7cbeb616c525b12df00410afcff783db1f43",
+  "bytes": 346515
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 20,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0019",
+  "accreditation_no": "0324",
+  "issue_no": "3",
+  "valid_from": "27 ตุลาคม พ.ศ. 2568",
+  "valid_to": "7 พฤษภาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "1. Toy and Children products",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Phthalates\n• Di-isononyl phthalate (DINP)\nLimit of Quantitation\n50 mg/kg sample\n(0.005 % by weight)\n• Di-isodecyl phthalate (DIDP)\nLimit of quantitation\n50 mg/kg sample\n(0.005 % by weight)\n• Di-2-ethyl hexyl phthalate\n(DEHP)\nLimit of quantitation\n10 mg/kg sample\n(0.001 % by weight)\n• Di-n-octyl phthalate (DNOP)\nLimit of quantitation\n10 mg/kg sample\n(0.001 % by weight)",
+     "method": "- BS EN 14372: 2004",
+     "standards": [
+      {
+       "raw": "BS EN 14372: 2004",
+       "key": "BS EN 14372",
+       "family": "BS EN 14372",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14372"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Phthalates\n• Benzyl butyl phthalate (BBP)\nLimit of quantitation\n10 mg/kg sample\n(0.001 % by weight)\n• Di-butyl phthalate (DBP)\nLimit of quantitation\n30 mg/kg sample\n(0.003 % by weight)",
+     "method": "- BS EN 14372: 2004",
+     "standards": [
+      {
+       "raw": "BS EN 14372: 2004",
+       "key": "BS EN 14372",
+       "family": "BS EN 14372",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14372"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 14372",
+     "family": "BS EN 14372",
+     "role": "หลัก",
+     "aliases": [
+      "EN 14372"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "2. Plastics",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Lead\nLimit of quantitation\n15 mg/kg sample\n- Cadmium\nLimit of quantitation\n1 mg/kg sample\n- Chromium\nLimit of quantitation\n1 mg/kg sample",
+     "method": "- IEC 62321-5 edition 1.0: 2013\nby ICP-OES",
+     "standards": [
+      {
+       "raw": "IEC 62321-5 edition 1.0: 2013",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Lead\nLimit of quantitation\n1 mg/kg sample\n- Cadmium)\nLimit of quantitation\n1 mg/kg sample\n- Chromium\nLimit of quantitation\n1 mg/kg sample\n- Mercury\nLimit of quantitation\n1 mg/kg sample",
+     "method": "- IEC 62321-5 edition 1.0: 2013\nby ICP-MS\n- IEC 62321-4 edition 1.0: 2011\nBy ICP-MS",
+     "standards": [
+      {
+       "raw": "IEC 62321-5 edition 1.0: 2013",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 62321-4 edition 1.0: 2011",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62321-5",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "3. Food contact plastics",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Antimony\nLimit of quantitation\n0.009 mg/kg\n- Arsenic\nLimit of quantitation\n0.009 mg/kg\n- Barium\nLimit of quantitation\n0.009 mg/kg",
+     "method": "- BS EN 13130-1: 2004 by ICP-MS",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Cadmium\nLimit of quantitation\n0.009 mg/kg\n- Chromium\nLimit of quantitation\n0.009 mg/kg\n- Cobalt\nLimit of quantitation\n0.009 mg/kg\n- Copper\nLimit of quantitation\n0.009 mg/kg\n- Iron\nLimit of quantitation\n0.090 mg/kg\n- Lead\nLimit of quantitation\n0.009 mg/kg\n- Manganese\nLimit of quantitation\n0.009 mg/kg",
+     "method": "- BS EN 13130-1: 2004 by ICP-MS",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Mercury\nLimit of quantitation\n0.009 mg/kg\n- Nickel\nLimit of quantitation\n0.009 mg/kg\n- Aluminium\nLimit of quantitation\n0.009 mg/kg\n- Barium\nLimit of quantitation\n0.009 mg/kg\n- Cadmium\nLimit of quantitation\n0.009 mg/kg\n- Chromium\nLimit of quantitation\n0.009 mg/kg\n- Cobalt\nLimit of quantitation\n0.009 mg/kg",
+     "method": "- BS EN 13130-1: 2004 by ICP-MS\n- BS EN 13130-1: 2004 by ICP-OES",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Copper\nLimit of quantitation\n0.009 mg/kg\n- Europium\nLimit of quantitation\n0.009 mg/kg\n- Gadolinium\nLimit of quantitation\n0.009 mg/kg\n- Iron\nLimit of quantitation\n0.009 mg/kg\n- Lanthanum\nLimit of quantitation\n0.009 mg/kg\n- Lead\nLimit of quantitation\n0.009 mg/kg\n- Lithium\nLimit of quantitation\n0.009 mg/kg",
+     "method": "- BS EN 13130-1: 2004 by ICP-OES",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 13130-1",
+     "family": "BS EN 13130",
+     "role": "หลัก",
+     "aliases": [
+      "EN 13130-1"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "3. ภาชนะพลาสติกที่สัมผัสอาหาร (Food Contact Plastics)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Manganese\nLimit of quantitation\n0.009 mg/kg\n- Nickel\nLimit of quantitation\n0.009 mg/kg\n- Terbium\nLimit of quantitation\n0.009 mg/kg\n- Zinc\nLimit of quantitation\n0.009 mg/kg\n- Calcium\nLimit of quantitation\n0.48 mg/kg\n- Magnesium\nLimit of quantitation\n0.48 mg/kg\n- Potassium\nLimit of quantitation\n0.48 mg/kg",
+     "method": "- BS EN 13130-1: 2004 by ICP-OES",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 13130-1",
+     "family": "BS EN 13130",
+     "role": "หลัก",
+     "aliases": [
+      "EN 13130-1"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "3. Food contact plastics",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Sodium\nLimit of quantitation 0.48 mg/kg\n- ปริมาณสารที่ละลายออกมา\n(quantity of immigration substance)\n• โพแทสเซียมเพอร์แมงกาเนตที่ใช้ทำ\nปฏิกิริยา\n(quantity of potassium permanganate\nconsumption)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้\n1 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(limit of quantitation 1 mg/dm3)\n• สิ่งที่เหลือจากการระเหย\n(evaporation residue test)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้\n15 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(limit of quantitation 15 mg/dm3)",
+     "method": "- BS EN 13130-1: 2004 by ICP-OES\n- มอก. 656-2556 ข้อ 4.1\n(TIS 656-2556 (2013) clause 4.1)\n- มอก. 656-2556 ข้อ 4.4\n(TIS 656-2556 (2013) clause 4.4)",
+     "standards": [
+      {
+       "raw": "BS EN 13130-1: 2004",
+       "key": "BS EN 13130-1",
+       "family": "BS EN 13130",
+       "role": "หลัก",
+       "aliases": [
+        "EN 13130-1"
+       ]
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 13130-1",
+     "family": "BS EN 13130",
+     "role": "หลัก",
+     "aliases": [
+      "EN 13130-1"
+     ]
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- ปริมาณสารที่ละลายออกมา (ต่อ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "3. Food contact plastics",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- ปริมาณสารที่ละลายออกมา (ต่อ)\n(quantity of immigration substance) (cont.)\n• พลวง\n(antimony)\nปริมาณต่ำสุดที่สามารถรายงานค่าเป็น\nตัวเลขได้\n0.010 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(limit of quantitation 0.010 mg/dm3)\n• เจอร์เมเนียม\n(germanium)\nปริมาณต่ำสุดที่สามารถรายงานค่าเป็น\nตัวเลขได้\n0.010 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(limit of quantitation 0.010 mg/dm3)\n• สารหนู\n(arsenic)\nปริมาณต่ำสุดที่สามารถรายงานค่าเป็น\nตัวเลขได้ 1 มิลลิกรัมต่อกิโลกรัม\n(limit of quantitation 1 mg/kg sample)\n• แคดเมียม\n(cadmium)\nปริมาณต่ำสุดที่สามารถรายงานค่าเป็น\nตัวเลขได้ 1 มิลลิกรัมต่อกิโลกรัม\n(limit of quantitation 1 mg/kg sample)",
+     "method": "- มอก. 656-2556 ข้อ 4.6\n(TIS 656-2556 (2013) clause 4.6)\n- มอก. 656-2556 ข้อ 4.7\n(TIS 656-2556 (2013) clause 4.7)\n- TE-CH-269 อ้างถึง\nมอก. 656-2556 โดย ICP-MS\n(TE-CH-269 based on TIS 656-2556 (2013)\nby ICP-MS)\n- มอก. 656-2556 โดย ICP-MS\n(TIS 656-2556 (2013) by ICP-MS)",
+     "standards": [
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TE-CH-269",
+       "key": "IN-HOUSE TE-CH-269",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE TE-CH-269",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- ปริมาณสารที่ละลายออกมา (ต่อ)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "3. Food contact plastics",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- ปริมาณสารที่ละลายออกมา (ต่อ)\n(quantity of immigration substance) (cont.)\n• ตะกั่ว\n(lead)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้\n1 มิลลิกรัมต่อกิโลกรัม\n(limit of quantitation 1 mg/kg sample)\n• แคดเมียม\n(cadmium)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้\n1 มิลลิกรัมต่อกิโลกรัม\n(limit of quantitation 1 mg/kg sample)\n• ตะกั่ว\n(lead)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้\n15 มิลลิกรัมต่อกิโลกรัม\n(limit of quantitation 15 mg/kg sample)",
+     "method": "- มอก. 656-2556 โดย ICP-MS\n(TIS 656-2556 (2013) by ICP-MS)\n- มอก. 656-2556 โดย ICP-OES\n(TIS 656-2556 (2013) by ICP-OES)\n- มอก. 656-2556 โดย ICP-OES\nTIS 656-2556 (2013) by ICP-OES)",
+     "standards": [
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "4. Plastic Packaging Materials",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- Cadmium\nLimit of quantitation:\n1 mg/kg sample\n- Chromium\nLimit of quantitation:\n1 mg/kg sample\n- Lead\nLimit of quantitation:\n1 mg/kg sample\n- Mercury\nLimit of quantitation:\n1 mg/kg sample\n- Cadmium\nLimit of quantitation:\n1 mg/kg sample\n- Chromium\nLimit of quantitation:\n1 mg/kg sample\n- Lead\nLimit of quantitation:\n15 mg/kg sample",
+     "method": "- TE-CH-269 based on\nUS EPA 3052 (1996) by ICP-MS\n- TE-CH-269 based on\nUS EPA 3052 (1996) by ICP-OES",
+     "standards": [
+      {
+       "raw": "TE-CH-269",
+       "key": "IN-HOUSE TE-CH-269",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US EPA 3052 (1996)",
+       "key": "US EPA 3052",
+       "family": "US EPA 3052",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Hexavalent Chromium\n(migration)\nLimit of quantitation:\n2 mg/kg\n- Overall Migration\nLimit of quantitation:\n3 mg/dm2",
+     "method": "- TE-CH-272 based on\nU.S. EPA 3060A-1996 and U.S.\nEPA 7196A-1992\n- BS EN 1186-1: 2002\n- BS EN 1186-3: 2002\n- BS EN 1186-5: 2002\n- BS EN 1186-7: 2002\n- BS EN 1186-9: 2002\n- BS EN 1186-14: 2002",
+     "standards": [
+      {
+       "raw": "TE-CH-272",
+       "key": "IN-HOUSE TE-CH-272",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "U.S. EPA 3060A-1996",
+       "key": "US EPA 3060A",
+       "family": "US EPA 3060A",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "U.S.\nEPA 7196A-1992",
+       "key": "US EPA 7196A",
+       "family": "US EPA 7196A",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "BS EN 1186-1: 2002",
+       "key": "BS EN 1186-1",
+       "family": "BS EN 1186",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1186-1"
+       ]
+      },
+      {
+       "raw": "BS EN 1186-3: 2002",
+       "key": "BS EN 1186-3",
+       "family": "BS EN 1186",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1186-3"
+       ]
+      },
+      {
+       "raw": "BS EN 1186-5: 2002",
+       "key": "BS EN 1186-5",
+       "family": "BS EN 1186",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1186-5"
+       ]
+      },
+      {
+       "raw": "BS EN 1186-7: 2002",
+       "key": "BS EN 1186-7",
+       "family": "BS EN 1186",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1186-7"
+       ]
+      },
+      {
+       "raw": "BS EN 1186-9: 2002",
+       "key": "BS EN 1186-9",
+       "family": "BS EN 1186",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1186-9"
+       ]
+      },
+      {
+       "raw": "BS EN 1186-14: 2002",
+       "key": "BS EN 1186-14",
+       "family": "BS EN 1186",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1186-14"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE TE-CH-269",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "US EPA 3052",
+     "family": "US EPA 3052",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE TE-CH-272",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "US EPA 3060A",
+     "family": "US EPA 3060A",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "US EPA 7196A",
+     "family": "US EPA 7196A",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "BS EN 1186-1",
+     "family": "BS EN 1186",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1186-1"
+     ]
+    },
+    {
+     "key": "BS EN 1186-3",
+     "family": "BS EN 1186",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1186-3"
+     ]
+    },
+    {
+     "key": "BS EN 1186-5",
+     "family": "BS EN 1186",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1186-5"
+     ]
+    },
+    {
+     "key": "BS EN 1186-7",
+     "family": "BS EN 1186",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1186-7"
+     ]
+    },
+    {
+     "key": "BS EN 1186-9",
+     "family": "BS EN 1186",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1186-9"
+     ]
+    },
+    {
+     "key": "BS EN 1186-14",
+     "family": "BS EN 1186",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1186-14"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "5. ภาชนะและเครื่องใช้พลาสติก\nสำหรับอาหาร\n(plastic utensils for food)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- ปริมาณสารที่ละลายออกมา\n(quantity of immigration\nsubstance)\n• โพแทสเซียมเพอร์แมงกาเนตที่ใช้ทำ\nปฏิกิริยา\n(quantity of potassium permanganate\nconsumption)\nปริมาณต่ำสุดที่สามารถรายงานค่าเป็น\nตัวเลขได้ 1 มิลลิกรัมต่อลูกบาศก์\nเดซิเมตร\n(limit of quantitation 1 mg/dm3)\n• สิ่งที่เหลือจากการระเหย\n(evaporation residue test)\nปริมาณต่ำสุดที่สามารถรายงานค่าเป็น\nตัวเลขได้\n15 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(limit of quantitation 15 mg/dm3)\n• พลวง\n(antimony)\nปริมาณต่ำสุดที่สามารถรายงานค่าเป็น\nตัวเลขได้\n0.010 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(limit of quantitation 0.010 mg/dm3)",
+     "method": "- มอก. 655 เล่ม 1-2553 ข้อ 5.5.3\nอ้างถึง มอก. 656-2556\n(TIS 655 part 1-2553 (2010)\nclause 5.5.3 refer to TIS 656-2556 (2013))\n- มอก. 655 เล่ม 2-2554 ข้อ 5.5.3\nอ้างถึง มอก. 656-2556\n(TIS 655 part 2-2554 (2011)\nclause 5.5.3 refer to TIS 656-2556 (2013))\n- มอก. 655 เล่ม 3-2554 ข้อ 4.5.4\nอ้างถึง มอก. 656-2556\n(TIS 655 part 3-2554 (2011)\nclause 4.5.4 refer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 655 เล่ม 1-2553 | TIS 655 part 1-2553 (2010)",
+       "key": "TIS 655-1",
+       "family": "TIS 655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 655 เล่ม 2-2554 | TIS 655 part 2-2554 (2011)",
+       "key": "TIS 655-2",
+       "family": "TIS 655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 655 เล่ม 3-2554 | TIS 655 part 3-2554 (2011)",
+       "key": "TIS 655-3",
+       "family": "TIS 655",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 655-1",
+     "family": "TIS 655",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 655-2",
+     "family": "TIS 655",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 655-3",
+     "family": "TIS 655",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "5. ภาชนะและเครื่องใช้พลาสติก\nสำหรับอาหาร (Plastic Utensils for Food)",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- ปริมาณสารที่ละลายออกมา (ต่อ)\n(quantity of immigration substance) (cont.)\n• เจอร์เมเนียม\n(germanium)\nปริมาณต่ำสุดที่สามารถรายงานค่าเป็น\nตัวเลขได้ 0.010 มิลลิกรัมต่อลูกบาศก์\nเดซิเมตร\n(limit of quantitation 0.010 mg/dm3)\n- แคดเมียม\n(cadmium)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้ 1 มิลลิกรัมต่อกิโลกรัม\n(limit of quantitation 1 mg/kg sample)\n- ตะกั่ว\n(lead)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้ 1 มิลลิกรัมต่อกิโลกรัม\n(limit of quantitation 1 mg/kg sample)",
+     "method": "- มอก. 655 เล่ม 1-2553 ข้อ 5.5.3\nอ้างถึง มอก. 656-2556\n(TIS 655 part 1-2553 (2010)\nclause 5.5.3 refer to TIS 656-2556 (2013))\n- มอก. 655 เล่ม 2-2554 ข้อ 5.5.3\nอ้างถึง มอก. 656-2556\n(TIS 655 part 2-2554 (2011)\nclause 5.5.3 refer to TIS 656-2556 (2013))\n- มอก. 655 เล่ม 3-2554 ข้อ 4.5.4\nอ้างถึง มอก. 656-2556\n(TIS 655 part 3-2554 (2011)\nclause 4.5.4 refer to TIS 656-2556 (2013))\n- มอก. 655 เล่ม 1-2553 ข้อ 5.5.4\nอ้างถึง มอก. 656-2556\n(TIS 655 part 1-2553 (2010)\nclause 5.5.4 refer to TIS 656-2556 (2013))\n- มอก. 655 เล่ม 2-2554 ข้อ 5.5.4\nอ้างถึง มอก. 656-2556\n(TIS 655 part 2-2554 (2011)\nclause 5.5.4 refer to TIS 656-2556 (2013))\n- มอก. 655 เล่ม 3-2554 ข้อ 4.5.5\nอ้างถึง มอก. 656-2556\n(TIS 655 part 3-2554 (2011)\nclause 4.5.5 refer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 655 เล่ม 1-2553 | TIS 655 part 1-2553 (2010)",
+       "key": "TIS 655-1",
+       "family": "TIS 655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 655 เล่ม 2-2554 | TIS 655 part 2-2554 (2011)",
+       "key": "TIS 655-2",
+       "family": "TIS 655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 655 เล่ม 3-2554 | TIS 655 part 3-2554 (2011)",
+       "key": "TIS 655-3",
+       "family": "TIS 655",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 655-1",
+     "family": "TIS 655",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 655-2",
+     "family": "TIS 655",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 655-3",
+     "family": "TIS 655",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "5. ภาชนะและเครื่องใช้พลาสติก\nสำหรับอาหาร (plastic Utensils for Food)",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "- ตะกั่ว (Lead)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้\n15 มิลลิกรัมต่อกิโลกรัม\n(limit of quantitation 15 mg/kg sample)",
+     "method": "- มอก. 655 เล่ม 1-2553 ข้อ 5.5.4\nอ้างถึง มอก. 656-2556 โดย ICP-OES\n(TIS 655 part 1-2553 (2010) clause 5.5.4 refer\nto TIS 656-2556 (2013) by ICP-OES)\n- มอก. 655 เล่ม 2-2554 ข้อ 5.5.4\nอ้างถึง มอก. 656-2556 โดย ICP-OES\n(TIS 655 part 2-2554 (2011) clause 5.5.4 refer\nto TIS 656-2556 (2013) by ICP-OES)\n- มอก. 655 เล่ม 3-2554 ข้อ 4.5.5\nอ้างถึง มอก. 656-2556 โดย ICP-OES\n(TIS 655 part 3-2554 (2011)\nclause 4.5.5 refer to TIS 656-2556 (2013) by\nICP-OES)",
+     "standards": [
+      {
+       "raw": "มอก. 655 เล่ม 1-2553 | TIS 655 part 1-2553 (2010)",
+       "key": "TIS 655-1",
+       "family": "TIS 655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "มอก. 655 เล่ม 2-2554 | TIS 655 part 2-2554 (2011)",
+       "key": "TIS 655-2",
+       "family": "TIS 655",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 655 เล่ม 3-2554 | TIS 655 part 3-2554 (2011)",
+       "key": "TIS 655-3",
+       "family": "TIS 655",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 655-1",
+     "family": "TIS 655",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 655-2",
+     "family": "TIS 655",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 655-3",
+     "family": "TIS 655",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "6. ภาชนะพลาสติกบรรจุอาหาร\nสำหรับเตาไมโครเวฟสำหรับ\nการอุ่น\n(plastic Food Containers for\nmicrowave Oven (for heating)",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "- ปริมาณสารที่ละลายออกมา\n(quantity of immigration substance)\n• โพแทสเซียมเพอร์แมงกาเนตที่ใช้ทำ\nปฏิกิริยา\n(quantity of potassium permanganate\nconsumption)\nปริมาณต่ำสุดที่สามารถรายงานค่าเป็น\nตัวเลขได้\n1 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(limit of quantitation 0.010 mg/dm3)",
+     "method": "- มอก. 2493 เล่ม 1-2554 ข้อ 4.3.3\nอ้างถึง มอก. 656-2556\n(TIS 2493 part 1-2554 (2011) clause 4.3.3\nrefer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 1-2554 | TIS 2493 part 1-2554 (2011)",
+       "key": "TIS 2493-1",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2493-1",
+     "family": "TIS 2493",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "6. ภาชนะพลาสติกบรรจุอาหาร\nสำหรับเตาไมโครเวฟสำหรับการอุ่น (plastic Food Containers for\nmicrowave oven (for heating))",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "- ปริมาณสารที่ละลายออกมา\n(quantity of immigration substance)\n• สิ่งที่เหลือจากการระเหย\n(evaporation residue test)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้\n15 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(limit of quantitation 15 mg/dm3)\n• พลวง\n(antimony)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้\n0.010 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(limit of quantitation 0.010 mg/dm3)\n• เจอร์เมเนียม\n(germanium)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้\n0.010 มิลลิกรัมต่อลูกบาศก์เดซิเมตร\n(limit of quantitation 0.010 mg/dm3)",
+     "method": "- มอก. 2493 เล่ม 1-2554 ข้อ 4.3.3\nอ้างถึง มอก. 656-2556\n(TIS 2493 part 1-2554 (2011) clause 4.3.3\nrefer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 1-2554 | TIS 2493 part 1-2554 (2011)",
+       "key": "TIS 2493-1",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2493-1",
+     "family": "TIS 2493",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "6. ภาชนะพลาสติกบรรจุอาหาร\nสำหรับเตาไมโครเวฟสำหรับการอุ่น (Plastic Food Containers for\nMicrowave Oven (for heating))",
+   "page": 17,
+   "rows": [
+    {
+     "page": 17,
+     "parameter": "- แคดเมียม\n(cadmium)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้\n1 มิลลิกรมต่อกิโลกรัม\n(limit of quantitation 1 mg/kg sample)\n- ตะกั่ว\n(lead)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้\n1 มิลลิกรมต่อกิโลกรัม\n(limit of quantitation 1 mg/kg sample)\n- ตะกั่ว\n(lead)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้\n15 มิลลิกรมต่อกิโลกรัม\n(limit of quantitation 15 mg/kg sample)",
+     "method": "- มอก. 2493 เล่ม 1-2554 ข้อ 4.3.4\nอ้างถึง มอก. 656-2556\n(TIS 2493 part 1-2554 (2011) clause 4.3.4\nrefer to TIS 656-2556 (2013))\n- มอก. 2493 เล่ม 1-2554 ข้อ 4.3.4\nอ้างถึง มอก. 656-2556 โดย\nICP-OES\n(TIS 2493 part 1-2554 (2011) clause 4.3.4\nrefer to TIS 656-2556 (2013) by ICP-OES)",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 1-2554 | TIS 2493 part 1-2554 (2011)",
+       "key": "TIS 2493-1",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2493-1",
+     "family": "TIS 2493",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "7. ภาชนะพลาสติกบรรจุอาหาร\nสำหรับเตาไมโครเวฟสำหรับการอุ่น\nครั้งเดียว\n(plastic Food Containers for microwave\noven (for single reheating)",
+   "page": 18,
+   "rows": [
+    {
+     "page": 18,
+     "parameter": "- ปริมาณสารที่ละลายออกมา\n(quantity of immigration\nsubstance)\n• โพแทสเซียมเพอร์แมงกาเนตที่\nใช้ทำปฏิกิริยา\n(quantity of potassium permanganate\nconsumption)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้ 1 มิลลิกรัมต่อ\nลูกบาศก์เดซิเมตร\n(limit of quantitation 0.010 mg/dm3)\n• สิ่งที่เหลือจากการระเหย\n(evaporation residue test)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้ 15 มิลลิกรัมต่อ\nลูกบาศก์เดซิเมตร\n(limit of quantitation 15 mg/dm3)\n• พลวง\n(antimony)\nปริมาณต่ำสุดที่สามารถรายงาน\nค่าเป็นตัวเลขได้\n0.010 มิลลิกรัมต่อลูกบาศก์\nเดซิเมตร\n(limit of quantitation 0.010 mg/dm3)\n• เจอร์เมเนียม\n(germanium)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้ 0.010 มิลลิกรัมต่อ\nลูกบาศก์เดซิเมตร\n(limit of quantitation 0.010 mg/dm3)",
+     "method": "- มอก. 2493 เล่ม 2-2556 ข้อ 4.3.3\nอ้างถึง มอก. 656-2556\n(TIS 2493 part 2-2556 (2013)\nclause 4.3.3 refer to TIS 656-2556 (2013))",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 2-2556 | TIS 2493 part 2-2556 (2013)",
+       "key": "TIS 2493-2",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2493-2",
+     "family": "TIS 2493",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "",
+   "page": 19,
+   "rows": [
+    {
+     "page": 19,
+     "method": "- มอก. 2493 เล่ม 2-2556 ข้อ 4.3.4",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 2-2556",
+       "key": "TIS 2493-2",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2493-2",
+     "family": "TIS 2493",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "7. ภาชนะพลาสติกบรรจุอาหาร\nสำหรับเตาไมโครเวฟสำหรับการอุ่น\nครั้งเดียว (plastic Food Containers for microwave\noven (for single reheating)",
+   "page": 19,
+   "rows": [
+    {
+     "page": 19,
+     "parameter": "- แคดเมียม\n(cadmium)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้ 1 มิลลิกรมต่อกิโลกรัม\n(limit of quantitation 1 mg/kg sample)\n- ตะกั่ว\n(lead)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้ 1 มิลลิกรมต่อกิโลกรัม\n(limit of quantitation 1 mg/kg sample)\n- ตะกั่ว\n(lead)\nปริมาณต่ำสุดที่สามารถรายงานค่า\nเป็นตัวเลขได้ 15 มิลลิกรมต่อกิโลกรัม\n(limit of quantitation 15 mg/kg sample)",
+     "method": "- มอก. 2493 เล่ม 2-2556 ข้อ 4.3.4\nอ้างถึง มอก. 656-2556\n(TIS 2493 part 2-2556 (2013)\nclause 4.3.4 refer to TIS 656-2556 (2013))\n- มอก. 2493 เล่ม 2-2556 ข้อ 4.3.4\nอ้างถึง มอก. 656-2556 โดย\nICP-OES\n(TIS 2493 part 2-2556 (2013) clause 4.3.4\nrefer to TIS 656-2556 (2013) by ICP-OES)",
+     "standards": [
+      {
+       "raw": "มอก. 2493 เล่ม 2-2556 | TIS 2493 part 2-2556 (2013)",
+       "key": "TIS 2493-2",
+       "family": "TIS 2493",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 656-2556 | TIS 656-2556 (2013)",
+       "key": "TIS 656",
+       "family": "TIS 656",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2493-2",
+     "family": "TIS 2493",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 656",
+     "family": "TIS 656",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (consumer products field)",
+   "product": "8. Product and food contact\nmaterial\n- Plastic\n- Natural material",
+   "page": 20,
+   "rows": [
+    {
+     "page": 20,
+     "parameter": "- Bacillus cereus\n- Clostridium perfringens\n- Escherichia coli\n- Salmonella spp.\n- Staphylococcus aureus",
+     "method": "- ISO 21871: 2006 (4.2) (Qualitative\nmethod, swab test) and FDA BAM\nOnline 2020 (Chapter 14)\n- Compendium of Methods for\nthe Microbiological Examination\nof Foods, 5th Edition, 2015.\nChapter 33 (Qualitative method,\nswab test)\n- ISO 7251: 2005 (9.1) (Qualitative\nmethod, swab test) and FDA\nBAM Online 2020 (Chapter 4)\n- ISO 6579-1: 2017/Amd1: 2020\n- ISO 6888-3: 2013\n(Qualitative method, swab test)",
+     "standards": [
+      {
+       "raw": "ISO 21871: 2006",
+       "key": "ISO 21871",
+       "family": "ISO 21871",
+       "role": "หลัก"
+      },
+      {
+       "raw": "FDA BAM\nOnline 2020 | FDA\nBAM Online 2020",
+       "key": "FDA BAM 2020",
+       "family": "FDA BAM 2020",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 7251: 2005",
+       "key": "ISO 7251",
+       "family": "ISO 7251",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6579-1: 2017/Amd1: 2020",
+       "key": "ISO 6579-1",
+       "family": "ISO 6579",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6888-3: 2013",
+       "key": "ISO 6888-3",
+       "family": "ISO 6888",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Compendium of Methods for\nthe Microbiological Examination\nof Foods, 5th Edition, 2015.\nChapter 33 (Qualitative method,\nswab test)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 21871",
+     "family": "ISO 21871",
+     "role": "หลัก"
+    },
+    {
+     "key": "FDA BAM 2020",
+     "family": "FDA BAM 2020",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7251",
+     "family": "ISO 7251",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6579-1",
+     "family": "ISO 6579",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6888-3",
+     "family": "ISO 6888",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

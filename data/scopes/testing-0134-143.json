@@ -1,0 +1,159 @@
+{
+ "id": 143,
+ "type": "testing",
+ "accreditation_no": "0134",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_65_489/7tA67ff72q-date_time20250829_010857.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_65_489/7tA67ff72q-date_time20250829_010857.pdf",
+  "sha256": "806aeaad1ef6f42a738a95286f49902b6a5a7772344afdfe2d7cd080d8553483",
+  "bytes": 100315
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0076",
+  "accreditation_no": "0134",
+  "issue_no": "3",
+  "valid_from": "26 มิถุนายน พ.ศ. 2566",
+  "valid_to": "12 มีนาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "(chemical field)",
+   "product": "",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "(chemical field)",
+   "product": "1. สารละลายโซเดียมไฮดรอกไซด์\n(sodium hydroxide solution)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- โซเดียมไฮดรอกไซด์\n(sodium hydroxide)\nร้อยละ 49.50 ถึง 51.00 เศษส่วนโดยมวล\n(49.50% to 51.00% fraction by mass)\n(ร้อยละ 49.50 ถึง 51.00 โดยน้ำหนัก)\n((49.50% to 51.00% (w/w)))",
+     "method": "- มอก. 150-2562 ข้อ 7.3\n(TIS 150-2562 (2019) clause 7.3)",
+     "standards": [
+      {
+       "raw": "มอก. 150-2562 | TIS 150-2562 (2019)",
+       "key": "TIS 150",
+       "family": "TIS 150",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 150",
+     "family": "TIS 150",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "(chemical field)",
+   "product": "2. กรดไฮโดรคลอริก\n(hydrochloric acid)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเข้มข้นของกรดไฮโดรคลอริก\n(concentration of hydrochloric acid)\nร้อยละ 34.50 ถึง 36.50 โดยมวล\n(34.50% to 36.50% by mass)\n(ร้อยละ 34.50 ถึง 36.50 โดยน้ำหนัก)\n((34.50% to 36.50% (w/w)))",
+     "method": "- มอก. 217-2556 ภาคผนวก ค\n(TIS 217-2556 (2013) appendix C)",
+     "standards": [
+      {
+       "raw": "มอก. 217-2556 | TIS 217-2556 (2013)",
+       "key": "TIS 217",
+       "family": "TIS 217",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 217",
+     "family": "TIS 217",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "(chemical field)",
+   "product": "3. สารละลายโซเดียมไฮโปคลอไรต์\n(sodium hypochlorite solution)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- อะเวละเบิลคลอรีน\n(available chlorine)\nร้อยละ 10.00 ถึง 13.00 เศษส่วนโดยมวล\n(10.00% to 13.00% fraction by mass)\n(ร้อยละ 10.00 ถึง 13.00 โดยน้ำหนัก)\n((10.00% to 13.00% (w/w)))",
+     "method": "- มอก. 225-2562 อ้างถึง\nASTM D2022-89\n(Reapproved 2016)\n(TIS 225-2562 (2019) refer to\nASTM D2022-89 (Reapproved 2016))",
+     "standards": [
+      {
+       "raw": "มอก. 225-2562 | TIS 225-2562 (2019)",
+       "key": "TIS 225",
+       "family": "TIS 225",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2022-89\n(Reapproved 2016) | ASTM D2022-89 (Reapproved 2016)",
+       "key": "ASTM D2022",
+       "family": "ASTM D2022",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 225",
+     "family": "TIS 225",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2022",
+     "family": "ASTM D2022",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "(chemical field)",
+   "product": "4. คลอรีนเหลว\n(liquid chlorine)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Purity\nminimum 99.50% by volume",
+     "method": "- IS 646-1986\n(Reaffirmed 2010)\nAppendix A-2.2\nOrsat Method",
+     "standards": [
+      {
+       "raw": "IS 646-1986\n(Reaffirmed 2010)",
+       "key": "IS 646",
+       "family": "IS 646",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IS 646",
+     "family": "IS 646",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

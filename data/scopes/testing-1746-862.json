@@ -1,0 +1,64 @@
+{
+ "id": 862,
+ "type": "testing",
+ "accreditation_no": "1746",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-794/dg5IERUahb-date_time20260324_010322.pdf/scope_Dexon Issue 01.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-794/dg5IERUahb-date_time20260324_010322.pdf/scope_Dexon Issue 01.pdf",
+  "sha256": "7ddc1f720cb7fa42214050abcd343437b3c45ad943e421b19c9ee6e4ab91e402",
+  "bytes": 197891
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0105",
+  "accreditation_no": "1746",
+  "issue_no": "1",
+  "valid_from": "28 กุมภาพันธ์ พ.ศ. 2567",
+  "valid_to": "27 กุมภาพันธ์ พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเครื่องกล (Mechanical field)",
+   "product": "1. วาล์วระบายแรงดัน\n(Pressure relief valves)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Popping pressure\n- Reseat pressure\n- Leak test\nPressure Range 0 to 10 MPa",
+     "method": "- ASME BPVC.VIII.1-2023\nUG-155\n- API Standard 527 Fifth\nEdition, July 2020\nTest medium: Nitrogen",
+     "standards": [
+      {
+       "raw": "ASME BPVC.VIII",
+       "key": "ASME BPVC VIII",
+       "family": "ASME BPVC VIII",
+       "role": "หลัก"
+      },
+      {
+       "raw": "API Standard 527",
+       "key": "API 527",
+       "family": "API 527",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASME BPVC VIII",
+     "family": "ASME BPVC VIII",
+     "role": "หลัก"
+    },
+    {
+     "key": "API 527",
+     "family": "API 527",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,479 @@
+{
+ "id": 24,
+ "type": "calibration",
+ "accreditation_no": "0227",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_299/9MczWxGal7-date_time20250526_090531.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_299/9MczWxGal7-date_time20250526_090531.pdf",
+  "sha256": "c2d0a38fd6c846d8be4b107e3e17bdcd3b94031bec088552b3ac9f01d5a34198",
+  "bytes": 226287
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0013",
+  "accreditation_no": "0227",
+  "issue_no": "3",
+  "valid_from": "25 เมษายน พ.ศ. 2568",
+  "valid_to": "12 สิงหาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.มิติ (1. Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Profile projector\nMeasuring accuracy of each axis\nX, Y axis\n0 mm to 100 mm\n> 100 mm to 250 mm\nMeasuring microscope\nMeasuring accuracy of each axis\nX, Y axis\n0 mm to 100 mm\n> 100 mm to 300 mm",
+     "cmc": "2.0 µm\n3.0 µm\n2.0 µm\n3.0 µm",
+     "method": "Based on\nJIS B 7184-1999\nBased on\nJIS B 7153-1995",
+     "lines": [
+      [
+       "Profile projector",
+       "",
+       "Based on"
+      ],
+      [
+       "Measuring accuracy of each axis",
+       "",
+       "JIS B 7184-1999"
+      ],
+      [
+       "X, Y axis",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 100 mm",
+       "2.0 µm",
+       ""
+      ],
+      [
+       "> 100 mm to 250 mm",
+       "3.0 µm",
+       ""
+      ],
+      [
+       "Measuring microscope",
+       "",
+       "Based on"
+      ],
+      [
+       "Measuring accuracy of each axis",
+       "",
+       "JIS B 7153-1995"
+      ],
+      [
+       "X, Y axis",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 100 mm",
+       "2.0 µm",
+       ""
+      ],
+      [
+       "> 100 mm to 300 mm",
+       "3.0 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7184-1999",
+       "key": "JIS B7184",
+       "family": "JIS B7184",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7153-1995",
+       "key": "JIS B7153",
+       "family": "JIS B7153",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Coordinate measuring machine\n(CMM)\nMeasuring volume (mm3)\nXYZ up to (1 000 x 700 x 600)\nLength measurement error with\nzero ram axis stylus offset ; E0\nLength measurement error with\nram axis stylus offset of 150 mm\n; E150\nSingle stylus-form error ; PFTU",
+     "cmc": "√0.342 + (1.8 × 10−3 × 𝐿)2\nµm\nL : length in unit mm\n√0.342 + (1.8 × 10−3 × 𝐿)2\nµm\nL : length in unit mm\n0.16 µm",
+     "method": "Based on\nISO 10360-2 : 2009\nISO 10360-5 : 2020 , clause\n6.3 single-stylus probing\ntest",
+     "lines": [
+      [
+       "Coordinate measuring machine",
+       "",
+       "Based on"
+      ],
+      [
+       "(CMM)",
+       "",
+       "ISO 10360-2 : 2009"
+      ],
+      [
+       "Measuring volume (mm3)",
+       "",
+       ""
+      ],
+      [
+       "XYZ up to (1 000 x 700 x 600)",
+       "",
+       ""
+      ],
+      [
+       "Length measurement error with",
+       "√0.342 + (1.8 × 10−3 × 𝐿)2",
+       ""
+      ],
+      [
+       "zero ram axis stylus offset ; E0",
+       "µm",
+       ""
+      ],
+      [
+       "",
+       "L : length in unit mm",
+       ""
+      ],
+      [
+       "Length measurement error with",
+       "√0.342 + (1.8 × 10−3 × 𝐿)2",
+       ""
+      ],
+      [
+       "ram axis stylus offset of 150 mm",
+       "µm",
+       ""
+      ],
+      [
+       "; E150",
+       "L : length in unit mm",
+       ""
+      ],
+      [
+       "Single stylus-form error ; PFTU",
+       "0.16 µm",
+       "ISO 10360-5 : 2020 , clause"
+      ],
+      [
+       "",
+       "",
+       "6.3 single-stylus probing"
+      ],
+      [
+       "",
+       "",
+       "test"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 10360-2 : 2009",
+       "key": "ISO 10360-2",
+       "family": "ISO 10360",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 10360-5 : 2020",
+       "key": "ISO 10360-5",
+       "family": "ISO 10360",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Coordinate measuring machine\nequipped with imaging probing\nsystem\nMeasuring volume (mm3) :\nXYZ up to (1 000 x 800 x 45)\nX/Y unidirectional length\nmeasurement error, EUX, EUY\nXY unidirectional length\nmeasurement error, EUXY\nZ unidirectional length\nmeasurement error, EUZ",
+     "cmc": "(√0.362+(9.2×10−4×𝐿)2)\nµm\n(√0.462+(9.2×10−4×𝐿)2)\nµm\n(√0.412+(5.3×10−3×𝐿)2)\nµm\nL = length in unit mm",
+     "method": "ISO 10360-7 : 2011\nclause 5.3.2 Length\nmeasurement error\nbased on the\ncomponent approach",
+     "lines": [
+      [
+       "Coordinate measuring machine",
+       "",
+       "ISO 10360-7 : 2011"
+      ],
+      [
+       "equipped with imaging probing",
+       "",
+       "clause 5.3.2 Length"
+      ],
+      [
+       "system",
+       "",
+       "measurement error"
+      ],
+      [
+       "Measuring volume (mm3) :",
+       "",
+       "based on the"
+      ],
+      [
+       "XYZ up to (1 000 x 800 x 45)",
+       "",
+       "component approach"
+      ],
+      [
+       "X/Y unidirectional length",
+       "(√0.362+(9.2×10−4×𝐿)2)",
+       ""
+      ],
+      [
+       "measurement error, EUX, EUY",
+       "µm",
+       ""
+      ],
+      [
+       "XY unidirectional length",
+       "(√0.462+(9.2×10−4×𝐿)2)",
+       ""
+      ],
+      [
+       "measurement error, EUXY",
+       "µm",
+       ""
+      ],
+      [
+       "Z unidirectional length",
+       "(√0.412+(5.3×10−3×𝐿)2)",
+       ""
+      ],
+      [
+       "measurement error, EUZ",
+       "µm",
+       ""
+      ],
+      [
+       "",
+       "L = length in unit mm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 10360-7 : 2011",
+       "key": "ISO 10360-7",
+       "family": "ISO 10360",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7184",
+     "family": "JIS B7184",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7153",
+     "family": "JIS B7153",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 10360-2",
+     "family": "ISO 10360",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 10360-5",
+     "family": "ISO 10360",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 10360-7",
+     "family": "ISO 10360",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2.ความแข็ง (2. Hardness)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Rockwell hardness testing\nmachine\nScale A\n20 to 95 HRA\nScale B\n10 to 100 HRBW\nScale C\n10 to 70 HRC\nVickers hardness testing machine\nScale 0.3\n< 250 HV\n400 HV to 600 HV\n> 700 HV\nScale 1.0\n< 250 HV\n400 HV to 600 HV\n> 700 HV",
+     "cmc": "0.60 HRA\n0.50 HRBW\n0.50 HRC\n3.9 % of HV\n5.0 % of HV\n6.0 % of HV\n2.3 % of HV\n3.1 % of HV\n3.6 % of HV",
+     "method": "ISO 6508-2 : 2015\nclause 5, Indirect\nverification\nISO 6507-2 : 2018\nclause 6, indirect\nverification",
+     "lines": [
+      [
+       "Rockwell hardness testing",
+       "",
+       "ISO 6508-2 : 2015"
+      ],
+      [
+       "machine",
+       "",
+       "clause 5, Indirect"
+      ],
+      [
+       "Scale A",
+       "",
+       "verification"
+      ],
+      [
+       "20 to 95 HRA",
+       "0.60 HRA",
+       ""
+      ],
+      [
+       "Scale B",
+       "",
+       ""
+      ],
+      [
+       "10 to 100 HRBW",
+       "0.50 HRBW",
+       ""
+      ],
+      [
+       "Scale C",
+       "",
+       ""
+      ],
+      [
+       "10 to 70 HRC",
+       "0.50 HRC",
+       ""
+      ],
+      [
+       "Vickers hardness testing machine",
+       "",
+       "ISO 6507-2 : 2018"
+      ],
+      [
+       "Scale 0.3",
+       "",
+       "clause 6, indirect"
+      ],
+      [
+       "< 250 HV",
+       "3.9 % of HV",
+       "verification"
+      ],
+      [
+       "400 HV to 600 HV",
+       "5.0 % of HV",
+       ""
+      ],
+      [
+       "> 700 HV",
+       "6.0 % of HV",
+       ""
+      ],
+      [
+       "Scale 1.0",
+       "",
+       ""
+      ],
+      [
+       "< 250 HV",
+       "2.3 % of HV",
+       ""
+      ],
+      [
+       "400 HV to 600 HV",
+       "3.1 % of HV",
+       ""
+      ],
+      [
+       "> 700 HV",
+       "3.6 % of HV",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 6508-2 : 2015",
+       "key": "ISO 6508-2",
+       "family": "ISO 6508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6507-2 : 2018",
+       "key": "ISO 6507-2",
+       "family": "ISO 6507",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 6508-2",
+     "family": "ISO 6508",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6507-2",
+     "family": "ISO 6507",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "3. อุณหภูมิ (3. Temperature)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Temperature Controlled Enclosure\n30 oC to 40 oC",
+     "cmc": "o\n0.36 C",
+     "method": "Based on\nTLAS G-20-1/02-08 (E)",
+     "lines": [
+      [
+       "Temperature Controlled Enclosure",
+       "",
+       "Based on"
+      ],
+      [
+       "30 oC to 40 oC",
+       "o 0.36 C",
+       "TLAS G-20-1/02-08 (E)"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,820 @@
+{
+ "id": 118,
+ "type": "testing",
+ "accreditation_no": "0609",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_385/rEpSrGirvV-date_time20250401_080428.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_385/rEpSrGirvV-date_time20250401_080428.pdf",
+  "sha256": "d66fd48c6e1260413e531638954207d9ff2ad70c45a1e918c2772b07cd0557a3",
+  "bytes": 169201
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0067",
+  "accreditation_no": "0609",
+  "issue_no": "5",
+  "valid_from": "25 มีนาคม พ.ศ. 2568",
+  "valid_to": "1 มีนาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. เครื่องปรับอากาศสำหรับห้อง\nแบบแยกส่วน\n(Split type air conditioners for rooms)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− ทุกรายการทดสอบ ยกเว้น 5.1\n(Full test Except 5.1)",
+     "method": "− มอก. 1155-2557\n(TIS 1155-2557 (2014))",
+     "standards": [
+      {
+       "raw": "มอก. 1155-2557 | TIS 1155-2557 (2014)",
+       "key": "TIS 1155",
+       "family": "TIS 1155",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2134-2553\n(TIS 2134-2553 (2010))",
+     "standards": [
+      {
+       "raw": "มอก. 2134-2553 | TIS 2134-2553 (2010)",
+       "key": "TIS 2134",
+       "family": "TIS 2134",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้าเบอร์ 5 เครื่องปรับอากาศ\nพ.ศ. 2565, กฟผ.\n(Requirements by the Energy\nEfficiency Label No.5 Air Conditioner\nproject in 2022, EGAT)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้าเบอร์ 5 เครื่องปรับอากาศ\nพ.ศ. 2565, กฟผ.\n(Requirements by the Energy\nEfficiency Label No.5 Air Conditioner\nproject in 2022, EGAT)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1155",
+     "family": "TIS 1155",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2134",
+     "family": "TIS 2134",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. เครื่องปรับอากาศและปั๊มความ\nร้อน แบบไม่มีท่อส่งลม\n(Non–ducted air conditioners and\nheat pumps)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2710-2558\n(TIS 2710-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 2710-2558 | TIS 2710-2558 (2015)",
+       "key": "TIS 2710",
+       "family": "TIS 2710",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2710",
+     "family": "TIS 2710",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. เครื่องปรับอากาศและปั๊มความ\nร้อน แบบไม่มีท่อส่งลม (Non–ducted air conditioners and\nheat pumps)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− Full test",
+     "method": "− ISO 5151:2017+A1:2020\n− BS ISO 5151:2017+A1:2020\n− ISO 5151:2010\n− MS ISO 5151:2012\n− GSO ISO 5151:2014\n− UAE.S ISO 5151:2011\n− TCVN 6576:2020\n− TCVN 6576:2013\n− SASO 2681:2013\n− JIS B8615-1:2013\n− AS/NZS 3823.1.1:2012\n− PNS ISO 5151:2014\n− SNI ISO 5151:2015",
+     "standards": [
+      {
+       "raw": "ISO 5151:2017+A1:2020 | ISO 5151:2010",
+       "key": "ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS ISO 5151:2017+A1:2020",
+       "key": "BS ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 5151"
+       ]
+      },
+      {
+       "raw": "MS ISO 5151:2012",
+       "key": "MS ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 5151"
+       ]
+      },
+      {
+       "raw": "GSO ISO 5151:2014",
+       "key": "GSO ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 5151"
+       ]
+      },
+      {
+       "raw": "UAE.S ISO 5151:2011",
+       "key": "UAE.S ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 5151"
+       ]
+      },
+      {
+       "raw": "TCVN 6576:2020 | TCVN 6576:2013",
+       "key": "TCVN 6576",
+       "family": "TCVN 6576",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SASO 2681:2013",
+       "key": "SASO 2681",
+       "family": "SASO 2681",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B8615-1:2013",
+       "key": "JIS B8615-1",
+       "family": "JIS B8615",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 3823.1.1:2012",
+       "key": "AS/NZS 3823.1.1",
+       "family": "AS/NZS 3823",
+       "role": "หลัก"
+      },
+      {
+       "raw": "PNS ISO 5151:2014",
+       "key": "PNS ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 5151"
+       ]
+      },
+      {
+       "raw": "SNI ISO 5151:2015",
+       "key": "SNI ISO 5151",
+       "family": "ISO 5151",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 5151"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 5151"
+     ]
+    },
+    {
+     "key": "MS ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 5151"
+     ]
+    },
+    {
+     "key": "GSO ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 5151"
+     ]
+    },
+    {
+     "key": "UAE.S ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 5151"
+     ]
+    },
+    {
+     "key": "TCVN 6576",
+     "family": "TCVN 6576",
+     "role": "หลัก"
+    },
+    {
+     "key": "SASO 2681",
+     "family": "SASO 2681",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B8615-1",
+     "family": "JIS B8615",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 3823.1.1",
+     "family": "AS/NZS 3823",
+     "role": "หลัก"
+    },
+    {
+     "key": "PNS ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 5151"
+     ]
+    },
+    {
+     "key": "SNI ISO 5151",
+     "family": "ISO 5151",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 5151"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. เครื่องปรับอากาศแบบระบาย\nความร้อนด้วยอากาศ และปั๊ม\nความร้อนแบบอากาศสู่อากาศ\n(Air-cooled air conditioners and\nair-to-air heat pumps)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2714 เล่ม 1-2558\n(TIS 2714 Part 1-2558 (2015))\n− มอก. 2714 เล่ม 2-2558\n(TIS 2714 Part 2-2558 (2015))\n− มอก. 2714 เล่ม 3-2558\n(TIS 2714 Part 3-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 2714 เล่ม 1-2558 | TIS 2714 Part 1-2558 (2015)",
+       "key": "TIS 2714-1",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2714 เล่ม 2-2558 | TIS 2714 Part 2-2558 (2015)",
+       "key": "TIS 2714-2",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2714 เล่ม 3-2558 | TIS 2714 Part 3-2558 (2015)",
+       "key": "TIS 2714-3",
+       "family": "TIS 2714",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2714-1",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2714-2",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2714-3",
+     "family": "TIS 2714",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. เครื่องปรับอากาศแบบระบาย\nความร้อนด้วยอากาศ และปั๊ม\nความร้อนแบบอากาศสู่อากาศ (Air-cooled air conditioners and\nair-to-air heat pumps)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− Full test",
+     "method": "− ISO 16358-1:2013+A1:2019\n− ISO 16358-2:2013\n− ISO 16358-3:2013\n− BS ISO 16358-1:2013+A1:2019\n− BS ISO 16358-2:2013\n− BS ISO 16358-3:2013\n− GSO ISO 16358-1:2016\n− GSO ISO 16358-2:2016\n− GSO ISO 16358-3:2016\n− TCVN 10273-1:2013\n− TCVN 10273-2:2013\n− TCVN 10273-3:2013\n− SNI ISO 16358-1:2016\n− SNI ISO 16358-2:2016\n− PNS ISO 16358-1:2014",
+     "standards": [
+      {
+       "raw": "ISO 16358-1:2013+A1:2019",
+       "key": "ISO 16358-1",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16358-2:2013",
+       "key": "ISO 16358-2",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 16358-3:2013",
+       "key": "ISO 16358-3",
+       "family": "ISO 16358",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS ISO 16358-1:2013+A1:2019",
+       "key": "BS ISO 16358-1",
+       "family": "ISO 16358",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 16358-1"
+       ]
+      },
+      {
+       "raw": "BS ISO 16358-2:2013",
+       "key": "BS ISO 16358-2",
+       "family": "ISO 16358",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 16358-2"
+       ]
+      },
+      {
+       "raw": "BS ISO 16358-3:2013",
+       "key": "BS ISO 16358-3",
+       "family": "ISO 16358",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 16358-3"
+       ]
+      },
+      {
+       "raw": "GSO ISO 16358-1:2016",
+       "key": "GSO ISO 16358-1",
+       "family": "ISO 16358",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 16358-1"
+       ]
+      },
+      {
+       "raw": "GSO ISO 16358-2:2016",
+       "key": "GSO ISO 16358-2",
+       "family": "ISO 16358",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 16358-2"
+       ]
+      },
+      {
+       "raw": "GSO ISO 16358-3:2016",
+       "key": "GSO ISO 16358-3",
+       "family": "ISO 16358",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 16358-3"
+       ]
+      },
+      {
+       "raw": "TCVN 10273-1:2013",
+       "key": "TCVN 10273-1",
+       "family": "TCVN 10273-1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TCVN 10273-2:2013",
+       "key": "TCVN 10273-2",
+       "family": "TCVN 10273-2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TCVN 10273-3:2013",
+       "key": "TCVN 10273-3",
+       "family": "TCVN 10273-3",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SNI ISO 16358-1:2016",
+       "key": "SNI ISO 16358-1",
+       "family": "ISO 16358",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 16358-1"
+       ]
+      },
+      {
+       "raw": "SNI ISO 16358-2:2016",
+       "key": "SNI ISO 16358-2",
+       "family": "ISO 16358",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 16358-2"
+       ]
+      },
+      {
+       "raw": "PNS ISO 16358-1:2014",
+       "key": "PNS ISO 16358-1",
+       "family": "ISO 16358",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 16358-1"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 16358-1",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16358-2",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 16358-3",
+     "family": "ISO 16358",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS ISO 16358-1",
+     "family": "ISO 16358",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 16358-1"
+     ]
+    },
+    {
+     "key": "BS ISO 16358-2",
+     "family": "ISO 16358",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 16358-2"
+     ]
+    },
+    {
+     "key": "BS ISO 16358-3",
+     "family": "ISO 16358",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 16358-3"
+     ]
+    },
+    {
+     "key": "GSO ISO 16358-1",
+     "family": "ISO 16358",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 16358-1"
+     ]
+    },
+    {
+     "key": "GSO ISO 16358-2",
+     "family": "ISO 16358",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 16358-2"
+     ]
+    },
+    {
+     "key": "GSO ISO 16358-3",
+     "family": "ISO 16358",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 16358-3"
+     ]
+    },
+    {
+     "key": "TCVN 10273-1",
+     "family": "TCVN 10273-1",
+     "role": "หลัก"
+    },
+    {
+     "key": "TCVN 10273-2",
+     "family": "TCVN 10273-2",
+     "role": "หลัก"
+    },
+    {
+     "key": "TCVN 10273-3",
+     "family": "TCVN 10273-3",
+     "role": "หลัก"
+    },
+    {
+     "key": "SNI ISO 16358-1",
+     "family": "ISO 16358",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 16358-1"
+     ]
+    },
+    {
+     "key": "SNI ISO 16358-2",
+     "family": "ISO 16358",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 16358-2"
+     ]
+    },
+    {
+     "key": "PNS ISO 16358-1",
+     "family": "ISO 16358",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 16358-1"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. เครื่องปรับอากาศและ\nปั๊มความร้อน แบบมีท่อส่งลม\n(Ducted Air-Conditioners and Air-to-Air\nHeat pumps)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2711-2558\n(TIS 2711-2558 (2015))",
+     "standards": [
+      {
+       "raw": "มอก. 2711-2558 | TIS 2711-2558 (2015)",
+       "key": "TIS 2711",
+       "family": "TIS 2711",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Full test",
+     "method": "− ISO 13253:2017+A1:2020\n− BS ISO 13253:2017+A1:2020\n− ISO 13253:2011\n− ISO 13253:1995\n− SASO 2682:2013\n− TCVN 6577:2020\n− TCVN 6577:2013\n− JIS B8615-2:2015\n− GSO ISO 13253:2009\n− AS/NZS 3823.1.2.2012",
+     "standards": [
+      {
+       "raw": "ISO 13253:2017+A1:2020 | ISO 13253:2011 | ISO 13253:1995",
+       "key": "ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS ISO 13253:2017+A1:2020",
+       "key": "BS ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 13253"
+       ]
+      },
+      {
+       "raw": "SASO 2682:2013",
+       "key": "SASO 2682",
+       "family": "SASO 2682",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TCVN 6577:2020 | TCVN 6577:2013",
+       "key": "TCVN 6577",
+       "family": "TCVN 6577",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B8615-2:2015",
+       "key": "JIS B8615-2",
+       "family": "JIS B8615",
+       "role": "หลัก"
+      },
+      {
+       "raw": "GSO ISO 13253:2009",
+       "key": "GSO ISO 13253",
+       "family": "ISO 13253",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 13253"
+       ]
+      },
+      {
+       "raw": "AS/NZS 3823.1.2.2012",
+       "key": "AS/NZS 3823.1.2.2012",
+       "family": "AS/NZS 3823",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2711",
+     "family": "TIS 2711",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 13253"
+     ]
+    },
+    {
+     "key": "SASO 2682",
+     "family": "SASO 2682",
+     "role": "หลัก"
+    },
+    {
+     "key": "TCVN 6577",
+     "family": "TCVN 6577",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B8615-2",
+     "family": "JIS B8615",
+     "role": "หลัก"
+    },
+    {
+     "key": "GSO ISO 13253",
+     "family": "ISO 13253",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 13253"
+     ]
+    },
+    {
+     "key": "AS/NZS 3823.1.2.2012",
+     "family": "AS/NZS 3823",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. เครื่องปรับอากาศระบบแบบแยก\nส่วนหลายชุด และปั๊มความร้อน\nแบบอากาศสู่อากาศระบบแบบ\nแยกส่วนหลายชุด: การทดสอบ\nและการระบุสมรรถนะ\n(Multiple split-system air-conditioners\nand air-to-air heat pumps – Testing\nand rating for performance)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 2712-2558\n(TIS 2712-2558 (2015))\n− ISO 15042:2017+A1:2020\n− BS ISO 15042:2017+A1:2020\n− ISO 15042:2017\n− BS ISO 15042:2017\n− ISO 15042:2011\n− GSO ISO 15042:2013\n− SASO ISO 15042:2012\n− UAE.S ISO 15042:2011\n− JIS B8615-3:2015\n− AS/NZS 3823.1.4.2012",
+     "standards": [
+      {
+       "raw": "มอก. 2712-2558 | TIS 2712-2558 (2015)",
+       "key": "TIS 2712",
+       "family": "TIS 2712",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15042:2017+A1:2020 | ISO 15042:2011",
+       "key": "ISO 15042",
+       "family": "ISO 15042",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS ISO 15042:2017+A1:2020",
+       "key": "BS ISO 15042",
+       "family": "ISO 15042",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 15042"
+       ]
+      },
+      {
+       "raw": "GSO ISO 15042:2013",
+       "key": "GSO ISO 15042",
+       "family": "ISO 15042",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 15042"
+       ]
+      },
+      {
+       "raw": "SASO ISO 15042:2012",
+       "key": "SASO ISO 15042",
+       "family": "ISO 15042",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 15042"
+       ]
+      },
+      {
+       "raw": "UAE.S ISO 15042:2011",
+       "key": "UAE.S ISO 15042",
+       "family": "ISO 15042",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 15042"
+       ]
+      },
+      {
+       "raw": "JIS B8615-3:2015",
+       "key": "JIS B8615-3",
+       "family": "JIS B8615",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 3823.1.4.2012",
+       "key": "AS/NZS 3823.1.4.2012",
+       "family": "AS/NZS 3823",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2712",
+     "family": "TIS 2712",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 15042",
+     "family": "ISO 15042",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS ISO 15042",
+     "family": "ISO 15042",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 15042"
+     ]
+    },
+    {
+     "key": "GSO ISO 15042",
+     "family": "ISO 15042",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 15042"
+     ]
+    },
+    {
+     "key": "SASO ISO 15042",
+     "family": "ISO 15042",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 15042"
+     ]
+    },
+    {
+     "key": "UAE.S ISO 15042",
+     "family": "ISO 15042",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 15042"
+     ]
+    },
+    {
+     "key": "JIS B8615-3",
+     "family": "JIS B8615",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 3823.1.4.2012",
+     "family": "AS/NZS 3823",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

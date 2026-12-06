@@ -1,0 +1,302 @@
+{
+ "id": 302,
+ "type": "testing",
+ "accreditation_no": "1201",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-064/AUwoP5Dp6f-date_time20241001_091025.pdf/testing 1201.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-064/AUwoP5Dp6f-date_time20241001_091025.pdf/testing 1201.pdf",
+  "sha256": "964e1fa874b25876542703c56b402cf44e77b660cbd5a8b9a52923e084181e70",
+  "bytes": 128386
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0209",
+  "accreditation_no": "1201",
+  "issue_no": "1",
+  "valid_from": "20 มิถุนายน พ.ศ. 2565",
+  "valid_to": "19 มิถุนายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gems and jewelry field)",
+   "product": "1. ชิ้นส่วนที่เป็นโลหะ\n(Metal parts)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Lead (Pb)\n5 mg/kg to 500 mg/kg",
+     "method": "- US CPSC-CH-E1001-08.3 : 2012",
+     "standards": [
+      {
+       "raw": "US CPSC-CH-E1001-08.3 : 2012",
+       "key": "CPSC CH-E1001-08.3",
+       "family": "CPSC CH-E1001-08.3",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Cadmium (Cd)\n5 mg/kg to 500 mg/kg",
+     "method": "- PPTSS-LAB-W-13 based on\nUS CPSC-CH-E1001-08.3 : 2012",
+     "standards": [
+      {
+       "raw": "PPTSS-LAB-W-13",
+       "key": "IN-HOUSE PPTSS-LAB-W-13",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US CPSC-CH-E1001-08.3 : 2012",
+       "key": "CPSC CH-E1001-08.3",
+       "family": "CPSC CH-E1001-08.3",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Arsenic (As)\n5 mg/kg to 500 mg/kg",
+     "method": "- PPTSS-LAB-W-13 based on\nUS CPSC-CH-E1001-08.3 : 2012",
+     "standards": [
+      {
+       "raw": "PPTSS-LAB-W-13",
+       "key": "IN-HOUSE PPTSS-LAB-W-13",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US CPSC-CH-E1001-08.3 : 2012",
+       "key": "CPSC CH-E1001-08.3",
+       "family": "CPSC CH-E1001-08.3",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Mercury (Hg)\n5 mg/kg to 250 mg/kg",
+     "method": "- IEC 62321-4 : 2013/AMD1 : 2017",
+     "standards": [
+      {
+       "raw": "IEC 62321-4 : 2013/AMD1 : 2017",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Silver (Ag)\n17.00% to 99.99% by weight",
+     "method": "- ISO 13756 : 2015",
+     "standards": [
+      {
+       "raw": "ISO 13756 : 2015",
+       "key": "ISO 13756",
+       "family": "ISO 13756",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CPSC CH-E1001-08.3",
+     "family": "CPSC CH-E1001-08.3",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE PPTSS-LAB-W-13",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13756",
+     "family": "ISO 13756",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gems and jewelry field)",
+   "product": "2. ชิ้นส่วนที่ไม่เป็นโลหะ\n(Non - metal parts)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Lead (Pb)\n5 mg/kg to 250 mg/kg",
+     "method": "- US CPSC-CH-E1002-08.3 : 2012",
+     "standards": [
+      {
+       "raw": "US CPSC-CH-E1002-08.3 : 2012",
+       "key": "CPSC CH-E1002-08.3",
+       "family": "CPSC CH-E1002-08.3",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Cadmium (Cd)\n5 mg/kg to 250 mg/kg",
+     "method": "- PPTSS-LAB-W-14 based on\nUS CPSC-CH-E1002-08.3 : 2012",
+     "standards": [
+      {
+       "raw": "PPTSS-LAB-W-14",
+       "key": "IN-HOUSE PPTSS-LAB-W-14",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US CPSC-CH-E1002-08.3 : 2012",
+       "key": "CPSC CH-E1002-08.3",
+       "family": "CPSC CH-E1002-08.3",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Mercury (Hg)\n5 mg/kg to 250 mg/kg",
+     "method": "- IEC 62321-4 : 2013/AMD1 : 2017",
+     "standards": [
+      {
+       "raw": "IEC 62321-4 : 2013/AMD1 : 2017",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CPSC CH-E1002-08.3",
+     "family": "CPSC CH-E1002-08.3",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE PPTSS-LAB-W-14",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gems and jewelry field)",
+   "product": "3. สีและสารเคลือบ\n(Paint and other similar\nsurface coatings)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Lead (Pb)\n5 mg/kg to 100 mg/kg",
+     "method": "- US CPSC-CH-E1003-09.1 : 2011\n(Microwave digestion)",
+     "standards": [
+      {
+       "raw": "US CPSC-CH-E1003-09.1 : 2011",
+       "key": "CPSC CH-E1003-09.1",
+       "family": "CPSC CH-E1003-09.1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Lead (Pb)\n5 mg/kg to 400 mg/kg",
+     "method": "- US CPSC-CH-E1003-09.1 : 2011\n(Hot plate digestion)",
+     "standards": [
+      {
+       "raw": "US CPSC-CH-E1003-09.1 : 2011",
+       "key": "CPSC CH-E1003-09.1",
+       "family": "CPSC CH-E1003-09.1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Cadmium (Cd)\n5 mg/kg to 100 mg/kg",
+     "method": "- PPTSS-LAB-W-15 based on\nUS CPSC-CH-E1003-09.1 : 2011\n(Microwave digestion)",
+     "standards": [
+      {
+       "raw": "PPTSS-LAB-W-15",
+       "key": "IN-HOUSE PPTSS-LAB-W-15",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US CPSC-CH-E1003-09.1 : 2011",
+       "key": "CPSC CH-E1003-09.1",
+       "family": "CPSC CH-E1003-09.1",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Cadmium (Cd)\n5 mg/kg to 400 mg/kg",
+     "method": "- PPTSS-LAB-W-15 based on\nUS CPSC-CH-E1003-09.1 : 2011\n(Hot plate digestion)",
+     "standards": [
+      {
+       "raw": "PPTSS-LAB-W-15",
+       "key": "IN-HOUSE PPTSS-LAB-W-15",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US CPSC-CH-E1003-09.1 : 2011",
+       "key": "CPSC CH-E1003-09.1",
+       "family": "CPSC CH-E1003-09.1",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Mercury (Hg)\n5 mg/kg to 250 mg/kg",
+     "method": "- IEC 62321-4: 2013/AMD1 : 2017",
+     "standards": [
+      {
+       "raw": "IEC 62321-4: 2013/AMD1 : 2017",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CPSC CH-E1003-09.1",
+     "family": "CPSC CH-E1003-09.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE PPTSS-LAB-W-15",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

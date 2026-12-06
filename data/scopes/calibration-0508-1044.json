@@ -1,0 +1,85 @@
+{
+ "id": 1044,
+ "type": "calibration",
+ "accreditation_no": "0508",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-279/WQYcqaAi5I-date_time20250611_090606..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-279/WQYcqaAi5I-date_time20250611_090606..pdf",
+  "sha256": "3dc10c983cb014d1d653a01f79faf19d24fdd0274212205f7d52464c64cfb0b1",
+  "bytes": 153407
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0062",
+  "accreditation_no": "0508",
+  "issue_no": "1",
+  "valid_from": "19 มีนาคม พ.ศ. 2568",
+  "valid_to": "18 มีนาคม พ.ศ. 2573",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Extensometer system\nTravel length\n0 mm to 10 mm\nGauge length\n0 mm to 800 mm",
+     "cmc": "[0.001 5 + (0.001 8 * l)] mm\n0.13 %",
+     "method": "ISO 9513\nWhere l is the nominal\nvalue in mm",
+     "lines": [
+      [
+       "Extensometer system",
+       "",
+       "ISO 9513"
+      ],
+      [
+       "Travel length",
+       "",
+       "Where l is the nominal"
+      ],
+      [
+       "0 mm to 10 mm",
+       "[0.001 5 + (0.001 8 * l)] mm",
+       "value in mm"
+      ],
+      [
+       "Gauge length",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 800 mm",
+       "0.13 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 9513",
+       "key": "ISO 9513",
+       "family": "ISO 9513",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 9513",
+     "family": "ISO 9513",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

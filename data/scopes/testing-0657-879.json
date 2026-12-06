@@ -1,0 +1,107 @@
+{
+ "id": 879,
+ "type": "testing",
+ "accreditation_no": "0657",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-297/Rkwll0oIwm-date_time20240326_100318..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-297/Rkwll0oIwm-date_time20240326_100318..pdf",
+  "sha256": "ea1236f45854d69b623a0235957af59bf5a37a01a02fc4389b3e0716cc7534be",
+  "bytes": 154581
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0099",
+  "accreditation_no": "0657",
+  "issue_no": "3",
+  "valid_from": "28 กุมภาพันธ์ พ.ศ. 2567",
+  "valid_to": "17 พฤศจิกายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Print circuit board",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Surface insulation resistance\n(40±1°C/90±3 %R.H. bias 25±1\nVDC)",
+     "method": "- IPC-TM-650 method number\n2.6.3.7 Date 03/07",
+     "standards": [
+      {
+       "raw": "IPC-TM-650 method number\n2.6.3.7",
+       "key": "IPC-TM-650 2.6.3.7",
+       "family": "IPC-TM-650",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Thermal shock - Continuity,\nprinted board (CLASS)",
+     "method": "- IPC-TM-650 method number\n2.6.7 Revision A Date 8/97",
+     "standards": [
+      {
+       "raw": "IPC-TM-650 method number\n2.6.7",
+       "key": "IPC-TM-650 2.6.7",
+       "family": "IPC-TM-650",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Hot oil\n(260+6,-3°C)",
+     "method": "- IPC-TM-650 method number\n2.4.6 Date 4/73",
+     "standards": [
+      {
+       "raw": "IPC-TM-650 method number\n2.4.6",
+       "key": "IPC-TM-650 2.4.6",
+       "family": "IPC-TM-650",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Dielectric Withstanding\nVoltage, PCB\n- Condition A:500+15/-0 Volts DC\n- Condition B:1000+25/-0 Volts DC",
+     "method": "- IPC-TM-650 method number\n2.5.7 Revision D Date 05/04",
+     "standards": [
+      {
+       "raw": "IPC-TM-650 method number\n2.5.7",
+       "key": "IPC-TM-650 2.5.7",
+       "family": "IPC-TM-650",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IPC-TM-650 2.6.3.7",
+     "family": "IPC-TM-650",
+     "role": "หลัก"
+    },
+    {
+     "key": "IPC-TM-650 2.6.7",
+     "family": "IPC-TM-650",
+     "role": "หลัก"
+    },
+    {
+     "key": "IPC-TM-650 2.4.6",
+     "family": "IPC-TM-650",
+     "role": "หลัก"
+    },
+    {
+     "key": "IPC-TM-650 2.5.7",
+     "family": "IPC-TM-650",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

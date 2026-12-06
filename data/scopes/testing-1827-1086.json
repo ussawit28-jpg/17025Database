@@ -1,0 +1,120 @@
+{
+ "id": 1086,
+ "type": "testing",
+ "accreditation_no": "1827",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-205/jSllA4BuVX-date_time20251104_031146..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-205/jSllA4BuVX-date_time20251104_031146..pdf",
+  "sha256": "9fd5669a69c430f59e69db301c40f6d70f24f563e6d734446995bea751330b1e",
+  "bytes": 105758
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0003",
+  "accreditation_no": "1827",
+  "issue_no": "1",
+  "valid_from": "24 ตุลาคม พ.ศ. 2568",
+  "valid_to": "23 ตุลาคม พ.ศ. 2573",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้ากำลัง แบบน้ำมัน\nแรงดันไฟฟ้าสูงสุดไม่เกิน 36 kV\n- หม้อแปลงขนาด 3 เฟส\nขนาดพิกัดกำลังตั้งแต่ 5 kVA\nถึง 2 500 kVA\n(1. Power transformers: Oil-immersed\ntype transformers rated voltage\nup to and including 36 kV\n− 3 phase transformer with rated\npower 5 kVA up to and including\n2 500 kVA)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Measurement of winding\nresistance\n- Measurement of voltage\nratio and check of phase\ndisplacement\n- Measurement of short-circuit\nimpedance and load loss\n- Measurement of no-load\nloss and current\n- Leak testing with pressure\nfor liquid-immersed\ntransformers (Tightness test)\n- Check of core and frame\ninsulation for liquid\nimmersed transformers with\ncore or frame insulation",
+     "method": "− มอก. 384 เล่ม 1-2567\n(TIS 384 part 1-2567 (2024))\n− IEC 60076-1 Edition 3.0:\n2011-04",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1-2567 | TIS 384 part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-1 Edition 3.0:\n2011-04",
+       "key": "IEC 60076-1",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-1",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-1",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้ากำลัง แบบน้ำมัน\nแรงดันไฟฟ้าสูงสุดไม่เกิน 36 kV - หม้อแปลงขนาด 3 เฟส\nขนาดพิกัดกำลังตั้งแต่ 5 kVA\nถึง 2 500 kVA (1. Power transformers: Oil-immersed\ntype transformers rated voltage\nup to and including 36 kV − 3 phase transformer with rated\npower 5 kVA up to and including\n2 500 kVA)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "− Applied voltage test\n− Induced voltage withstand\ntest",
+     "method": "− มอก. 384 เล่ม 3-2567\n(TIS 384 part 3-2567 (2024))\n− IEC 60076-3 Edition 3.1:\n2018-03",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 3-2567 | TIS 384 part 3-2567 (2024)",
+       "key": "TIS 384-3",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-3 Edition 3.1:\n2018-03",
+       "key": "IEC 60076-3",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Insulation resistance test",
+     "method": "− IEEE C57.12.90: 2021",
+     "standards": [
+      {
+       "raw": "IEEE C57.12.90: 2021",
+       "key": "IEEE C57.12.90",
+       "family": "IEEE C57",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-3",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-3",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE C57.12.90",
+     "family": "IEEE C57",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

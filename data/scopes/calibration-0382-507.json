@@ -1,0 +1,106 @@
+{
+ "id": 507,
+ "type": "calibration",
+ "accreditation_no": "0382",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-65-583/OgTG3T13wS-date_time20230202_030245..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-65-583/OgTG3T13wS-date_time20230202_030245..pdf",
+  "sha256": "960c412bd82107369175e5b3838a242f8101b72b5a417d433cfc0693c403188e",
+  "bytes": 146383
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0087",
+  "accreditation_no": "0382",
+  "issue_no": "1",
+  "valid_from": "12 มกราคม พ.ศ. 2566",
+  "valid_to": "26 พฤศจิกายน พ.ศ. 2566",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. อุณหภูมิ (1. Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature controlled\nenclosure\n-40 ºC to -20 ºC\n> -20 ºC to 5 ºC\n> 5 ºC to 200 ºC\nLiquid bath\n30 ºC to 100 ºC",
+     "cmc": "2.3 ºC\n1.8 ºC\n3.9 ºC\n1.4 ºC",
+     "method": "TLAS G - 20\nASTM E715 - 80",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G - 20"
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "-40 ºC to -20 ºC",
+       "2.3 ºC",
+       ""
+      ],
+      [
+       "> -20 ºC to 5 ºC",
+       "1.8 ºC",
+       ""
+      ],
+      [
+       "> 5 ºC to 200 ºC",
+       "3.9 ºC",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "ASTM E715 - 80"
+      ],
+      [
+       "30 ºC to 100 ºC",
+       "1.4 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G - 20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E715",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

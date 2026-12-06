@@ -30,7 +30,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from . import tisi
+from . import search_index, tisi
 from .scope_pdf import STATUS_FAIL, STATUS_IMAGE, read_scope
 
 ROOT = Path(__file__).resolve().parent
@@ -355,7 +355,7 @@ def run(data_dir: Path, cache_dir: Path, workers: int, limit: int | None, delay:
         else:
             info, hflags = header_check(lab, sc.get("header", {}))
             lab["header_check"] = info
-            lab["flags"] = hflags
+            lab["flags"] = hflags + list(sc.get("flags", []))   # ข้อสังเกตจากการอ่าน เช่น หน้าที่ไม่พบหัวตาราง
         nrows = sum(len(b["rows"]) for b in sc["blocks"])
         keys = {s["key"] for b in sc["blocks"] for s in b["standards"]}
         lab["counts"] = {"blocks": len(sc["blocks"]), "rows": nrows, "standards": len(keys)}
@@ -424,6 +424,10 @@ def write_data(data_dir: Path, labs: list[dict], scopes: dict, meta: dict) -> No
             _dump(tmp / lab["scope_file"], scopes[lab["id"]])
     _dump(tmp / "labs.json", labs)
     _dump(tmp / "meta.json", meta)
+    # ดัชนีค้นหาสำหรับหน้าเว็บ (ไม่เว้นวรรค เพื่อลดขนาด)
+    (tmp / "search.json").write_text(
+        json.dumps(search_index.build(labs, scopes, meta), ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8")
     old = data_dir.with_name(data_dir.name + ".old")
     if old.exists():
         shutil.rmtree(old)

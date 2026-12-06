@@ -1,0 +1,824 @@
+{
+ "id": 997,
+ "type": "testing",
+ "accreditation_no": "0293",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-342/nhBkx0gtFO-date_time20241112_011105..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-342/nhBkx0gtFO-date_time20241112_011105..pdf",
+  "sha256": "f825b122f8ae8f2c6ca56cfc20d3c54af8c037a2dd8f405da7930746a02d04a8",
+  "bytes": 150740
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 9,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0013",
+  "accreditation_no": "0293",
+  "issue_no": "5",
+  "valid_from": "24 ตุลาคม พ.ศ. 2567",
+  "valid_to": "19 เมษายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขา โยธา (Civil field)",
+   "product": "1. เหล็กโครงสร้างรูปพรรณ\nรีดร้อน\n(Hot-rolled structural steel\nsections)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n- ความต้านแรงดึงที่จุดคราก\n(Yield strength)\n- ความยืด\n(Elongation)\nช่วงแรง 5 kN ถึง 885 kN\n(Load 5 kN to 885 kN)",
+     "method": "- มอก. 1227-2558 อ้างถึง\nมอก. 244 เล่ม 4-2525\n(TIS 1227-2558 (2015) referred to\nTIS 244 Part 4-2525 (1982))",
+     "standards": [
+      {
+       "raw": "มอก. 1227-2558 | TIS 1227-2558 (2015)",
+       "key": "TIS 1227",
+       "family": "TIS 1227",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความเค้นครากบน\n(Upper yield strength)\n- ความเค้นครากล่าง\n(Lower yield strength)\n- ความยืด\n(Elongation)\nช่วงแรง 5 kN ถึง 885 kN\n(Load 5 kN to 885 kN)",
+     "method": "- มอก. 244 เล่ม 4-2525\n(TIS 244 Part 4-2525 (1982))\n- มอก. 2172 เล่ม 1-2565\n(TIS 2172 Part 1-2565 (2022))\n- AS 1391: 2007 and\nAmendment 1:2012\n- AS 1391 : 2020\n- BS EN ISO 6892-1 : 2019\n- ISO 6892-1 : 2019\n- JIS Z 2241 : 2022\n- JIS Z 2241 : 2023\nAmendment 1\n- KS B 0802:2003",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1391: 2007 | AS 1391 : 2020",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 6892-1 : 2019",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241 : 2022 | JIS Z 2241 : 2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "KS B 0802:2003",
+       "key": "KS B0802",
+       "family": "KS B0802",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1227",
+     "family": "TIS 1227",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1391",
+     "family": "AS 1391",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 6892-1",
+     "family": "BS EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6892-1",
+      "ISO 6892-1"
+     ]
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "KS B0802",
+     "family": "KS B0802",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขา โยธา (Civil field)",
+   "product": "1. เหล็กโครงสร้างรูปพรรณ\nรีดร้อน (Hot-rolled structural steel\nsections)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การดัดโค้ง\n(Bend test)\nขนาดหัวดัดโค้ง 6 7.5 9 12 15 18 21\n24 27 30 33 36 และ 37.5 มม.\n(Mandrel size 6 7.5 9 12 15 18 21 24 27 30\n33 36 and 37.5 mm)",
+     "method": "- มอก. 244 เล่ม 11-2525\nข้อ 5.1\n(TIS 244 Part 11-2525 (1982)\nclause 5.1)\n- มอก. 2173-2564\n(TIS 2173-2564 (2021))\n- ISO 7438 : 2020\n- JIS Z 2248 : 2022\nclause 6.1\n- KS B 0804 : 2001",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 11-2525 | TIS 244 Part 11-2525 (1982)",
+       "key": "TIS 244-11",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2173-2564 | TIS 2173-2564 (2021)",
+       "key": "TIS 2173",
+       "family": "TIS 2173",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 7438 : 2020",
+       "key": "ISO 7438",
+       "family": "ISO 7438",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2248 : 2022",
+       "key": "JIS Z2248",
+       "family": "JIS Z2248",
+       "role": "หลัก"
+      },
+      {
+       "raw": "KS B 0804 : 2001",
+       "key": "KS B0804",
+       "family": "KS B0804",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การกระแทกชาร์ปี\n(Charpy pendulum impact test)\n• รอยบาก U\n(U-notch)\nพลังงาน : 1 J to 320 J\n(Energy : 1 J to 320 J)\nอุณหภูมิ : -38 °C to 48 °C\n: อุณหภูมิโดยรอบ\n(Temperature : -38 °C to 48 °C\n: Ambient temperature)",
+     "method": "- มอก. 2582 เล่ม 1-2564\n(TIS 2582 Part 1-2564 (2021))\n- BS EN ISO 148-1 : 2016\n- AS 1544-3 : 2003\n- JIS Z 2242 : 2018\n- JIS Z 2242 : 2020\nAmendment 1\n- KS B 0810 : 2003",
+     "standards": [
+      {
+       "raw": "มอก. 2582 เล่ม 1-2564 | TIS 2582 Part 1-2564 (2021)",
+       "key": "TIS 2582-1",
+       "family": "TIS 2582",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 148-1 : 2016",
+       "key": "BS EN ISO 148-1",
+       "family": "BS EN ISO 148",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 148-1",
+        "ISO 148-1"
+       ]
+      },
+      {
+       "raw": "AS 1544-3 : 2003",
+       "key": "AS 1544.3",
+       "family": "AS 1544.3",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2242 : 2018 | JIS Z 2242 : 2020",
+       "key": "JIS Z2242",
+       "family": "JIS Z2242",
+       "role": "หลัก"
+      },
+      {
+       "raw": "KS B 0810 : 2003",
+       "key": "KS B0810",
+       "family": "KS B0810",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- การกระแทกชาร์ปี\n(Charpy pendulum impact test)\n• รอยบาก V\n(V-notch)\nพลังงาน : 1 J to 320 J\n(Energy : 1 J to 320 J)\nอุณหภูมิ : -38 °C to 48 °C\n: อุณหภูมิโดยรอบ\n(Temperature : -38 °C to 48 °C\n: Ambient temperature)",
+     "method": "- มอก. 2582 เล่ม 1-2564\n(TIS 2582 Part 1-2564 (2021))\n- BS EN ISO 148-1 : 2016\n- AS 1544-2 : 2003\n- JIS Z 2242 : 2018\n- JIS Z 2242 : 2020\nAmendment 1\n- KS B 0810 : 2003",
+     "standards": [
+      {
+       "raw": "มอก. 2582 เล่ม 1-2564 | TIS 2582 Part 1-2564 (2021)",
+       "key": "TIS 2582-1",
+       "family": "TIS 2582",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 148-1 : 2016",
+       "key": "BS EN ISO 148-1",
+       "family": "BS EN ISO 148",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 148-1",
+        "ISO 148-1"
+       ]
+      },
+      {
+       "raw": "AS 1544-2 : 2003",
+       "key": "AS 1544.2",
+       "family": "AS 1544.2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2242 : 2018 | JIS Z 2242 : 2020",
+       "key": "JIS Z2242",
+       "family": "JIS Z2242",
+       "role": "หลัก"
+      },
+      {
+       "raw": "KS B 0810 : 2003",
+       "key": "KS B0810",
+       "family": "KS B0810",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244-11",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2173",
+     "family": "TIS 2173",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7438",
+     "family": "ISO 7438",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2248",
+     "family": "JIS Z2248",
+     "role": "หลัก"
+    },
+    {
+     "key": "KS B0804",
+     "family": "KS B0804",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2582-1",
+     "family": "TIS 2582",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 148-1",
+     "family": "BS EN ISO 148",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 148-1",
+      "ISO 148-1"
+     ]
+    },
+    {
+     "key": "AS 1544.3",
+     "family": "AS 1544.3",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2242",
+     "family": "JIS Z2242",
+     "role": "หลัก"
+    },
+    {
+     "key": "KS B0810",
+     "family": "KS B0810",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1544.2",
+     "family": "AS 1544.2",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขา โยธา (Civil field)",
+   "product": "2. Hot-rolled bars and\nsections",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Tensile strength\n- Upper yield stress\n- Lower yield stress\n- Elongation\nLoad 5 kN to 885 kN",
+     "method": "- AS 3679.1: 2016 referred\nto AS 1391: 2007 and\nAmendment 1 : 2012\n- AS 3679.1: 2016 referred\nto AS 1391: 2020",
+     "standards": [
+      {
+       "raw": "AS 3679.1: 2016",
+       "key": "AS 3679.1",
+       "family": "AS 3679.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1391: 2007 | AS 1391: 2020",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AS 3679.1",
+     "family": "AS 3679.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1391",
+     "family": "AS 1391",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขา โยธา (Civil field)",
+   "product": "3. Carbon and low-alloy\nsteel",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Carbon\n0.052 % to 1.05 % by weight\n- Silicon\n0.059 5 % to 0.633 % by weight\n- Manganese\n0.067 % to 1.912 % by weight\n- Phosphorous\n0.002 % to 0.042 % by weight\n- Sulfur\n0.002 4 % to 0.037 % by weight\n- Copper\n0.015 % to 0.5 % by weight\n- Nickel\n0.002 % to 1.981 % by weight\n- Chromium\n0.024 % to 1.468 % by weight\n- Molybdenum\n0.003 5 % to 0.490 % by weight",
+     "method": "- ASTM E 415-21",
+     "standards": [
+      {
+       "raw": "ASTM E 415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Vanadium\n0.004 % to 0.300 % by weight\n- Niobium\n0.010 % to 0.100 % by weight\n- Titanium\n0.005 5 % to 0.2 % by weight\n- Boron\n0.000 3 % to 0.005 4 %\nby weight\n- Tin\n0.006 % to 0.047 9 % by weight\n- Aluminum\n0.004% to 0.070 6% by weight\n- nitrogen\n0.002 4 % to 0.014 6 %\nby weight",
+     "method": "- ASTM E 415-21",
+     "standards": [
+      {
+       "raw": "ASTM E 415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความเค้นครากบน\n(Upper yield strength)\n- ความเค้นครากล่าง\n(Lower yield strength)\n- ความยืด\n(Elongation)\nช่วงแรง 5 kN ถึง 885 kN\n(Load 5 kN to 885 kN)",
+     "method": "- มอก. 244 เล่ม 4-2525\n(TIS 244 Part 4-2525 (1982))\n- มอก. 2172 เล่ม 1-2565\n(TIS 2172 Part 1-2565 (2022))\n- AS 1391: 2007 and\nAmendment 1:2012\n- AS 1391: 2020\n- BS EN ISO 6892-1 : 2019\n- ISO 6892-1 : 2019\n- JIS Z 2241 : 2022\n- JIS Z 2241 : 2023\nAmendment 1",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1391: 2007 | AS 1391: 2020",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 6892-1 : 2019",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241 : 2022 | JIS Z 2241 : 2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- การดัดโค้ง\n(Bend test)\nขนาดหัวดัดโค้ง 6 7.5 9 12 15\n18 21 24 27 30 33 36 และ\n37.5 มม.\n(Mandrel size 6 7.5 9 12 15 18 21 24\n27 30 33 36 and 37.5 mm)",
+     "method": "- มอก. 244 เล่ม 11-2525 ข้อ 5.1\n(TIS 244 Part 11-2525 (1982)\nclause 5.1)\n- มอก. 2173-2564\n(TIS 2173-2564 (2021))\n- ISO 7438 : 2020\n- JIS Z 2248:2022 clause 6.1\n- KS B 0804:2001",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 11-2525 | TIS 244 Part 11-2525 (1982)",
+       "key": "TIS 244-11",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2173-2564 | TIS 2173-2564 (2021)",
+       "key": "TIS 2173",
+       "family": "TIS 2173",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 7438 : 2020",
+       "key": "ISO 7438",
+       "family": "ISO 7438",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2248:2022",
+       "key": "JIS Z2248",
+       "family": "JIS Z2248",
+       "role": "หลัก"
+      },
+      {
+       "raw": "KS B 0804:2001",
+       "key": "KS B0804",
+       "family": "KS B0804",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- การกระแทกชาร์ปี\n(Charpy pendulum impact test)\n• รอยบาก U\n(U-notch)\nพลังงาน : 1 J to 320 J\n(Energy : 1 J to 320 J)\nอุณหภูมิ : -38 °C to 48 °C\n: อุณหภูมิโดยรอบ\n(Temperature : -38 °C to 48 °C\n: Ambient temperature)",
+     "method": "- มอก. 2582 เล่ม 1-2564\n(TIS 2582 Part 1-2564 (2021))\n- BS EN ISO 148-1 : 2016\n- AS 1544-3 : 2003\n- JIS Z 2242 : 2018\n- JIS Z 2242 : 2020\nAmendment 1\n- KS B 0810 : 2003",
+     "standards": [
+      {
+       "raw": "มอก. 2582 เล่ม 1-2564 | TIS 2582 Part 1-2564 (2021)",
+       "key": "TIS 2582-1",
+       "family": "TIS 2582",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 148-1 : 2016",
+       "key": "BS EN ISO 148-1",
+       "family": "BS EN ISO 148",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 148-1",
+        "ISO 148-1"
+       ]
+      },
+      {
+       "raw": "AS 1544-3 : 2003",
+       "key": "AS 1544.3",
+       "family": "AS 1544.3",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2242 : 2018 | JIS Z 2242 : 2020",
+       "key": "JIS Z2242",
+       "family": "JIS Z2242",
+       "role": "หลัก"
+      },
+      {
+       "raw": "KS B 0810 : 2003",
+       "key": "KS B0810",
+       "family": "KS B0810",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- การกระแทกชาร์ปี\n(Charpy pendulum impact test)\n• รอยบาก V\n(V-notch)\nพลังงาน : 1 J to 320 J\n(Energy : 1 J to 320 J)\nอุณหภูมิ : -38 °C to 48 °C\n: อุณหภูมิโดยรอบ\n(Temperature : -38 °C to 48 °C\n: Ambient temperature)",
+     "method": "- มอก. 2582 เล่ม 1-2564\n(TIS 2582 Part 1-2564 (2021))\n- BS EN ISO 148-1 : 2016\n- AS 1544-2 : 2003\n- JIS Z 2242 : 2018\n- JIS Z 2242 : 2020\nAmendment 1\n- KS B 0810 : 2003",
+     "standards": [
+      {
+       "raw": "มอก. 2582 เล่ม 1-2564 | TIS 2582 Part 1-2564 (2021)",
+       "key": "TIS 2582-1",
+       "family": "TIS 2582",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 148-1 : 2016",
+       "key": "BS EN ISO 148-1",
+       "family": "BS EN ISO 148",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 148-1",
+        "ISO 148-1"
+       ]
+      },
+      {
+       "raw": "AS 1544-2 : 2003",
+       "key": "AS 1544.2",
+       "family": "AS 1544.2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2242 : 2018 | JIS Z 2242 : 2020",
+       "key": "JIS Z2242",
+       "family": "JIS Z2242",
+       "role": "หลัก"
+      },
+      {
+       "raw": "KS B 0810 : 2003",
+       "key": "KS B0810",
+       "family": "KS B0810",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1391",
+     "family": "AS 1391",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 6892-1",
+     "family": "BS EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6892-1",
+      "ISO 6892-1"
+     ]
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-11",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2173",
+     "family": "TIS 2173",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7438",
+     "family": "ISO 7438",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2248",
+     "family": "JIS Z2248",
+     "role": "หลัก"
+    },
+    {
+     "key": "KS B0804",
+     "family": "KS B0804",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2582-1",
+     "family": "TIS 2582",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 148-1",
+     "family": "BS EN ISO 148",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 148-1",
+      "ISO 148-1"
+     ]
+    },
+    {
+     "key": "AS 1544.3",
+     "family": "AS 1544.3",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2242",
+     "family": "JIS Z2242",
+     "role": "หลัก"
+    },
+    {
+     "key": "KS B0810",
+     "family": "KS B0810",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1544.2",
+     "family": "AS 1544.2",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขา โยธา (Civil field)",
+   "product": "4. เข็มพืดเหล็กกล้ารีดร้อน\n(Hot rolled steel sheet piles)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความเค้นครากบน\n(Upper yield strength)\n- ความเค้นครากล่าง\n(Lower yield strength)\n- ความยืด\n(Elongation)\nช่วงแรง 5 kN ถึง 885 kN\n(Load 5 kN to 885 kN)",
+     "method": "- มอก. 1390-2560 อ้างถึง\nมอก. 2172 เล่ม 1-2565\n(TIS 1390-2560 (2017) referred\nto TIS 2172 Part 1-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 1390-2560 | TIS 1390-2560 (2017)",
+       "key": "TIS 1390",
+       "family": "TIS 1390",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172 เล่ม 1-2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ความต้านทานแรงดึง\n(Tensile strength)\n- ความเค้นครากบน\n(Upper yield strength)\n- ความเค้นครากล่าง\n(Lower yield strength)\n- ความยืด\n(Elongation)\nช่วงแรง 5 kN ถึง 885 kN\n(Load 5 kN to 885 kN)",
+     "method": "- มอก. 2172 เล่ม 1-2565\n(TIS 2172 Part 1-2565 (2022))\n- BS EN ISO 6892-1:2019\n- ISO 6892-1:2019\n- JIS Z 2241 : 2022\n- JIS Z 2241 : 2023\nAmendment 1",
+     "standards": [
+      {
+       "raw": "มอก. 2172 เล่ม 1-2565 | TIS 2172 Part 1-2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 6892-1:2019",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "ISO 6892-1:2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241 : 2022 | JIS Z 2241 : 2023",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1390",
+     "family": "TIS 1390",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 6892-1",
+     "family": "BS EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6892-1",
+      "ISO 6892-1"
+     ]
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขา โยธา (Civil field)",
+   "product": "5. Iron and Steel",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Carbon\n0.052 % to 0.49 % by weight\n- Silicon\n0.10 % to 0.633 % by weight\n- Manganese\n0.12 % to 1.79 % by weight\n- Phosphorous\n0.004 % to 0.038 % by weight\n- Sulfur\n0.002 4 % to 0.037 % by weight\n- Copper\n0.024 % to 0.49 % by weight\n- Nickel\n0.015 % to 1.981 % by weight\n- Chromium\n0.024 % to 1.468 % by weight\n- Molybdenum\n0.010 % to 0.490 % by weight",
+     "method": "- JIS G 1253:2002 and\nAmendment 1:2013\n- KS D 1652:2007",
+     "standards": [
+      {
+       "raw": "JIS G 1253:2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      },
+      {
+       "raw": "KS D 1652:2007",
+       "key": "KS D1652",
+       "family": "KS D1652",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Vanadium\n0.010 % to 0.307 % by weight\n- Niobium\n0.010 % to 0.050 % by weight\n- Titanium\n0.012 % to 0.10 % by weight\n- Boron\n0.001 4 % to 0.005 4 %\nby weight\n- Tin\n0.006 % to 0.047 9 % by weight",
+     "method": "- JIS G 1253:2002 and\nAmendment 1:2013\n- KS D 1652:2007",
+     "standards": [
+      {
+       "raw": "JIS G 1253:2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      },
+      {
+       "raw": "KS D 1652:2007",
+       "key": "KS D1652",
+       "family": "KS D1652",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    },
+    {
+     "key": "KS D1652",
+     "family": "KS D1652",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

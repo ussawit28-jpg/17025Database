@@ -1,0 +1,88 @@
+{
+ "id": 619,
+ "type": "calibration",
+ "accreditation_no": "0448",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-411/iK8iIFFmQU-date_time20250326_090302.pdf/Calibraion 0448 Issue No.1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-411/iK8iIFFmQU-date_time20250326_090302.pdf/Calibraion 0448 Issue No.1.pdf",
+  "sha256": "e1f77f76b32cc5bc08a42d2c17295d39e2b79bd7c7c218be93d84daf3a0e5b12",
+  "bytes": 144607
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0168",
+  "accreditation_no": "0448",
+  "issue_no": "1",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Micrometer caliper\nfor external measurement\n0 mm to 25 mm\nStep Block\n1 mm to 100 mm",
+     "cmc": "1.5 µm\n5.8 µm",
+     "method": "JIS B 7502\nDirect measurement with\nmicrometer caliper for\nexternal measurement",
+     "lines": [
+      [
+       "Micrometer caliper",
+       "",
+       "JIS B 7502"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.5 µm",
+       ""
+      ],
+      [
+       "Step Block",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "1 mm to 100 mm",
+       "5.8 µm",
+       "micrometer caliper for"
+      ],
+      [
+       "",
+       "",
+       "external measurement"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7502",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

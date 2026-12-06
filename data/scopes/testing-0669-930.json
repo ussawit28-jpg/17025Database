@@ -1,0 +1,360 @@
+{
+ "id": 930,
+ "type": "testing",
+ "accreditation_no": "0669",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_287/NBShnXGq37-date_time20260615_040652.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_287/NBShnXGq37-date_time20260615_040652.pdf",
+  "sha256": "b87e0ecafc39ec7e9eea783321b757a8ac50254c37a8073fe036367ee0745f0c",
+  "bytes": 138495
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0167",
+  "accreditation_no": "0669",
+  "issue_no": "3",
+  "valid_from": "30 เมษายน พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "1. เทอร์โมพลาสติก\n(Thermoplastics)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Melt mass-flow rate at 190 °C\n0.10 g/10 minutes to 2.00 g/10 minutes",
+     "method": "- ISO 1133-1:2022 Procedure B",
+     "standards": [
+      {
+       "raw": "ISO 1133-1:2022",
+       "key": "ISO 1133-1",
+       "family": "ISO 1133",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Oxidation induction time\nat 200 °C and 210 °C\n10.0 to 200 minutes",
+     "method": "- ISO 11357-6:2018",
+     "standards": [
+      {
+       "raw": "ISO 11357-6:2018",
+       "key": "ISO 11357-6",
+       "family": "ISO 11357",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tensile strength at yield\n0.20 kN to 100 kN\n- Elongation at break\nGauge length 50 mm\n0 % to 1400 %\nGauge length 25 mm\n0 % to 2900 %\nGauge length 20 mm\n0 % to 3650 %",
+     "method": "- ISO 6259-1:2015\n- ISO 6259-3:2015",
+     "standards": [
+      {
+       "raw": "ISO 6259-1:2015",
+       "key": "ISO 6259-1",
+       "family": "ISO 6259",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6259-3:2015",
+       "key": "ISO 6259-3",
+       "family": "ISO 6259",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1133-1",
+     "family": "ISO 1133",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 11357-6",
+     "family": "ISO 11357",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6259-1",
+     "family": "ISO 6259",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6259-3",
+     "family": "ISO 6259",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "1. ท่อเทอร์โมพลาสติก (Thermoplastics pipes)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Hydrostatic strength",
+     "method": "- ISO 1167-1:2006\n- ISO 1167-2:2006",
+     "standards": [
+      {
+       "raw": "ISO 1167-1:2006",
+       "key": "ISO 1167-1",
+       "family": "ISO 1167",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1167-2:2006",
+       "key": "ISO 1167-2",
+       "family": "ISO 1167",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Ring stiffness",
+     "method": "- ISO 9969:2016",
+     "standards": [
+      {
+       "raw": "ISO 9969:2016",
+       "key": "ISO 9969",
+       "family": "ISO 9969",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Longitudinal reversion",
+     "method": "- ISO 2505: 2023",
+     "standards": [
+      {
+       "raw": "ISO 2505: 2023",
+       "key": "ISO 2505",
+       "family": "ISO 2505",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1167-1",
+     "family": "ISO 1167",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1167-2",
+     "family": "ISO 1167",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 9969",
+     "family": "ISO 9969",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 2505",
+     "family": "ISO 2505",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "2. Polyethylene (PE) pipes and\nfittings",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Tensile strength for butt fusion\n0.20 kN to 100 kN",
+     "method": "- ISO 13953: 2001",
+     "standards": [
+      {
+       "raw": "ISO 13953: 2001",
+       "key": "ISO 13953",
+       "family": "ISO 13953",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 13953",
+     "family": "ISO 13953",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "3. ท่อพอลิเอทิลีนสำหรับน้ำดื่ม\n(Polyethylene pipes for drinking\nwater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ความทนความดัน\n(Hydrostatic strength)",
+     "method": "- มอก.982-2556 ข้อ 6.5.2\nตารางที่ 3",
+     "standards": [
+      {
+       "raw": "มอก.982-2556",
+       "key": "TIS 982",
+       "family": "TIS 982",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ความยืดเมื่อขาด\n(Elongation at break)",
+     "method": "- มอก.982-2556 ข้อ 6.6.2\nตารางที่ 5 (1)",
+     "standards": [
+      {
+       "raw": "มอก.982-2556",
+       "key": "TIS 982",
+       "family": "TIS 982",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 982",
+     "family": "TIS 982",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "3. ท่อพอลิเอทิลีนสำหรับน้ำดื่ม (Polyethylene pipes for drinking\nwater)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- การเปลี่ยนแปลงความยาวของท่อ\n(Longitudinal reversion)",
+     "method": "- มอก.982-2556 ข้อ 6.6.2\nตารางที่ 5 (2)",
+     "standards": [
+      {
+       "raw": "มอก.982-2556",
+       "key": "TIS 982",
+       "family": "TIS 982",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 982",
+     "family": "TIS 982",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "4. ท่อพอลิเอทิลีนผนังโครงสร้าง\nแบบเรียบสำหรับงานท่อใต้ดิน\n(Polyethylene structured-wall\npipes with smooth external\nsurface for underground)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- การเปลี่ยนแปลงความยาวท่อ\n(Longitudinal reversion)",
+     "method": "- มอก.2917-2561 ข้อ 7.3\nตารางที่ 5 (1) Method A,\nของเหลว",
+     "standards": [
+      {
+       "raw": "มอก.2917-2561",
+       "key": "TIS 2917",
+       "family": "TIS 2917",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ความแข็งตึงตามแนววงแหวน\n(Ring stiffness)",
+     "method": "- มอก.2917-2561 ข้อ 7.3 (2)",
+     "standards": [
+      {
+       "raw": "มอก.2917-2561",
+       "key": "TIS 2917",
+       "family": "TIS 2917",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2917",
+     "family": "TIS 2917",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "5. ข้อต่อท่อพอลิเอทิลีนสำหรับ\nน้ำดื่ม\n(Polyethylene Pipe Fittings for\nDrinking Water)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- ความต้านแรงยึดติดของข้อต่อ\nบัตต์ฟิวชันและข้อต่อปลายสไปก็อต\n(Tensile strength for butt fusion and spigot end)",
+     "method": "- มอก.2678-2558 ข้อ 6.6.3\nตารางที่ 9 (5)",
+     "standards": [
+      {
+       "raw": "มอก.2678-2558",
+       "key": "TIS 2678",
+       "family": "TIS 2678",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength for butt fusion)\n0.2 kN to 100 kN\n(0.2 kN to 100 kN)",
+     "method": "- มอก.2678-2558 ข้อ 6.6.3\nตารางที่ 10 (3)",
+     "standards": [
+      {
+       "raw": "มอก.2678-2558",
+       "key": "TIS 2678",
+       "family": "TIS 2678",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ระยะเวลาเกิดออกซิเดชัน ที่ 200 °C และ 210 °C\n(Oxidation induction time at 200 °C and 210 °C)\n10.0 นาที ถึง 200 นาที\n(10.0 to 200 minutes)",
+     "method": "- มอก.2678-2558 ข้อ 6.8.2\nตารางที่ 12 (2)",
+     "standards": [
+      {
+       "raw": "มอก.2678-2558",
+       "key": "TIS 2678",
+       "family": "TIS 2678",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2678",
+     "family": "TIS 2678",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": 440,
+ "type": "testing",
+ "accreditation_no": "0595",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_200/n4AilACLgJ-date_time20261014_011022.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_200/n4AilACLgJ-date_time20261014_011022.pdf",
+  "sha256": "67598e3d79ebd97ca78c2e38563c153daf384653b83810360720c85c55b77b96",
+  "bytes": 120545
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0060",
+  "accreditation_no": "0348",
+  "issue_no": "4",
+  "valid_from": "22 พฤศจิกายน พ.ศ. 2569",
+  "valid_to": "21 พฤศจิกายน พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. ยางล้อแบบสูบลมสำหรับ\nรถจักรยานยนต์และโมเปด\n(Pneumatic tyres for motorcycles\nand mopeds)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Dimension",
+     "method": "- มอก. 2720-2560\n(TIS 2720-2560 (2017))\n- UN Regulation No.75 Revision 2\n- SNI 101-2019",
+     "standards": [
+      {
+       "raw": "มอก. 2720-2560 | TIS 2720-2560 (2017)",
+       "key": "TIS 2720",
+       "family": "TIS 2720",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.75 Revision 2",
+       "key": "UN R75",
+       "family": "UN R75",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SNI 101-2019",
+       "key": "SNI 101",
+       "family": "SNI 101",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Tread wear indicator\n- Breaking energy\n- Endurance\n- High speed performance",
+     "method": "- SNI 101-2019",
+     "standards": [
+      {
+       "raw": "SNI 101-2019",
+       "key": "SNI 101",
+       "family": "SNI 101",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Markings\n- Load/Speed performance test\n- Dynamic growth of tyres",
+     "method": "- มอก. 2720-2560\n(TIS 2720-2560 (2017))\n- UN Regulation No.75 Revision 2",
+     "standards": [
+      {
+       "raw": "มอก. 2720-2560 | TIS 2720-2560 (2017)",
+       "key": "TIS 2720",
+       "family": "TIS 2720",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UN Regulation No.75 Revision 2",
+       "key": "UN R75",
+       "family": "UN R75",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2720",
+     "family": "TIS 2720",
+     "role": "หลัก"
+    },
+    {
+     "key": "UN R75",
+     "family": "UN R75",
+     "role": "หลัก"
+    },
+    {
+     "key": "SNI 101",
+     "family": "SNI 101",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "2. Inner Tubes for\nAutomobile tires",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tensile Strength\n• Elongation at break\n• Body tensile strength\n• Splice tensile strength\n- Permanent set test\n- Aging test\n• Tensile strength-deteriorations",
+     "method": "- SNI 6700-2012",
+     "standards": [
+      {
+       "raw": "SNI 6700-2012",
+       "key": "SNI 6700",
+       "family": "SNI 6700",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "SNI 6700",
+     "family": "SNI 6700",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "3. ยางในสำหรับรถจักรยานยนต์\nและโมเปด\n(Inner tubes for motorcycles and\nmopeds)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- ประเภท\n(Type)\n- คุณลักษณะที่ต้องการ\n(Properties required)\n• ทั่วไป\n(General)\n• การใช้งานร่วมกันและการรั่วซึม\n(Use together and leaking)\n• สมบัติทางกลของยางใน\n(Mechanical properties of inner tubes)\n- ความต้านแรงดึง\n(Tensile strength)\n- ความยืด\n(Elongation)\n- ความต้านแรงดึงของรอยต่อ\n(Tensile strength of joint)\n- ความยืดถาวร\n(Permanent elongation)\n- ความต้านแรงดึงภายหลังการบ่ม\nเร่ง\n(Aging test (decreasing rate of tensile\nstrength))\n- ความต้านแรงยึดเหนี่ยวของวาล์ว\nกับยาง\n(Tensile strength between valve and\nrubber)\n- เครื่องหมายและฉลาก\n(Marking and labelling)",
+     "method": "- มอก. 683-2562\n(TIS 683-2562 (2019))",
+     "standards": [
+      {
+       "raw": "มอก. 683-2562 | TIS 683-2562 (2019)",
+       "key": "TIS 683",
+       "family": "TIS 683",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 683",
+     "family": "TIS 683",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

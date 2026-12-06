@@ -1,0 +1,169 @@
+{
+ "id": 768,
+ "type": "calibration",
+ "accreditation_no": "0396",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_014/Z6YFGrCJV5-date_time20240821_050820.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_014/Z6YFGrCJV5-date_time20240821_050820.pdf",
+  "sha256": "f1898091b4748a0115cd824f999e4b515fa272523d268fb2be2f3f85f36ccaa6",
+  "bytes": 159652
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0010",
+  "accreditation_no": "0396",
+  "issue_no": "3",
+  "valid_from": "23rdกรกฎาคม พ.ศ. 2567",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. ความดัน (1. Pressure)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Pressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n-90 kPa to -2.5 kPa\n> -2.5 kPa to 0 kPa\n> 0 kPa to 2.5 kPa\n> 2.5 kPa to 100 kPa\n> 100 kPa to 1 MPa\n> 1 MPa to 2 MPa",
+     "cmc": "0.11 kPa\n4.0 Pa\n4.1 Pa\n0.12 kPa\n1.2 kPa\n6.6 kPa",
+     "method": "Based on DKD R6-1 : 2014\nPressure medium : air",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "Based on DKD R6-1 : 2014"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "Pressure medium : air"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "-90 kPa to -2.5 kPa",
+       "0.11 kPa",
+       ""
+      ],
+      [
+       "> -2.5 kPa to 0 kPa",
+       "4.0 Pa",
+       ""
+      ],
+      [
+       "> 0 kPa to 2.5 kPa",
+       "4.1 Pa",
+       ""
+      ],
+      [
+       "> 2.5 kPa to 100 kPa",
+       "0.12 kPa",
+       ""
+      ],
+      [
+       "> 100 kPa to 1 MPa",
+       "1.2 kPa",
+       ""
+      ],
+      [
+       "> 1 MPa to 2 MPa",
+       "6.6 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R6-1 : 2014",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Pressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n-90 kPa to -2.5 kPa\n> -2.5 kPa to 0 kPa\n> 0 kPa to 2.5 kPa\n> 2.5 kPa to 100 kPa\n> 100 kPa to 1 MPa\n> 1 MPa to 2 MPa",
+     "cmc": "0.11 kPa\n7.6 Pa\n7.1 Pa\n0.12 kPa\n1.2 kPa\n7.4 kPa",
+     "method": "Based on DKD R6-1 : 2014\nPressure medium : air",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "Based on DKD R6-1 : 2014"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "Pressure medium : air"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "-90 kPa to -2.5 kPa",
+       "0.11 kPa",
+       ""
+      ],
+      [
+       "> -2.5 kPa to 0 kPa",
+       "7.6 Pa",
+       ""
+      ],
+      [
+       "> 0 kPa to 2.5 kPa",
+       "7.1 Pa",
+       ""
+      ],
+      [
+       "> 2.5 kPa to 100 kPa",
+       "0.12 kPa",
+       ""
+      ],
+      [
+       "> 100 kPa to 1 MPa",
+       "1.2 kPa",
+       ""
+      ],
+      [
+       "> 1 MPa to 2 MPa",
+       "7.4 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R6-1 : 2014",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

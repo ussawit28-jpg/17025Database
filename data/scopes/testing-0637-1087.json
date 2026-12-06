@@ -1,0 +1,265 @@
+{
+ "id": 1087,
+ "type": "testing",
+ "accreditation_no": "0637",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-195/yRHoIQrldL-date_time20251111_071143..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-195/yRHoIQrldL-date_time20251111_071143..pdf",
+  "sha256": "d8e32f77fecdd248e064b41d6987827aafb51d5f04234c9f3ea9c8cc83c5c2ff",
+  "bytes": 353293
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0005",
+  "accreditation_no": "0637",
+  "issue_no": "6",
+  "valid_from": "24 ตุลาคม พ.ศ. 2568",
+  "valid_to": "8 กรกฎาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Power transformer: Oil\nimmersed type transformers\nrated voltage up to and\nincluding 36 kV\n- 1 Phase transformer with\nrated power 30 kVA up to\nand including 167 kVA\n- 3 Phase transformer with\nrated power 50 kVA up to\nand including 1 000 kVA",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Winding resistance\n- Voltage ratio and phase\ndisplacement\n- Short – circuit impedance\nand load loss\n- No-load loss and current\n- Leak testing with pressure for\nliquid immersed transformers\n(tightness test)\n- Check of core and frame\ninsulation",
+     "method": "- มอก. 384 เล่ม 1-2567\n(TIS 384 Part 1-2567 (2024))\n- IEC 60076-1 Edition 3.0 2011-04",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1-2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-1 Edition 3.0 2011-04",
+       "key": "IEC 60076-1",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Temperature rise",
+     "method": "- มอก. 384 เล่ม 2-2567\n(TIS 384 Part 2-2567 (2024))\n- IEC 60076-2 Edition 3.0 2011-02",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 2-2567 | TIS 384 Part 2-2567 (2024)",
+       "key": "TIS 384-2",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-2 Edition 3.0 2011-02",
+       "key": "IEC 60076-2",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Applied voltage\n- Induced voltage withstand\n- Lightning impulse",
+     "method": "- มอก 384 เล่ม 3-2567\n(TIS 384 Part 3-2567 (2024))\n- IEC 60076-3 Edition 3.0 2018-03",
+     "standards": [
+      {
+       "raw": "มอก 384 เล่ม 3-2567 | TIS 384 Part 3-2567 (2024)",
+       "key": "TIS 384-3",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-3 Edition 3.0 2018-03",
+       "key": "IEC 60076-3",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Determination of Sound Level",
+     "method": "-มอก.384เล่ม 10-2567\n(TIS 384 Part 10-2567 (2024))\n- IEC 60076-10 Edition 2.0\n2016-03",
+     "standards": [
+      {
+       "raw": "มอก.384เล่ม 10-2567 | TIS 384 Part 10-2567 (2024)",
+       "key": "TIS 384-10",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-10 Edition 2.0\n2016-03",
+       "key": "IEC 60076-10",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-1",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-1",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-2",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-2",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-3",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-3",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-10",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-10",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Power transformer :\nOil immersed type\ntransformers rated voltage\nup to and including 36 kV\n- 1 Phase transformer with\nrated power 30 kVA up to\nand including 167 kVA\n- 3 phase transformer with\nrated power 50 kVA up to\nand including 500 kVA",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Ability to withstand short circuit",
+     "method": "- มอก. 384 เล่ม 5-2567\n(TIS 384 Part 5-2567 (2024))\n- IEC 60076-5 Third Edition\n2006-02",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 5-2567 | TIS 384 Part 5-2567 (2024)",
+       "key": "TIS 384-5",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-5",
+       "key": "IEC 60076-5",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-5",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-5",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. Power transformer :\nOil immersed type\ntransformers rated voltage\nup to and including 36 kV\n- 3 phase transformer with\nrated power 50 kVA up to\nand including 2 000 kVA",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Determination of Sound Level",
+     "method": "-มอก.384เล่ม 10-2567\n(TIS 384 Part 10-2567 (2024))\n- IEC 60076-10 Edition 2.0\n2016-03",
+     "standards": [
+      {
+       "raw": "มอก.384เล่ม 10-2567 | TIS 384 Part 10-2567 (2024)",
+       "key": "TIS 384-10",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-10 Edition 2.0\n2016-03",
+       "key": "IEC 60076-10",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-10",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-10",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. Power transformer :\nDry transformer rated\nvoltage up to and including\n24 kV\n- 3 phase transformer with\nrated power 400 kVA up to\nand including 3 000 kVA",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Determination of Sound Level",
+     "method": "-มอก.384เล่ม 10-2567\n(TIS 384 Part 10-2567 (2024))\n- IEC 60076-10 Edition 2.0\n2016-03",
+     "standards": [
+      {
+       "raw": "มอก.384เล่ม 10-2567 | TIS 384 Part 10-2567 (2024)",
+       "key": "TIS 384-10",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-10 Edition 2.0\n2016-03",
+       "key": "IEC 60076-10",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-10",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-10",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

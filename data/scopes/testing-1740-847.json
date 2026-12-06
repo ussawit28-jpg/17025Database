@@ -1,0 +1,80 @@
+{
+ "id": 847,
+ "type": "testing",
+ "accreditation_no": "1740",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-818/Nalbi1ja58-date_time20260716_020720.pdf/onWYMyGT5R-date_time20240206_030221.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-818/Nalbi1ja58-date_time20260716_020720.pdf/onWYMyGT5R-date_time20240206_030221.pdf",
+  "sha256": "97464588a0ac66190a19ec50ef70273316e73181540d0980c58e236b1327fe65",
+  "bytes": 390982
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0083",
+  "accreditation_no": "1740",
+  "issue_no": "1",
+  "valid_from": "24 มกราคม พ.ศ. 2567",
+  "valid_to": "23 มกราคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1.Partitions",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "• Fire resistance test\n• Non-load bearing",
+     "method": "• BS 476 Part 20: 1987\n• BS 476 Part 22: 1987",
+     "standards": [
+      {
+       "raw": "BS 476",
+       "key": "BS 476",
+       "family": "BS 476",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS 476",
+     "family": "BS 476",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2.Fully insulated doorsets\nand shutter assemblies",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "• Fire resistance test\n• Non-load bearing",
+     "method": "• BS 476 Part 20: 1987\n• BS 476 Part 22: 1987",
+     "standards": [
+      {
+       "raw": "BS 476",
+       "key": "BS 476",
+       "family": "BS 476",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS 476",
+     "family": "BS 476",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

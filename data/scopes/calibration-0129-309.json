@@ -1,0 +1,63 @@
+{
+ "id": 309,
+ "type": "calibration",
+ "accreditation_no": "0129",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_240/tf2xjEjMhk-date_time20231019_121011.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_66_240/tf2xjEjMhk-date_time20231019_121011.pdf",
+  "sha256": "90d46fd17956725709ee0aa502c798b3d6dbbb1e1e4b5e8cc9c5681636c3f927",
+  "bytes": 145316
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0228",
+  "accreditation_no": "0129",
+  "issue_no": "4",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "แสง (Photometry)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Illuminance meter\n20 lx to 4 400 lx",
+     "cmc": "0.020 lx/lx",
+     "method": "Based on Inverse square\nlaw",
+     "lines": [
+      [
+       "Illuminance meter",
+       "",
+       "Based on Inverse square"
+      ],
+      [
+       "20 lx to 4 400 lx",
+       "0.020 lx/lx",
+       "law"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on Inverse square\nlaw",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

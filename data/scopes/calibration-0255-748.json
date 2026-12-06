@@ -1,0 +1,360 @@
+{
+ "id": 748,
+ "type": "calibration",
+ "accreditation_no": "0255",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_033/tscCZhAcQ6-date_time20240614_090656.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_033/tscCZhAcQ6-date_time20240614_090656.pdf",
+  "sha256": "c0fe1afc18f5de1a9b45e5b91ab1f484806f463496a56e676ce12be0b84e8338",
+  "bytes": 176691
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0296",
+  "accreditation_no": "0255",
+  "issue_no": "4",
+  "valid_from": "23 พฤษภาคม พ.ศ. 2567",
+  "valid_to": "31 มีนาคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.อุณหภูมิ (1. Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature controlled\nenclosure\n-40 °C to 0 °C\n> 0 °C to < 20 °C\n20 °C to 100 °C\nLiquid bath\n30 °C to 60 °C\nLiquid in glass thermometer\nPartial immersion\n-20 °C to 100 °C\n> 100 °C to 110 °C\nTemperature indicator with\nsensor\nResistance thermometer\n-30 °C to 60 °C",
+     "cmc": "1.5 °C\n0.50 °C\n0.55 °C\n0.50 °C\n0.37 °C\n0.57 ºC\n0.39 °C",
+     "method": "TLAS G-20\nBased on ASTM\nE715-80 (2016)\nBased on ASTM E77-14\nComparison with standard\nthermometer",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20"
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "-40 °C to 0 °C",
+       "1.5 °C",
+       ""
+      ],
+      [
+       "> 0 °C to < 20 °C",
+       "0.50 °C",
+       ""
+      ],
+      [
+       "20 °C to 100 °C",
+       "0.55 °C",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "Based on ASTM"
+      ],
+      [
+       "30 °C to 60 °C",
+       "0.50 °C",
+       "E715-80 (2016)"
+      ],
+      [
+       "Liquid in glass thermometer",
+       "",
+       "Based on ASTM E77-14"
+      ],
+      [
+       "Partial immersion",
+       "",
+       ""
+      ],
+      [
+       "-20 °C to 100 °C",
+       "0.37 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 110 °C",
+       "0.57 ºC",
+       ""
+      ],
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "sensor",
+       "",
+       "thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-30 °C to 60 °C",
+       "0.39 °C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM\nE715-80 (2016)",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM E77-14",
+       "key": "ASTM E77",
+       "family": "ASTM E77",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E77",
+     "family": "ASTM E77",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2.ความชื้น (2. Humidity) 3.ปริมาตร (3. Volumetric) 4.ไฟฟ้า (4. Electrical)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Electronic thermo-hygrometer\nTemperature\n-30 °C to 60 °C\nRelative humidity\n@ 25 °C\n35 % to 80 %\nPiston pipette\n> 10 µl to 100 µl\n> 100 µl to 1 000 µl\nCentrifuge\nShaker and Rotator\n50 r/min to 240 r/min\n500 r/min to 13 000 r/min",
+     "cmc": "0.84 °C\n3.9 %\n0.27 µl\n0.36 µl\n2.4 r/min\n2.5 r/min",
+     "method": "Comparison with\nstandard thermometer\nand humidity\nISO 8655-2, 6 : 2002\nDirect measurement\nwith digital tachometer",
+     "lines": [
+      [
+       "Electronic thermo-hygrometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Temperature",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "-30 °C to 60 °C",
+       "0.84 °C",
+       "and humidity"
+      ],
+      [
+       "Relative humidity",
+       "",
+       ""
+      ],
+      [
+       "@ 25 °C",
+       "",
+       ""
+      ],
+      [
+       "35 % to 80 %",
+       "3.9 %",
+       ""
+      ],
+      [
+       "Piston pipette",
+       "",
+       "ISO 8655-2, 6 : 2002"
+      ],
+      [
+       "> 10 µl to 100 µl",
+       "0.27 µl",
+       ""
+      ],
+      [
+       "> 100 µl to 1 000 µl",
+       "0.36 µl",
+       ""
+      ],
+      [
+       "Centrifuge",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "Shaker and Rotator",
+       "",
+       "with digital tachometer"
+      ],
+      [
+       "50 r/min to 240 r/min",
+       "2.4 r/min",
+       ""
+      ],
+      [
+       "500 r/min to 13 000 r/min",
+       "2.5 r/min",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 8655-2",
+       "key": "ISO 8655-2",
+       "family": "ISO 8655",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nstandard thermometer\nand humidity",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8655-2",
+     "family": "ISO 8655",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.อุณหภูมิ (1. Temperature) 2.ไฟฟ้า (2. Electrical)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Temperature controlled\nenclosure\n-40 °C to 0 °C\n> 0 °C to < 20 °C\n20 °C to 100 °C\nLiquid bath\n30 °C to 60 °C\nCentrifuge\nShaker and Rotator\n50 r/min to 240 r/min\n500 r/min to 13 000 r/min",
+     "cmc": "1.5 °C\n0.50 °C\n0.55 °C\n0.50 °C\n2.4 r/min\n2.5 r/min",
+     "method": "TLAS G-20\nBased on\nASTM E715-80 (2016)\nDirect measurement\nwith digital tachometer",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20"
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "-40 °C to 0 °C",
+       "1.5 °C",
+       ""
+      ],
+      [
+       "> 0 °C to < 20 °C",
+       "0.50 °C",
+       ""
+      ],
+      [
+       "20 °C to 100 °C",
+       "0.55 °C",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "Based on"
+      ],
+      [
+       "30 °C to 60 °C",
+       "0.50 °C",
+       "ASTM E715-80 (2016)"
+      ],
+      [
+       "Centrifuge",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "Shaker and Rotator",
+       "",
+       "with digital tachometer"
+      ],
+      [
+       "50 r/min to 240 r/min",
+       "2.4 r/min",
+       ""
+      ],
+      [
+       "500 r/min to 13 000 r/min",
+       "2.5 r/min",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E715-80 (2016)",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

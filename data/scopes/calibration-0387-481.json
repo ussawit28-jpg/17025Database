@@ -1,0 +1,418 @@
+{
+ "id": 481,
+ "type": "calibration",
+ "accreditation_no": "0387",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_002/nt6MtSb3yi-date_time20240411_080402.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_002/nt6MtSb3yi-date_time20240411_080402.pdf",
+  "sha256": "8ffeb27b0002f3b1637ebca2ec90c0ee6ba1b5016b60dcc4e3d15ca8c70b3da0",
+  "bytes": 156341
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0130",
+  "accreditation_no": "0479",
+  "issue_no": "1",
+  "valid_from": "4 เมษายน พ.ศ. 2567",
+  "valid_to": "3 เมษายน พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "เคมี (Chemical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Gas Analyzers\nOxygen in Nitrogen\n100 µmol/mol\n500 µmol/mol\n1 000 µmol/mol\n2 cmol/mol\n18 cmol/mol\n99 cmol/mol\nGas Detectors\nOxygen in Nitrogen\n18 cmol/mol\nMethane in air\n2.2 cmol/mol\nCarbon monoxide in air\n100 µmol/mol",
+     "cmc": "4.0 µmol/mol\n10 µmol/mol\n20 µmol/mol\n0.1 cmol/mol\n0.27 cmol/mol\n1.0 cmol/mol\n0.27 cmol/mol\n0.05 cmol/mol\n1.5 µmol/mol",
+     "method": "comparison with\nstandard gas mixture\nbased on\n3 point calibration\ncomparison with\nstandard gas mixture\nbased on\n1 point calibration",
+     "lines": [
+      [
+       "Gas Analyzers",
+       "",
+       "comparison with"
+      ],
+      [
+       "Oxygen in Nitrogen",
+       "",
+       "standard gas mixture"
+      ],
+      [
+       "100 µmol/mol",
+       "4.0 µmol/mol",
+       "based on"
+      ],
+      [
+       "500 µmol/mol",
+       "10 µmol/mol",
+       "3 point calibration"
+      ],
+      [
+       "1 000 µmol/mol",
+       "20 µmol/mol",
+       ""
+      ],
+      [
+       "2 cmol/mol",
+       "0.1 cmol/mol",
+       ""
+      ],
+      [
+       "18 cmol/mol",
+       "0.27 cmol/mol",
+       ""
+      ],
+      [
+       "99 cmol/mol",
+       "1.0 cmol/mol",
+       ""
+      ],
+      [
+       "Gas Detectors",
+       "",
+       "comparison with"
+      ],
+      [
+       "Oxygen in Nitrogen",
+       "",
+       "standard gas mixture"
+      ],
+      [
+       "18 cmol/mol",
+       "0.27 cmol/mol",
+       "based on"
+      ],
+      [
+       "Methane in air",
+       "",
+       "1 point calibration"
+      ],
+      [
+       "2.2 cmol/mol",
+       "0.05 cmol/mol",
+       ""
+      ],
+      [
+       "Carbon monoxide in air",
+       "",
+       ""
+      ],
+      [
+       "100 µmol/mol",
+       "1.5 µmol/mol",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "comparison with\nstandard gas mixture\nbased on\n3 point calibration\ncomparison with\nstandard gas mixture\nbased on\n1 point calibration",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Gas Detectors\nOxygen in Nitrogen\n100 µmol/mol\n1 000 µmol/mol\n2 cmol/mol\n99 cmol/mol\nHydrogen sulfide in Nitrogen\n25 µmol/mol\nAmmonia in Nitrogen\n50 µmol/mol\nIsobutylene in Air\n100 µmol/mol\nCarbon Dioxide in Nitrogen\n5 cmol/mol\n1 000 µmol/mol",
+     "cmc": "3.0 µmol/mol\n15 µmol/mol\n0.04 cmol/mol\n1.0 cmol/mol\n1.3 µmol/mol\n2.5 µmol/mol\n2.5 µmol/mol\n0.075 cmol/mol\n15 µmol/mol",
+     "method": "comparison with\nstandard gas mixture\nbased on\n1 point calibration",
+     "lines": [
+      [
+       "Gas Detectors",
+       "",
+       "comparison with"
+      ],
+      [
+       "Oxygen in Nitrogen",
+       "",
+       "standard gas mixture"
+      ],
+      [
+       "100 µmol/mol",
+       "3.0 µmol/mol",
+       "based on"
+      ],
+      [
+       "1 000 µmol/mol",
+       "15 µmol/mol",
+       "1 point calibration"
+      ],
+      [
+       "2 cmol/mol",
+       "0.04 cmol/mol",
+       ""
+      ],
+      [
+       "99 cmol/mol",
+       "1.0 cmol/mol",
+       ""
+      ],
+      [
+       "Hydrogen sulfide in Nitrogen",
+       "",
+       ""
+      ],
+      [
+       "25 µmol/mol",
+       "1.3 µmol/mol",
+       ""
+      ],
+      [
+       "Ammonia in Nitrogen",
+       "",
+       ""
+      ],
+      [
+       "50 µmol/mol",
+       "2.5 µmol/mol",
+       ""
+      ],
+      [
+       "Isobutylene in Air",
+       "",
+       ""
+      ],
+      [
+       "100 µmol/mol",
+       "2.5 µmol/mol",
+       ""
+      ],
+      [
+       "Carbon Dioxide in Nitrogen",
+       "",
+       ""
+      ],
+      [
+       "5 cmol/mol",
+       "0.075 cmol/mol",
+       ""
+      ],
+      [
+       "1 000 µmol/mol",
+       "15 µmol/mol",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "comparison with\nstandard gas mixture\nbased on\n1 point calibration",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Gas Analyzers\nOxygen in Nitrogen\n100 µmol/mol\n500 µmol/mol\n1 000 µmol/mol\n2 cmol/mol\n18 cmol/mol\n99 cmol/mol\nGas Detectors\nOxygen in Nitrogen\n18 cmol/mol\nMethane in air\n2.2 cmol/mol\nCarbon monoxide in air\n100 µmol/mol",
+     "cmc": "4.0 µmol/mol\n10 µmol/mol\n20 µmol/mol\n0.1 cmol/mol\n0.27 cmol/mol\n1.0 cmol/mol\n0.27 cmol/mol\n0.05 cmol/mol\n1.5 µmol/mol",
+     "method": "comparison with\nstandard gas mixture\nbased on\n3 point calibration\ncomparison with\nstandard gas mixture\nbased on\n1 point calibration",
+     "lines": [
+      [
+       "Gas Analyzers",
+       "",
+       "comparison with"
+      ],
+      [
+       "Oxygen in Nitrogen",
+       "",
+       "standard gas mixture"
+      ],
+      [
+       "100 µmol/mol",
+       "4.0 µmol/mol",
+       "based on"
+      ],
+      [
+       "500 µmol/mol",
+       "10 µmol/mol",
+       "3 point calibration"
+      ],
+      [
+       "1 000 µmol/mol",
+       "20 µmol/mol",
+       ""
+      ],
+      [
+       "2 cmol/mol",
+       "0.1 cmol/mol",
+       ""
+      ],
+      [
+       "18 cmol/mol",
+       "0.27 cmol/mol",
+       ""
+      ],
+      [
+       "99 cmol/mol",
+       "1.0 cmol/mol",
+       ""
+      ],
+      [
+       "Gas Detectors",
+       "",
+       "comparison with"
+      ],
+      [
+       "Oxygen in Nitrogen",
+       "",
+       "standard gas mixture"
+      ],
+      [
+       "18 cmol/mol",
+       "0.27 cmol/mol",
+       "based on"
+      ],
+      [
+       "Methane in air",
+       "",
+       "1 point calibration"
+      ],
+      [
+       "2.2 cmol/mol",
+       "0.05 cmol/mol",
+       ""
+      ],
+      [
+       "Carbon monoxide in air",
+       "",
+       ""
+      ],
+      [
+       "100 µmol/mol",
+       "1.5 µmol/mol",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "comparison with\nstandard gas mixture\nbased on\n3 point calibration\ncomparison with\nstandard gas mixture\nbased on\n1 point calibration",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Gas Detectors\nOxygen in Nitrogen\n100 µmol/mol\n1 000 µmol/mol\n2 cmol/mol\n99 cmol/mol\nHydrogen sulfide in Nitrogen\n25 µmol/mol\nAmmonia in Nitrogen\n50 µmol/mol\nIsobutylene in Air\n100 µmol/mol\nCarbon Dioxide in Nitrogen\n5 cmol/mol\n1 000 µmol/mol",
+     "cmc": "3.0 µmol/mol\n15 µmol/mol\n0.04 cmol/mol\n1.0 cmol/mol\n1.3 µmol/mol\n2.5 µmol/mol\n2.5 µmol/mol\n0.075 cmol/mol\n15 µmol/mol",
+     "method": "comparison with\nstandard gas mixture\nbased on\n1 point calibration",
+     "lines": [
+      [
+       "Gas Detectors",
+       "",
+       "comparison with"
+      ],
+      [
+       "Oxygen in Nitrogen",
+       "",
+       "standard gas mixture"
+      ],
+      [
+       "100 µmol/mol",
+       "3.0 µmol/mol",
+       "based on"
+      ],
+      [
+       "1 000 µmol/mol",
+       "15 µmol/mol",
+       "1 point calibration"
+      ],
+      [
+       "2 cmol/mol",
+       "0.04 cmol/mol",
+       ""
+      ],
+      [
+       "99 cmol/mol",
+       "1.0 cmol/mol",
+       ""
+      ],
+      [
+       "Hydrogen sulfide in Nitrogen",
+       "",
+       ""
+      ],
+      [
+       "25 µmol/mol",
+       "1.3 µmol/mol",
+       ""
+      ],
+      [
+       "Ammonia in Nitrogen",
+       "",
+       ""
+      ],
+      [
+       "50 µmol/mol",
+       "2.5 µmol/mol",
+       ""
+      ],
+      [
+       "Isobutylene in Air",
+       "",
+       ""
+      ],
+      [
+       "100 µmol/mol",
+       "2.5 µmol/mol",
+       ""
+      ],
+      [
+       "Carbon Dioxide in Nitrogen",
+       "",
+       ""
+      ],
+      [
+       "5 cmol/mol",
+       "0.075 cmol/mol",
+       ""
+      ],
+      [
+       "1 000 µmol/mol",
+       "15 µmol/mol",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "comparison with\nstandard gas mixture\nbased on\n1 point calibration",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

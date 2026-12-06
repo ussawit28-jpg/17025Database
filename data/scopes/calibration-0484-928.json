@@ -1,0 +1,90 @@
+{
+ "id": 928,
+ "type": "calibration",
+ "accreditation_no": "0484",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-869/usIBSTSJ3Q-date_time20260713_010722.pdf/Calibration 0484 Issued No.1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-869/usIBSTSJ3Q-date_time20260713_010722.pdf/Calibration 0484 Issued No.1.pdf",
+  "sha256": "2e543269022b8cc4dd3deebd07a56661540dea645daf162ec59b53892183b326",
+  "bytes": 144917
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0160",
+  "accreditation_no": "0484",
+  "issue_no": "1",
+  "valid_from": "23 พฤษภาคม พ.ศ. 2567",
+  "valid_to": "22 พฤษภาคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "อุณหภูมิ (Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature indicator\nwith sensor on testing machine\nby adapter\nResistance thermometer\n100 °C\n> 100 °C to 150 °C\n> 150 °C to 200 °C",
+     "cmc": "0.56 °C\n0.77 °C\n0.84 °C",
+     "method": "Comparison with standard\nthermometer",
+     "lines": [
+      [
+       "Temperature indicator",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "with sensor on testing machine",
+       "",
+       "thermometer"
+      ],
+      [
+       "by adapter",
+       "",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "100 °C",
+       "0.56 °C",
+       ""
+      ],
+      [
+       "> 100 °C to 150 °C",
+       "0.77 °C",
+       ""
+      ],
+      [
+       "> 150 °C to 200 °C",
+       "0.84 °C",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with standard\nthermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

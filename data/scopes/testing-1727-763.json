@@ -1,0 +1,164 @@
+{
+ "id": 763,
+ "type": "testing",
+ "accreditation_no": "1727",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-504/XjHQlrEU5g-date_time20250627_040641.pdf/02-ขอบข่าย ชีวิตและสิ่งแวดล้อม.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-504/XjHQlrEU5g-date_time20250627_040641.pdf/02-ขอบข่าย ชีวิตและสิ่งแวดล้อม.pdf",
+  "sha256": "0be5c873e47b8609d04e62f5720a48607555a22a5c6337396695fbfe0f1bbb61",
+  "bytes": 84712
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0017",
+  "accreditation_no": "1727",
+  "issue_no": "1",
+  "valid_from": "11 กันยายน พ.ศ. 2566",
+  "valid_to": "10 กันยายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. บรรยากาศ",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ฝุ่นละอองรวม",
+     "method": "- US EPA, Code of Federal",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "US EPA, Code of Federal",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "(Ambient)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "(Total suspended particulate : TSP)",
+     "method": "Regulation, 40 CFR Chapter Ied",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Regulation, 40 CFR Chapter Ied",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "4 mg/filter to 1 500 mg/filter",
+     "method": "Subchapter C Part 50,",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Subchapter C Part 50,",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "method": "Appendix B, Revision 1",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Appendix B, Revision 1",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "method": "July 2016 (Exclude sampling)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "July 2016 (Exclude sampling)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ฝุ่นละอองขนาดไม่เกิน 10 ไมครอน\n(Particulate Matter as PM10)",
+     "method": "- US EPA, Code of Federal\nRegulation, 40 CFR Chapter Ied",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "US EPA, Code of Federal\nRegulation, 40 CFR Chapter Ied",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "3 mg/filter to 200 mg/filter",
+     "method": "Subchapter C Part 50,",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Subchapter C Part 50,",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "method": "Appendix J, Revision 1",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Appendix J, Revision 1",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "method": "July 2017 (Exclude sampling)",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "July 2017 (Exclude sampling)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

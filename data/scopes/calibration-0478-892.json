@@ -1,0 +1,837 @@
+{
+ "id": 892,
+ "type": "calibration",
+ "accreditation_no": "0478",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-833/ZGLJOrE4t7-date_time20260907_070947.pdf/Calibration 0478 Issued no.1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-833/ZGLJOrE4t7-date_time20260907_070947.pdf/Calibration 0478 Issued no.1.pdf",
+  "sha256": "e577f6efce3008503e72949b59c30980ea438a9c7440409910e3885d55d1c3da",
+  "bytes": 220592
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 8,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0129",
+  "accreditation_no": "0478",
+  "issue_no": "1",
+  "valid_from": "4 เมษายน พ.ศ. 2567",
+  "valid_to": "3 เมษายน พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 7,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 8,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. อุณหภูมิ (1. Temperature)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature controlled\nenclosures\n0 ºC to 50 ºC\n> 50 ºC to 100 ºC\n> 100 ºC to 150 ºC\n> 150 ºC to 250 ºC\nLiquid bath\n0 ºC to 50 ºC\n> 50 ºC to 100 ºC\nAutoclave\n110 ºC to 135 ºC\nFurnace\n300 ºC to 550 ºC\n> 550 ºC to 700 ºC\n> 700 ºC to 1 100 ºC",
+     "cmc": "0.32 ºC\n0.42 ºC\n0.46 ºC\n0.52 ºC\n0.28 ºC\n0.36 ºC\n1.8 ºC\n4.5 ºC\n5.0 ºC\n5.5 ºC",
+     "method": "Based on TLAS G-20-1\n/02-08 (E)\nBased on ASTM E715-80\n: 2022\nBased on BS 2646-1 : 2021\nBased on BS 4309 : 1968",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "Based on TLAS G-20-1"
+      ],
+      [
+       "enclosures",
+       "",
+       "/02-08 (E)"
+      ],
+      [
+       "0 ºC to 50 ºC",
+       "0.32 ºC",
+       ""
+      ],
+      [
+       "> 50 ºC to 100 ºC",
+       "0.42 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 150 ºC",
+       "0.46 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 250 ºC",
+       "0.52 ºC",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "Based on ASTM E715-80"
+      ],
+      [
+       "0 ºC to 50 ºC",
+       "0.28 ºC",
+       ": 2022"
+      ],
+      [
+       "> 50 ºC to 100 ºC",
+       "0.36 ºC",
+       ""
+      ],
+      [
+       "Autoclave",
+       "",
+       "Based on BS 2646-1 : 2021"
+      ],
+      [
+       "110 ºC to 135 ºC",
+       "1.8 ºC",
+       ""
+      ],
+      [
+       "Furnace",
+       "",
+       "Based on BS 4309 : 1968"
+      ],
+      [
+       "300 ºC to 550 ºC",
+       "4.5 ºC",
+       ""
+      ],
+      [
+       "> 550 ºC to 700 ºC",
+       "5.0 ºC",
+       ""
+      ],
+      [
+       "> 700 ºC to 1 100 ºC",
+       "5.5 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM E715-80\n: 2022",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "BS 2646-1 : 2021",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "BS 4309 : 1968",
+       "key": "BS 4309",
+       "family": "BS 4309",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "BS 4309",
+     "family": "BS 4309",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. มวล (2. Mass)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Non-automatic weighing\nInstrument\n1 mg to 100 mg\n> 100 mg to 500 mg\n> 500 mg to 2 g\n> 2 g to 5 g\n> 5 to 10 g\n> 10 to 20 g\n> 20 g to 70 g\n> 70 g to 120 g\n> 120 g to 200 g\n> 200 g to 500 g\n> 500 g to 600 g\n> 600 g to 1 kg\n> 1 kg to 2.5 kg\n> 2.5 kg to 6 kg\n> 6 kg to 8 kg\n> 8 kg to 15 kg\n> 15 kg to 30 kg\n> 30 kg to 60 kg\n> 60 kg to 150 kg",
+     "cmc": "20 µg\n24 µg\n30 µg\n37 µg\n50 µg\n80 µg\n0.16 mg\n0.22 mg\n0.29 mg\n2.3 mg\n2.5 mg\n3.7 mg\n14 mg\n24 mg\n0.15 g\n0.37 g\n1.9 g\n2.4 g\n9.2 g",
+     "method": "Based on EURAMET cg-18\nversion 4.0 (11/2015)",
+     "lines": [
+      [
+       "Non-automatic weighing",
+       "",
+       "Based on EURAMET cg-18"
+      ],
+      [
+       "Instrument",
+       "",
+       "version 4.0 (11/2015)"
+      ],
+      [
+       "1 mg to 100 mg",
+       "20 µg",
+       ""
+      ],
+      [
+       "> 100 mg to 500 mg",
+       "24 µg",
+       ""
+      ],
+      [
+       "> 500 mg to 2 g",
+       "30 µg",
+       ""
+      ],
+      [
+       "> 2 g to 5 g",
+       "37 µg",
+       ""
+      ],
+      [
+       "> 5 to 10 g",
+       "50 µg",
+       ""
+      ],
+      [
+       "> 10 to 20 g",
+       "80 µg",
+       ""
+      ],
+      [
+       "> 20 g to 70 g",
+       "0.16 mg",
+       ""
+      ],
+      [
+       "> 70 g to 120 g",
+       "0.22 mg",
+       ""
+      ],
+      [
+       "> 120 g to 200 g",
+       "0.29 mg",
+       ""
+      ],
+      [
+       "> 200 g to 500 g",
+       "2.3 mg",
+       ""
+      ],
+      [
+       "> 500 g to 600 g",
+       "2.5 mg",
+       ""
+      ],
+      [
+       "> 600 g to 1 kg",
+       "3.7 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2.5 kg",
+       "14 mg",
+       ""
+      ],
+      [
+       "> 2.5 kg to 6 kg",
+       "24 mg",
+       ""
+      ],
+      [
+       "> 6 kg to 8 kg",
+       "0.15 g",
+       ""
+      ],
+      [
+       "> 8 kg to 15 kg",
+       "0.37 g",
+       ""
+      ],
+      [
+       "> 15 kg to 30 kg",
+       "1.9 g",
+       ""
+      ],
+      [
+       "> 30 kg to 60 kg",
+       "2.4 g",
+       ""
+      ],
+      [
+       "> 60 kg to 150 kg",
+       "9.2 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-18",
+       "key": "EURAMET cg-18",
+       "family": "EURAMET cg-18",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-18",
+     "family": "EURAMET cg-18",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "3. ความหนืด (3. Viscosity)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Viscosity meter\nDynamic rotation\nNominal value\n500 mPa·s\n5 000 mPa·s\n12 500 mPa·s\n100 000 mPa·s",
+     "cmc": "1.0 %\n1.0 %\n1.0 %\n1.0 %",
+     "method": "Comparison with\nCertified viscosity standard",
+     "lines": [
+      [
+       "Viscosity meter",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Dynamic rotation",
+       "",
+       "Certified viscosity standard"
+      ],
+      [
+       "Nominal value",
+       "",
+       ""
+      ],
+      [
+       "500 mPa·s",
+       "1.0 %",
+       ""
+      ],
+      [
+       "5 000 mPa·s",
+       "1.0 %",
+       ""
+      ],
+      [
+       "12 500 mPa·s",
+       "1.0 %",
+       ""
+      ],
+      [
+       "100 000 mPa·s",
+       "1.0 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nCertified viscosity standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "4.ความชื้น (4. Humidity)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Moisture analyzer\nTemperature\n50 ºC to 180 ºC\nMass\n1 g to 100 g\n> 100 g to 200 g",
+     "cmc": "2.0 ºC\n1.5 mg\n1.8 mg",
+     "method": "Comparison with\nStandard thermometer\nBased on EURAMET cg-18\nversion 4.0 (11/2015)",
+     "lines": [
+      [
+       "Moisture analyzer",
+       "",
+       ""
+      ],
+      [
+       "Temperature",
+       "",
+       "Comparison with"
+      ],
+      [
+       "50 ºC to 180 ºC",
+       "2.0 ºC",
+       "Standard thermometer"
+      ],
+      [
+       "Mass",
+       "",
+       "Based on EURAMET cg-18"
+      ],
+      [
+       "1 g to 100 g",
+       "1.5 mg",
+       "version 4.0 (11/2015)"
+      ],
+      [
+       "> 100 g to 200 g",
+       "1.8 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-18",
+       "key": "EURAMET cg-18",
+       "family": "EURAMET cg-18",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-18",
+     "family": "EURAMET cg-18",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1. อุณหภูมิ (1. Temperature)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Temperature controlled\nenclosures\n0 ºC to 50 ºC\n> 50 ºC to 100 ºC\n> 100 ºC to 150 ºC\n> 150 ºC to 250 ºC\nLiquid bath\n0 ºC to 50 ºC\n> 50 ºC to 100 ºC\nAutoclave\n110 ºC to 135 ºC\nFurnace\n300 ºC to 550 ºC\n> 550 ºC to 700 ºC\n> 700 ºC to 1 100 ºC",
+     "cmc": "0.30 ºC\n0.40 ºC\n0.46 ºC\n0.50 ºC\n0.28 ºC\n0.36 ºC\n1.4 ºC\n4.5 ºC\n5.0 ºC\n5.5 ºC",
+     "method": "Based on TLAS G-20-1\n/02-08 (E)\nBased on ASTM E715-80\n: 2022\nBased on BS 2646-1 : 2021\nBased on BS 4309 : 1968",
+     "lines": [
+      [
+       "Temperature controlled",
+       "",
+       "Based on TLAS G-20-1"
+      ],
+      [
+       "enclosures",
+       "",
+       "/02-08 (E)"
+      ],
+      [
+       "0 ºC to 50 ºC",
+       "0.30 ºC",
+       ""
+      ],
+      [
+       "> 50 ºC to 100 ºC",
+       "0.40 ºC",
+       ""
+      ],
+      [
+       "> 100 ºC to 150 ºC",
+       "0.46 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 250 ºC",
+       "0.50 ºC",
+       ""
+      ],
+      [
+       "Liquid bath",
+       "",
+       "Based on ASTM E715-80"
+      ],
+      [
+       "0 ºC to 50 ºC",
+       "0.28 ºC",
+       ": 2022"
+      ],
+      [
+       "> 50 ºC to 100 ºC",
+       "0.36 ºC",
+       ""
+      ],
+      [
+       "Autoclave",
+       "",
+       "Based on BS 2646-1 : 2021"
+      ],
+      [
+       "110 ºC to 135 ºC",
+       "1.4 ºC",
+       ""
+      ],
+      [
+       "Furnace",
+       "",
+       "Based on BS 4309 : 1968"
+      ],
+      [
+       "300 ºC to 550 ºC",
+       "4.5 ºC",
+       ""
+      ],
+      [
+       "> 550 ºC to 700 ºC",
+       "5.0 ºC",
+       ""
+      ],
+      [
+       "> 700 ºC to 1 100 ºC",
+       "5.5 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM E715-80\n: 2022",
+       "key": "ASTM E715",
+       "family": "ASTM E715",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "BS 2646-1 : 2021",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "BS 4309 : 1968",
+       "key": "BS 4309",
+       "family": "BS 4309",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM E715",
+     "family": "ASTM E715",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "BS 4309",
+     "family": "BS 4309",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2. มวล (2. Mass)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Non-automatic weighing\ninstrument\n1 mg to 100 mg\n> 100 mg to 500 mg\n> 500 mg to 2 g\n> 2 g to 5 g\n> 5 to 10 g\n> 10 to 20 g\n> 20 g to 70 g\n> 70 g to 120 g\n> 120 g to 200 g\n> 200 g to 500 g\n> 500 g to 600 g\n> 600 g to 1 kg\n> 1 kg to 2.5 kg\n> 2.5 kg to 6 kg\n> 6 kg to 8 kg\n> 8 kg to 15 kg\n> 15 kg to 30 kg\n> 30 kg to 60 kg\n> 60 kg to 150 kg",
+     "cmc": "20 µg\n24 µg\n30 µg\n37 µg\n50 µg\n80 µg\n0.16 mg\n0.22 mg\n0.29 mg\n2.3 mg\n2.5 mg\n3.7 mg\n14 mg\n24 mg\n0.15 g\n0.37 g\n1.9 g\n2.4 g\n9.2 g",
+     "method": "Based on EURAMET cg-18\nversion 4.0 (11/2015)",
+     "lines": [
+      [
+       "Non-automatic weighing",
+       "",
+       "Based on EURAMET cg-18"
+      ],
+      [
+       "instrument",
+       "",
+       "version 4.0 (11/2015)"
+      ],
+      [
+       "1 mg to 100 mg",
+       "20 µg",
+       ""
+      ],
+      [
+       "> 100 mg to 500 mg",
+       "24 µg",
+       ""
+      ],
+      [
+       "> 500 mg to 2 g",
+       "30 µg",
+       ""
+      ],
+      [
+       "> 2 g to 5 g",
+       "37 µg",
+       ""
+      ],
+      [
+       "> 5 to 10 g",
+       "50 µg",
+       ""
+      ],
+      [
+       "> 10 to 20 g",
+       "80 µg",
+       ""
+      ],
+      [
+       "> 20 g to 70 g",
+       "0.16 mg",
+       ""
+      ],
+      [
+       "> 70 g to 120 g",
+       "0.22 mg",
+       ""
+      ],
+      [
+       "> 120 g to 200 g",
+       "0.29 mg",
+       ""
+      ],
+      [
+       "> 200 g to 500 g",
+       "2.3 mg",
+       ""
+      ],
+      [
+       "> 500 g to 600 g",
+       "2.5 mg",
+       ""
+      ],
+      [
+       "> 600 g to 1 kg",
+       "3.7 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2.5 kg",
+       "14 mg",
+       ""
+      ],
+      [
+       "> 2.5 kg to 6 kg",
+       "24 mg",
+       ""
+      ],
+      [
+       "> 6 kg to 8 kg",
+       "0.15 g",
+       ""
+      ],
+      [
+       "> 8 kg to 15 kg",
+       "0.37 g",
+       ""
+      ],
+      [
+       "> 15 kg to 30 kg",
+       "1.9 g",
+       ""
+      ],
+      [
+       "> 30 kg to 60 kg",
+       "2.4 g",
+       ""
+      ],
+      [
+       "> 60 kg to 150 kg",
+       "9.2 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-18",
+       "key": "EURAMET cg-18",
+       "family": "EURAMET cg-18",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-18",
+     "family": "EURAMET cg-18",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "3. ความหนืด (3. Viscosity)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "Viscosity meter\nDynamic rotation\nNominal value\n500 mPa·s\n5 000 mPa·s\n12 500 mPa·s\n100 000 mPa·s",
+     "cmc": "1.0 %\n1.0 %\n1.0 %\n1.0 %",
+     "method": "Comparison with\nCertified viscosity standard",
+     "lines": [
+      [
+       "Viscosity meter",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Dynamic rotation",
+       "",
+       "Certified viscosity standard"
+      ],
+      [
+       "Nominal value",
+       "",
+       ""
+      ],
+      [
+       "500 mPa·s",
+       "1.0 %",
+       ""
+      ],
+      [
+       "5 000 mPa·s",
+       "1.0 %",
+       ""
+      ],
+      [
+       "12 500 mPa·s",
+       "1.0 %",
+       ""
+      ],
+      [
+       "100 000 mPa·s",
+       "1.0 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nCertified viscosity standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "4.ความชื้น (4. Humidity)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "Moisture analyzer\nTemperature\n50 ºC to 180 ºC\nMass\n1 g to 100 g\n> 100 g to 200 g",
+     "cmc": "1.8 ºC\n1.5 mg\n1.8 mg",
+     "method": "Comparison with\nStandard thermometer\nBased on EURAMET cg-18\nversion 4.0 (11/2015)",
+     "lines": [
+      [
+       "Moisture analyzer",
+       "",
+       ""
+      ],
+      [
+       "Temperature",
+       "",
+       "Comparison with"
+      ],
+      [
+       "50 ºC to 180 ºC",
+       "1.8 ºC",
+       "Standard thermometer"
+      ],
+      [
+       "Mass",
+       "",
+       "Based on EURAMET cg-18"
+      ],
+      [
+       "1 g to 100 g",
+       "1.5 mg",
+       "version 4.0 (11/2015)"
+      ],
+      [
+       "> 100 g to 200 g",
+       "1.8 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-18",
+       "key": "EURAMET cg-18",
+       "family": "EURAMET cg-18",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-18",
+     "family": "EURAMET cg-18",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

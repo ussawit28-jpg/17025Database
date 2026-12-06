@@ -1,0 +1,330 @@
+{
+ "id": 701,
+ "type": "testing",
+ "accreditation_no": "0410",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_096/3Z1dsVwkDM-date_time20250804_080822.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_096/3Z1dsVwkDM-date_time20250804_080822.pdf",
+  "sha256": "7126a4d4d4a62e04ea5397ed369d5e074b09aa99e72e99263c7b7b94d9416312",
+  "bytes": 187955
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0240",
+  "accreditation_no": "0410",
+  "issue_no": "4",
+  "valid_from": "25 กรกฎาคม พ.ศ. 2568",
+  "valid_to": "8 กรกฎาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้ากำลัง :\nชนิดระบายความร้อนด้วยน้ำมัน\n(Power transformers :\nImmersed type transformers)\n- 1 เฟส ขนาด 30 kVA ถึง 167 kVA\nแรงดันไฟฟ้าไม่เกิน 36 kV\n( 1 phase transformers with rated power\n30 kVA up to and including 167 kVA and\nrated voltage up to and including 36 kV)\n- 3 เฟส ขนาด 25 kVA ถึง 5 000\nkVA\nแรงดันไฟฟ้าไม่เกิน 36 kV\n( 3 phase transformers with rated power\n25 kVA up to and including\n5 000 kVA and rated voltage up to and\nincluding 36 kV)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Measurement of winding resistance\n- Measurement of voltage ratio and\ncheck of phase displacement\n- Measurement of short-circuit\nimpedance and load loss\n- Measurement of no-load loss and\ncurrent\n- Leak testing with pressure for\nliquid-immersed transformers\n- Check of core and frame insulation",
+     "method": "- มอก. 384 เล่ม 1-2567\n(TIS 384 Part 1-2567 (2024))\n- IEC 60076-1\nEdition 3.0 2011-04",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1-2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-1\nEdition 3.0 2011-04",
+       "key": "IEC 60076-1",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Measurement of d.c. insulation\nresistance between each winding\nto earth and between windings",
+     "method": "- มอก. 384 เล่ม 1-2567\n(TIS 384 Part 1-2567 (2024))\n- IEC 60076-1 Edition 3.0\n2011-04\n- IEEE Std C57.12.90-2021",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1-2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-1 Edition 3.0\n2011-04",
+       "key": "IEC 60076-1",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEEE Std C57.12.90-2021",
+       "key": "IEEE C57.12.90",
+       "family": "IEEE C57",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-1",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-1",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE C57.12.90",
+     "family": "IEEE C57",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. หม้อแปลงไฟฟ้ากำลัง :\nชนิดระบายความร้อนด้วยน้ำมัน (Power transformers :\nImmersed type transformers) - 1 เฟส ขนาด 30 kVA ถึง 167 kV\nแรงดันไฟฟ้าไม่เกิน 36 kV\n( 1 phase transformers with rated power\n30 kVA up to and including 167 kVA and\nrated voltage up to and including 36 kV)\n- 3 เฟส ขนาด 25 kVA ถึง 5 000\nkVA\nแรงดันไฟฟ้าไม่เกิน 36 kV\n( 3 phase transformers with rated power\n25 kVA up to and including 5 000 kVA\nand rated voltage up to and including 36\nkV)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Temperature rise tests",
+     "method": "- มอก. 384 เล่ม 2-2567\n(TIS 384 Part 2-2567 (2024))\n- IEC 60076-2\nEdition 3.0 2011-02",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 2-2567 | TIS 384 Part 2-2567 (2024)",
+       "key": "TIS 384-2",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-2\nEdition 3.0 2011-02",
+       "key": "IEC 60076-2",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Induced voltage withstand test\n(IVW)\n- Lightning impulse tests\n(LI, LIC, LIN, LIMT)\n- Applied voltage test (AV)",
+     "method": "- มอก. 384 เล่ม 3-2567\n(TIS 384 Part 3-2567 (2024))\n- IEC 60076-3\nEdition 3.1 2018-03",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 3-2567 | TIS 384 Part 3-2567 (2024)",
+       "key": "TIS 384-3",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-3\nEdition 3.1 2018-03",
+       "key": "IEC 60076-3",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Determination of sound level",
+     "method": "- มอก. 384 เล่ม 10-2567\n(TIS 384 Part 10-2567 (2024))\n- IEC 60076-10\nEdition 2.0 2016-03",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 10-2567 | TIS 384 Part 10-2567 (2024)",
+       "key": "TIS 384-10",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-10\nEdition 2.0 2016-03",
+       "key": "IEC 60076-10",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-2",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-2",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-3",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-3",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-10",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-10",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. หม้อแปลงไฟฟ้ากำลัง :\nชนิดระบายความร้อนด้วยอากาศ\n(Power transformers :\ndry-type transformers)\n- 3 เฟส ขนาด 25 kVA ถึง 5 000\nkVA\nแรงดันไฟฟ้าไม่เกิน 36 kV\n( 3 phase transformers with rated power\n25 kVA up to and including 5 000 kVA\nand rated voltage up to and including 36\nkV)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Measurement of d.c. insulation\nresistance between each winding\nto earth and between windings",
+     "method": "- มอก. 384 เล่ม 1-2567\n(TIS 384 Part 1-2567 (2024))\n- IEC 60076-1 Edition 3.0\n2011-04\n- IEEE Std C57.12.90-2021",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 1-2567 | TIS 384 Part 1-2567 (2024)",
+       "key": "TIS 384-1",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-1 Edition 3.0\n2011-04",
+       "key": "IEC 60076-1",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEEE Std C57.12.90-2021",
+       "key": "IEEE C57.12.90",
+       "family": "IEEE C57",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Lightning impulse tests\n(LI, LIC, LIN, LIMT)",
+     "method": "- มอก. 384 เล่ม 3-2567\n(TIS 384 Part 3-2567 (2024))\n- IEC 60076-3\nEdition 3.1 2018-03",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 3-2567 | TIS 384 Part 3-2567 (2024)",
+       "key": "TIS 384-3",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-3\nEdition 3.1 2018-03",
+       "key": "IEC 60076-3",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Determination of sound level",
+     "method": "- มอก. 384 เล่ม 10-2567\n(TIS 384 Part 10-2567 (2024))\n- IEC 60076-10\nEdition 2.0 2016-03",
+     "standards": [
+      {
+       "raw": "มอก. 384 เล่ม 10-2567 | TIS 384 Part 10-2567 (2024)",
+       "key": "TIS 384-10",
+       "family": "TIS 384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "IEC 60076-10\nEdition 2.0 2016-03",
+       "key": "IEC 60076-10",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 384-1",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-1",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEEE C57.12.90",
+     "family": "IEEE C57",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-3",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-3",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 384-10",
+     "family": "TIS 384",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60076-10",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. หม้อแปลงไฟฟ้ากำลัง :\nชนิดระบายความร้อนด้วยอากาศ (Power transformers :\ndry-type transformers) - 3 เฟส ขนาด 25 kVA ถึง 5 000\nkVA\nแรงดันไฟฟ้าไม่เกิน 36 kV\n( 3 phase transformers with rated power\n25 kVA up to and including 5 000 kVA\nand rated voltage up to and including 36\nkV)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Measurement of winding resistance\n- Measurement of voltage ratio and\ncheck of phase displacement\n- Measurement of short-circuit\nimpedance and load loss\n- Measurement of no-load loss and\ncurrent\n- Temperature rise tests\n- Induced voltage withstand test\n(IVW)\n- Full wave Lightning impulse test\n(LI)\n- Applied voltage test (AV)",
+     "method": "- IEC 60076-11\nEdition 2.0 2018-08",
+     "standards": [
+      {
+       "raw": "IEC 60076-11\nEdition 2.0 2018-08",
+       "key": "IEC 60076-11",
+       "family": "IEC 60076",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 60076-11",
+     "family": "IEC 60076",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

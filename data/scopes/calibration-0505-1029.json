@@ -1,0 +1,412 @@
+{
+ "id": 1029,
+ "type": "calibration",
+ "accreditation_no": "0505",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_022/9fu0kLSxup-date_time20260924_010954.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_022/9fu0kLSxup-date_time20260924_010954.pdf",
+  "sha256": "d4111dbcb0c44870da51d8789a70b18503062ae5a4a2d9e65f32eed6b7a82370",
+  "bytes": 168961
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0048",
+  "accreditation_no": "0505",
+  "issue_no": "3",
+  "valid_from": "21 สิงหาคม พ.ศ. 2569",
+  "valid_to": "4 กุมภาพันธ์ พ.ศ. 2573",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. มิติ (1. Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Vernier, dial and digital caliper\nexternal measurement\n0 mm to 150 mm\nInternal measurement\n5 mm to 150 mm\nDepth measurement\n0 mm to 150 mm\nMicrometer caliper for external\nmeasurement\n0 mm to 25 mm\nDigital dial gauge, Dial Indicator\n0 mm to 10 mm\nDial test Indicator\n0 mm to 1.0 mm",
+     "cmc": "15 µm\n15 µm\n16 µm\n1.1 µm\n7.2 µm\n6.6 µm",
+     "method": "Based on JIS B 7507 : 1993\nBased on JIS B 7502 : 1994\nBased on JIS B 7503 : 1997\nBased on JIS B 7533 : 1990",
+     "lines": [
+      [
+       "Vernier, dial and digital caliper",
+       "",
+       "Based on JIS B 7507 : 1993"
+      ],
+      [
+       "external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 150 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "Internal measurement",
+       "",
+       ""
+      ],
+      [
+       "5 mm to 150 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "Depth measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 150 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "Micrometer caliper for external",
+       "",
+       ""
+      ],
+      [
+       "measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.1 µm",
+       "Based on JIS B 7502 : 1994"
+      ],
+      [
+       "Digital dial gauge, Dial Indicator",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 10 mm",
+       "7.2 µm",
+       "Based on JIS B 7503 : 1997"
+      ],
+      [
+       "Dial test Indicator",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 1.0 mm",
+       "6.6 µm",
+       "Based on JIS B 7533 : 1990"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 1993",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7502 : 1994",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7503 : 1997",
+       "key": "JIS B7503",
+       "family": "JIS B7503",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7533 : 1990",
+       "key": "JIS B7533",
+       "family": "JIS B7533",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7503",
+     "family": "JIS B7503",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7533",
+     "family": "JIS B7533",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1.มิติ (1. Dimension)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Dimensional measurement\nUnique tooling\nLength\n0.1 mm to 600 mm\n> 600 mm to 1400 mm\nLength\n0.1 mm to 200 mm\nPlug gauge, Pin gauge\n0.3 mm to 18 mm\nDial and digital caliper gauge\n0 mm to 30 mm\nThickness gauge\n0 mm to 10 mm",
+     "cmc": "-6\n2.9 µm + 6.5 x 10 × l\n-6\n4.2 µm + 6.5 x 10 × l\n-6\n5.0 µm + 6.0 x 10 × l\n1.4 µm\n12 µm\n14 µm",
+     "method": "Direct measurement with\nCoordinate measuring\nmachine (CMM)\nDirect measurement with\nMeasuring microscope\nDirect measurement\nwith laser scan micrometer\nDirect measurement\nwith gauge block\nDirect measurement\nwith gauge block",
+     "lines": [
+      [
+       "Dimensional measurement",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "Unique tooling",
+       "",
+       "Coordinate measuring"
+      ],
+      [
+       "Length",
+       "",
+       "machine (CMM)"
+      ],
+      [
+       "",
+       "-6",
+       ""
+      ],
+      [
+       "0.1 mm to 600 mm",
+       "2.9 µm + 6.5 x 10 × l",
+       ""
+      ],
+      [
+       "",
+       "-6",
+       ""
+      ],
+      [
+       "> 600 mm to 1400 mm",
+       "4.2 µm + 6.5 x 10 × l",
+       ""
+      ],
+      [
+       "Length",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "",
+       "-6",
+       ""
+      ],
+      [
+       "0.1 mm to 200 mm",
+       "5.0 µm + 6.0 x 10 × l",
+       "Measuring microscope"
+      ],
+      [
+       "Plug gauge, Pin gauge",
+       "1.4 µm",
+       "Direct measurement"
+      ],
+      [
+       "0.3 mm to 18 mm",
+       "",
+       "with laser scan micrometer"
+      ],
+      [
+       "Dial and digital caliper gauge",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "0 mm to 30 mm",
+       "12 µm",
+       "with gauge block"
+      ],
+      [
+       "Thickness gauge",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "0 mm to 10 mm",
+       "14 µm",
+       "with gauge block"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nCoordinate measuring\nmachine (CMM)\nDirect measurement with\nMeasuring microscope\nDirect measurement\nwith laser scan micrometer\nDirect measurement\nwith gauge block\nDirect measurement\nwith gauge block",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1. ไฟฟ้า (1. Electrical)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Measuring instrument\nTemperature indicator\nThermocouple\nType K\n0 ºC to 1300 ºC\nType N\n0 ºC to 1300 ºC\nType S\n0 ºC to 1300 ºC\nResistance thermometer\n0 ºC to 800 ºC",
+     "cmc": "0.72 ºC\n0.47 ºC\n1.1 ºC\n0.35 ºC",
+     "method": "EURAMET cg-11",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       "EURAMET cg-11"
+      ],
+      [
+       "Temperature indicator",
+       "",
+       ""
+      ],
+      [
+       "Thermocouple",
+       "",
+       ""
+      ],
+      [
+       "Type K",
+       "",
+       ""
+      ],
+      [
+       "0 ºC to 1300 ºC",
+       "0.72 ºC",
+       ""
+      ],
+      [
+       "Type N",
+       "",
+       ""
+      ],
+      [
+       "0 ºC to 1300 ºC",
+       "0.47 ºC",
+       ""
+      ],
+      [
+       "Type S",
+       "",
+       ""
+      ],
+      [
+       "0 ºC to 1300 ºC",
+       "1.1 ºC",
+       ""
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "0 ºC to 800 ºC",
+       "0.35 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-11",
+       "key": "EURAMET cg-11",
+       "family": "EURAMET cg-11",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-11",
+     "family": "EURAMET cg-11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. ความดัน (2. Pressure)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Pressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n0 MPa to 1 MPa",
+     "cmc": "20 kPa",
+     "method": "DKD-R 6-1\nPressure medium : Dry Air",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD-R 6-1"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       ""
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "0 MPa to 1 MPa",
+       "20 kPa",
+       "Pressure medium : Dry Air"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

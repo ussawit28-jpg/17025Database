@@ -1,0 +1,85 @@
+{
+ "id": 1145,
+ "type": "calibration",
+ "accreditation_no": "0531",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-288/5nplpPOcCo-date_time20260826_100821..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-288/5nplpPOcCo-date_time20260826_100821..pdf",
+  "sha256": "f621a791eaaf9ef8038e748e838038073be540bd56a405a8135c7efbd576f7b4",
+  "bytes": 144332
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0056",
+  "accreditation_no": "0531",
+  "issue_no": "1",
+  "valid_from": "23 กรกฎาคม พ.ศ. 2569",
+  "valid_to": "22 กรกฎาคม พ.ศ. 2574",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ปริมาตร (Volume)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Piston pipette\n20 µL to 100 µL\n> 100 µL to 200 µL\n> 200 µL to 500 µL\n> 500 µL to 1 000 µL",
+     "cmc": "0.19 µL\n0.34 µL\n1.3 µL\n1.7 µL",
+     "method": "Based on\nISO 8655-6 : 2022",
+     "lines": [
+      [
+       "Piston pipette",
+       "",
+       "Based on"
+      ],
+      [
+       "20 µL to 100 µL",
+       "0.19 µL",
+       "ISO 8655-6 : 2022"
+      ],
+      [
+       "> 100 µL to 200 µL",
+       "0.34 µL",
+       ""
+      ],
+      [
+       "> 200 µL to 500 µL",
+       "1.3 µL",
+       ""
+      ],
+      [
+       "> 500 µL to 1 000 µL",
+       "1.7 µL",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 8655-6 : 2022",
+       "key": "ISO 8655-6",
+       "family": "ISO 8655",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 8655-6",
+     "family": "ISO 8655",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

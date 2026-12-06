@@ -1,0 +1,108 @@
+{
+ "id": 734,
+ "type": "testing",
+ "accreditation_no": "0390",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_061/iweGUlU3SM-date_time20250910_100915.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_061/iweGUlU3SM-date_time20250910_100915.pdf",
+  "sha256": "051b201545bb3eb3f57176960af571834440b6fa352127a3782a0780a44d8261",
+  "bytes": 89139
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0280",
+  "accreditation_no": "0390",
+  "issue_no": "3",
+  "valid_to": "30 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and Food product field)",
+   "product": "1. น้ำตาลทรายขาว\nน้ำตาลทรายขาวบริสุทธิ์\nน้ำตาลทรายขาวบริสุทธิ์พิเศษ\n(White Sugar Refine Sugar and\nSuper Refine sugar)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "-Colour\nnot exceeding 50 IU\n-Colour\n20 IU to 600 IU\n-Polarization\n99.00 oZ to 99.99 oZ",
+     "method": "- ICUMSA Method GS2-10\n(2024)\n- ICUMSA Method GS2-9 (2024)\n- ICUMSA Method GS2-1 (2022)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS2-10\n(2024)",
+       "key": "ICUMSA GS-2-10",
+       "family": "ICUMSA GS-2-10",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ICUMSA Method GS2-9 (2024)",
+       "key": "ICUMSA GS-2-9",
+       "family": "ICUMSA GS-2-9",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ICUMSA Method GS2-1 (2022)",
+       "key": "ICUMSA GS-2-1",
+       "family": "ICUMSA GS-2-1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-2-10",
+     "family": "ICUMSA GS-2-10",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2-9",
+     "family": "ICUMSA GS-2-9",
+     "role": "หลัก"
+    },
+    {
+     "key": "ICUMSA GS-2-1",
+     "family": "ICUMSA GS-2-1",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (Agricultural and agricultural products field)",
+   "product": "1. กากน้ำตาลสุดท้าย\n(Final molasses)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "-Total Reducing Sugars\n(as invert sugar)",
+     "method": "- ICUMSA Method GS4/3-7\n(2011)",
+     "standards": [
+      {
+       "raw": "ICUMSA Method GS4/3-7\n(2011)",
+       "key": "ICUMSA GS-4/3-7",
+       "family": "ICUMSA GS-4/3-7",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "40.00 % by weight to\n70.00 % by weight",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ICUMSA GS-4/3-7",
+     "family": "ICUMSA GS-4/3-7",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

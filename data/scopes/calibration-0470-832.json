@@ -1,0 +1,121 @@
+{
+ "id": 832,
+ "type": "calibration",
+ "accreditation_no": "0470",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-729/hyKFu9CLJ8-date_time20260809_070829.pdf/Calibration 0470 Issue no 1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-729/hyKFu9CLJ8-date_time20260809_070829.pdf/Calibration 0470 Issue no 1.pdf",
+  "sha256": "844b2952feb14998d565472638e5dd8499fc17433896728488f65aa6e79727a7",
+  "bytes": 181044
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0065",
+  "accreditation_no": "0470",
+  "issue_no": "1",
+  "valid_from": "15 ธันวาคม พ.ศ. 2566",
+  "valid_to": "14 ธันวาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มิติ (Dimension)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Micrometer caliper for\nexternal measurement\n0 mm to 225 mm\n> 225 mm to 300 mm\nVernier, dial, and digital caliper\nfor external and internal\nmeasurement\n0 mm to 200 mm\n> 200 mm to 250 mm\n> 250 mm to 300 mm",
+     "cmc": "1.4 µm\n1.5 µm\n14 µm\n15 µm\n16 µm",
+     "method": "JIS B 7502 : 1994\nJIS B 7507 : 1993",
+     "lines": [
+      [
+       "Micrometer caliper for",
+       "",
+       "JIS B 7502 : 1994"
+      ],
+      [
+       "external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 225 mm",
+       "1.4 µm",
+       ""
+      ],
+      [
+       "> 225 mm to 300 mm",
+       "1.5 µm",
+       ""
+      ],
+      [
+       "Vernier, dial, and digital caliper",
+       "",
+       "JIS B 7507 : 1993"
+      ],
+      [
+       "for external and internal",
+       "",
+       ""
+      ],
+      [
+       "measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 200 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "> 200 mm to 250 mm",
+       "15 µm",
+       ""
+      ],
+      [
+       "> 250 mm to 300 mm",
+       "16 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7502 : 1994",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7507 : 1993",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

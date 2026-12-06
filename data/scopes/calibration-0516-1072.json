@@ -1,0 +1,475 @@
+{
+ "id": 1072,
+ "type": "calibration",
+ "accreditation_no": "0516",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-379/agIB7AT6T6-date_time20250805_090806..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-379/agIB7AT6T6-date_time20250805_090806..pdf",
+  "sha256": "a4c6859eb8731f073b10de0b75658fb340ab4f63643c28a16f89d8e221b7d45c",
+  "bytes": 185019
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0091",
+  "accreditation_no": "0516",
+  "issue_no": "1",
+  "valid_from": "25 กรกฎาคม พ.ศ. 2568",
+  "valid_to": "24 กรกฎาคม พ.ศ. 2573",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "มวล (Mass)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Conventional mass\nClass M1\n5 g\n10 g\n20 g\n50 g\n100 g\n200 g\n500 g\n1 kg\n2 kg\n5 kg\n10 kg\n20 kg",
+     "cmc": "0.50 mg\n0.60 mg\n0.80 mg\n1.0 mg\n1.6 mg\n3.0 mg\n8.3 mg\n16 mg\n30 mg\n80 mg\n0.16 g\n0.30 g",
+     "method": "OIML R111-1 : 2004",
+     "lines": [
+      [
+       "Conventional mass",
+       "",
+       "OIML R111-1 : 2004"
+      ],
+      [
+       "Class M1",
+       "",
+       ""
+      ],
+      [
+       "5 g",
+       "0.50 mg",
+       ""
+      ],
+      [
+       "10 g",
+       "0.60 mg",
+       ""
+      ],
+      [
+       "20 g",
+       "0.80 mg",
+       ""
+      ],
+      [
+       "50 g",
+       "1.0 mg",
+       ""
+      ],
+      [
+       "100 g",
+       "1.6 mg",
+       ""
+      ],
+      [
+       "200 g",
+       "3.0 mg",
+       ""
+      ],
+      [
+       "500 g",
+       "8.3 mg",
+       ""
+      ],
+      [
+       "1 kg",
+       "16 mg",
+       ""
+      ],
+      [
+       "2 kg",
+       "30 mg",
+       ""
+      ],
+      [
+       "5 kg",
+       "80 mg",
+       ""
+      ],
+      [
+       "10 kg",
+       "0.16 g",
+       ""
+      ],
+      [
+       "20 kg",
+       "0.30 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "OIML R111-1 : 2004",
+       "key": "OIML R111-1",
+       "family": "OIML R111",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Non-automatic weighting\ninstrument\n50 mg to 200 mg\n> 200 mg to 1 g\n> 1 g to 2 g\n> 2 g to 10 g\n> 10 g to 20 g\n> 20 g to 50 g\n> 50 g to 100 g\n> 100 g to 120 g\n> 120 g to 200 g\n> 200 g to 300 g\n> 300 g to 320 g\n> 320 g to 400 g\n> 400 g to 500 g\n> 500 g to 1 kg\n> 1 kg to 1.5 kg\n> 1.5 kg to 2 kg\n> 2 kg to 2.5 kg\n> 2.5 kg to 3 kg\n> 3 kg to 3.5 kg\n> 3.5 kg to 4 kg\n> 4 kg to 5 kg",
+     "cmc": "85 µg\n88 µg\n0.10 mg\n0.11 mg\n0.17 mg\n0.18 mg\n0.22 mg\n0.33 mg\n0.38 mg\n1.1 mg\n1.2 mg\n1.3 mg\n6.6 mg\n7.1 mg\n7.5 mg\n8.4 mg\n9.1 mg\n11 mg\n12 mg\n13 mg\n16 mg",
+     "method": "EURAMET cg-18 : 2015",
+     "lines": [
+      [
+       "Non-automatic weighting",
+       "",
+       "EURAMET cg-18 : 2015"
+      ],
+      [
+       "instrument",
+       "",
+       ""
+      ],
+      [
+       "50 mg to 200 mg",
+       "85 µg",
+       ""
+      ],
+      [
+       "> 200 mg to 1 g",
+       "88 µg",
+       ""
+      ],
+      [
+       "> 1 g to 2 g",
+       "0.10 mg",
+       ""
+      ],
+      [
+       "> 2 g to 10 g",
+       "0.11 mg",
+       ""
+      ],
+      [
+       "> 10 g to 20 g",
+       "0.17 mg",
+       ""
+      ],
+      [
+       "> 20 g to 50 g",
+       "0.18 mg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.22 mg",
+       ""
+      ],
+      [
+       "> 100 g to 120 g",
+       "0.33 mg",
+       ""
+      ],
+      [
+       "> 120 g to 200 g",
+       "0.38 mg",
+       ""
+      ],
+      [
+       "> 200 g to 300 g",
+       "1.1 mg",
+       ""
+      ],
+      [
+       "> 300 g to 320 g",
+       "1.2 mg",
+       ""
+      ],
+      [
+       "> 320 g to 400 g",
+       "1.3 mg",
+       ""
+      ],
+      [
+       "> 400 g to 500 g",
+       "6.6 mg",
+       ""
+      ],
+      [
+       "> 500 g to 1 kg",
+       "7.1 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 1.5 kg",
+       "7.5 mg",
+       ""
+      ],
+      [
+       "> 1.5 kg to 2 kg",
+       "8.4 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 2.5 kg",
+       "9.1 mg",
+       ""
+      ],
+      [
+       "> 2.5 kg to 3 kg",
+       "11 mg",
+       ""
+      ],
+      [
+       "> 3 kg to 3.5 kg",
+       "12 mg",
+       ""
+      ],
+      [
+       "> 3.5 kg to 4 kg",
+       "13 mg",
+       ""
+      ],
+      [
+       "> 4 kg to 5 kg",
+       "16 mg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-18 : 2015",
+       "key": "EURAMET cg-18",
+       "family": "EURAMET cg-18",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Non-automatic weighting\ninstrument\n> 5 kg to 6 kg\n> 6 kg to 8 kg\n> 8 kg to 10 kg\n> 10 kg to 12 kg\n> 12 kg to 14 kg\n> 14 kg to 16 kg\n> 16 kg to 18 kg\n> 18 kg to 20 kg\n> 20 kg to 25 kg\n> 25 kg to 30 kg\n> 30 kg to 40 kg\n> 40 kg to 50 kg\n> 50 kg to 60 kg\n> 60 kg to 150 kg\n> 150 kg to 200 kg\n> 200 kg to 300 kg\n> 300 kg to 600 kg\n> 600 kg to 1 000 kg\n> 1 000 kg to 1 500 kg\n> 1 500 kg to 2 000 kg\n> 2 000 kg to 3 000 kg",
+     "cmc": "19 mg\n69 mg\n71 mg\n73 mg\n76 mg\n79 mg\n83 mg\n84 mg\n94 mg\n0.11 g\n1.7 g\n1.9 g\n2.1 g\n7.6 g\n9.8 g\n19 g\n23 g\n49 g\n92 g\n0.10 kg\n0.76 kg",
+     "method": "EURAMET cg-18 : 2015",
+     "lines": [
+      [
+       "Non-automatic weighting",
+       "",
+       "EURAMET cg-18 : 2015"
+      ],
+      [
+       "instrument",
+       "",
+       ""
+      ],
+      [
+       "> 5 kg to 6 kg",
+       "19 mg",
+       ""
+      ],
+      [
+       "> 6 kg to 8 kg",
+       "69 mg",
+       ""
+      ],
+      [
+       "> 8 kg to 10 kg",
+       "71 mg",
+       ""
+      ],
+      [
+       "> 10 kg to 12 kg",
+       "73 mg",
+       ""
+      ],
+      [
+       "> 12 kg to 14 kg",
+       "76 mg",
+       ""
+      ],
+      [
+       "> 14 kg to 16 kg",
+       "79 mg",
+       ""
+      ],
+      [
+       "> 16 kg to 18 kg",
+       "83 mg",
+       ""
+      ],
+      [
+       "> 18 kg to 20 kg",
+       "84 mg",
+       ""
+      ],
+      [
+       "> 20 kg to 25 kg",
+       "94 mg",
+       ""
+      ],
+      [
+       "> 25 kg to 30 kg",
+       "0.11 g",
+       ""
+      ],
+      [
+       "> 30 kg to 40 kg",
+       "1.7 g",
+       ""
+      ],
+      [
+       "> 40 kg to 50 kg",
+       "1.9 g",
+       ""
+      ],
+      [
+       "> 50 kg to 60 kg",
+       "2.1 g",
+       ""
+      ],
+      [
+       "> 60 kg to 150 kg",
+       "7.6 g",
+       ""
+      ],
+      [
+       "> 150 kg to 200 kg",
+       "9.8 g",
+       ""
+      ],
+      [
+       "> 200 kg to 300 kg",
+       "19 g",
+       ""
+      ],
+      [
+       "> 300 kg to 600 kg",
+       "23 g",
+       ""
+      ],
+      [
+       "> 600 kg to 1 000 kg",
+       "49 g",
+       ""
+      ],
+      [
+       "> 1 000 kg to 1 500 kg",
+       "92 g",
+       ""
+      ],
+      [
+       "> 1 500 kg to 2 000 kg",
+       "0.10 kg",
+       ""
+      ],
+      [
+       "> 2 000 kg to 3 000 kg",
+       "0.76 kg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-18 : 2015",
+       "key": "EURAMET cg-18",
+       "family": "EURAMET cg-18",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Crane scale\n1 kg to 9 kg\n> 9 kg to 50 kg\n> 50 kg to 300 kg\n> 300 kg to 500 kg\n> 500 kg to 700 kg\n> 700 kg to 800 kg\n> 800 kg to 1 000 kg\n> 1 000 kg to 2 000 kg\n> 1 000 kg to 3 000 kg",
+     "cmc": "4.1 g\n16 g\n60 g\n83 g\n84 g\n85 g\n86 g\n0.42 kg\n0.89 kg",
+     "method": "Based on\nEURAMET cg-18 : 2015",
+     "lines": [
+      [
+       "Crane scale",
+       "",
+       "Based on"
+      ],
+      [
+       "1 kg to 9 kg",
+       "4.1 g",
+       "EURAMET cg-18 : 2015"
+      ],
+      [
+       "> 9 kg to 50 kg",
+       "16 g",
+       ""
+      ],
+      [
+       "> 50 kg to 300 kg",
+       "60 g",
+       ""
+      ],
+      [
+       "> 300 kg to 500 kg",
+       "83 g",
+       ""
+      ],
+      [
+       "> 500 kg to 700 kg",
+       "84 g",
+       ""
+      ],
+      [
+       "> 700 kg to 800 kg",
+       "85 g",
+       ""
+      ],
+      [
+       "> 800 kg to 1 000 kg",
+       "86 g",
+       ""
+      ],
+      [
+       "> 1 000 kg to 2 000 kg",
+       "0.42 kg",
+       ""
+      ],
+      [
+       "> 1 000 kg to 3 000 kg",
+       "0.89 kg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-18 : 2015",
+       "key": "EURAMET cg-18",
+       "family": "EURAMET cg-18",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "OIML R111-1",
+     "family": "OIML R111",
+     "role": "หลัก"
+    },
+    {
+     "key": "EURAMET cg-18",
+     "family": "EURAMET cg-18",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

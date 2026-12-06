@@ -1,0 +1,466 @@
+{
+ "id": 40,
+ "type": "calibration",
+ "accreditation_no": "0393",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_035/EF1C1muCi9-date_time20260921_010912.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_035/EF1C1muCi9-date_time20260921_010912.pdf",
+  "sha256": "3649b71c33f29280dd38ea54e4dd25eb0ab583440c6f3e574d9bb41034d1f620",
+  "bytes": 191747
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0038",
+  "accreditation_no": "0393",
+  "issue_no": "5",
+  "valid_from": "21 สิงหาคม พ.ศ. 2569",
+  "valid_to": "30 พฤษภาคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.ความชื้น (1. Humidity) 2.ปริมาตร (2. Volume)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Thermo-hygrometer\nTemperature\n11 °C to 35 °C\nRelative humidity\n@ 25 °C\n15 % to 85 %\nVolumetric Flask\n5 mL\n10 mL\n20 mL\n25 mL\n50 mL\n100 mL\n200 mL\n250 mL\n500 mL\n1 000 mL",
+     "cmc": "0.30 °C\n2.0 %\n0.006 0 mL\n0.006 1 mL\n0.006 5 mL\n0.006 6 mL\n0.010 mL\n0.018 mL\n0.029 mL\n0.040 mL\n0.071 mL\n0.13 mL",
+     "method": "Comparison with\ntemperature standard\nrelative humidity standard\nBased on ASTM E542-01\n(Reapproved 2021)",
+     "lines": [
+      [
+       "Thermo-hygrometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Temperature",
+       "",
+       "temperature standard"
+      ],
+      [
+       "11 °C to 35 °C",
+       "0.30 °C",
+       "relative humidity standard"
+      ],
+      [
+       "Relative humidity",
+       "",
+       ""
+      ],
+      [
+       "@ 25 °C",
+       "",
+       ""
+      ],
+      [
+       "15 % to 85 %",
+       "2.0 %",
+       ""
+      ],
+      [
+       "Volumetric Flask",
+       "",
+       "Based on ASTM E542-01"
+      ],
+      [
+       "5 mL",
+       "0.006 0 mL",
+       "(Reapproved 2021)"
+      ],
+      [
+       "10 mL",
+       "0.006 1 mL",
+       ""
+      ],
+      [
+       "20 mL",
+       "0.006 5 mL",
+       ""
+      ],
+      [
+       "25 mL",
+       "0.006 6 mL",
+       ""
+      ],
+      [
+       "50 mL",
+       "0.010 mL",
+       ""
+      ],
+      [
+       "100 mL",
+       "0.018 mL",
+       ""
+      ],
+      [
+       "200 mL",
+       "0.029 mL",
+       ""
+      ],
+      [
+       "250 mL",
+       "0.040 mL",
+       ""
+      ],
+      [
+       "500 mL",
+       "0.071 mL",
+       ""
+      ],
+      [
+       "1 000 mL",
+       "0.13 mL",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM E542-01\n(Reapproved 2021)",
+       "key": "ASTM E542",
+       "family": "ASTM E542",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E542",
+     "family": "ASTM E542",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "3.ความดัน (3. Pressure)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Pressure measuring instrument\nPressure transmitter with\nelectrical output\nGauge pressure (Pe)\n0 kPa to 1 000 kPa",
+     "cmc": "2.0 kPa",
+     "method": "Based on DKD-R 6-1\nedition 3/2014\nPressure medium : Air",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "Based on DKD-R 6-1"
+      ],
+      [
+       "Pressure transmitter with",
+       "",
+       "edition 3/2014"
+      ],
+      [
+       "electrical output",
+       "",
+       "Pressure medium : Air"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "0 kPa to 1 000 kPa",
+       "2.0 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1\nedition 3",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1.มวล (1. Mass)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Electronic Balance\n1 mg to 5 mg\n> 5 mg to 10 mg\n> 10 mg to 100 mg\n> 100 mg to 1 g\n> 1 g to 5 g\n> 5 g to 10 g\n> 10 g to 20 g\n> 20 g to 30 g\n> 30 g to 50 g\n> 50 g to 100 g\n> 100 g to 200 g\n> 200 g to 600 g\n> 600 g to 1 kg\n> 1 kg to 2 kg\n> 2 kg to 5 kg\n> 5 kg to 10 kg\n> 10 kg to 30 kg\n> 30 kg to 100 kg\n> 100 kg to 130 kg",
+     "cmc": "3.3 µg\n4.2 µg\n8.0 µg\n16 µg\n27 µg\n33 µg\n47 µg\n62 µg\n89 µg\n0.15 mg\n0.28 mg\n1.6 mg\n8.6 mg\n9.6 mg\n15 mg\n48 mg\n1.7 g\n4.1 g\n17 g",
+     "method": "Based on\nUKAS LAB 14 : 2019",
+     "lines": [
+      [
+       "Electronic Balance",
+       "",
+       "Based on"
+      ],
+      [
+       "1 mg to 5 mg",
+       "3.3 µg",
+       "UKAS LAB 14 : 2019"
+      ],
+      [
+       "> 5 mg to 10 mg",
+       "4.2 µg",
+       ""
+      ],
+      [
+       "> 10 mg to 100 mg",
+       "8.0 µg",
+       ""
+      ],
+      [
+       "> 100 mg to 1 g",
+       "16 µg",
+       ""
+      ],
+      [
+       "> 1 g to 5 g",
+       "27 µg",
+       ""
+      ],
+      [
+       "> 5 g to 10 g",
+       "33 µg",
+       ""
+      ],
+      [
+       "> 10 g to 20 g",
+       "47 µg",
+       ""
+      ],
+      [
+       "> 20 g to 30 g",
+       "62 µg",
+       ""
+      ],
+      [
+       "> 30 g to 50 g",
+       "89 µg",
+       ""
+      ],
+      [
+       "> 50 g to 100 g",
+       "0.15 mg",
+       ""
+      ],
+      [
+       "> 100 g to 200 g",
+       "0.28 mg",
+       ""
+      ],
+      [
+       "> 200 g to 600 g",
+       "1.6 mg",
+       ""
+      ],
+      [
+       "> 600 g to 1 kg",
+       "8.6 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "9.6 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 5 kg",
+       "15 mg",
+       ""
+      ],
+      [
+       "> 5 kg to 10 kg",
+       "48 mg",
+       ""
+      ],
+      [
+       "> 10 kg to 30 kg",
+       "1.7 g",
+       ""
+      ],
+      [
+       "> 30 kg to 100 kg",
+       "4.1 g",
+       ""
+      ],
+      [
+       "> 100 kg to 130 kg",
+       "17 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "UKAS LAB 14 : 2019",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2.อุณหภูมิ (2.Temperature)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Temperature indicator with\nsensor\nResistance thermometer\n-30 •C to 50 •C\n> 50 •C to 345 •C\nThermocouple type T\n-40 •C to 35 •C\n> 35 •C to 200 •C\n> 200 •C to 345 •C\nAutoclave\n110 •C to 125 •C\nTemperature controlled\nenclosure\n11 •C to 35 •C\n> 35 •C to 50 •C\n> 50 •C to 200 •C",
+     "cmc": "0.090•C\n0.27 •C\n0.64 •C\n0.65 •C\n0.68 •C\n0.75 •C\n0.38 •C\n0.50 •C\n0.88 •C",
+     "method": "Comparison with standard\nthermometer\nBS 2646-1 : 2021\nTLAS G-20",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with standard"
+      ],
+      [
+       "sensor",
+       "",
+       "thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-30 •C to 50 •C",
+       "0.090•C",
+       ""
+      ],
+      [
+       "> 50 •C to 345 •C",
+       "0.27 •C",
+       ""
+      ],
+      [
+       "Thermocouple type T",
+       "",
+       ""
+      ],
+      [
+       "-40 •C to 35 •C",
+       "0.64 •C",
+       ""
+      ],
+      [
+       "> 35 •C to 200 •C",
+       "0.65 •C",
+       ""
+      ],
+      [
+       "> 200 •C to 345 •C",
+       "0.68 •C",
+       ""
+      ],
+      [
+       "Autoclave",
+       "",
+       "BS 2646-1 : 2021"
+      ],
+      [
+       "110 •C to 125 •C",
+       "0.75 •C",
+       ""
+      ],
+      [
+       "Temperature controlled",
+       "",
+       "TLAS G-20"
+      ],
+      [
+       "enclosure",
+       "",
+       ""
+      ],
+      [
+       "11 •C to 35 •C",
+       "0.38 •C",
+       ""
+      ],
+      [
+       "> 35 •C to 50 •C",
+       "0.50 •C",
+       ""
+      ],
+      [
+       "> 50 •C to 200 •C",
+       "0.88 •C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "BS 2646-1 : 2021",
+       "key": "BS 2646-1",
+       "family": "BS 2646",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TLAS G-20",
+       "key": "TLAS G-20",
+       "family": "TLAS G-20",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with standard\nthermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS 2646-1",
+     "family": "BS 2646",
+     "role": "หลัก"
+    },
+    {
+     "key": "TLAS G-20",
+     "family": "TLAS G-20",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

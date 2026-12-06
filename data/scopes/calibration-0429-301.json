@@ -1,0 +1,85 @@
+{
+ "id": 301,
+ "type": "calibration",
+ "accreditation_no": "0429",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-419/3ECLIMoRDj-date_time20260522_110551.pdf/Calibration 0429 Issue no 1.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-67-419/3ECLIMoRDj-date_time20260522_110551.pdf/Calibration 0429 Issue no 1.pdf",
+  "sha256": "23776330a1ce1031073b6502bf5760111ca74c9d95aa3091db6ab58d0ad2b9c8",
+  "bytes": 129780
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0208",
+  "accreditation_no": "0429",
+  "issue_no": "1",
+  "valid_from": "21 มิถุนายน พ.ศ. 2565",
+  "valid_to": "20 มิถุนายน พ.ศ. 2570",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "* ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "เครื่องมือแพทย์ (Medical device)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Pressure indicator of\nnon-invasive automated\nsphygmomanometer\nGauge pressure (Pe)\n0 mmHg to 300 mmHg",
+     "cmc": "0.90 mmHg",
+     "method": "DKD-R 6-1",
+     "lines": [
+      [
+       "Pressure indicator of",
+       "",
+       "DKD-R 6-1"
+      ],
+      [
+       "non-invasive automated",
+       "",
+       ""
+      ],
+      [
+       "sphygmomanometer",
+       "",
+       ""
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "0 mmHg to 300 mmHg",
+       "0.90 mmHg",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

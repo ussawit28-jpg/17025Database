@@ -1,0 +1,75 @@
+{
+ "id": 19,
+ "type": "testing",
+ "accreditation_no": "0335",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-023/4gdkhU5VkB-date_time20240711_010720.pdf/ขอบข่าย ทดสอบ 0335.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-023/4gdkhU5VkB-date_time20240711_010720.pdf/ขอบข่าย ทดสอบ 0335.pdf",
+  "sha256": "c23dd6625dc833e836c72fff363fc6dd78e096bb75add337708d8c9467c0eef6",
+  "bytes": 79237
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0020",
+  "accreditation_no": "0335",
+  "issue_no": "1",
+  "valid_from": "16 สิงหาคม พ.ศ. 2564",
+  "valid_to": "15 สิงหาคม พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "แก๊สไนโตรเจน (nitrogen gas)\nแก๊สไฮโดรเจน (hydrogen gas)\nแก๊สฮีเลียม (helium gas)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- แก๊สคาร์บอนมอนอกไซด์\n(carbon monoxide)\n0.5 mole ppm to 20.0 mole ppm\n- แก๊สคาร์บอนไดออกไซด์\n(carbon dioxide)\n0.5 mole ppm to 20.0 mole ppm",
+     "method": "- B0-W-LC-30 based on\nASTM D2504-88\n(reapproved 2015)\n- B0-W-LC-30 based on\nASTM D2505-88\n(reapproved 2015)",
+     "standards": [
+      {
+       "raw": "B0-W-LC-30",
+       "key": "IN-HOUSE B0-W-LC-30",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D2504-88\n(reapproved 2015)",
+       "key": "ASTM D2504",
+       "family": "ASTM D2504",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ASTM D2505-88\n(reapproved 2015)",
+       "key": "ASTM D2505",
+       "family": "ASTM D2505",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE B0-W-LC-30",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D2504",
+     "family": "ASTM D2504",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM D2505",
+     "family": "ASTM D2505",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

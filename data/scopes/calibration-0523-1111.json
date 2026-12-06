@@ -1,0 +1,110 @@
+{
+ "id": 1111,
+ "type": "calibration",
+ "accreditation_no": "0523",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-268/dM7ymnjZm4-date_time20260314_080356..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-68-268/dM7ymnjZm4-date_time20260314_080356..pdf",
+  "sha256": "f047f69f81ab8089f57f385f9e923d4eb2e0d829f5a662fbc9210797d93b2084",
+  "bytes": 151274
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "26-LB0024",
+  "accreditation_no": "0523",
+  "issue_no": "1",
+  "valid_from": "23 กุมภาพันธ์ พ.ศ. 2569",
+  "valid_to": "22 กุมภาพันธ์ พ.ศ. 2574",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "เครื่องมือแพทย์ (Medical devices)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Volumetric infusion pump\nFlow rate\n10 ml/h to 200 ml/h",
+     "cmc": "3.0 %",
+     "method": "SMM 03-1: 2024",
+     "lines": [
+      [
+       "Volumetric infusion pump",
+       "",
+       "SMM 03-1: 2024"
+      ],
+      [
+       "Flow rate",
+       "",
+       ""
+      ],
+      [
+       "10 ml/h to 200 ml/h",
+       "3.0 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "SMM 03-1: 2024",
+       "key": "SMM 03-1",
+       "family": "SMM 03-1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Volumetric infusion pump\nFlow rate\n10 ml/h to 200 ml/h",
+     "cmc": "3.0 %",
+     "method": "SMM 03-1: 2024",
+     "lines": [
+      [
+       "Volumetric infusion pump",
+       "",
+       "SMM 03-1: 2024"
+      ],
+      [
+       "Flow rate",
+       "",
+       ""
+      ],
+      [
+       "10 ml/h to 200 ml/h",
+       "3.0 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "SMM 03-1: 2024",
+       "key": "SMM 03-1",
+       "family": "SMM 03-1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "SMM 03-1",
+     "family": "SMM 03-1",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

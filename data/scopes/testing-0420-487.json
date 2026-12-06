@@ -1,0 +1,89 @@
+{
+ "id": 487,
+ "type": "testing",
+ "accreditation_no": "0420",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_198/hLnmxkTRgH-date_time20230912_020944.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_198/hLnmxkTRgH-date_time20230912_020944.pdf",
+  "sha256": "7e1ee2cfb5806dc8dfd6529b1963f3321b5fe99d99bb1ce704c3f6d0aec3f50c",
+  "bytes": 84853
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0082",
+  "accreditation_no": "0420",
+  "issue_no": "2",
+  "valid_from": "21 สิงหาคม พ.ศ. 2566",
+  "valid_to": "14 สิงหาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเลียม (Petroleum field)",
+   "product": "1. น้ำมันดีเซลพื้นฐาน\nและน้ำมันดีเซล\n(base fuel for diesel and diesel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Density\n0.8100 g/mL – 0.8700 g/mL",
+     "method": "- ASTM D4052-22",
+     "standards": [
+      {
+       "raw": "ASTM D4052-22",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Flash point\n50.0 °C to 120.0 °C",
+     "method": "- ASTM D93-20 (Procedure A)",
+     "standards": [
+      {
+       "raw": "ASTM D93-20",
+       "key": "ASTM D93",
+       "family": "ASTM D93",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Kinematic viscosity at 40 °C\n2.007 mm2/s to 4.160 mm2/s\n(2.007 cSt to 4.160 cSt)",
+     "method": "- ASTM D445-21",
+     "standards": [
+      {
+       "raw": "ASTM D445-21",
+       "key": "ASTM D445",
+       "family": "ASTM D445",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D93",
+     "family": "ASTM D93",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D445",
+     "family": "ASTM D445",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

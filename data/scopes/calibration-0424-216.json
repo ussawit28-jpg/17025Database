@@ -1,0 +1,201 @@
+{
+ "id": 216,
+ "type": "calibration",
+ "accreditation_no": "0424",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_257/ChZ3HEBJDv-date_time20260304_080342.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_257/ChZ3HEBJDv-date_time20260304_080342.pdf",
+  "sha256": "335bf636737bc6f21574b19e311d2c3e4d090c352212a069cb8788ae29426aae",
+  "bytes": 162346
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0162",
+  "accreditation_no": "0424",
+  "issue_no": "3",
+  "valid_from": "22 มกราคม พ.ศ. 2569",
+  "valid_to": "20 เมษายน พ.ศ. 2570",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "การไหล (Flow)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Flow meter\nMass of fluid passed (Water)\n500 kg\n(at flow rate 35 kg/min to\n300 kg/min)\n1 000 kg\n(at flow rate 40 kg/min to\n650 kg/min)\n6 600 kg\n(at flow rate 300 kg/min to\n3 000 kg/min)\n9 900 kg\n(at flow rate 2 000 kg/min to\n6 000 kg/min)",
+     "cmc": "0.076 %\n0.055 %\n0.076 %\n0.055 %",
+     "method": "Based on\nAPI chapter 4.5 (2016),\nAPI chapter 4.8 (2021), and\nAPI chapter 5.6 (2021)",
+     "lines": [
+      [
+       "Flow meter",
+       "",
+       "Based on"
+      ],
+      [
+       "Mass of fluid passed (Water)",
+       "",
+       "API chapter 4.5 (2016),"
+      ],
+      [
+       "500 kg",
+       "",
+       "API chapter 4.8 (2021), and"
+      ],
+      [
+       "(at flow rate 35 kg/min to",
+       "0.076 %",
+       "API chapter 5.6 (2021)"
+      ],
+      [
+       "300 kg/min)",
+       "",
+       ""
+      ],
+      [
+       "1 000 kg",
+       "0.055 %",
+       ""
+      ],
+      [
+       "(at flow rate 40 kg/min to",
+       "",
+       ""
+      ],
+      [
+       "650 kg/min)",
+       "",
+       ""
+      ],
+      [
+       "6 600 kg",
+       "0.076 %",
+       ""
+      ],
+      [
+       "(at flow rate 300 kg/min to",
+       "",
+       ""
+      ],
+      [
+       "3 000 kg/min)",
+       "",
+       ""
+      ],
+      [
+       "9 900 kg",
+       "0.055 %",
+       ""
+      ],
+      [
+       "(at flow rate 2 000 kg/min to",
+       "",
+       ""
+      ],
+      [
+       "6 000 kg/min)",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on\nAPI chapter 4.5 (2016),\nAPI chapter 4.8 (2021), and\nAPI chapter 5.6 (2021)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Flow meter (cont.)\nQuantity of fluid passed (Water)\n1 000 l\n(at flow rate 40 l/min to\n650 l/min)\n6 600 l\n(at flow rate 300 l/min to\n3 000 l/min)\n9 900 l\n(at flow rate 2 000 l/min to\n6 000 l/min)",
+     "cmc": "0.055 %\n0.076 %\n0.055 %",
+     "method": "Based on\nAPI chapter 4.5 (2016),\nAPI chapter 4.8 (2021), and\nAPI chapter 5.6 (2021)",
+     "lines": [
+      [
+       "Flow meter (cont.)",
+       "",
+       "Based on"
+      ],
+      [
+       "Quantity of fluid passed (Water)",
+       "",
+       "API chapter 4.5 (2016),"
+      ],
+      [
+       "1 000 l",
+       "0.055 %",
+       "API chapter 4.8 (2021), and"
+      ],
+      [
+       "(at flow rate 40 l/min to",
+       "",
+       "API chapter 5.6 (2021)"
+      ],
+      [
+       "650 l/min)",
+       "",
+       ""
+      ],
+      [
+       "6 600 l",
+       "0.076 %",
+       ""
+      ],
+      [
+       "(at flow rate 300 l/min to",
+       "",
+       ""
+      ],
+      [
+       "3 000 l/min)",
+       "",
+       ""
+      ],
+      [
+       "9 900 l",
+       "0.055 %",
+       ""
+      ],
+      [
+       "(at flow rate 2 000 l/min to",
+       "",
+       ""
+      ],
+      [
+       "6 000 l/min)",
+       "",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Based on\nAPI chapter 4.5 (2016),\nAPI chapter 4.8 (2021), and\nAPI chapter 5.6 (2021)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": 769,
+ "type": "testing",
+ "accreditation_no": "0504",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-267/fVw7IrkTiA-date_time20231107_101148..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-267/fVw7IrkTiA-date_time20231107_101148..pdf",
+  "sha256": "c1af3c519c28c1d5fe0e39568561668b35cb6a3baf4f9f946392b10c59f5c656",
+  "bytes": 87066
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0024",
+  "accreditation_no": "0504",
+  "issue_no": "2",
+  "valid_from": "30 ตุลาคม พ.ศ. 2566",
+  "valid_to": "18 ตุลาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "พื้นสังเคราะห์\n(Synthetic surface)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tensile strength\n0.3 MPa to 1.5 MPa\nLoad 50 N to 250 N",
+     "method": "- IAAF Track and Field Facilities\nManual, edition 2008,\nChapter 3, Clause 3.1.3.7 and\nP-702",
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "IAAF Track and Field Facilities\nManual, edition 2008,\nChapter 3, Clause 3.1.3.7 and\nP-702",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Elongation at break\n0% to 80%",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

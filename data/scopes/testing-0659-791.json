@@ -1,0 +1,1888 @@
+{
+ "id": 791,
+ "type": "testing",
+ "accreditation_no": "0659",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_317/ezId9RouLu-date_time20231219_091229.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_317/ezId9RouLu-date_time20231219_091229.pdf",
+  "sha256": "a404bf54e92529faa6a9b3f58777eb9764ed3f1bc42b87346323d831a7ed754e",
+  "bytes": 307819
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 27,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0058",
+  "accreditation_no": "0659",
+  "issue_no": "3",
+  "valid_from": "23 พฤศจิกายน 2566",
+  "valid_to": "22 พฤศจิกายน 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "1. คาร์บอนไดออกไซด์เหลว\n(Liquid Carbon dioxide)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Methane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.0 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Ethane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Ethylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.1 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Propane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Propylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "1. คาร์บอนไดออกไซด์เหลว (Liquid Carbon dioxide)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Isobutane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Normal butane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Isopentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Normal pentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.6 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Hexane plus\n0.15 ppm to 25.0 ppm v/v\n(0.16 ppm mole to 25.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Acetylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Acetaldehyde\n0.1 ppm to 5.0 ppm v/v\n(0.1 ppm mole to 5.2 ppm mole)",
+     "method": "- WI-LAB05 based on International\nSociety of Beverage\nTechnologists, 2021,\nprocedure 11.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB05 based on International\nSociety of Beverage\nTechnologists, 2021,\nprocedure 11.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Benzene\n5.0 ppb to 50.0 ppb v/v\n(5.4 ppb mole to 53.6 ppb mole)",
+     "method": "- WI-LAB03 & WI-LAB07 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 12.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB03 & WI-LAB07 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 12.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Hydrogen sulfide\n0.05 ppm to 1.0 ppm v/v\n(0.05 ppm mole to 1.0 ppm mole)",
+     "method": "- WI-LAB04 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 13.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB04 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 13.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Carbonyl sulfide\n0.05 ppm to 1.0 ppm v/v\n(0.05 ppm mole to 1.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Dimethyl disulfide\n0.05 ppm to 1.0 ppm v/v\n(0.06 ppm mole to 1.1 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Oxygen\n0.7 ppm to 5.0 ppm v/v\n(0.7 ppm mole to 5.0 ppm mole)",
+     "method": "- WI-LAB06 bases on\nASTM D8098-17",
+     "standards": [
+      {
+       "raw": "WI-LAB06",
+       "key": "IN-HOUSE WI-LAB06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D8098-17",
+       "key": "ASTM D8098",
+       "family": "ASTM D8098",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Nitrogen\n1.0 ppm to 9.0 ppm v/v\n(1.0 ppm mole to 9.0 ppm mole)",
+     "method": "- WI-LAB06 bases on\nASTM D8098-17",
+     "standards": [
+      {
+       "raw": "WI-LAB06",
+       "key": "IN-HOUSE WI-LAB06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D8098-17",
+       "key": "ASTM D8098",
+       "family": "ASTM D8098",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Carbon monoxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-LAB06",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D8098",
+     "family": "ASTM D8098",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "2. ก๊าซคาร์บอนไดออกไซด์\n(Gaseous Carbon dioxide)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Methane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.0 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Ethane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Ethylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.1 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Propane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "2. ก๊าซคาร์บอนไดออกไซด์ (Gaseous Carbon dioxide)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Propylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Isobutane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Normal butane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Isopentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Normal pentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.6 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Hexane plus\n0.15 ppm to 25.0 ppm v/v\n(0.16 ppm mole to 25.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Acetylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm\nmole)",
+     "method": "- WI-LAB08 based on International\nSociety of Beverage\nTechnologists, 2021,\nprocedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on International\nSociety of Beverage\nTechnologists, 2021,\nprocedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Acetaldehyde\n0.1 ppm to 5.0 ppm v/v\n(0.1 ppm mole to 5.2 ppm mole)",
+     "method": "- WI-LAB05 based on International\nSociety of Beverage\nTechnologists, 2021,\nprocedure 11.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB05 based on International\nSociety of Beverage\nTechnologists, 2021,\nprocedure 11.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Benzene\n5.0 ppb to 50.0 ppb v/v\n(5.4 ppb mole to 53.6 ppb mole)",
+     "method": "- WI-LAB03 & WI-LAB07 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 12.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB03 & WI-LAB07 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 12.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Hydrogen sulfide\n0.05 ppm to 1.0 ppm v/v\n(0.05 ppm mole to 1.0 ppm mole)",
+     "method": "- WI-LAB04 based on International\nSociety of Beverage\nTechnologists, 2021,\nprocedure 13.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB04 based on International\nSociety of Beverage\nTechnologists, 2021,\nprocedure 13.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Carbonyl sulfide\n0.05 ppm to 1.0 ppm v/v\n(0.05 ppm mole to 1.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Dimethyl disulfide\n0.05 ppm to 1.0 ppm v/v\n(0.06 ppm mole to 1.1 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Oxygen\n0.7 ppm to 5.0 ppm v/v\n(0.7 ppm mole to 5.0 ppm mole)",
+     "method": "- WI-LAB06 bases on\nASTM D8098-17",
+     "standards": [
+      {
+       "raw": "WI-LAB06",
+       "key": "IN-HOUSE WI-LAB06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D8098-17",
+       "key": "ASTM D8098",
+       "family": "ASTM D8098",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Nitrogen\n1.0 ppm to 9.0 ppm v/v\n(1.0 ppm mole to 9.0 ppm mole)",
+     "method": "- WI-LAB06 bases on\nASTM D8098-17",
+     "standards": [
+      {
+       "raw": "WI-LAB06",
+       "key": "IN-HOUSE WI-LAB06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D8098-17",
+       "key": "ASTM D8098",
+       "family": "ASTM D8098",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Carbon monoxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-LAB06",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D8098",
+     "family": "ASTM D8098",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "3. ก๊าซคาร์บอนมอนอกไซด์\n(Gaseous Carbon monoxide)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- Methane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.0 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Ethane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Ethylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.1 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Propane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "3. ก๊าซคาร์บอนมอนอกไซด์ (Gaseous Carbon monoxide)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Propylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Isobutane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Normal butane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Isopentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Normal pentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.6 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Hexane plus\n0.15 ppm to 25.0 ppm v/v\n(0.16 ppm mole to 25.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Acetylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Hydrogen sulfide\n0.05 ppm to 1.0 ppm v/v\n(0.05 ppm mole to 1.0 ppm mole)",
+     "method": "- WI-LAB04 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 13.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB04 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 13.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Carbonyl sulfide\n0.05 ppm to 1.0 ppm v/v\n(0.05 ppm mole to 1.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Dimethyl disulfide\n0.05 ppm to 1.0 ppm v/v\n(0.06 ppm mole to 1.1 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Carbon dioxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "method": "- WI-LAB06 bases on\nASTM D8098-17",
+     "standards": [
+      {
+       "raw": "WI-LAB06",
+       "key": "IN-HOUSE WI-LAB06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D8098-17",
+       "key": "ASTM D8098",
+       "family": "ASTM D8098",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Oxygen\n0.7 ppm to 5.0 ppm v/v\n(0.7 ppm mole to 5.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Nitrogen\n1.0 ppm to 9.0 ppm v/v\n(1.0 ppm mole to 9.0 ppm mole)",
+     "method": "- WI-LAB06 bases on\nASTM D8098-17",
+     "standards": [
+      {
+       "raw": "WI-LAB06",
+       "key": "IN-HOUSE WI-LAB06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D8098-17",
+       "key": "ASTM D8098",
+       "family": "ASTM D8098",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-LAB06",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D8098",
+     "family": "ASTM D8098",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "4. ก๊าซออกซิเจน\n(Gaseous Oxygen)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- Methane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.0 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Ethane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Ethylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.1 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Propane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Propylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "4. ก๊าซออกซิเจน (Gaseous Oxygen)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- Isobutane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Normal butane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Isopentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Normal pentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.6 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Hexane plus\n0.15 ppm to 25.0 ppm v/v\n(0.16 ppm mole to 25.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Acetylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Carbon dioxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "method": "- WI-LAB06 bases on\nASTM D8098-17",
+     "standards": [
+      {
+       "raw": "WI-LAB06",
+       "key": "IN-HOUSE WI-LAB06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D8098-17",
+       "key": "ASTM D8098",
+       "family": "ASTM D8098",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Nitrogen\n1.0 ppm to 9.0 ppm v/v\n(1.0 ppm mole to 9.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Carbon monoxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-LAB06",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D8098",
+     "family": "ASTM D8098",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "5. ออกซิเจนเหลว\n(Liquid Oxygen)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- Methane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.0 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Ethane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Ethylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.1 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "5. ออกซิเจนเหลว (Liquid Oxygen)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- Propane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Propylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Isobutane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Normal butane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Isopentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 13,
+     "parameter": "- Normal pentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.6 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- Hexane plus\n0.15 ppm to 25.0 ppm v/v\n(0.16 ppm mole to 25.0 ppm mole)",
+     "method": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- Acetylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- Carbon dioxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "method": "- WI-LAB06 bases on\nASTM D8098-17",
+     "standards": [
+      {
+       "raw": "WI-LAB06",
+       "key": "IN-HOUSE WI-LAB06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D8098-17",
+       "key": "ASTM D8098",
+       "family": "ASTM D8098",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- Nitrogen\n1.0 ppm to 9.0 ppm v/v\n(1.0 ppm mole to 9.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- Carbon monoxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-LAB06",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D8098",
+     "family": "ASTM D8098",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "6. ก๊าซไนโตรเจน\n(Gaseous Nitrogen)",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- Methane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.0 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- Ethane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "6. ก๊าซไนโตรเจน (Gaseous Nitrogen)",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "- Ethylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.1 ppm mole)",
+     "method": "- WI-LAB08 based on International\nSociety of Beverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on International\nSociety of Beverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- Propane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- Propylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- Isobutane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- Normal butane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- Isopentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- Normal pentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.6 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- Hexane plus\n0.15 ppm to 25.0 ppm v/v\n(0.16 ppm mole to 25.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- Acetylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- Carbon dioxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "method": "- WI-LAB06 bases on\nASTM D8098-17",
+     "standards": [
+      {
+       "raw": "WI-LAB06",
+       "key": "IN-HOUSE WI-LAB06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D8098-17",
+       "key": "ASTM D8098",
+       "family": "ASTM D8098",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- Oxygen\n0.7 ppm to 5.0 ppm v/v\n(0.7 ppm mole to 5.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- Carbon monoxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "method": "- WI-LAB06 bases on\nASTM D8098-17",
+     "standards": [
+      {
+       "raw": "WI-LAB06",
+       "key": "IN-HOUSE WI-LAB06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D8098-17",
+       "key": "ASTM D8098",
+       "family": "ASTM D8098",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- Hydrogen sulfide\n0.05 ppm to 1.0 ppm v/v\n(0.05 ppm mole to 1.0 ppm mole)",
+     "method": "- WI-LAB04 based on International\nSociety of Beverage\nTechnologists, 2021,\nprocedure 13.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB04 based on International\nSociety of Beverage\nTechnologists, 2021,\nprocedure 13.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- Carbonyl sulfide\n0.05 ppm to 1.0 ppm v/v\n(0.05 ppm mole to 1.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-LAB06",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D8098",
+     "family": "ASTM D8098",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "7. ไนโตรเจนเหลว\n(Liquid Nitrogen)",
+   "page": 17,
+   "rows": [
+    {
+     "page": 17,
+     "parameter": "- Methane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.0 ppm mole)",
+     "method": "- WI-LAB08 based on International\nSociety of Beverage\nTechnologists, 2021, procedure\n10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on International\nSociety of Beverage\nTechnologists, 2021, procedure\n10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- Ethane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- Ethylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.1 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "7. ไนโตรเจนเหลว (Liquid Nitrogen)",
+   "page": 18,
+   "rows": [
+    {
+     "page": 18,
+     "parameter": "- Propane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Propylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Isobutane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Normal butane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Isopentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Normal pentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.6 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Hexane plus\n0.15 ppm to 25.0 ppm v/v\n(0.16 ppm mole to 25.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Acetylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Carbon dioxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "method": "- WI-LAB06 bases on\nASTM D8098-17",
+     "standards": [
+      {
+       "raw": "WI-LAB06",
+       "key": "IN-HOUSE WI-LAB06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D8098-17",
+       "key": "ASTM D8098",
+       "family": "ASTM D8098",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Oxygen\n0.7 ppm to 5.0 ppm v/v\n(0.7 ppm mole to 5.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Carbon monoxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Hydrogen sulfide\n0.05 ppm to 1.0 ppm v/v\n(0.05 ppm mole to 1.0 ppm mole)",
+     "method": "- WI-LAB04 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 13.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB04 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 13.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Carbonyl sulfide\n0.05 ppm to 1.0 ppm v/v\n(0.05 ppm mole to 1.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-LAB06",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D8098",
+     "family": "ASTM D8098",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "8. ก๊าซอาร์กอน\n(Gaseous Argon)",
+   "page": 20,
+   "rows": [
+    {
+     "page": 20,
+     "parameter": "- Methane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.0 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Ethane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Ethylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.1 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Propane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "8. ก๊าซอาร์กอน (Gaseous Argon)",
+   "page": 21,
+   "rows": [
+    {
+     "page": 21,
+     "parameter": "- Propylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- Isobutane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- Normal butane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- Isopentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- Normal pentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.6 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- Hexane plus\n0.15 ppm to 25.0 ppm v/v\n(0.16 ppm mole to 25.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "- Acetylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "- Carbon dioxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "method": "- WI-LAB06 bases on\nASTM D8098-17",
+     "standards": [
+      {
+       "raw": "WI-LAB06",
+       "key": "IN-HOUSE WI-LAB06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D8098-17",
+       "key": "ASTM D8098",
+       "family": "ASTM D8098",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "- Oxygen\n0.7 ppm to 5.0 ppm v/v\n(0.7 ppm mole to 5.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "- Nitrogen\n1.0 ppm to 9.0 ppm v/v\n(1.0 ppm mole to 9.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "- Carbon monoxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-LAB06",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D8098",
+     "family": "ASTM D8098",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "9. อาร์กอนเหลว\n(Liquid Argon)",
+   "page": 22,
+   "rows": [
+    {
+     "page": 22,
+     "parameter": "- Methane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.0 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "- Ethane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "9. อาร์กอนเหลว ต่อ\n(Liquid Argon)",
+   "page": 23,
+   "rows": [
+    {
+     "page": 23,
+     "parameter": "- Ethylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.1 ppm mole)",
+     "method": "- WI-LAB08 based on International\nSociety of Beverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on International\nSociety of Beverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- Propane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- Propylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- Isobutane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- Normal butane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- Isopentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "- Normal pentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.6 ppm mole)",
+     "method": "- WI-LAB08 based on International\nSociety of Beverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on International\nSociety of Beverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "- Hexane plus\n0.15 ppm to 25.0 ppm v/v\n(0.16 ppm mole to 25.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "- Acetylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "- Carbon dioxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "method": "- WI-LAB06 bases on\nASTM D8098-17",
+     "standards": [
+      {
+       "raw": "WI-LAB06",
+       "key": "IN-HOUSE WI-LAB06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D8098-17",
+       "key": "ASTM D8098",
+       "family": "ASTM D8098",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "- Oxygen\n0.7 ppm to 5.0 ppm v/v\n(0.7 ppm mole to 5.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 24,
+     "parameter": "- Nitrogen\n1.0 ppm to 9.0 ppm v/v\n(1.0 ppm mole to 9.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-LAB06",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D8098",
+     "family": "ASTM D8098",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "9. อาร์กอนเหลว (Liquid Argon)",
+   "page": 25,
+   "rows": [
+    {
+     "page": 25,
+     "parameter": "- Carbon monoxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "method": "- WI-LAB06 bases on\nASTM D8098-17",
+     "standards": [
+      {
+       "raw": "WI-LAB06",
+       "key": "IN-HOUSE WI-LAB06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D8098-17",
+       "key": "ASTM D8098",
+       "family": "ASTM D8098",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-LAB06",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D8098",
+     "family": "ASTM D8098",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "10. ก๊าซไฮโดรเจน\n(Gaseous Hydrogen)",
+   "page": 25,
+   "rows": [
+    {
+     "page": 25,
+     "parameter": "- Methane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.0 ppm mole)",
+     "method": "- WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on\nInternational Society of\nBeverage Technologists, 2021,\nprocedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "- Ethane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "- Ethylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.1 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "- Propane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "- Propylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.4 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "สาขาปิโตรเคมี (Petrochemical field)",
+   "product": "10. ก๊าซไฮโดรเจน (Gaseous Hydrogen)",
+   "page": 26,
+   "rows": [
+    {
+     "page": 26,
+     "parameter": "- Isobutane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "method": "- WI-LAB08 based on International\nSociety of Beverage Technologists,\n2021, procedure 10.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB08 based on International\nSociety of Beverage Technologists,\n2021, procedure 10.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- Normal butane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.8 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- Isopentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- Normal pentane\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 26.6 ppm\nmole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- Hexane plus\n0.15 ppm to 25.0 ppm v/v\n(0.16 ppm mole to 25.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- Acetylene\n0.15 ppm to 25.0 ppm v/v\n(0.15 ppm mole to 25.2 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "- Carbon dioxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "method": "- WI-LAB06 bases on\nASTM D8098-17",
+     "standards": [
+      {
+       "raw": "WI-LAB06",
+       "key": "IN-HOUSE WI-LAB06",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D8098-17",
+       "key": "ASTM D8098",
+       "family": "ASTM D8098",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "- Oxygen\n0.7 ppm to 5.0 ppm v/v\n(0.7 ppm mole to 5.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "- Nitrogen\n1.0 ppm to 9.0 ppm v/v\n(1.0 ppm mole to 9.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "- Carbon monoxide\n0.5 ppm to 6.0 ppm v/v\n(0.5 ppm mole to 6.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "- Hydrogen sulfide\n0.05 ppm to 1.0 ppm v/v\n(0.05 ppm mole to 1.0 ppm mole)",
+     "method": "- WI-LAB04 based on International\nSociety of Beverage Technologists,\n2021, procedure 13.0",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "WI-LAB04 based on International\nSociety of Beverage Technologists,\n2021, procedure 13.0",
+       "kind": "unknown_code"
+      }
+     ]
+    },
+    {
+     "page": 27,
+     "parameter": "- Carbonyl sulfide\n0.05 ppm to 1.0 ppm v/v\n(0.05 ppm mole to 1.0 ppm mole)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-LAB06",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D8098",
+     "family": "ASTM D8098",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

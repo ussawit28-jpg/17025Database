@@ -1,0 +1,319 @@
+{
+ "id": 122,
+ "type": "calibration",
+ "accreditation_no": "0413",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_64_228/3H2LRF3dKL-date_time20211129_041131.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_64_228/3H2LRF3dKL-date_time20211129_041131.pdf",
+  "sha256": "57e08aa2e68db1087aa759fd28eec7a21d1aeb857f905158349bf21d41892cff",
+  "bytes": 195767
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0062",
+  "accreditation_no": "0413",
+  "issue_no": "1",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.มวล (1.Mass)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Electronic Balance\n1 g to 220 g\n> 220 g to 420 g\n> 420 g to 620 g\n> 620 g to 1 kg\n> 1 kg to 2 kg\n> 2 kg to 6 kg\n> 6 kg to 20 kg\n> 20 kg to 60 kg\n> 60 kg to 100 kg\n> 100 kg to 150 kg",
+     "cmc": "8.2 mg\n8.3 mg\n8.4 mg\n8.7 mg\n10 mg\n83 mg\n0.94 g\n4.4 g\n8.5 g\n9.0 g",
+     "method": "In-house method :\nCP-BAL-01 based on\nUKAS LAB 14 : 2019",
+     "lines": [
+      [
+       "Electronic Balance",
+       "",
+       "In-house method :"
+      ],
+      [
+       "1 g to 220 g",
+       "8.2 mg",
+       "CP-BAL-01 based on"
+      ],
+      [
+       "> 220 g to 420 g",
+       "8.3 mg",
+       "UKAS LAB 14 : 2019"
+      ],
+      [
+       "> 420 g to 620 g",
+       "8.4 mg",
+       ""
+      ],
+      [
+       "> 620 g to 1 kg",
+       "8.7 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "10 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 6 kg",
+       "83 mg",
+       ""
+      ],
+      [
+       "> 6 kg to 20 kg",
+       "0.94 g",
+       ""
+      ],
+      [
+       "> 20 kg to 60 kg",
+       "4.4 g",
+       ""
+      ],
+      [
+       "> 60 kg to 100 kg",
+       "8.5 g",
+       ""
+      ],
+      [
+       "> 100 kg to 150 kg",
+       "9.0 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In-house method :\nCP-BAL-01",
+       "key": "IN-HOUSE CP-BAL-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UKAS LAB 14 : 2019",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE CP-BAL-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2.มิติ (2.Dimension)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Vernier, dial anddigital caliper\n0 mm to 200 mm\n> 200 mm to 300 mm\nMicrometer caliper for external\nmeasurement\n0 mm to 25 mm",
+     "cmc": "14 µm\n16 µm\n0.90 µm",
+     "method": "In house method :\nCP-VER-01 based on\nJIS B 7507 : 2016\nIn house method :\nCP-MIC-01 based on\nJIS B 7502 : 2016",
+     "lines": [
+      [
+       "Vernier, dial anddigital caliper",
+       "",
+       "In house method :"
+      ],
+      [
+       "0 mm to 200 mm",
+       "14 µm",
+       "CP-VER-01 based on"
+      ],
+      [
+       "> 200 mm to 300 mm",
+       "16 µm",
+       "JIS B 7507 : 2016"
+      ],
+      [
+       "Micrometer caliper for external",
+       "",
+       "In house method :"
+      ],
+      [
+       "measurement",
+       "",
+       "CP-MIC-01 based on"
+      ],
+      [
+       "0 mm to 25 mm",
+       "0.90 µm",
+       "JIS B 7502 : 2016"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In house method :\nCP-VER-01",
+       "key": "IN-HOUSE CP-VER-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7507 : 2016",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "In house method :\nCP-MIC-01",
+       "key": "IN-HOUSE CP-MIC-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7502 : 2016",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE CP-VER-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE CP-MIC-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "มวล (Mass)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Electronic Balance\n1 g to 220 g\n> 220 g to 420 g\n> 420 g to 620 g\n> 620 g to 1 kg\n> 1 kg to 2 kg\n> 2 kg to 6 kg\n> 6 kg to 20 kg\n> 20 kg to 60 kg\n> 60 kg to 100 kg\n> 100 kg to 150 kg",
+     "cmc": "8.2 mg\n8.3 mg\n8.4 mg\n8.7 mg\n10 mg\n83 mg\n0.94 g\n4.4 g\n8.5 g\n9.0 g",
+     "method": "In-house method :\nCP-BAL-01 based on\nUKAS LAB 14 : 2019",
+     "lines": [
+      [
+       "Electronic Balance",
+       "",
+       "In-house method :"
+      ],
+      [
+       "1 g to 220 g",
+       "8.2 mg",
+       "CP-BAL-01 based on"
+      ],
+      [
+       "> 220 g to 420 g",
+       "8.3 mg",
+       "UKAS LAB 14 : 2019"
+      ],
+      [
+       "> 420 g to 620 g",
+       "8.4 mg",
+       ""
+      ],
+      [
+       "> 620 g to 1 kg",
+       "8.7 mg",
+       ""
+      ],
+      [
+       "> 1 kg to 2 kg",
+       "10 mg",
+       ""
+      ],
+      [
+       "> 2 kg to 6 kg",
+       "83 mg",
+       ""
+      ],
+      [
+       "> 6 kg to 20 kg",
+       "0.94 g",
+       ""
+      ],
+      [
+       "> 20 kg to 60 kg",
+       "4.4 g",
+       ""
+      ],
+      [
+       "> 60 kg to 100 kg",
+       "8.5 g",
+       ""
+      ],
+      [
+       "> 100 kg to 150 kg",
+       "9.0 g",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "In-house method :\nCP-BAL-01",
+       "key": "IN-HOUSE CP-BAL-01",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "UKAS LAB 14 : 2019",
+       "key": "UKAS LAB 14",
+       "family": "UKAS LAB 14",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE CP-BAL-01",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "UKAS LAB 14",
+     "family": "UKAS LAB 14",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

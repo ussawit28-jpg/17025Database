@@ -1,0 +1,122 @@
+{
+ "id": 650,
+ "type": "testing",
+ "accreditation_no": "0327",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_130/Rrmo8qD5Ay-date_time20240214_040223.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_130/Rrmo8qD5Ay-date_time20240214_040223.pdf",
+  "sha256": "937029c5df796aa7ea93e35a6175654a55906380a7f6cf7f99e1418a76f44fcd",
+  "bytes": 228167
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0219",
+  "accreditation_no": "0327",
+  "issue_no": "3",
+  "valid_from": "17 สิงหาคม พ.ศ. 2566",
+  "valid_to": "16 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ชิ้นงานปูนทนไฟ\n(Refractory Product)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การทดสอบกำลังอัดของปูนทนไฟ\n(Cold Crushing Strength)",
+     "method": "- WI: WI-LB-001 based on\nASTM C 133-97\n(Reapproved 2015)",
+     "standards": [
+      {
+       "raw": "WI-LB-001",
+       "key": "IN-HOUSE WI-LB-001",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 133-97\n(Reapproved 2015)",
+       "key": "ASTM C133",
+       "family": "ASTM C133",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การทดสอบความหนาแน่นของปูน\nทนไฟ\n(Bulk Density)",
+     "method": "- WI: WI-LB-002 based on\nASTM C134-95\n(Reapproved 2016)",
+     "standards": [
+      {
+       "raw": "WI-LB-002",
+       "key": "IN-HOUSE WI-LB-002",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C134-95\n(Reapproved 2016)",
+       "key": "ASTM C134",
+       "family": "ASTM C134",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การทดสอบการเปลี่ยนแปลงทางยาว\nโดยการเผาซ้ำ\n(Permanent Linear Change)",
+     "method": "- WI: WI-LB-003 based on\nASTM C113-14\n(Reapproved 2019)",
+     "standards": [
+      {
+       "raw": "WI-LB-003",
+       "key": "IN-HOUSE WI-LB-003",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C113-14\n(Reapproved 2019)",
+       "key": "ASTM C113",
+       "family": "ASTM C113",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IN-HOUSE WI-LB-001",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C133",
+     "family": "ASTM C133",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE WI-LB-002",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C134",
+     "family": "ASTM C134",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IN-HOUSE WI-LB-003",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C113",
+     "family": "ASTM C113",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

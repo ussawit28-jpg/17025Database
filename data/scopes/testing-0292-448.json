@@ -1,0 +1,227 @@
+{
+ "id": 448,
+ "type": "testing",
+ "accreditation_no": "0292",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-64-019/GHGAgsMrwd-date_time20260519_010556..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-64-019/GHGAgsMrwd-date_time20260519_010556..pdf",
+  "sha256": "8e3afb1633217c5d50cfabd0d4dfccf8fb66bf559427af4bcfda8cee9e6eff2a",
+  "bytes": 132455
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0048",
+  "accreditation_no": "0292",
+  "issue_no": "3",
+  "valid_from": "13 ธันวาคม พ.ศ. 2565",
+  "valid_to": "12 ธันวาคม พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำ\n(water)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Heavy metals\n• Cadmium (Cd)\n0.025 mg/L to 1.00 mg/L\n• Chromium (Cr)\n0.025 mg/L to 1.00 mg/L\n• Copper (Cu)\n0.025 mg/L to 1.00 mg/L\n• Lead (Pb)\n0.025 mg/L to 1.00 mg/L\n• Manganese (Mn)\n0.025 mg/L to 1.00 mg/L\n• Nickel (Ni)\n0.025 mg/L to 1.00 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 3120 B and part 3030 E",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 3120 B a",
+       "key": "APHA 3120BA",
+       "family": "APHA 3120",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 3120BA",
+     "family": "APHA 3120",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "2. น้ำเสีย\n(wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Total dissolved solids (TDS)\n40 mg/L to 3 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 C\n- T4 based on\n• Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition 2017, part 2540 C\n(dried at 103-105 o C)\n- ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม เรื่อง กำหนดมาตรฐาน\nควบคุมการระบายน้ำทิ้งจากอาคาร\nบางประเภทและบางขนาด\nลงวันที่ 7 พฤศจิกายน 2548",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 C | Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition 2017, part 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "T4 based on",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศกระทรวงทรัพยากรธรรมชาติ\nและสิ่งแวดล้อม เรื่อง กำหนดมาตรฐาน\nควบคุมการระบายน้ำทิ้งจากอาคาร\nบางประเภทและบางขนาด\nลงวันที่ 7 พฤศจิกายน 2548",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "2. น้ำเสีย (wastewater)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Total suspended solids (TSS)\n10 mg/L to 2 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Chemical oxygen demand (COD)\n40 mg/L to 2 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 5220 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 5220 C",
+       "key": "APHA 5220C",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Biochemical oxygen demand\n(BOD)\n10 mg/L to 200 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-O C and 5210 B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-O C",
+       "key": "APHA 4500OC",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- pH\n4.0 – 10.0\n- Heavy metals\n• Cadmium (Cd)\n0.025 mg/L to 1.00 mg/L\n• Chromium (Cr)\n0.025 mg/L to 1.00 mg/L\n• Copper (Cu)\n0.025 mg/L to 1.00 mg/L\n• Lead (Pb)\n0.025 mg/L to 1.00 mg/L\n• Manganese (Mn)\n0.025 mg/L to 1.00 mg/L\n• Nickel (Ni)\n0.025 mg/L to 1.00 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-H+B\n- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017,\npart 3120 B and part 3030 E",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017, part 4500-H+B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA, WEF,\n23rd edition, 2017,\npart 3120 B a",
+       "key": "APHA 3120BA",
+       "family": "APHA 3120",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5220C",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500OC",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 3120BA",
+     "family": "APHA 3120",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer field)",
+   "product": "3. น้ำประปา\n(tap water)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- pH\n4.0 – 10.0",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Total dissolved solids (TDS)\n40 mg/L to 3 000 mg/L",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater, APHA, AWWA,\nWEF, 23rd edition, 2017,\npart 2540 C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": 1006,
+ "type": "testing",
+ "accreditation_no": "1800",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-219/V1K5SDB0qO-date_time20241217_081254..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-67-219/V1K5SDB0qO-date_time20241217_081254..pdf",
+  "sha256": "9c55d72dfa19a5226c31fd965c9f67a87c274b26c3bf9ae635f56aab89390e18",
+  "bytes": 85427
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0025",
+  "accreditation_no": "1800",
+  "issue_no": "1",
+  "valid_from": "18 พฤศจิกายน พ.ศ. 2567",
+  "valid_to": "17 พฤศจิกายน พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gem and jewelry field)",
+   "product": "1. เพชรที่ไม่อยู่บนตัวเรือน\nหรือร้อยเป็นเส้น\n(Loose diamond)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การชั่งน้ำหนัก\n(Determination of weight)\n0.02 กรัม ถึง 10.00 กรัม\n(0.02 g to 10.00 g)\n0.10 กะรัต ถึง 50.00 กะรัต\n(0.10 ct to 50.00 ct)",
+     "method": "- สวอ. 1001-2566 วิธีมาตรฐานที่ 3\n(GIT 1001-2566 (2023) standard method 3)",
+     "standards": [
+      {
+       "raw": "สวอ. 1001-2566 | GIT 1001-2566 (2023)",
+       "key": "GIT 1001",
+       "family": "GIT 1001",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GIT 1001",
+     "family": "GIT 1001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gem and jewelry field)",
+   "product": "2. พลอยที่ไม่อยู่บนตัวเรือน\nหรือร้อยเป็นเส้น\n(Loose stone)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การชั่งน้ำหนัก\n(Determination of weight)\n0.02 กรัม ถึง 10.00 กรัม\n(0.02 g to 10.00 g)\n0.10 กะรัต ถึง 50.00 กะรัต\n(0.10 ct to 50.00 ct)",
+     "method": "- สวอ. 1001-2566 วิธีมาตรฐานที่ 3\n(GIT 1001-2566 (2023) standard method 3)",
+     "standards": [
+      {
+       "raw": "สวอ. 1001-2566 | GIT 1001-2566 (2023)",
+       "key": "GIT 1001",
+       "family": "GIT 1001",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GIT 1001",
+     "family": "GIT 1001",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gem and jewelry field)",
+   "product": "3. มุกที่ไม่อยู่บนตัวเรือน\nหรือร้อยเป็นเส้น\n(Loose pearl)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- การชั่งน้ำหนัก\n(Determination of weight)\n0.02 กรัม ถึง 10.00 กรัม\n(0.02 g to 10.00 g)\n0.10 กะรัต ถึง 50.00 กะรัต\n(0.10 ct to 50.00 ct)",
+     "method": "- สวอ. 1001-2566 วิธีมาตรฐานที่ 3\n(GIT 1001-2566 (2023) standard method 3)",
+     "standards": [
+      {
+       "raw": "สวอ. 1001-2566 | GIT 1001-2566 (2023)",
+       "key": "GIT 1001",
+       "family": "GIT 1001",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "GIT 1001",
+     "family": "GIT 1001",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

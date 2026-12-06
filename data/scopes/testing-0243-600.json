@@ -1,0 +1,183 @@
+{
+ "id": 600,
+ "type": "testing",
+ "accreditation_no": "0243",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_249/qfvnCGhLhq-date_time20261124_111126.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_249/qfvnCGhLhq-date_time20261124_111126.pdf",
+  "sha256": "b4dc700113319834f0944671d070eb0e5e82b9e17557f6eb7982900e2359e722",
+  "bytes": 103592
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0156",
+  "accreditation_no": "0243",
+  "issue_no": "3",
+  "valid_from": "30 ตุลาคม พ.ศ. 2569",
+  "valid_to": "23 กุมภาพันธ์ พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1.Security screen doors and\nwindows screens",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Dynamic impact test\n− Jemmy test\n− Knife shear test",
+     "method": "− AS 5039.3:2023",
+     "standards": [
+      {
+       "raw": "AS 5039.3:2023",
+       "key": "AS 5039.3",
+       "family": "AS 5039.3",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AS 5039.3",
+     "family": "AS 5039.3",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2.Security screen Products",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Impact test\n− Pry test\n− Knife shear test",
+     "method": "− AAMA 1901-25",
+     "standards": [
+      {
+       "raw": "AAMA 1901-25",
+       "key": "AAMA 1901",
+       "family": "AAMA 1901",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AAMA 1901",
+     "family": "AAMA 1901",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3.Stainless steel wire",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Tensile strength\n− Elongation",
+     "method": "− JIS Z 2241: 2011\n− QA-LI-11 based on\nJIS Z 2241: 2011",
+     "standards": [
+      {
+       "raw": "JIS Z 2241: 2011",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4.Metal and coated metal\nspecimens",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Salt spray (fog) test",
+     "method": "− ASTM B 117-19",
+     "standards": [
+      {
+       "raw": "ASTM B 117-19",
+       "key": "ASTM B117",
+       "family": "ASTM B117",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM B117",
+     "family": "ASTM B117",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5.Exterior doors and windows",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Large missile impact test",
+     "method": "− ASTM E 1886-19",
+     "standards": [
+      {
+       "raw": "ASTM E 1886-19",
+       "key": "ASTM E1886",
+       "family": "ASTM E1886",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1886",
+     "family": "ASTM E1886",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6.Metal protection\nscreens",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Impact test\n− Sag test\n− Forced entry resistance test",
+     "method": "− SMA 6001-2021",
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "− SMA 6001-2021",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  }
+ ]
+}

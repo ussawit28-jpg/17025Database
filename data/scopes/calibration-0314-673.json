@@ -1,0 +1,159 @@
+{
+ "id": 673,
+ "type": "calibration",
+ "accreditation_no": "0314",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-66-220/kVHG1BeGnV-date_time20230804_080818..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-66-220/kVHG1BeGnV-date_time20230804_080818..pdf",
+  "sha256": "4af7a861126ae1076a72dff7adca0a7322b59d28706c2133998f30cd47a24ae0",
+  "bytes": 151266
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0236",
+  "accreditation_no": "0314",
+  "issue_no": "2",
+  "valid_from": "13 สิงหาคม พ.ศ. 2566",
+  "valid_to": "12 สิงหาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "ความหนาแน่น (Density)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Density meter\n0.60 g/cm3 to 1.5 g/cm3\nHydrometer\n0.50 g/cm3 to 2.00 g/cm3\nGradient Column Float\n0.85 g/cm3 to 1.50 g/cm3",
+     "cmc": "0.000 060 g/cm3\n0.000 050 g/cm3\n0.000 10 g/cm3",
+     "method": "ASTM D4052 and\nASTM D7777\nHydrostatic weighing\ntechnique\nISO 1183\nASTM D1505",
+     "lines": [
+      [
+       "Density meter",
+       "",
+       "ASTM D4052 and"
+      ],
+      [
+       "0.60 g/cm3 to 1.5 g/cm3",
+       "0.000 060 g/cm3",
+       "ASTM D7777"
+      ],
+      [
+       "Hydrometer",
+       "",
+       "Hydrostatic weighing"
+      ],
+      [
+       "0.50 g/cm3 to 2.00 g/cm3",
+       "0.000 050 g/cm3",
+       "technique"
+      ],
+      [
+       "Gradient Column Float",
+       "",
+       "ISO 1183"
+      ],
+      [
+       "0.85 g/cm3 to 1.50 g/cm3",
+       "0.000 10 g/cm3",
+       "ASTM D1505"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM D4052",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D7777",
+       "key": "ASTM D7777",
+       "family": "ASTM D7777",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1183",
+       "key": "ISO 1183",
+       "family": "ISO 1183",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D1505",
+       "key": "ASTM D1505",
+       "family": "ASTM D1505",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Density meter\n0.60 g/cm3 to 1.5 g/cm3",
+     "cmc": "3\n0.000 060 g/cm",
+     "method": "ASTM D4052 and\nASTM D7777",
+     "lines": [
+      [
+       "Density meter",
+       "",
+       "ASTM D4052 and"
+      ],
+      [
+       "0.60 g/cm3 to 1.5 g/cm3",
+       "3 0.000 060 g/cm",
+       "ASTM D7777"
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ASTM D4052",
+       "key": "ASTM D4052",
+       "family": "ASTM D4052",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D7777",
+       "key": "ASTM D7777",
+       "family": "ASTM D7777",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D4052",
+     "family": "ASTM D4052",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D7777",
+     "family": "ASTM D7777",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1183",
+     "family": "ISO 1183",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1505",
+     "family": "ASTM D1505",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

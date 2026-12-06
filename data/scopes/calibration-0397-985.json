@@ -1,0 +1,141 @@
+{
+ "id": 985,
+ "type": "calibration",
+ "accreditation_no": "0397",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-247/WYXbxqVS0m-date_time20241001_021003..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-247/WYXbxqVS0m-date_time20241001_021003..pdf",
+  "sha256": "41891a1c9dc8655005c219d17f4187a1002be10889023605b50b4b77224fd46b",
+  "bytes": 155369
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0002",
+  "accreditation_no": "0397",
+  "issue_no": "2",
+  "valid_from": "17 กันยายน พ.ศ. 2567",
+  "valid_to": "1 กันยายน พ.ศ. 2569",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "การไหล (Flow) ความดัน (Pressure)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Flow meter\nGas flow meter\nVariable area flow meter\n0.50 l/min to 1.0 l/min\n> 1.0 l/min to 3.0 l/min\n> 3.0 l/min to 15 l/min\n> 15 l/min to 40 l/min\n> 40 l/min to 70 l/min\nPressure measuring instrument\nPressure gauge\nGauge pressure (Pe)\n-90 kPa to -50 kPa\n> -50 kPa to 0 kPa\n0 kPa to 688 kPa\n> 688 kPa to 2 068 kPa",
+     "cmc": "10 %\n5.0 %\n4.2 %\n8.0 %\n5.1 %\n0.30 kPa\n0.20 kPa\n0.76 kPa\n8.3 kPa",
+     "method": "Comparison with\nLaminar flow meter\nfluid medium : O2\nDKD R6-1 : 2014\nsequence B and C\npressure medium : air",
+     "lines": [
+      [
+       "Flow meter",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Gas flow meter",
+       "",
+       "Laminar flow meter"
+      ],
+      [
+       "Variable area flow meter",
+       "",
+       "fluid medium : O2"
+      ],
+      [
+       "0.50 l/min to 1.0 l/min",
+       "10 %",
+       ""
+      ],
+      [
+       "> 1.0 l/min to 3.0 l/min",
+       "5.0 %",
+       ""
+      ],
+      [
+       "> 3.0 l/min to 15 l/min",
+       "4.2 %",
+       ""
+      ],
+      [
+       "> 15 l/min to 40 l/min",
+       "8.0 %",
+       ""
+      ],
+      [
+       "> 40 l/min to 70 l/min",
+       "5.1 %",
+       ""
+      ],
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD R6-1 : 2014"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "sequence B and C"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "-90 kPa to -50 kPa",
+       "0.30 kPa",
+       "pressure medium : air"
+      ],
+      [
+       "> -50 kPa to 0 kPa",
+       "0.20 kPa",
+       ""
+      ],
+      [
+       "0 kPa to 688 kPa",
+       "0.76 kPa",
+       ""
+      ],
+      [
+       "> 688 kPa to 2 068 kPa",
+       "8.3 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R6-1 : 2014",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nLaminar flow meter\nfluid medium : O2",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,749 @@
+{
+ "id": 977,
+ "type": "calibration",
+ "accreditation_no": "0050",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-872/YGWK0O8pGx-date_time20261007_101047.pdf/Calibration 0050 Issued no.2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-872/YGWK0O8pGx-date_time20261007_101047.pdf/Calibration 0050 Issued no.2.pdf",
+  "sha256": "c582e7a5857e70dc4ab1f6c81758c263603203db4606aa2e607ade0077bfe4c8",
+  "bytes": 209547
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0208",
+  "accreditation_no": "0050",
+  "issue_no": "2",
+  "valid_from": "27 สิงหาคม พ.ศ. 2567",
+  "valid_to": "4 พฤษภาคม พ.ศ. 2572",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 6,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1. ไฟฟ้า (1. Electrical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Measuring instrument\nDC voltage\n0 mV to 300 mV\n330 mV to 3.0 V\n3.3 V to 30 V\n33 V to 300 V\n330 V to 1 000 V\nAC voltage\n@ 10 Hz to 40 Hz\n33 mV to 300 mV\n0.33 V to 3.0 V\n3.3 V to 30 V\n@ 45 Hz to 900 Hz\n33 V to 300 V\n330 V to 1 000 V",
+     "cmc": "70 µV/V + 3.9 µV\n58 µV/V + 8.4 µV\n58 µV/V + 85 µV\n64 µV/V + 0.83 mV\n64 µV/V + 6.1 mV\n2.9 mV/V + 58 µV\n1.8 mV/V + 0.29 mV\n1.8 mV/V + 2.9 mV\n0.58 mV/V + 7.7 mV\n0.58 mV/V + 0.11 V",
+     "method": "EURAMET cg-15\nversion 3.0 (02/2015)\nEURAMET cg-15\nversion 3.0 (02/2015)",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "DC voltage",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "0 mV to 300 mV",
+       "70 µV/V + 3.9 µV",
+       "version 3.0 (02/2015)"
+      ],
+      [
+       "330 mV to 3.0 V",
+       "58 µV/V + 8.4 µV",
+       ""
+      ],
+      [
+       "3.3 V to 30 V",
+       "58 µV/V + 85 µV",
+       ""
+      ],
+      [
+       "33 V to 300 V",
+       "64 µV/V + 0.83 mV",
+       ""
+      ],
+      [
+       "330 V to 1 000 V",
+       "64 µV/V + 6.1 mV",
+       ""
+      ],
+      [
+       "AC voltage",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "@ 10 Hz to 40 Hz",
+       "",
+       "version 3.0 (02/2015)"
+      ],
+      [
+       "33 mV to 300 mV",
+       "2.9 mV/V + 58 µV",
+       ""
+      ],
+      [
+       "0.33 V to 3.0 V",
+       "1.8 mV/V + 0.29 mV",
+       ""
+      ],
+      [
+       "3.3 V to 30 V",
+       "1.8 mV/V + 2.9 mV",
+       ""
+      ],
+      [
+       "@ 45 Hz to 900 Hz",
+       "",
+       ""
+      ],
+      [
+       "33 V to 300 V",
+       "0.58 mV/V + 7.7 mV",
+       ""
+      ],
+      [
+       "330 V to 1 000 V",
+       "0.58 mV/V + 0.11 V",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-15",
+     "family": "EURAMET cg-15",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.ไฟฟ้า (1. Electrical)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Measuring instrument\nAC voltage (cont.)\n@ 45 Hz to 9 kHz\n33 mV to 300 mV\n0.33 V to 3.0 V\n3.3 V to 30 V\n@ 1 kHz to 4 kHz\n330 V to 1 000 V\n@ 1 kHz to 9 kHz\n33 V to 300 V\n@ 5 kHz to 10 kHz\n330 V to 1 000 V\n@ 10 kHz to 19 kHz\n33 mV to 300 mV\n0.33 V to 3.0 V\n3.3 V to 30 V\n33 V to 300 V",
+     "cmc": "0.58 mV/V + 24 µV\n0.35 mV/V + 70 µV\n0.35 mV/V + 0.71 mV\n2.4 mV/V + 0.13 V\n0.93 mV/V + 18 mV\n2.4 mV/V + 0.59 V\n1.2 mV/V + 24 µV\n0.93 mV/V + 70 µV\n0.93 mV/V + 3.1 mV\n1.1 mV/V + 39 mV",
+     "method": "EURAMET cg-15\nversion 3.0 (02/2015)",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "AC voltage (cont.)",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "@ 45 Hz to 9 kHz",
+       "",
+       "version 3.0 (02/2015)"
+      ],
+      [
+       "33 mV to 300 mV",
+       "0.58 mV/V + 24 µV",
+       ""
+      ],
+      [
+       "0.33 V to 3.0 V",
+       "0.35 mV/V + 70 µV",
+       ""
+      ],
+      [
+       "3.3 V to 30 V",
+       "0.35 mV/V + 0.71 mV",
+       ""
+      ],
+      [
+       "@ 1 kHz to 4 kHz",
+       "",
+       ""
+      ],
+      [
+       "330 V to 1 000 V",
+       "2.4 mV/V + 0.13 V",
+       ""
+      ],
+      [
+       "@ 1 kHz to 9 kHz",
+       "",
+       ""
+      ],
+      [
+       "33 V to 300 V",
+       "0.93 mV/V + 18 mV",
+       ""
+      ],
+      [
+       "@ 5 kHz to 10 kHz",
+       "",
+       ""
+      ],
+      [
+       "330 V to 1 000 V",
+       "2.4 mV/V + 0.59 V",
+       ""
+      ],
+      [
+       "@ 10 kHz to 19 kHz",
+       "",
+       ""
+      ],
+      [
+       "33 mV to 300 mV",
+       "1.2 mV/V + 24 µV",
+       ""
+      ],
+      [
+       "0.33 V to 3.0 V",
+       "0.93 mV/V + 70 µV",
+       ""
+      ],
+      [
+       "3.3 V to 30 V",
+       "0.93 mV/V + 3.1 mV",
+       ""
+      ],
+      [
+       "33 V to 300 V",
+       "1.1 mV/V + 39 mV",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "Measuring instrument\nAC voltage (cont.)\n@ 20 kHz to 45 kHz\n33 mV to 300 mV\n0.33 V to 3.0 V\n3.3 V to 30 V\n@ 50 kHz to 95 kHz\n33 mV to 300 mV\n0.33 V to 3.0 V\n3.3 V to 30 V\nDC Current\n0 mA to 3.0 mA\n3.3 mA to 30 mA\n33 mA to 300 mA\n0.33 A to 2.0 A\n2.2 A to 11 A",
+     "cmc": "1.9 mV/V + 47 µV\n1.7 mV/V + 0.35 mV\n2.2 mV/V + 5.8 mV\n2.8 mV/V + 0.20 mV\n2.8 mV/V + 2.0 mV\n2.8 mV/V + 20 mV\n0.16 mA/A + 0.059 µA\n0.16 mA /A + 0.30 µA\n0.16 mA /A + 3.9 µA\n0.35 mA/A + 0.13 mA\n0.70 mA/A + 0.70 mA",
+     "method": "EURAMET cg-15\nversion 3.0 (02/2015)\nEURAMET cg-15\nversion 3.0 (02/2015)",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "AC voltage (cont.)",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "@ 20 kHz to 45 kHz",
+       "",
+       "version 3.0 (02/2015)"
+      ],
+      [
+       "33 mV to 300 mV",
+       "1.9 mV/V + 47 µV",
+       ""
+      ],
+      [
+       "0.33 V to 3.0 V",
+       "1.7 mV/V + 0.35 mV",
+       ""
+      ],
+      [
+       "3.3 V to 30 V",
+       "2.2 mV/V + 5.8 mV",
+       ""
+      ],
+      [
+       "@ 50 kHz to 95 kHz",
+       "",
+       ""
+      ],
+      [
+       "33 mV to 300 mV",
+       "2.8 mV/V + 0.20 mV",
+       ""
+      ],
+      [
+       "0.33 V to 3.0 V",
+       "2.8 mV/V + 2.0 mV",
+       ""
+      ],
+      [
+       "3.3 V to 30 V",
+       "2.8 mV/V + 20 mV",
+       ""
+      ],
+      [
+       "DC Current",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "0 mA to 3.0 mA",
+       "0.16 mA/A + 0.059 µA",
+       "version 3.0 (02/2015)"
+      ],
+      [
+       "3.3 mA to 30 mA",
+       "0.16 mA /A + 0.30 µA",
+       ""
+      ],
+      [
+       "33 mA to 300 mA",
+       "0.16 mA /A + 3.9 µA",
+       ""
+      ],
+      [
+       "0.33 A to 2.0 A",
+       "0.35 mA/A + 0.13 mA",
+       ""
+      ],
+      [
+       "2.2 A to 11 A",
+       "0.70 mA/A + 0.70 mA",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "Measuring instrument\nAC current\n@ 10 Hz to 40 Hz\n0.33 mA to 3.0 mA\n3.3 mA to 30 mA\n33 mA to 300 mA\n@ 45 Hz to 900 Hz\n0.33 mA to 3.0 mA\n3.3 mA to 30 mA\n33 mA to 300 mA\n0.33 A to 2.0 A\n@ 45 Hz to 60 Hz\n2.2 A to 11 A\n@ 65 Hz to 400 Hz\n2.2 A to 11 A\n@ 500 Hz to 1 kHz\n2.2 A to 11 A\n@ 1 kHz to 4 kHz\n0.33 mA to 3.0 mA\n3.3 mA to 30 mA\n33 mA to 300 mA\n@ 1 kHz to 2 kHz\n0.33 A to 2.0 A",
+     "cmc": "2.4 mA/A + 0.35 µA\n2.4 mA/A + 3.5 µA\n2.4 mA/A + 35 µA\n1.2 mA/A + 0.35 µA\n1.1 mA/A + 3.5 µA\n1.1 mA/A + 35 µA\n1.2 mA/A + 0.37 mA\n0.70 mA/A + 2.4 mA\n1.2 mA/A + 2.4 mA\n3.9 mA/A + 2.4 mA\n2.4 mA/A + 0.35 µA\n2.4 mA/A + 3.5 µA\n2.4 mA/A + 35 µA\n8.7 mA/A + 0.37 mA",
+     "method": "EURAMET cg-15\nversion 3.0 (02/2015)",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "AC current",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "@ 10 Hz to 40 Hz",
+       "",
+       "version 3.0 (02/2015)"
+      ],
+      [
+       "0.33 mA to 3.0 mA",
+       "2.4 mA/A + 0.35 µA",
+       ""
+      ],
+      [
+       "3.3 mA to 30 mA",
+       "2.4 mA/A + 3.5 µA",
+       ""
+      ],
+      [
+       "33 mA to 300 mA",
+       "2.4 mA/A + 35 µA",
+       ""
+      ],
+      [
+       "@ 45 Hz to 900 Hz",
+       "",
+       ""
+      ],
+      [
+       "0.33 mA to 3.0 mA",
+       "1.2 mA/A + 0.35 µA",
+       ""
+      ],
+      [
+       "3.3 mA to 30 mA",
+       "1.1 mA/A + 3.5 µA",
+       ""
+      ],
+      [
+       "33 mA to 300 mA",
+       "1.1 mA/A + 35 µA",
+       ""
+      ],
+      [
+       "0.33 A to 2.0 A",
+       "1.2 mA/A + 0.37 mA",
+       ""
+      ],
+      [
+       "@ 45 Hz to 60 Hz",
+       "",
+       ""
+      ],
+      [
+       "2.2 A to 11 A",
+       "0.70 mA/A + 2.4 mA",
+       ""
+      ],
+      [
+       "@ 65 Hz to 400 Hz",
+       "",
+       ""
+      ],
+      [
+       "2.2 A to 11 A",
+       "1.2 mA/A + 2.4 mA",
+       ""
+      ],
+      [
+       "@ 500 Hz to 1 kHz",
+       "",
+       ""
+      ],
+      [
+       "2.2 A to 11 A",
+       "3.9 mA/A + 2.4 mA",
+       ""
+      ],
+      [
+       "@ 1 kHz to 4 kHz",
+       "",
+       ""
+      ],
+      [
+       "0.33 mA to 3.0 mA",
+       "2.4 mA/A + 0.35 µA",
+       ""
+      ],
+      [
+       "3.3 mA to 30 mA",
+       "2.4 mA/A + 3.5 µA",
+       ""
+      ],
+      [
+       "33 mA to 300 mA",
+       "2.4 mA/A + 35 µA",
+       ""
+      ],
+      [
+       "@ 1 kHz to 2 kHz",
+       "",
+       ""
+      ],
+      [
+       "0.33 A to 2.0 A",
+       "8.7 mA/A + 0.37 mA",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "Measuring instrument\nAC current (cont.)\n@ 5 kHz to 10 kHz\n0.33 mA to 3.0 mA\n3.3 mA to 30 mA\n33 mA to 300 mA\nDC Resistance\n0 Ω to 10 Ω\n11 Ω to 30 Ω\n33 Ω to 100 Ω\n110 Ω to 300 Ω\n330 Ω to 1.0 kΩ\n1.1 kΩ to 3.0 kΩ\n3.3 kΩ to 10 kΩ\n11 kΩ to 30 kΩ\n33 kΩ to 100 kΩ\n110 kΩ to 300 kΩ\n330 kΩ to 1.0 MΩ\n1.1 MΩ to 3.0 MΩ\n3.3 MΩ to 10 MΩ\n11 MΩ to 30 MΩ\n33 MΩ to 100 MΩ",
+     "cmc": "7.0 mA/A + 0.35 µA\n7.0 mA/A + 3.5 µA\n7.0 mA/A + 35 µA\n0.14 mΩ/Ω + 7.0 mΩ\n0.14 mΩ/Ω + 18 mΩ\n0.11 mΩ/Ω + 18 mΩ\n0.11 mΩ/Ω + 18 mΩ\n0.11 mΩ/Ω + 70 mΩ\n0.11 mΩ/Ω + 70 mΩ\n0.11 mΩ/Ω + 0.71 Ω\n0.11 mΩ/Ω + 0.71 Ω\n0.13 mΩ/Ω + 7.0 Ω\n0.14 mΩ/Ω + 7.0 Ω\n0.18 mΩ/Ω + 64 Ω\n0.13 mΩ/Ω + 64 Ω\n0.70 mΩ/Ω + 0.64 kΩ\n1.2 mΩ/Ω + 0.67 kΩ\n5.8 mΩ/Ω + 6.9 kΩ",
+     "method": "EURAMET cg-15\nversion 3.0 (02/2015)\nEURAMET cg-15\nversion 3.0 (02/2015)",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "AC current (cont.)",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "@ 5 kHz to 10 kHz",
+       "",
+       "version 3.0 (02/2015)"
+      ],
+      [
+       "0.33 mA to 3.0 mA",
+       "7.0 mA/A + 0.35 µA",
+       ""
+      ],
+      [
+       "3.3 mA to 30 mA",
+       "7.0 mA/A + 3.5 µA",
+       ""
+      ],
+      [
+       "33 mA to 300 mA",
+       "7.0 mA/A + 35 µA",
+       ""
+      ],
+      [
+       "DC Resistance",
+       "",
+       "EURAMET cg-15"
+      ],
+      [
+       "0 Ω to 10 Ω",
+       "0.14 mΩ/Ω + 7.0 mΩ",
+       "version 3.0 (02/2015)"
+      ],
+      [
+       "11 Ω to 30 Ω",
+       "0.14 mΩ/Ω + 18 mΩ",
+       ""
+      ],
+      [
+       "33 Ω to 100 Ω",
+       "0.11 mΩ/Ω + 18 mΩ",
+       ""
+      ],
+      [
+       "110 Ω to 300 Ω",
+       "0.11 mΩ/Ω + 18 mΩ",
+       ""
+      ],
+      [
+       "330 Ω to 1.0 kΩ",
+       "0.11 mΩ/Ω + 70 mΩ",
+       ""
+      ],
+      [
+       "1.1 kΩ to 3.0 kΩ",
+       "0.11 mΩ/Ω + 70 mΩ",
+       ""
+      ],
+      [
+       "3.3 kΩ to 10 kΩ",
+       "0.11 mΩ/Ω + 0.71 Ω",
+       ""
+      ],
+      [
+       "11 kΩ to 30 kΩ",
+       "0.11 mΩ/Ω + 0.71 Ω",
+       ""
+      ],
+      [
+       "33 kΩ to 100 kΩ",
+       "0.13 mΩ/Ω + 7.0 Ω",
+       ""
+      ],
+      [
+       "110 kΩ to 300 kΩ",
+       "0.14 mΩ/Ω + 7.0 Ω",
+       ""
+      ],
+      [
+       "330 kΩ to 1.0 MΩ",
+       "0.18 mΩ/Ω + 64 Ω",
+       ""
+      ],
+      [
+       "1.1 MΩ to 3.0 MΩ",
+       "0.13 mΩ/Ω + 64 Ω",
+       ""
+      ],
+      [
+       "3.3 MΩ to 10 MΩ",
+       "0.70 mΩ/Ω + 0.64 kΩ",
+       ""
+      ],
+      [
+       "11 MΩ to 30 MΩ",
+       "1.2 mΩ/Ω + 0.67 kΩ",
+       ""
+      ],
+      [
+       "33 MΩ to 100 MΩ",
+       "5.8 mΩ/Ω + 6.9 kΩ",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "EURAMET cg-15",
+       "key": "EURAMET cg-15",
+       "family": "EURAMET cg-15",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "EURAMET cg-15",
+     "family": "EURAMET cg-15",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2. มิติ (2. Dimension)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Vernier and digital caliper\nfor internal and external\nmeasurement\n0 mm to 300 mm\n> 300 mm to 600 mm\nMicrometer caliper for\nexternal measurement\n0 mm to 25 mm\nDial gauge and digital dial gauge\n0 mm to 10 mm\nVernier height gauge and\ndigital height gauge\n0 mm to 300 mm",
+     "cmc": "16 µm\n21 µm\n1.0 µm\n6.4 µm\n16 µm",
+     "method": "JIS B 7507 : 1993\nJIS B 7502 : 1994\nBased on JIS B 7503 : 1997\nBased on JIS B 7517 : 1993",
+     "lines": [
+      [
+       "Vernier and digital caliper",
+       "",
+       "JIS B 7507 : 1993"
+      ],
+      [
+       "for internal and external",
+       "",
+       ""
+      ],
+      [
+       "measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 300 mm",
+       "16 µm",
+       ""
+      ],
+      [
+       "> 300 mm to 600 mm",
+       "21 µm",
+       ""
+      ],
+      [
+       "Micrometer caliper for",
+       "",
+       "JIS B 7502 : 1994"
+      ],
+      [
+       "external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.0 µm",
+       ""
+      ],
+      [
+       "Dial gauge and digital dial gauge",
+       "",
+       "Based on JIS B 7503 : 1997"
+      ],
+      [
+       "0 mm to 10 mm",
+       "6.4 µm",
+       ""
+      ],
+      [
+       "Vernier height gauge and",
+       "",
+       "Based on JIS B 7517 : 1993"
+      ],
+      [
+       "digital height gauge",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 300 mm",
+       "16 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 1993",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7502 : 1994",
+       "key": "JIS B7502",
+       "family": "JIS B7502",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS B 7503 : 1997",
+       "key": "JIS B7503",
+       "family": "JIS B7503",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "JIS B 7517 : 1993",
+       "key": "JIS B7517",
+       "family": "JIS B7517",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7502",
+     "family": "JIS B7502",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS B7503",
+     "family": "JIS B7503",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "JIS B7517",
+     "family": "JIS B7517",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

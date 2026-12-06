@@ -1,0 +1,173 @@
+{
+ "id": 921,
+ "type": "testing",
+ "accreditation_no": "1764",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_072/EEfckIxuQl-date_time20260924_110926.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_072/EEfckIxuQl-date_time20260924_110926.pdf",
+  "sha256": "c2f53390c246084e819934a0e366e781dea7b48a5b661ed6ba156a43753e35b6",
+  "bytes": 229462
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0150",
+  "accreditation_no": "1764",
+  "issue_no": "2",
+  "valid_from": "23 กันยายน พ.ศ. 2569",
+  "valid_to": "21 เมษายน พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาชิ้นส่วนยานยนต์ (Automotive part field)",
+   "product": "1. Road vehicle",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Cleanliness of components\nand systems",
+     "method": "- ISO 16232 : 2018\nby Gravimetry and Light-\noptical analysis,\n- VDA Volume 19 Part 1 ,\n3rd revised edition\n(February 2026)",
+     "standards": [
+      {
+       "raw": "ISO 16232 : 2018",
+       "key": "ISO 16232",
+       "family": "ISO 16232",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "VDA Volume 19 Part 1 ,\n3rd revised edition\n(February 2026)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 16232",
+     "family": "ISO 16232",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Electronic product,\nelectronic printed circuits",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Cleanliness of components\nand systems",
+     "method": "- ISO 16232 : 2018\nby Gravimetry and Light-\noptical analysis,\n- VDA Volume 19 Part 1 ,\n3rd revised edition\n(February 2026)",
+     "standards": [
+      {
+       "raw": "ISO 16232 : 2018",
+       "key": "ISO 16232",
+       "family": "ISO 16232",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "VDA Volume 19 Part 1 ,\n3rd revised edition\n(February 2026)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 16232",
+     "family": "ISO 16232",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "2. Printed Circuit Board (PCB)\nand Printed Circuit Board\nAssembly (PCBA)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Anion\n• Fluoride\n0.0025 g/cm2 to 1.2500 g/cm2\nμ μ\n0.0161 g/inch2 to 8.0645 g/inch2\nμ μ\n• Chloride\n• Nitrite\n• Bromide\n• Nitrate\n• Sulfate\n0.0050 g/cm2 to 2.500 g/cm2\nμ μ\n0.0323 g/inch2 to 16.1290 g/inch2\nμ μ",
+     "method": "- IPC-TM-650 2.3.28,\nRevision B,\nNovember 2012",
+     "standards": [
+      {
+       "raw": "IPC-TM-650 2.3.28",
+       "key": "IPC-TM-650 6502.3.28",
+       "family": "IPC-TM-650",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IPC-TM-650 6502.3.28",
+     "family": "IPC-TM-650",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "1. Clean water – reverse osmosis\nand deionization",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Anion\n• Fluoride\n2.50 g/L to 150.00 g/L\nμ μ\n• Sulfate\n5.00 g/L to 450.00 g/L\nμ μ\n• Chloride\n• Nitrite\n• Bromide\n• Nitrate\n5.00 g/L to 300.00 g/L\nμ μ",
+     "method": "- US EPA 300.1-1997 (Part A)",
+     "standards": [
+      {
+       "raw": "US EPA 300.1-1997",
+       "key": "US EPA 300.1",
+       "family": "US EPA 300.1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "US EPA 300.1",
+     "family": "US EPA 300.1",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Steel and steel product,\nmetallic coated and organic\ncoated steel",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Salt spray",
+     "method": "- ASTM B117-19",
+     "standards": [
+      {
+       "raw": "ASTM B117-19",
+       "key": "ASTM B117",
+       "family": "ASTM B117",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM B117",
+     "family": "ASTM B117",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

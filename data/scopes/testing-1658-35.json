@@ -1,0 +1,1671 @@
+{
+ "id": 35,
+ "type": "testing",
+ "accreditation_no": "1658",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_214/KddkpN7cQ7-date_time20261103_031123.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_214/KddkpN7cQ7-date_time20261103_031123.pdf",
+  "sha256": "8f3197d0b3a62124e0397ef54492b5ce309bb297bf7729c57427e8d1554869c4",
+  "bytes": 411382
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 21,
+ "flags": [],
+ "header": {
+  "certificate_no": "21-LB0035",
+  "accreditation_no": "1658",
+  "issue_no": "4",
+  "valid_from": "23 กันยายน พ.ศ. 2569",
+  "valid_to": "30 สิงหาคม พ.ศ. 2574",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. กระเบื้องเซรามิก\n(Ceramic tiles)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- มิติและคุณภาพผิวหน้า\n(Dimensions and surface quality)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 2-2563\n(TIS 2508-2555 (2012) refer to\nTIS 2398 Part 2-2563 (2020))\n- ISO 13006:2018 อ้างถึง\nISO 10545-2:2018\n(ISO 13006:2018 refer to\nISO 10545-2:2018)\n- EN 14411:2016 อ้างถึง\nEN ISO 10545-2:2018\n(EN 14411:2016 refer to\nEN ISO 10545-2:2018)\n- BS EN 14411:2016 อ้างถึง\nBS EN ISO 10545-2:2018\n(BS EN 14411:2016 refer to\nBS EN ISO 10545-2:2018)",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 2-2563 | TIS 2398 Part 2-2563 (2020)",
+       "key": "TIS 2398-2",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 13006:2018",
+       "key": "ISO 13006",
+       "family": "ISO 13006",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10545-2:2018",
+       "key": "ISO 10545-2",
+       "family": "ISO 10545",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "EN 14411:2016",
+       "key": "EN 14411",
+       "family": "EN 14411",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN ISO 10545-2:2018",
+       "key": "EN ISO 10545-2",
+       "family": "EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "ISO 10545-2"
+       ]
+      },
+      {
+       "raw": "BS EN 14411:2016",
+       "key": "BS EN 14411",
+       "family": "BS EN 14411",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14411"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 10545-2:2018",
+       "key": "BS EN ISO 10545-2",
+       "family": "BS EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN ISO 10545-2",
+        "ISO 10545-2"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2508",
+     "family": "TIS 2508",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2398-2",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 13006",
+     "family": "ISO 13006",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 10545-2",
+     "family": "ISO 10545",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "EN 14411",
+     "family": "EN 14411",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN ISO 10545-2",
+     "family": "EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "ISO 10545-2"
+     ]
+    },
+    {
+     "key": "BS EN 14411",
+     "family": "BS EN 14411",
+     "role": "หลัก",
+     "aliases": [
+      "EN 14411"
+     ]
+    },
+    {
+     "key": "BS EN ISO 10545-2",
+     "family": "BS EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "EN ISO 10545-2",
+      "ISO 10545-2"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. กระเบื้องเซรามิก (Ceramic tiles)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- การดูดซึมน้ำ ความพรุนปรากฏ\nความหนาแน่นสัมพัทธ์ปรากฏ\nและความหนาแน่นรวม\n(Water absorption, apparent porosity,\napparent relative density and bulk density)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 3-2564\n(TIS 2508-2555 (2012) refer to\nTIS 2398 Part 3-2564 (2021))\n- ISO 13006:2018 อ้างถึง\nISO 10545-3:2018\n(ISO 13006:2018 refer to\nISO 10545-3:2018)\n- EN 14411:2016 อ้างถึง\nEN ISO 10545-3:2018\n(EN 14411:2016 refer to\nEN ISO 10545-3:2018)\n- BS EN 14411:2016 อ้างถึง\nBS EN ISO 10545-3:2018\n(BS EN 14411:2016 refer to\nBS EN ISO 10545-3:2018)",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 3-2564 | TIS 2398 Part 3-2564 (2021)",
+       "key": "TIS 2398-3",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 13006:2018",
+       "key": "ISO 13006",
+       "family": "ISO 13006",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10545-3:2018",
+       "key": "ISO 10545-3",
+       "family": "ISO 10545",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "EN 14411:2016",
+       "key": "EN 14411",
+       "family": "EN 14411",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN ISO 10545-3:2018",
+       "key": "EN ISO 10545-3",
+       "family": "EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "ISO 10545-3"
+       ]
+      },
+      {
+       "raw": "BS EN 14411:2016",
+       "key": "BS EN 14411",
+       "family": "BS EN 14411",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14411"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 10545-3:2018",
+       "key": "BS EN ISO 10545-3",
+       "family": "BS EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN ISO 10545-3",
+        "ISO 10545-3"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- มอดุลัสแตกร้าวและความต้านแรงกดแตก\n(Modulus of rupture and breaking strength)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 4-2563\n(TIS 2508-2555 (2012) refer to\nTIS 2398 Part 4-2563 (2020))\n- ISO 13006:2018 อ้างถึง\nISO 10545-4:2019\n(ISO 13006:2018 refer to\nISO 10545-4:2019)\n- EN 14411:2016 อ้างถึง\nEN ISO 10545-4:2019\n(EN 14411:2016 refer to\nEN ISO 10545-4:2019)\n- BS EN 14411:2016 อ้างถึง\nBS EN ISO 10545-4:2019\n(BS EN 14411:2016 refer to\nBS EN ISO 10545-4:2019)",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 4-2563 | TIS 2398 Part 4-2563 (2020)",
+       "key": "TIS 2398-4",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 13006:2018",
+       "key": "ISO 13006",
+       "family": "ISO 13006",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10545-4:2019",
+       "key": "ISO 10545-4",
+       "family": "ISO 10545",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "EN 14411:2016",
+       "key": "EN 14411",
+       "family": "EN 14411",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN ISO 10545-4:2019",
+       "key": "EN ISO 10545-4",
+       "family": "EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "ISO 10545-4"
+       ]
+      },
+      {
+       "raw": "BS EN 14411:2016",
+       "key": "BS EN 14411",
+       "family": "BS EN 14411",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14411"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 10545-4:2019",
+       "key": "BS EN ISO 10545-4",
+       "family": "BS EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN ISO 10545-4",
+        "ISO 10545-4"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความทนการขัดถูลึกสำหรับกระเบื้อง\nชนิดไม่เคลือบ\n(Resistance to deep abrasion for unglazed tiles)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 6-2563\n(TIS 2508-2555 (2012) refer to\nTIS 2398 Part 6-2563 (2020))\n- ISO 13006:2018 อ้างถึง\nISO 10545-6:2010\n(ISO 13006:2018 refer to\nISO 10545-6:2010)\n- EN 14411:2016 อ้างถึง\nEN ISO 10545-6:2012\n(EN 14411:2016 refer to\nEN ISO 10545-6:2012)\n- BS EN 14411:2016 อ้างถึง\nBS EN ISO 10545-6:2012\n(BS EN 14411:2016 refer to\nBS EN ISO 10545-6:2012)",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 6-2563 | TIS 2398 Part 6-2563 (2020)",
+       "key": "TIS 2398-6",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 13006:2018",
+       "key": "ISO 13006",
+       "family": "ISO 13006",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10545-6:2010",
+       "key": "ISO 10545-6",
+       "family": "ISO 10545",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "EN 14411:2016",
+       "key": "EN 14411",
+       "family": "EN 14411",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN ISO 10545-6:2012",
+       "key": "EN ISO 10545-6",
+       "family": "EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "ISO 10545-6"
+       ]
+      },
+      {
+       "raw": "BS EN 14411:2016",
+       "key": "BS EN 14411",
+       "family": "BS EN 14411",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14411"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 10545-6:2012",
+       "key": "BS EN ISO 10545-6",
+       "family": "BS EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN ISO 10545-6",
+        "ISO 10545-6"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- ความทนการขัดถูผิวหน้าสำหรับกระเบื้อง\nชนิดเคลือบ\n(Resistance to surface abrasion for glazed tiles)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 7-2553\n(TIS 2508-2555 (2012) refer to\nTIS 2398 Part 7-2553 (2010))\n- ISO 13006:2018 อ้างถึง\nISO 10545-7:1996\n(ISO 13006:2018 refer to\nISO 10545-7:1996)\n- EN 14411:2016 อ้างถึง\nEN ISO 10545-7:1998\n(EN 14411:2016 refer to\nEN ISO 10545-7:1998)\n- BS EN 14411:2016 อ้างถึง\nBS EN ISO 10545-7:1999\n(BS EN 14411:2016 refer to\nBS EN ISO 10545-7:1999)",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 7-2553 | TIS 2398 Part 7-2553 (2010)",
+       "key": "TIS 2398-7",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 13006:2018",
+       "key": "ISO 13006",
+       "family": "ISO 13006",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10545-7:1996",
+       "key": "ISO 10545-7",
+       "family": "ISO 10545",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "EN 14411:2016",
+       "key": "EN 14411",
+       "family": "EN 14411",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN ISO 10545-7:1998",
+       "key": "EN ISO 10545-7",
+       "family": "EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "ISO 10545-7"
+       ]
+      },
+      {
+       "raw": "BS EN 14411:2016",
+       "key": "BS EN 14411",
+       "family": "BS EN 14411",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14411"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 10545-7:1999",
+       "key": "BS EN ISO 10545-7",
+       "family": "BS EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN ISO 10545-7",
+        "ISO 10545-7"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- ความทนการรานของกระเบื้อง\nชนิดเคลือบ\n(Crazing resistance for glazed tiles)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 11-2553\n(TIS 2508-2555 (2012) refer to\nTIS 2398 Part 11-2553 (2010))\n- ISO 13006:2018 อ้างถึง\nISO 10545-11:1994\n(ISO 13006:2018 refer to\nISO 10545-11:1994)\n- EN 14411:2016 อ้างถึง\nEN ISO 10545-11:1996\n(EN 14411:2016 refer to\nEN ISO 10545-11:1996)\n- BS EN 14411:2016 อ้างถึง\nBS EN ISO 10545-11:1996\n(BS EN 14411:2016 refer to\nBS EN ISO 10545-11:1996)",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 11-2553 | TIS 2398 Part 11-2553 (2010)",
+       "key": "TIS 2398-11",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 13006:2018",
+       "key": "ISO 13006",
+       "family": "ISO 13006",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10545-11:1994",
+       "key": "ISO 10545-11",
+       "family": "ISO 10545",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "EN 14411:2016",
+       "key": "EN 14411",
+       "family": "EN 14411",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN ISO 10545-11:1996",
+       "key": "EN ISO 10545-11",
+       "family": "EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "ISO 10545-11"
+       ]
+      },
+      {
+       "raw": "BS EN 14411:2016",
+       "key": "BS EN 14411",
+       "family": "BS EN 14411",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14411"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 10545-11:1996",
+       "key": "BS EN ISO 10545-11",
+       "family": "BS EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN ISO 10545-11",
+        "ISO 10545-11"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ความทนสารเคมี\n(Chemical resistance)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 13-2564\n(TIS 2508-2555 (2012) refer to\nTIS 2398 Part 13-2564 (2021))\n- ISO 13006:2018 อ้างถึง\nISO 10545-13:2016\n(ISO 13006:2018 refer to\nISO 10545-13:2016)\n- EN 14411:2016 อ้างถึง\nEN ISO 10545-13:2016\n(EN 14411:2016 refer to\nEN ISO 10545-13:2016)\n- BS EN 14411:2016 อ้างถึง\nBS EN ISO 10545-13:2016\n(BS EN 14411:2016 refer to\nBS EN ISO 10545-13:2016)",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 13-2564 | TIS 2398 Part 13-2564 (2021)",
+       "key": "TIS 2398-13",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 13006:2018",
+       "key": "ISO 13006",
+       "family": "ISO 13006",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10545-13:2016",
+       "key": "ISO 10545-13",
+       "family": "ISO 10545",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "EN 14411:2016",
+       "key": "EN 14411",
+       "family": "EN 14411",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN ISO 10545-13:2016",
+       "key": "EN ISO 10545-13",
+       "family": "EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "ISO 10545-13"
+       ]
+      },
+      {
+       "raw": "BS EN 14411:2016",
+       "key": "BS EN 14411",
+       "family": "BS EN 14411",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14411"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 10545-13:2016",
+       "key": "BS EN ISO 10545-13",
+       "family": "BS EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN ISO 10545-13",
+        "ISO 10545-13"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- ความทนการเปรอะเปื้อน\n(Resistance to stains)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 14-2563\n(TIS 2508-2555 (2012) refer to\nTIS 2398 Part 14-2563 (2020))\n- ISO 13006:2018 อ้างถึง\nISO 10545-14:2015\n(ISO 13006:2018 refer to\nISO 10545-14:2015)\n- EN 14411:2016 อ้างถึง\nEN ISO 10545-14:2015\n(EN 14411:2016 refer to\nEN ISO 10545-14:2015)\n- BS EN 14411:2016 อ้างถึง\nBS EN ISO 10545-14:2015\n(BS EN 14411:2016 refer to\nBS EN ISO 10545-14:2015)",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 14-2563 | TIS 2398 Part 14-2563 (2020)",
+       "key": "TIS 2398-14",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 13006:2018",
+       "key": "ISO 13006",
+       "family": "ISO 13006",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10545-14:2015",
+       "key": "ISO 10545-14",
+       "family": "ISO 10545",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "EN 14411:2016",
+       "key": "EN 14411",
+       "family": "EN 14411",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN ISO 10545-14:2015",
+       "key": "EN ISO 10545-14",
+       "family": "EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "ISO 10545-14"
+       ]
+      },
+      {
+       "raw": "BS EN 14411:2016",
+       "key": "BS EN 14411",
+       "family": "BS EN 14411",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14411"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 10545-14:2015",
+       "key": "BS EN ISO 10545-14",
+       "family": "BS EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN ISO 10545-14",
+        "ISO 10545-14"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2508",
+     "family": "TIS 2508",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2398-3",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 13006",
+     "family": "ISO 13006",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 10545-3",
+     "family": "ISO 10545",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "EN 14411",
+     "family": "EN 14411",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN ISO 10545-3",
+     "family": "EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "ISO 10545-3"
+     ]
+    },
+    {
+     "key": "BS EN 14411",
+     "family": "BS EN 14411",
+     "role": "หลัก",
+     "aliases": [
+      "EN 14411"
+     ]
+    },
+    {
+     "key": "BS EN ISO 10545-3",
+     "family": "BS EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "EN ISO 10545-3",
+      "ISO 10545-3"
+     ]
+    },
+    {
+     "key": "TIS 2398-4",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 10545-4",
+     "family": "ISO 10545",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "EN ISO 10545-4",
+     "family": "EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "ISO 10545-4"
+     ]
+    },
+    {
+     "key": "BS EN ISO 10545-4",
+     "family": "BS EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "EN ISO 10545-4",
+      "ISO 10545-4"
+     ]
+    },
+    {
+     "key": "TIS 2398-6",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 10545-6",
+     "family": "ISO 10545",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "EN ISO 10545-6",
+     "family": "EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "ISO 10545-6"
+     ]
+    },
+    {
+     "key": "BS EN ISO 10545-6",
+     "family": "BS EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "EN ISO 10545-6",
+      "ISO 10545-6"
+     ]
+    },
+    {
+     "key": "TIS 2398-7",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 10545-7",
+     "family": "ISO 10545",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "EN ISO 10545-7",
+     "family": "EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "ISO 10545-7"
+     ]
+    },
+    {
+     "key": "BS EN ISO 10545-7",
+     "family": "BS EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "EN ISO 10545-7",
+      "ISO 10545-7"
+     ]
+    },
+    {
+     "key": "TIS 2398-11",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 10545-11",
+     "family": "ISO 10545",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "EN ISO 10545-11",
+     "family": "EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "ISO 10545-11"
+     ]
+    },
+    {
+     "key": "BS EN ISO 10545-11",
+     "family": "BS EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "EN ISO 10545-11",
+      "ISO 10545-11"
+     ]
+    },
+    {
+     "key": "TIS 2398-13",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 10545-13",
+     "family": "ISO 10545",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "EN ISO 10545-13",
+     "family": "EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "ISO 10545-13"
+     ]
+    },
+    {
+     "key": "BS EN ISO 10545-13",
+     "family": "BS EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "EN ISO 10545-13",
+      "ISO 10545-13"
+     ]
+    },
+    {
+     "key": "TIS 2398-14",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 10545-14",
+     "family": "ISO 10545",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "EN ISO 10545-14",
+     "family": "EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "ISO 10545-14"
+     ]
+    },
+    {
+     "key": "BS EN ISO 10545-14",
+     "family": "BS EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "EN ISO 10545-14",
+      "ISO 10545-14"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เครื่องสุขภัณฑ์เซรามิก :\nโถส้วมนั่งราบ\n(Ceramic sanitary wares : water closet)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- มิติและเกณฑ์ความคลาดเคลื่อน\n(Dimensions and tolerances)\n• ความกว้าง ความยาว และความสูง\n(Width, length and height)\n• ความหนา\n(Thickness)\n• ระดับน้ำดักกลิ่น\n(Water seal depth)\n- ลักษณะทั่วไป\n(General appearance)\n- สมรรถนะในการใช้งาน\n(Performance)\n- การราน\n(Crazing)\n- การดูดซึมน้ำ\n(Water absorption)\n- ความทนสารเคมี\n(Chemical resistance)",
+     "method": "- มอก.792-2554\n(TIS 792-2554 (2011))",
+     "standards": [
+      {
+       "raw": "มอก.792-2554 | TIS 792-2554 (2011)",
+       "key": "TIS 792",
+       "family": "TIS 792",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 792",
+     "family": "TIS 792",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. ก๊อกน้ำสำหรับเครื่องสุขภัณฑ์\nเฉพาะด้านสิ่งแวดล้อม :\nการประหยัดน้ำ\n(Faucets for sanitary wares :\nenvironment requirements; water-\nsavings)",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "- มิติและเกณฑ์ความคลาดเคลื่อน\n(Dimensions and tolerances)\n- ความทนความดัน\n(Pressure resistance)\n- ปริมาตรน้ำ (เฉพาะก๊อกน้ำอ่างล้างชาม\nประหยัดน้ำ และก๊อกน้ำอ่างล้างหน้า–\nล้างมือประหยัดน้ำ)\n(Volume of water (Only sink faucet and wash\nbasin faucet))\n- สมรรถนะ (เฉพาะก๊อกน้ำปิดอัตโนมัติ\nอ่างล้างหน้า–ล้างมือประหยัดน้ำ)\n(Performance (Only self–closing faucet for\nwash basin))",
+     "method": "- มอก. 2067-2552\n(TIS 2067-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 2067-2552 | TIS 2067-2552 (2009)",
+       "key": "TIS 2067",
+       "family": "TIS 2067",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- ผลที่เกิดขึ้นกับน้ำ\n(Effect to water quality)\n• แคดเมียม\n0.000 05 mg/L ถึง 0.002 5 mg/L\n(Cadmium\n0.000 05 mg/L to 0.002 5 mg/L)\n• ตะกั่ว\n0.000 5 mg/L ถึง 0.025 mg/L\n(Lead\n0.000 5 mg/L to 0.025 mg/L)\n• สังกะสี\n0.005 mg/L ถึง 1 mg/L\n(Zinc\n0.005 mg/L to 1 mg/L)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2067",
+     "family": "TIS 2067",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. ก๊อกน้ำสำหรับเครื่องสุขภัณฑ์\nเฉพาะด้านสิ่งแวดล้อม :\nการประหยัดน้ำ (Faucets for sanitary wares :\nenvironment requirements; water-\nsavings)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- ความคงทนต่อการใช้งาน\n(Durability)",
+     "method": "- มอก.2067-2552\n(TIS 2067-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก.2067-2552 | TIS 2067-2552 (2009)",
+       "key": "TIS 2067",
+       "family": "TIS 2067",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2067",
+     "family": "TIS 2067",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. ฝักบัวอาบน้ำ\nเฉพาะด้านสิ่งแวดล้อม :\nการประหยัดน้ำ\n(Shower units : environment\nrequirements; water-savings)",
+   "page": 11,
+   "rows": [
+    {
+     "page": 11,
+     "parameter": "- ขนาดระบุเกลียวและความยาวเกลียว\n(Thread size and thread length)\n- ความยาวสายฝักบัว\n(Shower hose length)\n- การรั่วซึม\n(Leakage)\n- ปริมาตรน้ำ\n(Volume of water)\n- ความทนการหมุนของหัวฝักบัวแบบก้าน\nแข็งเฉพาะหัวฝักบัวปรับมุมได้\n(Endurance test for swivel joints at fixed\nshower (Only shower head swivel))",
+     "method": "- มอก. 2066-2552\n(TIS 2066-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 2066-2552 | TIS 2066-2552 (2009)",
+       "key": "TIS 2066",
+       "family": "TIS 2066",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2066",
+     "family": "TIS 2066",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. ก๊อกน้ำสำหรับอ่างล้างชาม\n(Sink faucets)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- มิติและเกณฑ์ความคลาดเคลื่อน\n(Dimensions and tolerances)\n- ลักษณะทั่วไป\n(General appearance)\n- ความทนความดัน\n(Pressure resistance)\n- อัตราการไหลของน้ำ\n(Flow rate)\n- ความคงทนต่อการใช้งาน\n(Durability)\n- ผลที่เกิดขึ้นกับน้ำ\n(Effect to water quality)\n• แคดเมียม\n0.000 05 mg/L ถึง 0.002 5 mg/L\n(Cadmium\n0.000 05 mg/L to 0.002 5 mg/L)\n• ตะกั่ว\n0.000 5 mg/L ถึง 0.025 mg/L\n(Lead\n0.000 5 mg/L to 0.025 mg/L)\n• สังกะสี\n0.005 mg/L ถึง 1 mg/L\n(Zinc\n0.005 mg/L to 1 mg/L)",
+     "method": "- มอก. 1277-2555\n(TIS 1277-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1277-2555 | TIS 1277-2555 (2012)",
+       "key": "TIS 1277",
+       "family": "TIS 1277",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1277",
+     "family": "TIS 1277",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. ก๊อกน้ำสำหรับอ่างล่างหน้า-\nล่างมือ\n(Wash basin faucets)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- มิติและเกณฑ์ความคลาดเคลื่อน\n(Dimensions and tolerances)\n- ลักษณะทั่วไป\n(General appearance)\n- ความทนความดัน\n(Pressure resistance)\n- อัตราการไหลของน้ำ\n(Flow rate)\n- ความคงทนต่อการใช้งาน\n(Durability)\n- ผลที่เกิดขึ้นกับน้ำ\n(Effect to water quality)\n• แคดเมียม\n0.000 05 mg/L ถึง 0.002 5 mg/L\n(Cadmium\n0.000 05 mg/L to 0.002 5 mg/L)\n• ตะกั่ว\n0.000 5 mg/L ถึง 0.025 mg/L\n(Lead\n0.000 5 mg/L to 0.025 mg/L)\n• สังกะสี\n0.005 mg/L ถึง 1 mg/L\n(Zinc\n0.005 mg/L to 1 mg/L)",
+     "method": "- มอก. 1278-2555\n(TIS 1278-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1278-2555 | TIS 1278-2555 (2012)",
+       "key": "TIS 1278",
+       "family": "TIS 1278",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1278",
+     "family": "TIS 1278",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "7. ก๊อกน้ำปิดอัตโนมัติสำหรับ\nอ่างล่างหน้า-ล่างมือ\n(Self-closing faucets for wash\nbasins)",
+   "page": 14,
+   "rows": [
+    {
+     "page": 14,
+     "parameter": "- มิติและเกณฑ์ความคลาดเคลื่อน\n(Dimensions and tolerances)\n- ลักษณะทั่วไป\n(General appearance)\n- ความทนความดัน\n(Pressure resistance)\n- สมรรถนะ\n(Performance)\n- ความคงทนต่อการใช้งาน\n(Durability)\n- ผลที่เกิดขึ้นกับน้ำ\n(Effect to water quality)\n• แคดเมียม\n0.000 05 mg/L ถึง 0.002 5 mg/L\n(Cadmium\n0.000 05 mg/L to 0.002 5 mg/L)\n• ตะกั่ว\n0.000 5 mg/L ถึง 0.025 mg/L\n(Lead\n0.000 5 mg/L to 0.025 mg/L)\n• สังกะสี\n0.005 mg/L ถึง 1 mg/L\n(Zinc\n0.005 mg/L to 1 mg/L)",
+     "method": "- มอก. 1377-2555\n(TIS 1377-2555 (2012))",
+     "standards": [
+      {
+       "raw": "มอก. 1377-2555 | TIS 1377-2555 (2012)",
+       "key": "TIS 1377",
+       "family": "TIS 1377",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1377",
+     "family": "TIS 1377",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "1. ภาชนะและเครื่องใช้เมลามีน-\nฟอร์แมลดีไฮด์ ยูเรีย-\nฟอร์แมลดีไฮด์ และเมลามีน-\nยูเรีย-ฟอร์แมลดีไฮด์\nสำหรับอาหาร : เฉพาะด้าน\nความปลอดภัย\n(Melamine – formaldehyde urea –\nformaldehyde and melamine –\nurea – formaldehyde utensils for\nfood : safety requirement)",
+   "page": 15,
+   "rows": [
+    {
+     "page": 15,
+     "parameter": "- ประเภทของวัสดุที่ใช้ทำ\n(Type of material)\n- ความทนกรดซัลฟิวริก\n(Sulfuric acid resistance test)\n- ความทนน้ำเดือด\n(Boiling water resistance test)\n- ปริมาณสารที่ละลายออกมา\n(Migration test)\n• สิ่งที่เหลือจากการระเหย\n2 2\n5 mg/dm ถึง 100 mg/dm\n(Residue after evaporation\n5 mg/dm2 to 100 mg/dm2)\n• โลหะ\n(Metal)\n- อะลูมิเนียม\n0.1 mg/kg ถึง 50 mg/kg\n(Aluminum\n0.1 mg/kg to 50 mg/kg)\n- แบเรียม\n0.1 mg/kg ถึง 50 mg/kg\n(Barium\n0.1 mg/kg to 50 mg/kg)\n- โคบอลต์\n0.01 mg/kg ถึง 50 mg/kg\n(Cobalt\n0.01 mg/kg to 50 mg/kg)",
+     "method": "- มอก. 2921-2562\n(TIS 2921-2562 (2019))",
+     "standards": [
+      {
+       "raw": "มอก. 2921-2562 | TIS 2921-2562 (2019)",
+       "key": "TIS 2921",
+       "family": "TIS 2921",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2921",
+     "family": "TIS 2921",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "1. ภาชนะและเครื่องใช้เมลามีน-\nฟอร์แมลดีไฮด์ ยูเรีย-\nฟอร์แมลดีไฮด์ และเมลามีน-\nยูเรีย-ฟอร์แมลดีไฮด์\nสำหรับอาหาร : เฉพาะด้าน\nความปลอดภัย (Melamine – formaldehyde urea –\nformaldehyde and melamine –\nurea – formaldehyde utensils for\nfood : safety requirement)",
+   "page": 16,
+   "rows": [
+    {
+     "page": 16,
+     "parameter": "- ปริมาณสารที่ละลายออกมา (ต่อ)\n(Migration test) (Cont.)\n• โลหะ (ต่อ)\n(Metal) (Cont.)\n- ทองแดง\n0.1 mg/kg ถึง 50 mg/kg\n(Copper\n0.1 mg/kg to 50 mg/kg)\n- เหล็ก\n0.1 mg/kg ถึง 50 mg/kg\n(Iron\n0.1 mg/kg to 50 mg/kg)\n- ลิเทียม\n0.1 mg/kg ถึง 50 mg/kg\n(Lithium\n0.1 mg/kg to 50 mg/kg)\n- แมงกานีส\n0.1 mg/kg ถึง 50 mg/kg\n(Manganese\n0.1 mg/kg to 50 mg/kg)\n- สังกะสี\n0.1 mg/kg ถึง 50 mg/kg\n(Zinc\n0.1 mg/kg to 50 mg/kg)",
+     "method": "- มอก. 2921-2562\n(TIS 2921-2562 (2019))",
+     "standards": [
+      {
+       "raw": "มอก. 2921-2562 | TIS 2921-2562 (2019)",
+       "key": "TIS 2921",
+       "family": "TIS 2921",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- ปริมาณสารที่ละลายออกมา (ต่อ)\n(Migration test) (Cont.)\n• โลหะ (ต่อ)\n(Metal) (Cont.)\n- นิกเกิล\n0.01 mg/kg ถึง 50 mg/kg\n(Nickel\n0.01 mg/kg to 50 mg/kg)\n• ฟอร์แมลดีไฮด์\n0.9 mg/kg ถึง 18 mg/kg\n(Formaldehyde\n0.9 mg/kg to 18 mg/kg)\n• เมลามีน\n0.6 mg/kg ถึง 36 mg/kg\n(Melamine\n0.6 mg/kg to 36 mg/kg)\n- การบรรจุ\n(Packaging)\n- เครื่องหมายและฉลาก\n(Marking and labeling)",
+     "method": "- มอก. 2921-2562\n(TIS 2921-2562 (2019))",
+     "standards": [
+      {
+       "raw": "มอก. 2921-2562 | TIS 2921-2562 (2019)",
+       "key": "TIS 2921",
+       "family": "TIS 2921",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2921",
+     "family": "TIS 2921",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "2. ภาชนะบรรจุประเภทเซรามิก\nแก้ว เซรามิกแก้ว ภาชนะอีนาเมล\nและผิวเคลือบซิลิกา\n(Ceramic ware, glassware, glass\nceramic enamel ware and silica\nsurface)",
+   "page": 18,
+   "rows": [
+    {
+     "page": 18,
+     "parameter": "- ปริมาณตะกั่วและแคดเมียม\nบริเวณพื้นผิวของภาชนะทั่วไป\n(Lead and cadmium release, internal\nextraction-general)\n• ตะกั่ว\n0.1 mg/L ถึง 50 mg/L\n(Lead\n0.1 mg/L to 50 mg/L)\n• แคดเมียม\n0.01 mg/L ถึง 5 mg/L\n(Cadmium\n0.01 mg/L to 5 mg/L)",
+     "method": "- มอก. 564-2546\n(TIS 564-2546 (2003))\n- มอก. 601-2546\n(TIS 601-2546 (2003))\n- มอก. 602-2546\n(TIS 602-2546 (2003))\n- มอก. 603-2546\n(TIS 603-2546 (2003))\n- มอก. 32 เล่ม 1-2568\n(TIS 32 Part 1-2568 (2025))\n- มอก. 32 เล่ม 5-2568\n(TIS 32 Part 5-2568 (2025))\n- ISO 6486-1:2019\n- EN 1388-1:1995\n- BS EN 1388-1:1996\n- EN 1388-2:1995\n- BS EN 1388-2:1996\n- Directive 84/500/EEC (with\namendment 2005/31/EC)\n- BS 6748:1986+A1:2011\n- American FDA\n- Proposition 65, California’s\nSafe Drinking Water and\nToxic Enforcement Act\n- ASTM C738-94 (2025)\n- AOAC 973.32 (1977)\n- AOAC 973.82 (1977)\n- ISO 7086-1:2019",
+     "standards": [
+      {
+       "raw": "มอก. 564-2546 | TIS 564-2546 (2003)",
+       "key": "TIS 564",
+       "family": "TIS 564",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 601-2546 | TIS 601-2546 (2003)",
+       "key": "TIS 601",
+       "family": "TIS 601",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 602-2546 | TIS 602-2546 (2003)",
+       "key": "TIS 602",
+       "family": "TIS 602",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 603-2546 | TIS 603-2546 (2003)",
+       "key": "TIS 603",
+       "family": "TIS 603",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 32 เล่ม 1-2568 | TIS 32 Part 1-2568 (2025)",
+       "key": "TIS 32-1",
+       "family": "TIS 32",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 32 เล่ม 5-2568 | TIS 32 Part 5-2568 (2025)",
+       "key": "TIS 32-5",
+       "family": "TIS 32",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6486-1:2019",
+       "key": "ISO 6486-1",
+       "family": "ISO 6486",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 1388-1:1995",
+       "key": "EN 1388-1",
+       "family": "EN 1388",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 1388-1:1996",
+       "key": "BS EN 1388-1",
+       "family": "BS EN 1388",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1388-1"
+       ]
+      },
+      {
+       "raw": "EN 1388-2:1995",
+       "key": "EN 1388-2",
+       "family": "EN 1388",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 1388-2:1996",
+       "key": "BS EN 1388-2",
+       "family": "BS EN 1388",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1388-2"
+       ]
+      },
+      {
+       "raw": "Directive 84/500/EEC",
+       "key": "EU Directive 84/500/EEC",
+       "family": "EU Directive 84/500/EEC",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS 6748:1986+A1:2011",
+       "key": "BS 6748",
+       "family": "BS 6748",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C738-94 (2025)",
+       "key": "ASTM C738",
+       "family": "ASTM C738",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 973.32 (1977)",
+       "key": "AOAC 973.32",
+       "family": "AOAC 973.32",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AOAC 973.82 (1977)",
+       "key": "AOAC 973.82",
+       "family": "AOAC 973.82",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 7086-1:2019",
+       "key": "ISO 7086-1",
+       "family": "ISO 7086",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "American FDA",
+       "kind": "description"
+      },
+      {
+       "text": "Proposition 65, California’s\nSafe Drinking Water and\nToxic Enforcement Act",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 564",
+     "family": "TIS 564",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 601",
+     "family": "TIS 601",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 602",
+     "family": "TIS 602",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 603",
+     "family": "TIS 603",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 32-1",
+     "family": "TIS 32",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 32-5",
+     "family": "TIS 32",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6486-1",
+     "family": "ISO 6486",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 1388-1",
+     "family": "EN 1388",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 1388-1",
+     "family": "BS EN 1388",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1388-1"
+     ]
+    },
+    {
+     "key": "EN 1388-2",
+     "family": "EN 1388",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 1388-2",
+     "family": "BS EN 1388",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1388-2"
+     ]
+    },
+    {
+     "key": "EU Directive 84/500/EEC",
+     "family": "EU Directive 84/500/EEC",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS 6748",
+     "family": "BS 6748",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C738",
+     "family": "ASTM C738",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 973.32",
+     "family": "AOAC 973.32",
+     "role": "หลัก"
+    },
+    {
+     "key": "AOAC 973.82",
+     "family": "AOAC 973.82",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7086-1",
+     "family": "ISO 7086",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโภคภัณฑ์ (Consumer products field)",
+   "product": "2. ภาชนะบรรจุประเภทเซรามิก\nแก้ว เซรามิกแก้ว ภาชนะอีนาเมล\nและผิวเคลือบซิลิกา (Ceramic ware, glassware, glass\nceramic enamel ware and silica\nsurface)",
+   "page": 19,
+   "rows": [
+    {
+     "page": 19,
+     "parameter": "- ปริมาณตะกั่วและแคดเมียม\nบริเวณริมและขอบของภาชนะ\n(Lead and cadmium release, lip and rim)\n• ตะกั่ว\n0.05 mg/L ถึง 20 mg/L\n(Lead\n0.05 mg/L to 20 mg/L)\n• แคดเมียม\n0.005 mg/L ถึง 2 mg/L\n(Cadmium\n0.005 mg/L to 2 mg/L)",
+     "method": "- มอก. 564-2546\n(TIS 564-2546 (2003))\n- มอก. 601-2546\n(TIS 601-2546 (2003))\n- มอก. 602-2546\n(TIS 602-2546 (2003))\n- มอก. 32 เล่ม 1-2568\n(TIS 32 Part 1-2568 (2025))\n- ISO 6486-1:2019\n- EN 1388-2:1995\n- BS EN 1388-2:1996\n- ASTM C927-25a\n- American FDA\n- Proposition 65, California’s\nSafe Drinking Water and\nToxic Enforcement Act",
+     "standards": [
+      {
+       "raw": "มอก. 564-2546 | TIS 564-2546 (2003)",
+       "key": "TIS 564",
+       "family": "TIS 564",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 601-2546 | TIS 601-2546 (2003)",
+       "key": "TIS 601",
+       "family": "TIS 601",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 602-2546 | TIS 602-2546 (2003)",
+       "key": "TIS 602",
+       "family": "TIS 602",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 32 เล่ม 1-2568 | TIS 32 Part 1-2568 (2025)",
+       "key": "TIS 32-1",
+       "family": "TIS 32",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6486-1:2019",
+       "key": "ISO 6486-1",
+       "family": "ISO 6486",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 1388-2:1995",
+       "key": "EN 1388-2",
+       "family": "EN 1388",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 1388-2:1996",
+       "key": "BS EN 1388-2",
+       "family": "BS EN 1388",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1388-2"
+       ]
+      },
+      {
+       "raw": "ASTM C927-25a",
+       "key": "ASTM C927",
+       "family": "ASTM C927",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "American FDA",
+       "kind": "description"
+      },
+      {
+       "text": "Proposition 65, California’s\nSafe Drinking Water and\nToxic Enforcement Act",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- ปริมาณตะกั่วและแคดเมียม\nสำหรับภาชนะแบบก้นตื้น\n(Lead and cadmium release, for flatware)\n• ตะกั่ว\n0.02 mg/dm2 ถึง 6.5 mg/dm2\n(Lead\n0.02 mg/dm2 to 6.5 mg/dm2)\n• แคดเมียม\n0.002 mg/dm2 ถึง 0.65 mg/dm2\n(Cadmium\n0.002 mg/dm2 to 0.65 mg/dm2)",
+     "method": "- มอก. 564-2546\n(TIS 564-2546 (2003))\n- มอก. 601-2546\n(TIS 601-2546 (2003))\n- มอก. 602-2546\n(TIS 602-2546 (2003))\n- มอก. 603-2546\n(TIS 603-2546 (2003))\n- มอก. 32 เล่ม 1-2568\n(TIS 32 Part 1-2568 (2025))\n- ISO 6486-1:2019\n- EN 1388-1:1995\n- BS EN 1388-1:1996\n- EN 1388-2:1995\n- BS EN 1388-2:1996\n- Directive 84/500/EEC (with\namendment 2005/31/EC)\n- BS 6748:1986+A1:2011",
+     "standards": [
+      {
+       "raw": "มอก. 564-2546 | TIS 564-2546 (2003)",
+       "key": "TIS 564",
+       "family": "TIS 564",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 601-2546 | TIS 601-2546 (2003)",
+       "key": "TIS 601",
+       "family": "TIS 601",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 602-2546 | TIS 602-2546 (2003)",
+       "key": "TIS 602",
+       "family": "TIS 602",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 603-2546 | TIS 603-2546 (2003)",
+       "key": "TIS 603",
+       "family": "TIS 603",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 32 เล่ม 1-2568 | TIS 32 Part 1-2568 (2025)",
+       "key": "TIS 32-1",
+       "family": "TIS 32",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6486-1:2019",
+       "key": "ISO 6486-1",
+       "family": "ISO 6486",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 1388-1:1995",
+       "key": "EN 1388-1",
+       "family": "EN 1388",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 1388-1:1996",
+       "key": "BS EN 1388-1",
+       "family": "BS EN 1388",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1388-1"
+       ]
+      },
+      {
+       "raw": "EN 1388-2:1995",
+       "key": "EN 1388-2",
+       "family": "EN 1388",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 1388-2:1996",
+       "key": "BS EN 1388-2",
+       "family": "BS EN 1388",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1388-2"
+       ]
+      },
+      {
+       "raw": "Directive 84/500/EEC",
+       "key": "EU Directive 84/500/EEC",
+       "family": "EU Directive 84/500/EEC",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS 6748:1986+A1:2011",
+       "key": "BS 6748",
+       "family": "BS 6748",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 564",
+     "family": "TIS 564",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 601",
+     "family": "TIS 601",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 602",
+     "family": "TIS 602",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 32-1",
+     "family": "TIS 32",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6486-1",
+     "family": "ISO 6486",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 1388-2",
+     "family": "EN 1388",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 1388-2",
+     "family": "BS EN 1388",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1388-2"
+     ]
+    },
+    {
+     "key": "ASTM C927",
+     "family": "ASTM C927",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 603",
+     "family": "TIS 603",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 1388-1",
+     "family": "EN 1388",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 1388-1",
+     "family": "BS EN 1388",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1388-1"
+     ]
+    },
+    {
+     "key": "EU Directive 84/500/EEC",
+     "family": "EU Directive 84/500/EEC",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS 6748",
+     "family": "BS 6748",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. กระเบื้องเซรามิก\n(Ceramic tiles)",
+   "page": 21,
+   "rows": [
+    {
+     "page": 21,
+     "parameter": "- มิติและคุณภาพผิวหน้า\n(Dimensions and surface quality)",
+     "method": "- มอก. 2508-2555 อ้างถึง\nมอก. 2398 เล่ม 2-2563\n(TIS 2508-2555 (2012) refer to\nTIS 2398 Part 2-2563 (2020))\n- ISO 13006 : 2018 อ้างถึง\nISO 10545-2 : 2018\n(ISO 13006 : 2018 refer to\nISO 10545-2 : 2018)\n- EN 14411 : 2016 อ้างถึง\nEN ISO 10545-2 : 2018\n(EN 14411 : 2016 refer to\nEN ISO 10545-2 : 2018)\n- BS EN 14411 : 2016 อ้างถึง\nBS EN ISO 10545-2 : 2018\n(BS EN 14411 : 2016 refer to\nBS EN ISO 10545-2 : 2018)",
+     "standards": [
+      {
+       "raw": "มอก. 2508-2555 | TIS 2508-2555 (2012)",
+       "key": "TIS 2508",
+       "family": "TIS 2508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2398 เล่ม 2-2563 | TIS 2398 Part 2-2563 (2020)",
+       "key": "TIS 2398-2",
+       "family": "TIS 2398",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 13006 : 2018",
+       "key": "ISO 13006",
+       "family": "ISO 13006",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 10545-2 : 2018",
+       "key": "ISO 10545-2",
+       "family": "ISO 10545",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "EN 14411 : 2016",
+       "key": "EN 14411",
+       "family": "EN 14411",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN ISO 10545-2 : 2018",
+       "key": "EN ISO 10545-2",
+       "family": "EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "ISO 10545-2"
+       ]
+      },
+      {
+       "raw": "BS EN 14411 : 2016",
+       "key": "BS EN 14411",
+       "family": "BS EN 14411",
+       "role": "หลัก",
+       "aliases": [
+        "EN 14411"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 10545-2 : 2018",
+       "key": "BS EN ISO 10545-2",
+       "family": "BS EN ISO 10545",
+       "role": "ถูกอ้างถึง",
+       "aliases": [
+        "EN ISO 10545-2",
+        "ISO 10545-2"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2508",
+     "family": "TIS 2508",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2398-2",
+     "family": "TIS 2398",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 13006",
+     "family": "ISO 13006",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 10545-2",
+     "family": "ISO 10545",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "EN 14411",
+     "family": "EN 14411",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN ISO 10545-2",
+     "family": "EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "ISO 10545-2"
+     ]
+    },
+    {
+     "key": "BS EN 14411",
+     "family": "BS EN 14411",
+     "role": "หลัก",
+     "aliases": [
+      "EN 14411"
+     ]
+    },
+    {
+     "key": "BS EN ISO 10545-2",
+     "family": "BS EN ISO 10545",
+     "role": "ถูกอ้างถึง",
+     "aliases": [
+      "EN ISO 10545-2",
+      "ISO 10545-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

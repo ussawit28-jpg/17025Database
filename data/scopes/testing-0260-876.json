@@ -1,0 +1,385 @@
+{
+ "id": 876,
+ "type": "testing",
+ "accreditation_no": "0260",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-385/Mgo3WbOIhy-date_time20240325_030340..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-385/Mgo3WbOIhy-date_time20240325_030340..pdf",
+  "sha256": "388aaee4756915ea299b3545793012da518430ddeb48cb518c1367708d2c1fb7",
+  "bytes": 217348
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0103",
+  "accreditation_no": "0260",
+  "issue_no": "3",
+  "valid_from": "28 กุมภาพันธ์ พ.ศ. 2567",
+  "valid_to": "20 ธันวาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Low carbon steel and low\nalloy steel",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "− Carbon\n0.015% to 0.341% by weight\n− Silicon\n0.010% to 0.931% by weight\n− Manganese\n0.067% to 1.912% by weight\n− Phosphorus\n0.002% to 0.034 6% by weight\n− Sulfur\n0.002 4% to 0.029 5% by weight\n− Chromium\n0.024% to 1.468% by weight\n− Molybdenum\n0.003 5% to 0.056% by weight\n− Nickel\n0.021% to 0.244% by weight\n− Aluminium\n0.012% to 0.070 6% by weight\n− Boron\n0.000 3% to 0.001 8% by weight",
+     "method": "- JIS G 1253:2002 and\nAmendment 1:2013",
+     "standards": [
+      {
+       "raw": "JIS G 1253:2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Cobalt\n0.002 0% to 0.061 6% by weight\n− Copper\n0.015% to 0.298% by weight\n− Niobium\n0.005% to 0.041 6% by weight\n− Tin\n0.001 0% to 0.047 9% by weight\n− Titanium\n0.000 5% to 0.095 2% by weight\n− Vanadium\n0.009% to 0.201 0% by weight",
+     "method": "- JIS G 1253:2002 and\nAmendment 1:2013",
+     "standards": [
+      {
+       "raw": "JIS G 1253:2002",
+       "key": "JIS G1253",
+       "family": "JIS G1253",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS G1253",
+     "family": "JIS G1253",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. เหล็กกล้าแผ่นม้วน แผ่นหนา\nและแผ่นบาง\n(Steel strip, plate and sheet)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "− ความต้านแรงดึง\n(Tensile strength)\n− ความเค้นคราก\n(Yield strength)\n− ความยืด\n(Elongation)",
+     "method": "− มอก. 2172 เล่ม 1–2565\n(TIS 2172 Part 1–2565 (2022))\n− JIS Z 2241:2022 and\nAmendment 1:2023\n− EN 10002-1:2001\n− EN ISO 6892-1:2016\n− ISO 6892-1:2019\n− MS ISO 6892-1:2017\n− IS 1608:2005",
+     "standards": [
+      {
+       "raw": "มอก. 2172 เล่ม 1–2565 | TIS 2172 Part 1–2565 (2022)",
+       "key": "TIS 2172-1",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241:2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 10002-1:2001",
+       "key": "EN 10002-1",
+       "family": "EN 10002",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN ISO 6892-1:2016",
+       "key": "EN ISO 6892-1",
+       "family": "EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "ISO 6892-1:2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS ISO 6892-1:2017",
+       "key": "MS ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "IS 1608:2005",
+       "key": "IS 1608",
+       "family": "IS 1608",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− สภาพดัดโค้งได้\n(Bendability)",
+     "method": "− มอก. 2173–2564\n(TIS 2173–2564 (2021))\n− JIS Z 2248:2022 and\nAmendment 1:2022R\n− ISO 7438:2020\n− MS ISO 7438:2017\n− IS 1599:2012",
+     "standards": [
+      {
+       "raw": "มอก. 2173–2564 | TIS 2173–2564 (2021)",
+       "key": "TIS 2173",
+       "family": "TIS 2173",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2248:2022",
+       "key": "JIS Z2248",
+       "family": "JIS Z2248",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 7438:2020",
+       "key": "ISO 7438",
+       "family": "ISO 7438",
+       "role": "หลัก"
+      },
+      {
+       "raw": "MS ISO 7438:2017",
+       "key": "MS ISO 7438",
+       "family": "ISO 7438",
+       "role": "หลัก",
+       "aliases": [
+        "ISO 7438"
+       ]
+      },
+      {
+       "raw": "IS 1599:2012",
+       "key": "IS 1599",
+       "family": "IS 1599",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2172-1",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 10002-1",
+     "family": "EN 10002",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN ISO 6892-1",
+     "family": "EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 6892-1"
+     ]
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "MS ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 6892-1"
+     ]
+    },
+    {
+     "key": "IS 1608",
+     "family": "IS 1608",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2173",
+     "family": "TIS 2173",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2248",
+     "family": "JIS Z2248",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 7438",
+     "family": "ISO 7438",
+     "role": "หลัก"
+    },
+    {
+     "key": "MS ISO 7438",
+     "family": "ISO 7438",
+     "role": "หลัก",
+     "aliases": [
+      "ISO 7438"
+     ]
+    },
+    {
+     "key": "IS 1599",
+     "family": "IS 1599",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. เหล็กกล้าแผ่นม้วน\n(Steel strip)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "− ความหนา (Thickness)\n− ความกว้าง (Width)",
+     "method": "− มอก. 528–2560\n(TIS 528–2560 (2017))\n− มอก. 1479–2558\n(TIS 1479–2558 (2015))\n− มอก. 1999–2560\n(TIS 1999–2560 (2017))\n− มอก. 2060–2560\n(TIS 2060–2560 (2017))\n− มอก. 2914–2561\n(TIS 2914–2561 (2018))",
+     "standards": [
+      {
+       "raw": "มอก. 528–2560 | TIS 528–2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1479–2558 | TIS 1479–2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1999–2560 | TIS 1999–2560 (2017)",
+       "key": "TIS 1999",
+       "family": "TIS 1999",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2060–2560 | TIS 2060–2560 (2017)",
+       "key": "TIS 2060",
+       "family": "TIS 2060",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2914–2561 | TIS 2914–2561 (2018)",
+       "key": "TIS 2914",
+       "family": "TIS 2914",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− ลักษณะทั่วไป (Appearance)\n− เครื่องหมายและฉลาก\n(Marking and Labelling)",
+     "method": "− มอก. 528–2560\n(TIS 528–2560 (2017))\n− มอก. 1479–2558\n(TIS 1479–2558 (2015))\n− มอก. 1499–2563\n(TIS 1499–2563 (2020))\n− มอก. 1735–2563\n(TIS 1735–2563 (2020))\n− มอก. 1999–2560\n(TIS 1999–2560 (2017))\n− มอก. 2011–2563\n(TIS 2011–2563 (2020))\n− มอก. 2060–2560\n(TIS 2060–2560 (2017))\n− มอก. 3106–2563\n(TIS 3106–2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 528–2560 | TIS 528–2560 (2017)",
+       "key": "TIS 528",
+       "family": "TIS 528",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1479–2558 | TIS 1479–2558 (2015)",
+       "key": "TIS 1479",
+       "family": "TIS 1479",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1499–2563 | TIS 1499–2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1735–2563 | TIS 1735–2563 (2020)",
+       "key": "TIS 1735",
+       "family": "TIS 1735",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1999–2560 | TIS 1999–2560 (2017)",
+       "key": "TIS 1999",
+       "family": "TIS 1999",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2011–2563 | TIS 2011–2563 (2020)",
+       "key": "TIS 2011",
+       "family": "TIS 2011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2060–2560 | TIS 2060–2560 (2017)",
+       "key": "TIS 2060",
+       "family": "TIS 2060",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3106–2563 | TIS 3106–2563 (2020)",
+       "key": "TIS 3106",
+       "family": "TIS 3106",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 528",
+     "family": "TIS 528",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1479",
+     "family": "TIS 1479",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1999",
+     "family": "TIS 1999",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2060",
+     "family": "TIS 2060",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2914",
+     "family": "TIS 2914",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1499",
+     "family": "TIS 1499",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1735",
+     "family": "TIS 1735",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2011",
+     "family": "TIS 2011",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3106",
+     "family": "TIS 3106",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

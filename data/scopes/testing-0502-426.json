@@ -1,0 +1,3270 @@
+{
+ "id": 426,
+ "type": "testing",
+ "accreditation_no": "0502",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_130/H03rUCXBoA-date_time20241022_031010.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_130/H03rUCXBoA-date_time20241022_031010.pdf",
+  "sha256": "00d632810112a03f3662fe96811f3a500d11f96072e1033fe01161bfc1ba7e80",
+  "bytes": 360818
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 30,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0018",
+  "accreditation_no": "0502",
+  "issue_no": "4",
+  "valid_from": "24 กันยายน พ.ศ. 2567",
+  "valid_to": "10 พฤศจิกายน พ.ศ. 2570",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กและเหล็กกล้า\n(Iron and Steel)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Tensile strength\nLoad 50 kN to 1800 kN",
+     "method": "- มอก. 244 เล่ม 4-2525\n(TIS 244 Part 4-2525 (1982))\n- มอก. 244 เล่ม 5-2525\n(TIS 244 Part 5-2525 (1982))\n- มอก. 2172-2565\n(TIS 2172-2565 (2022))\n- ABS Part 2 : 2016\n- ABS Part 2 : 2022\n- AS 1391 : 2017\n- AS 1391 : 2020\n- ASME SA-370-23,SECTION II\nPART A\n- ASTM A370-20\n- ASTM A370-21\n- ASTM A370-22\n- ASTM A370-23",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 5-2525 | TIS 244 Part 5-2525 (1982)",
+       "key": "TIS 244-5",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172-2565 | TIS 2172-2565 (2022)",
+       "key": "TIS 2172",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ABS Part 2 : 2016 | ABS Part 2 : 2022",
+       "key": "ABS Part 2",
+       "family": "ABS Part 2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1391 : 2017 | AS 1391 : 2020",
+       "key": "AS 1391",
+       "family": "AS 1391",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME SA-370-23",
+       "key": "ASME SA-370",
+       "family": "ASME SA-370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-20 | ASTM A370-21 | ASTM A370-22 | ASTM A370-23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-5",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "ABS Part 2",
+     "family": "ABS Part 2",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1391",
+     "family": "AS 1391",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME SA-370",
+     "family": "ASME SA-370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กและเหล็กกล้า (Iron and Steel)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Tensile strength\nLoad 50 kN to 1800 kN\n(Cont.)",
+     "method": "- ASTM E8/E8M-16a\n- ASTM E8/E8M-21\n- ASTM E8/E8M-22\n- BS EN 10002-1 : 2001\n- BS EN ISO 6892-1 : 2016\n- BS EN ISO 6892-1 : 2019\n- BS EN ISO 6892-2 : 2018\n- ISO 6892-1 : 2016\n- ISO 6892-1 : 2019\n- ISO 6892-2 : 2018\n- DNVGL-OS-B101 : 2018\n- DNVGL-OS-B101 : 2020\n- DNV-OS-F101 : 2013\n- DNV-OS-F101 : 2021\n- JIS Z 2241 : 2011\n- JIS Z 2241 : 2022\n- Lloyd's Register : 2014",
+     "standards": [
+      {
+       "raw": "ASTM E8/E8M-16a | ASTM E8/E8M-21 | ASTM E8/E8M-22",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10002-1 : 2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 6892-1 : 2016 | BS EN ISO 6892-1 : 2019",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 6892-2 : 2018",
+       "key": "BS EN ISO 6892-2",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-2",
+        "ISO 6892-2"
+       ]
+      },
+      {
+       "raw": "ISO 6892-1 : 2016 | ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-2 : 2018",
+       "key": "ISO 6892-2",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-OS-B101 : 2018 | DNVGL-OS-B101 : 2020",
+       "key": "DNV OS-B101",
+       "family": "DNV OS-B101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-F101 : 2013 | DNV-OS-F101 : 2021",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241 : 2011 | JIS Z 2241 : 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Lloyd's Register :",
+       "key": "Lloyd's Register",
+       "family": "Lloyd's Register",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Yield strength\nLoad 50 kN to 1800 kN",
+     "method": "- มอก. 244 เล่ม 4-2525\n(TIS 244 Part 4-2525 (1982))\n- มอก. 244 เล่ม 5-2525\n(TIS 244 Part 5-2525 (1982))\n- มอก. 2172-2565\n(TIS 2172-2565 (2022))",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 4-2525 | TIS 244 Part 4-2525 (1982)",
+       "key": "TIS 244-4",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 5-2525 | TIS 244 Part 5-2525 (1982)",
+       "key": "TIS 244-5",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172-2565 | TIS 2172-2565 (2022)",
+       "key": "TIS 2172",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Yield strength\nLoad 50 kN to 1800 kN\n(Cont.)",
+     "method": "- ASTM A370-20\n- ASTM A370-21\n- ASTM A370-22\n- ASTM A370-23\n- BS EN 10002-1 : 2001\n- BS EN ISO 6892-1 : 2019\n- BS EN ISO 6892-2 : 2018\n- ISO 6892-1 : 2019\n- ISO 6892-2 : 2018\n- JIS Z 2241 : 2011\n- JIS Z 2241 : 2022",
+     "standards": [
+      {
+       "raw": "ASTM A370-20 | ASTM A370-21 | ASTM A370-22 | ASTM A370-23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10002-1 : 2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 6892-1 : 2019",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 6892-2 : 2018",
+       "key": "BS EN ISO 6892-2",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-2",
+        "ISO 6892-2"
+       ]
+      },
+      {
+       "raw": "ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6892-2 : 2018",
+       "key": "ISO 6892-2",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241 : 2011 | JIS Z 2241 : 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Yield strength (0.2% offset)\nLoad 50 kN to 1800 kN",
+     "method": "- ABS Part 2 : 2016\n- ABS Part 2 : 2022\n- มอก. 2172-2565\n(TIS 2172-2565 (2022))\n- BS EN ISO 6892-1 : 2019\n- ISO 6892-1 : 2019\n- BS EN 10002-1 : 2001\n- JIS Z 2241 : 2011\n- JIS Z 2241 : 2022",
+     "standards": [
+      {
+       "raw": "ABS Part 2 : 2016 | ABS Part 2 : 2022",
+       "key": "ABS Part 2",
+       "family": "ABS Part 2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172-2565 | TIS 2172-2565 (2022)",
+       "key": "TIS 2172",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 6892-1 : 2019",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10002-1 : 2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "JIS Z 2241 : 2011 | JIS Z 2241 : 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Yield strength (0.2% offset)\nLoad 50 kN to 1800 kN\n(Cont.)",
+     "method": "- ASTM A370-20\n- ASTM A370-21\n- ASTM A370-22\n- ASTM A370-23",
+     "standards": [
+      {
+       "raw": "ASTM A370-20 | ASTM A370-21 | ASTM A370-22 | ASTM A370-23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Upper yield strength\nLoad 50 kN to 1800 kN",
+     "method": "- BS EN ISO 6892-1 : 2019\n- ISO 6892-1 : 2019\n- BS EN 10002-1 : 2001\n- JIS Z 2241 : 2011\n- JIS Z 2241 : 2022\n- Lloyd's Register : 2014",
+     "standards": [
+      {
+       "raw": "BS EN ISO 6892-1 : 2019",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10002-1 : 2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "JIS Z 2241 : 2011 | JIS Z 2241 : 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Lloyd's Register :",
+       "key": "Lloyd's Register",
+       "family": "Lloyd's Register",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Lower yield strength\nLoad 50 kN to 1800 kN",
+     "method": "- BS EN ISO 6892-1 : 2019\n- ISO 6892-1 : 2019\n- BS EN 10002-1 : 2001\n- JIS Z 2241 : 2011\n- JIS Z 2241 : 2022",
+     "standards": [
+      {
+       "raw": "BS EN ISO 6892-1 : 2019",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10002-1 : 2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "JIS Z 2241 : 2011 | JIS Z 2241 : 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Determining Volume Fraction\nby Systematic Manual Point\nCount",
+     "method": "- ASTM E562 : 2011\n- ASTM E562-2019",
+     "standards": [
+      {
+       "raw": "ASTM E562 : 2011 | ASTM E562-2019",
+       "key": "ASTM E562",
+       "family": "ASTM E562",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Intergranular Corrosion test",
+     "method": "- ASTM A262-15 Practice E\n- ASTM A262-15 Practice A\n- ASTM A262-15 Practice C\n- ISO 3651-2 : 1998 Method A",
+     "standards": [
+      {
+       "raw": "ASTM A262-15",
+       "key": "ASTM A262",
+       "family": "ASTM A262",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 3651-2 : 1998",
+       "key": "ISO 3651-2",
+       "family": "ISO 3651",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Pitting Corrosion test",
+     "method": "- ASTM A923-14 Method C\n- ASTM A923-23 Method C\n- ASTM G48-11 (Reapproved\n2015) method A\n- ASTM G48-11 (Reapproved\n2020) Method A",
+     "standards": [
+      {
+       "raw": "ASTM A923-14 | ASTM A923-23",
+       "key": "ASTM A923",
+       "family": "ASTM A923",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM G48-11 (Reapproved\n2015) | ASTM G48-11 (Reapproved\n2020)",
+       "key": "ASTM G48",
+       "family": "ASTM G48",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- Determining the Inclusion\nContent of Steel\n- Elongation\nLoad 50 kN to 1800 kN",
+     "method": "- ASTM E45-18a\n- มอก. 2172-2565\n(TIS 2172-2565 (2022))\n- BS EN ISO 6892-1 : 2019\n- ISO 6892-1 : 2019\n- BS EN 10002-1 : 2001\n- JIS Z 2241 : 2011\n- JIS Z 2241 : 2022\n- ASTM A370-20\n- ASTM A370-21\n- ASTM A370-22\n- ASTM A370-23",
+     "standards": [
+      {
+       "raw": "ASTM E45-18a",
+       "key": "ASTM E45",
+       "family": "ASTM E45",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2172-2565 | TIS 2172-2565 (2022)",
+       "key": "TIS 2172",
+       "family": "TIS 2172",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 6892-1 : 2019",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10002-1 : 2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "JIS Z 2241 : 2011 | JIS Z 2241 : 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-20 | ASTM A370-21 | ASTM A370-22 | ASTM A370-23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Elongation\nLoad 50 kN to 1800 kN\n(Cont.)",
+     "method": "- ASTM E8/E8M-16a\n- ASTM E8/E8M-21\n- ASTM E8/E8M-22\n- DNV-OS-F101 : 2013\n- DNV-OS-F101 : 2021\n- Lloyd's Register : 2014\n- ABS Part 2 : 2016\n- ABS Part 2 : 2022",
+     "standards": [
+      {
+       "raw": "ASTM E8/E8M-16a | ASTM E8/E8M-21 | ASTM E8/E8M-22",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-F101 : 2013 | DNV-OS-F101 : 2021",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Lloyd's Register :",
+       "key": "Lloyd's Register",
+       "family": "Lloyd's Register",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ABS Part 2 : 2016 | ABS Part 2 : 2022",
+       "key": "ABS Part 2",
+       "family": "ABS Part 2",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Reduce section area\nLoad 50 kN to 1800 kN",
+     "method": "- BS EN ISO 6892-1 : 2019\n- ISO 6892-1 : 2019\n- BS EN 10002-1 : 2001\n- JIS Z 2241 : 2011\n- JIS Z 2241 : 2022",
+     "standards": [
+      {
+       "raw": "BS EN ISO 6892-1 : 2019",
+       "key": "BS EN ISO 6892-1",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-1",
+        "ISO 6892-1"
+       ]
+      },
+      {
+       "raw": "ISO 6892-1 : 2019",
+       "key": "ISO 6892-1",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 10002-1 : 2001",
+       "key": "BS EN 10002-1",
+       "family": "BS EN 10002",
+       "role": "หลัก",
+       "aliases": [
+        "EN 10002-1"
+       ]
+      },
+      {
+       "raw": "JIS Z 2241 : 2011 | JIS Z 2241 : 2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Bend Test\n• Guided-bend test jig",
+     "method": "- ASTM A370-20\n- ASTM A370-21\n- ASTM A370-22\n- ASTM A370-23\n- ASME SA370-21, SECTION II\nPART A\n- ASME SA370-23, SECTION II\nPART A\n- JIS Z 2248 : 2018\n- JIS Z 2248 : 2022",
+     "standards": [
+      {
+       "raw": "ASTM A370-20 | ASTM A370-21 | ASTM A370-22 | ASTM A370-23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME SA370-21 | ASME SA370-23",
+       "key": "ASME SA370",
+       "family": "ASME SA370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2248 : 2018 | JIS Z 2248 : 2022",
+       "key": "JIS Z2248",
+       "family": "JIS Z2248",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Bend Test\n• Bending device with two\nsupports and a former (Cont.)",
+     "method": "- มอก. 244 เล่ม 11-2525\n(TIS 244 Part 11-2525 (1982))\n- มอก. 244 เล่ม 12-2525\n(TIS 244 Part 12-2525 (1982))\n- มอก. 1884-2564\n(TIS 1884-2564 (2021))\n- มอก. 1999-2560\n(TIS 1999-2560 (2017))\n- มอก. 2011-2563\n(TIS 2011-2563 (2020))\n- มอก. 2140-2560\n(TIS 2140-2560 (2017))\n- BS EN ISO 7438 : 2016\n- BS EN ISO 7438 : 2020\n- ISO 7438 : 2016\n- ISO 7438 : 2020\n- JIS Z 2204-1996",
+     "standards": [
+      {
+       "raw": "มอก. 244 เล่ม 11-2525 | TIS 244 Part 11-2525 (1982)",
+       "key": "TIS 244-11",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 244 เล่ม 12-2525 | TIS 244 Part 12-2525 (1982)",
+       "key": "TIS 244-12",
+       "family": "TIS 244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1884-2564 | TIS 1884-2564 (2021)",
+       "key": "TIS 1884",
+       "family": "TIS 1884",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1999-2560 | TIS 1999-2560 (2017)",
+       "key": "TIS 1999",
+       "family": "TIS 1999",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2011-2563 | TIS 2011-2563 (2020)",
+       "key": "TIS 2011",
+       "family": "TIS 2011",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2140-2560 | TIS 2140-2560 (2017)",
+       "key": "TIS 2140",
+       "family": "TIS 2140",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 7438 : 2016 | BS EN ISO 7438 : 2020",
+       "key": "BS EN ISO 7438",
+       "family": "BS EN ISO 7438",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 7438",
+        "ISO 7438"
+       ]
+      },
+      {
+       "raw": "ISO 7438 : 2016 | ISO 7438 : 2020",
+       "key": "ISO 7438",
+       "family": "ISO 7438",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2204-1996",
+       "key": "JIS Z2204",
+       "family": "JIS Z2204",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "• Press bending method\nBend 180 degree Mandrel size:\n6, 8, 10, 12, 14, 16, 18, 19,\n20, 22, 24, 26, 27, 28, 30, 32,\n34, 36, 38.1, 40, 42, 45, 46,\n48, 50, 50.8, 52, 54, 56, 57,\n58, 60, 63.5, 64, 66, 68, 70,\n72, 73, 74, 75, 76, 78, 80, 82,\n84, 85, 86, 88, 90, 92, 94, 96,\n98, 100, 102, 112, 114, 125,\n128, 140, 152, 160, 168, 192\nmm",
+     "method": "- มอก. 2173-2564\n(TIS 2173-2564 (2021))\n- BS EN ISO 7438 : 2016\n- BS EN ISO 7438 : 2020\n- ISO 7438 : 2016\n- ISO 7438 : 2020\n- JIS Z 2248 : 2018\n- JIS Z 2248 : 2022",
+     "standards": [
+      {
+       "raw": "มอก. 2173-2564 | TIS 2173-2564 (2021)",
+       "key": "TIS 2173",
+       "family": "TIS 2173",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 7438 : 2016 | BS EN ISO 7438 : 2020",
+       "key": "BS EN ISO 7438",
+       "family": "BS EN ISO 7438",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 7438",
+        "ISO 7438"
+       ]
+      },
+      {
+       "raw": "ISO 7438 : 2016 | ISO 7438 : 2020",
+       "key": "ISO 7438",
+       "family": "ISO 7438",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2248 : 2018 | JIS Z 2248 : 2022",
+       "key": "JIS Z2248",
+       "family": "JIS Z2248",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Impact Test\n• Charpy V notch At\ntemperature -196 ºC to\n30 ºC Energy 4.3 J to 480 J",
+     "method": "- มอก. 2582-2564\n(TIS 2582-2564 (2021))\n- ISO 148-1 : 2009\n- JIS Z 2242 : 2018\n- JIS Z 2242 : 2023\n- ASTM A370-20\n- ASTM A370-21\n- ASTM A370-22\n- ASTM A370-23\n- ASTM E23-16b\n- ABS Part 2 : 2016\n- ABS Part 2 : 2022\n- AS 1544.2 : 2017\n- AS 1544.2 : 2020\n- ASME SA 370-23, Section II\nPart A\n- ASTM E23-18c\n- ASTM E23-23a\n- BS EN ISO 148-1 : 2010, 2016\n- ISO 148-1 : 2010, 2016",
+     "standards": [
+      {
+       "raw": "มอก. 2582-2564 | TIS 2582-2564 (2021)",
+       "key": "TIS 2582",
+       "family": "TIS 2582",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 148-1 : 2009 | ISO 148-1 : 2010",
+       "key": "ISO 148-1",
+       "family": "ISO 148",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2242 : 2018 | JIS Z 2242 : 2023",
+       "key": "JIS Z2242",
+       "family": "JIS Z2242",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-20 | ASTM A370-21 | ASTM A370-22 | ASTM A370-23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E23-16b | ASTM E23-18c | ASTM E23-23a",
+       "key": "ASTM E23",
+       "family": "ASTM E23",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ABS Part 2 : 2016 | ABS Part 2 : 2022",
+       "key": "ABS Part 2",
+       "family": "ABS Part 2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1544.2 : 2017 | AS 1544.2 : 2020",
+       "key": "AS 1544.2",
+       "family": "AS 1544.2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME SA 370-23",
+       "key": "ASME SA370",
+       "family": "ASME SA370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 148-1 : 2010",
+       "key": "BS EN ISO 148-1",
+       "family": "BS EN ISO 148",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 148-1",
+        "ISO 148-1"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Through-thickness tension test\n(Z-direction tension test)",
+     "method": "- ASTM A770/A770 M-03\n(Reapproved 2012)\n- ASTM A770/A770 M-03\n(Reapproved 2018)",
+     "standards": [
+      {
+       "raw": "ASTM A770/A770",
+       "key": "ASTM A770",
+       "family": "ASTM A770",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Rockwell hardness test\n• HRA\n• HRB\n• HRC",
+     "method": "- มอก. 2171-2564\n(TIS 2171 Part 1-2564 (2021))\n- ISO 6508–1 : 2016\n- ISO 6508–1 : 2023\n- ASTM E18-20\n- ASTM E18-22",
+     "standards": [
+      {
+       "raw": "มอก. 2171-2564",
+       "key": "TIS 2171",
+       "family": "TIS 2171",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TIS 2171 Part 1-2564 (2021)",
+       "key": "TIS 2171-1",
+       "family": "TIS 2171",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6508",
+       "key": "ISO 6508",
+       "family": "ISO 6508",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E18-20 | ASTM E18-22",
+       "key": "ASTM E18",
+       "family": "ASTM E18",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Brinell hardness test\n• HBW 10/3000\nHBW 5/125",
+     "method": "- มอก. 2170 : 2547\n(TIS 2170 -2547 (2003))\n- ISO 6506–1 : 1999\n- ISO 6506-1 : 2014\n- ASTM E10-18a\n- ASTM E10-23\n- JIS Z 2243 : 2008\n- JIS Z 2243 : 2018",
+     "standards": [
+      {
+       "raw": "มอก. 2170 : 2547 | TIS 2170 -2547 (2003)",
+       "key": "TIS 2170",
+       "family": "TIS 2170",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6506",
+       "key": "ISO 6506",
+       "family": "ISO 6506",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6506-1 : 2014",
+       "key": "ISO 6506-1",
+       "family": "ISO 6506",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E10-18a | ASTM E10-23",
+       "key": "ASTM E10",
+       "family": "ASTM E10",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2243 : 2008 | JIS Z 2243 : 2018",
+       "key": "JIS Z2243",
+       "family": "JIS Z2243",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- Vickers hardness test\n• HV1\n• HV5\n• HV10",
+     "method": "- JIS Z 2244-2009\n- JIS Z 2244-2020\n- มอก. 2169 : 2564\n(TIS 2169 Part 1-2564 (2021))\n- AS 2205.6.1-2003\n- AS 2205.6.1-2018\n- ASTM E384-16\n- ASTM E384-17\n- ASTM E384-22\n- AS 1817.1:2003\n- AS 1817.1:2017\n- ISO 6507-1 : 2018\n- ISO 6507-1 : 2023\n- ASTM E92-17\n- ASTM E92-23",
+     "standards": [
+      {
+       "raw": "JIS Z 2244-2009 | JIS Z 2244-2020",
+       "key": "JIS Z2244",
+       "family": "JIS Z2244",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 2169 : 2564",
+       "key": "TIS 2169",
+       "family": "TIS 2169",
+       "role": "หลัก"
+      },
+      {
+       "raw": "TIS 2169 Part 1-2564 (2021)",
+       "key": "TIS 2169-1",
+       "family": "TIS 2169",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 2205.6.1-2003 | AS 2205.6.1-2018",
+       "key": "AS 2205.6.1",
+       "family": "AS 2205.6.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E384-16 | ASTM E384-17 | ASTM E384-22",
+       "key": "ASTM E384",
+       "family": "ASTM E384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1817.1:2003 | AS 1817.1:2017",
+       "key": "AS 1817.1",
+       "family": "AS 1817.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 6507-1 : 2018 | ISO 6507-1 : 2023",
+       "key": "ISO 6507-1",
+       "family": "ISO 6507",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E92-17 | ASTM E92-23",
+       "key": "ASTM E92",
+       "family": "ASTM E92",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Microstructure",
+     "method": "- ASTM E407–07€1\n(Reapproved 2015)\n- ASM Handbook Volume 9 :\n2004\n- ASTM E112–13\n- AS 1733 : 1976\n- ISO 643 : 2012\n- ISO 643 : 2019\n- JIS G0551 : 2013\n- JIS G0551 : 2020\n- ASTM E1268-19",
+     "standards": [
+      {
+       "raw": "ASTM E407",
+       "key": "ASTM E407",
+       "family": "ASTM E407",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASM Handbook Volume 9 :\n2004",
+       "key": "ASM Handbook 9",
+       "family": "ASM Handbook 9",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E112",
+       "key": "ASTM E112",
+       "family": "ASTM E112",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 1733 : 1976",
+       "key": "AS 1733",
+       "family": "AS 1733",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 643 : 2012 | ISO 643 : 2019",
+       "key": "ISO 643",
+       "family": "ISO 643",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS G0551 : 2013 | JIS G0551 : 2020",
+       "key": "JIS G0551",
+       "family": "JIS G0551",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E1268-19",
+       "key": "ASTM E1268",
+       "family": "ASTM E1268",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "- Chemical composition analysis\n(Optical emission\nspectrometer)\n• Aluminium\n0.004% to 0.0706%\nby weight\n• Arsenic\n0.0035% to 0.055%\nby weight\n• Boron\n0.0009% to 0.0054%\nby weight\n• Carbon\n0.015 0% to 1.05%\nby weight",
+     "method": "- ASTM E415-17\n- ASTM E415-21",
+     "standards": [
+      {
+       "raw": "ASTM E415-17 | ASTM E415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 11,
+     "parameter": "- Chemical composition analysis\n(Optical emission\nspectrometer) (Cont.)\n• Chromium\n0.024% to 2.63%\nby weight\n• Cobalt\n0.011% to 0.154%\nby weight\n• Copper\n0.015% to 0.166%\nby weight\n• Manganese\n0.067% to 1.584%\nby weight\n• Nickel\n0.021% to 4.04%\nby weight\n• Niobium\n0.005% to 0.1%\nby weight\n• Phosphorous\n0.003 1% to 0.053%\nby weight\n• Silicon\n0.026% to 0.810%\nby weight\n• Sulfur\n0.0038% to 0.037%\nby weight",
+     "method": "- ASTM E415-17\n- ASTM E415-21",
+     "standards": [
+      {
+       "raw": "ASTM E415-17 | ASTM E415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Chemical composition analysis\n(Optical emission\nspectrometer)\n- Tin\n0.009% to 0.060%\nby weight\n- Titanium\n0.0055% to 0.2%\nby weight\n- Vanadium\n0.033% to 0.3%\nby weight\n- Zirconium\n0.012 0% to 0.044%\nby weight\n- Molybdenum\n0.0200% to 0.91%\nby weight",
+     "method": "- ASTM E415-17\n- ASTM E415-21",
+     "standards": [
+      {
+       "raw": "ASTM E415-17 | ASTM E415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 12,
+     "parameter": "- Weight [Mass] of Zinc Coating",
+     "method": "- ASTM A90/90M-21\n- EN 10346 : 2015\n- ISO 1460:2020",
+     "standards": [
+      {
+       "raw": "ASTM A90",
+       "key": "ASTM A90",
+       "family": "ASTM A90",
+       "role": "หลัก"
+      },
+      {
+       "raw": "EN 10346 : 2015",
+       "key": "EN 10346",
+       "family": "EN 10346",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1460:2020",
+       "key": "ISO 1460",
+       "family": "ISO 1460",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 10002-1",
+     "family": "BS EN 10002",
+     "role": "หลัก",
+     "aliases": [
+      "EN 10002-1"
+     ]
+    },
+    {
+     "key": "BS EN ISO 6892-1",
+     "family": "BS EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6892-1",
+      "ISO 6892-1"
+     ]
+    },
+    {
+     "key": "BS EN ISO 6892-2",
+     "family": "BS EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6892-2",
+      "ISO 6892-2"
+     ]
+    },
+    {
+     "key": "ISO 6892-1",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6892-2",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "DNV OS-B101",
+     "family": "DNV OS-B101",
+     "role": "หลัก"
+    },
+    {
+     "key": "DNV OS-F101",
+     "family": "DNV OS-F101",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "Lloyd's Register",
+     "family": "Lloyd's Register",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-4",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-5",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2172",
+     "family": "TIS 2172",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ABS Part 2",
+     "family": "ABS Part 2",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E562",
+     "family": "ASTM E562",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A262",
+     "family": "ASTM A262",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3651-2",
+     "family": "ISO 3651",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A923",
+     "family": "ASTM A923",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM G48",
+     "family": "ASTM G48",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E45",
+     "family": "ASTM E45",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME SA370",
+     "family": "ASME SA370",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2248",
+     "family": "JIS Z2248",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-11",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 244-12",
+     "family": "TIS 244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1884",
+     "family": "TIS 1884",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1999",
+     "family": "TIS 1999",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2011",
+     "family": "TIS 2011",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2140",
+     "family": "TIS 2140",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 7438",
+     "family": "BS EN ISO 7438",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 7438",
+      "ISO 7438"
+     ]
+    },
+    {
+     "key": "ISO 7438",
+     "family": "ISO 7438",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2204",
+     "family": "JIS Z2204",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2173",
+     "family": "TIS 2173",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2582",
+     "family": "TIS 2582",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 148-1",
+     "family": "ISO 148",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2242",
+     "family": "JIS Z2242",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E23",
+     "family": "ASTM E23",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1544.2",
+     "family": "AS 1544.2",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 148-1",
+     "family": "BS EN ISO 148",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 148-1",
+      "ISO 148-1"
+     ]
+    },
+    {
+     "key": "ASTM A770",
+     "family": "ASTM A770",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2171",
+     "family": "TIS 2171",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2171-1",
+     "family": "TIS 2171",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6508",
+     "family": "ISO 6508",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E18",
+     "family": "ASTM E18",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2170",
+     "family": "TIS 2170",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6506",
+     "family": "ISO 6506",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6506-1",
+     "family": "ISO 6506",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E10",
+     "family": "ASTM E10",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2243",
+     "family": "JIS Z2243",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2244",
+     "family": "JIS Z2244",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2169",
+     "family": "TIS 2169",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2169-1",
+     "family": "TIS 2169",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.6.1",
+     "family": "AS 2205.6.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E384",
+     "family": "ASTM E384",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1817.1",
+     "family": "AS 1817.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 6507-1",
+     "family": "ISO 6507",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E92",
+     "family": "ASTM E92",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E407",
+     "family": "ASTM E407",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASM Handbook 9",
+     "family": "ASM Handbook 9",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E112",
+     "family": "ASTM E112",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 1733",
+     "family": "AS 1733",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 643",
+     "family": "ISO 643",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS G0551",
+     "family": "JIS G0551",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1268",
+     "family": "ASTM E1268",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A90",
+     "family": "ASTM A90",
+     "role": "หลัก"
+    },
+    {
+     "key": "EN 10346",
+     "family": "EN 10346",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1460",
+     "family": "ISO 1460",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. ชิ้นทดสอบรอยเชื่อมของโลหะ\n(Weld specimens of metal)",
+   "page": 12,
+   "rows": [
+    {
+     "page": 12,
+     "parameter": "- Tensile strength\nLoad 50 kN to 1800 kN",
+     "method": "- BS EN 895 : 1995\n- ASTM E8/E8M-21\n- ASTM E8/E8M-22\n- ASME BPVC section IX : 2019\n- ASME BPVC Section IX:2021\n- ASME BPVC Section IX:2023\n- AS 2205.2.1-2003",
+     "standards": [
+      {
+       "raw": "BS EN 895 : 1995",
+       "key": "BS EN 895",
+       "family": "BS EN 895",
+       "role": "หลัก",
+       "aliases": [
+        "EN 895"
+       ]
+      },
+      {
+       "raw": "ASTM E8/E8M-21 | ASTM E8/E8M-22",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME BPVC section IX : 2019 | ASME BPVC Section IX:2021 | ASME BPVC Section IX:2023",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 2205.2.1-2003",
+       "key": "AS 2205.2.1",
+       "family": "AS 2205.2.1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 895",
+     "family": "BS EN 895",
+     "role": "หลัก",
+     "aliases": [
+      "EN 895"
+     ]
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME BPVC IX",
+     "family": "ASME BPVC IX",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.2.1",
+     "family": "AS 2205.2.1",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. ชิ้นทดสอบรอยเชื่อมของโลหะ (Weld specimens of metal)",
+   "page": 13,
+   "rows": [
+    {
+     "page": 13,
+     "parameter": "- Tensile strength\nLoad 50 kN to 1800 kN\n(Cont.)",
+     "method": "- AS 2205.2.2-2003\n- AS 2205.2.3–2003\n- AS 2205.2.1-2018\n- AS 2205.2.2-2018\n- AS 2205.2.3–2018\n- AWS D1.1/D1.1M : 2015\n- AWS D1.1/D1.1M : 2020\n- DNV-OS-F101 : 2013\n- DNV-OS-F101 : 2021\n- Lloyd's Register : 2014\n- API Standard 1104 Twenty-First\nEdition, September 2013 Errata\n3, July 14\n- API Standard 1104 22nd Edition,\nJuly 2021\n- ABS Part 2 : 2016\n- ABS Part 2 : 2022\n- ASTM A370-20\n- ASTM A370-21\n- ASTM A370-22\n- ASTM A370-23\n- ASTM E8/E8M-16a\n- AWS D1.5 : 2015\n- AASHTO/AWS D1.5M/D1.5:2020\n- AWS B4.0 : 2016\n- AWS D1.6/D1.6M : 2007\n- AWS D1.6/D1.6M : 2017",
+     "standards": [
+      {
+       "raw": "AS 2205.2.2-2003 | AS 2205.2.2-2018",
+       "key": "AS 2205.2.2",
+       "family": "AS 2205.2.2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 2205.2.3–2003 | AS 2205.2.3–2018",
+       "key": "AS 2205.2.3",
+       "family": "AS 2205.2.3",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 2205.2.1-2018",
+       "key": "AS 2205.2.1",
+       "family": "AS 2205.2.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.1/D1.1M : 2015 | AWS D1.1/D1.1M : 2020",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-F101 : 2013 | DNV-OS-F101 : 2021",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Lloyd's Register :",
+       "key": "Lloyd's Register",
+       "family": "Lloyd's Register",
+       "role": "หลัก"
+      },
+      {
+       "raw": "API Standard 1104",
+       "key": "API 1104",
+       "family": "API 1104",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ABS Part 2 : 2016 | ABS Part 2 : 2022",
+       "key": "ABS Part 2",
+       "family": "ABS Part 2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-20 | ASTM A370-21 | ASTM A370-22 | ASTM A370-23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E8/E8M-16a",
+       "key": "ASTM E8",
+       "family": "ASTM E8",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.5 : 2015",
+       "key": "AWS D1.5",
+       "family": "AWS D1.5",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AASHTO/AWS D1.5M",
+       "key": "AASHTO/AWS D1.5",
+       "family": "AASHTO/AWS D1.5",
+       "role": "หลัก",
+       "aliases": [
+        "AWS D1.5"
+       ]
+      },
+      {
+       "raw": "AWS B4.0 : 2016",
+       "key": "AWS B4.0",
+       "family": "AWS B4.0",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.6/D1.6M : 2007 | AWS D1.6/D1.6M : 2017",
+       "key": "AWS D1.6",
+       "family": "AWS D1.6",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "- Tensile strength\nLoad 50 kN to 1800 kN\n(Cont.)",
+     "method": "- AWS D1.2/D1.2M :\n2003,2008,2014\n- BS EN ISO 4136 : 2012\n- BS EN ISO 4136 : 2022\n- ISO 4136 : 2012\n- ISO 4136 : 2022\n- BS EN ISO 15614-1 : 2004+A2 :\n2017\n- BS EN ISO 15614‑1:2017 +\nA1:2019\n- ISO 15614-1 : 2004+A2 : 2017\n- ISO 15614‑1:2017 + A1:2019\n- BS EN ISO 6892-2 : 2018\n- ISO 6892-2 : 2018\n- ISO 13585 :2012\n- ISO 13585 : 2021\n- BS EN 12797 : 2000\n- DNVGL-OS-C401 : 2013\n- DNVGL-OS-C401 : 2020\n- AWS D1.1/D1.1M : 2017\n- มอก 49 : 2560\n(TIS 49-2560 (2017))\n- CSA W47.1 – 09\n- CSA W47.1-2014\n- CSA W47.1 : 2019\n- ISO 5178 : 2011\n- ISO 5178 : 2019",
+     "standards": [
+      {
+       "raw": "AWS D1.2/D1.2M :\n2003",
+       "key": "AWS D1.2",
+       "family": "AWS D1.2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 4136 : 2012 | BS EN ISO 4136 : 2022",
+       "key": "BS EN ISO 4136",
+       "family": "BS EN ISO 4136",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 4136",
+        "ISO 4136"
+       ]
+      },
+      {
+       "raw": "ISO 4136 : 2012 | ISO 4136 : 2022",
+       "key": "ISO 4136",
+       "family": "ISO 4136",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 15614-1 : 2004+A2 :\n2017",
+       "key": "BS EN ISO 15614-1",
+       "family": "BS EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 15614-1",
+        "ISO 15614-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 15614",
+       "key": "BS EN ISO 15614",
+       "family": "BS EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 15614",
+        "ISO 15614"
+       ]
+      },
+      {
+       "raw": "ISO 15614-1 : 2004+A2 : 2017",
+       "key": "ISO 15614-1",
+       "family": "ISO 15614",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15614",
+       "key": "ISO 15614",
+       "family": "ISO 15614",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 6892-2 : 2018",
+       "key": "BS EN ISO 6892-2",
+       "family": "BS EN ISO 6892",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 6892-2",
+        "ISO 6892-2"
+       ]
+      },
+      {
+       "raw": "ISO 6892-2 : 2018",
+       "key": "ISO 6892-2",
+       "family": "ISO 6892",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 13585 :2012 | ISO 13585 : 2021",
+       "key": "ISO 13585",
+       "family": "ISO 13585",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 12797 : 2000",
+       "key": "BS EN 12797",
+       "family": "BS EN 12797",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12797"
+       ]
+      },
+      {
+       "raw": "DNVGL-OS-C401 : 2013 | DNVGL-OS-C401 : 2020",
+       "key": "DNV OS-C401",
+       "family": "DNV OS-C401",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.1/D1.1M : 2017",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก 49 : 2560 | TIS 49-2560 (2017)",
+       "key": "TIS 49",
+       "family": "TIS 49",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CSA W47.1 | CSA W47.1-2014 | CSA W47.1 : 2019",
+       "key": "CSA W47.1",
+       "family": "CSA W47.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 5178 : 2011 | ISO 5178 : 2019",
+       "key": "ISO 5178",
+       "family": "ISO 5178",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "- Bend test\n• Guided - bend test jig\nBend 180 degree Mandrel size:\n6, 8, 10, 12, 14, 16, 18, 19, 20,\n22, 24, 26, 27, 28, 30, 32, 34, 36,\n38.1, 40, 42, 45, 46, 48, 50, 50.8,\n52, 54, 56, 57, 58, 60, 63.5, 64,\n66, 68, 70, 72, 73, 74, 75, 76, 78,\n80, 82, 84, 85, 86, 88, 90, 92, 94,\n96, 98, 100, 102, 112, 114, 125,\n128, 140, 152, 160, 168, 192\nmm",
+     "method": "- ABS Part 2 : 2016\n- ABS Part 2 : 2022\n- API Standard 1104 Twenty-First\nEdition, September 2013 Errata\n3, July 14\n- API Standard 1104 22nd Edition,\nJuly 2021\n- AS 2205.3.1-2003\n- AS 2205.3.1-2018\n- AS 2205.3.3-2003\n- AS 2205.3.3-2018\n- ASME BPVC Section IX : 2019\n- ASME BPVC Section IX : 2021\n- ASME BPVC Section IX : 2023\n- ASTM A370-20\n- ASTM A370-21\n- ASTM A370-22\n- ASTM A370-23\n- AWS B4.0 : 2007\n- AWS D1.1/D1.1M : 2015\n- AWS D1.1/D1.1M : 2020\n- BS EN 12797 : 2000\n- BS EN 910 : 1996\n- BS EN ISO 5173 : 2010+A1 :\n2011\n- BS EN ISO 5173 : 2023\n- ISO 5173 : 2010+A1 : 2011\n- ISO 5173 : 2023",
+     "standards": [
+      {
+       "raw": "ABS Part 2 : 2016 | ABS Part 2 : 2022",
+       "key": "ABS Part 2",
+       "family": "ABS Part 2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "API Standard 1104",
+       "key": "API 1104",
+       "family": "API 1104",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 2205.3.1-2003 | AS 2205.3.1-2018",
+       "key": "AS 2205.3.1",
+       "family": "AS 2205.3.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 2205.3.3-2003 | AS 2205.3.3-2018",
+       "key": "AS 2205.3.3",
+       "family": "AS 2205.3.3",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME BPVC Section IX : 2019 | ASME BPVC Section IX : 2021 | ASME BPVC Section IX : 2023",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-20 | ASTM A370-21 | ASTM A370-22 | ASTM A370-23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS B4.0 : 2007",
+       "key": "AWS B4.0",
+       "family": "AWS B4.0",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.1/D1.1M : 2015 | AWS D1.1/D1.1M : 2020",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 12797 : 2000",
+       "key": "BS EN 12797",
+       "family": "BS EN 12797",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12797"
+       ]
+      },
+      {
+       "raw": "BS EN 910 : 1996",
+       "key": "BS EN 910",
+       "family": "BS EN 910",
+       "role": "หลัก",
+       "aliases": [
+        "EN 910"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 5173 : 2010+A1 :\n2011 | BS EN ISO 5173 : 2023",
+       "key": "BS EN ISO 5173",
+       "family": "BS EN ISO 5173",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 5173",
+        "ISO 5173"
+       ]
+      },
+      {
+       "raw": "ISO 5173 : 2010+A1 : 2011 | ISO 5173 : 2023",
+       "key": "ISO 5173",
+       "family": "ISO 5173",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- Bend test\n• Guided - bend test jig\nBend 180 degree Mandrel size:\n6, 8, 10, 12, 14, 16, 18, 19, 20,\n22, 24, 26, 27, 28, 30, 32, 34, 36,\n38.1, 40, 42, 45, 46, 48, 50, 50.8,\n52, 54, 56, 57, 58, 60, 63.5, 64,\n66, 68, 70, 72, 73, 74, 75, 76, 78,\n80, 82, 84, 85, 86, 88, 90, 92, 94,\n96, 98, 100, 102, 112, 114, 125,\n128, 140, 152, 160, 168, 192\nmm\n(Cont.)",
+     "method": "- DNVGL-OS-C401 : 2015\n- DNVGL-OS-C401 : 2020\n- DNV-OS-F101 : 2013\n- DNV-OS-F101 : 2021\n- ISO 13585 : 2021\n- ISO 13585 :2012\n- AWS D1.5/D1.5M : 2015\n- AASHTO/AWS D1.5M/D1.5:2020\n- AWS D1.6/D1.6M:2007\n- AWS D1.6/D1.6M:2017\n- BS EN ISO 15614-1 : 2004+A2 :\n2017\n- BS EN ISO 15614‑1:2017 +\nA1:2019\n- ISO 15614-1 : 2004+A2 : 2017\n- ISO 15614‑1:2017 + A1:2019\n- AS/NZS 2980 : 2007\n- AS/NZS 2980 : 2018\n- CSA W47.1-09\n- CSA W47.1-14\n- CSA W47.1 : 2019",
+     "standards": [
+      {
+       "raw": "DNVGL-OS-C401 : 2015 | DNVGL-OS-C401 : 2020",
+       "key": "DNV OS-C401",
+       "family": "DNV OS-C401",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-F101 : 2013 | DNV-OS-F101 : 2021",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 13585 : 2021 | ISO 13585 :2012",
+       "key": "ISO 13585",
+       "family": "ISO 13585",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.5/D1.5M : 2015",
+       "key": "AWS D1.5",
+       "family": "AWS D1.5",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AASHTO/AWS D1.5M",
+       "key": "AASHTO/AWS D1.5",
+       "family": "AASHTO/AWS D1.5",
+       "role": "หลัก",
+       "aliases": [
+        "AWS D1.5"
+       ]
+      },
+      {
+       "raw": "AWS D1.6/D1.6M:2007 | AWS D1.6/D1.6M:2017",
+       "key": "AWS D1.6",
+       "family": "AWS D1.6",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 15614-1 : 2004+A2 :\n2017",
+       "key": "BS EN ISO 15614-1",
+       "family": "BS EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 15614-1",
+        "ISO 15614-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 15614",
+       "key": "BS EN ISO 15614",
+       "family": "BS EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 15614",
+        "ISO 15614"
+       ]
+      },
+      {
+       "raw": "ISO 15614-1 : 2004+A2 : 2017",
+       "key": "ISO 15614-1",
+       "family": "ISO 15614",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15614",
+       "key": "ISO 15614",
+       "family": "ISO 15614",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 2980 : 2007 | AS/NZS 2980 : 2018",
+       "key": "AS/NZS 2980",
+       "family": "AS/NZS 2980",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CSA W47.1-09 | CSA W47.1-14 | CSA W47.1 : 2019",
+       "key": "CSA W47.1",
+       "family": "CSA W47.1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 16,
+     "parameter": "- Impact\n• Charpy V notch\nAt temperature -196 ◦C\nto 30 ◦C Energy 4.3 J to\n480 J",
+     "method": "- AWS D1.1/D1.1M : 2015\n- AWS D1.1/D1.1M : 2020\n- AWS D1.5/D1.5M : 2010\n- BS EN 875 : 1995\n- ASME Section IX : 2019",
+     "standards": [
+      {
+       "raw": "AWS D1.1/D1.1M : 2015 | AWS D1.1/D1.1M : 2020",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.5/D1.5M : 2010",
+       "key": "AWS D1.5",
+       "family": "AWS D1.5",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 875 : 1995",
+       "key": "BS EN 875",
+       "family": "BS EN 875",
+       "role": "หลัก",
+       "aliases": [
+        "EN 875"
+       ]
+      },
+      {
+       "raw": "ASME Section IX : 2019",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 17,
+     "parameter": "- Impact\n• Charpy V notch\nAt temperature -196 ◦C\nto 30 ◦C Energy 4.3 J to\n480 J\n(Cont.)",
+     "method": "- ASME BPVC Section IX : 2021\n- ASME BPVC section IX : 2023\n- AWS D1.6/D1.6M:2007\n- ABS Part 2 : 2016\n- ABS Part 2 : 2022\n- AWS D1.6/D1.6M : 2017\n- BS EN ISO 15614-1 : 2004+A2 :\n2012\n- BS EN ISO 15614‑1:2017 +\nA1:2019\n- ISO 15614-1 : 2004+A2 : 2012\n- ISO 15614‑1:2017 + A1:2019\n- AASHTO/AWS D1.5 : 2015\n- AASHTO/AWS D1.5M/D1.5:2020\n- AS 2205.7.1-2003\n- AS 2205.7.1-2018\n- ASME B31.3-2014\n- ASME B31.3-2022\n- ASTM A370-20\n- ASTM A370-21\n- ASTM A370-22\n- ASTM A370-23\n- ASTM E23-16b\n- ASTM E23-18b\n- ASTM E23-23a\n- AWS B4.0 : 2016\n- BS EN ISO 9016 : 2012\n- BS EN ISO 9016 : 2022",
+     "standards": [
+      {
+       "raw": "ASME BPVC Section IX : 2021 | ASME BPVC section IX : 2023",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.6/D1.6M:2007 | AWS D1.6/D1.6M : 2017",
+       "key": "AWS D1.6",
+       "family": "AWS D1.6",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ABS Part 2 : 2016 | ABS Part 2 : 2022",
+       "key": "ABS Part 2",
+       "family": "ABS Part 2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 15614-1 : 2004+A2 :\n2012",
+       "key": "BS EN ISO 15614-1",
+       "family": "BS EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 15614-1",
+        "ISO 15614-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 15614",
+       "key": "BS EN ISO 15614",
+       "family": "BS EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 15614",
+        "ISO 15614"
+       ]
+      },
+      {
+       "raw": "ISO 15614-1 : 2004+A2 : 2012",
+       "key": "ISO 15614-1",
+       "family": "ISO 15614",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15614",
+       "key": "ISO 15614",
+       "family": "ISO 15614",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AASHTO/AWS D1.5 : 2015 | AASHTO/AWS D1.5M",
+       "key": "AASHTO/AWS D1.5",
+       "family": "AASHTO/AWS D1.5",
+       "role": "หลัก",
+       "aliases": [
+        "AWS D1.5"
+       ]
+      },
+      {
+       "raw": "AS 2205.7.1-2003 | AS 2205.7.1-2018",
+       "key": "AS 2205.7.1",
+       "family": "AS 2205.7.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME B31.3-2014 | ASME B31.3-2022",
+       "key": "ASME B31.3",
+       "family": "ASME B31.3",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A370-20 | ASTM A370-21 | ASTM A370-22 | ASTM A370-23",
+       "key": "ASTM A370",
+       "family": "ASTM A370",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E23-16b | ASTM E23-18b | ASTM E23-23a",
+       "key": "ASTM E23",
+       "family": "ASTM E23",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS B4.0 : 2016",
+       "key": "AWS B4.0",
+       "family": "AWS B4.0",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN ISO 9016 : 2012 | BS EN ISO 9016 : 2022",
+       "key": "BS EN ISO 9016",
+       "family": "BS EN ISO 9016",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 9016",
+        "ISO 9016"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Impact\n• Charpy V notch\nAt temperature -196 ◦C\nto 30 ◦C Energy 4.3 J to\n480 J\n(Cont.)",
+     "method": "- BS EN ISO 148-1 : 2016\n- ISO 9016 : 2012\n- ISO 9016 : 2022\n- ISO 148-1 : 2016\n- DNV-OS-F101 : 2013\n- DNV-OS-F101 : 2021\n- Norsok : M-601 : 2016\n- มอก. 49 : 2560\n(TIS 49-2560 (2017))\n- CSA W47.1-09\n- CSA W47.1-14\n- CSA W47.1 : 2019\n- ASME BPVC Section VIII 2017\nDivision 1\n- ASME BPVC Section VIII 2015\nDivision 1",
+     "standards": [
+      {
+       "raw": "BS EN ISO 148-1 : 2016",
+       "key": "BS EN ISO 148-1",
+       "family": "BS EN ISO 148",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 148-1",
+        "ISO 148-1"
+       ]
+      },
+      {
+       "raw": "ISO 9016 : 2012 | ISO 9016 : 2022",
+       "key": "ISO 9016",
+       "family": "ISO 9016",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 148-1 : 2016",
+       "key": "ISO 148-1",
+       "family": "ISO 148",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-F101 : 2013 | DNV-OS-F101 : 2021",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Norsok : M-601 : 2016",
+       "key": "NORSOK M-601",
+       "family": "NORSOK M-601",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 49 : 2560 | TIS 49-2560 (2017)",
+       "key": "TIS 49",
+       "family": "TIS 49",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CSA W47.1-09 | CSA W47.1-14 | CSA W47.1 : 2019",
+       "key": "CSA W47.1",
+       "family": "CSA W47.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME BPVC Section VIII 2017 | ASME BPVC Section VIII 2015",
+       "key": "ASME BPVC VIII",
+       "family": "ASME BPVC VIII",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 18,
+     "parameter": "- Vickers hardness test\n• HV1\n• HV5\n• HV10",
+     "method": "- ASTM E92–17\n- ASTM E92–23\n- ASTM E384–16\n- ASTM E384–22\n- AS 2205.6.1-2003\n- AS 2205.6.1-2018\n- BS EN 1043-1: 2011+A1:2016\n- BS EN 9015-1 : 2011\n- DNV-OS-F101 : 2013\n- DNV-OS-F101 : 2021\n- DNVGL-OS-C401 : 2013\n- DNVGL-OS-C401 : 2020",
+     "standards": [
+      {
+       "raw": "ASTM E92",
+       "key": "ASTM E92",
+       "family": "ASTM E92",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E384",
+       "key": "ASTM E384",
+       "family": "ASTM E384",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 2205.6.1-2003 | AS 2205.6.1-2018",
+       "key": "AS 2205.6.1",
+       "family": "AS 2205.6.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 1043-1: 2011+A1:2016",
+       "key": "BS EN 1043-1",
+       "family": "BS EN 1043",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1043-1"
+       ]
+      },
+      {
+       "raw": "BS EN 9015-1 : 2011",
+       "key": "BS EN 9015-1",
+       "family": "BS EN 9015",
+       "role": "หลัก",
+       "aliases": [
+        "EN 9015-1"
+       ]
+      },
+      {
+       "raw": "DNV-OS-F101 : 2013 | DNV-OS-F101 : 2021",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNVGL-OS-C401 : 2013 | DNVGL-OS-C401 : 2020",
+       "key": "DNV OS-C401",
+       "family": "DNV OS-C401",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Vickers hardness test\n• HV1\n• HV5\n• HV10\n(Cont.)",
+     "method": "- BS EN ISO 15614-1 : 2004+A2 :\n2012\n- BS EN ISO 15614-\n1:2004+A2:2017\n- BS EN ISO 15614‑1:2017 +\nA1:2019\n- ISO 15614-1 : 2004+A2 : 2012\n- ISO 15614-1:2004+A2:2017\n- ISO 15614‑1:2017 + A1:2019\n- Norsok : M-601 : 2016\n- CSA W47.1-09\n- CSA W47.1-14\n- CSA W47.1 : 2019",
+     "standards": [
+      {
+       "raw": "BS EN ISO 15614-1 : 2004+A2 :\n2012",
+       "key": "BS EN ISO 15614-1",
+       "family": "BS EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 15614-1",
+        "ISO 15614-1"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 15614",
+       "key": "BS EN ISO 15614",
+       "family": "BS EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 15614",
+        "ISO 15614"
+       ]
+      },
+      {
+       "raw": "ISO 15614-1 : 2004+A2 : 2012 | ISO 15614-1:2004+A2:2017",
+       "key": "ISO 15614-1",
+       "family": "ISO 15614",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15614",
+       "key": "ISO 15614",
+       "family": "ISO 15614",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Norsok : M-601 : 2016",
+       "key": "NORSOK M-601",
+       "family": "NORSOK M-601",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CSA W47.1-09 | CSA W47.1-14 | CSA W47.1 : 2019",
+       "key": "CSA W47.1",
+       "family": "CSA W47.1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Microstructure",
+     "method": "- ASTM E407-07€1\n(Reapproved 2015)\n- ASTM E112–13\n- ASTM E1268-19\n- ISO 13585 :2012\n- ISO 13585 : 2021\n- BS EN 12797 : 2000",
+     "standards": [
+      {
+       "raw": "ASTM E407-07",
+       "key": "ASTM E407",
+       "family": "ASTM E407",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E112",
+       "key": "ASTM E112",
+       "family": "ASTM E112",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E1268-19",
+       "key": "ASTM E1268",
+       "family": "ASTM E1268",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 13585 :2012 | ISO 13585 : 2021",
+       "key": "ISO 13585",
+       "family": "ISO 13585",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 12797 : 2000",
+       "key": "BS EN 12797",
+       "family": "BS EN 12797",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12797"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 19,
+     "parameter": "- Macrostructure",
+     "method": "- AS 2205.5.1–2003\n- AS 2205.5.1–2018\n- AS/NZS 2980 : 2007\n- AS/NZS 2980 : 2018\n- ASME BPVC Section IX : 2019\n- ASME BPVC Section IX : 2021\n- ASME BPVC section IX : 2023\n- ASTM E340-13",
+     "standards": [
+      {
+       "raw": "AS 2205.5.1–2003 | AS 2205.5.1–2018",
+       "key": "AS 2205.5.1",
+       "family": "AS 2205.5.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 2980 : 2007 | AS/NZS 2980 : 2018",
+       "key": "AS/NZS 2980",
+       "family": "AS/NZS 2980",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME BPVC Section IX : 2019 | ASME BPVC Section IX : 2021 | ASME BPVC section IX : 2023",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E340-13",
+       "key": "ASTM E340",
+       "family": "ASTM E340",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 20,
+     "parameter": "- Macrostructure\n(Cont.)",
+     "method": "- ASTM E340-15\n- ASTM E340-23\n- ASTM E381-01(Reapproved\n2017)\n- ASTM E381-22\n- AWS D1.1/D1.1M : 2015\n- AWS D1.1/D1.1M : 2020\n- BS EN 12797 : 2000\n- BS EN 1321 : 1997\n- BS EN 17639 : 2013\n- BS EN 17639 : 2022\n- BS EN ISO 15614-\n1:2004+A2:2017\n- BS EN ISO 15614‑1:2017 +\nA1:2019\n- ISO 15614-1:2004+A2:2017\n- ISO 15614‑1:2017 + A1:2019\n- CSA W47.1 : 2019\n- CSA W47.1-09\n- CSA W47.1-14\n- DNV-OS-F101 : 2013\n- DNV-OS-F101 : 2021\n- ISO 13585 : 2021\n- ISO 13585 :2012\n- Norsok : M-601 : 2016",
+     "standards": [
+      {
+       "raw": "ASTM E340-15 | ASTM E340-23",
+       "key": "ASTM E340",
+       "family": "ASTM E340",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E381-01(Reapproved\n2017) | ASTM E381-22",
+       "key": "ASTM E381",
+       "family": "ASTM E381",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.1/D1.1M : 2015 | AWS D1.1/D1.1M : 2020",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 12797 : 2000",
+       "key": "BS EN 12797",
+       "family": "BS EN 12797",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12797"
+       ]
+      },
+      {
+       "raw": "BS EN 1321 : 1997",
+       "key": "BS EN 1321",
+       "family": "BS EN 1321",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1321"
+       ]
+      },
+      {
+       "raw": "BS EN 17639 : 2013 | BS EN 17639 : 2022",
+       "key": "BS EN 17639",
+       "family": "BS EN 17639",
+       "role": "หลัก",
+       "aliases": [
+        "EN 17639"
+       ]
+      },
+      {
+       "raw": "BS EN ISO 15614",
+       "key": "BS EN ISO 15614",
+       "family": "BS EN ISO 15614",
+       "role": "หลัก",
+       "aliases": [
+        "EN ISO 15614",
+        "ISO 15614"
+       ]
+      },
+      {
+       "raw": "ISO 15614-1:2004+A2:2017",
+       "key": "ISO 15614-1",
+       "family": "ISO 15614",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 15614",
+       "key": "ISO 15614",
+       "family": "ISO 15614",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CSA W47.1 : 2019 | CSA W47.1-09 | CSA W47.1-14",
+       "key": "CSA W47.1",
+       "family": "CSA W47.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "DNV-OS-F101 : 2013 | DNV-OS-F101 : 2021",
+       "key": "DNV OS-F101",
+       "family": "DNV OS-F101",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 13585 : 2021 | ISO 13585 :2012",
+       "key": "ISO 13585",
+       "family": "ISO 13585",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Norsok : M-601 : 2016",
+       "key": "NORSOK M-601",
+       "family": "NORSOK M-601",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 21,
+     "parameter": "- Nick break test\n- Fracture test",
+     "method": "- API Standard 1104 Twenty-First\nEdition, September 2013 Errata\n3, July 14\n- API Standard 1104 22nd Edition,\nJuly 2021\n- AS 2205.4.1–2003\n- AS 2205.4.1–2019\n- AWS B4.0 : 2016\n- AASHTO/AWS D1.5 : 2015\n- AASHTO/AWS D1.5M/D1.5:2020\n- AS 2205.4.2-2003\n- AS 2205.4.2-2018\n- ASME BPVC Section IX : 2019\n- ASME BPVC Section IX : 2021\n- ASME BPVC section IX : 2023\n- AWS D1.1/D1.1M : 2010\n- AWS D1.1/D1.1M : 2015\n- AWS D1.1/D1.1M : 2020\n- AWS D1.6/D1.6M : 2007,2017\n- BS EN 1320 : 1997\n- AS/NZS 2980 : 2007\n- AS/NZS 2980 : 2018\n- CSA W47.1-09\n- CSA W47.1-14\n- CSA W47.1 : 2019\n- ISO 9017 : 2017",
+     "standards": [
+      {
+       "raw": "API Standard 1104",
+       "key": "API 1104",
+       "family": "API 1104",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 2205.4.1–2003 | AS 2205.4.1–2019",
+       "key": "AS 2205.4.1",
+       "family": "AS 2205.4.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS B4.0 : 2016",
+       "key": "AWS B4.0",
+       "family": "AWS B4.0",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AASHTO/AWS D1.5 : 2015 | AASHTO/AWS D1.5M",
+       "key": "AASHTO/AWS D1.5",
+       "family": "AASHTO/AWS D1.5",
+       "role": "หลัก",
+       "aliases": [
+        "AWS D1.5"
+       ]
+      },
+      {
+       "raw": "AS 2205.4.2-2003 | AS 2205.4.2-2018",
+       "key": "AS 2205.4.2",
+       "family": "AS 2205.4.2",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASME BPVC Section IX : 2019 | ASME BPVC Section IX : 2021 | ASME BPVC section IX : 2023",
+       "key": "ASME BPVC IX",
+       "family": "ASME BPVC IX",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.1/D1.1M : 2010 | AWS D1.1/D1.1M : 2015 | AWS D1.1/D1.1M : 2020",
+       "key": "AWS D1.1",
+       "family": "AWS D1.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AWS D1.6/D1.6M : 2007",
+       "key": "AWS D1.6",
+       "family": "AWS D1.6",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 1320 : 1997",
+       "key": "BS EN 1320",
+       "family": "BS EN 1320",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1320"
+       ]
+      },
+      {
+       "raw": "AS/NZS 2980 : 2007 | AS/NZS 2980 : 2018",
+       "key": "AS/NZS 2980",
+       "family": "AS/NZS 2980",
+       "role": "หลัก"
+      },
+      {
+       "raw": "CSA W47.1-09 | CSA W47.1-14 | CSA W47.1 : 2019",
+       "key": "CSA W47.1",
+       "family": "CSA W47.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 9017 : 2017",
+       "key": "ISO 9017",
+       "family": "ISO 9017",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 22,
+     "parameter": "- Determining Volume fraction\nby systematic manual Point\nCount\n- Intergranular Corrosion test\n- Pitting Corrosion test\n- Shear Test",
+     "method": "- ASTM E562-2011\n- ASTM E562-2019\n- Norsok : M-601 : 2016\n- ASTM A262-15 Practice E\n- ISO 3651-2 : 1998\n- ASTM A262-15 Practice A\n- ASTM A262-15 Practice C\n- ASTM G28-02 (Reapproved\n2015)\n- ASTM A923-14 Method C\n- ASTM A923-23 Method C\n- ASTM G48-11 (Reapproved\n2015) Method A\n- ASTM G48-11 (Reapproved\n2020) Method A\n- Norsok : M-601 : 2016\n- ISO 13585 :2012\n- ISO 13585 : 2021\n- BS EN 12797 : 2000",
+     "standards": [
+      {
+       "raw": "ASTM E562-2011 | ASTM E562-2019",
+       "key": "ASTM E562",
+       "family": "ASTM E562",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Norsok : M-601 : 2016",
+       "key": "NORSOK M-601",
+       "family": "NORSOK M-601",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A262-15",
+       "key": "ASTM A262",
+       "family": "ASTM A262",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 3651-2 : 1998",
+       "key": "ISO 3651-2",
+       "family": "ISO 3651",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM G28-02 (Reapproved\n2015)",
+       "key": "ASTM G28",
+       "family": "ASTM G28",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM A923-14 | ASTM A923-23",
+       "key": "ASTM A923",
+       "family": "ASTM A923",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM G48-11 (Reapproved\n2015) | ASTM G48-11 (Reapproved\n2020)",
+       "key": "ASTM G48",
+       "family": "ASTM G48",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 13585 :2012 | ISO 13585 : 2021",
+       "key": "ISO 13585",
+       "family": "ISO 13585",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 12797 : 2000",
+       "key": "BS EN 12797",
+       "family": "BS EN 12797",
+       "role": "หลัก",
+       "aliases": [
+        "EN 12797"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AS 2205.2.2",
+     "family": "AS 2205.2.2",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.2.3",
+     "family": "AS 2205.2.3",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.2.1",
+     "family": "AS 2205.2.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "AWS D1.1",
+     "family": "AWS D1.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "DNV OS-F101",
+     "family": "DNV OS-F101",
+     "role": "หลัก"
+    },
+    {
+     "key": "Lloyd's Register",
+     "family": "Lloyd's Register",
+     "role": "หลัก"
+    },
+    {
+     "key": "API 1104",
+     "family": "API 1104",
+     "role": "หลัก"
+    },
+    {
+     "key": "ABS Part 2",
+     "family": "ABS Part 2",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A370",
+     "family": "ASTM A370",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E8",
+     "family": "ASTM E8",
+     "role": "หลัก"
+    },
+    {
+     "key": "AWS D1.5",
+     "family": "AWS D1.5",
+     "role": "หลัก"
+    },
+    {
+     "key": "AASHTO/AWS D1.5",
+     "family": "AASHTO/AWS D1.5",
+     "role": "หลัก",
+     "aliases": [
+      "AWS D1.5"
+     ]
+    },
+    {
+     "key": "AWS B4.0",
+     "family": "AWS B4.0",
+     "role": "หลัก"
+    },
+    {
+     "key": "AWS D1.6",
+     "family": "AWS D1.6",
+     "role": "หลัก"
+    },
+    {
+     "key": "AWS D1.2",
+     "family": "AWS D1.2",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 4136",
+     "family": "BS EN ISO 4136",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 4136",
+      "ISO 4136"
+     ]
+    },
+    {
+     "key": "ISO 4136",
+     "family": "ISO 4136",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 15614-1",
+     "family": "BS EN ISO 15614",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 15614-1",
+      "ISO 15614-1"
+     ]
+    },
+    {
+     "key": "BS EN ISO 15614",
+     "family": "BS EN ISO 15614",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 15614",
+      "ISO 15614"
+     ]
+    },
+    {
+     "key": "ISO 15614-1",
+     "family": "ISO 15614",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 15614",
+     "family": "ISO 15614",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 6892-2",
+     "family": "BS EN ISO 6892",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 6892-2",
+      "ISO 6892-2"
+     ]
+    },
+    {
+     "key": "ISO 6892-2",
+     "family": "ISO 6892",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 13585",
+     "family": "ISO 13585",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 12797",
+     "family": "BS EN 12797",
+     "role": "หลัก",
+     "aliases": [
+      "EN 12797"
+     ]
+    },
+    {
+     "key": "DNV OS-C401",
+     "family": "DNV OS-C401",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 49",
+     "family": "TIS 49",
+     "role": "หลัก"
+    },
+    {
+     "key": "CSA W47.1",
+     "family": "CSA W47.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 5178",
+     "family": "ISO 5178",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.3.1",
+     "family": "AS 2205.3.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.3.3",
+     "family": "AS 2205.3.3",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME BPVC IX",
+     "family": "ASME BPVC IX",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 910",
+     "family": "BS EN 910",
+     "role": "หลัก",
+     "aliases": [
+      "EN 910"
+     ]
+    },
+    {
+     "key": "BS EN ISO 5173",
+     "family": "BS EN ISO 5173",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 5173",
+      "ISO 5173"
+     ]
+    },
+    {
+     "key": "ISO 5173",
+     "family": "ISO 5173",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 2980",
+     "family": "AS/NZS 2980",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 875",
+     "family": "BS EN 875",
+     "role": "หลัก",
+     "aliases": [
+      "EN 875"
+     ]
+    },
+    {
+     "key": "AS 2205.7.1",
+     "family": "AS 2205.7.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME B31.3",
+     "family": "ASME B31.3",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E23",
+     "family": "ASTM E23",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN ISO 9016",
+     "family": "BS EN ISO 9016",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 9016",
+      "ISO 9016"
+     ]
+    },
+    {
+     "key": "BS EN ISO 148-1",
+     "family": "BS EN ISO 148",
+     "role": "หลัก",
+     "aliases": [
+      "EN ISO 148-1",
+      "ISO 148-1"
+     ]
+    },
+    {
+     "key": "ISO 9016",
+     "family": "ISO 9016",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 148-1",
+     "family": "ISO 148",
+     "role": "หลัก"
+    },
+    {
+     "key": "NORSOK M-601",
+     "family": "NORSOK M-601",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASME BPVC VIII",
+     "family": "ASME BPVC VIII",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E92",
+     "family": "ASTM E92",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E384",
+     "family": "ASTM E384",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.6.1",
+     "family": "AS 2205.6.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 1043-1",
+     "family": "BS EN 1043",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1043-1"
+     ]
+    },
+    {
+     "key": "BS EN 9015-1",
+     "family": "BS EN 9015",
+     "role": "หลัก",
+     "aliases": [
+      "EN 9015-1"
+     ]
+    },
+    {
+     "key": "ASTM E407",
+     "family": "ASTM E407",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E112",
+     "family": "ASTM E112",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1268",
+     "family": "ASTM E1268",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.5.1",
+     "family": "AS 2205.5.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E340",
+     "family": "ASTM E340",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E381",
+     "family": "ASTM E381",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 1321",
+     "family": "BS EN 1321",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1321"
+     ]
+    },
+    {
+     "key": "BS EN 17639",
+     "family": "BS EN 17639",
+     "role": "หลัก",
+     "aliases": [
+      "EN 17639"
+     ]
+    },
+    {
+     "key": "AS 2205.4.1",
+     "family": "AS 2205.4.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 2205.4.2",
+     "family": "AS 2205.4.2",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 1320",
+     "family": "BS EN 1320",
+     "role": "หลัก",
+     "aliases": [
+      "EN 1320"
+     ]
+    },
+    {
+     "key": "ISO 9017",
+     "family": "ISO 9017",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E562",
+     "family": "ASTM E562",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A262",
+     "family": "ASTM A262",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3651-2",
+     "family": "ISO 3651",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM G28",
+     "family": "ASTM G28",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM A923",
+     "family": "ASTM A923",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM G48",
+     "family": "ASTM G48",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. เหล็กเส้นเสริมคอนกรีต :\nเหล็กเส้นกลม\n(Steel Bars for Reinforced Concrete :\nRound Bars)",
+   "page": 23,
+   "rows": [
+    {
+     "page": 23,
+     "parameter": "- ลักษณะทั่วไป\n(Generalization)\n- มวลต่อเมตร\n(Unit mass)\n- เครื่องหมายและฉลาก\n(Marks and labels)\n- ความยาวทั้งเส้น\n(Length)\n- แรงดึง\n(Tensile strength)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความต้านแรงดึงที่จุดคราก\n(Yield strength)\n• ความยืด\n(Elongation)\nช่วง 50 kN ถึง 1 800 kN\n(Load 50 kN to 1 800 kN)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 23,
+     "parameter": "- การดัดโค้ง 180 องศา หัวกดขนาด\n18 24 27 30 36 45 57 66 75 84\nและ 102 มม.\n(Bend test jig bend 180 degree Mandrel\nsize: 18, 24, 27, 30, 36, 45, 57, 66, 75, 84,\n102 mm.)",
+     "method": "- มอก. 20-2559\n(TIS 20-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 20",
+     "family": "TIS 20",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. เหล็กเส้นเสริมคอนกรีต :\nเหล็กเส้นกลม (Steel Bars for Reinforced Concrete :\nRound Bars)",
+   "page": 24,
+   "rows": [
+    {
+     "page": 24,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition analysis)\n• คาร์บอน\n0.015 0% ถึง 0.49%\nโดยน้ำหนัก\n(Carbon\n0.015 0% to 0.49% by weight)\n• กำมะถัน\n0.003 8% ถึง 0.037%\nโดยน้ำหนัก\n(Sulfur\n0.003 8% to 0.037% by weight)\n• ฟอสฟอรัส\n0.003 1% ถึง 0.053%\nโดยน้ำหนัก\n(Phosphorous 0.003 1% to 0.053%\nby weight)",
+     "method": "- มอก. 20-2559 อ้างอิง\nASTM E415–15 /\nASTM E415–17/\nASTM E415-21\n(TIS 20-2559 (2016) refer\nASTM E415-15/\nASTM E415-17/\nASTM E415-21)",
+     "standards": [
+      {
+       "raw": "มอก. 20-2559 | TIS 20-2559 (2016)",
+       "key": "TIS 20",
+       "family": "TIS 20",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E415 | ASTM E415-21 | ASTM E415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 20",
+     "family": "TIS 20",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กเส้นเสริมคอนกรีต : เหล็ก\nข้ออ้อย\n(Steel Bars for Reinforced Concrete :\nDeformed Bars)",
+   "page": 24,
+   "rows": [
+    {
+     "page": 24,
+     "parameter": "- ลักษณะทั่วไป\n(Generalization)\n- มวลต่อเมตร\n(Unit mass)\n- ช่วงระหว่างบั้ง ส่วนสูงของบั้ง ความ\nกว้างของบั้งครีบหรือช่องว่าง และมุม\nระหว่างบั้งกับแกนของเหล็กข้ออ้อย\n(Spacing of deformations, Height of\ndeformations, Width of deformations or\nspacing and the angle between the\ndeformations and the axis of the\ndeformed bars.)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 24",
+     "family": "TIS 24",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. เหล็กเส้นเสริมคอนกรีต : เหล็ก\nข้ออ้อย (Steel Bars for Reinforced Concrete :\nDeformed Bars)",
+   "page": 25,
+   "rows": [
+    {
+     "page": 25,
+     "parameter": "- ความยาวทั้งเส้น\n(Length)\n- เครื่องหมายและฉลาก\n(Marks and labels)\n- แรงดึง\n(Tensile strength)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความต้านแรงดึงที่จุดคราก\n(Yield strength)\n• ความยืด\n(Elongation)\nช่วง 50 kN ถึง 1 800 kN\n(Load 50 kN to 1 800 kN)\n- การดัดโค้ง 90 และ 180 องศา\nหัวกดขนาด 18 24 30 36 40 48\n50 60 80 100 112 125 128 140\n160 168 และ 192 มม.\n- (Bend test jig bend 90 and 180 degree\nMandrel size: 18, 24, 30, 36, 40, 48, 50,\n60, 80, 100, 112, 125, 128, 140, 160, 268,\n192 mm.)",
+     "method": "- มอก. 24-2559\n(TIS 24-2559 (2016))",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 25,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition analysis)\n• คาร์บอน 0.015% ถึง 0.49%\nโดยน้ำหนัก\n(Carbon\n0.015% to 0.49% by weight)",
+     "flags": [
+      "ไม่มีข้อความวิธี"
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- ส่วนประกอบทางเคมี\n(Chemical composition analysis) (Cont.)\n• แมงกานีส 0.067% ถึง\n1.79% โดยน้ำหนัก\n(Manganese 0.067% to 1.79% by\nweight)\n• กำมะถัน 0.003 8% ถึง\n0.037% โดยน้ำหนัก\n(Sulfur\n0.003 8% to 0.037% by weight)\n• ฟอสฟอรัส 0.0031% ถึง\n0.053% โดยน้ำหนัก\n(Phosphorous 0.003 1% to 0.053%\nby weight)",
+     "method": "- มอก. 24-2559 อ้างอิง\nASTM E415–15 /\nASTM E415–17/\nASTM E415-21\n(TIS 24-2559 (2016) refer\nASTM E415-15/\nASTM E415-17/\nASTM E415-21)",
+     "standards": [
+      {
+       "raw": "มอก. 24-2559 | TIS 24-2559 (2016)",
+       "key": "TIS 24",
+       "family": "TIS 24",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E415 | ASTM E415-21 | ASTM E415-17",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 24",
+     "family": "TIS 24",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. เหล็กกล้าทรงแบนรีดร้อน\nสำหรับงานโครงสร้างเชื่อม\nประกอบ\n(Hot-rolled flat steel for welded\nstructure)",
+   "page": 26,
+   "rows": [
+    {
+     "page": 26,
+     "parameter": "- ส่วนประกอบทางเคมีสมมูลคาร์บอน\nหรือส่วนประกอบทางเคมีที่ไวต่อ\nการเกิดรอยร้าวในแนวเชื่อม\n(Carbon equivalent)",
+     "method": "- มอก. 1499-2563 อ้างอิง\nASTM E415–17/\nASTM E415-21\n(TIS 1499-2563 (2020) refer\nASTM E415-17/ ASTM E415-21)",
+     "standards": [
+      {
+       "raw": "มอก. 1499-2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E415 | ASTM E415-21",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n• ความต้านแรงดึง\n(Tensile strength)\n• ความต้านแรงดึงที่จุดคราก\n(Yield strength)\n• ความยืด\n(Elongation)",
+     "method": "- มอก. 1499-2563 อ้างอิง\nJIS Z 2241:2011/\nJIS Z 2241:2022\n(TIS 1499-2563 (2020) refer\nJIS Z 2241:2011/ JIS Z 2241:2022)",
+     "standards": [
+      {
+       "raw": "มอก. 1499-2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2241:2011 | JIS Z 2241:2022",
+       "key": "JIS Z2241",
+       "family": "JIS Z2241",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 26,
+     "parameter": "- การกระแทกชาร์ปี้\n(Impact test)",
+     "method": "- มอก. 1499-2563 อ้างอิง\nJIS Z 2242:2018/\nJIS Z 2242:2023\n(TIS 1499-2563 (2020) refer\nJIS Z 2242:2018/ JIS Z 2242:2023 )",
+     "standards": [
+      {
+       "raw": "มอก. 1499-2563 | TIS 1499-2563 (2020)",
+       "key": "TIS 1499",
+       "family": "TIS 1499",
+       "role": "หลัก"
+      },
+      {
+       "raw": "JIS Z 2242:2018 | JIS Z 2242:2023",
+       "key": "JIS Z2242",
+       "family": "JIS Z2242",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1499",
+     "family": "TIS 1499",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2241",
+     "family": "JIS Z2241",
+     "role": "หลัก"
+    },
+    {
+     "key": "JIS Z2242",
+     "family": "JIS Z2242",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. เหล็กและเหล็กกล้า\n(Iron and Steel)\n2. ชิ้นทดสอบรอยเชื่อมของโลหะ\n(Weld specimens of metal)\n3. เหล็กและเหล็กกล้าและชิ้น\nทดสอบรอยเชื่อมโลหะ\n(Iron , steel and weld specimens of\nmetal)",
+   "page": 27,
+   "rows": [
+    {
+     "page": 27,
+     "parameter": "- Metallographic replicas\n- Metallographic replicas\n- Chemical composition analysis\n(mobile optical emission\nspectrometer)\n• Aluminium\n0.043 5% by weight to\n0.070 6% by weight\n• Carbon\n0.015 0% by weight to\n1.05% by weight",
+     "method": "- ASTM E 1351-01\n(Reapproved 2012)\n- ASTM E 1351-01\n(Reapproved 2020)\n- ASM Handbook\nVolume 9 Metallography\nand Microstructure : 2004\n- ASTM E 1351-01\n(Reapproved 2012)\n- ASTM E 1351-01\n(Reapproved 2020)\n- ASM Handbook\nVolume 9 Metallography\nand Microstructure : 2004\n- ASTM E415–15\n- ASTM E415–17\n- ASTM E415–21",
+     "standards": [
+      {
+       "raw": "ASTM E 1351-01\n(Reapproved 2012) | ASTM E 1351-01\n(Reapproved 2020)",
+       "key": "ASTM E1351",
+       "family": "ASTM E1351",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASM Handbook\nVolume 9",
+       "key": "ASM Handbook 9",
+       "family": "ASM Handbook 9",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E415",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1351",
+     "family": "ASTM E1351",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASM Handbook 9",
+     "family": "ASM Handbook 9",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. เหล็กและเหล็กกล้าและชิ้น\nทดสอบรอยเชื่อมโลหะ (Iron , steel and weld specimens of\nmetal)",
+   "page": 28,
+   "rows": [
+    {
+     "page": 28,
+     "parameter": "- Chemical composition analysis\n(mobile optical emission\nspectrometer) (Cont.)\n• Chromium\n0.024% by weight to\n2.63% by weight\n• Cobalt\n0.027% by weight to\n0.154% by weight\n• Copper\n0.015% by weight to\n0.118 6% by weight\n• Manganese\n0.067% to 1.584%\nby weight\n• Molybdenum\n0.020% to 1.3% by\nweight\n• Nickel\n0.021% to 4.04%\nby weight\n• Niobium\n0.021% to 0.100%\nby weight",
+     "method": "- ASTM E415–15\n- ASTM E415–17\n- ASTM E415–21",
+     "standards": [
+      {
+       "raw": "ASTM E415",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 29,
+     "parameter": "- Chemical composition analysis\n(mobile optical emission\nspectrometer) (Cont.)\n• Phosphorous\n0.003 1% to 0.053%\nby weight\n• Silicon\n0.182% to 0.810%\nby weight\n• Sulfur\n0.003 8% to 0.037%\nby weight\n• Tin\n0.011% to 0.048%\nby weight\n• Titanium\n0.005 5% to 0.037%\nby weight\n• Vanadium\n0.033% to 0.3%\nby weight\n• Zirconium\n0.012% to 0.044% by\nweight",
+     "method": "- ASTM E415–15\n- ASTM E415–17\n- ASTM E415–21",
+     "standards": [
+      {
+       "raw": "ASTM E415",
+       "key": "ASTM E415",
+       "family": "ASTM E415",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 30,
+     "parameter": "- Metallographic replicas",
+     "method": "- ASTM E 1351-01 (Reapproved\n2012)\n- ASTM E 1351-01\n(Reapproved 2020)\n- ASM Handbook Volume 9\nMetallography and\nMicrostructure : 2004",
+     "standards": [
+      {
+       "raw": "ASTM E 1351-01 (Reapproved\n2012) | ASTM E 1351-01\n(Reapproved 2020)",
+       "key": "ASTM E1351",
+       "family": "ASTM E1351",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASM Handbook Volume 9",
+       "key": "ASM Handbook 9",
+       "family": "ASM Handbook 9",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E415",
+     "family": "ASTM E415",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E1351",
+     "family": "ASTM E1351",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASM Handbook 9",
+     "family": "ASM Handbook 9",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "id": 654,
+ "type": "testing",
+ "accreditation_no": "0185",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_324/3Fn2US7C8V-date_time20260629_040615.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_324/3Fn2US7C8V-date_time20260629_040615.pdf",
+  "sha256": "68cad9e6094e7ad292f9bf45c712e415bbad0164355c91616c1780997ba9e918",
+  "bytes": 151450
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 6,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0225",
+  "accreditation_no": "0185",
+  "issue_no": "5",
+  "valid_from": "25 พฤษภาคม พ.ศ. 2569",
+  "valid_to": "24 มกราคม พ.ศ. 2572",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำเสีย\n(Wastewater)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความเป็นกรดและด่าง\n(pH)\n4.0 ถึง 10.0\n(4.0 to 10.0)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA, WEF,\n24th edition, 2023 Part 4500-H+ B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA, WEF,\n24th edition, 2023 Part 4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ซีโอดี (COD)\n(Chemical oxygen demand (COD))\n40 มิลลิกรัมต่อลิตร ถึง\n8 000 มิลลิกรัมต่อลิตร\n(40 mg/L to 8 000 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA,\nWEF, 24th edition, 2023\nPart 5220 C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA,\nWEF, 24th edition, 2023\nPart 5220 C",
+       "key": "APHA 5220C",
+       "family": "APHA 5220",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- บีโอดี (BOD)\n(Biochemical oxygen demand (BOD))\n5.0 มิลลิกรัมต่อลิตร ถึง\n2 000 มิลลิกรัมต่อลิตร\n(5.0 mg/L to 2 000 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA,\nWEF, 24th edition, 2023 Part\n5210B and Part 4500-O G",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA,\nWEF, 24th edition, 2023 Part\n5210B a",
+       "key": "APHA 5210BA",
+       "family": "APHA 5210",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5220C",
+     "family": "APHA 5220",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 5210BA",
+     "family": "APHA 5210",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1. น้ำเสีย (Wastewater)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- บีโอดี (BOD)\n(Biochemical oxygen demand (BOD))\n5.0 มิลลิกรัมต่อลิตร ถึง\n2 000 มิลลิกรัมต่อลิตร\n(5.0 mg/L to 2 000 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA,\nWEF, 24th edition, 2023\nPart 5210B and Part 4500-O C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA,\nWEF, 24th edition, 2023\nPart 5210B a",
+       "key": "APHA 5210BA",
+       "family": "APHA 5210",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ทีเคเอ็น (TKN)\n(Total kjeldahl nitrogen (TKN))\n20 มิลลิกรัมต่อลิตร ถึง\n1 000 มิลลิกรัมต่อลิตร\n(20 mg/L to 1 000 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA,\nWEF, 24th edition, 2023\nPart 4500-NorgB and\nPart 4500-NH3C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA,\nWEF, 24th edition, 2023\nPart 4500-NorgB a",
+       "key": "APHA 4500NORGBA",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ของแข็งแขวนลอยทั้งหมด (TSS)\n(Total suspended solids (TSS))\n10 มิลลิกรัมต่อลิตร ถึง\n10 000 มิลลิกรัมต่อลิตร\n(10 mg/L to 10 000 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA,\nWEF, 24th edition, 2023\nPart 2540 D",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA,\nWEF, 24th edition, 2023\nPart 2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ของแข็งละลายน้ำทั้งหมด (TDS)\n(Total dissolved solids (TDS))\n40 มิลลิกรัมต่อลิตร ถึง\n20 000 มิลลิกรัมต่อลิตร\n(40 mg/L to 20 000 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA, WEF,\n24th edition, 2023. Part 2540C",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA, WEF,\n24th edition, 2023. Part 2540C",
+       "key": "APHA 2540C",
+       "family": "APHA 2540",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- โลหะหนัก\n(Heavy metals)\n• ทองแดง\n(Copper (Cu))\n0.05 มิลลิกรัมต่อลิตร ถึง\n5.0 มิลลิกรัมต่อลิตร\n(0.05 mg/L to 5.0 mg/L)\n• ตะกั่ว\n(Lead (Pb))\n0.05 มิลลิกรัมต่อลิตร ถึง\n5.0 มิลลิกรัมต่อลิตร\n(0.05 mg/L to 5.0 mg/L)\n• แบเรียม\n(Barium (Ba))\n0.05 มิลลิกรัมต่อลิตร ถึง\n5.0 มิลลิกรัมต่อลิตร\n(0.05 mg/L to 5.0 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA, WEF,\n24th edition, 2023. Part 3030E\nand Part 3125B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA, WEF,\n24th edition, 2023. Part 3030E\na",
+       "key": "APHA 3030EA",
+       "family": "APHA 3030",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- โลหะหนัก (ต่อ)\n(Heavy metals) (Cont.)\n• นิกเกิล\n(Nickel (Ni))\n0.05 มิลลิกรัมต่อลิตร ถึง\n5.0 มิลลิกรัมต่อลิตร\n(0.05 mg/L to 5.0 mg/L)\n• แมงกานีส\n(Manganese (Mn))\n0.05 มิลลิกรัมต่อลิตร ถึง\n5.0 มิลลิกรัมต่อลิตร\n(0.05 mg/L to 5.0 mg/L)\n• โครเมียม\n(Chromium (Cr))\n0.05 มิลลิกรัมต่อลิตร ถึง\n5.0 มิลลิกรัมต่อลิตร\n(0.05 mg/L to 5.0 mg/L)",
+     "method": "- Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA, WEF,\n24th edition, 2023. Part 3030E\nand Part 3125B",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nWastewater APHA, AWWA, WEF,\n24th edition, 2023. Part 3030E\na",
+       "key": "APHA 3030EA",
+       "family": "APHA 3030",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 5210BA",
+     "family": "APHA 5210",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 4500NORGBA",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540C",
+     "family": "APHA 2540",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 3030EA",
+     "family": "APHA 3030",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "2. บรรยากาศ\n(Ambient)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ระดับเสียงรบกวน\n(Noise level)\n• ระดับเสียงพื้นฐานหรือระดับ\nเสียงเปอร์เซ็นต์ไทล์ที่ 90\n(Background noise level : L90)\n30.0 เดซิเบลเอ ถึง\n115.0 เดซิเบลเอ\n(30.0 dB (A) to 115.0 dB (A))\n• ระดับเสียงขณะมีการรบกวน\n(Specific noise level : LAeq,T)\n30.0 เดซิเบลเอ ถึง\n115.0 เดซิเบลเอ\n(30.0 dB (A) to 115.0 dB (A))\n• ระดับการรบกวน\n(Noise level)\n2.0 เดซิเบลเอ ถึง\n40.0 เดซิเบลเอ\n(2.0 dB (A) to 40.0 dB (A))",
+     "method": "- ISO 1996-2: 2017\n- ประกาศกรมโรงงานอุตสาหกรรม เรื่อง\nวิธีการตรวจวัดระดับเสียงการรบกวนระดับ\nเสียงเฉลี่ย 24 ชั่วโมง และระดับเสียงสูงสุดที่เกิด\nจากการประกอบกิจการโรงงาน พ.ศ. 2567\nลงวันที่ 21 กุมภาพันธ์ 2567\n(Announcement of the Department of Industrial Works\nregarding methods for measuring noise levels, 24-hour\naverage sound levels, and maximum sound levels from\nfactory operations, B.E. 2567, February 21 B.E. 2567)\n- ประกาศคณะกรรมการควบคุมมลพิษ\nเรื่อง วิธีการตรวจวัดระดับเสียงพื้นฐานระดับ\nเสียงขณะไม่มีการรบกวนการตรวจวัดและ\nคำนวณระดับเสียงขณะมีการรบกวน การ\nคำนวณค่าระดับการรบกวน และแบบบันทึก\nการตรวจวัดเสียงรบกวน พ.ศ. 2565 ลงวันที่\n11 พฤศจิกายน 2565\n(Announcement of the Pollution Control Committee\nRegarding Methods for Measuring Background sound\nlevel, Residual sound level, Measurement and\nCalculation of Noise Levels or Annoyance, Calculation\nof Annoyance Level Values, and Noise Measurement\nRecording Form, B.E. 2565 November 11 B.E. 2565)",
+     "standards": [
+      {
+       "raw": "ISO 1996-2: 2017",
+       "key": "ISO 1996-2",
+       "family": "ISO 1996",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมโรงงานอุตสาหกรรม เรื่อง\nวิธีการตรวจวัดระดับเสียงการรบกวนระดับ\nเสียงเฉลี่ย 24 ชั่วโมง และระดับเสียงสูงสุดที่เกิด\nจากการประกอบกิจการโรงงาน พ.ศ. 2567\nลงวันที่ 21 กุมภาพันธ์ 2567\n(Announcement of the Department of Industrial Works\nregarding methods for measuring noise levels, 24-hour\naverage sound levels, and maximum sound levels from\nfactory operations, B.E. 2567, February 21 B.E. 2567)",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศคณะกรรมการควบคุมมลพิษ\nเรื่อง วิธีการตรวจวัดระดับเสียงพื้นฐานระดับ\nเสียงขณะไม่มีการรบกวนการตรวจวัดและ\nคำนวณระดับเสียงขณะมีการรบกวน การ\nคำนวณค่าระดับการรบกวน และแบบบันทึก\nการตรวจวัดเสียงรบกวน พ.ศ. 2565 ลงวันที่\n11 พฤศจิกายน 2565\n(Announcement of the Pollution Control Committee\nRegarding Methods for Measuring Background sound\nlevel, Residual sound level, Measurement and\nCalculation of Noise Levels or Annoyance, Calculation\nof Annoyance Level Values, and Noise Measurement\nRecording Form, B.E. 2565 November 11 B.E. 2565)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1996-2",
+     "family": "ISO 1996",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "2. บรรยากาศ (Ambient)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- ระดับเสียง\n(Sound level)\n• ระดับเสียงเฉลี่ย\n(Equivalent continuous sound\npressure level: Leq,T)\n30.0 เดซิเบลเอ ถึง\n115.0 เดซิเบลเอ\n(30.0 dB (A) to 115.0 dB (A))\n• ระดับเสียงสูงสุด\n(Maximum sound level: Lmax)\n30.0 เดซิเบลเอ ถึง\n115.0 เดซิเบลเอ\n(30.0 dB (A) to 115.0 dB (A))",
+     "method": "- ISO 1996-2: 2017\n- ประกาศกรมโรงงานอุตสาหกรรม เรื่อง\nวิธีการตรวจวัดระดับเสียงการรบกวนระดับ\nเสียงเฉลี่ย 24 ชั่วโมง และระดับเสียงสูงสุดที่\nเกิดจากการประกอบกิจการโรงงาน\nพ.ศ. 2567 ลงวันที่ 21 กุมภาพันธ์ 2567\n(Announcement of the Department of Industrial Works\nregarding methods for measuring noise levels, 24-hour\naverage sound levels, and maximum sound levels from\nfactory operations, B.E. 2567, February 21 B.E. 2567)\n- ประกาศคณะกรรมการควบคุมมลพิษ\nเรื่อง วิธีการตรวจวัดระดับเสียงพื้นฐานระดับ\nเสียงขณะไม่มีการรบกวนการตรวจวัดและ\nคำนวณระดับเสียงขณะมีการรบกวน การ\nคำนวณค่าระดับการรบกวน และแบบบันทึก\nการตรวจวัดเสียงรบกวน พ.ศ. 2565 ลงวันที่\n11 พฤศจิกายน 2565\n(Announcement of the Pollution Control Committee\nRegarding Methods for Measuring Background sound\nlevel, Residual sound level, Measurement and\nCalculation of Noise Levels or Annoyance, Calculation\nof Annoyance Level Values, and Noise Measurement\nRecording Form, B.E. 2565 November 11 B.E. 2565)",
+     "standards": [
+      {
+       "raw": "ISO 1996-2: 2017",
+       "key": "ISO 1996-2",
+       "family": "ISO 1996",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "ประกาศกรมโรงงานอุตสาหกรรม เรื่อง\nวิธีการตรวจวัดระดับเสียงการรบกวนระดับ\nเสียงเฉลี่ย 24 ชั่วโมง และระดับเสียงสูงสุดที่\nเกิดจากการประกอบกิจการโรงงาน\nพ.ศ. 2567 ลงวันที่ 21 กุมภาพันธ์ 2567\n(Announcement of the Department of Industrial Works\nregarding methods for measuring noise levels, 24-hour\naverage sound levels, and maximum sound levels from\nfactory operations, B.E. 2567, February 21 B.E. 2567)",
+       "kind": "description"
+      },
+      {
+       "text": "ประกาศคณะกรรมการควบคุมมลพิษ\nเรื่อง วิธีการตรวจวัดระดับเสียงพื้นฐานระดับ\nเสียงขณะไม่มีการรบกวนการตรวจวัดและ\nคำนวณระดับเสียงขณะมีการรบกวน การ\nคำนวณค่าระดับการรบกวน และแบบบันทึก\nการตรวจวัดเสียงรบกวน พ.ศ. 2565 ลงวันที่\n11 พฤศจิกายน 2565\n(Announcement of the Pollution Control Committee\nRegarding Methods for Measuring Background sound\nlevel, Residual sound level, Measurement and\nCalculation of Noise Levels or Annoyance, Calculation\nof Annoyance Level Values, and Noise Measurement\nRecording Form, B.E. 2565 November 11 B.E. 2565)",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 1996-2",
+     "family": "ISO 1996",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

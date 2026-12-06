@@ -1,0 +1,527 @@
+{
+ "id": 164,
+ "type": "calibration",
+ "accreditation_no": "0305",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_65_560/M9QtjoDMPL-date_time20240213_070235.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_65_560/M9QtjoDMPL-date_time20240213_070235.pdf",
+  "sha256": "d779adc163176a4a289c97103712011b02c2f6e504051a0d96e60e7ffb99d19c",
+  "bytes": 248301
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0107",
+  "accreditation_no": "0305",
+  "issue_no": "4",
+  "valid_from": "19 มกราคม พ.ศ. 2567",
+  "valid_to": "20 พฤษภาคม พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 5,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.การไหล (1.FLow)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Flow rate\nVolumetric flow mode\n500 l/h to 12 000 l/h\n> 12 000 l/h to 240 000 l/h\n> 240 000 l/h to 600 000 l/h\nMass flow mode\n500 kg/h to 12 000 kg/h\n> 12 000 kg/h to 240 000 kg/h\n> 240 000 kg/h to 600 000 kg/h\nVolumetric flow mode\n14 600 l/h to 29 200 l/h\n> 29 200 l/h to 146 000 l/h\n> 146 000 l/h to 225 000 l/h\n> 225 000 l/h to 600 000 l/h\nMass flow mode\n14 600 kg/h to 29 200 kg/h\n> 29 200 kg/h to 146 000 kg/h\n> 146 000 kg/h to 225 000 kg/h\n> 225 000 kg/h to 600 000 kg/h",
+     "cmc": "0.058 %\n0.055 %\n0.053 %\n0.049 %\n0.046 %\n0.044 %\n0.14 %\n0.10 %\n0.090 %\n0.12 %\n0.13 %\n0.098 %\n0.080 %\n0.12 %",
+     "method": "Based on ISO 4185 : 1980\n/COR 1 : 1993\nAPI chapter 4 section 5\n2nd edition, May 2000",
+     "lines": [
+      [
+       "Flow rate",
+       "",
+       ""
+      ],
+      [
+       "Volumetric flow mode",
+       "",
+       "Based on ISO 4185 : 1980"
+      ],
+      [
+       "500 l/h to 12 000 l/h",
+       "0.058 %",
+       "/COR 1 : 1993"
+      ],
+      [
+       "> 12 000 l/h to 240 000 l/h",
+       "0.055 %",
+       ""
+      ],
+      [
+       "> 240 000 l/h to 600 000 l/h",
+       "0.053 %",
+       ""
+      ],
+      [
+       "Mass flow mode",
+       "",
+       ""
+      ],
+      [
+       "500 kg/h to 12 000 kg/h",
+       "0.049 %",
+       ""
+      ],
+      [
+       "> 12 000 kg/h to 240 000 kg/h",
+       "0.046 %",
+       ""
+      ],
+      [
+       "> 240 000 kg/h to 600 000 kg/h",
+       "0.044 %",
+       ""
+      ],
+      [
+       "Volumetric flow mode",
+       "",
+       "API chapter 4 section 5"
+      ],
+      [
+       "14 600 l/h to 29 200 l/h",
+       "0.14 %",
+       "2nd edition, May 2000"
+      ],
+      [
+       "> 29 200 l/h to 146 000 l/h",
+       "0.10 %",
+       ""
+      ],
+      [
+       "> 146 000 l/h to 225 000 l/h",
+       "0.090 %",
+       ""
+      ],
+      [
+       "> 225 000 l/h to 600 000 l/h",
+       "0.12 %",
+       ""
+      ],
+      [
+       "Mass flow mode",
+       "",
+       ""
+      ],
+      [
+       "14 600 kg/h to 29 200 kg/h",
+       "0.13 %",
+       ""
+      ],
+      [
+       "> 29 200 kg/h to 146 000 kg/h",
+       "0.098 %",
+       ""
+      ],
+      [
+       "> 146 000 kg/h to 225 000 kg/h",
+       "0.080 %",
+       ""
+      ],
+      [
+       "> 225 000 kg/h to 600 000 kg/h",
+       "0.12 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 4185 : 1980\n/COR 1 : 1993",
+       "key": "ISO 4185",
+       "family": "ISO 4185",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 4185",
+     "family": "ISO 4185",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "2.ความดัน (2.Pressure) 3.อุณหภูมิ (3.Temperature)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Pressure measuring Instrument\nPressure gauge\nGauge pressure, Pe\n0 Pa to 3 MPa\n0 Pa to 15 MPa\n> 15 MPa to 25 MPa\nTemperature indicator with\nsensor\nResistance thermometer\n0 oC to 50 oC\n> 50 oC to 150 oC",
+     "cmc": "2.5 kPa\n13 kPa\n0.3 MPa\n0.20 ๐C\n0.22 ๐C",
+     "method": "Based on DKD-R6-1\nedition 03/2014\npressure medium : air\npressure medium : water\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Pressure measuring Instrument",
+       "",
+       ""
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "Based on DKD-R6-1"
+      ],
+      [
+       "Gauge pressure, Pe",
+       "",
+       "edition 03/2014"
+      ],
+      [
+       "0 Pa to 3 MPa",
+       "2.5 kPa",
+       "pressure medium : air"
+      ],
+      [
+       "0 Pa to 15 MPa",
+       "13 kPa",
+       "pressure medium : water"
+      ],
+      [
+       "> 15 MPa to 25 MPa",
+       "0.3 MPa",
+       ""
+      ],
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "0 oC to 50 oC",
+       "0.20 ๐C",
+       ""
+      ],
+      [
+       "> 50 oC to 150 oC",
+       "0.22 ๐C",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R6-1\nedition 03",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "1.ความดัน (1.Pressure) 2.อุณหภูมิ (2.Temperature)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Pressure measuring Instrument\nPressure gauge\nGauge pressure (Pe)\n0 Pa to 300 kPa\n> 300 kPa to 3 MPa\n0 Pa to 15 MPa\nPressure transmitter with\nelectrical out put\nGauge pressure (Pe)\n0 kPa to 300 kPa\n> 300 kPa to 3 MPa\n0 MPa to 15 MPa\nTemperature indicator with sensor\nResistance thermometer\n-20 ºC to 150 ºC\n> 150 ºC to 400 ºC",
+     "cmc": "0.070 kPa\n2.2 kPa\n7.0 kPa\n0.15 kPa\n2.3 kPa\n9.0 kPa\n0.17 ºC\n0.24 ºC",
+     "method": "Based on DKD-R6-1\nedition 03/2014\npressure medium : air\npressure medium : oil\npressure medium : air\npressure medium : oil\nComparison with\nstandard thermometer",
+     "lines": [
+      [
+       "Pressure measuring Instrument",
+       "",
+       "Based on DKD-R6-1"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "edition 03/2014"
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "0 Pa to 300 kPa",
+       "0.070 kPa",
+       "pressure medium : air"
+      ],
+      [
+       "> 300 kPa to 3 MPa",
+       "2.2 kPa",
+       ""
+      ],
+      [
+       "0 Pa to 15 MPa",
+       "7.0 kPa",
+       "pressure medium : oil"
+      ],
+      [
+       "Pressure transmitter with",
+       "",
+       ""
+      ],
+      [
+       "electrical out put",
+       "",
+       ""
+      ],
+      [
+       "Gauge pressure (Pe)",
+       "",
+       ""
+      ],
+      [
+       "0 kPa to 300 kPa",
+       "0.15 kPa",
+       "pressure medium : air"
+      ],
+      [
+       "> 300 kPa to 3 MPa",
+       "2.3 kPa",
+       ""
+      ],
+      [
+       "0 MPa to 15 MPa",
+       "9.0 kPa",
+       "pressure medium : oil"
+      ],
+      [
+       "Temperature indicator with sensor",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "-20 ºC to 150 ºC",
+       "0.17 ºC",
+       ""
+      ],
+      [
+       "> 150 ºC to 400 ºC",
+       "0.24 ºC",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD-R6-1\nedition 03",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "3.การไหล (3.FLow)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Flow rate\nVolumetric flow mode\n54 l/h to 130 l/h\n> 130 l/h to 5 700 l/h\nMass flow mode\n54 kg/h to 130 kg/h\n> 130 kg/h to 650 kg/h\n> 650 kg/h to 5 700 kg/h\nFlow meter\nQuantity of fluid passed\n(at flow rate 57 l/h to\n57 000 l/h)\n20 l\n(at flow rate 227 l/h to\n227 000 l/h)\n40 l\n(at flow rate 397 l/h to\n397 000 l/h)\n60 l",
+     "cmc": "0.16 %\n0.15 %\n0.15 %\n0.14 %\n0.15 %\n0.059 %\n0.054 %\n0.044 %",
+     "method": "API chapter 4 section 5\n2nd edition, May 2000\nAPI chapter 4 section 5\n2nd edition, May 2000\nAPI chapter 4 section 3\n1st edition, July 1988\nmedium : liquid",
+     "lines": [
+      [
+       "Flow rate",
+       "",
+       ""
+      ],
+      [
+       "Volumetric flow mode",
+       "",
+       "API chapter 4 section 5"
+      ],
+      [
+       "54 l/h to 130 l/h",
+       "0.16 %",
+       "2nd edition, May 2000"
+      ],
+      [
+       "> 130 l/h to 5 700 l/h",
+       "0.15 %",
+       ""
+      ],
+      [
+       "Mass flow mode",
+       "",
+       "API chapter 4 section 5"
+      ],
+      [
+       "54 kg/h to 130 kg/h",
+       "0.15 %",
+       "2nd edition, May 2000"
+      ],
+      [
+       "> 130 kg/h to 650 kg/h",
+       "0.14 %",
+       ""
+      ],
+      [
+       "> 650 kg/h to 5 700 kg/h",
+       "0.15 %",
+       ""
+      ],
+      [
+       "Flow meter",
+       "",
+       "API chapter 4 section 3"
+      ],
+      [
+       "Quantity of fluid passed",
+       "",
+       "1st edition, July 1988"
+      ],
+      [
+       "(at flow rate 57 l/h to",
+       "",
+       "medium : liquid"
+      ],
+      [
+       "57 000 l/h)",
+       "",
+       ""
+      ],
+      [
+       "20 l",
+       "0.059 %",
+       ""
+      ],
+      [
+       "(at flow rate 227 l/h to",
+       "",
+       ""
+      ],
+      [
+       "227 000 l/h)",
+       "",
+       ""
+      ],
+      [
+       "40 l",
+       "0.054 %",
+       ""
+      ],
+      [
+       "(at flow rate 397 l/h to",
+       "",
+       ""
+      ],
+      [
+       "397 000 l/h)",
+       "",
+       ""
+      ],
+      [
+       "60 l",
+       "0.044 %",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "API chapter 4 section 5\n2nd edition, May 2000\nAPI chapter 4 section 5\n2nd edition, May 2000\nAPI chapter 4 section 3\n1st edition, July 1988\nmedium : liquid",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "การไหล (Flow)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "Gas Air Flow rate\nMass flow mode\n300 kg/h to 5 200 kg/h",
+     "cmc": "2.4 %",
+     "method": "Based on ISO5801 : 2017\nand VDI/VDE 2041 : 1991",
+     "lines": [
+      [
+       "Gas Air Flow rate",
+       "",
+       "Based on ISO5801 : 2017"
+      ],
+      [
+       "Mass flow mode",
+       "",
+       "and VDI/VDE 2041 : 1991"
+      ],
+      [
+       "300 kg/h to 5 200 kg/h",
+       "2.4 %",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO5801 : 2017",
+       "key": "ISO 5801",
+       "family": "ISO 5801",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 5801",
+     "family": "ISO 5801",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

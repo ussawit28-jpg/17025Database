@@ -1,0 +1,71 @@
+{
+ "id": 758,
+ "type": "testing",
+ "accreditation_no": "1723",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-250/Kzr9HhOlwK-date_time20231005_101019..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-250/Kzr9HhOlwK-date_time20231005_101019..pdf",
+  "sha256": "795ddbc51d61912841954c641ff91832d3893addb2c8443d832002924a0e5571",
+  "bytes": 115253
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0005",
+  "accreditation_no": "1723",
+  "issue_no": "1",
+  "valid_from": "19 กันยายน พ.ศ. 2566",
+  "valid_to": "18 กันยายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ลวดเชื่อมไฟฟ้ามีสารพอกหุ้ม\n(Covered electrodes)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ปริมาณไฮโดรเจนที่แพร่ซึมในรอยเชื่อม\n(Determination of Diffusible Hydrogen\nContent of Weld Metal)",
+     "method": "- ANSI/AWS A4.3-93 (R2006)\n(Standard Gas Chromatography\nMethod)",
+     "standards": [
+      {
+       "raw": "AWS A4.3-93 (R2006)",
+       "key": "AWS A4.3",
+       "family": "AWS A4.3",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ปริมาณไฮโดรเจนในรอยเชื่อมอาร์ก\n(Determination of hydrogen content in arc\nweld metal)",
+     "method": "- ISO 3690:2018\n(Gas Chromatography Device)",
+     "standards": [
+      {
+       "raw": "ISO 3690:2018",
+       "key": "ISO 3690",
+       "family": "ISO 3690",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AWS A4.3",
+     "family": "AWS A4.3",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 3690",
+     "family": "ISO 3690",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

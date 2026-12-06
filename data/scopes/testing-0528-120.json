@@ -1,0 +1,598 @@
+{
+ "id": 120,
+ "type": "testing",
+ "accreditation_no": "0528",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_194/ZGvYXu334h-date_time20260211_070258.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_194/ZGvYXu334h-date_time20260211_070258.pdf",
+  "sha256": "0e2fff63afc0bbec3de245082f1d36619a5460b1fa41c840ac5080f5d5579fc3",
+  "bytes": 347173
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 5,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0068",
+  "accreditation_no": "0528",
+  "issue_no": "3",
+  "valid_from": "23 มกราคม พ.ศ. 2569",
+  "valid_to": "21 พฤศจิกายน พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Door systems",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Air penetration test\n- Water penetration test by uniform\nstatic air pressure\n- Water penetration test by cyclic\npressure\n- Water penetration test using\ndynamic pressure",
+     "method": "- ASTM E 283M-19\n- AS/NZS 4420.1:2016\n- AS/NZS 4284:2008\n- มอก. 829-2563\n(TIS 829-2563 (2020))\n- มอก. 3332-2564\n(TIS 3332-2564 (2021))\n- ASTM E 331-00 (2023)\n- AS/NZS 4420.1:2016\n- AS/NZS 4284:2008\n- มอก. 829-2563\n(TIS 829-2563 (2020))\n- มอก. 3332-2564\n(TIS 3332-2564 (2021))\n- ASTM E 547-00 (2024)\n- AS/NZS 4284:2008\n- AAMA 501.1-17",
+     "standards": [
+      {
+       "raw": "ASTM E 283M-19",
+       "key": "ASTM E283M",
+       "family": "ASTM E283M",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4420.1:2016",
+       "key": "AS/NZS 4420.1",
+       "family": "AS/NZS 4420",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4284:2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
+       "key": "TIS 829",
+       "family": "TIS 829",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3332-2564 | TIS 3332-2564 (2021)",
+       "key": "TIS 3332",
+       "family": "TIS 3332",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 331-00 (2023)",
+       "key": "ASTM E331",
+       "family": "ASTM E331",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 547-00 (2024)",
+       "key": "ASTM E547",
+       "family": "ASTM E547",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AAMA 501.1-17",
+       "key": "AAMA 501.1",
+       "family": "AAMA 501.1",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E283M",
+     "family": "ASTM E283M",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 4420.1",
+     "family": "AS/NZS 4420",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 4284",
+     "family": "AS/NZS 4284",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 829",
+     "family": "TIS 829",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3332",
+     "family": "TIS 3332",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E331",
+     "family": "ASTM E331",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E547",
+     "family": "ASTM E547",
+     "role": "หลัก"
+    },
+    {
+     "key": "AAMA 501.1",
+     "family": "AAMA 501.1",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. Door systems (count.)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Wind pressure test\n- Operating force (Push-Pull) test",
+     "method": "- ASTM E 330M-14 (2021)\n- AS/NZS 4420.1:2016\n- AS/NZS 4284:2008\n- มอก. 829-2563\n(TIS 829-2563 (2020))\n- มอก. 3332-2564\n(TIS 3332-2564 (2021))\n- ASTM E 2068-00 (2022)\n- AS/NZS 4420.1:2016\n- มอก. 829-2563\n(TIS 829-2563 (2020))\n- มอก. 3332-2564\n(TIS 3332-2564 (2021))",
+     "standards": [
+      {
+       "raw": "ASTM E 330M-14 (2021)",
+       "key": "ASTM E330M",
+       "family": "ASTM E330M",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4420.1:2016",
+       "key": "AS/NZS 4420.1",
+       "family": "AS/NZS 4420",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4284:2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
+       "key": "TIS 829",
+       "family": "TIS 829",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3332-2564 | TIS 3332-2564 (2021)",
+       "key": "TIS 3332",
+       "family": "TIS 3332",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 2068-00 (2022)",
+       "key": "ASTM E2068",
+       "family": "ASTM E2068",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E330M",
+     "family": "ASTM E330M",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 4420.1",
+     "family": "AS/NZS 4420",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 4284",
+     "family": "AS/NZS 4284",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 829",
+     "family": "TIS 829",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3332",
+     "family": "TIS 3332",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E2068",
+     "family": "ASTM E2068",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Window systems",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "- Air penetration test",
+     "method": "- ASTM E 283M-19\n- AS/NZS 4420.1:2016\n- AS/NZS 4284:2008\n- มอก. 774-2563\n(TIS 774-2563 (2020))\n- มอก. 1043-2564\n(TIS 1043-2564 (2021))",
+     "standards": [
+      {
+       "raw": "ASTM E 283M-19",
+       "key": "ASTM E283M",
+       "family": "ASTM E283M",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4420.1:2016",
+       "key": "AS/NZS 4420.1",
+       "family": "AS/NZS 4420",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4284:2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 774-2563 | TIS 774-2563 (2020)",
+       "key": "TIS 774",
+       "family": "TIS 774",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1043-2564 | TIS 1043-2564 (2021)",
+       "key": "TIS 1043",
+       "family": "TIS 1043",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E283M",
+     "family": "ASTM E283M",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 4420.1",
+     "family": "AS/NZS 4420",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 4284",
+     "family": "AS/NZS 4284",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 774",
+     "family": "TIS 774",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1043",
+     "family": "TIS 1043",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Window systems (count.)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Water penetration test by uniform\nstatic air pressure\n- Water penetration test by cyclic\npressure\n- Water penetration test using\ndynamic pressure\n- Wind pressure test\n- Operating force (Push-Pull) test",
+     "method": "- ASTM E 331-00 (2023)\n- AS/NZS 4420.1:2016\n- AS/NZS 4284:2008\n- มอก. 774-2563\n(TIS 774-2563 (2020))\n- มอก. 1043-2564\n(TIS 1043-2564 (2021))\n- ASTM E 547-00 (2024)\n- AS/NZS 4284:2008\n- AAMA 501.1-17\n- ASTM E 330M-14 (2021)\n- AS/NZS 4420.1:2016\n- AS/NZS 4284:2008\n- มอก. 774-2563\n(TIS 774-2563 (2020))\n- มอก. 1043-2564\n(TIS 1043-2564 (2021))\n- ASTM E 2068-00 (2022)\n- AS/NZS 4420.1:2016\n- มอก. 774-2563\n(TIS 774-2563 (2020))\n- มอก. 1043-2564\n(TIS 1043-2564 (2021))",
+     "standards": [
+      {
+       "raw": "ASTM E 331-00 (2023)",
+       "key": "ASTM E331",
+       "family": "ASTM E331",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4420.1:2016",
+       "key": "AS/NZS 4420.1",
+       "family": "AS/NZS 4420",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4284:2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 774-2563 | TIS 774-2563 (2020)",
+       "key": "TIS 774",
+       "family": "TIS 774",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1043-2564 | TIS 1043-2564 (2021)",
+       "key": "TIS 1043",
+       "family": "TIS 1043",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 547-00 (2024)",
+       "key": "ASTM E547",
+       "family": "ASTM E547",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AAMA 501.1-17",
+       "key": "AAMA 501.1",
+       "family": "AAMA 501.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 330M-14 (2021)",
+       "key": "ASTM E330M",
+       "family": "ASTM E330M",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 2068-00 (2022)",
+       "key": "ASTM E2068",
+       "family": "ASTM E2068",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E331",
+     "family": "ASTM E331",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 4420.1",
+     "family": "AS/NZS 4420",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 4284",
+     "family": "AS/NZS 4284",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 774",
+     "family": "TIS 774",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1043",
+     "family": "TIS 1043",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E547",
+     "family": "ASTM E547",
+     "role": "หลัก"
+    },
+    {
+     "key": "AAMA 501.1",
+     "family": "AAMA 501.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E330M",
+     "family": "ASTM E330M",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E2068",
+     "family": "ASTM E2068",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. Curtain wall systems and\nskylight systems",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Air penetration test\n- Water penetration test by uniform\nstatic air pressure\n- Water penetration test by cyclic\npressure\n- Water penetration test using\ndynamic pressure\n- Wind pressure test\n- Seismic test or inter-story\nmovements test",
+     "method": "- ASTM E 283M-19\n- AS/NZS 4284:2008\n- มอก. 3584-2566\n(TIS 3584-2566 (2023))\n- ASTM E 331-00 (2023)\n- AS/NZS 4284:2008\n- มอก. 3584-2566\n(TIS 3584-2566 (2023))\n- ASTM E 547-00 (2024)\n- AS/NZS 4284:2008\n- AAMA 501.1-17\n- ASTM E 330M-14 (2021)\n- AS/NZS 4284:2008\n- มอก. 3584-2566\n(TIS 3584-2566 (2023))\n- AAMA 501.4-18\n- AAMA 501.7-17\n- AS/NZS 4284:2008",
+     "standards": [
+      {
+       "raw": "ASTM E 283M-19",
+       "key": "ASTM E283M",
+       "family": "ASTM E283M",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4284:2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3584-2566 | TIS 3584-2566 (2023)",
+       "key": "TIS 3584",
+       "family": "TIS 3584",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 331-00 (2023)",
+       "key": "ASTM E331",
+       "family": "ASTM E331",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 547-00 (2024)",
+       "key": "ASTM E547",
+       "family": "ASTM E547",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AAMA 501.1-17",
+       "key": "AAMA 501.1",
+       "family": "AAMA 501.1",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E 330M-14 (2021)",
+       "key": "ASTM E330M",
+       "family": "ASTM E330M",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AAMA 501.4-18",
+       "key": "AAMA 501.4",
+       "family": "AAMA 501.4",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AAMA 501.7-17",
+       "key": "AAMA 501.7",
+       "family": "AAMA 501.7",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E283M",
+     "family": "ASTM E283M",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS/NZS 4284",
+     "family": "AS/NZS 4284",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3584",
+     "family": "TIS 3584",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E331",
+     "family": "ASTM E331",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E547",
+     "family": "ASTM E547",
+     "role": "หลัก"
+    },
+    {
+     "key": "AAMA 501.1",
+     "family": "AAMA 501.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E330M",
+     "family": "ASTM E330M",
+     "role": "หลัก"
+    },
+    {
+     "key": "AAMA 501.4",
+     "family": "AAMA 501.4",
+     "role": "หลัก"
+    },
+    {
+     "key": "AAMA 501.7",
+     "family": "AAMA 501.7",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. Curtain wall systems and\nskylight systems (count.)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- BMU restraint test\n- Operating force (Push-Pull) test",
+     "method": "- AS/NZS 4284:2008\n- มอก. 3584-2566\n(TIS 3584-2566 (2023))",
+     "standards": [
+      {
+       "raw": "AS/NZS 4284:2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3584-2566 | TIS 3584-2566 (2023)",
+       "key": "TIS 3584",
+       "family": "TIS 3584",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AS/NZS 4284",
+     "family": "AS/NZS 4284",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3584",
+     "family": "TIS 3584",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. Roofing systems",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Water penetration test by uniform\nstatic air pressure\n- Wind pressure test",
+     "method": "- ASTM E 1646-95 (2024)\n- AS 4040.2-1992\n- ANSI FM 4474-2020",
+     "standards": [
+      {
+       "raw": "ASTM E 1646-95 (2024)",
+       "key": "ASTM E1646",
+       "family": "ASTM E1646",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS 4040.2-1992",
+       "key": "AS 4040.2",
+       "family": "AS 4040.2",
+       "role": "หลัก"
+      }
+     ],
+     "flags": [
+      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
+     ],
+     "unparsed": [
+      {
+       "text": "ANSI FM 4474-2020",
+       "kind": "unknown_code"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM E1646",
+     "family": "ASTM E1646",
+     "role": "หลัก"
+    },
+    {
+     "key": "AS 4040.2",
+     "family": "AS 4040.2",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

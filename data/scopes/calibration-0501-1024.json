@@ -1,0 +1,237 @@
+{
+ "id": 1024,
+ "type": "calibration",
+ "accreditation_no": "0501",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-228/Ja0ctQpL1N-date_time20250211_120253..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL-67-228/Ja0ctQpL1N-date_time20250211_120253..pdf",
+  "sha256": "30407306893ea3d68f746390e132b9df30b13c2a069adeb3648108b31d37e208",
+  "bytes": 163887
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "25-LB0043",
+  "accreditation_no": "0501",
+  "issue_no": "1",
+  "valid_from": "5 กุมภาพันธ์ พ.ศ. 2568",
+  "valid_to": "4 กุมภาพันธ์ พ.ศ. 2573",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "การไหล (Flow)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Flow meter\nQuantity of fluid passed (Water)\n20 l\n(at flow rate 0.005 m3/h to\n0.21 m3/h)\n50 l\n(at flow rate 0.05 m3/h to 0.32\nm3/h)\n100 l\n(at flow rate 0.05 m3/h to 3\nm3/h)\n200 l\n(at flow rate 1.25 m3/h to 3.2\nm3/h)\n500 l\n(at flow rate 0.126 m3/h to 16\nm3/h)",
+     "cmc": "0.58 %\n0.58 %\n0.58 %\n0.58 %\n0.58 %",
+     "method": "Based on\nISO 4064-1 : 2014 and\nISO 4064-2 : 2014",
+     "lines": [
+      [
+       "Flow meter",
+       "",
+       "Based on"
+      ],
+      [
+       "Quantity of fluid passed (Water)",
+       "",
+       "ISO 4064-1 : 2014 and"
+      ],
+      [
+       "20 l",
+       "0.58 %",
+       "ISO 4064-2 : 2014"
+      ],
+      [
+       "(at flow rate 0.005 m3/h to",
+       "",
+       ""
+      ],
+      [
+       "0.21 m3/h)",
+       "",
+       ""
+      ],
+      [
+       "50 l",
+       "0.58 %",
+       ""
+      ],
+      [
+       "(at flow rate 0.05 m3/h to 0.32",
+       "",
+       ""
+      ],
+      [
+       "m3/h)",
+       "",
+       ""
+      ],
+      [
+       "100 l",
+       "0.58 %",
+       ""
+      ],
+      [
+       "(at flow rate 0.05 m3/h to 3",
+       "",
+       ""
+      ],
+      [
+       "m3/h)",
+       "",
+       ""
+      ],
+      [
+       "200 l",
+       "0.58 %",
+       ""
+      ],
+      [
+       "(at flow rate 1.25 m3/h to 3.2",
+       "",
+       ""
+      ],
+      [
+       "m3/h)",
+       "",
+       ""
+      ],
+      [
+       "500 l",
+       "0.58 %",
+       ""
+      ],
+      [
+       "(at flow rate 0.126 m3/h to 16",
+       "",
+       ""
+      ],
+      [
+       "m3/h)",
+       "",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 4064-1 : 2014",
+       "key": "ISO 4064-1",
+       "family": "ISO 4064",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 4064-2 : 2014",
+       "key": "ISO 4064-2",
+       "family": "ISO 4064",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Flow meter (Cont.)\nQuantity of fluid passed (Water)\n1 000 l\n(at flow rate 12.5 m3/h to 20\nm3/h)\n3 000 l\n(at flow rate 31.5 m3/h to 50\nm3/h)\n4 000 l\n(at flow rate 50 m3/h to 160\nm3/h)",
+     "cmc": "0.58 %\n0.58 %\n0.58 %",
+     "method": "Based on\nISO 4064-1 : 2014 and\nISO 4064-2 : 2014",
+     "lines": [
+      [
+       "Flow meter (Cont.)",
+       "",
+       "Based on"
+      ],
+      [
+       "Quantity of fluid passed (Water)",
+       "",
+       "ISO 4064-1 : 2014 and"
+      ],
+      [
+       "1 000 l",
+       "0.58 %",
+       "ISO 4064-2 : 2014"
+      ],
+      [
+       "(at flow rate 12.5 m3/h to 20",
+       "",
+       ""
+      ],
+      [
+       "m3/h)",
+       "",
+       ""
+      ],
+      [
+       "3 000 l",
+       "0.58 %",
+       ""
+      ],
+      [
+       "(at flow rate 31.5 m3/h to 50",
+       "",
+       ""
+      ],
+      [
+       "m3/h)",
+       "",
+       ""
+      ],
+      [
+       "4 000 l",
+       "0.58 %",
+       ""
+      ],
+      [
+       "(at flow rate 50 m3/h to 160",
+       "",
+       ""
+      ],
+      [
+       "m3/h)",
+       "",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "ISO 4064-1 : 2014",
+       "key": "ISO 4064-1",
+       "family": "ISO 4064",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 4064-2 : 2014",
+       "key": "ISO 4064-2",
+       "family": "ISO 4064",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ISO 4064-1",
+     "family": "ISO 4064",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 4064-2",
+     "family": "ISO 4064",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

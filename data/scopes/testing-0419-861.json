@@ -1,0 +1,71 @@
+{
+ "id": 861,
+ "type": "testing",
+ "accreditation_no": "0419",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-679/hUjFeiTXg9-date_time20260813_080851.pdf/0419.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-679/hUjFeiTXg9-date_time20260813_080851.pdf/0419.pdf",
+  "sha256": "f73f173d5bc1896c54173f67c4c4bffabb16d63d32e7a0ca5d4e8dec50c249c1",
+  "bytes": 80994
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0106",
+  "accreditation_no": "0419",
+  "issue_no": "2",
+  "valid_from": "19 กุมภาพันธ์ พ.ศ. 2567",
+  "valid_to": "30 สิงหาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเคมี (Chemical field)",
+   "product": "1. โลหะบัดกรี (solder)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Heavy metal\n• Mercury\nLimit of Quantitation:\n300 mg/kg sample",
+     "method": "- DOC0066232 based on IEC 62321-4\nedition 1.1 : 2017",
+     "standards": [
+      {
+       "raw": "IEC 62321-4\nedition 1.1 : 2017",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "• Cadmium\nLimit of Quantitation:\n20 mg/kg sample\n• Chromium\nLimit of Quantitation:\n20 mg/kg sample\n• Lead\nLimit of Quantitation:\n30 mg/kg sample",
+     "method": "- DOC0066232 based on IEC 62321-5\nedition 1.0 : 2013",
+     "standards": [
+      {
+       "raw": "IEC 62321-5\nedition 1.0 : 2013",
+       "key": "IEC 62321-5",
+       "family": "IEC 62321",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "IEC 62321-5",
+     "family": "IEC 62321",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

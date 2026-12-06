@@ -1,0 +1,409 @@
+{
+ "id": 717,
+ "type": "calibration",
+ "accreditation_no": "0371",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-671/RZ4awNJBQP-date_time20260210_010249.pdf/Calibration 0371 Issue No.2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-671/RZ4awNJBQP-date_time20260210_010249.pdf/Calibration 0371 Issue No.2.pdf",
+  "sha256": "b5b548541e43d516c3c08847beeb3c7039aa8491cca0598ddfce5ec7e2b2c80f",
+  "bytes": 193583
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 4,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0271",
+  "accreditation_no": "0371",
+  "issue_no": "2",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 4,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.อุณหภูมิ (1.Temperature) 2.ความดัน (2.Pressure)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Temperature indicator with\nsensor\nResistance thermometer\n-15 °C to 140 °C\n> 140 °C to 350 °C\nTemperature sensor\nResistance thermometer\nPt 100\n-15 °C to 140 °C\n> 140 °C to 350 °C\nPressure measuring instrument\nPressure gauge\nGauge pressure, Pe\n-90 kPa to 0 kPa\n> 0 kPa to 350 kPa\n> 350 kPa to 3 500 kPa",
+     "cmc": "0.11 °C\n0.12 °C\n0.13 °C\n0.14 °C\n0.10 kPa\n0.11 kPa\n1.1 kPa",
+     "method": "Comparison with\nstandard thermometer\nComparison with\nstandard thermometer\nDKD R 6-1\nPressure medium : Air",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-15 °C to 140 °C",
+       "0.11 °C",
+       ""
+      ],
+      [
+       "> 140 °C to 350 °C",
+       "0.12 °C",
+       ""
+      ],
+      [
+       "Temperature sensor",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Pt 100",
+       "",
+       ""
+      ],
+      [
+       "-15 °C to 140 °C",
+       "0.13 °C",
+       ""
+      ],
+      [
+       "> 140 °C to 350 °C",
+       "0.14 °C",
+       ""
+      ],
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD R 6-1"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "Pressure medium : Air"
+      ],
+      [
+       "Gauge pressure, Pe",
+       "",
+       ""
+      ],
+      [
+       "-90 kPa to 0 kPa",
+       "0.10 kPa",
+       ""
+      ],
+      [
+       "> 0 kPa to 350 kPa",
+       "0.11 kPa",
+       ""
+      ],
+      [
+       "> 350 kPa to 3 500 kPa",
+       "1.1 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nstandard thermometer\nComparison with\nstandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2.ความดัน (2.Pressure)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "Pressure measuring instrument\nPressure transmitter and\nPressure transducer with\nElectrical output\nGauge pressure, Pe\n-90 kPa to 0 kPa\n> 0 kPa to 350 kPa\n> 350 kPa to 3 500 kPa",
+     "cmc": "0.11 kPa\n0.19 kPa\n1.9 kPa",
+     "method": "DKD R 6-1\nPressure medium : Air",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD R 6-1"
+      ],
+      [
+       "Pressure transmitter and",
+       "",
+       "Pressure medium : Air"
+      ],
+      [
+       "Pressure transducer with",
+       "",
+       ""
+      ],
+      [
+       "Electrical output",
+       "",
+       ""
+      ],
+      [
+       "Gauge pressure, Pe",
+       "",
+       ""
+      ],
+      [
+       "-90 kPa to 0 kPa",
+       "0.11 kPa",
+       ""
+      ],
+      [
+       "> 0 kPa to 350 kPa",
+       "0.19 kPa",
+       ""
+      ],
+      [
+       "> 350 kPa to 3 500 kPa",
+       "1.9 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "1.อุณหภูมิ (1.Temperature) 2.ความดัน (2.Pressure)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Temperature indicator with\nsensor\nResistance thermometer\n-15 °C to 140 °C\n> 140 °C to 350 °C\nTemperature sensor\nResistance thermometer\nPt 100\n-15 °C to 140 °C\n> 140 °C to 350 °C\nPressure measuring instrument\nPressure gauge\nGauge pressure, Pe\n-90 kPa to 0 kPa\n> 0 kPa to 350 kPa\n> 350 kPa to 3500 kPa",
+     "cmc": "0.11 °C\n0.12 °C\n0.13 °C\n0.14 °C\n0.10 kPa\n0.11 kPa\n1.1 kPa",
+     "method": "Comparison with\nstandard thermometer\nComparison with\nstandard thermometer\nDKD R 6-1\nPressure medium : Air",
+     "lines": [
+      [
+       "Temperature indicator with",
+       "",
+       "Comparison with"
+      ],
+      [
+       "sensor",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       ""
+      ],
+      [
+       "-15 °C to 140 °C",
+       "0.11 °C",
+       ""
+      ],
+      [
+       "> 140 °C to 350 °C",
+       "0.12 °C",
+       ""
+      ],
+      [
+       "Temperature sensor",
+       "",
+       "Comparison with"
+      ],
+      [
+       "Resistance thermometer",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "Pt 100",
+       "",
+       ""
+      ],
+      [
+       "-15 °C to 140 °C",
+       "0.13 °C",
+       ""
+      ],
+      [
+       "> 140 °C to 350 °C",
+       "0.14 °C",
+       ""
+      ],
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD R 6-1"
+      ],
+      [
+       "Pressure gauge",
+       "",
+       "Pressure medium : Air"
+      ],
+      [
+       "Gauge pressure, Pe",
+       "",
+       ""
+      ],
+      [
+       "-90 kPa to 0 kPa",
+       "0.10 kPa",
+       ""
+      ],
+      [
+       "> 0 kPa to 350 kPa",
+       "0.11 kPa",
+       ""
+      ],
+      [
+       "> 350 kPa to 3500 kPa",
+       "1.1 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ],
+     "unparsed": [
+      {
+       "text": "Comparison with\nstandard thermometer\nComparison with\nstandard thermometer",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "2.ความดัน (2.Pressure)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "Pressure measuring instrument\nPressure transmitter and\nPressure transducer with\nElectrical output\nGauge pressure, Pe\n-90 kPa to 0 kPa\n> 0 kPa to 350 kPa\n> 350 kPa to 3 500 kPa",
+     "cmc": "0.11 kPa\n0.19 kPa\n1.9 kPa",
+     "method": "DKD R 6-1\nPressure medium : Air",
+     "lines": [
+      [
+       "Pressure measuring instrument",
+       "",
+       "DKD R 6-1"
+      ],
+      [
+       "Pressure transmitter and",
+       "",
+       "Pressure medium : Air"
+      ],
+      [
+       "Pressure transducer with",
+       "",
+       ""
+      ],
+      [
+       "Electrical output",
+       "",
+       ""
+      ],
+      [
+       "Gauge pressure, Pe",
+       "",
+       ""
+      ],
+      [
+       "-90 kPa to 0 kPa",
+       "0.11 kPa",
+       ""
+      ],
+      [
+       "> 0 kPa to 350 kPa",
+       "0.19 kPa",
+       ""
+      ],
+      [
+       "> 350 kPa to 3 500 kPa",
+       "1.9 kPa",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "DKD R 6-1",
+       "key": "DKD-R 6-1",
+       "family": "DKD-R 6",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "DKD-R 6-1",
+     "family": "DKD-R 6",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "id": 778,
+ "type": "testing",
+ "accreditation_no": "0538",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_238/erFbf5SATY-date_time20240207_100247.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_66_238/erFbf5SATY-date_time20240207_100247.pdf",
+  "sha256": "6544289341cf6da2b154975dbdad46da76cb21cc9e24fad0cd696fa8b20a4a43",
+  "bytes": 83667
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0035",
+  "accreditation_no": "0538",
+  "issue_no": "3",
+  "valid_from": "30 ตุลาคม พ.ศ. 2566",
+  "valid_to": "18 ตุลาคม พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาพอลิเมอร์ (Polymer field)",
+   "product": "พอลิไวนิลคลอไรด์เรซิน\n(Polyvinyl chloride resins)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Residual vinyl chloride\nmonomer content\n0.1 ppm by weight to\n17.0 ppm by weight",
+     "method": "- ASTM D3749-19",
+     "standards": [
+      {
+       "raw": "ASTM D3749-19",
+       "key": "ASTM D3749",
+       "family": "ASTM D3749",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- K – value\n40.3 to 85.6",
+     "method": "- ISO 1628-2 : 2020\n- มอก. 632-2551",
+     "standards": [
+      {
+       "raw": "ISO 1628-2 : 2020",
+       "key": "ISO 1628-2",
+       "family": "ISO 1628",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 632-2551",
+       "key": "TIS 632",
+       "family": "TIS 632",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Apparent density\n0.43 g/ml to 0.68 g/ml",
+     "method": "- ISO 60-1977\n- มอก. 632-2551",
+     "standards": [
+      {
+       "raw": "ISO 60-1977",
+       "key": "ISO 60",
+       "family": "ISO 60",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 632-2551",
+       "key": "TIS 632",
+       "family": "TIS 632",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Retained on sieve 250 micron\n% by weight",
+     "method": "- ASTM D1921-18\n(method A)",
+     "standards": [
+      {
+       "raw": "ASTM D1921-18",
+       "key": "ASTM D1921",
+       "family": "ASTM D1921",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D3749",
+     "family": "ASTM D3749",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 1628-2",
+     "family": "ISO 1628",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 632",
+     "family": "TIS 632",
+     "role": "หลัก"
+    },
+    {
+     "key": "ISO 60",
+     "family": "ISO 60",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D1921",
+     "family": "ASTM D1921",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

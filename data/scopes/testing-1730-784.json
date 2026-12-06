@@ -1,0 +1,53 @@
+{
+ "id": 784,
+ "type": "testing",
+ "accreditation_no": "1730",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-005/Du90Hl2sX8-date_time20231129_101111..pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-66-005/Du90Hl2sX8-date_time20231129_101111..pdf",
+  "sha256": "b86722b549a35af0bb7f4ee99229c4a79714891f47a6cbe28ce9704ba0c525a3",
+  "bytes": 84261
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 1,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0036",
+  "accreditation_no": "1730",
+  "issue_no": "1",
+  "valid_from": "11 กันยายน พ.ศ. 2566",
+  "valid_to": "10 กันยายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาเกษตรและผลิตภัณฑ์เกษตร (agriculture and agricultural products field",
+   "product": "ผักและผลไม้ทอดกรอบ\n(crispy fried vegetables and fruits)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Aerobic plate count\n(จำนวนจุลินทรีย์ทั้งหมด)\nCFU/g",
+     "method": "- AOAC Official Method 990.12",
+     "standards": [
+      {
+       "raw": "AOAC Official Method 990.12",
+       "key": "AOAC 990.12",
+       "family": "AOAC 990.12",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AOAC 990.12",
+     "family": "AOAC 990.12",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

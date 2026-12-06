@@ -1,0 +1,285 @@
+{
+ "id": 806,
+ "type": "calibration",
+ "accreditation_no": "0043",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-778/sLSx1xGTiP-date_time20260515_100557.pdf/Calibration 0043 Issue no.2.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-68-778/sLSx1xGTiP-date_time20260515_100557.pdf/Calibration 0043 Issue no.2.pdf",
+  "sha256": "b59f8edcd732d57fff52e25720e0b82e67461c9f3fc09285500d75240894ebb8",
+  "bytes": 172549
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 3,
+ "flags": [],
+ "header": {
+  "certificate_no": "24-LB0049",
+  "accreditation_no": "0043",
+  "issue_no": "2",
+  "valid_from": "17 พฤศจิกายน พ.ศ. 2566",
+  "valid_to": "25 มิถุนายน พ.ศ. 2571",
+  "kind": "calibration"
+ },
+ "notes": [
+  {
+   "page": 1,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 2,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 3,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  }
+ ],
+ "blocks": [
+  {
+   "field": "1.ไฟฟ้า (1. Electrical)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "Measuring instrument\nAC voltage\n@ 50 Hz to 400 Hz\n> 20 mV to 200 mV\n> 0.2 V to 1 V\n> 1 V to 2 V\n> 2 V to 10 V\n> 10 V to 20 V\n> 20 V to 100 V\n> 100 V to 200 V\n> 200 V to 1 kV\nDC voltage\n20 mV to 100 mV\n> 100 mV to 200 mV\n> 0.2 V to 2 V\n> 2 V to 20 V\n> 20 V to 200 V\n> 200 V to 1 kV",
+     "cmc": "0.17 mV\n0.66 mV\n1.2 mV\n6.3 mV\n11 mV\n68 mV\n0.12 V\n0.63 V\n12 µV\n16 µV\n0.10 mV\n1.3 mV\n13 mV\n0.58 V",
+     "method": "Direct measurement with\nAC voltage standard\nDirect measurement with\nDC voltage standard",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "AC voltage",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "@ 50 Hz to 400 Hz",
+       "",
+       "AC voltage standard"
+      ],
+      [
+       "> 20 mV to 200 mV",
+       "0.17 mV",
+       ""
+      ],
+      [
+       "> 0.2 V to 1 V",
+       "0.66 mV",
+       ""
+      ],
+      [
+       "> 1 V to 2 V",
+       "1.2 mV",
+       ""
+      ],
+      [
+       "> 2 V to 10 V",
+       "6.3 mV",
+       ""
+      ],
+      [
+       "> 10 V to 20 V",
+       "11 mV",
+       ""
+      ],
+      [
+       "> 20 V to 100 V",
+       "68 mV",
+       ""
+      ],
+      [
+       "> 100 V to 200 V",
+       "0.12 V",
+       ""
+      ],
+      [
+       "> 200 V to 1 kV",
+       "0.63 V",
+       ""
+      ],
+      [
+       "DC voltage",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "20 mV to 100 mV",
+       "12 µV",
+       "DC voltage standard"
+      ],
+      [
+       "> 100 mV to 200 mV",
+       "16 µV",
+       ""
+      ],
+      [
+       "> 0.2 V to 2 V",
+       "0.10 mV",
+       ""
+      ],
+      [
+       "> 2 V to 20 V",
+       "1.3 mV",
+       ""
+      ],
+      [
+       "> 20 V to 200 V",
+       "13 mV",
+       ""
+      ],
+      [
+       "> 200 V to 1 kV",
+       "0.58 V",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nAC voltage standard\nDirect measurement with\nDC voltage standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "Measuring instrument\nDC resistance\n0.1 Ω to 1 Ω\n> 1 Ω to 10 Ω\n> 10 Ω to 100 Ω\n> 100 Ω to 200 Ω\n> 200 Ω to 1 kΩ\n> 1 kΩ to 5 kΩ\n> 5 kΩ to 10 kΩ",
+     "cmc": "6.1 mΩ\n7.3 mΩ\n18 mΩ\n39 mΩ\n0.13 Ω\n2.5 Ω\n5.0 Ω",
+     "method": "Direct measurement with\nDC resistance standard",
+     "lines": [
+      [
+       "Measuring instrument",
+       "",
+       ""
+      ],
+      [
+       "DC resistance",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "0.1 Ω to 1 Ω",
+       "6.1 mΩ",
+       "DC resistance standard"
+      ],
+      [
+       "> 1 Ω to 10 Ω",
+       "7.3 mΩ",
+       ""
+      ],
+      [
+       "> 10 Ω to 100 Ω",
+       "18 mΩ",
+       ""
+      ],
+      [
+       "> 100 Ω to 200 Ω",
+       "39 mΩ",
+       ""
+      ],
+      [
+       "> 200 Ω to 1 kΩ",
+       "0.13 Ω",
+       ""
+      ],
+      [
+       "> 1 kΩ to 5 kΩ",
+       "2.5 Ω",
+       ""
+      ],
+      [
+       "> 5 kΩ to 10 kΩ",
+       "5.0 Ω",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nDC resistance standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "2. มิติ (2. Dimension)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Vernier and digital caliper\nfor external measurement\n0 mm to 200 mm\nMicrometer caliper\nfor external measurement\n0 mm to 25 mm",
+     "cmc": "14 µm\n1.4 µm",
+     "method": "Based on JIS B 7507 : 1993\nBased on ISO 3611 : 1978",
+     "lines": [
+      [
+       "Vernier and digital caliper",
+       "",
+       "Based on JIS B 7507 : 1993"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 200 mm",
+       "14 µm",
+       ""
+      ],
+      [
+       "Micrometer caliper",
+       "",
+       "Based on ISO 3611 : 1978"
+      ],
+      [
+       "for external measurement",
+       "",
+       ""
+      ],
+      [
+       "0 mm to 25 mm",
+       "1.4 µm",
+       ""
+      ]
+     ],
+     "standards": [
+      {
+       "raw": "JIS B 7507 : 1993",
+       "key": "JIS B7507",
+       "family": "JIS B7507",
+       "role": "ถูกอ้างถึง"
+      },
+      {
+       "raw": "ISO 3611 : 1978",
+       "key": "ISO 3611",
+       "family": "ISO 3611",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "JIS B7507",
+     "family": "JIS B7507",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ISO 3611",
+     "family": "ISO 3611",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  }
+ ]
+}

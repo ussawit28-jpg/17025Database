@@ -1,0 +1,172 @@
+{
+ "id": 155,
+ "type": "testing",
+ "accreditation_no": "1170",
+ "source": {
+  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-025/zFWt9McIsk-date_time20240711_120724.pdf/SurLab-66-025 ขอบข่าย มหาวิทยาลัยวลัยลักษณ์.pdf",
+  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-66-025/zFWt9McIsk-date_time20240711_120724.pdf/SurLab-66-025 ขอบข่าย มหาวิทยาลัยวลัยลักษณ์.pdf",
+  "sha256": "f40aaafcb86e60736cc2e121a8fb7359d24dce42a1d7274808f3fa8d1e4064b5",
+  "bytes": 73730
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 2,
+ "flags": [],
+ "header": {
+  "certificate_no": "22-LB0082",
+  "accreditation_no": "1170",
+  "issue_no": "1",
+  "valid_from": "20 ธันวาคม พ.ศ. 2564",
+  "valid_to": "19 ธันวาคม พ.ศ. 2569",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1.น้ำและน้ำเสีย\n(Water and waste water)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "ค่าความเป็นกรด-ด่าง\n(pH)\n4.0 ถึง 10.0",
+     "method": "Standard Methods for the\nExamination of Water and\nwastewater, APHA, AWWA,\nWEF, 23rd edition 2017, part\n4500-H+ B.",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nwastewater, APHA, AWWA,\nWEF, 23rd edition 2017, part\n4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "ของแข็งแขวนลอยทั้งหมด\n(Total Suspended Solid : TSS)\n15 ถึง 500 mg/L",
+     "method": "CSE-WI-WA-02 based on\nStandard Methods for the\nExamination of Water and\nwastewater, APHA, AWWA,\nWEF, 23rd edition 2017, part\n2540 D.",
+     "standards": [
+      {
+       "raw": "CSE-WI-WA-02",
+       "key": "IN-HOUSE CSE-WI-WA-02",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nwastewater, APHA, AWWA,\nWEF, 23rd edition 2017, part\n2540 D",
+       "key": "APHA 2540D",
+       "family": "APHA 2540",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE CSE-WI-WA-02",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2540D",
+     "family": "APHA 2540",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาสิ่งแวดล้อม (Environmental field)",
+   "product": "1.น้ำประปา\n(Tap water)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "ค่าความเป็นกรด-ด่าง\n(pH)\n4.0 ถึง 10.0",
+     "method": "Standard Methods for the\nExamination of Water and\nwastewater, APHA, AWWA,\nWEF, 23rd edition 2017, part\n4500-H+ B.",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nwastewater, APHA, AWWA,\nWEF, 23rd edition 2017, part\n4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "ค่าความกระด้างทั้งหมดในรูป CaCO3\n(Total hardness; expressed as CaCO3)\n5 ถึง 500 mg/L",
+     "method": "Standard Methods for the\nExamination of Water and\nwastewater, APHA, AWWA,\nWEF, 23rd edition 2017, part\n2340 C.",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nwastewater, APHA, AWWA,\nWEF, 23rd edition 2017, part\n2340 C",
+       "key": "APHA 2340C",
+       "family": "APHA 2340",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2340C",
+     "family": "APHA 2340",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอาหารและผลิตภัณฑ์อาหาร (Food and food products field)",
+   "product": "1.น้ำบริโภค\n(Drinking water)",
+   "page": 2,
+   "rows": [
+    {
+     "page": 2,
+     "parameter": "ค่าความเป็นกรด-ด่าง\n(pH)\n4.0 ถึง 10.0",
+     "method": "Standard Methods for the\nExamination of Water and\nwastewater, APHA, AWWA,\nWEF, 23rd edition 2017, part\n4500-H+ B.",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nwastewater, APHA, AWWA,\nWEF, 23rd edition 2017, part\n4500-H+ B",
+       "key": "APHA 4500H+B",
+       "family": "APHA 4500",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "ค่าความกระด้างทั้งหมดในรูป CaCO3\n(Total hardness; expressed as CaCO3)\n5 ถึง 500 mg/L",
+     "method": "Standard Methods for the\nExamination of Water and\nwastewater, APHA, AWWA,\nWEF, 23rd edition 2017, part\n2340 C.",
+     "standards": [
+      {
+       "raw": "Standard Methods for the\nExamination of Water and\nwastewater, APHA, AWWA,\nWEF, 23rd edition 2017, part\n2340 C",
+       "key": "APHA 2340C",
+       "family": "APHA 2340",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "APHA 4500H+B",
+     "family": "APHA 4500",
+     "role": "หลัก"
+    },
+    {
+     "key": "APHA 2340C",
+     "family": "APHA 2340",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}

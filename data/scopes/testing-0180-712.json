@@ -1,0 +1,1273 @@
+{
+ "id": 712,
+ "type": "testing",
+ "accreditation_no": "0180",
+ "source": {
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_217/zCQ85vQMdC-date_time20261111_111139.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_217/zCQ85vQMdC-date_time20261111_111139.pdf",
+  "sha256": "5d0ed1e0d93e135da89f6342d40ce9ac01a3b1f7eae747f6989ee93f837cb5a7",
+  "bytes": 204958
+ },
+ "parser_version": "23adc6e5e391",
+ "status": "อ่านสำเร็จ",
+ "pages": 9,
+ "flags": [],
+ "header": {
+  "certificate_no": "23-LB0274",
+  "accreditation_no": "0180",
+  "issue_no": "5",
+  "valid_from": "30 ตุลาคม พ.ศ. 2569",
+  "valid_to": "7 มิถุนายน พ.ศ. 2571",
+  "kind": "testing"
+ },
+ "notes": [],
+ "blocks": [
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ปูนซีเมนต์ไฮดรอลิก\n(Hydraulic Cement)",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- ความละเอียดโดยใช้เครื่องแอร์เพอร์มีอะบิลิตี\n(Fineness by Air Permeability)",
+     "method": "- มอก. 2752 เล่ม 6-2562\n(TIS 2752 Part 6-2562 (2019))\n- ASTM C 204-18•1",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 6-2562 | TIS 2752 Part 6-2562 (2019)",
+       "key": "TIS 2752-6",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 204-18",
+       "key": "ASTM C204",
+       "family": "ASTM C204",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความละเอียดโดยใช้แร่งขนาด 45 µm (เบอร์ 325)\n(Fineness by 45 µm (No.325) sieve, Corrected Residue)",
+     "method": "- มอก. 2752 เล่ม 4-2562\n(TIS 2752 Part 4-2562 (2019))\n- ASTM C 430-17",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 4-2562 | TIS 2752 Part 4-2562 (2019)",
+       "key": "TIS 2752-4",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 430-17",
+       "key": "ASTM C430",
+       "family": "ASTM C430",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- การขยายตัวโดยวิธีออโตเคลฟ\n(Autoclave Expansion)",
+     "method": "- มอก. 2752 เล่ม 11-2562\n(TIS 2752 Part 11-2562 (2019))\n- ASTM C 151/C 151M-18",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 11-2562 | TIS 2752 Part 11-2562 (2019)",
+       "key": "TIS 2752-11",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 151/C 151M-18",
+       "key": "ASTM C151",
+       "family": "ASTM C151",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ระยะเวลาก่อตัวโดยใช้เข็มแบบไวแคต\n(Time of Setting by Vicat Needle)",
+     "method": "- มอก. 2752 เล่ม 9-2560\n(TIS 2752 Part 9-2560 (2017))\n- ASTM C 191-21",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 9-2560 | TIS 2752 Part 9-2560 (2017)",
+       "key": "TIS 2752-9",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 191-21",
+       "key": "ASTM C191",
+       "family": "ASTM C191",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ความข้นเหลวปกติ\n(Normal Consistency)",
+     "method": "- มอก. 2752 เล่ม 8-2559\n(TIS 2752 Part 8-2559 (2016))\n- ASTM C 187-16",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 8-2559 | TIS 2752 Part 8-2559 (2016)",
+       "key": "TIS 2752-8",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 187-16",
+       "key": "ASTM C187",
+       "family": "ASTM C187",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- ปริมาณอากาศ\n(Air Content)",
+     "method": "- มอก. 2752 เล่ม 13-2562\n(TIS 2752 Part 13-2562 (2019))\n- ASTM C 185-20",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 13-2562 | TIS 2752 Part 13-2562 (2019)",
+       "key": "TIS 2752-13",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 185-20",
+       "key": "ASTM C185",
+       "family": "ASTM C185",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ความต้านแรงอัด\n(Compressive Strength)\nLoad 10 kN to 500 kN",
+     "method": "- มอก. 2752 เล่ม 12-2562\n(TIS 2752 Part 12-2562 (2019))\n- ASTM C 109/C 109M-21",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 12-2562 | TIS 2752 Part 12-2562 (2019)",
+       "key": "TIS 2752-12",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 109/C 109M-21",
+       "key": "ASTM C109",
+       "family": "ASTM C109",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การก่อตัวก่อนกำหนด\n(Early Stiffening)",
+     "method": "- มอก. 2752 เล่ม 15-2562\n(TIS 2752 Part 15-2562 (2019))\n- ASTM C 451-21",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 15-2562 | TIS 2752 Part 15-2562 (2019)",
+       "key": "TIS 2752-15",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 451-21",
+       "key": "ASTM C451",
+       "family": "ASTM C451",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ความหนาแน่น\n(Density)",
+     "method": "- มอก. 2752 เล่ม 2-2562\n(TIS 2752 Part 2-2562 (2019))\n- ASTM C 188-17",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 2-2562 | TIS 2752 Part 2-2562 (2019)",
+       "key": "TIS 2752-2",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 188-17",
+       "key": "ASTM C188",
+       "family": "ASTM C188",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ความถ่วงจำเพาะ\n(Specific Gravity)",
+     "method": "- มอก. 2752 เล่ม 2-2562\n(TIS 2752 Part 2-2562 (2019))\n- ASTM C 188-17",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 2-2562 | TIS 2752 Part 2-2562 (2019)",
+       "key": "TIS 2752-2",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 188-17",
+       "key": "ASTM C188",
+       "family": "ASTM C188",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- ระยะเวลาก่อตัวโดยใช้เข็มแบบกิลโมร์\n(Time of Setting by Gillmore Needle)",
+     "method": "- มอก. 2752 เล่ม 10-2560\n(TIS 2752 Part 10-2560 (2017))\n- ASTM C 266-21",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 10-2560 | TIS 2752 Part 10-2560 (2017)",
+       "key": "TIS 2752-10",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 266-21",
+       "key": "ASTM C266",
+       "family": "ASTM C266",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Time of Setting by Modified Vicat\nNeedle",
+     "method": "- ASTM C 807-21",
+     "standards": [
+      {
+       "raw": "ASTM C 807-21",
+       "key": "ASTM C807",
+       "family": "ASTM C807",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- การขยายตัวของแท่งมอร์ตาร์ปูนซีเมนต์\nไฮดรอลิกในน้ำ\n(Expansion Mortar Bars Stored in Water)",
+     "method": "- มอก. 2752 เล่ม 19-2565\n(TIS 2752 Part 19-2565 (2022))\n- ASTM C 1038/C 1038M-19",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 19-2565 | TIS 2752 Part 19-2565 (2022)",
+       "key": "TIS 2752-19",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 1038/C 1038M-19",
+       "key": "ASTM C1038",
+       "family": "ASTM C1038",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2752-6",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C204",
+     "family": "ASTM C204",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-4",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C430",
+     "family": "ASTM C430",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-11",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C151",
+     "family": "ASTM C151",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-9",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C191",
+     "family": "ASTM C191",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-8",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C187",
+     "family": "ASTM C187",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-13",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C185",
+     "family": "ASTM C185",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-12",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C109",
+     "family": "ASTM C109",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-15",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C451",
+     "family": "ASTM C451",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-2",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C188",
+     "family": "ASTM C188",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-10",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C266",
+     "family": "ASTM C266",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C807",
+     "family": "ASTM C807",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-19",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C1038",
+     "family": "ASTM C1038",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "1. ปูนซีเมนต์ไฮดรอลิก (Hydraulic Cement)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- การเปลี่ยนแปลงความยาวของมอร์ตาร์ปูนซีเมนต์\nไฮดรอลิกสัมผัสกับสารละลายซัลเฟต\n(Length Change of Hydraulic Cement Mortars Exposed\nto a Sulfate Solution)",
+     "method": "- มอก. 2752 เล่ม 25-2566\n(TIS 2752 Part 25-2566 (2023))\n- ASTM C 1012/C 1012M-18b",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 25-2566 | TIS 2752 Part 25-2566 (2023)",
+       "key": "TIS 2752-25",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 1012/C 1012M-18b",
+       "key": "ASTM C1012",
+       "family": "ASTM C1012",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- ความสามารถในการทำปฏิกิริยาระหว่างซีเมนต์\nกับมวลรวม โดยวิธีแท่งมอร์ตาร์\n(Potential Alkali Reactivity of Cement -\nAggregate Combinations (Mortar-Bar Method))",
+     "method": "- มอก. 2752 เล่ม 27-2567\n(TIS 2752 Part 27-2567 (2024))\n- ASTM C 227-10",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 27-2567 | TIS 2752 Part 27-2567 (2024)",
+       "key": "TIS 2752-27",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 227-10",
+       "key": "ASTM C227",
+       "family": "ASTM C227",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- การหดตัวแห้งของแท่งมอร์ตาร์ปูนซีเมนต์\nไฮดรอลิก\n(Drying Shrinkage of Mortar Containing Hydraulic\nCement)",
+     "method": "- มอก.2752 เล่ม 1-2567\n(TIS 2752 Part 1-2567 (2024))\n- ASTM C 596-23",
+     "standards": [
+      {
+       "raw": "มอก.2752 เล่ม 1-2567 | TIS 2752 Part 1-2567 (2024)",
+       "key": "TIS 2752-1",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 596-23",
+       "key": "ASTM C596",
+       "family": "ASTM C596",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2752-25",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C1012",
+     "family": "ASTM C1012",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-27",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C227",
+     "family": "ASTM C227",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-1",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C596",
+     "family": "ASTM C596",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. น้ำผสมคอนกรีต\n(Mixing Content)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- ระยะเวลาก่อตัวโดยใช้เข็มแบบไวแคต\n(Time of Setting by Vicat Needle)",
+     "method": "- มอก. 2752 เล่ม 9-2560\n(TIS 2752 Part 9-2560 (2017))\n- ASTM C 191-21",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 9-2560 | TIS 2752 Part 9-2560 (2017)",
+       "key": "TIS 2752-9",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 191-21",
+       "key": "ASTM C191",
+       "family": "ASTM C191",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความข้นเหลวปกติ\n(Normal Consistency)",
+     "method": "- มอก. 2752 เล่ม 8-2559\n(TIS 2752 Part 8-2559 (2016))\n- ASTM C 187-16",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 8-2559 | TIS 2752 Part 8-2559 (2016)",
+       "key": "TIS 2752-8",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 187-16",
+       "key": "ASTM C187",
+       "family": "ASTM C187",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Time of Setting by Modified Vicat\nNeedle",
+     "method": "- ASTM C 807-21",
+     "standards": [
+      {
+       "raw": "ASTM C 807-21",
+       "key": "ASTM C807",
+       "family": "ASTM C807",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- ความต้านแรงอัด\n(Compressive Strength)\nLoad 10 kN to 500 kN",
+     "method": "- มอก. 2752 เล่ม 12-2562\n(TIS 2752 Part 12-2562 (2019))\n- ASTM C 109/C 109M-21",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 12-2562 | TIS 2752 Part 12-2562 (2019)",
+       "key": "TIS 2752-12",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 109/C 109M-21",
+       "key": "ASTM C109",
+       "family": "ASTM C109",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2752-9",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C191",
+     "family": "ASTM C191",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-8",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C187",
+     "family": "ASTM C187",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C807",
+     "family": "ASTM C807",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-12",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C109",
+     "family": "ASTM C109",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "3. มวลรวม\n(Aggregate)",
+   "page": 4,
+   "rows": [
+    {
+     "page": 4,
+     "parameter": "- Potential Alkali Reactivity of\nAggregate",
+     "method": "- ASTM C 1260-21",
+     "standards": [
+      {
+       "raw": "ASTM C 1260-21",
+       "key": "ASTM C1260",
+       "family": "ASTM C1260",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM C1260",
+     "family": "ASTM C1260",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "4. Fly Ash or Natural\nPozzolans",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ความละเอียดโดยใช้เครื่องแอร์เพอร์มีอะบิลิตี\n(Fineness by Air Permeability)",
+     "method": "- มอก. 2752 เล่ม 6-2562\n(TIS 2752 Part 6-2562 (2019))\n- ASTM C 204-18•1",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 6-2562 | TIS 2752 Part 6-2562 (2019)",
+       "key": "TIS 2752-6",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 204-18",
+       "key": "ASTM C204",
+       "family": "ASTM C204",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- ความละเอียดโดยใช้แร่งขนาด 45 µm (เบอร์ 325)\n(Fineness by 45 µm (No.325) sieve, Corrected\nResidue)",
+     "method": "- มอก. 2752 เล่ม 4-2562\n(TIS 2752 Part 4-2562 (2019))\n- ASTM C 430-17",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 4-2562 | TIS 2752 Part 4-2562 (2019)",
+       "key": "TIS 2752-4",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 430-17",
+       "key": "ASTM C430",
+       "family": "ASTM C430",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- ความหนาแน่น\n(Density)",
+     "method": "- มอก. 2752 เล่ม 2-2562\n(TIS 2752 Part 2-2562 (2019))\n- ASTM C 188-17",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 2-2562 | TIS 2752 Part 2-2562 (2019)",
+       "key": "TIS 2752-2",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 188-17",
+       "key": "ASTM C188",
+       "family": "ASTM C188",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- ความถ่วงจำเพาะ\n(Specific Gravity)",
+     "method": "- มอก. 2752 เล่ม 2-2562\n(TIS 2752 Part 2-2562 (2019))\n- ASTM C 188-17",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 2-2562 | TIS 2752 Part 2-2562 (2019)",
+       "key": "TIS 2752-2",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 188-17",
+       "key": "ASTM C188",
+       "family": "ASTM C188",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- การขยายตัวโดยวิธีออโตเคลฟ\n(Autoclave Expansion)",
+     "method": "- ASTM C 311/C 311M-22\nand ASTM C 151/C 151M-18",
+     "standards": [
+      {
+       "raw": "ASTM C 311/C 311M-22",
+       "key": "ASTM C311",
+       "family": "ASTM C311",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 151/C 151M-18",
+       "key": "ASTM C151",
+       "family": "ASTM C151",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "- ความข้นเหลวปกติ\n(Normal Consistency)",
+     "method": "- ASTM C 311/C 311M-22\nand ASTM C 187-16",
+     "standards": [
+      {
+       "raw": "ASTM C 311/C 311M-22",
+       "key": "ASTM C311",
+       "family": "ASTM C311",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 187-16",
+       "key": "ASTM C187",
+       "family": "ASTM C187",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- ความต้านแรงอัด\n(Compressive Strength)\nLoad 10 kN to 500 kN",
+     "method": "- ASTM C 311/C 311M-22\nand ASTM C 109/C 109M-21",
+     "standards": [
+      {
+       "raw": "ASTM C 311/C 311M-22",
+       "key": "ASTM C311",
+       "family": "ASTM C311",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 109/C 109M-21",
+       "key": "ASTM C109",
+       "family": "ASTM C109",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Water Required",
+     "method": "- ASTM C 311/C 311M-22\nand ASTM C 109/C 109M-21",
+     "standards": [
+      {
+       "raw": "ASTM C 311/C 311M-22",
+       "key": "ASTM C311",
+       "family": "ASTM C311",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 109/C 109M-21",
+       "key": "ASTM C109",
+       "family": "ASTM C109",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Air Entrainment",
+     "method": "- ASTM C 311/C 311M-22\nand ASTM C 185-20",
+     "standards": [
+      {
+       "raw": "ASTM C 311/C 311M-22",
+       "key": "ASTM C311",
+       "family": "ASTM C311",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 185-20",
+       "key": "ASTM C185",
+       "family": "ASTM C185",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2752-6",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C204",
+     "family": "ASTM C204",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-4",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C430",
+     "family": "ASTM C430",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-2",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C188",
+     "family": "ASTM C188",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C311",
+     "family": "ASTM C311",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C151",
+     "family": "ASTM C151",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C187",
+     "family": "ASTM C187",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C109",
+     "family": "ASTM C109",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C185",
+     "family": "ASTM C185",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "5. Masonry Cement",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- ความละเอียดโดยใช้เครื่องแอร์เพอร์มีอะบิลิตี\n(Fineness by Air Permeability)",
+     "method": "- มอก. 2752 เล่ม 6-2562\n(TIS 2752 Part 6-2562 (2019))\n- ASTM C 204-18•1",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 6-2562 | TIS 2752 Part 6-2562 (2019)",
+       "key": "TIS 2752-6",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 204-18",
+       "key": "ASTM C204",
+       "family": "ASTM C204",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- ความละเอียดโดยใช้แร่งขนาด 45 µm (เบอร์ 325)\n(Fineness by 45 µm (No.325) sieve, Corrected\nResidue)",
+     "method": "- มอก. 2752 เล่ม 4-2562\n(TIS 2752 Part 4-2562 (2019))\n- ASTM C 430-17",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 4-2562 | TIS 2752 Part 4-2562 (2019)",
+       "key": "TIS 2752-4",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 430-17",
+       "key": "ASTM C430",
+       "family": "ASTM C430",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- Autoclave Expansion",
+     "method": "- ASTM C 91/C 91M-18 refer\nto ASTM C 151/C 151M-18",
+     "standards": [
+      {
+       "raw": "ASTM C 91/C 91M-18",
+       "key": "ASTM C91",
+       "family": "ASTM C91",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 151/C 151M-18",
+       "key": "ASTM C151",
+       "family": "ASTM C151",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "- ระยะเวลาก่อตัวโดยใช้เข็มแบบกิลโมร์\n(Time of Setting by Gillmore Needle)",
+     "method": "- มอก.2752 เล่ม 10-2560\n(TIS 2752 Part 10-2560 (2017))\n- ASTM C 266-21",
+     "standards": [
+      {
+       "raw": "มอก.2752 เล่ม 10-2560 | TIS 2752 Part 10-2560 (2017)",
+       "key": "TIS 2752-10",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 266-21",
+       "key": "ASTM C266",
+       "family": "ASTM C266",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ความข้นเหลวปกติ\n(Normal Consistency)",
+     "method": "- มอก.2752 เล่ม 8-2559\n(TIS 2752 Part 8-2559 (2016))\n- ASTM C 187-16",
+     "standards": [
+      {
+       "raw": "มอก.2752 เล่ม 8-2559 | TIS 2752 Part 8-2559 (2016)",
+       "key": "TIS 2752-8",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 187-16",
+       "key": "ASTM C187",
+       "family": "ASTM C187",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ความหนาแน่น\n(Density)",
+     "method": "- มอก. 2752 เล่ม 2-2562\n(TIS 2752 Part 2-2562 (2019))\n- ASTM C 188-17",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 2-2562 | TIS 2752 Part 2-2562 (2019)",
+       "key": "TIS 2752-2",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 188-17",
+       "key": "ASTM C188",
+       "family": "ASTM C188",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ความถ่วงจำเพาะ\n(Specific Gravity)",
+     "method": "- มอก. 2752 เล่ม 2-2562\n(TIS 2752 Part 2-2562 (2019))\n- ASTM C 188-17",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 2-2562 | TIS 2752 Part 2-2562 (2019)",
+       "key": "TIS 2752-2",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 188-17",
+       "key": "ASTM C188",
+       "family": "ASTM C188",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- Air Entrainment",
+     "method": "- ASTM C 91/C 91M-18 refer\nto ASTM C 185-20",
+     "standards": [
+      {
+       "raw": "ASTM C 91/C 91M-18",
+       "key": "ASTM C91",
+       "family": "ASTM C91",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 185-20",
+       "key": "ASTM C185",
+       "family": "ASTM C185",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ความอุ้มน้ำของมอร์ตาที่มีส่วนผสมของ\nปูนซีเมนต์ไฮดรอลิก\n(Water Retention)",
+     "method": "- มอก. 2752 เล่ม 24-2565\n(TIS 2752 Part 24-2565 (2022))\n- ASTM C 91/C 91M-18 refer\nto ASTM C 1506-17",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 24-2565 | TIS 2752 Part 24-2565 (2022)",
+       "key": "TIS 2752-24",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 91/C 91M-18",
+       "key": "ASTM C91",
+       "family": "ASTM C91",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 1506-17",
+       "key": "ASTM C1506",
+       "family": "ASTM C1506",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "- ความต้านแรงอัด\n(Compressive Strength)\nLoad 10 kN to 500 kN",
+     "method": "- ASTM C 91/C 91M-18 refer\nto ASTM C 109/C 109M-21",
+     "standards": [
+      {
+       "raw": "ASTM C 91/C 91M-18",
+       "key": "ASTM C91",
+       "family": "ASTM C91",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 109/C 109M-21",
+       "key": "ASTM C109",
+       "family": "ASTM C109",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2752-6",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C204",
+     "family": "ASTM C204",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-4",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C430",
+     "family": "ASTM C430",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C91",
+     "family": "ASTM C91",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C151",
+     "family": "ASTM C151",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2752-10",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C266",
+     "family": "ASTM C266",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-8",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C187",
+     "family": "ASTM C187",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2752-2",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C188",
+     "family": "ASTM C188",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C185",
+     "family": "ASTM C185",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "TIS 2752-24",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C1506",
+     "family": "ASTM C1506",
+     "role": "ถูกอ้างถึง"
+    },
+    {
+     "key": "ASTM C109",
+     "family": "ASTM C109",
+     "role": "ถูกอ้างถึง"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. ปูนซีเมนต์ปอร์ตแลนด์\n(Portland Cement)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "- Silicon dioxide\n18.39 % - 29.04 % by weight\n- Aluminium oxide\n2.91 % - 8.81 % by weight\n- Iron oxide\n0.15 % - 3.74 % by weight\n- Calcium oxide\n49.27 % - 67.87 % by weight\n- Magnesium oxide\n1.01 % - 4.74 % by weight\n- Sulfur trioxide\n2.09 % - 4.60 % by weight\n- Sodium oxide\n0.02 % - 0.79 % by weight\n- Potassium oxide\n0.09 % - 1.115 % by weight",
+     "method": "- BS EN 196-2 : 2013 clause 5\nby X-ray Fluorescence\n(fused beads)",
+     "standards": [
+      {
+       "raw": "BS EN 196-2 : 2013",
+       "key": "BS EN 196-2",
+       "family": "BS EN 196",
+       "role": "หลัก",
+       "aliases": [
+        "EN 196-2"
+       ]
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "- Loss on Ignition",
+     "method": "- BS EN 196-2 : 2013",
+     "standards": [
+      {
+       "raw": "BS EN 196-2 : 2013",
+       "key": "BS EN 196-2",
+       "family": "BS EN 196",
+       "role": "หลัก",
+       "aliases": [
+        "EN 196-2"
+       ]
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS EN 196-2",
+     "family": "BS EN 196",
+     "role": "หลัก",
+     "aliases": [
+      "EN 196-2"
+     ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "6. ปูนซีเมนต์ปอร์ตแลนด์ (Portland Cement)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "- ซิลิคอนไดออกไซด์\n(Silicon dioxide)\n- กลุ่มแอมโมเนียมไฮดรอกไซด์\n(Ammonium hydroxide group)\n- ไอร์ออน (III) ออกไซด์\n(Ferric oxide)\n- แคลเซียมออกไซด์\n(Calcium oxide)\n- แมกนีเซียมออกไซด์\n(Magnesium oxide)\n- ซัลเฟอร์ไตรออกไซด์\n(Sulfur trioxide)",
+     "method": "- มอก. 2752 เล่ม 18-2564\n(TIS 2752 Part 18-2564 (2021))\n- ASTM C 114-18",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 18-2564 | TIS 2752 Part 18-2564 (2021)",
+       "key": "TIS 2752-18",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 114-18",
+       "key": "ASTM C114",
+       "family": "ASTM C114",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- กากที่ไม่ละลายในกรดและด่าง\n(Insoluble Residue)",
+     "method": "- มอก. 2752 เล่ม 18-2564\n(TIS 2752 Part 18-2564 (2021))\n- ASTM C 114-18",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 18-2564 | TIS 2752 Part 18-2564 (2021)",
+       "key": "TIS 2752-18",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 114-18",
+       "key": "ASTM C114",
+       "family": "ASTM C114",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 9,
+     "parameter": "- น้ำหนักที่สูญเสียเนื่องจากการเผา\n(Loss on Ignition)",
+     "method": "- มอก. 2752 เล่ม 18-2564\n(TIS 2752 Part 18-2564 (2021))\n- ASTM C 114-18",
+     "standards": [
+      {
+       "raw": "มอก. 2752 เล่ม 18-2564 | TIS 2752 Part 18-2564 (2021)",
+       "key": "TIS 2752-18",
+       "family": "TIS 2752",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM C 114-18",
+       "key": "ASTM C114",
+       "family": "ASTM C114",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2752-18",
+     "family": "TIS 2752",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM C114",
+     "family": "ASTM C114",
+     "role": "หลัก"
+    }
+   ]
+  }
+ ]
+}
