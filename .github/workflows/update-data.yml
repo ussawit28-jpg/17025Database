@@ -1,0 +1,74 @@
+name: อัปเดตข้อมูลขอบข่าย
+
+on:
+  schedule:
+    - cron: "0 19 * * *"   # ทุกวัน 02:00 เวลาประเทศไทย (UTC+7)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: ติดตั้ง
+        run: pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: ทดสอบตัวอ่าน (ถ้าไม่ผ่าน ไม่อัปเดตข้อมูล)
+        run: python -m pytest -q tests
+
+      # PDF เก็บใน cache ของ Actions เท่านั้น ไม่เก็บใน repo
+      - name: คืน cache PDF
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/pdfs
+          key: pdfs-${{ github.run_id }}
+          restore-keys: pdfs-
+
+      - name: ดึงและอ่านข้อมูลจากเว็บ สมอ.
+        id: update
+        run: |
+          set +e
+          python -m scraper.update --data data --pdf-cache .cache/pdfs
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      - name: บันทึก cache PDF
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/pdfs
+          key: pdfs-${{ github.run_id }}
+
+      # รหัส 0 = สำเร็จ, 2 = บางห้องล้มเหลว (เก็บข้อมูลดีล่าสุดของห้องนั้นไว้), 1 = หยุดโดยไม่เปลี่ยนข้อมูล
+      - name: commit ข้อมูล
+        if: steps.update.outputs.code == '0' || steps.update.outputs.code == '2'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "ข้อมูลไม่เปลี่ยน"
+          else
+            git commit -q -m "อัปเดตข้อมูลขอบข่าย $(date -u +%F)"
+            git pull -q --rebase
+            git push -q
+          fi
+
+      - name: แจ้งเตือนเมื่อมีปัญหา
+        if: steps.update.outputs.code != '0'
+        run: |
+          echo "::error::อัปเดตข้อมูลไม่สมบูรณ์ (รหัส ${{ steps.update.outputs.code }}) ดูรายละเอียดใน Summary"
+          exit 1

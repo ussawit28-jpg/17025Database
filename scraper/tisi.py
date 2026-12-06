@@ -54,6 +54,16 @@ class Client:
         self.timeout = timeout
         self._last = 0.0
 
+    def raw_get(self, url: str) -> requests.Response:
+        """GET ครั้งเดียว (เว้นระยะเหมือนกัน) คืนผลทุกรหัสสถานะ ใช้กับ robots.txt"""
+        wait = self.delay - (time.monotonic() - self._last)
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            return self.s.get(url, timeout=self.timeout)
+        finally:
+            self._last = time.monotonic()
+
     def get(self, url: str, **kw) -> requests.Response:
         err: Exception | None = None
         for attempt in range(self.retries + 1):

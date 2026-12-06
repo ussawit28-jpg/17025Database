@@ -29,6 +29,7 @@ STATUS_FAIL = "อ่านไม่ได้"
 
 FLAG_UNKNOWN_CODE = "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"   # ควรตรวจ/เพิ่มรูปแบบ
 FLAG_DESCRIPTION = "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"              # ข้อมูลปกติ ค้นแบบข้อความได้
+FLAG_INHOUSE_ONLY = "วิธีภายในของห้องปฏิบัติการ ไม่อ้างถึงมาตรฐาน"
 
 # คำในหัวตาราง (ใช้ระบุคอลัมน์)
 HEAD_FIELD = re.compile(r"สาขาการ(?:ทดสอบ|สอบเทียบ)|Field\s+of\s+(?:Testing|Calibration)", re.I)
@@ -710,7 +711,9 @@ def assemble(raw_rows: list[Row], kind: str, notes: list | None = None) -> list[
         un = standards.unparsed_segments(item["method"]) if item["method"] else []
         if un:
             item["unparsed"] = un
-        if any(u["kind"] == "unknown_code" for u in un):
+        if item["method"] and not item["standards"] and standards.inhouse_only(item["method"]):
+            flags.append(FLAG_INHOUSE_ONLY)
+        elif any(u["kind"] == "unknown_code" for u in un):
             flags.append(FLAG_UNKNOWN_CODE)
         elif item["method"] and not item["standards"]:
             flags.append(FLAG_DESCRIPTION)

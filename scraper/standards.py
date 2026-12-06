@@ -22,7 +22,7 @@ ROLE_REF = "ถูกอ้างถึง"
 # คำที่ใช้แบ่ง: ข้อความหลังคำเหล่านี้ (ภายในหัวข้อย่อยเดียวกัน) เป็นมาตรฐานที่ "ถูกอ้างถึง"
 REFERENCE_WORDS = [
     r"อ้างถึง", r"อ้างอิง(?:จาก|ตาม)?", r"refer(?:s|red)?\s+to", r"referenced?\s+(?:to|from)",
-    r"according\s+to", r"based\s+on",
+    r"according\s+to", r"base[sd]?\s+(?:on|upon)",
 ]
 REF_RE = re.compile("|".join(f"(?:{w})" for w in REFERENCE_WORDS), re.I)
 
@@ -514,6 +514,11 @@ def unparsed_segments(text: str) -> list[dict]:
     return out
 
 
+def inhouse_only(text: str) -> bool:
+    """ข้อความวิธีระบุวิธีภายในของห้องปฏิบัติการ แต่ไม่มีมาตรฐานภายนอกเลย"""
+    return bool(INHOUSE_RE.search(clean(text))) and not extract(text)
+
+
 def extract(text: str) -> list[dict]:
     """แยกมาตรฐานพร้อมบทบาทจากข้อความวิธี คืนรายการ dict (รวมรายการ key ซ้ำในแถวเดียวกัน
     โดยบทบาท "หลัก" มีลำดับเหนือกว่า "ถูกอ้างถึง")"""
@@ -531,6 +536,9 @@ def extract(text: str) -> list[dict]:
                 code = cm.group(0).upper()
                 stds.insert(0, Std(raw=cm.group(0), key=f"IN-HOUSE {code}", family="IN-HOUSE",
                                    role=ROLE_MAIN, org="IN-HOUSE", start=cm.start(), end=cm.end()))
+        if stds and all(s.org == "IN-HOUSE" for s in stds):
+            # วิธีภายในที่ไม่อ้างถึงมาตรฐานใด ไม่นับเป็นมาตรฐาน (ติดธงแยกที่ตัวอ่านขอบข่าย)
+            continue
         for s in stds:
             role = ROLE_REF if (cut is not None and s.start >= cut) else ROLE_MAIN
             s.role = role

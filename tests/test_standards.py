@@ -93,3 +93,13 @@ def test_extract_more(text, expected):
 def test_national_adoption_alias():
     d = extract("- MS IEC 60335-1 : 2015")[0]
     assert d["family"] == "IEC 60335" and d["aliases"] == ["IEC 60335-1"]
+
+
+def test_inhouse_rules():
+    # วิธีภายในอย่างเดียว ไม่นับเป็นมาตรฐาน
+    assert keys("In-house method : WI-LAB-01") == []
+    assert keys("วิธีภายใน") == []
+    # วิธีภายในที่อ้างถึงมาตรฐาน: เก็บทั้งรหัสวิธีและมาตรฐานที่อ้างถึง (ค้นด้วยมาตรฐานแล้วพบแถวนี้)
+    assert keys("WI-LAB08 based on IEC 61284") == [("IN-HOUSE WI-LAB08", "หลัก"), ("IEC 61284", "ถูกอ้างถึง")]
+    assert keys("In house method : WL2206\nbase on JIS G 1253 : 2002") == [
+        ("IN-HOUSE WL2206", "หลัก"), ("JIS G1253", "ถูกอ้างถึง")]

@@ -1,3 +1,5 @@
-requests>=2.31
-pdfplumber>=0.11
-python-docx>=1.1
+# ตรึงรุ่น: ผลการอ่าน PDF ขึ้นกับรุ่นของ pdfplumber/pdfminer
+requests==2.34.2
+pdfplumber==0.11.10
+pdfminer.six==20260107
+python-docx==1.2.0
