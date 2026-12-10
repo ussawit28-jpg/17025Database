@@ -206,6 +206,7 @@ workflow ชื่อ **อัปเดตข้อมูลขอบข่า�
 |---|---|
 | `index.html`, `mandatory.html`, `mandatory-stats.html`, `section5.html`, `status.html`, `assets/` | หน้าเว็บ (ไม่ต้อง build) |
 | `tools/bump_assets.py` | ใส่เลขเวอร์ชันให้ลิงก์ CSS/JS ในหน้าเว็บ — รันทุกครั้งหลังแก้ไฟล์ใน `assets/` เพื่อให้เบราว์เซอร์โหลดไฟล์ใหม่ทันที |
+| `CLAUDE.md` | คู่มือและกฎของงานนี้สำหรับ Claude (อ่านอัตโนมัติเมื่อเปิด Claude Code ใน repo นี้) |
 | `config.json` | ลิงก์ Google Sheet รายการ มอก.บังคับ, โฟลเดอร์ Google Drive แลปมาตรา 5, ตารางจับคู่ |
 | `data/labs.json` | รายชื่อห้องปฏิบัติการและสถานะการอ่าน |
 | `data/scopes/*.json` | ขอบข่ายของแต่ละห้อง (แถวข้อมูล + มาตรฐาน) |
