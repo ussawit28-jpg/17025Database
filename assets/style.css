@@ -217,3 +217,35 @@ details#fieldViz > summary h2 { display: inline; }
 .tile.fcal .tvalue { color: #8a4b00; }
 .tile.fcal:hover { box-shadow: 0 0 0 2px #f5d3a6; }
 .fother { margin: 12px 0 4px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+/* หัวหน้าสถิติ: เน้นชื่อหน้าและคำอธิบาย */
+.top.hero { padding: 24px 16px 18px; border-bottom: 4px solid #f5b942; }
+.top.hero h1 { font-size: 1.85rem; font-weight: 700; letter-spacing: .2px; line-height: 1.3; }
+.top.hero .sub { display: inline-block; margin-top: 8px; padding: 4px 12px; border-radius: 6px; opacity: 1;
+  background: rgba(255,255,255,.14); border-left: 4px solid #f5b942; font-size: 1.12rem; font-weight: 600; color: #fff6dc; }
+@media (max-width: 600px) { .top.hero h1 { font-size: 1.45rem; } .top.hero .sub { font-size: 1rem; } }
+/* สถิติ มอก.บังคับ x มาตรา 5: 3 ส่วนตามสถานะ 17025 (สีอ่อน: เขียว / ส้ม / แดง) */
+.g-yes { background: #daf2de !important; }
+.g-unsure { background: #ffe8cc !important; }
+.g-no { background: #fde2e2 !important; }
+.ms-head, .ms-item > summary { display: grid; grid-template-columns: minmax(0, 1fr) 80px minmax(120px, 280px) 64px; gap: 10px; align-items: center; }
+.ms-head { font-size: .85rem; color: var(--muted); padding: 4px 8px; border-bottom: 1px solid var(--line); }
+.ms-head .r, .ms-item .r { text-align: right; white-space: nowrap; }
+.ms-item { border-bottom: 1px solid var(--line); }
+.ms-item > summary { cursor: pointer; padding: 7px 8px; list-style: none; }
+.ms-item > summary::-webkit-details-marker { display: none; }
+.ms-item > summary:hover, .ms-item[open] > summary { background: #f5f7fa; }
+.ms-item .tl { line-height: 1.35; }
+.ms-item .sbar { display: flex; height: 20px; }
+.ms-item .sbar i { display: block; font-style: normal; font-size: .78rem; text-align: center; line-height: 20px; color: var(--ink);
+  min-width: 18px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.06); }
+.ms-item .sbar i:first-child { border-radius: 3px 0 0 3px; }
+.ms-item .sbar i:last-child { border-radius: 0 3px 3px 0; }
+.ms-body { padding: 4px 8px 14px; overflow-x: auto; }
+.ms-body h3 { font-size: .98rem; margin: 12px 0 6px; display: flex; align-items: center; gap: 6px; }
+.ms-body ul.l17 { margin: 4px 0; padding-left: 1.2em; font-size: .92rem; }
+@media (max-width: 700px) {
+  .ms-head { display: none; }
+  .ms-item > summary { grid-template-columns: auto minmax(60px, 1fr) auto; }
+  .ms-item .tl { grid-column: 1 / -1; }
+}
+.ms-body h3 .sw, .legend .sw.g-yes, .legend .sw.g-unsure, .legend .sw.g-no { display: inline-block; width: 14px; height: 14px; border-radius: 3px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.15); }

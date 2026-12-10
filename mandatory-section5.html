@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>สถิติ มอก.บังคับ x ห้องปฏิบัติการมาตรา 5 — ค้นหาขอบข่ายห้องปฏิบัติการ ISO/IEC 17025</title>
+<link rel="stylesheet" href="assets/style.css?v=e8ec3d8663">
+</head>
+<body>
+<header class="top hero">
+  <h1>สถิติ มอก.บังคับ x ห้องปฏิบัติการมาตรา 5</h1>
+  <p class="sub">มอก.บังคับแต่ละรายการ มีห้องปฏิบัติการที่ได้รับการแต่งตั้งตามมาตรา 5 กี่แห่ง — แยกที่ได้และไม่ได้ ISO/IEC 17025</p>
+  <nav><a href="./">ค้นหา</a><a href="mandatory-stats.html">สถิติ มอก.บังคับ</a><a href="section5.html">สถิติแลปมาตรา 5</a><a href="mandatory-section5.html" class="on">สถิติ มอก.บังคับ x มาตรา 5</a><a href="mandatory.html">รายการ มอก.บังคับ</a><a href="status.html">สถานะข้อมูล</a></nav>
+</header>
+<main>
+  <div id="srcerr"></div>
+  <section class="card">
+    <div class="toolbar">
+      <span class="muted">นับแถวมาตรา 5 ที่สถานะการแต่งตั้ง (ตามที่กรอกในไฟล์):</span>
+      <span id="stfilter" class="chkgroup"></span>
+    </div>
+    <div class="toolbar">
+      <label class="chk"><input type="checkbox" id="noexpired"> ไม่นับแถวที่เลยวันหมดอายุ (ภาคผนวก ก.) ตามที่ระบุในไฟล์</label>
+      <span class="muted">(ใช้กับตัวเลขและรายการทั้งหน้า)</span>
+    </div>
+    <div id="tiles" class="tiles" aria-live="polite"><p class="status">กำลังโหลด…</p></div>
+    <p class="muted small" id="how"></p>
+  </section>
+
+  <section class="card viz">
+    <h2>แลปมาตรา 5 ที่ขึ้นทะเบียน มอก.บังคับ: ได้และไม่ได้ ISO/IEC 17025</h2>
+    <div id="overview"></div>
+  </section>
+
+  <section class="card viz" id="listCard">
+    <h2>มอก.บังคับ แต่ละรายการ: ห้อง 17025 และแลปมาตรา 5</h2>
+    <div class="toolbar">
+      <label>หมวด <select id="cat"><option value="">ทุกหมวด</option></select></label>
+      <label>เงื่อนไข <select id="cond"></select></label>
+      <label>เรียง
+        <select id="sort">
+          <option value="sheet">ตามลำดับใน Sheet</option>
+          <option value="desc">แลปมาตรา 5 มาก → น้อย</option>
+          <option value="asc">แลปมาตรา 5 น้อย → มาก</option>
+          <option value="gap">ห้อง 17025 มาก แต่แลปมาตรา 5 น้อย</option>
+        </select>
+      </label>
+      <input id="filter" type="search" placeholder="กรอง เช่น 1039, หม้อหุงข้าว, ชื่อแลป">
+      <button type="button" id="export" class="ghost small">ส่งออก Excel (.xlsx)</button>
+    </div>
+    <div id="legend2" class="legend"></div>
+    <p id="listInfo" class="status"></p>
+    <div id="list"></div>
+  </section>
+
+  <div class="warnbar">ข้อมูลมาตรา 5 มาจากไฟล์ Excel ของ สมอ. ที่ผู้ดูแลวางไว้ใน Google Drive ข้อมูล 17025 อ่านอัตโนมัติจากเว็บ สมอ. อาจคลาดเคลื่อน —
+    การแยก "ได้/ไม่ได้ 17025" ใช้การจับคู่ชื่อเท่านั้น ควรตรวจกับต้นฉบับก่อนใช้อ้างอิงทางราชการ</div>
+</main>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<footer class="foot"><p id="meta"></p></footer>
+<script src="assets/common.js?v=221b85d658"></script>
+<script src="assets/xlsx.js?v=203dbccbeb"></script>
+<script src="assets/s5data.js?v=f237b19935"></script>
+<script src="assets/mands5.js?v=7be61b5047"></script>
+</body>
+</html>

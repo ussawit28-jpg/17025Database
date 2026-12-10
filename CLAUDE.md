@@ -13,13 +13,17 @@
 | หน้า | JS | หน้าที่ |
 |---|---|---|
 | `index.html` | `assets/app.js` | ค้นจากมาตรฐาน/ข้อความ ตัวกรอง ส่งออก Excel, ภาพรวมจำนวนห้องตามกลุ่มรับรอง (`FIELD_GROUPS`) |
+| `mandatory-stats.html` | `assets/mandstats.js` | เมนู "สถิติ มอก.บังคับ" (หัว: สถิติ ISO/IEC 17025 กับ มอก.บังคับ): tiles, histogram, ตารางระบายสี หมวด × ช่วงจำนวนห้อง |
+| `section5.html` | `assets/section5.js` | เมนู "สถิติแลปมาตรา 5" (หัว: สถิติ ISO/IEC 17025 กับ ห้องปฏิบัติการมาตรา 5), ช่องติ๊ก "เฉพาะ มอก.บังคับ" |
+| `mandatory-section5.html` | `assets/mands5.js` | เมนู "สถิติ มอก.บังคับ x มาตรา 5": แลปมาตรา 5 ต่อ มอก.บังคับ แยก ได้ 17025 / ยังระบุไม่ได้ / ไม่พบ 17025 + ห้อง 17025 ในขอบข่าย |
 | `mandatory.html` | (ในหน้า) | รายการ มอก.บังคับ จาก Google Sheet |
-| `mandatory-stats.html` | `assets/mandstats.js` | สถิติ มอก.บังคับ: tiles, histogram, ตารางระบายสี หมวด × ช่วงจำนวนห้อง |
-| `section5.html` | `assets/section5.js` | แลปมาตรา 5 เทียบกับห้อง 17025, ช่องติ๊ก "เฉพาะ มอก.บังคับ" |
 | `status.html` | `assets/status.js` | สถานะการอ่านข้อมูล |
 
+ลำดับเมนู (ทุกหน้าต้องเหมือนกัน): ค้นหา · สถิติ มอก.บังคับ · สถิติแลปมาตรา 5 · สถิติ มอก.บังคับ x มาตรา 5 · รายการ มอก.บังคับ · สถานะข้อมูล
+หน้าสถิติใช้หัวแบบเน้น `<header class="top hero">`
+
 ใช้ร่วมกัน: `assets/common.js` (ตัวแปร global `C`: `getJson`, `esc`, `toArabic`, `loadMandatory`, `isMandatoryKey`, `tisNumber`, `tisPart`, `partLabel`, …),
-`assets/xlsx.js` (สร้าง .xlsx ฝั่งเบราว์เซอร์), `assets/style.css`
+`assets/xlsx.js` (สร้าง .xlsx ฝั่งเบราว์เซอร์), `assets/s5data.js` (ตัวแปร `S5`: โหลด/จับคู่ข้อมูลมาตรา 5 ใช้ร่วมกันสองหน้า), `assets/style.css`
 
 ## กฎที่ผู้ใช้กำหนด (ต้องทำตามเสมอ)
 
@@ -55,6 +59,7 @@
 - **อ่าน Google Sheet ตามชื่อหัวคอลัมน์** (หมวด / หมายเหตุ / ชื่อ / มอก.) ไม่ใช่ตามตำแหน่ง — Python (`scraper/mandatory.py`) และ JS (`common.js`) ต้องตรงกัน
 - **มาตรา 5 จับคู่ด้วยชื่อ** (`norm_name` ใน `scraper/section5.py` และ `normName` ใน `section5.js` ต้องตรงกัน):
   นับเฉพาะ exact และตารางจับคู่ (mapping) — ambiguous / near (ชื่อใกล้เคียง) แสดงเป็นข้อเสนอพร้อมคำเตือน **ไม่นับ**
+  3 ส่วน (`S5.GROUPS`): ได้ 17025 = exact+mapped · ยังระบุไม่ได้ = ambiguous+near · ไม่พบ 17025 = none+mapped_none
 - สถานะมาตรา 5 ว่าง → แสดง "ถูกเว้นว่างไว้" ให้ตรวจสอบเอง, วันหมดอายุที่เลยแล้ว → นับ แต่ติดป้ายเตือน
 
 ## คำสั่ง
