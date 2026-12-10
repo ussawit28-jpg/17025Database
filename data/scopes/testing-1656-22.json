@@ -3,264 +3,103 @@
  "type": "testing",
  "accreditation_no": "1656",
  "source": {
-  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_259/5AcxJxJPDc-date_time20261203_011253.pdf",
-  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_259/5AcxJxJPDc-date_time20261203_011253.pdf",
-  "sha256": "f6b4bd0e88af12b4cbd6008806fba5e2d9ccfa7238d1d168c630e76c276dd8d7",
-  "bytes": 137349
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_103/YoxPTWM1Pm-date_time20261209_031217.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_103/YoxPTWM1Pm-date_time20261209_031217.pdf",
+  "sha256": "e2e6d0d32a31ad1e5958013109d8f08ec088f039f7190a3737dcef3bcec0b8b3",
+  "bytes": 214648
  },
  "parser_version": "23adc6e5e391",
  "status": "อ่านสำเร็จ",
- "pages": 8,
+ "pages": 3,
  "flags": [],
  "header": {
-  "certificate_no": "22-LB0068",
-  "accreditation_no": "0528",
-  "issue_no": "3",
-  "valid_from": "27 พฤศจิกายน พ.ศ. 2569",
-  "valid_to": "21 พฤศจิกายน พ.ศ. 2574",
+  "certificate_no": "22-LB0209",
+  "accreditation_no": "1201",
+  "issue_no": "1",
+  "valid_from": "23 กันยายน พ.ศ. 2569",
+  "valid_to": "19 มิถุนายน พ.ศ. 2570",
   "kind": "testing"
  },
  "notes": [],
  "blocks": [
   {
-   "field": "สาขาโยธา (Civil field)",
-   "product": "1. Door system",
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gems and jewelry field)",
+   "product": "1. ชิ้นส่วนที่เป็นโลหะ\n(Metal parts)",
    "page": 1,
    "rows": [
     {
      "page": 1,
-     "parameter": "- การรั่วของอากาศ\n(Air penetration test) (Air infiltration test)",
-     "method": "- มอก. 829-2563\n(TIS 829-2563 (2020))\n- มอก. 3332-2564\n(TIS 3332-2564 (2021))",
+     "parameter": "- Lead (Pb)\n5 mg/kg to 500 mg/kg",
+     "method": "- US CPSC-CH-E1001-08.3 : 2012",
      "standards": [
       {
-       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
-       "key": "TIS 829",
-       "family": "TIS 829",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 3332-2564 | TIS 3332-2564 (2021)",
-       "key": "TIS 3332",
-       "family": "TIS 3332",
+       "raw": "US CPSC-CH-E1001-08.3 : 2012",
+       "key": "CPSC CH-E1001-08.3",
+       "family": "CPSC CH-E1001-08.3",
        "role": "หลัก"
       }
      ]
     },
     {
      "page": 1,
-     "parameter": "- Air penetration test Air leakage test",
-     "method": "- ASTM E283M-1926",
+     "parameter": "- Cadmium (Cd)\n5 mg/kg to 500 mg/kg",
+     "method": "- PPTSS-LAB-W-13 based on\nUS CPSC-CH-E1001-08.3 : 2012",
      "standards": [
       {
-       "raw": "ASTM E283M-1926",
-       "key": "ASTM E283M",
-       "family": "ASTM E283M",
+       "raw": "PPTSS-LAB-W-13",
+       "key": "IN-HOUSE PPTSS-LAB-W-13",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US CPSC-CH-E1001-08.3 : 2012",
+       "key": "CPSC CH-E1001-08.3",
+       "family": "CPSC CH-E1001-08.3",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Arsenic (As)\n5 mg/kg to 500 mg/kg",
+     "method": "- PPTSS-LAB-W-13 based on\nUS CPSC-CH-E1001-08.3 : 2012",
+     "standards": [
+      {
+       "raw": "PPTSS-LAB-W-13",
+       "key": "IN-HOUSE PPTSS-LAB-W-13",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US CPSC-CH-E1001-08.3 : 2012",
+       "key": "CPSC CH-E1001-08.3",
+       "family": "CPSC CH-E1001-08.3",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "- Mercury (Hg)\n5 mg/kg to 250 mg/kg",
+     "method": "- IEC 62321-4 : 2013/AMD1 : 2017",
+     "standards": [
+      {
+       "raw": "IEC 62321-4 : 2013/AMD1 : 2017",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
        "role": "หลัก"
       }
      ]
     },
     {
      "page": 1,
-     "parameter": "- Air penetration test Air infiltration\ntest",
-     "method": "- AS/NZS 4420.1:2016\n- AS/NZS 4284:2008",
+     "parameter": "- Silver (Ag)\n17.00% to 99.99% by weight",
+     "method": "- ISO 13756 : 2015",
      "standards": [
       {
-       "raw": "AS/NZS 4420.1:2016",
-       "key": "AS/NZS 4420.1",
-       "family": "AS/NZS 4420",
-       "role": "หลัก"
-      },
-      {
-       "raw": "AS/NZS 4284:2008",
-       "key": "AS/NZS 4284",
-       "family": "AS/NZS 4284",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 1,
-     "parameter": "- การรั่วซึมของน้ำ\n(Water penetration test by uniform static air\npressure)",
-     "method": "- มอก. 829-2563\n(TIS 829-2563 (2020))\n- มอก. 3332-2564\n(TIS 3332-2564 (2021))",
-     "standards": [
-      {
-       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
-       "key": "TIS 829",
-       "family": "TIS 829",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 3332-2564 | TIS 3332-2564 (2021)",
-       "key": "TIS 3332",
-       "family": "TIS 3332",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 1,
-     "parameter": "- Water penetration test by uniform\nstatic air pressure difference",
-     "method": "- ASTM E331-00 (2023)",
-     "standards": [
-      {
-       "raw": "ASTM E331-00 (2023)",
-       "key": "ASTM E331",
-       "family": "ASTM E331",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 1,
-     "parameter": "- Water penetration test by uniform\nstatic air pressure\nWater penetration resistance test",
-     "method": "- AS/NZS 4420.1:2016",
-     "standards": [
-      {
-       "raw": "AS/NZS 4420.1:2016",
-       "key": "AS/NZS 4420.1",
-       "family": "AS/NZS 4420",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 2,
-     "parameter": "- Water penetration test by uniform\nstatic air pressure\n- Water penetration test by cyclic\npressure",
-     "method": "- AS/NZS 4284:2008",
-     "standards": [
-      {
-       "raw": "AS/NZS 4284:2008",
-       "key": "AS/NZS 4284",
-       "family": "AS/NZS 4284",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 2,
-     "parameter": "- Water penetration test by cyclic\nstatic air pressure difference",
-     "method": "- ASTM E547-00 (2024)",
-     "standards": [
-      {
-       "raw": "ASTM E547-00 (2024)",
-       "key": "ASTM E547",
-       "family": "ASTM E547",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 2,
-     "parameter": "- Water penetration test using\ndynamic pressure",
-     "method": "- AAMA 501.1-17",
-     "standards": [
-      {
-       "raw": "AAMA 501.1-17",
-       "key": "AAMA 501.1",
-       "family": "AAMA 501.1",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 2,
-     "parameter": "- ความต้านทานแรงลม\n(Wind pressure test)(Wind load resistance test)\n- การรับแรงพิสูจน์\n(Proof load test)",
-     "method": "- มอก. 829-2563\n(TIS 829-2563 (2020))\n- มอก. 3332-2564\n(TIS 3332-2564 (2021))",
-     "standards": [
-      {
-       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
-       "key": "TIS 829",
-       "family": "TIS 829",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 3332-2564 | TIS 3332-2564 (2021)",
-       "key": "TIS 3332",
-       "family": "TIS 3332",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 2,
-     "parameter": "- Wind pressure test\nStructural performance test by\nuniform static air pressure difference",
-     "method": "- ASTM E330M-14 (2021)",
-     "standards": [
-      {
-       "raw": "ASTM E330M-14 (2021)",
-       "key": "ASTM E330M",
-       "family": "ASTM E330M",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 2,
-     "parameter": "- Wind pressure test\n- Deflection test\n- Ultimate strength test",
-     "method": "- AS/NZS 4420.1:2016",
-     "standards": [
-      {
-       "raw": "AS/NZS 4420.1:2016",
-       "key": "AS/NZS 4420.1",
-       "family": "AS/NZS 4420",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 3,
-     "parameter": "- Wind pressure test\n- Structural test at serviceability\nlimit state\n- Structural test at ultimate limit\nstate",
-     "method": "- AS/NZS 4284:2008",
-     "standards": [
-      {
-       "raw": "AS/NZS 4284:2008",
-       "key": "AS/NZS 4284",
-       "family": "AS/NZS 4284",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 3,
-     "parameter": "- แรงที่ใช้เปิดประตู\n(Operating force test (Push-Pull) of sliding\ndoors)",
-     "method": "- มอก. 829-2563\n(TIS 829-2563 (2020))\n- มอก. 3332-2564\n(TIS 3332-2564 (2021))",
-     "standards": [
-      {
-       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
-       "key": "TIS 829",
-       "family": "TIS 829",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 3332-2564 | TIS 3332-2564 (2021)",
-       "key": "TIS 3332",
-       "family": "TIS 3332",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 3,
-     "parameter": "- Operating force (Push-Pull) test of\nsliding doors",
-     "method": "- ASTM E2068-00 (2022)",
-     "standards": [
-      {
-       "raw": "ASTM E2068-00 (2022)",
-       "key": "ASTM E2068",
-       "family": "ASTM E2068",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 3,
-     "parameter": "- Operating force (Push-Pull) test",
-     "method": "- AS/NZS 4420.1:2016",
-     "standards": [
-      {
-       "raw": "AS/NZS 4420.1:2016",
-       "key": "AS/NZS 4420.1",
-       "family": "AS/NZS 4420",
+       "raw": "ISO 13756 : 2015",
+       "key": "ISO 13756",
+       "family": "ISO 13756",
        "role": "หลัก"
       }
      ]
@@ -268,296 +107,41 @@
    ],
    "standards": [
     {
-     "key": "TIS 829",
-     "family": "TIS 829",
+     "key": "CPSC CH-E1001-08.3",
+     "family": "CPSC CH-E1001-08.3",
      "role": "หลัก"
     },
     {
-     "key": "TIS 3332",
-     "family": "TIS 3332",
+     "key": "IN-HOUSE PPTSS-LAB-W-13",
+     "family": "IN-HOUSE",
      "role": "หลัก"
     },
     {
-     "key": "ASTM E283M",
-     "family": "ASTM E283M",
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
      "role": "หลัก"
     },
     {
-     "key": "AS/NZS 4420.1",
-     "family": "AS/NZS 4420",
-     "role": "หลัก"
-    },
-    {
-     "key": "AS/NZS 4284",
-     "family": "AS/NZS 4284",
-     "role": "หลัก"
-    },
-    {
-     "key": "ASTM E331",
-     "family": "ASTM E331",
-     "role": "หลัก"
-    },
-    {
-     "key": "ASTM E547",
-     "family": "ASTM E547",
-     "role": "หลัก"
-    },
-    {
-     "key": "AAMA 501.1",
-     "family": "AAMA 501.1",
-     "role": "หลัก"
-    },
-    {
-     "key": "ASTM E330M",
-     "family": "ASTM E330M",
-     "role": "หลัก"
-    },
-    {
-     "key": "ASTM E2068",
-     "family": "ASTM E2068",
+     "key": "ISO 13756",
+     "family": "ISO 13756",
      "role": "หลัก"
     }
    ]
   },
   {
-   "field": "สาขาโยธา (Civil field)",
-   "product": "2. Window systems",
-   "page": 4,
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gems and jewelry field)",
+   "product": "2. Metal parts without coating\n• Piercing\n• Non-Piercing",
+   "page": 2,
    "rows": [
     {
-     "page": 4,
-     "parameter": "- การรั่วของอากาศ\n(Air penetration test) (Air infiltration test",
-     "method": "- มอก. 774744-2563\n(TIS 774744-2563 (2020))\n- มอก. 1043-2564\n(TIS 1043-2564 (2021))",
+     "page": 2,
+     "parameter": "- Nickel release (Ni release)\n0.02 μgcm-2·week-1 to\n1.0 μgcm-2·week-1",
+     "method": "- EN 1811:2023",
      "standards": [
       {
-       "raw": "มอก. 774744-2563 | TIS 774744-2563 (2020)",
-       "key": "TIS 774744",
-       "family": "TIS 774744",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 1043-2564 | TIS 1043-2564 (2021)",
-       "key": "TIS 1043",
-       "family": "TIS 1043",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 4,
-     "parameter": "- Air penetration test Air leakage test",
-     "method": "- ASTM E283M-1926",
-     "standards": [
-      {
-       "raw": "ASTM E283M-1926",
-       "key": "ASTM E283M",
-       "family": "ASTM E283M",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 4,
-     "parameter": "- Air penetration test Air infiltration\ntest",
-     "method": "- AS/NZS 4420.1:2016\n- AS/NZS 4284:2008",
-     "standards": [
-      {
-       "raw": "AS/NZS 4420.1:2016",
-       "key": "AS/NZS 4420.1",
-       "family": "AS/NZS 4420",
-       "role": "หลัก"
-      },
-      {
-       "raw": "AS/NZS 4284:2008",
-       "key": "AS/NZS 4284",
-       "family": "AS/NZS 4284",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 4,
-     "parameter": "- การรั่วซึมของน้ำ\n(Water penetration test by uniform static air\npressure",
-     "method": "- มอก. 774-2563\n(TIS 774-2563 (2020))\n- มอก. 1043-2564\n(TIS 1043-2564 (2021))",
-     "standards": [
-      {
-       "raw": "มอก. 774-2563 | TIS 774-2563 (2020)",
-       "key": "TIS 774",
-       "family": "TIS 774",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 1043-2564 | TIS 1043-2564 (2021)",
-       "key": "TIS 1043",
-       "family": "TIS 1043",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 4,
-     "parameter": "- Water penetration test by uniform\nstatic air pressure difference",
-     "method": "- ASTM E331-00 (2023)",
-     "standards": [
-      {
-       "raw": "ASTM E331-00 (2023)",
-       "key": "ASTM E331",
-       "family": "ASTM E331",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 4,
-     "parameter": "- Water penetration test by uniform\nstatic air pressure\nWater penetration resistance test",
-     "method": "- AS/NZS 4420.1:2016",
-     "standards": [
-      {
-       "raw": "AS/NZS 4420.1:2016",
-       "key": "AS/NZS 4420.1",
-       "family": "AS/NZS 4420",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 4,
-     "parameter": "- Water penetration test by uniform\nstatic air pressure\n- Water penetration test by cyclic\npressure",
-     "method": "- AS/NZS 4284:2008",
-     "standards": [
-      {
-       "raw": "AS/NZS 4284:2008",
-       "key": "AS/NZS 4284",
-       "family": "AS/NZS 4284",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 5,
-     "parameter": "- Water penetration test by cyclic\nstatic air pressure difference",
-     "method": "- ASTM E547-00 (2024)",
-     "standards": [
-      {
-       "raw": "ASTM E547-00 (2024)",
-       "key": "ASTM E547",
-       "family": "ASTM E547",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 5,
-     "parameter": "- Water penetration test using\ndynamic pressure",
-     "method": "- AAMA 501.1-17",
-     "standards": [
-      {
-       "raw": "AAMA 501.1-17",
-       "key": "AAMA 501.1",
-       "family": "AAMA 501.1",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 5,
-     "parameter": "- ความต้านทานแรงลม\n(Wind pressure test)(Wind load resistance test)\n- การรับแรงพิสูจน์\n(Proof load test)",
-     "method": "- มอก. 774-2563\n(TIS 774-2563 (2020))\n- มอก. 1043-2564\n(TIS 1043-2564 (2021))",
-     "standards": [
-      {
-       "raw": "มอก. 774-2563 | TIS 774-2563 (2020)",
-       "key": "TIS 774",
-       "family": "TIS 774",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 1043-2564 | TIS 1043-2564 (2021)",
-       "key": "TIS 1043",
-       "family": "TIS 1043",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 5,
-     "parameter": "- Wind pressure test\nStructural performance test by\nuniform static air pressure difference",
-     "method": "- ASTM E330M-14 (2021)",
-     "standards": [
-      {
-       "raw": "ASTM E330M-14 (2021)",
-       "key": "ASTM E330M",
-       "family": "ASTM E330M",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 5,
-     "parameter": "- Wind pressure test\n- Deflection test\n- Ultimate strength test",
-     "method": "- AS/NZS 4420.1:2016",
-     "standards": [
-      {
-       "raw": "AS/NZS 4420.1:2016",
-       "key": "AS/NZS 4420.1",
-       "family": "AS/NZS 4420",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 5,
-     "parameter": "- Wind pressure test\n- Structural test at serviceability\nlimit state\n- Structural test at ultimate limit\nstate",
-     "method": "- AS/NZS 4284:2008",
-     "standards": [
-      {
-       "raw": "AS/NZS 4284:2008",
-       "key": "AS/NZS 4284",
-       "family": "AS/NZS 4284",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 6,
-     "parameter": "- แรงที่ใช้เปิดหน้าต่าง\n- (Operating force (Push-Pull) of windows test)",
-     "method": "- มอก. 774-2563\n(TIS 774-2563 (2020))\n- มอก. 1043-2564\n(TIS 1043-2564 (2021))",
-     "standards": [
-      {
-       "raw": "มอก. 774-2563 | TIS 774-2563 (2020)",
-       "key": "TIS 774",
-       "family": "TIS 774",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 1043-2564 | TIS 1043-2564 (2021)",
-       "key": "TIS 1043",
-       "family": "TIS 1043",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 6,
-     "parameter": "- Operating force (Push-Pull) test of\nsliding windows",
-     "method": "- ASTM E2068-00 (2022)",
-     "standards": [
-      {
-       "raw": "ASTM E2068-00 (2022)",
-       "key": "ASTM E2068",
-       "family": "ASTM E2068",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 6,
-     "parameter": "- Operating force (Push-Pull) test",
-     "method": "- AS/NZS 4420.1:2016",
-     "standards": [
-      {
-       "raw": "AS/NZS 4420.1:2016",
-       "key": "AS/NZS 4420.1",
-       "family": "AS/NZS 4420",
+       "raw": "EN 1811:2023",
+       "key": "EN 1811",
+       "family": "EN 1811",
        "role": "หลัก"
       }
      ]
@@ -565,271 +149,32 @@
    ],
    "standards": [
     {
-     "key": "TIS 774744",
-     "family": "TIS 774744",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 1043",
-     "family": "TIS 1043",
-     "role": "หลัก"
-    },
-    {
-     "key": "ASTM E283M",
-     "family": "ASTM E283M",
-     "role": "หลัก"
-    },
-    {
-     "key": "AS/NZS 4420.1",
-     "family": "AS/NZS 4420",
-     "role": "หลัก"
-    },
-    {
-     "key": "AS/NZS 4284",
-     "family": "AS/NZS 4284",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 774",
-     "family": "TIS 774",
-     "role": "หลัก"
-    },
-    {
-     "key": "ASTM E331",
-     "family": "ASTM E331",
-     "role": "หลัก"
-    },
-    {
-     "key": "ASTM E547",
-     "family": "ASTM E547",
-     "role": "หลัก"
-    },
-    {
-     "key": "AAMA 501.1",
-     "family": "AAMA 501.1",
-     "role": "หลัก"
-    },
-    {
-     "key": "ASTM E330M",
-     "family": "ASTM E330M",
-     "role": "หลัก"
-    },
-    {
-     "key": "ASTM E2068",
-     "family": "ASTM E2068",
+     "key": "EN 1811",
+     "family": "EN 1811",
      "role": "หลัก"
     }
    ]
   },
   {
-   "field": "สาขาโยธา (Civil field)",
-   "product": "3. Curtain wall systems and\nskylight systems",
-   "page": 6,
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gems and jewelry field)",
+   "product": "3. Metal parts with coating\n• Piercing\n• Non-Piercing",
+   "page": 2,
    "rows": [
     {
-     "page": 6,
-     "parameter": "- การรั่วของอากาศ\n(Air penetration test) (Air leakage test)",
-     "method": "- มอก. 3584-2566\n(TIS 3584-2566 (2023))",
+     "page": 2,
+     "parameter": "- Nickel release (Ni release)\n0.02 μgcm-2·week-1 to\n1.0 μgcm-2·week-1",
+     "method": "- EN 12472:2020\n- EN 1811:2023",
      "standards": [
       {
-       "raw": "มอก. 3584-2566 | TIS 3584-2566 (2023)",
-       "key": "TIS 3584",
-       "family": "TIS 3584",
+       "raw": "EN 12472:2020",
+       "key": "EN 12472",
+       "family": "EN 12472",
        "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 6,
-     "parameter": "- Air penetration test Air leakage test",
-     "method": "- ASTM E283M-19 26",
-     "standards": [
+      },
       {
-       "raw": "ASTM E283M-19",
-       "key": "ASTM E283M",
-       "family": "ASTM E283M",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 6,
-     "parameter": "- Air penetration test Air infiltration\ntest",
-     "method": "- AS/NZS 4284:2008",
-     "standards": [
-      {
-       "raw": "AS/NZS 4284:2008",
-       "key": "AS/NZS 4284",
-       "family": "AS/NZS 4284",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 6,
-     "parameter": "- การรั่วซึมของน้ำ\n(Water penetration test by uniform static air\npressure",
-     "method": "- มอก. 3584-2566\n(TIS 3584-2566 (2023))",
-     "standards": [
-      {
-       "raw": "มอก. 3584-2566 | TIS 3584-2566 (2023)",
-       "key": "TIS 3584",
-       "family": "TIS 3584",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 6,
-     "parameter": "- Water penetration test by uniform\nstatic air pressure difference",
-     "method": "- ASTM E 331-00 (2023)",
-     "standards": [
-      {
-       "raw": "ASTM E 331-00 (2023)",
-       "key": "ASTM E331",
-       "family": "ASTM E331",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 7,
-     "parameter": "- Water penetration test by uniform\nstatic air pressure\n- Water penetration test by cyclic\npressure",
-     "method": "- AS/NZS 4284:2008",
-     "standards": [
-      {
-       "raw": "AS/NZS 4284:2008",
-       "key": "AS/NZS 4284",
-       "family": "AS/NZS 4284",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 7,
-     "parameter": "- Water penetration test by cyclic\nstatic air pressure difference",
-     "method": "- ASTM E547-00 (2024)",
-     "standards": [
-      {
-       "raw": "ASTM E547-00 (2024)",
-       "key": "ASTM E547",
-       "family": "ASTM E547",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 7,
-     "parameter": "- Water penetration test using\ndynamic pressure",
-     "method": "- AAMA 501.1-17",
-     "standards": [
-      {
-       "raw": "AAMA 501.1-17",
-       "key": "AAMA 501.1",
-       "family": "AAMA 501.1",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 7,
-     "parameter": "- ความต้านทานแรงลม\n(Wind pressure test)(Wind load resistance test)\n- การรับแรงพิสูจน์\n(Proof load test)",
-     "method": "- มอก. 3584-2566\n(TIS 3584-2566 (2023))",
-     "standards": [
-      {
-       "raw": "มอก. 3584-2566 | TIS 3584-2566 (2023)",
-       "key": "TIS 3584",
-       "family": "TIS 3584",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 7,
-     "parameter": "- Wind pressure test\nStructural performance test by\nuniform static air pressure difference",
-     "method": "- ASTM E330M-14 (2021)",
-     "standards": [
-      {
-       "raw": "ASTM E330M-14 (2021)",
-       "key": "ASTM E330M",
-       "family": "ASTM E330M",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 7,
-     "parameter": "- Wind pressure test\n- Structural test at serviceability\nlimit state\n- Structural test at ultimate limit\nstate",
-     "method": "- AS/NZS 4284:2008",
-     "standards": [
-      {
-       "raw": "AS/NZS 4284:2008",
-       "key": "AS/NZS 4284",
-       "family": "AS/NZS 4284",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 8,
-     "parameter": "- Seismic test or inter-story\nmovements test Seismic and inter-\nstory drift test",
-     "method": "- AAMA 501.4-18",
-     "standards": [
-      {
-       "raw": "AAMA 501.4-18",
-       "key": "AAMA 501.4",
-       "family": "AAMA 501.4",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 8,
-     "parameter": "- Seismic test or inter-story\nmovements test Vertical inter-story\nmovement test",
-     "method": "- AAMA 501.7-17",
-     "standards": [
-      {
-       "raw": "AAMA 501.7-17",
-       "key": "AAMA 501.7",
-       "family": "AAMA 501.7",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 8,
-     "parameter": "- Seismic test or inter-story\nmovements test",
-     "method": "- AS/NZS 4284:2008",
-     "standards": [
-      {
-       "raw": "AS/NZS 4284:2008",
-       "key": "AS/NZS 4284",
-       "family": "AS/NZS 4284",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 8,
-     "parameter": "- BMU restraint test",
-     "method": "- AS/NZS 4284:2008",
-     "standards": [
-      {
-       "raw": "AS/NZS 4284:2008",
-       "key": "AS/NZS 4284",
-       "family": "AS/NZS 4284",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 8,
-     "parameter": "- การทดสอบแรงที่ใช้เปิดหน้าต่างที่อยู่ใน\nผนังกระจก\n(Operating force (Push-Pull) test Operating force\nof windows in curtain wall systems)",
-     "method": "- มอก. 3584-2566\n(TIS 3584-2566 (2023))",
-     "standards": [
-      {
-       "raw": "มอก. 3584-2566 | TIS 3584-2566 (2023)",
-       "key": "TIS 3584",
-       "family": "TIS 3584",
+       "raw": "EN 1811:2023",
+       "key": "EN 1811",
+       "family": "EN 1811",
        "role": "หลัก"
       }
      ]
@@ -837,107 +182,183 @@
    ],
    "standards": [
     {
-     "key": "TIS 3584",
-     "family": "TIS 3584",
+     "key": "EN 12472",
+     "family": "EN 12472",
      "role": "หลัก"
     },
     {
-     "key": "ASTM E283M",
-     "family": "ASTM E283M",
-     "role": "หลัก"
-    },
-    {
-     "key": "AS/NZS 4284",
-     "family": "AS/NZS 4284",
-     "role": "หลัก"
-    },
-    {
-     "key": "ASTM E331",
-     "family": "ASTM E331",
-     "role": "หลัก"
-    },
-    {
-     "key": "ASTM E547",
-     "family": "ASTM E547",
-     "role": "หลัก"
-    },
-    {
-     "key": "AAMA 501.1",
-     "family": "AAMA 501.1",
-     "role": "หลัก"
-    },
-    {
-     "key": "ASTM E330M",
-     "family": "ASTM E330M",
-     "role": "หลัก"
-    },
-    {
-     "key": "AAMA 501.4",
-     "family": "AAMA 501.4",
-     "role": "หลัก"
-    },
-    {
-     "key": "AAMA 501.7",
-     "family": "AAMA 501.7",
+     "key": "EN 1811",
+     "family": "EN 1811",
      "role": "หลัก"
     }
    ]
   },
   {
-   "field": "สาขาโยธา (Civil field)",
-   "product": "4. Roofing systems",
-   "page": 8,
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gems and jewelry field)",
+   "product": "4. Non - metal parts",
+   "page": 2,
    "rows": [
     {
-     "page": 8,
-     "parameter": "- Water penetration test by uniform\nstatic air pressure difference",
-     "method": "- ASTM E 1646-95 (2024)",
+     "page": 2,
+     "parameter": "- Lead (Pb)\n5 mg/kg to 250 mg/kg",
+     "method": "- US CPSC-CH-E1002-08.3 : 2012",
      "standards": [
       {
-       "raw": "ASTM E 1646-95 (2024)",
-       "key": "ASTM E1646",
-       "family": "ASTM E1646",
+       "raw": "US CPSC-CH-E1002-08.3 : 2012",
+       "key": "CPSC CH-E1002-08.3",
+       "family": "CPSC CH-E1002-08.3",
        "role": "หลัก"
       }
      ]
     },
     {
-     "page": 8,
-     "parameter": "- Resistance to wind pressure for\nnon-cyclone regions test",
-     "method": "- AS 4040.2-1992",
+     "page": 2,
+     "parameter": "- Cadmium (Cd)\n5 mg/kg to 250 mg/kg",
+     "method": "- PPTSS-LAB-W-14 based on\nUS CPSC-CH-E1002-08.3 : 2012",
      "standards": [
       {
-       "raw": "AS 4040.2-1992",
-       "key": "AS 4040.2",
-       "family": "AS 4040.2",
+       "raw": "PPTSS-LAB-W-14",
+       "key": "IN-HOUSE PPTSS-LAB-W-14",
+       "family": "IN-HOUSE",
        "role": "หลัก"
+      },
+      {
+       "raw": "US CPSC-CH-E1002-08.3 : 2012",
+       "key": "CPSC CH-E1002-08.3",
+       "family": "CPSC CH-E1002-08.3",
+       "role": "ถูกอ้างถึง"
       }
      ]
     },
     {
-     "page": 8,
-     "parameter": "- Wind uplift resistance pressure test",
-     "method": "- ANSI FM 4474-2020",
-     "flags": [
-      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
-     ],
-     "unparsed": [
+     "page": 2,
+     "parameter": "- Mercury (Hg)\n5 mg/kg to 250 mg/kg",
+     "method": "- IEC 62321-4 : 2013/AMD1 : 2017",
+     "standards": [
       {
-       "text": "ANSI FM 4474-2020",
-       "kind": "unknown_code"
+       "raw": "IEC 62321-4 : 2013/AMD1 : 2017",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "หลัก"
       }
      ]
     }
    ],
    "standards": [
     {
-     "key": "ASTM E1646",
-     "family": "ASTM E1646",
+     "key": "CPSC CH-E1002-08.3",
+     "family": "CPSC CH-E1002-08.3",
      "role": "หลัก"
     },
     {
-     "key": "AS 4040.2",
-     "family": "AS 4040.2",
+     "key": "IN-HOUSE PPTSS-LAB-W-14",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาอัญมณีและเครื่องประดับ (Gems and jewelry field)",
+   "product": "5. Paint and other similar\nsurface coatings",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "- Lead (Pb)\n5 mg/kg to 100 mg/kg",
+     "method": "- US CPSC-CH-E1003-09.1 : 2011\n(Microwave digestion)",
+     "standards": [
+      {
+       "raw": "US CPSC-CH-E1003-09.1 : 2011",
+       "key": "CPSC CH-E1003-09.1",
+       "family": "CPSC CH-E1003-09.1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Lead (Pb)\n5 mg/kg to 400 mg/kg",
+     "method": "- US CPSC-CH-E1003-09.1 : 2011\n(Hot plate digestion)",
+     "standards": [
+      {
+       "raw": "US CPSC-CH-E1003-09.1 : 2011",
+       "key": "CPSC CH-E1003-09.1",
+       "family": "CPSC CH-E1003-09.1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Cadmium (Cd)\n5 mg/kg to 100 mg/kg",
+     "method": "- PPTSS-LAB-W-15 based on\nUS CPSC-CH-E1003-09.1 : 2011\n(Microwave digestion)",
+     "standards": [
+      {
+       "raw": "PPTSS-LAB-W-15",
+       "key": "IN-HOUSE PPTSS-LAB-W-15",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US CPSC-CH-E1003-09.1 : 2011",
+       "key": "CPSC CH-E1003-09.1",
+       "family": "CPSC CH-E1003-09.1",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Cadmium (Cd)\n5 mg/kg to 400 mg/kg",
+     "method": "- PPTSS-LAB-W-15 based on\nUS CPSC-CH-E1003-09.1 : 2011\n(Hot plate digestion)",
+     "standards": [
+      {
+       "raw": "PPTSS-LAB-W-15",
+       "key": "IN-HOUSE PPTSS-LAB-W-15",
+       "family": "IN-HOUSE",
+       "role": "หลัก"
+      },
+      {
+       "raw": "US CPSC-CH-E1003-09.1 : 2011",
+       "key": "CPSC CH-E1003-09.1",
+       "family": "CPSC CH-E1003-09.1",
+       "role": "ถูกอ้างถึง"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Mercury (Hg)\n5 mg/kg to 250 mg/kg",
+     "method": "- IEC 62321-4: 2013/AMD1 : 2017",
+     "standards": [
+      {
+       "raw": "IEC 62321-4: 2013/AMD1 : 2017",
+       "key": "IEC 62321-4",
+       "family": "IEC 62321",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "CPSC CH-E1003-09.1",
+     "family": "CPSC CH-E1003-09.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "IN-HOUSE PPTSS-LAB-W-15",
+     "family": "IN-HOUSE",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 62321-4",
+     "family": "IEC 62321",
      "role": "หลัก"
     }
    ]
