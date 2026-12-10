@@ -20,7 +20,7 @@
 | `status.html` | `assets/status.js` | สถานะการอ่านข้อมูล |
 
 ลำดับเมนู (ทุกหน้าต้องเหมือนกัน): ค้นหา · สถิติ มอก.บังคับ · สถิติแลปมาตรา 5 · สถิติ มอก.บังคับ x มาตรา 5 · รายการ มอก.บังคับ · สถานะข้อมูล
-หน้าสถิติใช้หัวแบบเน้น `<header class="top hero">`
+หน้าค้นหาและหน้าสถิติใช้หัวแบบเน้น `<header class="top hero">`
 
 ใช้ร่วมกัน: `assets/common.js` (ตัวแปร global `C`: `getJson`, `esc`, `toArabic`, `loadMandatory`, `isMandatoryKey`, `tisNumber`, `tisPart`, `partLabel`, …),
 `assets/xlsx.js` (สร้าง .xlsx ฝั่งเบราว์เซอร์), `assets/s5data.js` (ตัวแปร `S5`: โหลด/จับคู่ข้อมูลมาตรา 5 ใช้ร่วมกันสองหน้า), `assets/style.css`
