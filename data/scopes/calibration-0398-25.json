@@ -3,3707 +3,1008 @@
  "type": "calibration",
  "accreditation_no": "0398",
  "source": {
-  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_327/1xsdRxFzz0-date_time20261203_111255.pdf",
-  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_327/1xsdRxFzz0-date_time20261203_111255.pdf",
-  "sha256": "98a720af0dc0f24c1ab0d2584032018ea607ea4bce482b1b09f3d4c03d1050dd",
-  "bytes": 669841
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_119/bOG88rEk9E-date_time20261211_091231.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_119/bOG88rEk9E-date_time20261211_091231.pdf",
+  "sha256": "533a839736e29db1cfd7cf1a79fb0a77b69234f626f98c4a7b6ba027820bfae1",
+  "bytes": 187181
  },
  "parser_version": "23adc6e5e391",
  "status": "อ่านสำเร็จ",
- "pages": 40,
+ "pages": 10,
  "flags": [],
  "header": {
-  "certificate_no": "25-LB0090",
-  "accreditation_no": "1782",
-  "issue_no": "6",
+  "certificate_no": "23-LB0273",
+  "accreditation_no": "1717",
+  "issue_no": "4",
   "valid_from": "27 พฤศจิกายน พ.ศ. 2569",
-  "valid_to": "25 กรกฎาคม พ.ศ. 2572",
+  "valid_to": "28 สิงหาคม พ.ศ. 2571",
   "kind": "testing"
  },
  "notes": [],
  "blocks": [
   {
-   "field": "สาขาไฟฟ้า (Electrical field)",
+   "field": "สาขาโยธา (Civil field)",
    "page": 1,
    "rows": [
     {
      "page": 1,
-     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 22.16 และ 22.32\n(การทดสอบ Oxygen bomb)\n(Full test\nexcept clause 22.16 and 22.32 (Oxygen\nbomb test))\n- ทุกรายการทดสอบ\nยกเว้นข้อ 14, 19.11.4, 22.16, 22.32\n(การทดสอบ Oxygen bomb), 22.46\nและภาคผนวก ต\n(Full test\nexcept clause 14, 19.11.4, 22.16, 22.32\n(Oxygen bomb test), 22.46 and Annex R)\n- ทุกรายการทดสอบ\nยกเว้นข้อ 14, 19.11.4, 22.16, 22.32\n(การทดสอบ Oxygen bomb), 22.46,\n22.57 และภาคผนวก ต\n(Full test\nexcept clause 14, 19.11.4, 22.16, 22.32\n(Oxygen bomb test), 22.46, 22.57 and\nAnnex R)",
-     "method": "- มอก. 1375-2539\n(TIS 1375-2539 (1996))\n- มอก. 1375-2547\n(TIS 1375-2547 (2004))\n- มอก. 1375-2563\n(TIS 1375-2563 (2020))",
+     "parameter": "− Fire resistance test: Non-load\nbearing",
+     "method": "− BS 476: part 20 : 1987\n− BS 476: part 22 : 1987\n− BS EN 1363-1 : 2020\n− BS EN 1634-1 : 2014 + A1 :\n2018\n− BS EN 1364-1 : 2015\n− BS EN 1364-3 : 2014\n− BS EN 1364-4 : 2014\n− ASTM E119 : 2022\n− ASTM E814 : 2023a\n(Wall/Partition penetration)",
      "standards": [
       {
-       "raw": "มอก. 1375-2539 | TIS 1375-2539 (1996) | มอก. 1375-2547 | TIS 1375-2547 (2004) | มอก. 1375-2563 | TIS 1375-2563 (2020)",
-       "key": "TIS 1375",
-       "family": "TIS 1375",
+       "raw": "BS 476",
+       "key": "BS 476",
+       "family": "BS 476",
+       "role": "หลัก"
+      },
+      {
+       "raw": "BS EN 1363-1 : 2020",
+       "key": "BS EN 1363-1",
+       "family": "BS EN 1363",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1363-1"
+       ]
+      },
+      {
+       "raw": "BS EN 1634-1 : 2014 + A1 :\n2018",
+       "key": "BS EN 1634-1",
+       "family": "BS EN 1634",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1634-1"
+       ]
+      },
+      {
+       "raw": "BS EN 1364-1 : 2015",
+       "key": "BS EN 1364-1",
+       "family": "BS EN 1364",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1364-1"
+       ]
+      },
+      {
+       "raw": "BS EN 1364-3 : 2014",
+       "key": "BS EN 1364-3",
+       "family": "BS EN 1364",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1364-3"
+       ]
+      },
+      {
+       "raw": "BS EN 1364-4 : 2014",
+       "key": "BS EN 1364-4",
+       "family": "BS EN 1364",
+       "role": "หลัก",
+       "aliases": [
+        "EN 1364-4"
+       ]
+      },
+      {
+       "raw": "ASTM E119 : 2022",
+       "key": "ASTM E119",
+       "family": "ASTM E119",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E814 : 2023a",
+       "key": "ASTM E814",
+       "family": "ASTM E814",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 1,
+     "parameter": "− Reaction to fire testing",
+     "method": "− BS 476 Part 4 : 1970\n− ISO 1182 : 2020\n− DPT 8208-52 (Option B): 2009\n− ASTM E136 : 2022",
+     "standards": [
+      {
+       "raw": "BS 476",
+       "key": "BS 476",
+       "family": "BS 476",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ISO 1182 : 2020",
+       "key": "ISO 1182",
+       "family": "ISO 1182",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E136 : 2022",
+       "key": "ASTM E136",
+       "family": "ASTM E136",
        "role": "หลัก"
       }
      ]
     },
     {
      "page": 2,
-     "parameter": "- Full test\nexcept clause 22.16 and 22.32\n(Oxygen bomb test)\n- Full test\nexcept clause 14, 19.11.4, 22.16,\n22.32 (Oxygen bomb test), 22.46\nand Annex R",
-     "method": "- IEC 60335-1 Third edition 1991-04\n- IEC 60335-1 : 1991\nAmendment 1 : 1994-11\n- IEC 60335-1 : 1991\nAmendment 2 : 1999-06\n- IEC 60335-1 Fourth edition\n2001-05 Amendment 1 : 2004\nand Amendment 2 : 2006\n- EN 60335-1 : 2002\nIncorporation of amendment\nA1 : 2004, A11 : 2004, A12 :\n2006 and A2 : 2006\n- SS 146 Part 1 : 2008\n- IEC 60335-1 Edition 5.0 : 2010-05\n- EN 60335-1 : 2012\n- EN 60335-1 : 2012/AC : 2014\n- EN 60335-1 : 2012/A11 : 2014\n- EN 60335-1 : 2012/A13 : 2017\n- MS IEC 60335-1 : 2015\n- IEC 60335-1 Edition 5.0\nAmendment 1 : 2013-12",
+     "parameter": "− Air penetration test",
+     "method": "− มอก. 3584-2566\n(TIS 3584-2566 (2023))\n− ASTM E283/E283M-19\n− AS/NZS 4284 : 2008\n− SS 654 : 2020",
      "standards": [
       {
-       "raw": "IEC 60335-1 | IEC 60335-1 : 1991 | IEC 60335-1 Edition 5.0 : 2010-05",
-       "key": "IEC 60335-1",
-       "family": "IEC 60335",
+       "raw": "มอก. 3584-2566 | TIS 3584-2566 (2023)",
+       "key": "TIS 3584",
+       "family": "TIS 3584",
        "role": "หลัก"
       },
       {
-       "raw": "EN 60335-1 : 2002 | EN 60335-1 : 2012 | EN 60335-1 : 2012/A11 : 2014 | EN 60335-1 : 2012/A13 : 2017",
-       "key": "EN 60335-1",
-       "family": "EN 60335",
+       "raw": "ASTM E283/E283M-19",
+       "key": "ASTM E283",
+       "family": "ASTM E283",
        "role": "หลัก"
       },
       {
-       "raw": "MS IEC 60335-1 : 2015",
-       "key": "MS IEC 60335-1",
-       "family": "IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-1"
-       ]
+       "raw": "AS/NZS 4284 : 2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SS 654 : 2020",
+       "key": "SS 654",
+       "family": "SS 654",
+       "role": "หลัก"
       }
-     ],
-     "flags": [
-      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
-     ],
-     "unparsed": [
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Water penetration test by\nuniform static air pressure",
+     "method": "− มอก. 3584-2566\n(TIS 3584-2566 (2023))\n− ASTM E331-00 (Reapproved 2023)\n− AS/NZS 4284 : 2008\n− SS 654 : 2020",
+     "standards": [
       {
-       "text": "SS 146 Part 1 : 2008",
-       "kind": "unknown_code"
+       "raw": "มอก. 3584-2566 | TIS 3584-2566 (2023)",
+       "key": "TIS 3584",
+       "family": "TIS 3584",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E331-00 (Reapproved 2023)",
+       "key": "ASTM E331",
+       "family": "ASTM E331",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4284 : 2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SS 654 : 2020",
+       "key": "SS 654",
+       "family": "SS 654",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Water penetration test by\ncyclic Pressure",
+     "method": "− ASTM E547-00\n(Reapproved 2016)\n− AS/NZS 4284:2008",
+     "standards": [
+      {
+       "raw": "ASTM E547-00\n(Reapproved 2016)",
+       "key": "ASTM E547",
+       "family": "ASTM E547",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4284:2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Water penetration test using\n− dynamic pressure",
+     "method": "− AAMA 501.1-17",
+     "standards": [
+      {
+       "raw": "AAMA 501.1-17",
+       "key": "AAMA 501.1",
+       "family": "AAMA 501.1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "− Structural performance\n(Structural performance\ntest/Proof load test)",
+     "method": "− มอก. 3584-2566\n(TIS 3584-2566 (2023))\n− ASTM E330/E330M-14\n(Reapproved 2021)\n− AS/NZS 4284:2008\n− SS 654 : 2020",
+     "standards": [
+      {
+       "raw": "มอก. 3584-2566 | TIS 3584-2566 (2023)",
+       "key": "TIS 3584",
+       "family": "TIS 3584",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E330/E330M-14\n(Reapproved 2021)",
+       "key": "ASTM E330",
+       "family": "ASTM E330",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4284:2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SS 654 : 2020",
+       "key": "SS 654",
+       "family": "SS 654",
+       "role": "หลัก"
       }
      ]
     },
     {
      "page": 3,
-     "parameter": "- Full test\nexcept clause 14, 19.11.4, 22.16,\n22.32 (Oxygen bomb test), 22.46\nand Annex R\n- Full test\nexcept clause 14, 19.11.4, 22.16,\n22.32 (Oxygen bomb test), 22.46,\n22.57 and Annex R\n- Full test\nexcept clause 14, 19.11.4, 22.16,\n22.32 (Oxygen bomb test), 22.46,\n22.57, Annex R and Annex U",
-     "method": "- EN 60335-1 : 2012/A1 : 2019\n- EN 60335-1 : 2012/A14 : 2019\n- IEC 60335-1 Edition 5.2 : 2016-05\n- EN 60335-1 : 2012/A2 : 2019\n- EN 60335-1 : 2012/A15 : 2021\n- EN 60335-1 : 2012/A16 : 2023\n- IEC 60335-1 Edition 6.0 : 2020-09\n- IEC 60335-1 : 2020/COR1 : 2021\n- IEC 60335-1 : 2020/AMD1 : 2025\n- EN IEC 60335-1 : 2023\n- EN IEC 60335-1 : 2023/A11 :\n2023\n- IQS 5181-1/2022\n- AS/NZS 60335.1 : 2022\n- AS/NZS 60335.1/Corrigendum\n1 : 2022-07\n- GSO IEC 60335-1 : 2022",
+     "parameter": "− Seismic test",
+     "method": "− AAMA 501.4-18\n− AS/NZS 4284 : 2008\n− SS 654 : 2020",
      "standards": [
       {
-       "raw": "EN 60335-1 : 2012/A1 : 2019 | EN 60335-1 : 2012/A14 : 2019 | EN 60335-1 : 2012/A2 : 2019 | EN 60335-1 : 2012/A15 : 2021 | EN 60335-1 : 2012/A16 : 2023",
-       "key": "EN 60335-1",
-       "family": "EN 60335",
+       "raw": "AAMA 501.4-18",
+       "key": "AAMA 501.4",
+       "family": "AAMA 501.4",
        "role": "หลัก"
       },
       {
-       "raw": "IEC 60335-1 Edition 5.2 : 2016-05 | IEC 60335-1 Edition 6.0 : 2020-09 | IEC 60335-1 : 2020/COR1 : 2021 | IEC 60335-1 : 2020/AMD1 : 2025",
-       "key": "IEC 60335-1",
-       "family": "IEC 60335",
+       "raw": "AS/NZS 4284 : 2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
        "role": "หลัก"
       },
       {
-       "raw": "EN IEC 60335-1 : 2023 | EN IEC 60335-1 : 2023/A11 :\n2023",
-       "key": "EN IEC 60335-1",
-       "family": "EN IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-1"
-       ]
-      },
-      {
-       "raw": "AS/NZS 60335.1 : 2022",
-       "key": "AS/NZS 60335.1",
-       "family": "AS/NZS 60335",
+       "raw": "SS 654 : 2020",
+       "key": "SS 654",
+       "family": "SS 654",
        "role": "หลัก"
-      },
-      {
-       "raw": "GSO IEC 60335-1 : 2022",
-       "key": "GSO IEC 60335-1",
-       "family": "IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-1"
-       ]
-      }
-     ],
-     "flags": [
-      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
-     ],
-     "unparsed": [
-      {
-       "text": "IQS 5181-1/2022",
-       "kind": "unknown_code"
       }
      ]
     },
     {
      "page": 3,
-     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 21.101 ถึง 21.105\n(Full test\nexcept clause 21.101 to 21.105)",
-     "method": "- มอก. 1522-2552\n(TIS 1522-2552 (2009))\n- มอก. 60335 เล่ม 2(2)-2566\n(TIS 60335 Part 2(2)-2566 (2023))",
+     "parameter": "− Inter-story movements test",
+     "method": "− AAMA 501.7-17\n− AS/NZS 4284 : 2008\n− SS 654 : 2020",
      "standards": [
       {
-       "raw": "มอก. 1522-2552 | TIS 1522-2552 (2009)",
-       "key": "TIS 1522",
-       "family": "TIS 1522",
+       "raw": "AAMA 501.7-17",
+       "key": "AAMA 501.7",
+       "family": "AAMA 501.7",
        "role": "หลัก"
       },
       {
-       "raw": "มอก. 60335 เล่ม 2(2)-2566 | TIS 60335 Part 2(2)-2566 (2023)",
-       "key": "TIS 60335-2(2)",
-       "family": "TIS 60335",
+       "raw": "AS/NZS 4284 : 2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SS 654 : 2020",
+       "key": "SS 654",
+       "family": "SS 654",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− BMU restraint test",
+     "method": "− AS/NZS 4284 : 2008\n− SS 654 : 2020",
+     "standards": [
+      {
+       "raw": "AS/NZS 4284 : 2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SS 654 : 2020",
+       "key": "SS 654",
+       "family": "SS 654",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− Seal degradation Testing",
+     "method": "− AS/NZS 4284 : 2008",
+     "standards": [
+      {
+       "raw": "AS/NZS 4284 : 2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "− Air penetration test",
+     "method": "− มอก. 744-2563\n(TIS 744-2563 (2020))\n− มอก. 1043-2564\n(TIS 1043-2564 (2021))\n− ASTM E283/E283M-19\n− AS/NZS 4284 : 2008",
+     "standards": [
+      {
+       "raw": "มอก. 744-2563 | TIS 744-2563 (2020)",
+       "key": "TIS 744",
+       "family": "TIS 744",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1043-2564 | TIS 1043-2564 (2021)",
+       "key": "TIS 1043",
+       "family": "TIS 1043",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E283/E283M-19",
+       "key": "ASTM E283",
+       "family": "ASTM E283",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4284 : 2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
        "role": "หลัก"
       }
      ]
     },
     {
      "page": 4,
-     "parameter": "- Full test\nexcept clause 21.101 to 21.105",
-     "method": "- IEC 60335-2-2 : Fourth edition\n1993-04\n- IEC 60335-2-2 : 1993\nAmendment 1 : 1998-01\n- IEC 60335-2-2 : 1993\nAmendment 2 : 1999-11\n- IEC 60335-2-2 Fifth edition\n2002-05\n- IEC 60335-2-2 Edition 5.2 :\n2006-08\n- IEC 60335-2-2 Edition 6.0 :\n2009-12\n- IEC 60335-2-2 Edition 6.0\nAmendment 1 : 2012-11\n- IEC 60335-2-2 Edition 6.2 :\n2016-04\n- IEC 60335-2-2 Edition 7.0 :\n2019-05",
+     "parameter": "− Water penetration test by\nuniform static air pressure",
+     "method": "− มอก. 744-2563\n(TIS 744-2563 (2020))\n− มอก. 1043-2564\n(TIS 1043-2564 (2021))\n− ASTM E331-00\n(Reapproved 2023)\n− AS/NZS 4284 : 2008",
      "standards": [
       {
-       "raw": "IEC 60335-2-2 | IEC 60335-2-2 : 1993 | IEC 60335-2-2 Edition 5.2 :\n2006-08 | IEC 60335-2-2 Edition 6.0 :\n2009-12 | IEC 60335-2-2 Edition 6.2 :\n2016-04 | IEC 60335-2-2 Edition 7.0 :\n2019-05",
-       "key": "IEC 60335-2-2",
-       "family": "IEC 60335",
+       "raw": "มอก. 744-2563 | TIS 744-2563 (2020)",
+       "key": "TIS 744",
+       "family": "TIS 744",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1043-2564 | TIS 1043-2564 (2021)",
+       "key": "TIS 1043",
+       "family": "TIS 1043",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E331-00\n(Reapproved 2023)",
+       "key": "ASTM E331",
+       "family": "ASTM E331",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4284 : 2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
        "role": "หลัก"
       }
      ]
     },
     {
      "page": 4,
-     "parameter": "- Full test\nexcept clause 21.101 to 21.105",
-     "method": "- EN 60335-2-2 : 2003,\nAmendment 1 : 2004 and\nAmendment 2 : 2006\n- EN IEC 60335-2-2 : 2023\n- EN IEC 60335-2-2 : 2023/A11 :\n2023",
+     "parameter": "− Water penetration test by\ncyclic pressure",
+     "method": "− ASTM E547-00\n(Reapproved 2016)\n− AS/NZS 4284 : 2008",
      "standards": [
       {
-       "raw": "EN 60335-2-2 : 2003",
-       "key": "EN 60335-2-2",
-       "family": "EN 60335",
+       "raw": "ASTM E547-00\n(Reapproved 2016)",
+       "key": "ASTM E547",
+       "family": "ASTM E547",
        "role": "หลัก"
       },
       {
-       "raw": "EN IEC 60335-2-2 : 2023 | EN IEC 60335-2-2 : 2023/A11 :\n2023",
-       "key": "EN IEC 60335-2-2",
-       "family": "EN IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-2"
-       ]
+       "raw": "AS/NZS 4284 : 2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Water penetration test using\ndynamic pressure",
+     "method": "− AAMA 501.1-17",
+     "standards": [
+      {
+       "raw": "AAMA 501.1-17",
+       "key": "AAMA 501.1",
+       "family": "AAMA 501.1",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Structural performance\n(Structural performance\ntest/Proof load test)",
+     "method": "− มอก. 744-2563\n(TIS 744-2563 (2020))\n− มอก. 1043-2564\n(TIS 1043-2564 (2021))\n− ASTM E330/E330M-14\n(Reapproved 2021)\n− AS/NZS 4284 : 2008",
+     "standards": [
+      {
+       "raw": "มอก. 744-2563 | TIS 744-2563 (2020)",
+       "key": "TIS 744",
+       "family": "TIS 744",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1043-2564 | TIS 1043-2564 (2021)",
+       "key": "TIS 1043",
+       "family": "TIS 1043",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E330/E330M-14\n(Reapproved 2021)",
+       "key": "ASTM E330",
+       "family": "ASTM E330",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4284 : 2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "− Operating force (Push-Pull)\ntest",
+     "method": "− มอก. 744-2563\n(TIS 744-2563 (2020))\n− มอก. 1043-2564\n(TIS 1043-2564 (2021",
+     "standards": [
+      {
+       "raw": "มอก. 744-2563 | TIS 744-2563 (2020)",
+       "key": "TIS 744",
+       "family": "TIS 744",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 1043-2564 | TIS 1043-2564",
+       "key": "TIS 1043",
+       "family": "TIS 1043",
+       "role": "หลัก"
       }
      ]
     },
     {
      "page": 5,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 366-2547\n(TIS 366-2547 (2004))\n- มอก. 60335 เล่ม 2(3)-2564\n(TIS 60335 Part 2(3)-2564 (2021))\n- มอก. 60335 เล่ม 2(3)-2567\n(TIS 60335 Part 2(3)-2567 (2024))",
+     "parameter": "− Air penetration test",
+     "method": "− มอก. 829-2563\n(TIS 829-2563 (2020))\n− มอก.3332-2564\n(TIS 3332-2564 (2021))\n− ASTM E283/E283M-19\n− AS/NZS 4284:2008",
      "standards": [
       {
-       "raw": "มอก. 366-2547 | TIS 366-2547 (2004)",
-       "key": "TIS 366",
-       "family": "TIS 366",
+       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
+       "key": "TIS 829",
+       "family": "TIS 829",
        "role": "หลัก"
       },
       {
-       "raw": "มอก. 60335 เล่ม 2(3)-2564 | TIS 60335 Part 2(3)-2564 (2021) | มอก. 60335 เล่ม 2(3)-2567 | TIS 60335 Part 2(3)-2567 (2024)",
-       "key": "TIS 60335-2(3)",
-       "family": "TIS 60335",
+       "raw": "มอก.3332-2564 | TIS 3332-2564 (2021)",
+       "key": "TIS 3332",
+       "family": "TIS 3332",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E283/E283M-19",
+       "key": "ASTM E283",
+       "family": "ASTM E283",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4284:2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
        "role": "หลัก"
       }
      ]
     },
     {
      "page": 5,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-3 Fourth edition\n1993-06\n- IEC 60335-2-3 : 1993\nAmendment 1 : 1999-05\n- IEC 60335-2-3 Edition 5.1 :\n2005-01\n- IEC 60335-2-3 Edition 5.0\nAmendment 2 : 2008-04\n- IEC 60335-2-3 Edition 6.0 :\n2012-03\n- IEC 60335-2-3 Edition 6.1 :\n2015-07\n- IEC 60335-2-3 Edition 7.0 :\n2022-10\n- EN 60335-2-3 : 2002\n- EN 60335-2-3 : 2002/A1 : 2005\n- EN 60335-2-3 : 2016\n- EN 60335-2-3 : 2016/A1 : 2020",
+     "parameter": "− Water penetration test by\nuniform static air pressure",
+     "method": "− มอก. 829-2563\n(TIS 829-2563 (2020))\n− มอก. 3332-2564\n(TIS 3332-2564 (2021))\n− ASTM E331-00\n(Reapproved 2023)\n− AS/NZS 4284 : 2008",
      "standards": [
       {
-       "raw": "IEC 60335-2-3 | IEC 60335-2-3 : 1993 | IEC 60335-2-3 Edition 5.1 :\n2005-01 | IEC 60335-2-3 Edition 5.0 | IEC 60335-2-3 Edition 6.0 :\n2012-03 | IEC 60335-2-3 Edition 6.1 :\n2015-07 | IEC 60335-2-3 Edition 7.0 :\n2022-10",
-       "key": "IEC 60335-2-3",
-       "family": "IEC 60335",
+       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
+       "key": "TIS 829",
+       "family": "TIS 829",
        "role": "หลัก"
       },
       {
-       "raw": "EN 60335-2-3 : 2002 | EN 60335-2-3 : 2002/A1 : 2005 | EN 60335-2-3 : 2016 | EN 60335-2-3 : 2016/A1 : 2020",
-       "key": "EN 60335-2-3",
-       "family": "EN 60335",
+       "raw": "มอก. 3332-2564 | TIS 3332-2564 (2021)",
+       "key": "TIS 3332",
+       "family": "TIS 3332",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E331-00\n(Reapproved 2023)",
+       "key": "ASTM E331",
+       "family": "ASTM E331",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4284 : 2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Water penetration test by\ncyclic pressure",
+     "method": "− ASTM E547-00\n(Reapproved 2016)\n− AS/NZS 4284 : 2008",
+     "standards": [
+      {
+       "raw": "ASTM E547-00\n(Reapproved 2016)",
+       "key": "ASTM E547",
+       "family": "ASTM E547",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4284 : 2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 5,
+     "parameter": "− Water penetration test using\ndynamic pressure",
+     "method": "− AAMA 501.1-17",
+     "standards": [
+      {
+       "raw": "AAMA 501.1-17",
+       "key": "AAMA 501.1",
+       "family": "AAMA 501.1",
        "role": "หลัก"
       }
      ]
     },
     {
      "page": 6,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก.60335 เล่ม 2(4)-2566\n(TIS 60335 Part 2(4)-2566 (2023))",
+     "parameter": "− Structural performance\n(Structural performance\ntest/Proof load test)",
+     "method": "− มอก. 829-2563\n(TIS 829-2563 (2020))\n− มอก. 3332-2564\n(TIS 3332-2564 (2021))\n− ASTM E330/E330M-14\n(Reapproved 2021)\n− AS/NZS 4284 : 2008",
      "standards": [
       {
-       "raw": "มอก.60335 เล่ม 2(4)-2566 | TIS 60335 Part 2(4)-2566 (2023)",
-       "key": "TIS 60335-2(4)",
-       "family": "TIS 60335",
+       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
+       "key": "TIS 829",
+       "family": "TIS 829",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 3332-2564 | TIS 3332-2564 (2021)",
+       "key": "TIS 3332",
+       "family": "TIS 3332",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM E330/E330M-14\n(Reapproved 2021)",
+       "key": "ASTM E330",
+       "family": "ASTM E330",
+       "role": "หลัก"
+      },
+      {
+       "raw": "AS/NZS 4284 : 2008",
+       "key": "AS/NZS 4284",
+       "family": "AS/NZS 4284",
        "role": "หลัก"
       }
      ]
     },
     {
      "page": 6,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-4 Edition 6.0 :\n2008-09\n- IEC 60335-2-4 Edition 6.0 :\n2012-11 Amendment 1\n- IEC 60335-2-4 Edition 6.0 :\n2017-08 Amendment 2\n- IEC 60335-2-4 Edition 7.0 :\n2021-03\n- IEC 60335-2-4 Edition 8.0 :\n2023-12\n- EN 60335-2-4 : 2010\n- EN 60335-2-4 : 2010/A1 : 2015\n- EN 60335-2-4 : 2010/A11 : 2018\n- EN 60335-2-4 : 2010/A2 : 2019\n- EN IEC 60335-2-4 : 2023\n- EN IEC 60335-2-4 : 2023/A11 :\n2023",
+     "parameter": "− Operating force (Push-Pull)\ntest",
+     "method": "− มอก. 829-2563\n(TIS 829-2563 (2020))\n− มอก. 3332-2564\n(TIS 3332-2564 (2021))",
      "standards": [
       {
-       "raw": "IEC 60335-2-4 Edition 6.0 :\n2008-09 | IEC 60335-2-4 Edition 6.0 :\n2012-11 | IEC 60335-2-4 Edition 6.0 :\n2017-08 | IEC 60335-2-4 Edition 7.0 :\n2021-03 | IEC 60335-2-4 Edition 8.0 :\n2023-12",
-       "key": "IEC 60335-2-4",
-       "family": "IEC 60335",
+       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
+       "key": "TIS 829",
+       "family": "TIS 829",
        "role": "หลัก"
       },
       {
-       "raw": "EN 60335-2-4 : 2010 | EN 60335-2-4 : 2010/A1 : 2015 | EN 60335-2-4 : 2010/A11 : 2018 | EN 60335-2-4 : 2010/A2 : 2019",
-       "key": "EN 60335-2-4",
-       "family": "EN 60335",
+       "raw": "มอก. 3332-2564 | TIS 3332-2564 (2021)",
+       "key": "TIS 3332",
+       "family": "TIS 3332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 6,
+     "parameter": "− Determination of partition\nstiffness: Annex A\n− Determination of surface\ndamage by small hard body\nimpact: Annex B\n− Determination of resistance\nto damage by impact from a\nlarge soft body: Annex C\n− Determination of resistance\nto perforation by small hard\nbody impact: Annex D",
+     "method": "− BS 5234 Part 2 : 1992\n− SS 492 : 2001 (2014)\n− SS 492 : 2001 +A1 : 2014",
+     "standards": [
+      {
+       "raw": "BS 5234",
+       "key": "BS 5234",
+       "family": "BS 5234",
        "role": "หลัก"
       },
       {
-       "raw": "EN IEC 60335-2-4 : 2023 | EN IEC 60335-2-4 : 2023/A11 :\n2023",
-       "key": "EN IEC 60335-2-4",
-       "family": "EN IEC 60335",
+       "raw": "SS 492 : 2001 (2014) | SS 492 : 2001 +A1 : 2014",
+       "key": "SS 492",
+       "family": "SS 492",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "− Determination of resistance\nto structural damage by\nmultiple impacts from a\nlarge soft body: Annex E\n− Determination of the effects\nof door slamming: Annex F\n− Determination of resistance\nto crowd pressure: Annex G\n− Lightweight anchorage pull-\nout test: Annex H\n− Lightweight anchorage pull-\ndown test: Annex J\n− Heavyweight anchorage\n(wash basin) eccentric\ndownward loading test:\nAnnex K\n- Heavyweight anchorage\n(high level wall cupboard)\neccentric downward loading\ntest: Annex L",
+     "method": "− BS 5234 Part 2 : 1992\n− SS 492 : 2001 (2014)\n− SS 492 : 2001 +A1 : 2014",
+     "standards": [
+      {
+       "raw": "BS 5234",
+       "key": "BS 5234",
+       "family": "BS 5234",
+       "role": "หลัก"
+      },
+      {
+       "raw": "SS 492 : 2001 (2014) | SS 492 : 2001 +A1 : 2014",
+       "key": "SS 492",
+       "family": "SS 492",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 7,
+     "parameter": "− Pendulum test - Impact test\nmethod and classification for\nflat glass",
+     "method": "− BS EN 12600 : 2002",
+     "standards": [
+      {
+       "raw": "BS EN 12600 : 2002",
+       "key": "BS EN 12600",
+       "family": "BS EN 12600",
        "role": "หลัก",
        "aliases": [
-        "IEC 60335-2-4"
+        "EN 12600"
        ]
       }
      ]
     },
     {
-     "page": 6,
-     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 22.110, 22.111 และ 32.101\n(Full test\nexcept clause 22.110, 22.111 and 32.101)",
-     "method": "- มอก. 1913-2554\n(TIS 1913-2554 (2011))",
+     "page": 8,
+     "parameter": "− Static head leakage test\n− Wave leakage test\n− Current leakage test\n− Dynamic impact test",
+     "method": "− BS 851188-1:2019+A1 : 2021",
      "standards": [
       {
-       "raw": "มอก. 1913-2554 | TIS 1913-2554 (2011)",
-       "key": "TIS 1913",
-       "family": "TIS 1913",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 7,
-     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 22.110, 22.111, 22.135,\n22.136 และ 32.101\n(Full test\nexcept clause 22.110, 22.111, 22.135, 22.136\nand 32.101)",
-     "method": "- มอก. 60335 เล่ม 2(6)-2568\n(TIS 60335 Part 2(6)-2568 (2025))",
-     "standards": [
-      {
-       "raw": "มอก. 60335 เล่ม 2(6)-2568 | TIS 60335 Part 2(6)-2568 (2025)",
-       "key": "TIS 60335-2(6)",
-       "family": "TIS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 7,
-     "parameter": "- Full test\nexcept clause 22.110, 22.111,\n22.135, 22.136 and 32.101",
-     "method": "- IEC 60335-2-6 Fifth edition : 2002-07\n- IEC 60335-2-6 Edition 5.2 : 2008-03\n- IEC 60335-2-6 Edition 6.0 : 2014-02\n- IEC 60335-2-6 Edition 6.0 :\n2018-05 Amendment 1\n- IEC 60335-2-6 Edition 7.0 : 2024-08\n- EN 60335-2-6 : 2015\n- EN 60335-2-6 : 2015/A11 : 2020\n- EN 60335-2-6 : 2015/A1 : 2020",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-6 | IEC 60335-2-6 Edition 5.2 : 2008-03 | IEC 60335-2-6 Edition 6.0 : 2014-02 | IEC 60335-2-6 Edition 6.0 :\n2018-05 | IEC 60335-2-6 Edition 7.0 : 2024-08",
-       "key": "IEC 60335-2-6",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-6 : 2015 | EN 60335-2-6 : 2015/A11 : 2020 | EN 60335-2-6 : 2015/A1 : 2020",
-       "key": "EN 60335-2-6",
-       "family": "EN 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 7,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 1463-2556\n(TIS 1463-2556 (2013))\n- มอก. 60335 เล่ม 2(7)-2567\n(TIS 60335 เล่ม 2(7)-2567 (2024))",
-     "standards": [
-      {
-       "raw": "มอก. 1463-2556 | TIS 1463-2556 (2013)",
-       "key": "TIS 1463",
-       "family": "TIS 1463",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 60335 เล่ม 2(7)-2567 | TIS 60335 เล่ม 2(7)-2567 (2024)",
-       "key": "TIS 60335-2(7)",
-       "family": "TIS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 7,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-7 Edition 7.0 : 2008-06\n- IEC 60335-2-7 Edition 7.0 :\n2011-02 Amendment 1\n- IEC 60335-2-7 Edition 7.0 :\n2016-04 Amendment 2",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-7 Edition 7.0 : 2008-06 | IEC 60335-2-7 Edition 7.0 :\n2011-02 | IEC 60335-2-7 Edition 7.0 :\n2016-04",
-       "key": "IEC 60335-2-7",
-       "family": "IEC 60335",
+       "raw": "BS 851188-1:2019+A1 : 2021",
+       "key": "BS 851188-1",
+       "family": "BS 851188",
        "role": "หลัก"
       }
      ]
     },
     {
      "page": 8,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-7 Edition 8.0 :\n2019-05\n- IEC 60335-2-7 Edition 9.0 :\n2024\n- EN 60335-2-7 : 2010\n- EN 60335-2-7 : 2010/A11 : 2013\n- EN 60335-2-7 : 2010/A1 : 2013\n- EN 60335-2-7 : 2010/A2 : 2019\n- EN IEC 60335-2-7 : 2023\n- EN IEC 60335-2-7 : 2023/A11 :\n2023",
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 3584-2566\n(TIS 3584-2566 (2023))",
      "standards": [
       {
-       "raw": "IEC 60335-2-7 Edition 8.0 :\n2019-05 | IEC 60335-2-7 Edition 9.0 :\n2024",
-       "key": "IEC 60335-2-7",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-7 : 2010 | EN 60335-2-7 : 2010/A11 : 2013 | EN 60335-2-7 : 2010/A1 : 2013 | EN 60335-2-7 : 2010/A2 : 2019",
-       "key": "EN 60335-2-7",
-       "family": "EN 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN IEC 60335-2-7 : 2023 | EN IEC 60335-2-7 : 2023/A11 :\n2023",
-       "key": "EN IEC 60335-2-7",
-       "family": "EN IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-7"
-       ]
-      }
-     ]
-    },
-    {
-     "page": 8,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 1641-2552\n(TIS 1641-2552 (2009))",
-     "standards": [
-      {
-       "raw": "มอก. 1641-2552 | TIS 1641-2552 (2009)",
-       "key": "TIS 1641",
-       "family": "TIS 1641",
+       "raw": "มอก. 3584-2566 | TIS 3584-2566 (2023)",
+       "key": "TIS 3584",
+       "family": "TIS 3584",
        "role": "หลัก"
       }
      ]
     },
     {
      "page": 8,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-9 Edition 4.1 : 1998-06\n- IEC 60335-2-9 : 1993/AMD2 :\n1999-11\n- IEC 60335-2-9 Edition 5.2 : 2006-03\n- IEC 60335-2-9 Edition 6.0 : 2008-07\n- IEC 60335-2-9 Edition 6.0\nAmendment 1 : 2012-11",
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 744-2563\n(TIS 744-2563 (2020))",
      "standards": [
       {
-       "raw": "IEC 60335-2-9 Edition 4.1 : 1998-06 | IEC 60335-2-9 : 1993/AMD2 :\n1999-11 | IEC 60335-2-9 Edition 5.2 : 2006-03 | IEC 60335-2-9 Edition 6.0 : 2008-07",
-       "key": "IEC 60335-2-9",
-       "family": "IEC 60335",
+       "raw": "มอก. 744-2563 | TIS 744-2563 (2020)",
+       "key": "TIS 744",
+       "family": "TIS 744",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 8,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 829-2563\n(TIS 829-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
+       "key": "TIS 829",
+       "family": "TIS 829",
        "role": "หลัก"
       }
      ]
     },
     {
      "page": 9,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-9 Edition 6.2 :\n2016-04\n- IEC 60335-2-9 : 2019 Edition\n7.0 : 2019-05\n- EN 60335-2-9 : 2003\n- EN 60335-2-9 : 2003/A1 : 2004\n- EN 60335-2-9 : 2003/A2 : 2006\n- EN 60335-2-9 : 2003/A12 : 2007\n- EN 60335-2-9 : 2003/A13 : 2010\n- EN 60335-2-9 : 2003/A13 :\n2010/AC : 2011\n- EN 60335-2-9 : 2003/A13 :\n2010/AC : 2012\n- EN IEC 60335-2-9 : 2023\n- EN IEC 60335-2-9 : 2023/A11 :\n2023",
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1043-2564\n(TIS 1043-2564 (2021))",
      "standards": [
       {
-       "raw": "IEC 60335-2-9 Edition 6.2 :\n2016-04 | IEC 60335-2-9 : 2019 Edition\n7.0 : 2019-05",
-       "key": "IEC 60335-2-9",
-       "family": "IEC 60335",
+       "raw": "มอก. 1043-2564 | TIS 1043-2564 (2021)",
+       "key": "TIS 1043",
+       "family": "TIS 1043",
        "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-9 : 2003 | EN 60335-2-9 : 2003/A1 : 2004 | EN 60335-2-9 : 2003/A2 : 2006 | EN 60335-2-9 : 2003/A12 : 2007 | EN 60335-2-9 : 2003/A13 : 2010 | EN 60335-2-9 : 2003/A13 :\n2010",
-       "key": "EN 60335-2-9",
-       "family": "EN 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN IEC 60335-2-9 : 2023 | EN IEC 60335-2-9 : 2023/A11 :\n2023",
-       "key": "EN IEC 60335-2-9",
-       "family": "EN IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-9"
-       ]
       }
      ]
     },
     {
      "page": 9,
-     "parameter": "- ทุกรายการทดสอบ\nยกเว้น ภาคผนวก ขข เฉพาะข้อ\n21.201\n(Full Test\nexcept Annex BB only 21.201)",
-     "method": "- มอก. 1389-2559\n(TIS 1389-2559 (2016))",
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 3332-2564\n(TIS 3332-2564 (2021))",
      "standards": [
       {
-       "raw": "มอก. 1389-2559 | TIS 1389-2559 (2016)",
-       "key": "TIS 1389",
-       "family": "TIS 1389",
+       "raw": "มอก. 3332-2564 | TIS 3332-2564 (2021)",
+       "key": "TIS 3332",
+       "family": "TIS 3332",
        "role": "หลัก"
       }
      ]
     },
     {
-     "page": 10,
-     "parameter": "- Full Test\nexcept Annex BB only 21.201",
-     "method": "- IEC 60335-2-11 Edition 7.0 2008-07\n- IEC 60335-2-11 Edition 7.0\n2012-10 Amendment 1\n- IEC 60335-2-11 Edition 7.0\n2015-11 Amendment 2\n- IEC 60335-2-11 Edition 8.0 :\n2019-04\n- IEC 60335-2-11 Edition 9.0 :\n2024-01\n- EN 60335-2-11 : 2022\n- EN 60335-2-11 : 2022/A11 :\n2022",
+     "page": 9,
+     "parameter": "− Deflection test\n− Operating force test\n− Air infiltration test\n− Water penetration resistance\ntest\n− Ultimate strength test",
+     "method": "− AS 4420:2016 + A1:2019",
      "standards": [
       {
-       "raw": "IEC 60335-2-11 Edition 7.0 2008-07 | IEC 60335-2-11 Edition 7.0\n2012-10 | IEC 60335-2-11 Edition 7.0\n2015-11 | IEC 60335-2-11 Edition 8.0 :\n2019-04 | IEC 60335-2-11 Edition 9.0 :\n2024-01",
-       "key": "IEC 60335-2-11",
-       "family": "IEC 60335",
+       "raw": "AS 4420:2016 + A1:2019",
+       "key": "AS 4420",
+       "family": "AS 4420",
        "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-11 : 2022 | EN 60335-2-11 : 2022/A11 :\n2022",
-       "key": "EN 60335-2-11",
-       "family": "EN 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 10,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 1509-2547\n(TIS 1509-2547 (2004))",
-     "standards": [
-      {
-       "raw": "มอก. 1509-2547 | TIS 1509-2547 (2004)",
-       "key": "TIS 1509",
-       "family": "TIS 1509",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 10,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 60335 เล่ม 2(13)-2564\n(TIS 60335 Part 2(13)-2564 (2021))",
-     "standards": [
-      {
-       "raw": "มอก. 60335 เล่ม 2(13)-2564 | TIS 60335 Part 2(13)-2564 (2021)",
-       "key": "TIS 60335-2(13)",
-       "family": "TIS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 11,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-13 Fifth edition :\n2002-10\n- IEC 60335-2-13 : 2002/\nAmendment 1 : 2004-04\n- IEC 60335-2-13 : 2002/\nAmendment 2 : 2008-01\n- IEC 60335-2-13 Edition 6.0 :\n2009-12\n- IEC 60335-2-13 Edition 6.1 :\n2016-04\n- IEC 60335-2-13 Edition 7.0 :\n2021-12\n- EN 60335-2-13 : 2010\n- EN 60335-2-13 : 2010/A11 :\n2012\n- EN 60335-2-13 : 2010/A1 : 2019",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-13 | IEC 60335-2-13 : 2002 | IEC 60335-2-13 Edition 6.0 :\n2009-12 | IEC 60335-2-13 Edition 6.1 :\n2016-04 | IEC 60335-2-13 Edition 7.0 :\n2021-12",
-       "key": "IEC 60335-2-13",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-13 : 2010 | EN 60335-2-13 : 2010/A11 :\n2012 | EN 60335-2-13 : 2010/A1 : 2019",
-       "key": "EN 60335-2-13",
-       "family": "EN 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 11,
-     "parameter": "- ทุกรายการทดสอบ\nยกเว้น ข้อ 25.7\n(Full test\nexcept clause 25.7)",
-     "method": "- มอก. 1515-2550\n(TIS 1515-2550 (2007))\n- มอก. 60335 เล่ม 2(14)-2565\n(TIS 60335 Part 2(14)-2565 (2022))",
-     "standards": [
-      {
-       "raw": "มอก. 1515-2550 | TIS 1515-2550 (2007)",
-       "key": "TIS 1515",
-       "family": "TIS 1515",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 60335 เล่ม 2(14)-2565 | TIS 60335 Part 2(14)-2565 (2022)",
-       "key": "TIS 60335-2(14)",
-       "family": "TIS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 12,
-     "parameter": "- Full test\nexcept clause 25.7",
-     "method": "- IEC 60335-2-14 Fourth edition :\n2002-10\n- IEC 60335-2-14 Fifth edition :\n2006-04\n- IEC 60335-2-14 Edition 5.0\nAmendment 1 : 2008-07\n- IEC 60335-2-14 Edition 5.2 :\n2012-11\n- IEC 60335-2-14 Edition 6.0 :\n2016-06\n- IEC 60335-2-14 Edition 6.1 :\n2019-03\n- IEC 60335-2-14 Edition 7.0 :\n2025-02\n- EN 60335-2-14 : 2006+A1 :\n2008+A11 : 2012+A11 :\n2012/AC : 2016+A12 : 2016\n- EN IEC 60335-2-14 : 2023\n- EN IEC 60335-2-14 : 2023/A11 :\n2023\n- EN IEC 60335-2-14 : 2023/A1 :\n2023\n- MS IEC 60335-2-14 : 2014",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-14 | IEC 60335-2-14 Edition 5.0 | IEC 60335-2-14 Edition 5.2 :\n2012-11 | IEC 60335-2-14 Edition 6.0 :\n2016-06 | IEC 60335-2-14 Edition 6.1 :\n2019-03 | IEC 60335-2-14 Edition 7.0 :\n2025-02",
-       "key": "IEC 60335-2-14",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-14 : 2006+A1 :\n2008+A11 : 2012+A11 :\n2012",
-       "key": "EN 60335-2-14",
-       "family": "EN 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN IEC 60335-2-14 : 2023 | EN IEC 60335-2-14 : 2023/A11 :\n2023 | EN IEC 60335-2-14 : 2023/A1 :\n2023",
-       "key": "EN IEC 60335-2-14",
-       "family": "EN IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-14"
-       ]
-      },
-      {
-       "raw": "MS IEC 60335-2-14 : 2014",
-       "key": "MS IEC 60335-2-14",
-       "family": "IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-14"
-       ]
-      }
-     ]
-    },
-    {
-     "page": 13,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 1039-2547\n(TIS 1039-2547 (2004))",
-     "standards": [
-      {
-       "raw": "มอก. 1039-2547 | TIS 1039-2547 (2004)",
-       "key": "TIS 1039",
-       "family": "TIS 1039",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 13,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 2062-2558\n(TIS 2062-2558 (2015))",
-     "standards": [
-      {
-       "raw": "มอก. 2062-2558 | TIS 2062-2558 (2015)",
-       "key": "TIS 2062",
-       "family": "TIS 2062",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 13,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 2439-2559\n(TIS 2439-2559 (2016))\n- มอก. 60335 เล่ม 2(15)-2567\n(TIS 60335 Part 2(15)-2567 (2024))",
-     "standards": [
-      {
-       "raw": "มอก. 2439-2559 | TIS 2439-2559 (2016)",
-       "key": "TIS 2439",
-       "family": "TIS 2439",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 60335 เล่ม 2(15)-2567 | TIS 60335 Part 2(15)-2567 (2024)",
-       "key": "TIS 60335-2(15)",
-       "family": "TIS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 13,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-15 Fourth edition\n1995-11\n- IEC 60335-2-15 : 1995\nAmendment 1 : 1999-05\n- IEC 60335-2-15 : 1995\nAmendment 2 : 2000-07\n- IEC 60335-2-15 Fifth edition\n2002-07\n- IEC 60335-2-15 Edition 5.1 :\n2005-10\n- IEC 60335-2-15 Edition 5.2 :\n2008-09\n- IEC 60335-2-15 Edition 6.0 :\n2012-11",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-15 | IEC 60335-2-15 : 1995 | IEC 60335-2-15 Edition 5.1 :\n2005-10 | IEC 60335-2-15 Edition 5.2 :\n2008-09 | IEC 60335-2-15 Edition 6.0 :\n2012-11",
-       "key": "IEC 60335-2-15",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 14,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-15 Edition 6.1 :\n2016-04\n- IEC 60335-2-15 Edition 6.2 :\n2018-11\n- IEC 60335-2-15 Edition 7.0 :\n2024-11\n- EN 60335-2-15 : 2002 Incorporation\nof Amendment A1 : 2005\n- EN 60335-2-15 : 2002/A2 : 2008\n- EN 60335-2-15 : 2016\n- EN 60335-2-15 : 2016/A11 : 2018\n- EN 60335-2-15 : 2016/A12 : 2021\n- EN 60335-2-15 : 2016/A1 : 2021\n- EN 60335-2-15 : 2016/A2 : 2021\n- MS IEC 60335-2-15 : 2017\n- AS/NZS 60335.2.15 : 2019",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-15 Edition 6.1 :\n2016-04 | IEC 60335-2-15 Edition 6.2 :\n2018-11 | IEC 60335-2-15 Edition 7.0 :\n2024-11",
-       "key": "IEC 60335-2-15",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-15 : 2002 | EN 60335-2-15 : 2002/A2 : 2008 | EN 60335-2-15 : 2016 | EN 60335-2-15 : 2016/A11 : 2018 | EN 60335-2-15 : 2016/A12 : 2021 | EN 60335-2-15 : 2016/A1 : 2021 | EN 60335-2-15 : 2016/A2 : 2021",
-       "key": "EN 60335-2-15",
-       "family": "EN 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "MS IEC 60335-2-15 : 2017",
-       "key": "MS IEC 60335-2-15",
-       "family": "IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-15"
-       ]
-      },
-      {
-       "raw": "AS/NZS 60335.2.15 : 2019",
-       "key": "AS/NZS 60335.2.15",
-       "family": "AS/NZS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 14,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 60335 เล่ม 2(21)-2565\n(TIS 60335 Part 2(21)-2565 (2022))",
-     "standards": [
-      {
-       "raw": "มอก. 60335 เล่ม 2(21)-2565 | TIS 60335 Part 2(21)-2565 (2022)",
-       "key": "TIS 60335-2(21)",
-       "family": "TIS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 14,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-21 Fifth edition :\n2002-07\n- IEC 60335-2-21 Edition 5.1 :\n2004-11\n- IEC 60335-2-21 Edition 5.0\nAmendment 2 : 2008-09",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-21 | IEC 60335-2-21 Edition 5.1 :\n2004-11 | IEC 60335-2-21 Edition 5.0",
-       "key": "IEC 60335-2-21",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 15,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-21 Edition 6.0 :\n2012-11\n- IEC 60335-2-21 Edition 6.0 :\n2018-08 Amendment 1\n- IEC 60335-2-21 Edition 7.0 :\n2022-10\n- EN 60335-2-21 : 2003\n- EN 60335-2-21 : 2003/A1 : 2005\n- EN 60335-2-21 : 2003/A2 : 2008\n- EN 60335-2-21 : 2003/AC : 2007\n- EN 60335-2-21 : 2003/AC : 2010\n- EN 60335-2-21 : 2021\n- EN 60335-2-21 : 2021/A1 : 2021\n- MS 1597-2-21 : 2015\n- MS 1597-2-21 : 2019",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-21 Edition 6.0 :\n2012-11 | IEC 60335-2-21 Edition 6.0 :\n2018-08 | IEC 60335-2-21 Edition 7.0 :\n2022-10",
-       "key": "IEC 60335-2-21",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-21 : 2003 | EN 60335-2-21 : 2003/A1 : 2005 | EN 60335-2-21 : 2003/A2 : 2008 | EN 60335-2-21 : 2021 | EN 60335-2-21 : 2021/A1 : 2021",
-       "key": "EN 60335-2-21",
-       "family": "EN 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "MS 1597-2-21 : 2015 | MS 1597-2-21 : 2019",
-       "key": "MS 1597-2-21",
-       "family": "MS 1597",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 15,
-     "parameter": "- Full test",
-     "method": "- EN 50440 : 2015\n- EN 50440 : 2015/A1 : 2020",
-     "standards": [
-      {
-       "raw": "EN 50440 : 2015 | EN 50440 : 2015/A1 : 2020",
-       "key": "EN 50440",
-       "family": "EN 50440",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 15,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 1985-2549\n(TIS 1985-2549 (2006))",
-     "standards": [
-      {
-       "raw": "มอก. 1985-2549 | TIS 1985-2549 (2006)",
-       "key": "TIS 1985",
-       "family": "TIS 1985",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 16,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 60335 เล่ม 2(23)-2564\n(TIS 60335 Part 2(23)-2564 (2021))",
-     "standards": [
-      {
-       "raw": "มอก. 60335 เล่ม 2(23)-2564 | TIS 60335 Part 2(23)-2564 (2021)",
-       "key": "TIS 60335-2(23)",
-       "family": "TIS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 16,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-23 Fourth edition\n1996-02\n- IEC 60335-2-23 : 1996\nAmendment 1 : 2000-02\n- IEC 60335-2-23 Fifth edition\n2003-01\n- IEC 60335-2-23 Edition 5.0\nAmendment 1 : 2008-01\n- IEC 60335-2-23 Edition 5.0\nAmendment 2 : 2012-01\n- IEC 60335-2-23 Edition 6.0 : 2016-06\n- IEC 60335-2-23 Edition 6.1 : 2019-03\n- EN 60335-2-23 : 2003\n- EN 60335-2-23 : 2003/A11 :\n2010/AC : 2012\n- EN 60335-2-23 : 2003/A11 : 2010\n- EN 60335-2-23 : 2003/A1 : 2008\n- EN 60335-2-23 : 2003/A2 : 2015\n- EN IEC 60335-2-23 : 2023\n- EN IEC 60335-2-23 : 2023/A11 :\n2023\n- EN IEC 60335-2-23 : 2023/A1 :\n2023",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-23 | IEC 60335-2-23 : 1996 | IEC 60335-2-23 Edition 5.0 | IEC 60335-2-23 Edition 6.0 : 2016-06 | IEC 60335-2-23 Edition 6.1 : 2019-03",
-       "key": "IEC 60335-2-23",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-23 : 2003 | EN 60335-2-23 : 2003/A11 :\n2010 | EN 60335-2-23 : 2003/A11 : 2010 | EN 60335-2-23 : 2003/A1 : 2008 | EN 60335-2-23 : 2003/A2 : 2015",
-       "key": "EN 60335-2-23",
-       "family": "EN 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN IEC 60335-2-23 : 2023 | EN IEC 60335-2-23 : 2023/A11 :\n2023 | EN IEC 60335-2-23 : 2023/A1 :\n2023",
-       "key": "EN IEC 60335-2-23",
-       "family": "EN IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-23"
-       ]
-      }
-     ]
-    },
-    {
-     "page": 17,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 2214-2561\n(TIS 2214-2561 (2018))",
-     "standards": [
-      {
-       "raw": "มอก. 2214-2561 | TIS 2214-2561 (2018)",
-       "key": "TIS 2214",
-       "family": "TIS 2214",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 17,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-24 Fifth edition\n2000-07\n- IEC 60335-2-24 Sixth edition\n2002-10\n- IEC 60335-2-24 : 2002\nAmendment 1 : 2005-02\n- IEC 60335-2-24 Edition 6.2 : 2007-03\n- IEC 60335-2-24 Edition 7.0 : 2010-02\n- IEC 60335-2-24 Edition 7.0\nAmendment 1 : 2012-05\n- IEC 60335-2-24 Edition 7.0\n2017-04 Amendment 2\n- IEC 60335-2-24 Edition 8.0 : 2020-09\n- EN 60335-2-24 : 2003\nIncorporation of Amendment\nA11 : 2004, Amendment A1 : 2005\n- EN 60335-2-24 : 2010+A11 :\n2014+A1 : 2019+A2 : 2019\n- EN 60335-2-24 : 2010+A1 :\n2019+A2 : 2019+A11 : 2020",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-24 | IEC 60335-2-24 : 2002 | IEC 60335-2-24 Edition 6.2 : 2007-03 | IEC 60335-2-24 Edition 7.0 : 2010-02 | IEC 60335-2-24 Edition 7.0\n2017-04 | IEC 60335-2-24 Edition 8.0 : 2020-09",
-       "key": "IEC 60335-2-24",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-24 : 2003 | EN 60335-2-24 : 2010+A11 :\n2014+A1 : 2019+A2 : 2019 | EN 60335-2-24 : 2010+A1 :\n2019+A2 : 2019+A11 : 2020",
-       "key": "EN 60335-2-24",
-       "family": "EN 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 18,
-     "parameter": "- Full test",
-     "method": "- EN IEC 60335-2-24 : 2022\n- EN IEC 60335-2-24 : 2022/A11 :\n2022\n- AS/NZS 60335.2.24 : 2010\nIncorporating Amendment No.1\nand 2\n- AS/NZS 60335.2.24 : 2021\n- AS/NZS 60335.2.24 : 2021\nAmd 1 : 2022\n- GSO IEC 60335-2-24 : 2014\n- GSO IEC 60335-2-24 : 2024",
-     "standards": [
-      {
-       "raw": "EN IEC 60335-2-24 : 2022 | EN IEC 60335-2-24 : 2022/A11 :\n2022",
-       "key": "EN IEC 60335-2-24",
-       "family": "EN IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-24"
-       ]
-      },
-      {
-       "raw": "AS/NZS 60335.2.24 : 2010 | AS/NZS 60335.2.24 : 2021",
-       "key": "AS/NZS 60335.2.24",
-       "family": "AS/NZS 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "GSO IEC 60335-2-24 : 2014 | GSO IEC 60335-2-24 : 2024",
-       "key": "GSO IEC 60335-2-24",
-       "family": "IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-24"
-       ]
-      }
-     ]
-    },
-    {
-     "page": 18,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก.2186-2561\n(TIS 2186-2561 (2018))\n- ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้า เบอร์ 5 ตู้เย็น EGAT REF\nED.4/11-2023\n(EGAT’s Energy efficiency label No.5\nprogram, Refrigerators EGAT REF ED.4/11-\n2023)",
-     "standards": [
-      {
-       "raw": "มอก.2186-2561 | TIS 2186-2561 (2018)",
-       "key": "TIS 2186",
-       "family": "TIS 2186",
-       "role": "หลัก"
-      }
-     ],
-     "flags": [
-      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
-     ],
-     "unparsed": [
-      {
-       "text": "ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้า เบอร์ 5 ตู้เย็น EGAT REF\nED.4/11-2023\n(EGAT’s Energy efficiency label No.5\nprogram, Refrigerators EGAT REF ED.4/11-\n2023)",
-       "kind": "unknown_code"
-      }
-     ]
-    },
-    {
-     "page": 18,
-     "parameter": "- การวัดมิติเชิงเส้น ปริมาตร และพื้นที่\n(Linear dimension, volume and space)\n- การทดสอบพลังงานที่ใช้\n(Energy consumption)\n- ภาวะการทำงานของตู้เย็น\n(Operating condition of refrigerator)",
-     "method": "- มอก. 455 เล่ม 1-2560\n(TIS 455 Part 1-2560 (2017))\n- มอก. 455 เล่ม 2-2560\n(TIS 455 Part 2-2560 (2017))\n- มอก. 455 เล่ม 3-2560\n(TIS 455 Part 3-2560 (2017))",
-     "standards": [
-      {
-       "raw": "มอก. 455 เล่ม 1-2560 | TIS 455 Part 1-2560 (2017)",
-       "key": "TIS 455-1",
-       "family": "TIS 455",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 455 เล่ม 2-2560 | TIS 455 Part 2-2560 (2017)",
-       "key": "TIS 455-2",
-       "family": "TIS 455",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 455 เล่ม 3-2560 | TIS 455 Part 3-2560 (2017)",
-       "key": "TIS 455-3",
-       "family": "TIS 455",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 19,
-     "parameter": "- Energy consumption and volume",
-     "method": "- IEC 62552-1 Edition 1.0 : 2015-02\n- IEC 62552-1 Edition 1.0 : 2020-11\nAmendment 1\n- IEC 62552-2 Edition 1.0 : 2015-02\n- IEC 62552-2 Edition 1.0 : 2020-11\nAmendment 1\n- IEC 62552-3 Edition 1.0 : 2015-02\n- IEC 62552-3 Edition 1.0 : 2020-11\nAmendment 1\n- IEC 62552 Edition 1.0 : 2007-12\n- IEC 62552 : 2007/COR 1 : 2008\n- EN 62552 : 2013\n- EN 62552-1 : 2020\n- EN 62552-2 : 2020\n- EN 62552-3 : 2020\n- ISO 15502 : 2005\n- ISO 15502 : 2005/COR : 2007\n- SASO IEC 62552-1 : 2015\n- SASO IEC 62552-2 : 2015\n- SASO IEC 62552-3 : 2015\n- MS IEC 62552-1 : 2016\n- MS IEC 62552-2 : 2016\n- MS IEC 62552-3 : 2016\n- AS/NZS IEC 62552.1 : 2018\n- AS/NZS IEC 62552.1 : 2018/\nAmd 1 : 2023\n- AS/NZS IEC 62552.2 : 2018",
-     "standards": [
-      {
-       "raw": "IEC 62552-1 Edition 1.0 : 2015-02 | IEC 62552-1 Edition 1.0 : 2020-11",
-       "key": "IEC 62552-1",
-       "family": "IEC 62552",
-       "role": "หลัก"
-      },
-      {
-       "raw": "IEC 62552-2 Edition 1.0 : 2015-02 | IEC 62552-2 Edition 1.0 : 2020-11",
-       "key": "IEC 62552-2",
-       "family": "IEC 62552",
-       "role": "หลัก"
-      },
-      {
-       "raw": "IEC 62552-3 Edition 1.0 : 2015-02 | IEC 62552-3 Edition 1.0 : 2020-11",
-       "key": "IEC 62552-3",
-       "family": "IEC 62552",
-       "role": "หลัก"
-      },
-      {
-       "raw": "IEC 62552 Edition 1.0 : 2007-12 | IEC 62552 : 2007/COR 1 : 2008",
-       "key": "IEC 62552",
-       "family": "IEC 62552",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 62552 : 2013",
-       "key": "EN 62552",
-       "family": "EN 62552",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 62552-1 : 2020",
-       "key": "EN 62552-1",
-       "family": "EN 62552",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 62552-2 : 2020",
-       "key": "EN 62552-2",
-       "family": "EN 62552",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 62552-3 : 2020",
-       "key": "EN 62552-3",
-       "family": "EN 62552",
-       "role": "หลัก"
-      },
-      {
-       "raw": "ISO 15502 : 2005",
-       "key": "ISO 15502",
-       "family": "ISO 15502",
-       "role": "หลัก"
-      },
-      {
-       "raw": "SASO IEC 62552-1 : 2015",
-       "key": "SASO IEC 62552-1",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552-1"
-       ]
-      },
-      {
-       "raw": "SASO IEC 62552-2 : 2015",
-       "key": "SASO IEC 62552-2",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552-2"
-       ]
-      },
-      {
-       "raw": "SASO IEC 62552-3 : 2015",
-       "key": "SASO IEC 62552-3",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552-3"
-       ]
-      },
-      {
-       "raw": "MS IEC 62552-1 : 2016",
-       "key": "MS IEC 62552-1",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552-1"
-       ]
-      },
-      {
-       "raw": "MS IEC 62552-2 : 2016",
-       "key": "MS IEC 62552-2",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552-2"
-       ]
-      },
-      {
-       "raw": "MS IEC 62552-3 : 2016",
-       "key": "MS IEC 62552-3",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552-3"
-       ]
-      },
-      {
-       "raw": "AS/NZS IEC 62552.1 : 2018 | AS/NZS IEC 62552.1 : 2018/\nAmd 1 : 2023",
-       "key": "AS/NZS IEC 62552.1",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552.1"
-       ]
-      },
-      {
-       "raw": "AS/NZS IEC 62552.2 : 2018",
-       "key": "AS/NZS IEC 62552.2",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552.2"
-       ]
-      }
-     ]
-    },
-    {
-     "page": 20,
-     "parameter": "- Energy consumption and volume",
-     "method": "- AS/NZS IEC 62552.2 : 2018/\nAmd 1 : 2023\n- AS/NZS IEC 62552.3 : 2018\n- AS/NZS IEC 62552.3 : 2018/\nAmd 1 : 2023\n- GSO IEC 62552-1 : 2016\n- GSO IEC 62552-2 : 2016\n- GSO IEC 62552-3 : 2016\n- PNS IEC 62552-1 : 2016\n- PNS IEC 62552-2 : 2016\n- PNS IEC 62552-3 : 2016",
-     "standards": [
-      {
-       "raw": "AS/NZS IEC 62552.2 : 2018/\nAmd 1 : 2023",
-       "key": "AS/NZS IEC 62552.2",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552.2"
-       ]
-      },
-      {
-       "raw": "AS/NZS IEC 62552.3 : 2018 | AS/NZS IEC 62552.3 : 2018/\nAmd 1 : 2023",
-       "key": "AS/NZS IEC 62552.3",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552.3"
-       ]
-      },
-      {
-       "raw": "GSO IEC 62552-1 : 2016",
-       "key": "GSO IEC 62552-1",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552-1"
-       ]
-      },
-      {
-       "raw": "GSO IEC 62552-2 : 2016",
-       "key": "GSO IEC 62552-2",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552-2"
-       ]
-      },
-      {
-       "raw": "GSO IEC 62552-3 : 2016",
-       "key": "GSO IEC 62552-3",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552-3"
-       ]
-      },
-      {
-       "raw": "PNS IEC 62552-1 : 2016",
-       "key": "PNS IEC 62552-1",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552-1"
-       ]
-      },
-      {
-       "raw": "PNS IEC 62552-2 : 2016",
-       "key": "PNS IEC 62552-2",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552-2"
-       ]
-      },
-      {
-       "raw": "PNS IEC 62552-3 : 2016",
-       "key": "PNS IEC 62552-3",
-       "family": "IEC 62552",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 62552-3"
-       ]
-      }
-     ]
-    },
-    {
-     "page": 20,
-     "parameter": "- Energy performance, testing and\nlabelling requirements",
-     "method": "- SASO 2664 : 2013\n- SASO 2892 : 2018/AMD1 : 2018",
-     "standards": [
-      {
-       "raw": "SASO 2664 : 2013",
-       "key": "SASO 2664",
-       "family": "SASO 2664",
-       "role": "หลัก"
-      },
-      {
-       "raw": "SASO 2892 : 2018/AMD1 : 2018",
-       "key": "SASO 2892",
-       "family": "SASO 2892",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 20,
-     "parameter": "- Energy labelling and minimum\nenergy performance standard\nrequirements\n- Labelling- Energy efficiency label",
-     "method": "- AS/NZS 4474.2 : 2009 and\nAmendment 1 : 2011\n- AS/NZS 4474.2/A2/2014-01-17\n- UAE.S 5010-3 : 2013",
-     "standards": [
-      {
-       "raw": "AS/NZS 4474.2 : 2009 | AS/NZS 4474.2/A2",
-       "key": "AS/NZS 4474.2",
-       "family": "AS/NZS 4474",
-       "role": "หลัก"
-      },
-      {
-       "raw": "UAE.S 5010-3 : 2013",
-       "key": "UAE.S 5010-3",
-       "family": "UAE.S 5010",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 21,
-     "parameter": "- Full test\nexcept clause 19.108\n- Full test\nexcept cab heaters testing",
-     "method": "- IEC 60335-2-30 Edition 5.0 : 2009-11\n- EN 60335-2-30 : 2009\n- EN 60335-2-30 : 2009/A11 : 2012\n- EN 60335-2-30 : 2009/AC : 2010\n- EN 60335-2-30 : 2009/AC : 2014\n- IEC 60335-2-30 Edition 5.0\n2016-11 Amendment 1\n- IEC 60335-2-30 Edition 5.2 :\n2021-03\n- EN 60335-2-30 : 2009/A1 : 2020\n- EN 60335-2-30 : 2009/A12 : 2020\n- EN 60335-2-30 : 2009/A2 : 2022\n- EN 60335-2-30 : 2009/A13 : 2022",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-30 Edition 5.0 : 2009-11 | IEC 60335-2-30 Edition 5.0\n2016-11 | IEC 60335-2-30 Edition 5.2 :\n2021-03",
-       "key": "IEC 60335-2-30",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-30 : 2009 | EN 60335-2-30 : 2009/A11 : 2012 | EN 60335-2-30 : 2009/A1 : 2020 | EN 60335-2-30 : 2009/A12 : 2020 | EN 60335-2-30 : 2009/A2 : 2022 | EN 60335-2-30 : 2009/A13 : 2022",
-       "key": "EN 60335-2-30",
-       "family": "EN 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 21,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 60335 เล่ม 2(32)-2564\n(TIS 60335 Part 2(32)-2564 (2021))",
-     "standards": [
-      {
-       "raw": "มอก. 60335 เล่ม 2(32)-2564 | TIS 60335 Part 2(32)-2564 (2021)",
-       "key": "TIS 60335-2(32)",
-       "family": "TIS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 21,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-32 Edition 5.0 :\n2019\n- EN IEC 60335-2-32 : 2021",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-32 Edition 5.0 :\n2019",
-       "key": "IEC 60335-2-32",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN IEC 60335-2-32 : 2021",
-       "key": "EN IEC 60335-2-32",
-       "family": "EN IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-32"
-       ]
-      }
-     ]
-    },
-    {
-     "page": 22,
-     "parameter": "- ทุกรายการทดสอบ ยกเว้น\n• ภาคผนวก กก\n• ข้อ 22.7 เฉพาะการทดสอบตัวถัง\nด้านความดันสูงต่ำสุดสำหรับสารทำ\nความเย็น R-744\n(Full test except\n• Annex AA\n• Clause 22.7 only for minimum high side\ntest pressure for R-744)",
-     "method": "- มอก. 812-2558\n(TIS 812-2558 (2015))",
-     "standards": [
-      {
-       "raw": "มอก. 812-2558 | TIS 812-2558 (2015)",
-       "key": "TIS 812",
-       "family": "TIS 812",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 22,
-     "parameter": "- Full test\nexcept Annex AA\n- Full test except\n• Annex AA\n• Clause 22.7 only for minimum\nhigh side test pressure for R-744",
-     "method": "- IEC 60335-2-34 Fourth edition\n2002-10\n- IEC 60335-2-34 : 2002\nAmendment 1 : 2004-12\n- EN 60335-2-34 : 2002\nIncorporation of Amendment\nA11 : 2004 and Amendment\nA1 : 2005\n- IEC 60335-2-34 Edition 4.0 :\n2008-10 Amendment 2\n- IEC 60335-2-34 Edition 5.0 :\n2012-05\n- EN 60335-2-34 : 2002/A2 : 2009\n- EN 60335-2-34 : 2013",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-34 | IEC 60335-2-34 : 2002 | IEC 60335-2-34 Edition 4.0 :\n2008-10 | IEC 60335-2-34 Edition 5.0 :\n2012-05",
-       "key": "IEC 60335-2-34",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-34 : 2002 | EN 60335-2-34 : 2002/A2 : 2009 | EN 60335-2-34 : 2013",
-       "key": "EN 60335-2-34",
-       "family": "EN 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 23,
-     "parameter": "- Full test except\n• Annex AA\n• Clause 22.7 only for minimum\nhigh side test pressure for R-744\n• Annex DD",
-     "method": "- IEC 60335-2-34 Edition 5.0\n2015-05 Amendment 1\n- IEC 60335-2-34 Edition 5.0\n2016-11 Amendment 2\n- IEC 60335-2-34 Edition 6.0 :\n2021-03\n- IEC 60335-2-34 Edition 7.0 :\n2024-11\n- EN IEC 60335-2-34 : 2023\n- EN IEC 60335-2-34 : 2023/A11 :\n2023",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-34 Edition 5.0\n2015-05 | IEC 60335-2-34 Edition 5.0\n2016-11 | IEC 60335-2-34 Edition 6.0 :\n2021-03 | IEC 60335-2-34 Edition 7.0 :\n2024-11",
-       "key": "IEC 60335-2-34",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN IEC 60335-2-34 : 2023 | EN IEC 60335-2-34 : 2023/A11 :\n2023",
-       "key": "EN IEC 60335-2-34",
-       "family": "EN IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-34"
-       ]
-      }
-     ]
-    },
-    {
-     "page": 23,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 1693-2547\n(TIS 1693-2547 (2004))\n- มอก. 60335 เล่ม 2(35)-2567\n(TIS 60335 Part 2(35)-2567 (2024))",
-     "standards": [
-      {
-       "raw": "มอก. 1693-2547 | TIS 1693-2547 (2004)",
-       "key": "TIS 1693",
-       "family": "TIS 1693",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 60335 เล่ม 2(35)-2567 | TIS 60335 Part 2(35)-2567 (2024)",
-       "key": "TIS 60335-2(35)",
-       "family": "TIS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 23,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-35 Third edition\n1997-12\n- IEC 60335-2-35 1997\nAmendment 1 : 1999-11\n- IEC 60335-2-35 Fourth edition\n2002-10",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-35 | IEC 60335-2-35 1997",
-       "key": "IEC 60335-2-35",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 24,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-35 : 2002\nAmendment 1 : 2006-10\n- IEC 60335-2-35 Edition 4.0\nAmendment 2 : 2009-12\n- IEC 60335-2-35 Edition 5.0 : 2012-11\n- IEC 60335-2-35 Edition 5.0\n2016-11 Amendment 1\n- IEC 60335-2-35 Edition 5.2 :\n2020-06\n- MS 1597-2-35: 2019\n- EN 60335-2-35 : 2002\n- EN 60335-2-35 : 2002/A1 : 2007\n- EN 60335-2-35 : 2016\n- EN 60335-2-35 : 2016/A1 : 2019\n- EN 60335-2-35 : 2016/A2 : 2021\n- SS 146 Part 2-5 : 2007",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-35 : 2002 | IEC 60335-2-35 Edition 4.0 | IEC 60335-2-35 Edition 5.0 : 2012-11 | IEC 60335-2-35 Edition 5.0\n2016-11 | IEC 60335-2-35 Edition 5.2 :\n2020-06",
-       "key": "IEC 60335-2-35",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "MS 1597-2-35: 2019",
-       "key": "MS 1597-2-35",
-       "family": "MS 1597",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-35 : 2002 | EN 60335-2-35 : 2002/A1 : 2007 | EN 60335-2-35 : 2016 | EN 60335-2-35 : 2016/A1 : 2019 | EN 60335-2-35 : 2016/A2 : 2021",
-       "key": "EN 60335-2-35",
-       "family": "EN 60335",
-       "role": "หลัก"
-      }
-     ],
-     "flags": [
-      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
-     ],
-     "unparsed": [
-      {
-       "text": "SS 146 Part 2-5 : 2007",
-       "kind": "unknown_code"
-      }
-     ]
-    },
-    {
-     "page": 24,
-     "parameter": "- Full test",
-     "method": "- SS 646 : 2019",
-     "standards": [
-      {
-       "raw": "SS 646 : 2019",
-       "key": "SS 646",
-       "family": "SS 646",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 24,
-     "parameter": "- Full test",
-     "method": "- EN 50193-1 : 2016\n- EN 50193-1 : 2016/A1 : 2020\n- EN 50193-2-1 : 2016\n- EN 50193-2-1 : 2016/A1 : 2020\n- EN 50193-2-2 : 2016\n- EN 50193-2-2 : 2016/A1 : 2020",
-     "standards": [
-      {
-       "raw": "EN 50193-1 : 2016 | EN 50193-1 : 2016/A1 : 2020",
-       "key": "EN 50193-1",
-       "family": "EN 50193",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 50193-2-1 : 2016 | EN 50193-2-1 : 2016/A1 : 2020",
-       "key": "EN 50193-2-1",
-       "family": "EN 50193",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 50193-2-2 : 2016 | EN 50193-2-2 : 2016/A1 : 2020",
-       "key": "EN 50193-2-2",
-       "family": "EN 50193",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 25,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 60335 เล่ม 2(39)-2564\n(TIS 60335 Part 2(39)-2564 (2021))",
-     "standards": [
-      {
-       "raw": "มอก. 60335 เล่ม 2(39)-2564 | TIS 60335 Part 2(39)-2564 (2021)",
-       "key": "TIS 60335-2(39)",
-       "family": "TIS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 25,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-39 : 2017\n- EN 60335-2-39 : 2003\n- EN 60335-2-39 : 2003/A1 : 2004\n- EN 60335-2-39 : 2003/\ncorrigendum : 2007\n- EN 60335-2-39 : 2003/A2 : 2008",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-39 : 2017",
-       "key": "IEC 60335-2-39",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-39 : 2003 | EN 60335-2-39 : 2003/A1 : 2004 | EN 60335-2-39 : 2003/A2 : 2008",
-       "key": "EN 60335-2-39",
-       "family": "EN 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 25,
-     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 21.2 (เฉพาะส่วนเพิ่ม)\n(Full test\nexcept clause 21.2 (addition))",
-     "method": "- มอก. 1529-2561\n(TIS 1529-2561 (2018))",
-     "standards": [
-      {
-       "raw": "มอก. 1529-2561 | TIS 1529-2561 (2018)",
-       "key": "TIS 1529",
-       "family": "TIS 1529",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 25,
-     "parameter": "- Full test\nexcept clause 22.108",
-     "method": "- IEC 60335-2-40 Third edition\n1995-04 with Amendment 1 :\n2000-02\n- IEC 60335-2-40 Fourth edition\n2002-12\n- IEC 60335-2-40 : 2002\nAmendment 1 : 2005-03\n- IEC 60335-2-40 : 2002\nAmendment 2 : 2005-05",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-40 | IEC 60335-2-40 : 2002",
-       "key": "IEC 60335-2-40",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 26,
-     "parameter": "- Full test\nexcept clause 22.108\n- Full test\nexcept clause 21.2 addition and\n22.108",
-     "method": "- EN 60335-2-40 : 2003\nIncorporation of Amendment\nA11 : 2004\n- EN 60335-2-40 : 2003/A12 : 2005\n- EN 60335-2-40 : 2003+A11 :\n2004+A12 : 2005+A1 : 2006\n+A2 : 2009+A13 : 2012\n- EN 60335-2-40 : 2003/A13 : 2012/\nAC : 2013\n- EN 60335-2-40 : 2003/A2 : 2009\n- EN 60335-2-40 : 2003/AC : 2006\n- EN 60335-2-40 : 2003/AC : 2010\n- SASO IEC 60335-2-40 : 2010\n- IEC 60335-2-40 Edition 5.0 :\n2013-12\n- IEC 60335-2-40 Edition 5.1 :\n2016-04\n- IEC 60335-2-40 Edition 6.0 :\n2018-01\n- IEC 60335-2-40 Edition 7.0 :\n2022-05\n- IEC 60335-2-40 Edition 8.0 :\n2024-12",
-     "standards": [
-      {
-       "raw": "EN 60335-2-40 : 2003 | EN 60335-2-40 : 2003/A12 : 2005 | EN 60335-2-40 : 2003+A11 :\n2004+A12 : 2005+A1 : 2006\n+A2 : 2009+A13 : 2012 | EN 60335-2-40 : 2003/A13 : 2012 | EN 60335-2-40 : 2003/A2 : 2009",
-       "key": "EN 60335-2-40",
-       "family": "EN 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "SASO IEC 60335-2-40 : 2010",
-       "key": "SASO IEC 60335-2-40",
-       "family": "IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-40"
-       ]
-      },
-      {
-       "raw": "IEC 60335-2-40 Edition 5.0 :\n2013-12 | IEC 60335-2-40 Edition 5.1 :\n2016-04 | IEC 60335-2-40 Edition 6.0 :\n2018-01 | IEC 60335-2-40 Edition 7.0 :\n2022-05 | IEC 60335-2-40 Edition 8.0 :\n2024-12",
-       "key": "IEC 60335-2-40",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 27,
-     "parameter": "- Full test\nexcept clause 21.2 addition and\n22.108",
-     "method": "- EN IEC 60335-2-40 : 2023\n- EN IEC 60335-2-40 : 2023/A11 :\n2023\n- AS/NZS 60335.2.40 : 2019\n- AS/NZS 60335.2.40 : 2023\n- GSO IEC 60335-2-40 : 2024",
-     "standards": [
-      {
-       "raw": "EN IEC 60335-2-40 : 2023 | EN IEC 60335-2-40 : 2023/A11 :\n2023",
-       "key": "EN IEC 60335-2-40",
-       "family": "EN IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-40"
-       ]
-      },
-      {
-       "raw": "AS/NZS 60335.2.40 : 2019 | AS/NZS 60335.2.40 : 2023",
-       "key": "AS/NZS 60335.2.40",
-       "family": "AS/NZS 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "GSO IEC 60335-2-40 : 2024",
-       "key": "GSO IEC 60335-2-40",
-       "family": "IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-40"
-       ]
-      }
-     ]
-    },
-    {
-     "page": 27,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 2134-2565\n(TIS 2134-2565 (2022))\n- ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้า เบอร์ 5 เครื่องปรับอากาศ\nEGAT AC ED.4/11-2023\n(EGAT’s Energy efficiency label No.5\nprogram, Air Conditioner EGAT AC\nED.4/11-2023)",
-     "standards": [
-      {
-       "raw": "มอก. 2134-2565 | TIS 2134-2565 (2022)",
-       "key": "TIS 2134",
-       "family": "TIS 2134",
-       "role": "หลัก"
-      }
-     ],
-     "flags": [
-      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
-     ],
-     "unparsed": [
-      {
-       "text": "ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้า เบอร์ 5 เครื่องปรับอากาศ\nEGAT AC ED.4/11-2023\n(EGAT’s Energy efficiency label No.5\nprogram, Air Conditioner EGAT AC\nED.4/11-2023)",
-       "kind": "unknown_code"
-      }
-     ]
-    },
-    {
-     "page": 27,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 2710-2558\n(TIS 2710-2558 (2015))",
-     "standards": [
-      {
-       "raw": "มอก. 2710-2558 | TIS 2710-2558 (2015)",
-       "key": "TIS 2710",
-       "family": "TIS 2710",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 28,
-     "parameter": "- Full test",
-     "method": "- ISO 5151 Second edition : 2010\n- ISO 5151 : 2017\n- ISO 5151 : 2017/AMENDMENT 1\n: 2020\n- GSO ISO 5151 : 2014\n- GSO ISO 5151 : 2021\n- UAE.S/ISO 5151 : 2010\n- MS ISO 5151 : 2012\n- SASO 2681 : 2013\n- SASO 2874 : 2016\n- AS/NZS 3823.1.1 : 2012\n- TCVN 6576 : 2013\n- PNS ISO 5151 : 2014",
-     "standards": [
-      {
-       "raw": "ISO 5151 | ISO 5151 : 2017",
-       "key": "ISO 5151",
-       "family": "ISO 5151",
-       "role": "หลัก"
-      },
-      {
-       "raw": "GSO ISO 5151 : 2014 | GSO ISO 5151 : 2021",
-       "key": "GSO ISO 5151",
-       "family": "ISO 5151",
-       "role": "หลัก",
-       "aliases": [
-        "ISO 5151"
-       ]
-      },
-      {
-       "raw": "UAE.S/ISO 5151 : 2010",
-       "key": "UAE.S ISO 5151",
-       "family": "ISO 5151",
-       "role": "หลัก",
-       "aliases": [
-        "ISO 5151"
-       ]
-      },
-      {
-       "raw": "MS ISO 5151 : 2012",
-       "key": "MS ISO 5151",
-       "family": "ISO 5151",
-       "role": "หลัก",
-       "aliases": [
-        "ISO 5151"
-       ]
-      },
-      {
-       "raw": "SASO 2681 : 2013",
-       "key": "SASO 2681",
-       "family": "SASO 2681",
-       "role": "หลัก"
-      },
-      {
-       "raw": "SASO 2874 : 2016",
-       "key": "SASO 2874",
-       "family": "SASO 2874",
-       "role": "หลัก"
-      },
-      {
-       "raw": "AS/NZS 3823.1.1 : 2012",
-       "key": "AS/NZS 3823.1.1",
-       "family": "AS/NZS 3823",
-       "role": "หลัก"
-      },
-      {
-       "raw": "TCVN 6576 : 2013",
-       "key": "TCVN 6576",
-       "family": "TCVN 6576",
-       "role": "หลัก"
-      },
-      {
-       "raw": "PNS ISO 5151 : 2014",
-       "key": "PNS ISO 5151",
-       "family": "ISO 5151",
-       "role": "หลัก",
-       "aliases": [
-        "ISO 5151"
-       ]
-      }
-     ]
-    },
-    {
-     "page": 28,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 2711-2558\n(TIS 2711-2558 (2015))",
-     "standards": [
-      {
-       "raw": "มอก. 2711-2558 | TIS 2711-2558 (2015)",
-       "key": "TIS 2711",
-       "family": "TIS 2711",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 28,
-     "parameter": "- Full test",
-     "method": "- ISO 13253 Second edition :\n2011-07\n- ISO 13253 : 2017\n- GSO ISO 13253 : 2011\n- GSO ISO 13253 : 2021\n- UAE S/ISO 13253 : 2011\n- SASO 2682 : 2013\n- AS/NZS 3823.1.2 : 2012",
-     "standards": [
-      {
-       "raw": "ISO 13253 | ISO 13253 : 2017",
-       "key": "ISO 13253",
-       "family": "ISO 13253",
-       "role": "หลัก"
-      },
-      {
-       "raw": "GSO ISO 13253 : 2011 | GSO ISO 13253 : 2021",
-       "key": "GSO ISO 13253",
-       "family": "ISO 13253",
-       "role": "หลัก",
-       "aliases": [
-        "ISO 13253"
-       ]
-      },
-      {
-       "raw": "UAE S/ISO 13253 : 2011",
-       "key": "UAE.S ISO 13253",
-       "family": "ISO 13253",
-       "role": "หลัก",
-       "aliases": [
-        "ISO 13253"
-       ]
-      },
-      {
-       "raw": "SASO 2682 : 2013",
-       "key": "SASO 2682",
-       "family": "SASO 2682",
-       "role": "หลัก"
-      },
-      {
-       "raw": "AS/NZS 3823.1.2 : 2012",
-       "key": "AS/NZS 3823.1.2",
-       "family": "AS/NZS 3823",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 29,
-     "parameter": "- Energy labelling and minimum\nenergy\n- Performance requirements\n- Labeling-Energy efficiency label\n- Performance rating",
-     "method": "- SASO 2663 : 2017\n- QS SASO 2663 : 2015\n- SASO BAHRAIN 2663 : 2015\n- UAE.S 5010-1 : 2016\n- UAE.S 5010-5 : 2016\n- AHRI 210/240-2017\n- AHRI 340/360-2015\n- ANSI/AHRI 440-2008 with A1-\n2014",
-     "standards": [
-      {
-       "raw": "SASO 2663 : 2017 | SASO 2663 : 2015",
-       "key": "SASO 2663",
-       "family": "SASO 2663",
-       "role": "หลัก"
-      },
-      {
-       "raw": "UAE.S 5010-1 : 2016",
-       "key": "UAE.S 5010-1",
-       "family": "UAE.S 5010",
-       "role": "หลัก"
-      },
-      {
-       "raw": "UAE.S 5010-5 : 2016",
-       "key": "UAE.S 5010-5",
-       "family": "UAE.S 5010",
-       "role": "หลัก"
-      },
-      {
-       "raw": "AHRI 210/240-2017",
-       "key": "AHRI 210/240",
-       "family": "AHRI 210/240",
-       "role": "หลัก"
-      },
-      {
-       "raw": "AHRI 340/360-2015",
-       "key": "AHRI 340/360",
-       "family": "AHRI 340/360",
-       "role": "หลัก"
-      },
-      {
-       "raw": "ANSI/AHRI 440-2008",
-       "key": "ANSI/AHRI 440",
-       "family": "ANSI/AHRI 440",
-       "role": "หลัก",
-       "aliases": [
-        "AHRI 440"
-       ]
-      }
-     ],
-     "flags": [
-      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
-     ],
-     "unparsed": [
-      {
-       "text": "SASO BAHRAIN 2663 : 2015",
-       "kind": "unknown_code"
-      }
-     ]
-    },
-    {
-     "page": 29,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 2712-2558\n(TIS 2712-2558 (2015))",
-     "standards": [
-      {
-       "raw": "มอก. 2712-2558 | TIS 2712-2558 (2015)",
-       "key": "TIS 2712",
-       "family": "TIS 2712",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 29,
-     "parameter": "- Full test",
-     "method": "- ISO 15042 First edition 2011-\n11-01\n- ISO 15042 Second edition\n2017-07",
-     "standards": [
-      {
-       "raw": "ISO 15042",
-       "key": "ISO 15042",
-       "family": "ISO 15042",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 30,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 2714 เล่ม 1-2558\n(TIS 2714 Part 1-2558 (2015))\n- มอก. 2714 เล่ม 2-2558\n(TIS 2714 Part 2-2558 (2015)\n- มอก. 2714 เล่ม 3-2558\n(TIS 2714 Part 3-2558 (2015))",
-     "standards": [
-      {
-       "raw": "มอก. 2714 เล่ม 1-2558 | TIS 2714 Part 1-2558 (2015)",
-       "key": "TIS 2714-1",
-       "family": "TIS 2714",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 2714 เล่ม 2-2558 | TIS 2714 Part 2-2558 (2015)",
-       "key": "TIS 2714-2",
-       "family": "TIS 2714",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 2714 เล่ม 3-2558 | TIS 2714 Part 3-2558 (2015)",
-       "key": "TIS 2714-3",
-       "family": "TIS 2714",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 30,
-     "parameter": "- Full test",
-     "method": "- ISO 16358-1 Edition 1.0 : 2013-04\n- ISO 16358-1 Edition 1.0 : 2013\n/AMENDMENT 1 : 2019-04\n- ISO 16358-1 Edition 1.0 : 2013\n/AMENDMENT 2 : 2024-12\n- ISO 16358-2 Edition 1.0 : 2013-04\n- ISO 16358-3 Edition 1.0 : 2013-04\n- AS/NZS 3823.4.1 : 2014\nIncorporating Amendment No. 1\n- AS/NZS 3823.4.2 : 2014\nIncorporating Amendment No. 1\n- AS/NZS 3823.4.3 : 2014\nIncorporating Amendment No. 1\n- TCVN 10273-1 : 2013\n- TCVN 10273-2 : 2013\n- TCVN 10273-3 : 2013\n- GSO ISO 16358-1 : 2016\n- GSO ISO 16358-2 : 2016\n- GSO ISO 16358-3 : 2016\n- PNS ISO 16358-1 : 2014\n- PNS ISO 16358-2 : 2014\n- PNS ISO 16358-3 : 2014",
-     "standards": [
-      {
-       "raw": "ISO 16358-1 Edition 1.0 : 2013-04",
-       "key": "ISO 16358-1",
-       "family": "ISO 16358",
-       "role": "หลัก"
-      },
-      {
-       "raw": "ISO 16358-2 Edition 1.0 : 2013-04",
-       "key": "ISO 16358-2",
-       "family": "ISO 16358",
-       "role": "หลัก"
-      },
-      {
-       "raw": "ISO 16358-3 Edition 1.0 : 2013-04",
-       "key": "ISO 16358-3",
-       "family": "ISO 16358",
-       "role": "หลัก"
-      },
-      {
-       "raw": "AS/NZS 3823.4.1 : 2014",
-       "key": "AS/NZS 3823.4.1",
-       "family": "AS/NZS 3823",
-       "role": "หลัก"
-      },
-      {
-       "raw": "AS/NZS 3823.4.2 : 2014",
-       "key": "AS/NZS 3823.4.2",
-       "family": "AS/NZS 3823",
-       "role": "หลัก"
-      },
-      {
-       "raw": "AS/NZS 3823.4.3 : 2014",
-       "key": "AS/NZS 3823.4.3",
-       "family": "AS/NZS 3823",
-       "role": "หลัก"
-      },
-      {
-       "raw": "TCVN 10273-1 : 2013",
-       "key": "TCVN 10273-1",
-       "family": "TCVN 10273-1",
-       "role": "หลัก"
-      },
-      {
-       "raw": "TCVN 10273-2 : 2013",
-       "key": "TCVN 10273-2",
-       "family": "TCVN 10273-2",
-       "role": "หลัก"
-      },
-      {
-       "raw": "TCVN 10273-3 : 2013",
-       "key": "TCVN 10273-3",
-       "family": "TCVN 10273-3",
-       "role": "หลัก"
-      },
-      {
-       "raw": "GSO ISO 16358-1 : 2016",
-       "key": "GSO ISO 16358-1",
-       "family": "ISO 16358",
-       "role": "หลัก",
-       "aliases": [
-        "ISO 16358-1"
-       ]
-      },
-      {
-       "raw": "GSO ISO 16358-2 : 2016",
-       "key": "GSO ISO 16358-2",
-       "family": "ISO 16358",
-       "role": "หลัก",
-       "aliases": [
-        "ISO 16358-2"
-       ]
-      },
-      {
-       "raw": "GSO ISO 16358-3 : 2016",
-       "key": "GSO ISO 16358-3",
-       "family": "ISO 16358",
-       "role": "หลัก",
-       "aliases": [
-        "ISO 16358-3"
-       ]
-      },
-      {
-       "raw": "PNS ISO 16358-1 : 2014",
-       "key": "PNS ISO 16358-1",
-       "family": "ISO 16358",
-       "role": "หลัก",
-       "aliases": [
-        "ISO 16358-1"
-       ]
-      },
-      {
-       "raw": "PNS ISO 16358-2 : 2014",
-       "key": "PNS ISO 16358-2",
-       "family": "ISO 16358",
-       "role": "หลัก",
-       "aliases": [
-        "ISO 16358-2"
-       ]
-      },
-      {
-       "raw": "PNS ISO 16358-3 : 2014",
-       "key": "PNS ISO 16358-3",
-       "family": "ISO 16358",
-       "role": "หลัก",
-       "aliases": [
-        "ISO 16358-3"
-       ]
-      }
-     ]
-    },
-    {
-     "page": 31,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 1548-2551\n(TIS 1548-2551 (2008))",
-     "standards": [
-      {
-       "raw": "มอก. 1548-2551 | TIS 1548-2551 (2008)",
-       "key": "TIS 1548",
-       "family": "TIS 1548",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 31,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 60335 เล่ม 2(41)-2567\n(TIS 60335 Part 2(41)-2567 (2024))",
-     "standards": [
-      {
-       "raw": "มอก. 60335 เล่ม 2(41)-2567 | TIS 60335 Part 2(41)-2567 (2024)",
-       "key": "TIS 60335-2(41)",
-       "family": "TIS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 31,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-41 Third edition :\n2002-10\n- IEC 60335-2-41 : 2002\nAmendment 1 : 2004-01\n- IEC 60335-2-41 Edition 4.0 :\n2012-12\n- IEC 60335-2-41 : 2024\n- EN 60335-2-41 : 2003\n- EN 60335-2-41 : 2003/A1 : 2004\n- EN 60335-2-41 : 2003/A2 : 2010\n- EN IEC 60335-2-41 : 2021\n- EN IEC 60335-2-41 : 2021/A11 : 2021",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-41 | IEC 60335-2-41 : 2002 | IEC 60335-2-41 Edition 4.0 :\n2012-12 | IEC 60335-2-41 : 2024",
-       "key": "IEC 60335-2-41",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-41 : 2003 | EN 60335-2-41 : 2003/A1 : 2004 | EN 60335-2-41 : 2003/A2 : 2010",
-       "key": "EN 60335-2-41",
-       "family": "EN 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN IEC 60335-2-41 : 2021 | EN IEC 60335-2-41 : 2021/A11 : 2021",
-       "key": "EN IEC 60335-2-41",
-       "family": "EN IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-41"
-       ]
-      }
-     ]
-    },
-    {
-     "page": 31,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 60335 เล่ม 2(43)-2564\n(TIS 60335 Part 2(43)-2564 (2021))",
-     "standards": [
-      {
-       "raw": "มอก. 60335 เล่ม 2(43)-2564 | TIS 60335 Part 2(43)-2564 (2021)",
-       "key": "TIS 60335-2(43)",
-       "family": "TIS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 31,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-43 Edition 4.0 : 2017-10\n- IEC 60335-2-43 Edition 5.0 : 2024-10\n- EN 60335-2-43 : 2020\n- EN 60335-2-43 : 2020/A11 : 2020",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-43 Edition 4.0 : 2017-10 | IEC 60335-2-43 Edition 5.0 : 2024-10",
-       "key": "IEC 60335-2-43",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-43 : 2020 | EN 60335-2-43 : 2020/A11 : 2020",
-       "key": "EN 60335-2-43",
-       "family": "EN 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 32,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-49 Edition 4.1 :\n2008-06\n- IEC 60335-2-49 : 2002/AMD2 :\n2017-07\n- IEC 60335-2-49 : 2021\n- EN 60335-2-49 : 2003\n- EN 60335-2-49 : 2003/A1 : 2008\n- EN 60335-2-49 : 2003/A11 : 2012\n- EN 60335-2-49 : 2003/A2 : 2019",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-49 Edition 4.1 :\n2008-06 | IEC 60335-2-49 : 2002/AMD2 :\n2017-07 | IEC 60335-2-49 : 2021",
-       "key": "IEC 60335-2-49",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-49 : 2003 | EN 60335-2-49 : 2003/A1 : 2008 | EN 60335-2-49 : 2003/A11 : 2012 | EN 60335-2-49 : 2003/A2 : 2019",
-       "key": "EN 60335-2-49",
-       "family": "EN 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 32,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 1552-2551\n(TIS 1552-2551 (2008))\n- มอก. 60335 เล่ม 2(59)-2565\n(TIS 60335 Part 2(59)-2565 (2022))",
-     "standards": [
-      {
-       "raw": "มอก. 1552-2551 | TIS 1552-2551 (2008)",
-       "key": "TIS 1552",
-       "family": "TIS 1552",
-       "role": "หลัก"
-      },
-      {
-       "raw": "มอก. 60335 เล่ม 2(59)-2565 | TIS 60335 Part 2(59)-2565 (2022)",
-       "key": "TIS 60335-2(59)",
-       "family": "TIS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 32,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-59 Third edition :\n2002-10\n- IEC 60335-2-59 : 2002\nAmendment 1 : 2006-01\n- IEC 60335-2-59 Edition 3.0 :\n2009-09 Amendment 2\n- IEC 60335-2-59 Edition 4.0 :\n2021-12\n- EN 60335-2-59 : 2003\n- EN 60335-2-59 : 2003/A1 : 2006\n- EN 60335-2-59 : 2003/A2 : 2009\n- EN 60335-2-59 : 2003/A11 : 2018",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-59 | IEC 60335-2-59 : 2002 | IEC 60335-2-59 Edition 3.0 :\n2009-09 | IEC 60335-2-59 Edition 4.0 :\n2021-12",
-       "key": "IEC 60335-2-59",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-59 : 2003 | EN 60335-2-59 : 2003/A1 : 2006 | EN 60335-2-59 : 2003/A2 : 2009 | EN 60335-2-59 : 2003/A11 : 2018",
-       "key": "EN 60335-2-59",
-       "family": "EN 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 33,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-60 Edition 4.0 :\n2017-12\n- IEC 60335-2-60 Edition 5.0 :\n2023-12\n- EN IEC 60335-2-60 : 2023\n- EN IEC 60335-2-60 : 2023/A11 :\n2023",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-60 Edition 4.0 :\n2017-12 | IEC 60335-2-60 Edition 5.0 :\n2023-12",
-       "key": "IEC 60335-2-60",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN IEC 60335-2-60 : 2023 | EN IEC 60335-2-60 : 2023/A11 :\n2023",
-       "key": "EN IEC 60335-2-60",
-       "family": "EN IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-60"
-       ]
-      }
-     ]
-    },
-    {
-     "page": 33,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-64 Edition 4.0 :\n2021-12\n- IEC 60335-2-64 Edition 4.0 :\n2024-02 Amendment 1\n- EN 60335-2-64 : 2000\n- EN 60335-2-64 : 2000/A1 : 2002",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-64 Edition 4.0 :\n2021-12 | IEC 60335-2-64 Edition 4.0 :\n2024-02",
-       "key": "IEC 60335-2-64",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-64 : 2000 | EN 60335-2-64 : 2000/A1 : 2002",
-       "key": "EN 60335-2-64",
-       "family": "EN 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 33,
-     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 32 และ ภาคผนวก กก\n(Full test\nExcept clause 32 and Annex AA)",
-     "method": "- มอก. 60335 เล่ม 2(65)-2564\n(TIS 60335 Part 2(65)-2564 (2021))",
-     "standards": [
-      {
-       "raw": "มอก. 60335 เล่ม 2(65)-2564 | TIS 60335 Part 2(65)-2564 (2021)",
-       "key": "TIS 60335-2(65)",
-       "family": "TIS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 34,
-     "parameter": "- Full test\nExcept clause 32 and Annex AA",
-     "method": "- IEC 60335-2-65 Edition 2.0 :\n2002-10\n- IEC 60335-2-65 Edition 2.0 : 2002\n/AMD1 : 2008\n- IEC 60335-2-65 Edition 2.0 : 2002\n/AMD2 : 2015-01\n- IEC 60335-2-65 : 2023\n- EN 60335-2-65 : 2003/A1 : 2008\n- EN 60335-2-65 : 2003+A11 :\n2012\n- EN 60335-2-65 : 2003/A2 : 2022\n- EN 60335-2-65 : 2003/A12 : 2022",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-65 Edition 2.0 :\n2002-10 | IEC 60335-2-65 Edition 2.0 : 2002\n/AMD1 : 2008 | IEC 60335-2-65 Edition 2.0 : 2002\n/AMD2 : 2015-01 | IEC 60335-2-65 : 2023",
-       "key": "IEC 60335-2-65",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-65 : 2003/A1 : 2008 | EN 60335-2-65 : 2003+A11 :\n2012 | EN 60335-2-65 : 2003/A2 : 2022 | EN 60335-2-65 : 2003/A12 : 2022",
-       "key": "EN 60335-2-65",
-       "family": "EN 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 34,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 60335 เล่ม 2(74)-2565\n(TIS 60335 Part 2(74)-2565 (2022))",
-     "standards": [
-      {
-       "raw": "มอก. 60335 เล่ม 2(74)-2565 | TIS 60335 Part 2(74)-2565 (2022)",
-       "key": "TIS 60335-2(74)",
-       "family": "TIS 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 34,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 2461-2565\n(TIS 2461-2565 (2022))",
-     "standards": [
-      {
-       "raw": "มอก. 2461-2565 | TIS 2461-2565 (2022)",
-       "key": "TIS 2461",
-       "family": "TIS 2461",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 34,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-75 Edition 3.0 :\n2012-12\n- IEC 60335-2-75 Edition 3.0 :\n2015-10 Amendment 1\n- IEC 60335-2-75 Edition 3.0 :\n2018-10 Amendment 2",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-75 Edition 3.0 :\n2012-12 | IEC 60335-2-75 Edition 3.0 :\n2015-10 | IEC 60335-2-75 Edition 3.0 :\n2018-10",
-       "key": "IEC 60335-2-75",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 35,
-     "parameter": "- Full test",
-     "method": "- EN IEC 60335-2-75 : 2023\n- EN IEC 60335-2-75 : 2023/A11 :\n2023\n- EN IEC 60335-2-75 : 2023/A1 :\n2023\n- EN IEC 60335-2-75 : 2023/A2 :\n2023",
-     "standards": [
-      {
-       "raw": "EN IEC 60335-2-75 : 2023 | EN IEC 60335-2-75 : 2023/A11 :\n2023 | EN IEC 60335-2-75 : 2023/A1 :\n2023 | EN IEC 60335-2-75 : 2023/A2 :\n2023",
-       "key": "EN IEC 60335-2-75",
-       "family": "EN IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-75"
-       ]
-      }
-     ]
-    },
-    {
-     "page": 35,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 934-2558\n(TIS 934-2558 (2015))",
-     "standards": [
-      {
-       "raw": "มอก. 934-2558 | TIS 934-2558 (2015)",
-       "key": "TIS 934",
-       "family": "TIS 934",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 35,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-80 First edition\n1997-04\n- IEC 60335-2-80 Second edition\n2002-09\n- IEC 60335-2-80 Edition 2.1 :\n2004-03\n- IEC 60335-2-80 Amendment 2 :\n2008-04\n- IEC 60335-2-80 Edition 3.0 :\n2015-04\n- IEC 60335-2-80 Edition 4.0 :\n2024-10\n- IQS 5181-2/2023",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-80 | IEC 60335-2-80 Edition 2.1 :\n2004-03 | IEC 60335-2-80 Edition 3.0 :\n2015-04 | IEC 60335-2-80 Edition 4.0 :\n2024-10",
-       "key": "IEC 60335-2-80",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      }
-     ],
-     "flags": [
-      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
-     ],
-     "unparsed": [
-      {
-       "text": "IQS 5181-2/2023",
-       "kind": "unknown_code"
-      }
-     ]
-    },
-    {
-     "page": 36,
-     "parameter": "- Full test",
-     "method": "- EN 60335-2-80 : 2003 Incorporation\nof Amendment A1 : 2004\n- EN 60335-2-80 : 2003/A2 : 2009\n- EN IEC 60335-2-80 : 2024\n- EN IEC 60335-2-80 : 2024/A11 :\n2024\n- MS 1597-2-80 : 2019",
-     "standards": [
-      {
-       "raw": "EN 60335-2-80 : 2003 | EN 60335-2-80 : 2003/A2 : 2009",
-       "key": "EN 60335-2-80",
-       "family": "EN 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN IEC 60335-2-80 : 2024 | EN IEC 60335-2-80 : 2024/A11 :\n2024",
-       "key": "EN IEC 60335-2-80",
-       "family": "EN IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-80"
-       ]
-      },
-      {
-       "raw": "MS 1597-2-80 : 2019",
-       "key": "MS 1597-2-80",
-       "family": "MS 1597",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 36,
-     "parameter": "- ทุกรายการทดสอบ\n(Full test)",
-     "method": "- มอก. 2675-2558\n(TIS 2675-2558 (2015))",
-     "standards": [
-      {
-       "raw": "มอก. 2675-2558 | TIS 2675-2558 (2015)",
-       "key": "TIS 2675",
-       "family": "TIS 2675",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 36,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-89 Edition 1.2 :\n2007-03\n- IEC 60335-2-89 Edition 2.0 :\n2010-02\n- IEC 60335-2-89 Edition 2.0\nAmendment 1 : 2012-07\n- IEC 60335-2-89 Edition 2.0\nAmendment 2 : 2015-05\n- IEC 60335-2-89 : 2019 Edition\n3.0 : 2019-06\n- EN 60335-2-89 : 2002\nIncorporation of Amendment\nA11 : 2004 and Amendment\nA1 : 2005",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-89 Edition 1.2 :\n2007-03 | IEC 60335-2-89 Edition 2.0 :\n2010-02 | IEC 60335-2-89 : 2019 Edition\n3.0 : 2019-06",
-       "key": "IEC 60335-2-89",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-89 : 2002",
-       "key": "EN 60335-2-89",
-       "family": "EN 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 37,
-     "parameter": "- Full test",
-     "method": "- EN 60335-2-89 : 2002+A2 :\n2007\n- EN 60335-2-89 : 2010+A1 :\n2016\n- EN 60335-2-89 : 2010/A2 : 2017\n- EN IEC 60335-2-89 : 2022\n- EN IEC 60335-2-89 : 2022/A11 :\n2022\n- EN IEC 60335-2-89 : 2022/AC :\n2023-11",
-     "standards": [
-      {
-       "raw": "EN 60335-2-89 : 2002+A2 :\n2007 | EN 60335-2-89 : 2010+A1 :\n2016 | EN 60335-2-89 : 2010/A2 : 2017",
-       "key": "EN 60335-2-89",
-       "family": "EN 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN IEC 60335-2-89 : 2022 | EN IEC 60335-2-89 : 2022/A11 :\n2022",
-       "key": "EN IEC 60335-2-89",
-       "family": "EN IEC 60335",
-       "role": "หลัก",
-       "aliases": [
-        "IEC 60335-2-89"
-       ]
-      }
-     ]
-    },
-    {
-     "page": 37,
-     "parameter": "- Full test",
-     "method": "- IEC 60335-2-98 Edition 2.2 :\n2008-09\n- IEC 60335-2-98 Edition 3.0 :\n2023-12\n- EN 60335-2-98 : 2003\n- EN 60335-2-98 : 2003/A1 : 2005\n- EN 60335-2-98 : 2003/A2 : 2008\n- EN 60335-2-98 : 2003/A11 : 2019",
-     "standards": [
-      {
-       "raw": "IEC 60335-2-98 Edition 2.2 :\n2008-09 | IEC 60335-2-98 Edition 3.0 :\n2023-12",
-       "key": "IEC 60335-2-98",
-       "family": "IEC 60335",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60335-2-98 : 2003 | EN 60335-2-98 : 2003/A1 : 2005 | EN 60335-2-98 : 2003/A2 : 2008 | EN 60335-2-98 : 2003/A11 : 2019",
-       "key": "EN 60335-2-98",
-       "family": "EN 60335",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 37,
-     "parameter": "- ทุกรายการทดสอบ\nยกเว้น IP5X และ IP6X\n(Full test\nexcept IP5X and IP6X)",
-     "method": "- มอก. 513-2553\n(TIS 513-2553 (2010))",
-     "standards": [
-      {
-       "raw": "มอก. 513-2553 | TIS 513-2553 (2010)",
-       "key": "TIS 513",
-       "family": "TIS 513",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 38,
-     "parameter": "- Full test\nexcept IP5X and IP6X",
-     "method": "- IEC 60529 Edition 2.1 2001-02\n- EN 60529 : 1991 Incorporation\nof Amendment A1 : 2000",
-     "standards": [
-      {
-       "raw": "IEC 60529 Edition 2.1 2001-02",
-       "key": "IEC 60529",
-       "family": "IEC 60529",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60529 : 1991",
-       "key": "EN 60529",
-       "family": "EN 60529",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 38,
-     "parameter": "- Full test",
-     "method": "- IEC 62301 : 2005\n- IEC 62301 : 2011\n- EN 62301 : 2005\n- EN 62301 : 2011",
-     "standards": [
-      {
-       "raw": "IEC 62301 : 2005 | IEC 62301 : 2011",
-       "key": "IEC 62301",
-       "family": "IEC 62301",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 62301 : 2005 | EN 62301 : 2011",
-       "key": "EN 62301",
-       "family": "EN 62301",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 38,
-     "parameter": "- Full test\nexcept clause 6.1, 6.2, 7.2, 8.18,\n12.1.2, 13.3.4 and 18",
-     "method": "- IEC 60065 Edition 7.2 : 2011\n- IEC 60065 Eighth edition : 2014\n- EN 60065 : 2014+A11 : 2017",
-     "standards": [
-      {
-       "raw": "IEC 60065 Edition 7.2 : 2011",
-       "key": "IEC 60065",
-       "family": "IEC 60065",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 60065 : 2014+A11 : 2017",
-       "key": "EN 60065",
-       "family": "EN 60065",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 38,
-     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 4.1.4, 5.4.2.3.2.5,\n5.4.10.2.2, 9.6, 10, ภาคผนวก D และ\nภาคผนวก Y (เฉพาะ Y.3.2 ถึง Y.3.5)\n(Full test\nexcept clause 4.1.4, 5.4.2.3.2.5, 5.4.10.2.2, 9.6,\n10, Annex D and Annex Y (only Y.3.2 to Y.3.5)",
-     "method": "- มอก. 62368 เล่ม 1-2563\n(TIS 62368 Part 1-2563 (2020))",
-     "standards": [
-      {
-       "raw": "มอก. 62368 เล่ม 1-2563 | TIS 62368 Part 1-2563 (2020)",
-       "key": "TIS 62368-1",
-       "family": "TIS 62368",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 39,
-     "parameter": "- Full test\nexcept clause 4.1.4, 5.4.2.3.2.5,\n5.4.10.2.2, 9.6, 10, Annex D and\nAnnex Y (only Y.3.2 to Y.3.5)",
-     "method": "- IEC 62368-1 : 2018",
-     "standards": [
-      {
-       "raw": "IEC 62368-1 : 2018",
-       "key": "IEC 62368-1",
-       "family": "IEC 62368",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 39,
-     "parameter": "- ขนาดและมิติ\n(Size and dimension)",
-     "method": "- มอก. 166-2549\n(TIS 166-2549 (2006))",
-     "standards": [
-      {
-       "raw": "มอก. 166-2549 | TIS 166-2549 (2006)",
-       "key": "TIS 166",
-       "family": "TIS 166",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 39,
-     "parameter": "- Clause 9.9.2.1, 9.9.2.2, 9.9.2.3 and\n9.16",
-     "method": "- IEC 61008-1 Edition 3.0 : 2010-02\n- IEC 61008-1 Edition 3.0 : 2010/\nAMD1 : 2012-04\n- IEC 61008-1 Edition 3.0 : 2010/\nAMD2 : 2013-09\n- IEC 61008-1 Edition 3.0 : 2010/\nAMD1 : 2012/COR1 : 2016\n- SS 97 : Part 1 : 2005\n- SS 97 : 2016",
-     "standards": [
-      {
-       "raw": "IEC 61008-1 Edition 3.0 : 2010-02 | IEC 61008-1 Edition 3.0 : 2010/\nAMD1 : 2012-04 | IEC 61008-1 Edition 3.0 : 2010/\nAMD2 : 2013-09 | IEC 61008-1 Edition 3.0 : 2010/\nAMD1 : 2012/COR1 : 2016",
-       "key": "IEC 61008-1",
-       "family": "IEC 61008",
-       "role": "หลัก"
-      },
-      {
-       "raw": "SS 97 : 2016",
-       "key": "SS 97",
-       "family": "SS 97",
-       "role": "หลัก"
-      }
-     ],
-     "flags": [
-      "มีข้อความวิธีที่อาจเป็นเลขมาตรฐานแต่แยกไม่ได้"
-     ],
-     "unparsed": [
-      {
-       "text": "SS 97 : Part 1 : 2005",
-       "kind": "unknown_code"
-      }
-     ]
-    },
-    {
-     "page": 40,
-     "parameter": "- Full test",
-     "method": "- IEC 62233 First Edition : 2005-10\n- EN 62233 : 2008",
-     "standards": [
-      {
-       "raw": "IEC 62233",
-       "key": "IEC 62233",
-       "family": "IEC 62233",
-       "role": "หลัก"
-      },
-      {
-       "raw": "EN 62233 : 2008",
-       "key": "EN 62233",
-       "family": "EN 62233",
-       "role": "หลัก"
-      }
-     ]
-    },
-    {
-     "page": 40,
-     "parameter": "- Full test",
-     "method": "- IEC 60204-1 Edition 6.0 : 2016-10\n- IEC 60204-1 : 2016/AMD1 : 2021\n- BS EN 60204-1 : 2018",
-     "standards": [
-      {
-       "raw": "IEC 60204-1 Edition 6.0 : 2016-10 | IEC 60204-1 : 2016/AMD1 : 2021",
-       "key": "IEC 60204-1",
-       "family": "IEC 60204",
-       "role": "หลัก"
-      },
-      {
-       "raw": "BS EN 60204-1 : 2018",
-       "key": "BS EN 60204-1",
-       "family": "BS EN 60204",
-       "role": "หลัก",
-       "aliases": [
-        "EN 60204-1"
-       ]
       }
      ]
     }
    ],
    "standards": [
     {
-     "key": "TIS 1375",
-     "family": "TIS 1375",
+     "key": "BS 476",
+     "family": "BS 476",
      "role": "หลัก"
     },
     {
-     "key": "IEC 60335-1",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-1",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "MS IEC 60335-1",
-     "family": "IEC 60335",
+     "key": "BS EN 1363-1",
+     "family": "BS EN 1363",
      "role": "หลัก",
      "aliases": [
-      "IEC 60335-1"
+      "EN 1363-1"
      ]
     },
     {
-     "key": "EN IEC 60335-1",
-     "family": "EN IEC 60335",
+     "key": "BS EN 1634-1",
+     "family": "BS EN 1634",
      "role": "หลัก",
      "aliases": [
-      "IEC 60335-1"
+      "EN 1634-1"
      ]
     },
     {
-     "key": "AS/NZS 60335.1",
-     "family": "AS/NZS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "GSO IEC 60335-1",
-     "family": "IEC 60335",
+     "key": "BS EN 1364-1",
+     "family": "BS EN 1364",
      "role": "หลัก",
      "aliases": [
-      "IEC 60335-1"
+      "EN 1364-1"
      ]
     },
     {
-     "key": "TIS 1522",
-     "family": "TIS 1522",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 60335-2(2)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-2",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-2",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN IEC 60335-2-2",
-     "family": "EN IEC 60335",
+     "key": "BS EN 1364-3",
+     "family": "BS EN 1364",
      "role": "หลัก",
      "aliases": [
-      "IEC 60335-2-2"
+      "EN 1364-3"
      ]
     },
     {
-     "key": "TIS 366",
-     "family": "TIS 366",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 60335-2(3)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-3",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-3",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 60335-2(4)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-4",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-4",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN IEC 60335-2-4",
-     "family": "EN IEC 60335",
+     "key": "BS EN 1364-4",
+     "family": "BS EN 1364",
      "role": "หลัก",
      "aliases": [
-      "IEC 60335-2-4"
+      "EN 1364-4"
      ]
     },
     {
-     "key": "TIS 1913",
-     "family": "TIS 1913",
+     "key": "ASTM E119",
+     "family": "ASTM E119",
      "role": "หลัก"
     },
     {
-     "key": "TIS 60335-2(6)",
-     "family": "TIS 60335",
+     "key": "ASTM E814",
+     "family": "ASTM E814",
      "role": "หลัก"
     },
     {
-     "key": "IEC 60335-2-6",
-     "family": "IEC 60335",
+     "key": "ISO 1182",
+     "family": "ISO 1182",
      "role": "หลัก"
     },
     {
-     "key": "EN 60335-2-6",
-     "family": "EN 60335",
+     "key": "ASTM E136",
+     "family": "ASTM E136",
      "role": "หลัก"
     },
     {
-     "key": "TIS 1463",
-     "family": "TIS 1463",
+     "key": "TIS 3584",
+     "family": "TIS 3584",
      "role": "หลัก"
     },
     {
-     "key": "TIS 60335-2(7)",
-     "family": "TIS 60335",
+     "key": "ASTM E283",
+     "family": "ASTM E283",
      "role": "หลัก"
     },
     {
-     "key": "IEC 60335-2-7",
-     "family": "IEC 60335",
+     "key": "AS/NZS 4284",
+     "family": "AS/NZS 4284",
      "role": "หลัก"
     },
     {
-     "key": "EN 60335-2-7",
-     "family": "EN 60335",
+     "key": "SS 654",
+     "family": "SS 654",
      "role": "หลัก"
     },
     {
-     "key": "EN IEC 60335-2-7",
-     "family": "EN IEC 60335",
+     "key": "ASTM E331",
+     "family": "ASTM E331",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E547",
+     "family": "ASTM E547",
+     "role": "หลัก"
+    },
+    {
+     "key": "AAMA 501.1",
+     "family": "AAMA 501.1",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM E330",
+     "family": "ASTM E330",
+     "role": "หลัก"
+    },
+    {
+     "key": "AAMA 501.4",
+     "family": "AAMA 501.4",
+     "role": "หลัก"
+    },
+    {
+     "key": "AAMA 501.7",
+     "family": "AAMA 501.7",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 744",
+     "family": "TIS 744",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 1043",
+     "family": "TIS 1043",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 829",
+     "family": "TIS 829",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 3332",
+     "family": "TIS 3332",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS 5234",
+     "family": "BS 5234",
+     "role": "หลัก"
+    },
+    {
+     "key": "SS 492",
+     "family": "SS 492",
+     "role": "หลัก"
+    },
+    {
+     "key": "BS EN 12600",
+     "family": "BS EN 12600",
      "role": "หลัก",
      "aliases": [
-      "IEC 60335-2-7"
+      "EN 12600"
      ]
     },
     {
-     "key": "TIS 1641",
-     "family": "TIS 1641",
+     "key": "BS 851188-1",
+     "family": "BS 851188",
      "role": "หลัก"
     },
     {
-     "key": "IEC 60335-2-9",
-     "family": "IEC 60335",
+     "key": "AS 4420",
+     "family": "AS 4420",
      "role": "หลัก"
-    },
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "page": 10,
+   "rows": [
     {
-     "key": "EN 60335-2-9",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN IEC 60335-2-9",
-     "family": "EN IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-9"
+     "page": 10,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1462-2562\n(TIS 1462-2562 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 1462-2562 | TIS 1462-2562 (2021)",
+       "key": "TIS 1462",
+       "family": "TIS 1462",
+       "role": "หลัก"
+      }
      ]
     },
     {
-     "key": "TIS 1389",
-     "family": "TIS 1389",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-11",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-11",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 1509",
-     "family": "TIS 1509",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 60335-2(13)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-13",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-13",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 1515",
-     "family": "TIS 1515",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 60335-2(14)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-14",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-14",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN IEC 60335-2-14",
-     "family": "EN IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-14"
+     "page": 10,
+     "parameter": "− Full test\nexcept clause Annex J",
+     "method": "− มอก. 2537-2562\n− (TIS 2537-2562 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 2537-2562 | TIS 2537-2562 (2021)",
+       "key": "TIS 2537",
+       "family": "TIS 2537",
+       "role": "หลัก"
+      }
      ]
     },
     {
-     "key": "MS IEC 60335-2-14",
-     "family": "IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-14"
+     "page": 10,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้า เบอร์ 5 เครื่องซักผ้า EGAT\nWM ed.5/11-2023\n(EGAT’s Energy efficiency label No.5\nprogram regulations: Washing Machine,\nEGAT WM ed.5/11-2023)",
+     "standards": [
+      {
+       "raw": "EGAT\nWM ed.5 | EGAT WM ed.5",
+       "key": "EGAT WM",
+       "family": "EGAT WM",
+       "role": "หลัก"
+      }
      ]
     },
     {
-     "key": "TIS 1039",
-     "family": "TIS 1039",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 2062",
-     "family": "TIS 2062",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 2439",
-     "family": "TIS 2439",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 60335-2(15)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-15",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-15",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "MS IEC 60335-2-15",
-     "family": "IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-15"
+     "page": 10,
+     "parameter": "− Full test\nexcept clause Annex J",
+     "method": "− IEC 60456 Edition 5.0: 2010-02\n− IEC 60456: 2010\nAmendment 1:2022-12",
+     "standards": [
+      {
+       "raw": "IEC 60456 Edition 5.0: 2010-02 | IEC 60456: 2010",
+       "key": "IEC 60456",
+       "family": "IEC 60456",
+       "role": "หลัก"
+      }
      ]
-    },
-    {
-     "key": "AS/NZS 60335.2.15",
-     "family": "AS/NZS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 60335-2(21)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-21",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-21",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "MS 1597-2-21",
-     "family": "MS 1597",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 50440",
-     "family": "EN 50440",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 1985",
-     "family": "TIS 1985",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 60335-2(23)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-23",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-23",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN IEC 60335-2-23",
-     "family": "EN IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-23"
-     ]
-    },
-    {
-     "key": "TIS 2214",
-     "family": "TIS 2214",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-24",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-24",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN IEC 60335-2-24",
-     "family": "EN IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-24"
-     ]
-    },
-    {
-     "key": "AS/NZS 60335.2.24",
-     "family": "AS/NZS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "GSO IEC 60335-2-24",
-     "family": "IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-24"
-     ]
-    },
-    {
-     "key": "TIS 2186",
-     "family": "TIS 2186",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 455-1",
-     "family": "TIS 455",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 455-2",
-     "family": "TIS 455",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 455-3",
-     "family": "TIS 455",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 62552-1",
-     "family": "IEC 62552",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 62552-2",
-     "family": "IEC 62552",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 62552-3",
-     "family": "IEC 62552",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 62552",
-     "family": "IEC 62552",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 62552",
-     "family": "EN 62552",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 62552-1",
-     "family": "EN 62552",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 62552-2",
-     "family": "EN 62552",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 62552-3",
-     "family": "EN 62552",
-     "role": "หลัก"
-    },
-    {
-     "key": "ISO 15502",
-     "family": "ISO 15502",
-     "role": "หลัก"
-    },
-    {
-     "key": "SASO IEC 62552-1",
-     "family": "IEC 62552",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 62552-1"
-     ]
-    },
-    {
-     "key": "SASO IEC 62552-2",
-     "family": "IEC 62552",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 62552-2"
-     ]
-    },
-    {
-     "key": "SASO IEC 62552-3",
-     "family": "IEC 62552",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 62552-3"
-     ]
-    },
-    {
-     "key": "MS IEC 62552-1",
-     "family": "IEC 62552",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 62552-1"
-     ]
-    },
-    {
-     "key": "MS IEC 62552-2",
-     "family": "IEC 62552",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 62552-2"
-     ]
-    },
-    {
-     "key": "MS IEC 62552-3",
-     "family": "IEC 62552",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 62552-3"
-     ]
-    },
-    {
-     "key": "AS/NZS IEC 62552.1",
-     "family": "IEC 62552",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 62552.1"
-     ]
-    },
-    {
-     "key": "AS/NZS IEC 62552.2",
-     "family": "IEC 62552",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 62552.2"
-     ]
-    },
-    {
-     "key": "AS/NZS IEC 62552.3",
-     "family": "IEC 62552",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 62552.3"
-     ]
-    },
-    {
-     "key": "GSO IEC 62552-1",
-     "family": "IEC 62552",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 62552-1"
-     ]
-    },
-    {
-     "key": "GSO IEC 62552-2",
-     "family": "IEC 62552",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 62552-2"
-     ]
-    },
-    {
-     "key": "GSO IEC 62552-3",
-     "family": "IEC 62552",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 62552-3"
-     ]
-    },
-    {
-     "key": "PNS IEC 62552-1",
-     "family": "IEC 62552",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 62552-1"
-     ]
-    },
-    {
-     "key": "PNS IEC 62552-2",
-     "family": "IEC 62552",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 62552-2"
-     ]
-    },
-    {
-     "key": "PNS IEC 62552-3",
-     "family": "IEC 62552",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 62552-3"
-     ]
-    },
-    {
-     "key": "SASO 2664",
-     "family": "SASO 2664",
-     "role": "หลัก"
-    },
-    {
-     "key": "SASO 2892",
-     "family": "SASO 2892",
-     "role": "หลัก"
-    },
-    {
-     "key": "AS/NZS 4474.2",
-     "family": "AS/NZS 4474",
-     "role": "หลัก"
-    },
-    {
-     "key": "UAE.S 5010-3",
-     "family": "UAE.S 5010",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-30",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-30",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 60335-2(32)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-32",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN IEC 60335-2-32",
-     "family": "EN IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-32"
-     ]
-    },
-    {
-     "key": "TIS 812",
-     "family": "TIS 812",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-34",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-34",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN IEC 60335-2-34",
-     "family": "EN IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-34"
-     ]
-    },
-    {
-     "key": "TIS 1693",
-     "family": "TIS 1693",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 60335-2(35)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-35",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "MS 1597-2-35",
-     "family": "MS 1597",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-35",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "SS 646",
-     "family": "SS 646",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 50193-1",
-     "family": "EN 50193",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 50193-2-1",
-     "family": "EN 50193",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 50193-2-2",
-     "family": "EN 50193",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 60335-2(39)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-39",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-39",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 1529",
-     "family": "TIS 1529",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-40",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-40",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "SASO IEC 60335-2-40",
-     "family": "IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-40"
-     ]
-    },
-    {
-     "key": "EN IEC 60335-2-40",
-     "family": "EN IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-40"
-     ]
-    },
-    {
-     "key": "AS/NZS 60335.2.40",
-     "family": "AS/NZS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "GSO IEC 60335-2-40",
-     "family": "IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-40"
-     ]
-    },
-    {
-     "key": "TIS 2134",
-     "family": "TIS 2134",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 2710",
-     "family": "TIS 2710",
-     "role": "หลัก"
-    },
-    {
-     "key": "ISO 5151",
-     "family": "ISO 5151",
-     "role": "หลัก"
-    },
-    {
-     "key": "GSO ISO 5151",
-     "family": "ISO 5151",
-     "role": "หลัก",
-     "aliases": [
-      "ISO 5151"
-     ]
-    },
-    {
-     "key": "UAE.S ISO 5151",
-     "family": "ISO 5151",
-     "role": "หลัก",
-     "aliases": [
-      "ISO 5151"
-     ]
-    },
-    {
-     "key": "MS ISO 5151",
-     "family": "ISO 5151",
-     "role": "หลัก",
-     "aliases": [
-      "ISO 5151"
-     ]
-    },
-    {
-     "key": "SASO 2681",
-     "family": "SASO 2681",
-     "role": "หลัก"
-    },
-    {
-     "key": "SASO 2874",
-     "family": "SASO 2874",
-     "role": "หลัก"
-    },
-    {
-     "key": "AS/NZS 3823.1.1",
-     "family": "AS/NZS 3823",
-     "role": "หลัก"
-    },
-    {
-     "key": "TCVN 6576",
-     "family": "TCVN 6576",
-     "role": "หลัก"
-    },
-    {
-     "key": "PNS ISO 5151",
-     "family": "ISO 5151",
-     "role": "หลัก",
-     "aliases": [
-      "ISO 5151"
-     ]
-    },
-    {
-     "key": "TIS 2711",
-     "family": "TIS 2711",
-     "role": "หลัก"
-    },
-    {
-     "key": "ISO 13253",
-     "family": "ISO 13253",
-     "role": "หลัก"
-    },
-    {
-     "key": "GSO ISO 13253",
-     "family": "ISO 13253",
-     "role": "หลัก",
-     "aliases": [
-      "ISO 13253"
-     ]
-    },
-    {
-     "key": "UAE.S ISO 13253",
-     "family": "ISO 13253",
-     "role": "หลัก",
-     "aliases": [
-      "ISO 13253"
-     ]
-    },
-    {
-     "key": "SASO 2682",
-     "family": "SASO 2682",
-     "role": "หลัก"
-    },
-    {
-     "key": "AS/NZS 3823.1.2",
-     "family": "AS/NZS 3823",
-     "role": "หลัก"
-    },
-    {
-     "key": "SASO 2663",
-     "family": "SASO 2663",
-     "role": "หลัก"
-    },
-    {
-     "key": "UAE.S 5010-1",
-     "family": "UAE.S 5010",
-     "role": "หลัก"
-    },
-    {
-     "key": "UAE.S 5010-5",
-     "family": "UAE.S 5010",
-     "role": "หลัก"
-    },
-    {
-     "key": "AHRI 210/240",
-     "family": "AHRI 210/240",
-     "role": "หลัก"
-    },
-    {
-     "key": "AHRI 340/360",
-     "family": "AHRI 340/360",
-     "role": "หลัก"
-    },
-    {
-     "key": "ANSI/AHRI 440",
-     "family": "ANSI/AHRI 440",
-     "role": "หลัก",
-     "aliases": [
-      "AHRI 440"
-     ]
-    },
-    {
-     "key": "TIS 2712",
-     "family": "TIS 2712",
-     "role": "หลัก"
-    },
-    {
-     "key": "ISO 15042",
-     "family": "ISO 15042",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 2714-1",
-     "family": "TIS 2714",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 2714-2",
-     "family": "TIS 2714",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 2714-3",
-     "family": "TIS 2714",
-     "role": "หลัก"
-    },
-    {
-     "key": "ISO 16358-1",
-     "family": "ISO 16358",
-     "role": "หลัก"
-    },
-    {
-     "key": "ISO 16358-2",
-     "family": "ISO 16358",
-     "role": "หลัก"
-    },
-    {
-     "key": "ISO 16358-3",
-     "family": "ISO 16358",
-     "role": "หลัก"
-    },
-    {
-     "key": "AS/NZS 3823.4.1",
-     "family": "AS/NZS 3823",
-     "role": "หลัก"
-    },
-    {
-     "key": "AS/NZS 3823.4.2",
-     "family": "AS/NZS 3823",
-     "role": "หลัก"
-    },
-    {
-     "key": "AS/NZS 3823.4.3",
-     "family": "AS/NZS 3823",
-     "role": "หลัก"
-    },
-    {
-     "key": "TCVN 10273-1",
-     "family": "TCVN 10273-1",
-     "role": "หลัก"
-    },
-    {
-     "key": "TCVN 10273-2",
-     "family": "TCVN 10273-2",
-     "role": "หลัก"
-    },
-    {
-     "key": "TCVN 10273-3",
-     "family": "TCVN 10273-3",
-     "role": "หลัก"
-    },
-    {
-     "key": "GSO ISO 16358-1",
-     "family": "ISO 16358",
-     "role": "หลัก",
-     "aliases": [
-      "ISO 16358-1"
-     ]
-    },
-    {
-     "key": "GSO ISO 16358-2",
-     "family": "ISO 16358",
-     "role": "หลัก",
-     "aliases": [
-      "ISO 16358-2"
-     ]
-    },
-    {
-     "key": "GSO ISO 16358-3",
-     "family": "ISO 16358",
-     "role": "หลัก",
-     "aliases": [
-      "ISO 16358-3"
-     ]
-    },
-    {
-     "key": "PNS ISO 16358-1",
-     "family": "ISO 16358",
-     "role": "หลัก",
-     "aliases": [
-      "ISO 16358-1"
-     ]
-    },
-    {
-     "key": "PNS ISO 16358-2",
-     "family": "ISO 16358",
-     "role": "หลัก",
-     "aliases": [
-      "ISO 16358-2"
-     ]
-    },
-    {
-     "key": "PNS ISO 16358-3",
-     "family": "ISO 16358",
-     "role": "หลัก",
-     "aliases": [
-      "ISO 16358-3"
-     ]
-    },
-    {
-     "key": "TIS 1548",
-     "family": "TIS 1548",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 60335-2(41)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-41",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-41",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN IEC 60335-2-41",
-     "family": "EN IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-41"
-     ]
-    },
-    {
-     "key": "TIS 60335-2(43)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-43",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-43",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-49",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-49",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 1552",
-     "family": "TIS 1552",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 60335-2(59)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-59",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-59",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-60",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN IEC 60335-2-60",
-     "family": "EN IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-60"
-     ]
-    },
-    {
-     "key": "IEC 60335-2-64",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-64",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 60335-2(65)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-65",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-65",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 60335-2(74)",
-     "family": "TIS 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 2461",
-     "family": "TIS 2461",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-75",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN IEC 60335-2-75",
-     "family": "EN IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-75"
-     ]
-    },
-    {
-     "key": "TIS 934",
-     "family": "TIS 934",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-80",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-80",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN IEC 60335-2-80",
-     "family": "EN IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-80"
-     ]
-    },
-    {
-     "key": "MS 1597-2-80",
-     "family": "MS 1597",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 2675",
-     "family": "TIS 2675",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60335-2-89",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-89",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN IEC 60335-2-89",
-     "family": "EN IEC 60335",
-     "role": "หลัก",
-     "aliases": [
-      "IEC 60335-2-89"
-     ]
-    },
-    {
-     "key": "IEC 60335-2-98",
-     "family": "IEC 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 60335-2-98",
-     "family": "EN 60335",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 513",
-     "family": "TIS 513",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60529",
-     "family": "IEC 60529",
-     "role": "หลัก"
-    },
+    }
+   ],
+   "standards": [
     {
-     "key": "EN 60529",
-     "family": "EN 60529",
+     "key": "TIS 1462",
+     "family": "TIS 1462",
      "role": "หลัก"
     },
     {
-     "key": "IEC 62301",
-     "family": "IEC 62301",
+     "key": "TIS 2537",
+     "family": "TIS 2537",
      "role": "หลัก"
     },
     {
-     "key": "EN 62301",
-     "family": "EN 62301",
+     "key": "EGAT WM",
+     "family": "EGAT WM",
      "role": "หลัก"
     },
     {
-     "key": "IEC 60065",
-     "family": "IEC 60065",
+     "key": "IEC 60456",
+     "family": "IEC 60456",
      "role": "หลัก"
-    },
-    {
-     "key": "EN 60065",
-     "family": "EN 60065",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 62368-1",
-     "family": "TIS 62368",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 62368-1",
-     "family": "IEC 62368",
-     "role": "หลัก"
-    },
-    {
-     "key": "TIS 166",
-     "family": "TIS 166",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 61008-1",
-     "family": "IEC 61008",
-     "role": "หลัก"
-    },
-    {
-     "key": "SS 97",
-     "family": "SS 97",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 62233",
-     "family": "IEC 62233",
-     "role": "หลัก"
-    },
-    {
-     "key": "EN 62233",
-     "family": "EN 62233",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60204-1",
-     "family": "IEC 60204",
-     "role": "หลัก"
-    },
-    {
-     "key": "BS EN 60204-1",
-     "family": "BS EN 60204",
-     "role": "หลัก",
-     "aliases": [
-      "EN 60204-1"
-     ]
     }
    ]
   }
