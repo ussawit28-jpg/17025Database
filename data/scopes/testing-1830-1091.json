@@ -3,10 +3,10 @@
  "type": "testing",
  "accreditation_no": "1830",
  "source": {
-  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-175/ZnWwDFI4Kc-date_time20251202_101207..pdf",
-  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-68-175/ZnWwDFI4Kc-date_time20251202_101207..pdf",
-  "sha256": "96a8249ed49b26a5e05ff7dea9c9aa9130ceeada2fdd0805efbb87fa5f97ec13",
-  "bytes": 88947
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_304/tqK4PvJgd2-date_time20261214_021244.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_304/tqK4PvJgd2-date_time20261214_021244.pdf",
+  "sha256": "b9739bc8f663ff2e0360de8c9e06a602646342042e3aaf920a59a2cb5c0c3cda",
+  "bytes": 106905
  },
  "parser_version": "23adc6e5e391",
  "status": "อ่านสำเร็จ",
@@ -15,8 +15,8 @@
  "header": {
   "certificate_no": "26-LB0008",
   "accreditation_no": "1830",
-  "issue_no": "1",
-  "valid_from": "28 พฤศจิกายน พ.ศ. 2568",
+  "issue_no": "2",
+  "valid_from": "27 พฤศจิกายน พ.ศ. 2569",
   "valid_to": "27 พฤศจิกายน พ.ศ. 2573",
   "kind": "testing"
  },
@@ -29,7 +29,7 @@
    "rows": [
     {
      "page": 1,
-     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n- น้ำหนักของสังกะสีที่เคลือบ\n(Weight (Mass) of coating)\n- เส้นผ่านศูนย์กลาง\n(Dimension)",
+     "parameter": "- ความต้านแรงดึง\n(Tensile strength)\n- น้ำหนักของสังกะสีที่เคลือบ\n(Weight (mass) of coating)\n- เส้นผ่านศูนย์กลาง\n(Dimension)",
      "method": "- มอก. 71-2532\n(TIS 71-2532 (1989))\n- ASTM E8/E8M-22\n- มอก. 71-2532\n(TIS 71-2532 (1989))\n- ASTM A90/A90M-21\n- มอก. 71-2532\n(TIS 71-2532 (1989))",
      "standards": [
       {
@@ -67,6 +67,55 @@
     {
      "key": "ASTM A90",
      "family": "ASTM A90",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "2. Geotextiles\n3. Geotextiles and\nGeosynthetic – relate\nproducts using 50 mm\nprobe",
+   "page": 1,
+   "rows": [
+    {
+     "page": 1,
+     "parameter": "- Mass per unit area\n- Tensile strength\n- Elongation\nLoad 4 000 N to 20 000 N\n- Static puncture strength\nLoad 4 000 N to 20 000 N",
+     "method": "- ASTM D 5261-10\n(Reapproved 2024)\n- ASTM D 4595/D4595M-24\n- ASTM D 6241-22a",
+     "standards": [
+      {
+       "raw": "ASTM D 5261-10\n(Reapproved 2024)",
+       "key": "ASTM D5261",
+       "family": "ASTM D5261",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D 4595/D4595M-24",
+       "key": "ASTM D4595",
+       "family": "ASTM D4595",
+       "role": "หลัก"
+      },
+      {
+       "raw": "ASTM D 6241-22a",
+       "key": "ASTM D6241",
+       "family": "ASTM D6241",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "ASTM D5261",
+     "family": "ASTM D5261",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D4595",
+     "family": "ASTM D4595",
+     "role": "หลัก"
+    },
+    {
+     "key": "ASTM D6241",
+     "family": "ASTM D6241",
      "role": "หลัก"
     }
    ]
