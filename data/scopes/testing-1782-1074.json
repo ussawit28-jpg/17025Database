@@ -3,10 +3,10 @@
  "type": "testing",
  "accreditation_no": "1782",
  "source": {
-  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_018/XJzEPeaQGI-date_time20260317_030303.pdf",
-  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_018/XJzEPeaQGI-date_time20260317_030303.pdf",
-  "sha256": "095878bcac645e747670f70052b8a05465d947a4e4e37d2dba5bc4c26dafb8fd",
-  "bytes": 2220957
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_327/hZ3R9Yfcyh-date_time20261218_091237.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_327/hZ3R9Yfcyh-date_time20261218_091237.pdf",
+  "sha256": "479b4aa7d75b9469dc212e4d0a9d386d7e053bb77f01f5d5def09f7569a133d2",
+  "bytes": 621312
  },
  "parser_version": "23adc6e5e391",
  "status": "อ่านสำเร็จ",
@@ -15,8 +15,8 @@
  "header": {
   "certificate_no": "25-LB0090",
   "accreditation_no": "1782",
-  "issue_no": "5",
-  "valid_from": "24 กุมภาพันธ์ พ.ศ. 2569",
+  "issue_no": "6",
+  "valid_from": "27 พฤศจิกายน พ.ศ. 2569",
   "valid_to": "25 กรกฎาคม พ.ศ. 2572",
   "kind": "testing"
  },
@@ -24,7 +24,7 @@
  "blocks": [
   {
    "field": "สาขาไฟฟ้า (Electrical field)",
-   "product": "1. ความปลอดภัยของ\nเครื่องใช้ไฟฟ้า สำหรับใช้ในที่อยู่\nอาศัยและ เครื่องใช้ไฟฟ้าอื่นที่\nคล้ายกัน\n(Household and similar electrical\nappliances)",
+   "product": "1. ความปลอดภัยของ\nเครื่องใช้ไฟฟ้า สำหรับใช้ในที่อยู่\nอาศัยและเครื่องใช้ไฟฟ้าอื่นที่\nคล้ายกัน\n(Household and similar electrical\nappliances)",
    "page": 1,
    "rows": [
     {
@@ -232,10 +232,10 @@
     {
      "page": 4,
      "parameter": "- Full test\nexcept clause 21.101 to 21.105",
-     "method": "- IEC 60335-2-2 : Fourth edition\n1993-04\n- IEC 60335-2-2 : 1993\nAmendment 1 : 1998-01\n- IEC 60335-2-2 : 1993\nAmendment 2 : 1999-11\n- IEC 60335-2-2 Fifth edition\n2002-05\n- IEC 60335-2-2 Edition 5.2 :\n2006-08\n- IEC 60335-2-2 Edition 6.0 :\n2009-12\n- IEC 60335-2-2 Edition 6.0\nAmendment 1 : 2012-11\n- IEC 60335-2-2 Edition 6.2 :\n2016-04",
+     "method": "- IEC 60335-2-2 : Fourth edition\n1993-04\n- IEC 60335-2-2 : 1993\nAmendment 1 : 1998-01\n- IEC 60335-2-2 : 1993\nAmendment 2 : 1999-11\n- IEC 60335-2-2 Fifth edition\n2002-05\n- IEC 60335-2-2 Edition 5.2 :\n2006-08\n- IEC 60335-2-2 Edition 6.0 :\n2009-12\n- IEC 60335-2-2 Edition 6.0\nAmendment 1 : 2012-11\n- IEC 60335-2-2 Edition 6.2 :\n2016-04\n- IEC 60335-2-2 Edition 7.0 :\n2019-05",
      "standards": [
       {
-       "raw": "IEC 60335-2-2 | IEC 60335-2-2 : 1993 | IEC 60335-2-2 Edition 5.2 :\n2006-08 | IEC 60335-2-2 Edition 6.0 :\n2009-12 | IEC 60335-2-2 Edition 6.2 :\n2016-04",
+       "raw": "IEC 60335-2-2 | IEC 60335-2-2 : 1993 | IEC 60335-2-2 Edition 5.2 :\n2006-08 | IEC 60335-2-2 Edition 6.0 :\n2009-12 | IEC 60335-2-2 Edition 6.2 :\n2016-04 | IEC 60335-2-2 Edition 7.0 :\n2019-05",
        "key": "IEC 60335-2-2",
        "family": "IEC 60335",
        "role": "หลัก"
@@ -364,7 +364,7 @@
   },
   {
    "field": "สาขาไฟฟ้า (Electrical field)",
-   "product": "7. เครื่องปั่นสลัดน้ำ",
+   "product": "7. เครื่องปั่นสลัดน้ำ\n(Spin extractors)",
    "page": 6,
    "rows": [
     {
@@ -446,12 +446,12 @@
   },
   {
    "field": "สาขาไฟฟ้า (Electrical field)",
-   "product": "9. เตาหุงต้ม หัวเตา เตาอบ ชนิดใช้\nประจำที่และเครื่องใช้ไฟฟ้า ที่มี\nลักษณะคล้ายกัน\n(Stationary cooking ranges, hobs,\novens and similar appliances)",
-   "page": 7,
+   "product": "9. เตาหุงต้ม หัวเตา เตาอบ ชนิดใช้\nประจำที่และเครื่องใช้ไฟฟ้า\nที่มีลักษณะคล้ายกัน\n(Stationary cooking ranges, hobs,\novens and similar appliances)",
+   "page": 6,
    "rows": [
     {
-     "page": 7,
-     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 22.110, 22.111, และ\n32.101\n(Full test\nexcept clause 22.110, 22.111 and 32.101)",
+     "page": 6,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 22.110, 22.111 และ 32.101\n(Full test\nexcept clause 22.110, 22.111 and 32.101)",
      "method": "- มอก. 1913-2554\n(TIS 1913-2554 (2011))",
      "standards": [
       {
@@ -467,6 +467,33 @@
     {
      "key": "TIS 1913",
      "family": "TIS 1913",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "9. เตาหุงต้ม หัวเตา เตาอบ ชนิดใช้\nประจำที่และเครื่องใช้ไฟฟ้า\nที่มีลักษณะคล้ายกัน (Stationary cooking ranges, hobs,\novens and similar appliances)",
+   "page": 7,
+   "rows": [
+    {
+     "page": 7,
+     "parameter": "- ทุกรายการทดสอบ\nยกเว้นข้อ 22.110, 22.111, 22.135,\n22.136 และ 32.101\n(Full test\nexcept clause 22.110, 22.111, 22.135, 22.136\nand 32.101)",
+     "method": "- มอก. 60335 เล่ม 2(6)-2568\n(TIS 60335 Part 2(6)-2568 (2025))",
+     "standards": [
+      {
+       "raw": "มอก. 60335 เล่ม 2(6)-2568 | TIS 60335 Part 2(6)-2568 (2025)",
+       "key": "TIS 60335-2(6)",
+       "family": "TIS 60335",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 60335-2(6)",
+     "family": "TIS 60335",
      "role": "หลัก"
     }
    ]

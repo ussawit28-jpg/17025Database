@@ -1,26 +1,32 @@
 {
  "source": "https://center.tisi.go.th",
- "checked_at": "2026-12-17T23:09:19+00:00",
+ "checked_at": "2026-12-18T23:08:03+00:00",
  "parser_version": "23adc6e5e391",
  "counts": {
-  "labs": 851,
+  "labs": 852,
   "by_type": {
    "calibration": 312,
-   "testing": 539
+   "testing": 540
   },
   "by_status": {
-   "อ่านสำเร็จ": 839,
+   "อ่านสำเร็จ": 840,
    "ไม่มีลิงก์ขอบข่ายบนเว็บ": 8,
    "ไฟล์ภาพ อ่านอัตโนมัติไม่ได้": 2,
    "อ่านได้แต่มีข้อสังเกต": 2
   },
-  "rows": 18003,
+  "rows": 18018,
   "stale": 0
  },
- "added": [],
+ "added": [
+  1164
+ ],
  "removed": [],
- "scopes_reparsed": [],
+ "scopes_reparsed": [
+  1020,
+  1074,
+  1164
+ ],
  "failures": [],
  "contact_redactions": 0,
- "duration_s": 1822
+ "duration_s": 1871
 }

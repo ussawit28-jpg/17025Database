@@ -3,20 +3,20 @@
  "type": "testing",
  "accreditation_no": "1717",
  "source": {
-  "url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-834/aqTEJ4Qshk-date_time20260206_010253.pdf/Scope-TUV SUD Rev.03 (1).pdf",
-  "stable_url": "https://center.tisi.go.th/funtions/get-view/files/trackinglabs/SurLab-69-834/aqTEJ4Qshk-date_time20260206_010253.pdf/Scope-TUV SUD Rev.03 (1).pdf",
-  "sha256": "f5dd5530e8579d56897cbcbf66af78932f5949088312ef138c195173d4ba08c7",
-  "bytes": 465751
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_119/rnOTAUPtIr-date_time20261218_111245.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_69_119/rnOTAUPtIr-date_time20261218_111245.pdf",
+  "sha256": "777703411781b40b36aba1ae64d009473a1cce08575e34d1bdf6a0b2206207f9",
+  "bytes": 3493873
  },
  "parser_version": "23adc6e5e391",
  "status": "อ่านสำเร็จ",
- "pages": 7,
+ "pages": 10,
  "flags": [],
  "header": {
-  "certificate_no": "25-LB0039",
+  "certificate_no": "23-LB0273",
   "accreditation_no": "1717",
-  "issue_no": "3",
-  "valid_from": "23 มกราคม พ.ศ. 2569",
+  "issue_no": "4",
+  "valid_from": "27 พฤศจิกายน พ.ศ. 2569",
   "valid_to": "28 สิงหาคม พ.ศ. 2571",
   "kind": "testing"
  },
@@ -193,7 +193,7 @@
   },
   {
    "field": "สาขาโยธา (Civil field)",
-   "product": "2.Building Façade and\nCurtain wall systems\nand\nSkylight systems",
+   "product": "2.Building facade and\ncurtain wall systems\nand skylight systems",
    "page": 2,
    "rows": [
     {
@@ -279,7 +279,7 @@
     },
     {
      "page": 2,
-     "parameter": "− Water penetration test using\ndynamic pressure",
+     "parameter": "− Water penetration test using\n− dynamic pressure",
      "method": "− AAMA 501.1-17",
      "standards": [
       {
@@ -367,7 +367,7 @@
   },
   {
    "field": "สาขาโยธา (Civil field)",
-   "product": "2. Building Façade and\nCurtain wall systems\nand\nSkylight systems",
+   "product": "2. Building façade and\ncurtain wall systems\nand skylight systems",
    "page": 3,
    "rows": [
     {
@@ -608,7 +608,7 @@
     },
     {
      "page": 4,
-     "parameter": "− Operating force (Push-\nPull) test",
+     "parameter": "− Operating force (push-\npull) test",
      "method": "− มอก. 744-2563\n(TIS 744-2563 (2020))\n− มอก. 1043-2564\n(TIS 1043-2564 (2021",
      "standards": [
       {
@@ -992,6 +992,276 @@
      "aliases": [
       "EN 12600"
      ]
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "7.Flood resistance products",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "− Static head leakage test\n− Wave leakage test\n− Current leakage test\n− Dynamic impact test",
+     "method": "− BS 851188-1:2019+A1 : 2021",
+     "standards": [
+      {
+       "raw": "BS 851188-1:2019+A1 : 2021",
+       "key": "BS 851188-1",
+       "family": "BS 851188",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "BS 851188-1",
+     "family": "BS 851188",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "8.ผนังกระจก\n(Curtain wall)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 3584-2566\n(TIS 3584-2566 (2023))",
+     "standards": [
+      {
+       "raw": "มอก. 3584-2566 | TIS 3584-2566 (2023)",
+       "key": "TIS 3584",
+       "family": "TIS 3584",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3584",
+     "family": "TIS 3584",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "9.วงกบและกรอบบานโลหะ\nสำหรับประตูและหน้าต่าง :\nหน้าต่างอะลูมิเนียม\n(Metal frames and panel frames for\ndoors and windows: aluminium\nwindows)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 744-2563\n(TIS 744-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 744-2563 | TIS 744-2563 (2020)",
+       "key": "TIS 744",
+       "family": "TIS 744",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 744",
+     "family": "TIS 744",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "10. วงกบและกรอบบานโลหะ\nสำหรับประตูและหน้าต่าง :\nประตูอะลูมิเนียม\n(Metal frames and panel frames\nfor doors and windows: aluminium\ndoors)",
+   "page": 8,
+   "rows": [
+    {
+     "page": 8,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 829-2563\n(TIS 829-2563 (2020))",
+     "standards": [
+      {
+       "raw": "มอก. 829-2563 | TIS 829-2563 (2020)",
+       "key": "TIS 829",
+       "family": "TIS 829",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 829",
+     "family": "TIS 829",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "11. วงกบและกรอบบานพีวีซี\nสำหรับประตูและหน้าต่าง :\nหน้าต่าง\n(Unplasticized poly\n(vinyl chloride) (pvc-u) frames and\npanel frames for doors and\nwindows: windows)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1043-2564\n(TIS 1043-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 1043-2564 | TIS 1043-2564 (2021)",
+       "key": "TIS 1043",
+       "family": "TIS 1043",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1043",
+     "family": "TIS 1043",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "12. วงกบและกรอบบานพีวีซี\nสำหรับประตูและหน้าต่าง :\nประตู\n(Unplasticized poly\n(vinyl chloride) (pvc-u) frames and\npanel frames for doors and\nwindows: doors)",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 3332-2564\n(TIS 3332-2564 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 3332-2564 | TIS 3332-2564 (2021)",
+       "key": "TIS 3332",
+       "family": "TIS 3332",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 3332",
+     "family": "TIS 3332",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาโยธา (Civil field)",
+   "product": "13. Windows, external glazed,\ntimber and composite\ndoors- Methods of test",
+   "page": 9,
+   "rows": [
+    {
+     "page": 9,
+     "parameter": "− Deflection test\n− Operating force test\n− Air infiltration test\n− Water penetration\nresistance test\n− Ultimate strength test",
+     "method": "− AS 4420:2016 + A1:2019",
+     "standards": [
+      {
+       "raw": "AS 4420:2016 + A1:2019",
+       "key": "AS 4420",
+       "family": "AS 4420",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "AS 4420",
+     "family": "AS 4420",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "1. Washing machines",
+   "page": 10,
+   "rows": [
+    {
+     "page": 10,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− มอก. 1462-2562\n(TIS 1462-2562 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 1462-2562 | TIS 1462-2562 (2021)",
+       "key": "TIS 1462",
+       "family": "TIS 1462",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "− Full test\nexcept clause Annex J",
+     "method": "− มอก. 2537-2562\n− (TIS 2537-2562 (2021))",
+     "standards": [
+      {
+       "raw": "มอก. 2537-2562 | TIS 2537-2562 (2021)",
+       "key": "TIS 2537",
+       "family": "TIS 2537",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "− ทุกรายการทดสอบ\n(Full test)",
+     "method": "− ข้อกำหนดโครงการฉลากประหยัด\nไฟฟ้า เบอร์ 5 เครื่องซักผ้า EGAT\nWM ed.5/11-2023\n(EGAT’s Energy efficiency label No.5\nprogram regulations: Washing Machine,\nEGAT WM ed.5/11-2023)",
+     "standards": [
+      {
+       "raw": "EGAT\nWM ed.5 | EGAT WM ed.5",
+       "key": "EGAT WM",
+       "family": "EGAT WM",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 10,
+     "parameter": "− Full test\nexcept clause Annex J",
+     "method": "− IEC 60456 Edition 5.0: 2010-02\n− IEC 60456: 2010\nAmendment 1:2022-12",
+     "standards": [
+      {
+       "raw": "IEC 60456 Edition 5.0: 2010-02 | IEC 60456: 2010",
+       "key": "IEC 60456",
+       "family": "IEC 60456",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 1462",
+     "family": "TIS 1462",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 2537",
+     "family": "TIS 2537",
+     "role": "หลัก"
+    },
+    {
+     "key": "EGAT WM",
+     "family": "EGAT WM",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60456",
+     "family": "IEC 60456",
+     "role": "หลัก"
     }
    ]
   }
