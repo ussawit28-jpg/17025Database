@@ -1,12 +1,19 @@
+/* ฟอนต์ Sarabun (SIL OFL 1.1, assets/fonts/OFL-Sarabun.txt) เก็บใน repo เอง — ทุกเครื่องแสดงเหมือนกัน ไม่ต้องเชื่อมต่อ Google */
+@font-face { font-family: "Sarabun"; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/sarabun-thai-400-normal.woff2) format("woff2"); unicode-range: U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC; }
+@font-face { font-family: "Sarabun"; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/sarabun-latin-400-normal.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Sarabun"; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/sarabun-thai-600-normal.woff2) format("woff2"); unicode-range: U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC; }
+@font-face { font-family: "Sarabun"; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/sarabun-latin-600-normal.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Sarabun"; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/sarabun-thai-700-normal.woff2) format("woff2"); unicode-range: U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC; }
+@font-face { font-family: "Sarabun"; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/sarabun-latin-700-normal.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
 :root {
-  --bg: #f6f7f9; --card: #fff; --ink: #1d2433; --muted: #5d6677; --line: #dfe3ea;
+  --bg: #f6f7f9; --card: #fff; --ink: #1d2433; --muted: #4a5466; --line: #dfe3ea;
   --accent: #1f5fbf; --hit: #fff4c2; --warn-bg: #fff1e6; --warn: #9a4a00; --bad-bg: #fde8e8; --bad: #a11d1d;
   --chip: #eef3fb;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0; background: var(--bg); color: var(--ink);
-  font: 16px/1.6 "Sarabun", "Noto Sans Thai", "Leelawadee UI", Tahoma, sans-serif; }
+  font: 17px/1.7 "Sarabun", "Noto Sans Thai", "Leelawadee UI", Tahoma, sans-serif; }
 .top { background: #16325c; color: #fff; padding: 20px 16px; }
 .top h1 { margin: 0; font-size: 1.4rem; }
 .top .sub { margin: 4px 0 0; opacity: .85; font-size: .95rem; }
@@ -15,7 +22,7 @@ main, .foot { max-width: 1100px; margin: 0 auto; padding: 16px; }
 .modes { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 10px; }
 .modes label { cursor: pointer; }
 .row { display: flex; gap: 8px; }
-.row input { flex: 1; font: inherit; padding: 10px 12px; border: 1px solid #b9c2d0; border-radius: 6px; }
+.row input { flex: 1; min-width: 0; font: inherit; padding: 10px 12px; border: 1px solid #8f9aab; border-radius: 6px; }
 .row button { font: inherit; padding: 10px 18px; border: 0; border-radius: 6px; background: var(--accent); color: #fff; cursor: pointer; }
 .filters { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 10px; font-size: .95rem; align-items: center; }
 .filters select { font: inherit; padding: 4px 6px; }
@@ -25,7 +32,7 @@ main, .foot { max-width: 1100px; margin: 0 auto; padding: 16px; }
 .status.err { color: var(--bad); font-weight: bold; }
 .lab { background: var(--card); border: 1px solid var(--line); border-radius: 8px; margin: 12px 0; overflow: hidden; }
 .lab > .head { padding: 12px 14px; border-bottom: 1px solid var(--line); }
-.lab .name { font-weight: bold; font-size: 1.05rem; }
+.lab .name { font-weight: bold; font-size: 1.15rem; line-height: 1.45; }
 .lab .ids { color: var(--muted); font-size: .92rem; }
 .lab .links a { margin-right: 14px; font-size: .92rem; }
 a { color: var(--accent); }
@@ -249,3 +256,21 @@ details#fieldViz > summary h2 { display: inline; }
   .ms-item .tl { grid-column: 1 / -1; }
 }
 .ms-body h3 .sw, .legend .sw.g-yes, .legend .sw.g-unsure, .legend .sw.g-no { display: inline-block; width: 14px; height: 14px; border-radius: 3px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.15); }
+
+/* ปรับหน้าตา (ฟอนต์ ขนาด ความเข้ม ช่องกรอก) — ใช้ทุกหน้า */
+select { font: inherit; padding: 6px 8px; border: 1px solid #8f9aab; border-radius: 6px; background: #fff; color: var(--ink); max-width: 100%; }
+.toolbar input[type=search] { border-color: #8f9aab; }
+input:focus-visible, select:focus-visible, button:focus-visible, summary:focus-visible, a:focus-visible { outline: 3px solid #f5b942; outline-offset: 1px; }
+.search { padding: 16px 20px; }
+.search .lbl { font-size: 1rem; }
+.filters.selects { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 16px; }
+.filters.selects label { display: flex; flex-direction: column; gap: 2px; font-size: .9rem; color: var(--muted); }
+.filters.selects select { padding: 7px 8px; }
+@media (max-width: 760px) { .filters.selects { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 420px) { .filters.selects { grid-template-columns: 1fr; } }
+/* มือถือ: ตารางกว้างเลื่อนแนวนอนในกรอบ ไม่ดันทั้งหน้าให้กว้างเกินจอ */
+.toolbar label { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; }
+.toolbar label select { min-width: 0; flex: 1 1 auto; }
+@media (max-width: 700px) {
+  #labList > table, #src table, #main table, .ms-body table, .tis-body table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+}
