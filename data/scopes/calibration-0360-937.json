@@ -3,20 +3,21 @@
  "type": "calibration",
  "accreditation_no": "0360",
  "source": {
-  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_312/NCzhqJEthz-date_time20250516_030546.pdf",
-  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_312/NCzhqJEthz-date_time20250516_030546.pdf",
-  "sha256": "e65a59b9977fad7ed84f2cf1faea66b969e51287decb509555a916f5723a0ffa",
-  "bytes": 210378
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_312/ro8T2WOcxb-date_time20261221_071257.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_67_312/ro8T2WOcxb-date_time20261221_071257.pdf",
+  "sha256": "ff5f08a2ed9c50f8d4c9502275d30cdcdfd8535245b5ec2b89078dd2f5fe211f",
+  "bytes": 230646
  },
  "parser_version": "23adc6e5e391",
  "status": "อ่านสำเร็จ",
- "pages": 7,
+ "pages": 9,
  "flags": [],
  "header": {
   "certificate_no": "24-LB0161",
   "accreditation_no": "0360",
-  "issue_no": "3",
-  "valid_from": "25thเมษายน พ.ศ. 2568",
+  "issue_no": "4",
+  "valid_from": "23 พฤศจิกายน 2569",
+  "valid_to": "12 กุมภาพันธ์ พ.ศ. 2571",
   "kind": "calibration"
  },
  "notes": [
@@ -46,6 +47,14 @@
   },
   {
    "page": 7,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 8,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 9,
    "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
   }
  ],
@@ -165,14 +174,14 @@
    ]
   },
   {
-   "field": "3. ไฟฟ้า (3. Electrical) 4. อุณหภูมิ (4. Temperature)",
+   "field": "3. ไฟฟ้า (3. Electrical)",
    "page": 2,
    "rows": [
     {
      "page": 2,
-     "parameter": "Centrifuge\n100 r/min to < 500 r/min\n500 r/min to 14 000 r/min\nTemperature indicator with\nsensor\nResistance thermometer\n-40 ºC to 100 ºC\n> 100 ºC to 150 ºC\nThermocouple type K T\n-40 ºC to 50 ºC\n> 50 ºC to 100 ºC\n> 100 ºC to 150 ºC\nLiquid in glass thermometer\nTotal immersion\n-30 ºC to 100 ºC",
-     "cmc": "2.1 r/min\n2.4 r/min\n0.16 ºC\n0.17 ºC\n0.30 ºC\n0.40 ºC\n0.55 ºC\n0.40 ºC",
-     "method": "Direct measurement with\ndigital tachometer\nComparison with\nstandard thermometer\nBased on NIMT\n(TM/CG02/TT01/V03)",
+     "parameter": "Centrifuge\n100 r/min to < 500 r/min\n500 r/min to 14 000 r/min\nDigital tachometer\nPhoto type\n6 r/min to 500 r/min\n> 500 r/min to 5000 r/min\n> 5000 r/min to 99000 r/min\nContact type\n6 r/min to 500 r/min\n> 500 r/min to 20000 r/min\nStopwatch/Timer\n10 s to 1 h",
+     "cmc": "2.1 r/min\n2.4 r/min\n0.71 r/min\n1.2 r/min\n1.4 r/min\n0.12 r/min\n1.3 r/min\n0.50 s",
+     "method": "Direct measurement with\ndigital tachometer\nDirect measurement with\nfrequency standard\nDirect measurement with\nfrequency standard\n(*Display unit only, not\ninclude effect of sensor)\nComparison method with\ntime synchronization\nthrough Internet by NTP\nand stop watch",
      "lines": [
       [
        "Centrifuge",
@@ -189,6 +198,95 @@
        "2.4 r/min",
        ""
       ],
+      [
+       "Digital tachometer",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "Photo type",
+       "",
+       "frequency standard"
+      ],
+      [
+       "6 r/min to 500 r/min",
+       "0.71 r/min",
+       ""
+      ],
+      [
+       "> 500 r/min to 5000 r/min",
+       "1.2 r/min",
+       ""
+      ],
+      [
+       "> 5000 r/min to 99000 r/min",
+       "1.4 r/min",
+       ""
+      ],
+      [
+       "Contact type",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "6 r/min to 500 r/min",
+       "0.12 r/min",
+       "frequency standard"
+      ],
+      [
+       "> 500 r/min to 20000 r/min",
+       "1.3 r/min",
+       "(*Display unit only, not"
+      ],
+      [
+       "",
+       "",
+       "include effect of sensor)"
+      ],
+      [
+       "Stopwatch/Timer",
+       "",
+       "Comparison method with"
+      ],
+      [
+       "10 s to 1 h",
+       "0.50 s",
+       "time synchronization"
+      ],
+      [
+       "",
+       "",
+       "through Internet by NTP"
+      ],
+      [
+       "",
+       "",
+       "and stop watch"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\ndigital tachometer\nDirect measurement with\nfrequency standard\nDirect measurement with\nfrequency standard\n(*Display unit only, not\ninclude effect of sensor)\nComparison method with\ntime synchronization\nthrough Internet by NTP\nand stop watch",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "4. อุณหภูมิ (4. Temperature)",
+   "page": 3,
+   "rows": [
+    {
+     "page": 3,
+     "parameter": "Temperature indicator with\nsensor\nResistance thermometer\n-40 ºC to 100 ºC\n> 100 ºC to 150 ºC\nThermocouple type K T\n-40 ºC to 50 ºC\n> 50 ºC to 100 ºC\n> 100 ºC to 150 ºC\nLiquid in glass thermometer\nTotal immersion\n-30 ºC to 100 ºC\nLiquid in glass thermometer\n(Air type)\n-30ºC to <25ºC\n25ºC to 40ºC\nDial thermometer\n-30ºC to <25ºC\n25ºC to 40ºC",
+     "cmc": "0.16 ºC\n0.17 ºC\n0.30 ºC\n0.40 ºC\n0.55 ºC\n0.40 ºC\n0.84 ºC\n0.74 ºC\n0.84 ºC\n0.74 ºC",
+     "method": "Comparison with\nstandard thermometer\nBased on NIMT\n(TM/CG02/TT01/V03)\nComparison with\nstandard thermometer\nComparison with\nstandard thermometer",
+     "lines": [
       [
        "Temperature indicator with",
        "",
@@ -248,6 +346,41 @@
        "-30 ºC to 100 ºC",
        "0.40 ºC",
        ""
+      ],
+      [
+       "Liquid in glass thermometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "(Air type)",
+       "",
+       "standard thermometer"
+      ],
+      [
+       "-30ºC to <25ºC",
+       "0.84 ºC",
+       ""
+      ],
+      [
+       "25ºC to 40ºC",
+       "0.74 ºC",
+       ""
+      ],
+      [
+       "Dial thermometer",
+       "",
+       "Comparison with"
+      ],
+      [
+       "-30ºC to <25ºC",
+       "0.84 ºC",
+       "standard thermometer"
+      ],
+      [
+       "25ºC to 40ºC",
+       "0.74 ºC",
+       ""
       ]
      ],
      "flags": [
@@ -255,7 +388,7 @@
      ],
      "unparsed": [
       {
-       "text": "Direct measurement with\ndigital tachometer\nComparison with\nstandard thermometer\nBased on NIMT\n(TM/CG02/TT01/V03)",
+       "text": "Comparison with\nstandard thermometer\nBased on NIMT\n(TM/CG02/TT01/V03)\nComparison with\nstandard thermometer\nComparison with\nstandard thermometer",
        "kind": "unknown_code"
       }
      ]
@@ -265,10 +398,10 @@
   },
   {
    "field": "5. ความชื้น (5. Humidity) 6. มวล (6. Mass)",
-   "page": 3,
+   "page": 4,
    "rows": [
     {
-     "page": 3,
+     "page": 4,
      "parameter": "Thermo hygrometer\nTemperature\n15 ºC to < 20 ºC\n20 ºC to 40 ºC\nRelative humidity\n@ 25 ºC\n20 % to < 35 %\n35 % to 75 %\n> 75 % to 85 %\nTemperature data logger\n-30 ºC to 40 ºC\nElectronic balance\n1 mg to 1 000 mg\n> 1 g to 10 g\n> 10 g to 20 g\n> 20 g to 50 g\n> 50 g to 100 g\n> 100 g to 200 g\n> 200 g to 500 g\n> 500 g to 2 000 g",
      "cmc": "0.78 ºC\n0.40 ºC\n4.4 %\n3.3 %\n5.2 %\n0.60 ºC\n29 µg\n40 µg\n50 µg\n78 µg\n0.15 mg\n0.28 mg\n8.3 mg\n12 mg",
      "method": "Comparison with standard\nthermometer\nComparison with standard\nthermo-hygrometer\nComparison with standard\nThermometer in\ncontrolled chamber\nBased on UKAS LAB 14 :\n2022",
@@ -398,14 +531,58 @@
    ]
   },
   {
-   "field": "1. ไฟฟ้า (1. Electrical) 2. อุณหภูมิ (2. Temperature)",
-   "page": 4,
+   "field": "7. ความถี่ (7. Frequency)",
+   "page": 5,
    "rows": [
     {
-     "page": 4,
-     "parameter": "Centrifuge\n100 r/min to < 500 r/min\n500 r/min to 14 000 r/min\nTemperature controlled\nenclosures\n-80 ºC to > -40 ºC\n-40 ºC to -20 ºC\n> -20 ºC to 4 ºC\n> 4 ºC to 100 ºC\n> 100 ºC to 150 ºC\nLiquid Bath\n0ºC to 95 ºC\nAutoclave\n110 ºC to 130 ºC",
-     "cmc": "2.1 r/min\n2.4 r/min\n1.6 ºC\n0.55 ºC\n0.51 ºC\n0.45 ºC\n1.1 ºC\n0.38 ºC\n0.51 ºC",
-     "method": "Direct measurement with\ndigital tachometer\nTLAS G-20\nBased on ASTM E715-80\nBased on BS 2646-1: 2021",
+     "page": 5,
+     "parameter": "Stop watch\nQuartz oscillator time base\n32 Hz\n32768 Hz",
+     "cmc": "0.025 mHz/Hz\n9.2 µHz/Hz",
+     "method": "Direct measurement with\nfrequency counter standard",
+     "lines": [
+      [
+       "Stop watch",
+       "",
+       "Direct measurement with"
+      ],
+      [
+       "Quartz oscillator time base",
+       "",
+       "frequency counter standard"
+      ],
+      [
+       "32 Hz",
+       "0.025 mHz/Hz",
+       ""
+      ],
+      [
+       "32768 Hz",
+       "9.2 µHz/Hz",
+       ""
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nfrequency counter standard",
+       "kind": "description"
+      }
+     ]
+    }
+   ],
+   "standards": []
+  },
+  {
+   "field": "1. ไฟฟ้า (1. Electrical) 2. อุณหภูมิ (2. Temperature)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "Centrifuge\n100 r/min to < 500 r/min\n500 r/min to 14 000 r/min\nTemperature controlled\nenclosures\n-80 ºC to > -40 ºC\n-40 ºC to -20 ºC\n> -20 ºC to 4 ºC\n> 4 ºC to 100 ºC\n> 100 ºC to 150 ºC\nLiquid Bath\n0ºC to 95 ºC\nAutoclave\n110 ºC to 130 ºC\nCOD Reactor / Dry Bath\n25 ºC to 50 ºC\n>50 ºC to 100 ºC",
+     "cmc": "2.1 r/min\n2.4 r/min\n1.6 ºC\n0.55 ºC\n0.51 ºC\n0.45 ºC\n1.1 ºC\n0.38 ºC\n0.51 ºC\n0.36 ºC\n0.70 ºC",
+     "method": "Direct measurement with\ndigital tachometer\nTLAS G-20\nBased on ASTM E715-80\nBased on BS 2646-1: 2021\nComparison with\nstandard thermometer",
      "lines": [
       [
        "Centrifuge",
@@ -476,6 +653,21 @@
        "110 ºC to 130 ºC",
        "0.51 ºC",
        ""
+      ],
+      [
+       "COD Reactor / Dry Bath",
+       "",
+       "Comparison with"
+      ],
+      [
+       "25 ºC to 50 ºC",
+       "0.36 ºC",
+       "standard thermometer"
+      ],
+      [
+       ">50 ºC to 100 ºC",
+       "0.70 ºC",
+       ""
       ]
      ],
      "standards": [
@@ -526,10 +718,10 @@
   },
   {
    "field": "3. เครื่องมือแพทย์ (3. Medical device)",
-   "page": 5,
+   "page": 7,
    "rows": [
     {
-     "page": 5,
+     "page": 7,
      "parameter": "Pure-tone audiometer with\nearphone\nSupra-aural earphone\nFrequency\n@ 125 Hz to 8 kHz\n70 dB HL\nSound pressure level\n@ 125 Hz to 8 kHz\n70 dB HL\nMasking noise\n@ 125 Hz to 8 kHz\n70 dB HL\nTotal harmonic distortion\n@ 125 Hz to 8 kHz\n70 dB HL to 110 dB HL\nAccuracy of control\n@ 1 kHz\n10 dB HL to 100 dB HL",
      "cmc": "0.93 %\n0.45 dB\n0.81 dB\n1.6 %\n0.51 dB",
      "method": "Based on IEC 60645-1:\n2017",
@@ -635,7 +827,7 @@
      ]
     },
     {
-     "page": 6,
+     "page": 8,
      "parameter": "Pure-tone audiometer with\nearphone (Cont.)\nCircumaural earphone\nFrequency\n@ 125 Hz to 8 kHz\n70 dB HL\nSound pressure level\n@ 125 Hz to 8 kHz\n70 dB HL\nMasking noise\n@ 125 Hz to 8 kHz\n70 dB HL\nTotal harmonic\ndistortion\n@ 125 Hz to 8 kHz\n60 dB HL to 100 dB HL\nAccuracy of control\n@ 1 kHz\n10 dB HL to 100 dB HL",
      "cmc": "0.93 %\n0.44 dB\n0.43 dB\n1.6 %\n0.48 dB",
      "method": "Based on IEC 60645-1:\n2017",
@@ -756,10 +948,10 @@
   },
   {
    "field": "4. มวล (4. Mass) 5.เคมี (5. Chemical)",
-   "page": 7,
+   "page": 9,
    "rows": [
     {
-     "page": 7,
+     "page": 9,
      "parameter": "Electronic balance\n1 mg to 1 000 mg\n> 1 g to 10 g\n> 10 g to 20 g\n> 20 g to 50 g\n>50 g to 100 g\n> 100 g to 200 g\n> 200 g to 500 g\n> 500 g to 2 000 g\npH meter\nDC voltage\n-414.12 mV to 414.12 mV\nNominal pH\n4\n7\n10",
      "cmc": "29 µg\n40 µg\n50 µg\n78 µg\n0.15 mg\n0.28 mg\n8.3 mg\n12 mg\n0.091 mV\n0.015\n0.015\n0.020",
      "method": "Based on UKAS LAB 14 :\n2022\nDirect measurement with\nstandard voltage\nDirect measurement with\ncertified reference\nmaterial (CRM)",

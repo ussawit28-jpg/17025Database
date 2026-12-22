@@ -1,6 +1,6 @@
 {
  "source": "https://center.tisi.go.th",
- "checked_at": "2026-12-20T22:39:29+00:00",
+ "checked_at": "2026-12-22T01:42:56+00:00",
  "parser_version": "23adc6e5e391",
  "counts": {
   "labs": 852,
@@ -14,13 +14,16 @@
    "ไฟล์ภาพ อ่านอัตโนมัติไม่ได้": 2,
    "อ่านได้แต่มีข้อสังเกต": 2
   },
-  "rows": 18018,
+  "rows": 18020,
   "stale": 0
  },
  "added": [],
  "removed": [],
- "scopes_reparsed": [],
+ "scopes_reparsed": [
+  722,
+  937
+ ],
  "failures": [],
  "contact_redactions": 0,
- "duration_s": 2091
+ "duration_s": 1912
 }
