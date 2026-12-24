@@ -3,10 +3,10 @@
  "type": "testing",
  "accreditation_no": "0531",
  "source": {
-  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_160/8t3J2XKt4z-date_time20211101_081119.pdf",
-  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_64_160/8t3J2XKt4z-date_time20211101_081119.pdf",
-  "sha256": "40b6dc1160ebc10b067dfa5bd94db73f3f31072a90992cb3dab832604f7563e2",
-  "bytes": 71016
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-64-160/e8ff8be44e4a50d46ac7c83bf0cfdc60.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST-64-160/e8ff8be44e4a50d46ac7c83bf0cfdc60.pdf",
+  "sha256": "bdcce9110737e9df9efcae3cda31b77f37ae009e05edd54080118bef35855df4",
+  "bytes": 761981
  },
  "parser_version": "23adc6e5e391",
  "status": "อ่านสำเร็จ",
@@ -15,9 +15,9 @@
  "header": {
   "certificate_no": "21-LB0033",
   "accreditation_no": "0531",
-  "issue_no": "2",
-  "valid_from": "25 ตุลาคม พ.ศ. 2564",
-  "valid_to": "30 สิงหาคม พ.ศ. 2569",
+  "issue_no": "3",
+  "valid_from": "27 พฤศจิกายน พ.ศ. 2569",
+  "valid_to": "30 สิงหาคม พ.ศ. 2574",
   "kind": "testing"
  },
  "notes": [],
@@ -30,7 +30,7 @@
     {
      "page": 1,
      "parameter": "- ระดับเสียงรถขณะวิ่ง\n(Acceleration noise)\n- ระดับเสียงรถขณะอยู่กับที่\n(Stationary noise)",
-     "method": "- มอก. 2264-2549\n(TIS 2246-2549 (2006))\n- UN Regulation No.51 the 02\nseries of amendments\n- ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณลักษณะ\nสมรรถนะ และระบบการทำงาน\nร่วมกัน และกำหนด หลักเกณฑ์\nวิธีการและเงื่อนไขการรับรอง\nแบบเครื่องกำเนิดพลังงาน ระบบ\nส่งกำลังและระบบไอเสียสำหรับ\nรถยนต์ พ.ศ. 2559\n(Notification of Department of Land\nTransport on characteristics,\nperformance and interoperability and\ntype approval of generator, power\ntrain and exhaust system of motor\nvehicles B.E. 2559 (2016))",
+     "method": "- มอก. 2264-2549\n(TIS 2246-2549 (2006))\n- UN Regulation No.51 the 02\nseries of amendments\n- ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณลักษณะสมรรถนะ\nและระบบการทำงานร่วมกัน และ\nกำหนด หลักเกณฑ์ วิธีการและ\nเงื่อนไขการรับรองแบบเครื่อง\nกำเนิดพลังงาน ระบบส่งกำลัง\nและระบบไอเสียสำหรับรถยนต์\nพ.ศ. 2559\n(Notification of Department of Land\nTransport on characteristics, performance\nand interoperability and type approval of\ngenerator, power train and exhaust\nsystem of motor vehicles B.E. 2559\n(2016))",
      "standards": [
       {
        "raw": "มอก. 2264-2549",
@@ -53,7 +53,7 @@
      ],
      "unparsed": [
       {
-       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณลักษณะ\nสมรรถนะ และระบบการทำงาน\nร่วมกัน และกำหนด หลักเกณฑ์\nวิธีการและเงื่อนไขการรับรอง\nแบบเครื่องกำเนิดพลังงาน ระบบ\nส่งกำลังและระบบไอเสียสำหรับ\nรถยนต์ พ.ศ. 2559\n(Notification of Department of Land\nTransport on characteristics,\nperformance and interoperability and\ntype approval of generator, power\ntrain and exhaust system of motor\nvehicles B.E. 2559 (2016))",
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณลักษณะสมรรถนะ\nและระบบการทำงานร่วมกัน และ\nกำหนด หลักเกณฑ์ วิธีการและ\nเงื่อนไขการรับรองแบบเครื่อง\nกำเนิดพลังงาน ระบบส่งกำลัง\nและระบบไอเสียสำหรับรถยนต์\nพ.ศ. 2559\n(Notification of Department of Land\nTransport on characteristics, performance\nand interoperability and type approval of\ngenerator, power train and exhaust\nsystem of motor vehicles B.E. 2559\n(2016))",
        "kind": "description"
       }
      ]
@@ -85,7 +85,7 @@
     {
      "page": 2,
      "parameter": "- ระดับเสียงแตรสัญญาณ\n(Audible warning devices sound level)",
-     "method": "- มอก. 771-2550\n(TIS 771-2550 (2007))\n- UN Regulation No. 28 the\n00 series of amendments\n- ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะและการติดตั้งแตร\nสัญญาณ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบแตรสัญญาณและ\nแบบการติดตั้งแตรสัญญาณ\nสำหรับรถยนต์และ\nรถจักรยานยนต์ พ.ศ. 2559\n(Notification of Department of Land\nTransport on Specification,\ncharacteristics, installation and type\napproval of audible warning device of\nmotor vehicles and motorcycles B.E.\n2559 (2016))",
+     "method": "- มอก. 771-2550\n(TIS 771-2550 (2007))\n- UN Regulation No. 28 the\n00 series of amendments\n- ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะและการติดตั้งแตร\nสัญญาณ และกำหนด หลักเกณฑ์\nวิธีการ และเงื่อนไขการรับรอง\nแบบแตรสัญญาณและแบบการ\nติดตั้งแตรสัญญาณสำหรับรถยนต์\nและรถจักรยานยนต์ พ.ศ. 2559\n(Notification of Department of Land\nTransport on Specification,\ncharacteristics, installation and type\napproval of audible warning device of\nmotor vehicles and motorcycles B.E.\n2559 (2016))",
      "standards": [
       {
        "raw": "มอก. 771-2550 | TIS 771-2550 (2007)",
@@ -102,7 +102,7 @@
      ],
      "unparsed": [
       {
-       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะและการติดตั้งแตร\nสัญญาณ และกำหนด\nหลักเกณฑ์ วิธีการ และเงื่อนไข\nการรับรองแบบแตรสัญญาณและ\nแบบการติดตั้งแตรสัญญาณ\nสำหรับรถยนต์และ\nรถจักรยานยนต์ พ.ศ. 2559\n(Notification of Department of Land\nTransport on Specification,\ncharacteristics, installation and type\napproval of audible warning device of\nmotor vehicles and motorcycles B.E.\n2559 (2016))",
+       "text": "ประกาศกรมการขนส่งทางบก\nเรื่อง กำหนดคุณสมบัติ\nคุณลักษณะและการติดตั้งแตร\nสัญญาณ และกำหนด หลักเกณฑ์\nวิธีการ และเงื่อนไขการรับรอง\nแบบแตรสัญญาณและแบบการ\nติดตั้งแตรสัญญาณสำหรับรถยนต์\nและรถจักรยานยนต์ พ.ศ. 2559\n(Notification of Department of Land\nTransport on Specification,\ncharacteristics, installation and type\napproval of audible warning device of\nmotor vehicles and motorcycles B.E.\n2559 (2016))",
        "kind": "description"
       }
      ]
