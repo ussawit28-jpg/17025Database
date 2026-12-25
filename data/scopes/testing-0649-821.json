@@ -3,78 +3,52 @@
  "type": "testing",
  "accreditation_no": "0649",
  "source": {
-  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_234/6HiifXnKPy-date_time20260320_020323.pdf",
-  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_68_234/6HiifXnKPy-date_time20260320_020323.pdf",
-  "sha256": "152a25a2b49f565c02d257f5da0991663193fb50d570581ecfaa4875e54a2163",
-  "bytes": 234391
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_378/TtTPmUWNdk-date_time20250506_100500.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/TEST_67_378/TtTPmUWNdk-date_time20250506_100500.pdf",
+  "sha256": "1e39420e8f6a62431bb9e6966e2513d25007ad6a1f408bb8a22f44d943039899",
+  "bytes": 176134
  },
  "parser_version": "23adc6e5e391",
  "status": "อ่านสำเร็จ",
- "pages": 3,
+ "pages": 6,
  "flags": [],
  "header": {
-  "certificate_no": "24-LB0041",
-  "accreditation_no": "0649",
+  "certificate_no": "23-LB0158",
+  "accreditation_no": "0357",
   "issue_no": "4",
-  "valid_from": "24 กุมภาพันธ์ พ.ศ. 2569",
-  "valid_to": "11 ตุลาคม พ.ศ. 2571",
+  "valid_from": "25 มีนาคม พ.ศ. 2568",
+  "valid_to": "6 เมษายน พ.ศ. 2571",
   "kind": "testing"
  },
  "notes": [],
  "blocks": [
   {
    "field": "สาขาไฟฟ้า (Electrical field)",
-   "product": "1. สายไฟฟ้าแรงดันสูงหุ้มด้วยฉนวน\nครอสลิงกด์พอลิเอทิลีน สำหรับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่\n60 กิโลโวลต์ ถึง 115 กิโลโวลต์\n(Power cables with XLPE insulated for\nrated voltage from 60 kV up to 115 kV)",
+   "product": "1. Cables",
    "page": 1,
    "rows": [
     {
      "page": 1,
-     "parameter": "- การปล่อยประจุบางส่วน\n(Partial discharge test)\n- ความทนไฟฟ้าของสายไฟฟ้า\n(Voltage test of cables)\n- ความทนไฟฟ้าของเปลือก\n(Voltage test of sheath)",
-     "method": "- มอก. 2202-2547\n(TIS 2202-2547 (2004))",
+     "parameter": "- Tests on electric and optical\nfibre cables under fire\nconditions\n• Part 3-21: Test for vertical\nflame spread of\nvertically-mounted\nbunched wires or cables-\ncategory A F/R",
+     "method": "- IEC 60332-3-21 First\nEdition 2000-10",
      "standards": [
       {
-       "raw": "มอก. 2202-2547 | TIS 2202-2547 (2004)",
-       "key": "TIS 2202",
-       "family": "TIS 2202",
+       "raw": "IEC 60332-3-21",
+       "key": "IEC 60332-3-21",
+       "family": "IEC 60332",
        "role": "หลัก"
       }
      ]
-    }
-   ],
-   "standards": [
-    {
-     "key": "TIS 2202",
-     "family": "TIS 2202",
-     "role": "หลัก"
-    }
-   ]
-  },
-  {
-   "field": "สาขาไฟฟ้า (Electrical field)",
-   "product": "2. สายไฟฟ้าแรงดันสูงหุ้มด้วยฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่\n1 กิโลโวลต์ ถึงไม่เกิน 30 กิโลโวลต์\n(Power cables with extruded insulation\nand their accessories for rated voltages\nfrom 1 kV (Um = 1.2 kV) up to 30 kV\n(Um = 36 kV))\n- เล่ม 2 สายไฟฟ้าใช้กับแรงดันไฟฟ้า\nที่กำหนดตั้งแต่ 6 kV ถึงไม่เกิน\n30 kV\n(Part 2 : Cables for rated voltages from 6 kV\n(Um = 7.2 kV) Up to 30 kV (Um = 36 kV))",
-   "page": 1,
-   "rows": [
+    },
     {
      "page": 1,
-     "parameter": "- Electrical resistance of conductors\n- Partial discharge test\n- Voltage test\n- Insulation resistance measurement\nat ambient temperature\n- Insulation resistance measurement\nat maximum conductor temperature",
-     "method": "- มอก. 2143 เล่ม 2 -2567\n(TIS 2143- Part 2-2567 (2024))\n- IEC 60502-2 Edition 3.0:\n2014-02",
+     "parameter": "- Tests on electric and optical\nfibre cables under fire\nconditions\n• Part 3-22: Test for vertical\nflame spread of\nvertically-mounted\nbunched wires or cables-\ncategory A",
+     "method": "- IEC 60332-3-22 First\nEdition 2000-10\n- IEC 60332-3-22 Edition\n1.0 : 2008-12",
      "standards": [
       {
-       "raw": "มอก. 2143 เล่ม 2 -2567",
-       "key": "TIS 2143-2",
-       "family": "TIS 2143",
-       "role": "หลัก"
-      },
-      {
-       "raw": "TIS 2143",
-       "key": "TIS 2143",
-       "family": "TIS 2143",
-       "role": "หลัก"
-      },
-      {
-       "raw": "IEC 60502-2 Edition 3.0:\n2014-02",
-       "key": "IEC 60502-2",
-       "family": "IEC 60502",
+       "raw": "IEC 60332-3-22 | IEC 60332-3-22 Edition\n1.0 : 2008-12",
+       "key": "IEC 60332-3-22",
+       "family": "IEC 60332",
        "role": "หลัก"
       }
      ]
@@ -82,69 +56,57 @@
    ],
    "standards": [
     {
-     "key": "TIS 2143-2",
-     "family": "TIS 2143",
+     "key": "IEC 60332-3-21",
+     "family": "IEC 60332",
      "role": "หลัก"
     },
     {
-     "key": "TIS 2143",
-     "family": "TIS 2143",
-     "role": "หลัก"
-    },
-    {
-     "key": "IEC 60502-2",
-     "family": "IEC 60502",
+     "key": "IEC 60332-3-22",
+     "family": "IEC 60332",
      "role": "หลัก"
     }
    ]
   },
   {
    "field": "สาขาไฟฟ้า (Electrical field)",
-   "product": "3. สายไฟฟ้าอากาศตัวนำอะลูมิเนียม\nหุ้มฉนวนและเปลือกครอสลิงกด์\nพอลิเอทิลีนสำหรับแรงดันไฟฟ้า\nที่กำหนด 25 กิโลโวลต์ และ\n35 กิโลโวลต์\n(Aluminium space aerial power cables\nwith XLPE insulated and sheathed for\nrated voltage 25 kV and 35 kV)",
+   "product": "1.Cables",
    "page": 2,
    "rows": [
     {
      "page": 2,
-     "parameter": "- ความต้านทานของตัวนำ\n(Conductor resistance)\n- ความทนไฟฟ้าของสายไฟ\n(Voltage test of cables)\n- ความต้านทานของฉนวน\n(Insulation resistance)",
-     "method": "- มอก. 2341-2564\n(TIS 2341-2564 (2021))",
+     "parameter": "- Tests on electric and optical\nfibre cables under fire\nconditions\n• Part 3-23: Test for vertical\nflame spread of\nvertically-mounted\nbunched wires or cables-\ncategory B",
+     "method": "- IEC 60332-3-23 First\nEdition 2000-10\n- IEC 60332-3-23 Edition\n1.0 : 2008-12",
      "standards": [
       {
-       "raw": "มอก. 2341-2564 | TIS 2341-2564 (2021)",
-       "key": "TIS 2341",
-       "family": "TIS 2341",
+       "raw": "IEC 60332-3-23 | IEC 60332-3-23 Edition\n1.0 : 2008-12",
+       "key": "IEC 60332-3-23",
+       "family": "IEC 60332",
        "role": "หลัก"
       }
      ]
     },
     {
      "page": 2,
-     "flags": [
-      "ไม่มีข้อความวิธี"
-     ]
-    }
-   ],
-   "standards": [
-    {
-     "key": "TIS 2341",
-     "family": "TIS 2341",
-     "role": "หลัก"
-    }
-   ]
-  },
-  {
-   "field": "สาขาไฟฟ้า (Electrical field)",
-   "product": "4. Self–supporting aerial cables\n(Twisted aerial cable) of rated\nvoltages 22 kV and 33 kV",
-   "page": 2,
-   "rows": [
-    {
-     "page": 2,
-     "parameter": "- Measurement of electrical resistance\nof conductor\n- Partial discharge test\n- High-voltage test : A.C. voltage test\n- Insulation resistance test",
-     "method": "- PEA Specification No. :\nRCBL - 028/2548",
+     "parameter": "- Tests on electric and optical\nfibre cables under fire\nconditions\n• Part 3-24: Test for vertical\nflame spread of\nvertically-mounted\nbunched wires or cables-\ncategory C",
+     "method": "- IEC 60332-3-24 First\nEdition 2000-10\n- - IEC 60332-3-24 Edition\n1.0 : 2008-12",
      "standards": [
       {
-       "raw": "PEA Specification No. :\nRCBL - 028",
-       "key": "PEA RCBL-028",
-       "family": "PEA RCBL-028",
+       "raw": "IEC 60332-3-24 | IEC 60332-3-24 Edition\n1.0 : 2008-12",
+       "key": "IEC 60332-3-24",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 2,
+     "parameter": "- Tests on electric and optical\nfibre cables under fire\nconditions\n• Part 3-25: Test for vertical\nflame spread of\nvertically-mounted\nbunched wires or cables-\ncategory D",
+     "method": "- IEC 60332-3-25 First\nEdition 2000-10\n- IEC 60332-3-25 Edition\n1.0 : 2008-12",
+     "standards": [
+      {
+       "raw": "IEC 60332-3-25 | IEC 60332-3-25 Edition\n1.0 : 2008-12",
+       "key": "IEC 60332-3-25",
+       "family": "IEC 60332",
        "role": "หลัก"
       }
      ]
@@ -152,62 +114,88 @@
    ],
    "standards": [
     {
-     "key": "PEA RCBL-028",
-     "family": "PEA RCBL-028",
+     "key": "IEC 60332-3-23",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-3-24",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-3-25",
+     "family": "IEC 60332",
      "role": "หลัก"
     }
    ]
   },
   {
    "field": "สาขาไฟฟ้า (Electrical field)",
-   "product": "5. ตัวนำลวดกลมตีเกลียวร่วมศูนย์กลาง\nสำหรับสายไฟฟ้าเหนือดิน\n(Round wire concentric lay overhead\nelectrical stranded conductors)",
-   "page": 2,
-   "rows": [
-    {
-     "page": 2,
-     "parameter": "- ความต้านทานกระแสตรงของตัวนำ\n(Conductor DC resistance of wires)\n- แรงดึงขาดของลวด\n(Breaking strength of wires)",
-     "method": "- มอก. 85-2548\n(TIS 85-2548 (2005))",
-     "standards": [
-      {
-       "raw": "มอก. 85-2548 | TIS 85-2548 (2005)",
-       "key": "TIS 85",
-       "family": "TIS 85",
-       "role": "หลัก"
-      }
-     ]
-    }
-   ],
-   "standards": [
-    {
-     "key": "TIS 85",
-     "family": "TIS 85",
-     "role": "หลัก"
-    }
-   ]
-  },
-  {
-   "field": "สาขาไฟฟ้า (Electrical field)",
-   "product": "6. สายทองแดงตีเกลียวหุ้มฉนวน XLPE\nและเปลือกนอก PVC (Service drop)\n(LV cables with copper conductor, XLPE\ninsulation and PVC jacket (Service drop))",
+   "product": "1. Cables",
    "page": 3,
    "rows": [
     {
      "page": 3,
-     "parameter": "- Conductor DC resistance per unit\nlength\n- AC voltage tests\n- Insulation resistance",
-     "method": "- ANSI/ NEMA WC 70-2009/\nICEA S-95-658-2009",
+     "parameter": "- Measurement of smoke\ndensity of cables burning\nunder defined conditions\n• Part 2: Test procedure\nand requirements",
+     "method": "- IEC 61034-2 Edition 3.1 :\n2013-06",
      "standards": [
       {
-       "raw": "ANSI/ NEMA WC 70-2009",
-       "key": "ANSI/NEMA WC70",
-       "family": "ANSI/NEMA WC70",
-       "role": "หลัก",
-       "aliases": [
-        "NEMA WC70"
-       ]
-      },
+       "raw": "IEC 61034-2 Edition 3.1 :\n2013-06",
+       "key": "IEC 61034-2",
+       "family": "IEC 61034",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Resistance to fire of cables\nrequired to maintain circuit\nintegrity under fire conditions\n• Resistance to fire alone,\nProtocol C\n• Resistance to fire with\nwater, Protocol W\n• Resistance to fire with\nmechanical shock,\nProtocol Z",
+     "method": "- BS 6387 : 2013",
+     "standards": [
       {
-       "raw": "ICEA S-95-658-2009",
-       "key": "ICEA S-95-658",
-       "family": "ICEA S-95-658",
+       "raw": "BS 6387 : 2013",
+       "key": "BS 6387",
+       "family": "BS 6387",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 3,
+     "parameter": "- Test on electric cables under\nfire conditions\n• Part 1-2 : Test for vertical\nflame propagation for a\nsingle insulated wire or\ncable-Procedure for 1 kW\npre-mixed flame",
+     "method": "- IEC 60332-1-2 Edition 1.0\n2015-07",
+     "standards": [
+      {
+       "raw": "IEC 60332-1-2 Edition 1.0\n2015-07",
+       "key": "IEC 60332-1-2",
+       "family": "IEC 60332",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Test on gases evolved during\ncombustion of materials\nfrom cables\n• Part 1 : Determination of\nthe halogen acid gas\ncontent",
+     "method": "- IEC 60754-1 Edition 3.0\n2011-11",
+     "standards": [
+      {
+       "raw": "IEC 60754-1 Edition 3.0\n2011-11",
+       "key": "IEC 60754-1",
+       "family": "IEC 60754",
+       "role": "หลัก"
+      }
+     ]
+    },
+    {
+     "page": 4,
+     "parameter": "- Test on gases evolved during\ncombustion of materials\nfrom cables\n• Part 2 : Determination of\nacidity (by pH\nmeasurement) and\nconductivity",
+     "method": "- IEC 60754-2 Edition 2.0\n2011-11",
+     "standards": [
+      {
+       "raw": "IEC 60754-2 Edition 2.0\n2011-11",
+       "key": "IEC 60754-2",
+       "family": "IEC 60754",
        "role": "หลัก"
       }
      ]
@@ -215,34 +203,76 @@
    ],
    "standards": [
     {
-     "key": "ANSI/NEMA WC70",
-     "family": "ANSI/NEMA WC70",
-     "role": "หลัก",
-     "aliases": [
-      "NEMA WC70"
-     ]
+     "key": "IEC 61034-2",
+     "family": "IEC 61034",
+     "role": "หลัก"
     },
     {
-     "key": "ICEA S-95-658",
-     "family": "ICEA S-95-658",
+     "key": "BS 6387",
+     "family": "BS 6387",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60332-1-2",
+     "family": "IEC 60332",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60754-1",
+     "family": "IEC 60754",
+     "role": "หลัก"
+    },
+    {
+     "key": "IEC 60754-2",
+     "family": "IEC 60754",
      "role": "หลัก"
     }
    ]
   },
   {
    "field": "สาขาไฟฟ้า (Electrical field)",
-   "product": "7. สายไฟฟ้าอะลูมิเนียมหุ้มด้วยฉนวน\nโพลิไวนิลคลอไรด์\n(PVC - insulated aluminium cables)",
-   "page": 3,
+   "product": "2. สายไฟฟ้าหุ้มฉนวนพอลิไวนิลคลอ\nไรด์ แรงดันไฟฟ้าที่กำหนดไม่เกิน\n450/750 โวลต์\n(Polyvinyl chloride insulated cables of\nrated voltages up to and including\n450/750 V)",
+   "page": 4,
    "rows": [
     {
-     "page": 3,
-     "parameter": "- ความต้านทานกระแสตรงของตัวนำ\n(Conductor DC resistance)\n- ความทนไฟฟ้าของสายไฟ\n(Voltage test of cables)",
-     "method": "- มอก. 293-2541\n(TIS 293-2541 (1998))",
+     "page": 4,
+     "parameter": "- ความทนแรงดันไฟฟ้า\n(Voltage test)\n- ความต้านทานไฟฟ้าของตัวนำ\n(Electrical resistance of conductors)\n- ความต้านทานของฉนวน\n(Insulation resistance)",
+     "method": "- มอก. 11 เล่ม 1 – 2553\n(TIS 11 Part 1-2553 (2010))\n- มอก. 11 เล่ม 2 – 2553\n(TIS 11 Part 2-2553 (2010))\n- มอก. 11 เล่ม 3 – 2553\n(TIS 11 Part 3-2553 (2010))\n- มอก. 11 เล่ม 4 – 2553\n(TIS 11 Part 4-2553 (2010))\n- มอก. 11 เล่ม 5 – 2553\n(TIS 11 Part 5-2553 (2010))\n- มอก. 11 เล่ม 101 – 2559\n(TIS 11 Part 101-2559 (2016))",
      "standards": [
       {
-       "raw": "มอก. 293-2541 | TIS 293-2541 (1998)",
-       "key": "TIS 293",
-       "family": "TIS 293",
+       "raw": "มอก. 11 เล่ม 1 – 2553 | TIS 11 Part 1-2553 (2010)",
+       "key": "TIS 11-1",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 2 – 2553 | TIS 11 Part 2-2553 (2010)",
+       "key": "TIS 11-2",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 3 – 2553 | TIS 11 Part 3-2553 (2010)",
+       "key": "TIS 11-3",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 4 – 2553 | TIS 11 Part 4-2553 (2010)",
+       "key": "TIS 11-4",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 5 – 2553 | TIS 11 Part 5-2553 (2010)",
+       "key": "TIS 11-5",
+       "family": "TIS 11",
+       "role": "หลัก"
+      },
+      {
+       "raw": "มอก. 11 เล่ม 101 – 2559 | TIS 11 Part 101-2559 (2016)",
+       "key": "TIS 11-101",
+       "family": "TIS 11",
        "role": "หลัก"
       }
      ]
@@ -250,8 +280,141 @@
    ],
    "standards": [
     {
-     "key": "TIS 293",
-     "family": "TIS 293",
+     "key": "TIS 11-1",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-2",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-3",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-4",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-5",
+     "family": "TIS 11",
+     "role": "หลัก"
+    },
+    {
+     "key": "TIS 11-101",
+     "family": "TIS 11",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "3. สายไฟฟ้าสำหรับวงจรควบคุม\n(Control cables)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- ความทนทางไฟฟ้า\n(Voltage test)\n- ความต้านทานของตัวนำ\n(Electrical resistance of conductors)\n- ความต้านทานของฉนวน\n(Insulation resistance)",
+     "method": "- มอก. 838 – 2531\n(TIS 838-2531 (1988))",
+     "standards": [
+      {
+       "raw": "มอก. 838 – 2531 | TIS 838-2531 (1988)",
+       "key": "TIS 838",
+       "family": "TIS 838",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 838",
+     "family": "TIS 838",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "4. สายไฟฟ้าแรงดันสูงหุ้มด้วยฉนวน\nและอุปกรณ์ส่วนควบใช้กับ\nแรงดันไฟฟ้าที่กำหนดตั้งแต่ 1 กิโล\nโวลต์ ถึงไม่เกิน 30 กิโลโวลต์\n( Power cables with extruded insulation\nand their accessories for rated voltages\nfrom 1 kV (Um = 1.2 kV) up to 30 kV\n(Um = 36 kV)\nPart 1 ; Cables for rated\nvoltage of 1 kV (Um = 1,2 kV)\nand 3 kV (Um = 3,6 kV)",
+   "page": 5,
+   "rows": [
+    {
+     "page": 5,
+     "parameter": "- Measurement of the\nelectrical resistance of\nconductors\n- Voltage test\n- Insulation resistance\nmeasurement at ambient\ntemperature\n- Insulation resistance\nmeasurement at maximum\nconductor temperature",
+     "method": "- มอก. 2143 เล่ม 1 – 2567\n(TIS 2143 Part 1-2567 (2024))",
+     "standards": [
+      {
+       "raw": "มอก. 2143 เล่ม 1 – 2567 | TIS 2143 Part 1-2567 (2024)",
+       "key": "TIS 2143-1",
+       "family": "TIS 2143",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2143-1",
+     "family": "TIS 2143",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "5. ตัวนำไฟฟ้าของสายไฟฟ้าหุ้มฉนวน\n(Conductors of insulated cables)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- ความต้านทานไฟฟ้า\n(Electrical resistance)",
+     "method": "- มอก. 2427 – 2552\n(TIS 2427-2552 (2009))",
+     "standards": [
+      {
+       "raw": "มอก. 2427 – 2552 | TIS 2427-2552 (2009)",
+       "key": "TIS 2427",
+       "family": "TIS 2427",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 2427",
+     "family": "TIS 2427",
+     "role": "หลัก"
+    }
+   ]
+  },
+  {
+   "field": "สาขาไฟฟ้า (Electrical field)",
+   "product": "6. ตัวนำไฟฟ้าทองแดงรีดแข็งสำหรับ\nสายส่งกำลังเหนือดิน\n(Hard-drawn copper conductors for over-\nhead power transmission)",
+   "page": 6,
+   "rows": [
+    {
+     "page": 6,
+     "parameter": "- ความต้านทาน\n(Electrical resistance)",
+     "method": "- มอก. 64 - 2517\n(TIS 64-2517 (1974))",
+     "standards": [
+      {
+       "raw": "มอก. 64 - 2517 | TIS 64-2517 (1974)",
+       "key": "TIS 64",
+       "family": "TIS 64",
+       "role": "หลัก"
+      }
+     ]
+    }
+   ],
+   "standards": [
+    {
+     "key": "TIS 64",
+     "family": "TIS 64",
      "role": "หลัก"
     }
    ]
