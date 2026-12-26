@@ -3,20 +3,20 @@
  "type": "calibration",
  "accreditation_no": "0062",
  "source": {
-  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_220/wd70jNZIZb-date_time20260630_010643.pdf",
-  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_68_220/wd70jNZIZb-date_time20260630_010643.pdf",
-  "sha256": "6da2e2b28b32061ad788877f755d8cbff178d53682585d98a8fdfcdda313686d",
-  "bytes": 269296
+  "url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_017/FWlkqVEWlz-date_time20261225_101254.pdf",
+  "stable_url": "https://na6701.tisi.go.th/srv/itisi-attach/files/applicants/check_files/CAL_69_017/FWlkqVEWlz-date_time20261225_101254.pdf",
+  "sha256": "09ebfba0aca5fc5098fd62c5011362b0098fbe8d04c130fed916ca4ff278e56d",
+  "bytes": 278821
  },
  "parser_version": "23adc6e5e391",
  "status": "อ่านสำเร็จ",
- "pages": 13,
+ "pages": 15,
  "flags": [],
  "header": {
   "certificate_no": "21-LB0037",
   "accreditation_no": "0062",
-  "issue_no": "8",
-  "valid_from": "29 พฤษภาคม พ.ศ. 2569",
+  "issue_no": "9",
+  "valid_from": "23 พฤศจิกายน พ.ศ. 2569",
   "valid_to": "29 ตุลาคม พ.ศ. 2571",
   "kind": "calibration"
  },
@@ -72,6 +72,14 @@
   {
    "page": 13,
    "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 14,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
+  },
+  {
+   "page": 15,
+   "text": "*ค่าความไม่แน่นอน (±) ที่ระดับความเชื่อมั่นประมาณ 95 %\nและมีความหมายเป็นไปตามเอกสารวิชาการเรื่อง ขีดความสามารถของการสอบเทียบและการวัด (TLA-03)\n(* Expressed as an uncertainty (±) providing a level of confidence of approximately 95%\nand the term “CMCs” has been expressed in the technical document (TLA-03))"
   }
  ],
  "blocks": [
@@ -82,7 +90,7 @@
     {
      "page": 1,
      "parameter": "Conventional mass\nClass F1\n1 mg\n2 mg\n5 mg\n10 mg\n20 mg\n50 mg\n100 mg\n200 mg\n500 mg\n1 g\n2 g\n5 g\n10 g\n20 g",
-     "cmc": "6.0 µg\n6.0 µg\n6.0 µg\n8.0 µg\n10 µg\n12 µg\n16 µg\n20 µg\n25 µg\n30 µg\n40 µg\n50 µg\n60 µg\n80 µg",
+     "cmc": "4.0 µg\n4.0 µg\n4.0 µg\n4.0 µg\n5.0 µg\n6.0 µg\n7.0 µg\n9.0 µg\n20 µg\n20 µg\n20 µg\n30 µg\n40 µg\n40 µg",
      "method": "Based on\nOIML R111-1:2004",
      "lines": [
       [
@@ -97,72 +105,72 @@
       ],
       [
        "1 mg",
-       "6.0 µg",
+       "4.0 µg",
        ""
       ],
       [
        "2 mg",
-       "6.0 µg",
+       "4.0 µg",
        ""
       ],
       [
        "5 mg",
-       "6.0 µg",
+       "4.0 µg",
        ""
       ],
       [
        "10 mg",
-       "8.0 µg",
+       "4.0 µg",
        ""
       ],
       [
        "20 mg",
-       "10 µg",
+       "5.0 µg",
        ""
       ],
       [
        "50 mg",
-       "12 µg",
+       "6.0 µg",
        ""
       ],
       [
        "100 mg",
-       "16 µg",
+       "7.0 µg",
        ""
       ],
       [
        "200 mg",
-       "20 µg",
+       "9.0 µg",
        ""
       ],
       [
        "500 mg",
-       "25 µg",
+       "20 µg",
        ""
       ],
       [
        "1 g",
-       "30 µg",
+       "20 µg",
        ""
       ],
       [
        "2 g",
-       "40 µg",
+       "20 µg",
        ""
       ],
       [
        "5 g",
-       "50 µg",
+       "30 µg",
        ""
       ],
       [
        "10 g",
-       "60 µg",
+       "40 µg",
        ""
       ],
       [
        "20 g",
-       "80 µg",
+       "40 µg",
        ""
       ]
      ],
@@ -177,12 +185,12 @@
     },
     {
      "page": 2,
-     "parameter": "Conventional mass\nClass F1\n50 g\n100 g\n200 g\n500 g\n1 kg\n2 kg\n5 kg\n10 kg\n20 kg",
-     "cmc": "0.10 mg\n0.16 mg\n0.30 mg\n0.80 mg\n1.6 mg\n3.0 mg\n8.0 mg\n16 mg\n30 mg",
+     "parameter": "Conventional mass (cont.)\nClass F1\n50 g\n100 g\n200 g\n500 g\n1 kg\n2 kg\n5 kg\n10 kg\n20 kg",
+     "cmc": "50 µg\n70 µg\n0.13 mg\n0.40 mg\n0.70 mg\n1.5 mg\n4.0 mg\n8.0 mg\n13 mg",
      "method": "Based on\nOIML R111-1:2004",
      "lines": [
       [
-       "Conventional mass",
+       "Conventional mass (cont.)",
        "",
        "Based on"
       ],
@@ -193,47 +201,47 @@
       ],
       [
        "50 g",
-       "0.10 mg",
+       "50 µg",
        ""
       ],
       [
        "100 g",
-       "0.16 mg",
+       "70 µg",
        ""
       ],
       [
        "200 g",
-       "0.30 mg",
+       "0.13 mg",
        ""
       ],
       [
        "500 g",
-       "0.80 mg",
+       "0.40 mg",
        ""
       ],
       [
        "1 kg",
-       "1.6 mg",
+       "0.70 mg",
        ""
       ],
       [
        "2 kg",
-       "3.0 mg",
+       "1.5 mg",
        ""
       ],
       [
        "5 kg",
-       "8.0 mg",
+       "4.0 mg",
        ""
       ],
       [
        "10 kg",
-       "16 mg",
+       "8.0 mg",
        ""
       ],
       [
        "20 kg",
-       "30 mg",
+       "13 mg",
        ""
       ]
      ],
@@ -611,7 +619,7 @@
      "page": 6,
      "parameter": "pH meter\nDC voltage\n-414.12 mV to 414.12 mV\nNominal pH\n2\n4\n7\n9\n10\nTemperature probe calibration\n15 °C to 35 °C",
      "cmc": "0.065 mV\n0.006 4\n0.006 3\n0.006 9\n0.007 3\n0.007 9\n0.21 °C",
-     "method": "Direct measurement with\nstandard voltage\ncalibrator\nDirect measurement with\ncertified reference\nmaterial (CRM)\nComparison with\ntemperature standard",
+     "method": "Direct measurement\nwith standard voltage\ncalibrator\nDirect measurement\nwith certified reference\nmaterial (CRM)\nComparison with\ntemperature standard",
      "lines": [
       [
        "pH meter",
@@ -621,12 +629,12 @@
       [
        "DC voltage",
        "",
-       "Direct measurement with"
+       "Direct measurement"
       ],
       [
        "-414.12 mV to 414.12 mV",
        "0.065 mV",
-       "standard voltage"
+       "with standard voltage"
       ],
       [
        "",
@@ -636,12 +644,12 @@
       [
        "Nominal pH",
        "",
-       "Direct measurement with"
+       "Direct measurement"
       ],
       [
        "2",
        "0.006 4",
-       "certified reference"
+       "with certified reference"
       ],
       [
        "4",
@@ -679,7 +687,7 @@
      ],
      "unparsed": [
       {
-       "text": "Direct measurement with\nstandard voltage\ncalibrator\nDirect measurement with\ncertified reference\nmaterial (CRM)\nComparison with\ntemperature standard",
+       "text": "Direct measurement\nwith standard voltage\ncalibrator\nDirect measurement\nwith certified reference\nmaterial (CRM)\nComparison with\ntemperature standard",
        "kind": "description"
       }
      ]
@@ -799,7 +807,7 @@
     },
     {
      "page": 8,
-     "parameter": "Non-automatic weighing\nInstruments\n> 200 g to 250 g\n> 250 g to 300 g\n> 300 g to 400 g\n> 400 g to 500 g\n> 0.5 kg to 1 kg\n> 1 kg to 1.5 kg\n> 1.5 kg to 2 kg\n> 2 kg to 3 kg\n> 3 kg to 4 kg\n> 4 kg to 5 kg\n> 5 kg to 6 kg\n> 6 kg to 7 kg\n> 7 kg to 8 kg\n> 8 kg to 10 kg\n> 10 kg to 15 kg\n> 15 kg to 20 kg",
+     "parameter": "Non-automatic weighing\nInstruments (cont.)\n> 200 g to 250 g\n> 250 g to 300 g\n> 300 g to 400 g\n> 400 g to 500 g\n> 0.5 kg to 1 kg\n> 1 kg to 1.5 kg\n> 1.5 kg to 2 kg\n> 2 kg to 3 kg\n> 3 kg to 4 kg\n> 4 kg to 5 kg\n> 5 kg to 6 kg\n> 6 kg to 7 kg\n> 7 kg to 8 kg\n> 8 kg to 10 kg\n> 10 kg to 15 kg\n> 15 kg to 20 kg",
      "cmc": "0.46 mg\n0.54 mg\n0.70 mg\n0.85 mg\n1.7 mg\n2.5 mg\n3.4 mg\n14 mg\n19 mg\n23 mg\n28 mg\n32 mg\n37 mg\n45 mg\n68 mg\n90 mg",
      "method": "Based on EURAMET cg-18\nVersion 4.0 (11/2015)",
      "lines": [
@@ -809,7 +817,7 @@
        "Based on EURAMET cg-18"
       ],
       [
-       "Instruments",
+       "Instruments (cont.)",
        "",
        "Version 4.0 (11/2015)"
       ],
@@ -905,7 +913,7 @@
     },
     {
      "page": 9,
-     "parameter": "Non-automatic weighing\nInstruments\n> 20 kg to 25 kg\n> 25 kg to 40 kg\n> 40 kg to 60 kg\n> 60 kg to 80 kg\n> 80 kg to 100 kg\n> 100 kg to 150 kg\n> 150 kg to 200 kg\n> 200 kg to 300 kg\n> 300 kg to 400 kg\n> 400 kg to 500 kg\n> 500 kg to 600 kg\n> 600 kg to 700 kg\n> 700 kg to 800 kg\n> 800 kg to 900 kg\n> 900 kg to 1 000 kg",
+     "parameter": "Non-automatic weighing\nInstruments\n> 20 kg to 25 kg\n> 25 kg to 40 kg\n> 40 kg to 60 kg\n> 60 kg to 80 kg\n> 80 kg to 100 kg\n> 100 kg to 150 kg\n> 150 kg to 200 kg\n> 200 kg to 300 kg\n> 300 kg to 400kg\n> 400 kg to 500 kg\n> 500 kg to 600 kg\n> 600 kg to 700 kg\n> 700 kg to 800 kg\n> 800 kg to 900 kg\n> 900 kg to 1 000 kg",
      "cmc": "0.12 g\n0.18 g\n0.27 g\n1.9 g\n2.3 g\n3.5 g\n4.6 g\n6.9 g\n9.1 g\n12 g\n14 g\n39 g\n44 g\n48 g\n53 g",
      "method": "Based on EURAMET cg-18\nVersion 4.0 (11/2015)",
      "lines": [
@@ -960,7 +968,7 @@
        ""
       ],
       [
-       "> 300 kg to 400 kg",
+       "> 300 kg to 400kg",
        "9.1 g",
        ""
       ],
@@ -1006,7 +1014,7 @@
     },
     {
      "page": 10,
-     "parameter": "Non-automatic weighing\nInstruments\n> 1 000 kg to 1 500 kg\n> 1 500 kg to 2 000 kg\n> 2 000 kg to 2 500 kg\n> 2 500 kg to 3 000 kg",
+     "parameter": "Non-automatic weighing\nInstruments (cont.)\n> 1 000 kg to 1 500 kg\n> 1 500 kg to 2 000 kg\n> 2 000 kg to 2 500 kg\n> 2 500 kg to 3 000 kg",
      "cmc": "77 g\n0.13 kg\n0.14 kg\n0.16 kg",
      "method": "Based on EURAMET cg-18\nVersion 4.0 (11/2015)",
      "lines": [
@@ -1016,7 +1024,7 @@
        "Based on EURAMET cg-18"
       ],
       [
-       "Instruments",
+       "Instruments (cont.)",
        "",
        "Version 4.0 (11/2015)"
       ],
@@ -1403,6 +1411,140 @@
      "unparsed": [
       {
        "text": "Direct measurement with\ncertified reference\nmaterial (CRM)\nDirect measurement with\ncertified reference\nmaterial (CRM)",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 14,
+     "parameter": "pH meter\nDC voltage\n-414.12 mV to 414.12 mV\nNominal pH\n2\n4\n7\n9\n10\nTemperature probe calibration\n15 °C to 35 °C",
+     "cmc": "0.065 mV\n0.006 4\n0.006 3\n0.006 9\n0.007 9\n0.007 9\n0.17 °C",
+     "method": "Direct measurement\nwith standard voltage\ncalibrator\nDirect measurement\nwith certified reference\nmaterial (CRM)\nComparison with\ntemperature standard",
+     "lines": [
+      [
+       "pH meter",
+       "",
+       ""
+      ],
+      [
+       "DC voltage",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "-414.12 mV to 414.12 mV",
+       "0.065 mV",
+       "with standard voltage"
+      ],
+      [
+       "",
+       "",
+       "calibrator"
+      ],
+      [
+       "Nominal pH",
+       "",
+       "Direct measurement"
+      ],
+      [
+       "2",
+       "0.006 4",
+       "with certified reference"
+      ],
+      [
+       "4",
+       "0.006 3",
+       "material (CRM)"
+      ],
+      [
+       "7",
+       "0.006 9",
+       ""
+      ],
+      [
+       "9",
+       "0.007 9",
+       ""
+      ],
+      [
+       "10",
+       "0.007 9",
+       ""
+      ],
+      [
+       "Temperature probe calibration",
+       "",
+       "Comparison with"
+      ],
+      [
+       "15 °C to 35 °C",
+       "0.17 °C",
+       "temperature standard"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement\nwith standard voltage\ncalibrator\nDirect measurement\nwith certified reference\nmaterial (CRM)\nComparison with\ntemperature standard",
+       "kind": "description"
+      }
+     ]
+    },
+    {
+     "page": 15,
+     "parameter": "Conductivity meter\nNominal 25.0 µS/cm\nNominal 84.0 µS/cm\nNominal 147.0 µS/cm\nNominal 1413 µS/cm\nNominal 12880 µS/cm\nTemperature probe calibration\n15 °C to 35 °C",
+     "cmc": "0.23 µS/cm\n0.60 µS/cm\n1.2 µS/cm\n9.0 µS/cm\n83 µS/cm\n0.17 °C",
+     "method": "Direct measurement with\nwith certified reference\nmaterial (CRM)\nComparison with\ntemperature standard",
+     "lines": [
+      [
+       "Conductivity meter",
+       "",
+       ""
+      ],
+      [
+       "Nominal 25.0 µS/cm",
+       "0.23 µS/cm",
+       "Direct measurement with"
+      ],
+      [
+       "Nominal 84.0 µS/cm",
+       "0.60 µS/cm",
+       "with certified reference"
+      ],
+      [
+       "Nominal 147.0 µS/cm",
+       "1.2 µS/cm",
+       "material (CRM)"
+      ],
+      [
+       "Nominal 1413 µS/cm",
+       "9.0 µS/cm",
+       ""
+      ],
+      [
+       "Nominal 12880 µS/cm",
+       "83 µS/cm",
+       ""
+      ],
+      [
+       "Temperature probe calibration",
+       "",
+       "Comparison with"
+      ],
+      [
+       "15 °C to 35 °C",
+       "0.17 °C",
+       "temperature standard"
+      ]
+     ],
+     "flags": [
+      "วิธีเป็นคำบรรยาย ไม่มีเลขมาตรฐาน"
+     ],
+     "unparsed": [
+      {
+       "text": "Direct measurement with\nwith certified reference\nmaterial (CRM)\nComparison with\ntemperature standard",
        "kind": "description"
       }
      ]
