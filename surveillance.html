@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>กำหนดตรวจติดตาม — ค้นหาขอบข่ายห้องปฏิบัติการ ISO/IEC 17025</title>
+<link rel="stylesheet" href="assets/style.css?v=bc80e1e3ff">
+</head>
+<body>
+<header class="top hero">
+  <h1>กำหนดตรวจติดตามห้องปฏิบัติการ ISO/IEC 17025</h1>
+  <p class="sub">กำหนดตรวจติดตามครั้งที่ 1 และ 2 ในรอบการรับรอง 5 ปี และการแจ้งเตือนยื่นต่ออายุใบรับรอง แยกตามกลุ่มรับรองห้องปฏิบัติการ</p>
+  <nav><a href="./">ค้นหา</a><a href="mandatory-stats.html">สถิติ มอก.บังคับ</a><a href="section5.html">สถิติแลปมาตรา 5</a><a href="mandatory-section5.html">สถิติ มอก.บังคับ x มาตรา 5</a><a href="mandatory.html">รายการ มอก.บังคับ</a><a href="surveillance.html" class="on">กำหนดตรวจติดตาม</a><a href="status.html">สถานะข้อมูล</a></nav>
+</header>
+<main>
+  <section class="card">
+    <h2>ขั้นที่ 1: เลือกกลุ่มรับรองห้องปฏิบัติการ</h2>
+    <div id="grpsel" class="grpsel" role="radiogroup" aria-label="กลุ่มรับรองห้องปฏิบัติการ"><p class="status">กำลังโหลด…</p></div>
+    <p class="muted small" id="grpnote"></p>
+    <div id="tiles" class="tiles" aria-live="polite"></div>
+    <details class="howto-d">
+      <summary>วิธีคำนวณกำหนดตรวจติดตามและต่ออายุ</summary>
+      <div class="howto" id="how"></div>
+    </details>
+  </section>
+
+  <section class="card viz" id="renewCard">
+    <h2>แจ้งเตือนยื่นต่ออายุใบรับรอง</h2>
+    <div id="renew"></div>
+  </section>
+
+  <section class="card viz">
+    <h2>ขั้นที่ 2: จำนวนการตรวจติดตามแยกตามปี (พ.ศ.)</h2>
+    <div id="legend" class="legend"></div>
+    <div id="years" class="ylist"></div>
+    <p class="muted small">ตัวเลข = จำนวนครั้งที่ครบกำหนดตรวจติดตามในปีนั้น (ห้องเดียวกันนับครั้งเดียวต่อครั้งที่) · คลิกปีเพื่อดูรายชื่อห้องปฏิบัติการด้านล่าง</p>
+  </section>
+
+  <section class="card viz" id="yearCard">
+    <h2 id="yearTitle">รายชื่อห้องปฏิบัติการที่ต้องตรวจติดตาม</h2>
+    <div class="toolbar">
+      <label>ครั้งที่ <select id="round"><option value="">ทั้ง 2 ครั้ง</option><option value="1">ครั้งที่ 1</option><option value="2">ครั้งที่ 2</option></select></label>
+      <label class="chk"><input type="checkbox" id="probOnly"> เฉพาะที่มีข้อสังเกต/ปัญหา</label>
+      <input id="filter" type="search" placeholder="กรอง เช่น ชื่อ, 0063, 21-LB0016, จังหวัด">
+      <button type="button" id="export" class="ghost small">ส่งออก Excel (.xlsx)</button>
+    </div>
+    <p id="yearInfo" class="status"></p>
+    <div id="yearList"></div>
+  </section>
+
+  <section class="card viz" id="probCard">
+    <h2>ห้องปฏิบัติการที่มีข้อสังเกต/ปัญหา (กลุ่มที่เลือก)</h2>
+    <div id="probs"></div>
+  </section>
+
+  <div class="warnbar">ข้อมูลอ่านอัตโนมัติจากเว็บ สมอ. และไฟล์ขอบข่าย (PDF) อาจคลาดเคลื่อน — กำหนดตรวจติดตามเป็นการคำนวณจากวันหมดอายุในใบขอบข่ายเท่านั้น
+    ระบบไม่ทราบว่าตรวจติดตามหรือยื่นต่ออายุแล้วหรือยัง ควรตรวจกับต้นฉบับก่อนใช้อ้างอิงทางราชการ</div>
+</main>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<footer class="foot"><p id="meta"></p></footer>
+<script src="assets/common.js?v=ecad2652e2"></script>
+<script src="assets/xlsx.js?v=203dbccbeb"></script>
+<script src="assets/surveil.js?v=e75631e4af"></script>
+</body>
+</html>

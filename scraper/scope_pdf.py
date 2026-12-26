@@ -508,9 +508,57 @@ HEADER_PATTERNS = {
 }
 
 
+_TH_CHAR = re.compile(r"[\u0e00-\u0e7f]")
+_NAME_LABEL = re.compile(r"ชื่อห้อง\s*ปฏิบัติการ\s*[:：]?\s*")
+_NAME_STOP = re.compile(r"หมายเลขการรับรอง|Accreditation|^(?:ทดสอบ|สอบเทียบ)\s*[0-9๐-๙]|ฉบับที่|ออกให้ตั้งแต่")
+_NAME_HEAD = re.compile(r"ใบรับรอง|Certification|Scope of|รายละเอียดสาขา")
+
+
+def _thai_part(s: str) -> str:
+    """ส่วนภาษาไทยของบรรทัด: ตัดตั้งแต่วงเล็บภาษาอังกฤษ และตั้งแต่คำว่า "ที่อยู่" """
+    s = re.split(r"\(\s*[A-Za-z]|ที่อยู่", s)[0].strip()
+    return s if _TH_CHAR.search(s) and not s.startswith("(") else ""
+
+
+def lab_name(header_lines: list[str]) -> str | None:
+    """ชื่อห้องปฏิบัติการ (ภาษาไทย) จากหัวกระดาษ — อ่านไม่ได้คืน None ไม่เดา
+
+    ชื่ออาจอยู่หลังคำว่า "ชื่อห้องปฏิบัติการ" หรือบรรทัดก่อนหน้า (ข้อความแนวตั้งไม่ตรงกัน)
+    และอาจต่อบรรทัดถัดไป (หลัง "(Laboratory Name)") จนถึงชื่อภาษาอังกฤษในวงเล็บ
+    """
+    for i, t in enumerate(header_lines):
+        m = _NAME_LABEL.search(t)
+        if not m:
+            continue
+        parts = []
+        first = _thai_part(t[m.end():])
+        if first:
+            parts.append(first)
+        elif i > 0 and _TH_CHAR.search(header_lines[i - 1]) and not _NAME_HEAD.search(header_lines[i - 1]) \
+                and not _NAME_STOP.search(header_lines[i - 1]):
+            parts.append(_thai_part(header_lines[i - 1]))
+        for t2 in header_lines[i + 1:i + 5]:
+            r = re.sub(r"^\(\s*Laboratory\s+Name\s*\)\s*", "", t2, flags=re.I).strip()
+            if _NAME_STOP.search(r):
+                break
+            if not r:
+                continue
+            p = _thai_part(r)
+            if not p:
+                break
+            parts.append(p)
+            if p != r:
+                break
+        name = " ".join(x for x in parts if x).strip()
+        return name or None
+    return None
+
+
 def parse_header(lines: list[Line], body_top: float | None) -> dict:
-    txt = "\n".join(ln.text for ln in lines if body_top is None or ln.bottom < body_top)
+    hlines = [ln.text for ln in lines if body_top is None or ln.bottom < body_top]
+    txt = "\n".join(hlines)
     out = {}
+    out["lab_name"] = lab_name(hlines)   # None = อ่านชื่อไม่ได้ (ไม่เดา)
     for k, p in HEADER_PATTERNS.items():
         m = re.search(p, txt)
         if m:

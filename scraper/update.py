@@ -17,6 +17,7 @@
 from __future__ import annotations
 
 import argparse
+import difflib
 import hashlib
 import json
 import os
@@ -32,6 +33,7 @@ from urllib.parse import urlsplit
 
 from . import search_index, tisi
 from .scope_pdf import STATUS_FAIL, STATUS_IMAGE, read_scope
+from .thai_text import THAI_DIGITS
 
 ROOT = Path(__file__).resolve().parent
 PARSER_FILES = ["scope_pdf.py", "standards.py", "thai_text.py"]
@@ -170,12 +172,44 @@ def to_blocks(rows: list[dict], kind: str) -> list[dict]:
     return blocks
 
 
+def _name_key(s: str) -> str:
+    """รูปชื่อสำหรับเทียบ: ไม่สนเว้นวรรค จุด จุลภาค วงเล็บ เลขไทย/อารบิก สระซ้อน และ ํา/ำ"""
+    s = (s or "").translate(THAI_DIGITS).replace("\u0e4d\u0e32", "\u0e33").replace("จ้ากัด", "จำกัด")
+    s = re.sub(r"([\u0e31\u0e34-\u0e3a\u0e47-\u0e4e])\1+", r"\1", s)
+    return re.sub(r"[\s.,()\-–\"'“”]", "", s)
+
+
+def name_match(pdf_name: str | None, web_name: str | None) -> str:
+    """same = ตรงกัน, minor = ต่างเล็กน้อย (สะกด/ส่วนขยาย), diff = ไม่ตรงกัน, unread = อ่านชื่อในไฟล์ไม่ได้
+
+    ไม่ตัดสินแทนผู้ใช้: ทุกกรณีที่ไม่ตรงพอดีจะแสดงทั้งสองชื่อให้ตรวจเอง
+    """
+    if not pdf_name:
+        return "unread"
+    a, b = _name_key(pdf_name), _name_key(web_name or "")
+    if a == b:
+        return "same"
+    if a and b and (a in b or b in a or difflib.SequenceMatcher(None, a, b).ratio() >= 0.95):
+        return "minor"
+    return "diff"
+
+
 def header_check(lab: dict, header: dict) -> tuple[dict, list[str]]:
-    """เทียบเลขในหัวกระดาษ PDF กับเว็บ คืน (ข้อมูล, ธง)"""
+    """เทียบเลขและชื่อในหัวกระดาษ PDF กับเว็บ คืน (ข้อมูล, ธง)"""
     flags = []
     info = {"pdf_certificate_no": header.get("certificate_no"),
             "pdf_accreditation_no": header.get("accreditation_no"),
-            "pdf_issue_no": header.get("issue_no")}
+            "pdf_issue_no": header.get("issue_no"),
+            "pdf_valid_from": header.get("valid_from"),
+            "pdf_valid_to": header.get("valid_to"),
+            "pdf_lab_name": header.get("lab_name")}
+    # ชื่อ: ไฟล์ที่อ่านด้วยตัวอ่านรุ่นก่อนไม่มีคีย์ lab_name -> ไม่ใส่ผลเทียบ (รอรอบอ่านใหม่)
+    # ตัวอ่านรุ่นนี้ใส่ lab_name เสมอ (None = อ่านชื่อไม่ได้)
+    if "lab_name" in header:
+        info["name_match"] = name_match(header.get("lab_name"), lab.get("name"))
+        if info["name_match"] == "diff":
+            flags.append(f"ชื่อห้องปฏิบัติการในไฟล์ขอบข่าย ({header['lab_name']}) ไม่ตรงกับเว็บ")
+    info = {k: v for k, v in info.items() if v not in (None, "")}
     if header.get("accreditation_no") and lab.get("accreditation_no") and \
             header["accreditation_no"] != lab["accreditation_no"]:
         flags.append(f"หมายเลขการรับรองในไฟล์ขอบข่าย ({header['accreditation_no']}) "

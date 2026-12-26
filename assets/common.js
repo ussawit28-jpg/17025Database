@@ -142,5 +142,13 @@ const C = (() => {
     return !!r && (r.all || (t.part !== null && r.parts.has(t.part)));
   }
 
-  return { TYPE_TH, toArabic, esc, safeUrl, lower, hasRows, link, fmtDate, getJson, tisNumber, tisPart, partLabel, keyTis, parseMandatory, loadMandatory, isMandatoryKey };
+  // กลุ่มรับรองห้องปฏิบัติการ 1/2 ตามสาขา (ห้องทดสอบ) — กลุ่ม 3 = ห้องสอบเทียบ ใช้ร่วมกันหน้าค้นหาและหน้ากำหนดตรวจติดตาม
+  const FIELD_GROUPS = [
+    { name: "กลุ่มรับรองห้องปฏิบัติการ 1", cls: "g1", fields: ["โยธา", "ไฟฟ้า", "โทรคมนาคม", "เทคโนโลยีสารสนเทศ", "วัสดุและอุปกรณ์ทางการแพทย์",
+      "อุตสาหกรรมป้องกันประเทศ", "เครื่องกล", "ยานยนต์", "ชิ้นส่วนยานยนต์", "ยานยนต์ไฟฟ้า", "ระบบและชิ้นส่วนยานยนต์ไฟฟ้า"] },
+    { name: "กลุ่มรับรองห้องปฏิบัติการ 2", cls: "g2", fields: ["เคมี", "ปิโตรเลียม", "ปิโตรเคมี", "พอลิเมอร์", "โภคภัณฑ์", "ยางและผลิตภัณฑ์ยาง",
+      "อัญมณีและเครื่องประดับ", "สิ่งทอ", "อาหารและผลิตภัณฑ์อาหาร", "เกษตรและผลิตภัณฑ์เกษตร", "สิ่งแวดล้อม"] },
+  ];
+
+  return { TYPE_TH, FIELD_GROUPS, toArabic, esc, safeUrl, lower, hasRows, link, fmtDate, getJson, tisNumber, tisPart, partLabel, keyTis, parseMandatory, loadMandatory, isMandatoryKey };
 })();
